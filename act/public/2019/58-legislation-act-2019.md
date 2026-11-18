@@ -9,15 +9,15 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2026
+**Version as at:** 18 November 2026
 
 **Assent:** 28 October 2019
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -4730,6 +4730,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 | Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) | Only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Act 1998 | [167AAA(1)](../1998/110-land-transport-act-1998.md#LMS835463) |  |
 | Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Management Act 2003 | [65H(1)](../2003/118-land-transport-management-act-2003.md#LMS1702454) |  |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |  |
 | New Zealand Horticulture Export Authority Act 1987 | [62B](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070875) |  |
 | New Zealand Superannuation and Retirement Income Act 2001 | [15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) |  |
@@ -4765,6 +4766,7 @@ A failure to comply with this schedule does not invalidate secondary legislation
 - Schedule 4 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule 4 Land Transport Act 1998: amended, on 11 March 2023, by [section 42(2)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS495530) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Schedule 4 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Land Transport Management Act 2003: inserted, on 18 November 2026, by [section 11](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016410) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Schedule 4 Land Transport Management Act 2003: repealed, on 1 July 2024, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
 - Schedule 4 National Animal Identification and Tracing Act 2012: repealed, on 10 July 2026, by [section 310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482) of the Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41).
 - Schedule 4 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -4808,6 +4810,8 @@ Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [sections 20](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850106), [56](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850163), [127](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850257), [135](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850266), [202](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850334), [278](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850411), [290](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850452), [310](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850482), [335](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850494), and [388](../2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS850528)
 
 [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407) (2026 No 7)
+
+Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64): [section 11](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016410) (as amended by [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407) (2026 No 7))
 
 Parliament (Repeals and Amendments) Act 2025 (2025 No 63): [section 51](../2025/63-parliament-repeals-and-amendments-act-2025.md#LMS1518868)
 
