@@ -10,9 +10,9 @@ gazetted: "1994-06-16"
 
 # Companies Act 1993 Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2023-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/118/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2023
+**Version as at:** 18 November 2026
 
 Catherine A Tizard, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 13th day of June 1994
 
 Present:<br>The Right Hon D C McKinnon presiding in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 16 June 1994.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -105,6 +107,27 @@ The office of each District Registrar shall be open to the public for the transa
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 September 2007, by [regulation 4](../2007/107-companies-act-1993-amendment-regulations-2007.md#DLM435251) of the Companies Act 1993 Amendment Regulations 2007 (SR 2007/107).
+
+</details>
+
+<a id="LMS1702411"></a>
+
+#### 4B Matters relating to application to alter address information for safety reason
+
+(1) This regulation applies for the purposes of [section 360D(3)(a)](../../../act/public/1993/105-companies-act-1993.md#LMS1701739) of the Act (application to alter address information for safety reason).
+
+(2) The information that a person must supply or make available in connection with an application under [section 360D(3)](../../../act/public/1993/105-companies-act-1993.md#LMS1701739) of the Act is the information set out in [Schedule 1A](#LMS1702413) (the **prescribed information**).
+
+(3) The Registrar may approve a form or a method, format, or medium in which the prescribed information must be supplied or made available.
+
+(4) A form or a method, format, or medium approved by the Registrar—
+
+- (a) may require the supply or making available only of the prescribed information; and
+- (b) must include a means of supplying the statutory declaration required under [section 360D(3)(b)](../../../act/public/1993/105-companies-act-1993.md#LMS1701739) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 18 November 2026, by [regulation 4](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654893) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
 
 </details>
 
@@ -2139,6 +2162,111 @@ Fax No (if any):
 
 </details>
 
+<a id="LMS1702413"></a>
+
+## Schedule 1A Prescribed information for application to alter address information for safety reason
+
+[r 4B](#LMS1702411)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
+<a id="LMS1702417"></a>
+
+#### 1
+
+The following information in relation to the director referred to in [section 360D(1)](../../../act/public/1993/105-companies-act-1993.md#LMS1701739) of the Act:
+
+- (a) the director’s full legal name:
+- (b) any other name by which the director has been, or is likely to have been, identified on the New Zealand register:
+- (c) the director’s phone number:
+- (d) the director’s email address:
+- (e) the director’s current residential address:
+- (f) the director’s proposed alternative address:
+- (g) information needed to verify that the proposed alternative address complies with [section 360E](../../../act/public/1993/105-companies-act-1993.md#LMS1701741) of the Act, including the following:
+  - (i) if the alternative address is at the offices of any firm of accountants, barristers and solicitors, or any other person,—
+    - (A) the name of that firm or person; and
+    - (B) particulars of the location in any building of those offices:
+  - (ii) if the alternative address is located in a building containing a number of premises, particulars of its location in the building:
+- (h) any company (including any proposed company) in relation to which the director is a current or prospective director (a **relevant company**):
+- (i) for each relevant company, whether the director is—
+  - (i) a current or prospective director; and
+  - (ii) a current or prospective shareholder, or not a shareholder.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 1: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
+<a id="LMS1702418"></a>
+
+#### 2
+
+The following information in relation to a shareholder referred to in [section 360F(1)(b)](../../../act/public/1993/105-companies-act-1993.md#LMS1701742) of the Act:
+
+- (a) the shareholder’s full legal name:
+- (b) any other name by which the shareholder has been, or is likely to have been, identified on the New Zealand register:
+- (c) any relevant company in relation to which the shareholder is a current or prospective shareholder:
+- (d) for each relevant company identified in paragraph (c), whether the shareholder is a current or prospective shareholder:
+- (e) information needed for the purpose of verifying the shareholder’s consent to the Registrar complying with [section 360F(2)(b)](../../../act/public/1993/105-companies-act-1993.md#LMS1701742) of the Act in relation to the shareholder, including a statement that the shareholder consents to the Registrar—
+  - (i) taking reasonable steps to prevent public access to the residential address of the shareholder in their capacity as a shareholder of a company identified in paragraph (c) from the New Zealand register (including by redacting information from a document that is publicly available from the New Zealand register); and
+  - (ii) ensuring that the alternative address identified under item 1(f) is publicly available from the New Zealand register for the shareholder in their capacity as a shareholder of a company identified in paragraph (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 2: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
+<a id="LMS1702419"></a>
+
+#### 3
+
+The following information in relation to a relevant company:
+
+- (a) the company’s name:
+- (b) either,—
+  - (i) in relation to a registered company, the number allocated to the company on the New Zealand register; or
+  - (ii) in relation to a proposed company, the company’s name reservation number (being the number allocated on reservation of the proposed company’s name).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 3: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
+<a id="LMS1702420"></a>
+
+#### 4
+
+If a person is completing the application on behalf of the director, the name and contact details of the person completing the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 4: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
+<a id="LMS1702421"></a>
+
+#### 5
+
+The following information to the extent that it is readily available to the director at the time of making the application:
+
+- (a) in relation to a current director of a relevant company, information relating to when they became a director:
+- (b) in relation to a current shareholder of a relevant company, information relating to when they became a shareholder:
+- (c) in relation to the director or to a shareholder residing with the director at the address identified in item 1(e), information relating to when they began residing at that address.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A item 5: inserted, on 18 November 2026, by [regulation 5](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654895) of the Companies Act 1993 (Address Information) Amendment Regulations 2026 (SL 2026/319).
+
+</details>
+
 <a id="DLM190880"></a>
 
 ## Schedule 2
@@ -2200,10 +2328,6 @@ Fax No (if any):
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104)
-
-Date of notification in *Gazette*: 16 June 1994.
-
 **Notes**
 
 ### 1 General
@@ -2221,6 +2345,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Companies Act 1993 (Address Information) Amendment Regulations 2026](../2026/319-companies-act-1993-address-information-amendment-regulations-2026.md#LMS1654884) (SL 2026/319)
 
 [Companies Act 1993 Amendment Regulations 2017](../2017/140-companies-act-1993-amendment-regulations-2017.md#DLM7297512) (LI 2017/140)
 
