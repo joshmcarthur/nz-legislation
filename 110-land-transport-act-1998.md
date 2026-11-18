@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2026
+**Version as at:** 18 November 2026
 
 **Assent:** 8 December 1998
 
@@ -219,7 +219,8 @@ An Act—
 - (ba) an airport operator, in the case of an infringement offence for which an infringement notice is issued by an employee of the airport operator or on behalf of the airport operator:
 - (c) *\[Repealed\]*
 - (d) a local authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
-- (e) a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under [section 46](../2003/118-land-transport-management-act-2003.md#DLM227550) of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence
+- (e) a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under [section 46](../2003/118-land-transport-management-act-2003.md#DLM227550) of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence:
+- (f) an entity that enforces a time of use charging scheme in accordance with an order made under [section 65H](../2003/118-land-transport-management-act-2003.md#LMS1702454) of the Land Transport Management Act 2003, in the case of an infringement offence that is a time of use charging offence
 
 **enforcement officer** means—
 
@@ -442,7 +443,8 @@ An Act—
   - (ii) an offence in respect of the failure to comply with the directions given by a traffic signal or a traffic sign that is a variable traffic or lane control sign; or
   - (iii) any offence against regulations made under this Act or the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this paragraph; or
   - (iv) a toll offence; or
-- (b) a speeding offence detected by a point-to-point average speed system
+- (b) a speeding offence detected by a point-to-point average speed system; or
+- (c) a time of use charging offence
 
 **non-serviced area** means an area that is identified on an Internet site maintained by or on behalf of the Agency and—
 
@@ -688,6 +690,10 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
+**time of use charge** has the same meaning as in [section 65A](../2003/118-land-transport-management-act-2003.md#LMS1702444) of the Land Transport Management Act 2003
+
+**time of use charging offence** means an offence against [section 65S](../2003/118-land-transport-management-act-2003.md#LMS1702469) of the Land Transport Management Act 2003
+
 **tolerance level** means, for a listed qualifying drug, the blood concentration level specified for the drug in [Part 2](#LMS823300) of Schedule 5
 
 **toll** has the same meaning as in [section 5](../2003/118-land-transport-management-act-2003.md#DLM226238) of the Land Transport Management Act 2003
@@ -923,6 +929,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **enforcement authority** paragraph (ba): replaced, on 5 April 2025, by [section 486](../2023/10-civil-aviation-act-2023.md#LMS50163) of the Civil Aviation Act 2023 (2023 No 10).
 - Section 2(1) **enforcement authority** paragraph (c): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement authority** paragraph (d): substituted, on 10 May 2011, by [section 4(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **enforcement authority** paragraph (f): inserted, on 18 November 2026, by [section 6(1)](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016404) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (d): inserted, on 1 September 2020, by [section 24(7)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
@@ -1002,6 +1009,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **motorcycle**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **motorcycle** paragraph (b): amended, on 1 April 2021, by [section 24(10)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **moving vehicle offence**: replaced, on 1 March 2024, by [section 4(2)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS832360) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
+- Section 2(1) **moving vehicle offence** paragraph (c): inserted, on 18 November 2026, by [section 6(2)](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016404) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 2(1) **national land transport strategy** or **strategy**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **non-serviced area**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -1085,6 +1093,8 @@ used on a road for the purpose of traffic control
 - Section 2(1) **taxi**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **taxi service**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **time of use charge**: inserted, on 18 November 2026, by [section 6(3)](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016404) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+- Section 2(1) **time of use charging offence**: inserted, on 18 November 2026, by [section 6(3)](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016404) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 2(1) **tolerance level**: inserted, on 11 March 2023, by [section 4(1)](../2022/5-land-transport-drug-driving-amendment-act-2022.md#LMS378877) of the Land Transport (Drug Driving) Amendment Act 2022 (2022 No 5).
 - Section 2(1) **toll**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **toll offence**: inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -11632,7 +11642,7 @@ The Agency must ensure that an automated infringement system undergoes annually 
 
 #### 145 Evidence of approved vehicle surveillance equipment
 
-(1) In proceedings for a moving vehicle offence or a special vehicle lane offence, data (including electronic images or a sequence of electronic images) produced by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
+(1) In proceedings for a moving vehicle offence or a special vehicle lane offence, data (including electronic images or a sequence of electronic images) produced by approved vehicle surveillance equipment and showing or recording a motor vehicle on a road, the speed of the vehicle, the location of the vehicle, the colour or form of a traffic control device, the fact that a toll has not been paid in respect of the vehicle, the fact that a time of use charge has not been paid in respect of the vehicle, and the date and time when the image was taken, or showing or recording any of those things, is, in the absence of proof to the contrary, sufficient evidence of that fact or event.
 
 (2) The production, in proceedings for a moving vehicle offence or a special vehicle lane offence, of data purporting to be data referred to in subsection (1) is, in the absence of proof to the contrary, sufficient evidence that the data was produced by approved vehicle surveillance equipment.
 
@@ -11640,6 +11650,7 @@ The Agency must ensure that an automated infringement system undergoes annually 
 
 <details><summary>Amendment history</summary>
 
+- Section 145(1): amended, on 18 November 2026, by [section 7](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1457386) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 145(1): amended, on 1 November 2023, by [section 29(1)](../2023/62-land-transport-road-safety-amendment-act-2023.md#LMS863887) of the Land Transport (Road Safety) Amendment Act 2023 (2023 No 62).
 - Section 145(1): amended, on 1 July 2017, by [section 19(1)](../2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md#DLM7244902) of the Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017 (2017 No 27).
 - Section 145(1): amended, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
@@ -12932,6 +12943,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - (ea) setting an infringement fee, a maximum infringement fee, or a range of infringement fees, for an infringement offence involving parking in breach of a bylaw and in excess of a period fixed by a meter or otherwise:
 - (f) setting the penalty for each overloading or over-dimension infringement offence against [section 43](#DLM434669):
 - (fa) setting the infringement fee for a toll offence:
+- (fb) setting the infringement fee for a time of use charging offence:
 - (g) setting the number of demerit points to be recorded in relation to offences against this Act or any regulations (which offences are in connection with the driving of a motor vehicle), including regulations—
   - (i) providing for a greater number of demerit points to be recorded in respect of a second or subsequent conviction for an offence:
   - (ii) setting a graduated scale of demerit points for speeding offences:
@@ -13008,6 +13020,7 @@ is, in the absence of evidence to the contrary, sufficient evidence of the rule 
 - Section 167(1)(ea): inserted, on 19 May 2026, by [section 50(4)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)(f): amended, on 11 August 2017, by [section 60(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960825) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 167(1)(fa): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
+- Section 167(1)(fb): inserted, on 18 November 2026, by [section 8](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016405) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 167(1)(h)(i): amended, on 19 May 2026, by [section 50(5)](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443529) of the Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21).
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(i): amended, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
@@ -15534,7 +15547,7 @@ Once a land transport record is created, the Registrar must notify the person th
 
 - (a) an enforcement officer for the purposes of—
   - (i) any of [Parts 4A](#DLM434587), [4B](#DLM434620), [6A](#DLM434857), [6B](#DLM434871), and [13](#LMS649463), including any rules or regulations made in relation to transport services, or [sections 22B](#DLM434546), [22C](#DLM434549), [36B](#DLM434655), [113(2)(f)](#DLM435099), [113A](#DLM435104), [115](#DLM435107), [118(6)](#DLM435112), [124](#DLM435124), [128A](#DLM435129), [128B](#DLM435130), [135(1A)](#DLM435149), [138](#DLM435154), and [139](#DLM435155):
-  - (ia) *\[Repealed\]*
+  - (ia) [subpart 3](../2003/118-land-transport-management-act-2003.md#LMS1702503) of Part 2 of the Land Transport Management Act 2003:
   - (ii) [Part 5](../2003/118-land-transport-management-act-2003.md#DLM5285410) of the Land Transport Management Act 2003:
   - (iii) any provision in the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) relating to tolls; or
 - (b) a dangerous goods enforcement officer.
@@ -15559,7 +15572,7 @@ Once a land transport record is created, the Registrar must notify the person th
 - Section 208(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(3)(a): substituted, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 208(3)(a)(i): amended, on 23 February 2022, by [section 11](../2022/2-land-transport-clean-vehicles-amendment-act-2022.md#LMS536378) of the Land Transport (Clean Vehicles) Amendment Act 2022 (2022 No 2).
-- Section 208(3)(a)(ia): repealed, on 1 July 2025, by [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111) of the Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9).
+- Section 208(3)(a)(ia): replaced, on 18 November 2026, by [section 9](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016406) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 - Section 208(3)(a)(ii): replaced, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(3)(a)(iii): inserted, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 208(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -18693,11 +18706,11 @@ Legislation Amendment Act 2026 (2026 No 7): [section 64](../2026/7-legislation-a
 
 Land Transport (Clean Vehicle Standard) Amendment Act 2025 (2025 No 73): [Part 1](../2025/73-land-transport-clean-vehicle-standard-amendment-act-2025.md#LMS1469497)
 
+Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64): [sections 6–9](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016404)
+
 [Land Transport (Drug Driving) Amendment Act 2025](../2025/12-land-transport-drug-driving-amendment-act-2025.md#LMS965580) (2025 No 12)
 
 [Land Transport (Clean Vehicle Standard) Amendment Act 2024](../2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md#LMS965054) (2024 No 26)
-
-Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [section 14](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS934111)
 
 Land Transport (Clean Vehicle Discount Scheme Repeal) Amendment Act 2023 (2023 No 66): [Part 1](../2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md#LMS927089)
 
