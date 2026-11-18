@@ -9,15 +9,15 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2025-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2025
+**Version as at:** 18 November 2026
 
 **Assent:** 28 September 1993
 
 **Commencement:** see section 1(2)
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -52,6 +52,11 @@ An Act to reform the law relating to companies, and, in particular,—
 **accounting period**, in relation to a company, means a year ending on a balance date of the company and, if as a result of the date of the registration of the company or a change of the balance date of the company, the period ending on that date is longer or shorter than a year, that longer or shorter period is an accounting period
 
 **address for service** in relation to a company, means the company's address for service adopted in accordance with [section 192](#DLM320868)
+
+**alternative address**, in relation to a person, means—
+
+- (a) the address given for the person in an application under [section 360D(3)(c)](#LMS1701739); or
+- (b) a new alternative address given in a notice under [section 159(1)](#DLM320802)
 
 **annual meeting** means a meeting required to be held by [section 120](#DLM320614)
 
@@ -263,12 +268,15 @@ and **related company** has a corresponding meaning.
 - (a) in relation to an individual, the full address of the place where that person usually lives:
 - (b) in relation to a body corporate, its registered office or, if it does not have a registered office, its principal place of business.
 
+(5A) Subsection (5) does not affect [section 215(1A) or (1B)](#DLM321136), or [sections 360D to 360G](#LMS1701739), and the definition in that subsection does not apply to an alternative address.
+
 (6) An example used in this Act is only illustrative of the provisions to which it relates. It does not limit those provisions.
 
 (7) If an example and a provision to which it relates are inconsistent, the provision prevails.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1) **alternative address**: inserted, on 18 November 2026, by [section 4(1)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979746) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 2(1) **annual report**: inserted, on 18 June 2007, by [section 4(3)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392151) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 2(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -310,6 +318,7 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(3)(b): amended, on 15 April 2004, by [section 3](../2004/24-companies-amendment-act-no-2-2004.md#DLM244126) of the Companies Amendment Act (No 2) 2004 (2004 No 24).
 - Section 2(4): repealed, on 5 December 2013, by [section 4](../2013/111-companies-amendment-act-2013.md#DLM5620807) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(5A): inserted, on 18 November 2026, by [section 4(2)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979746) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 2(6): inserted, on 1 April 2014, by [section 24(7)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(7): inserted, on 1 April 2014, by [section 24(7)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
@@ -3737,7 +3746,7 @@ The acts of a person as a director are valid even though—
 (1) The board of a company must ensure that notice in the prescribed form of—
 
 - (a) a change in the directors of a company, whether as the result of a director ceasing to hold office or the appointment of a new director, or both; or
-- (b) a change in the name or the residential address of a director of a company—
+- (b) a change in the name, the residential address, or the alternative address of a director of a company—
 
 is delivered to the Registrar for registration.
 
@@ -3748,13 +3757,15 @@ is delivered to the Registrar for registration.
 - (c) in the case of the appointment of a new director, have attached the form of consent and certificate required pursuant to [section 152](#DLM320694); and
 - (d) be delivered to the Registrar within 20 working days of—
   - (i) the change occurring, in the case of the appointment or resignation of a director; or
-  - (ii) the company first becoming aware of the change, in the case of the death of a director or a change in the name or residential address of a director.
+  - (ii) the company first becoming aware of the change, in the case of the death of a director or a change in the name, the residential address, or the alternative address of a director.
 
 (3) If the board of a company fails to comply with this section, every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 <details><summary>Amendment history</summary>
 
+- Section 159(1)(b): amended, on 18 November 2026, by [section 5(1)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979722) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 159(2)(b): replaced, on 1 May 2015, by [section 13](../2014/46-companies-amendment-act-2014.md#DLM4928815) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 159(2)(d)(ii): amended, on 18 November 2026, by [section 5(2)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979722) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 
 </details>
 
@@ -4359,7 +4370,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - (c) an interests register:
 - (d) minutes of all meetings and resolutions of directors and directors' committees within the last 7 years:
 - (e) certificates given by directors under this Act within the last 7 years:
-- (f) the full names and addresses of the current directors:
+- (f) the full names and addresses (including any alternative addresses) of the current directors:
 - (g) copies of all written communications to all shareholders or all holders of the same class of shares during the last 7 years, including annual reports made under [section 208](#DLM321105):
 - (h) copies of all financial statements and group financial statements required to be completed by this Act or any other enactment for the last 7 completed accounting periods of the company:
 - (i) the accounting records required by [section 194](#DLM320874) for the current accounting period and for the last 7 completed accounting periods of the company:
@@ -4381,6 +4392,7 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 - Section 189(1)(b): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(1)(d): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(1)(e): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 189(1)(f): amended, on 18 November 2026, by [section 6](../2025/67-companies-address-information-amendment-act-2025.md#LMS980471) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 189(1)(g): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
 - Section 189(1)(h): replaced, on 1 April 2014, by [section 29](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739986) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 189(1)(i): amended, on 1 July 1994, by section 22(1) of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
@@ -5853,6 +5865,10 @@ that is different from the address of the registered office, the address for ser
 - (d) the full names and residential addresses of the directors:
 - (e) the registered office and address for service of the company.
 
+(1A) If [section 360D](#LMS1701739) applies, a company may replace a director’s residential address with their alternative address on the company’s records that are available for inspection under subsection (1).
+
+(1B) If [section 360F](#LMS1701742) applies, a company may replace a shareholder’s address, as it appears in the share register that is available for inspection under subsection (1), with their alternative address.
+
 (2) If a company fails to comply with subsection (1),—
 
 - (a) the company commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231); and
@@ -5861,6 +5877,8 @@ that is different from the address of the registered office, the address for ser
 <details><summary>Amendment history</summary>
 
 - Section 215(1)(ca): inserted, on 1 May 2015, by [section 14](../2014/46-companies-amendment-act-2014.md#DLM4928816) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 215(1A): inserted, on 18 November 2026, by [section 7](../2025/67-companies-address-information-amendment-act-2025.md#LMS937466) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+- Section 215(1B): inserted, on 18 November 2026, by [section 7](../2025/67-companies-address-information-amendment-act-2025.md#LMS937466) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 
 </details>
 
@@ -11394,11 +11412,15 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Companies Act 1993, s 277(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -13532,12 +13554,12 @@ may make an application under subsection (1).
 
 - (a) in the case of a company that was removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd), or (c)](#DLM322827), the Registrar must give public notice setting out—
   - (i) the name of the company; and
-  - (ii) the name and address of the applicant; and
+  - (ii) the name and address (or alternative address) of the applicant; and
   - (iii) the section under, and the grounds on which, the application is made or the Registrar proposes to act, as the case may be; and
   - (iv) the date by which an objection to restoring the company to the register must be delivered to the Registrar, not being less than 20 working days after the date of the notice:
 - (b) in the case of a company that was removed from the New Zealand register under paragraph (d) or paragraph (e) of [section 318(1)](#DLM322827), the person who made the application under subsection (1) must give public notice setting out—
   - (i) the name of the company; and
-  - (ii) the person's name and address; and
+  - (ii) the person's name and address (or alternative address); and
   - (iii) the section under, and the grounds on which, the application is made; and
   - (iv) the date by which an objection to restoring the company to the register must be delivered to the Registrar, not being less than 20 working days after the date of the notice.
 
@@ -13555,6 +13577,8 @@ may make an application under subsection (1).
 - Section 328(1A): inserted, on 1 May 2015, by [section 43(2)](../2014/46-companies-amendment-act-2014.md#DLM4095011) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 328(3): replaced, on 30 June 1997, by [section 21](../1997/27-companies-act-1993-amendment-act-1997.md#DLM409559) of the Companies Act 1993 Amendment Act 1997 (1997 No 27).
 - Section 328(3)(a): amended, on 1 May 2015, by [section 43(3)](../2014/46-companies-amendment-act-2014.md#DLM4095011) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 328(3)(a)(ii): amended, on 18 November 2026, by [section 8(1)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979837) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+- Section 328(3)(b)(ii): amended, on 18 November 2026, by [section 8(2)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979837) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 
 </details>
 
@@ -14261,6 +14285,135 @@ is kept in New Zealand.
 
 </details>
 
+<a id="LMS1701739"></a>
+
+#### 360D Alteration of entries on New Zealand register on application for safety reason
+
+(1) This section applies if—
+
+- (a) residential address information about a director has been provided to the Registrar in accordance with this Act or regulations made under it (regardless of whether the information was provided before or after the commencement of this section or is visible to the public on the New Zealand register); and
+- (b) the Registrar receives an application from that director that complies with the requirements specified in subsection (3).
+
+(2) The Registrar must—
+
+- (a) take reasonable steps to prevent public access from the New Zealand register to the residential address (including by redacting information from a document that is publicly available from the New Zealand register); and
+- (b) ensure the alternative address is publicly available from the New Zealand register.
+
+(3) The application must—
+
+- (a) be made by the director in the prescribed form; and
+- (b) include a statutory declaration made by the director verifying that public availability of the director’s residential address is likely to result in physical or mental harm to—
+  - (i) the director; or
+  - (ii) a person with whom the director resides; and
+- (c) specify 1 alternative address that complies with [section 360E](#LMS1701741) for—
+  - (i) the director; and
+  - (ii) if [section 360F(1)(b)](#LMS1701742) applies, the shareholder referred to in that paragraph; and
+- (d) be accompanied by the prescribed fee (if any).
+
+(4) An application under this section may relate to more than 1 company.
+
+(5) This section does not limit—
+
+- (a) any requirement to provide residential address information about a director to the Registrar in accordance with this Act or regulations made under it; or
+- (b) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+(6) In this section and [sections 360E to 360G](#LMS1701741),—
+
+**company** includes a proposed company
+
+**director** includes a prospective director
+
+**shareholder** includes a prospective shareholder.
+
+<details><summary>Amendment history</summary>
+
+- Section 360D: inserted, on 18 November 2026, by [section 9](../2025/67-companies-address-information-amendment-act-2025.md#LMS937468) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+
+</details>
+
+<a id="LMS1701741"></a>
+
+#### 360E Requirements for alternative address
+
+(1) The alternative address of a director or shareholder of a company must not be—
+
+- (a) the company’s registered office or address for service; or
+- (b) a postal centre or document exchange.
+
+(2) If the alternative address is at the offices of any firm of accountants, barristers and solicitors, or any other person, the alternative address must state—
+
+- (a) that the address is at the offices of that firm or person; and
+- (b) particulars of the location in any building of those offices.
+
+(3) If subsection (2) does not apply, but the alternative address is located in a building containing a number of premises, the alternative address must state particulars of its location in the building.
+
+(4) A person may only have 1 alternative address at any time.
+
+<details><summary>Amendment history</summary>
+
+- Section 360E: inserted, on 18 November 2026, by [section 9](../2025/67-companies-address-information-amendment-act-2025.md#LMS937468) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+
+</details>
+
+<a id="LMS1701742"></a>
+
+#### 360F Director who is also shareholder or who resides with shareholder
+
+(1) This section applies if [section 360D](#LMS1701739) applies to a director in relation to a company and either or both of the following apply:
+
+- (a) the director is also a shareholder of the company:
+- (b) the director resides with a shareholder of the company who, in the application under [section 360D](#LMS1701739), consents to the Registrar complying with subsection (2) in relation to them.
+
+(2) The Registrar must—
+
+- (a) take reasonable steps to prevent public access to the residential address of a person referred to in subsection (1)(a) or (b) in their capacity as a shareholder of the company from the New Zealand register (including by redacting information from a document that is publicly available from the New Zealand register); and
+- (b) ensure the alternative address is publicly available from the New Zealand register for the person in their capacity as a shareholder of the company.
+
+(3) If the director’s alternative address is changed, the Registrar must change the shareholder’s alternative address to match that of the director.
+
+(4) [Section 360D(5)](#LMS1701739) applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 360F: inserted, on 18 November 2026, by [section 9](../2025/67-companies-address-information-amendment-act-2025.md#LMS937468) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+
+</details>
+
+<a id="LMS1701743"></a>
+
+#### 360G Removal of alternative address from register
+
+(1) Subsection (2) applies if—
+
+- (a) the Registrar has taken the steps described in [section 360D(2)](#LMS1701739) in relation to the director of a company; and
+- (b) the director notifies the Registrar that they no longer wish to have an alternative address in relation to the company.
+
+(2) If this subsection applies,—
+
+- (a) [section 360D(2)](#LMS1701739) no longer applies; and
+- (b) the Registrar must, as soon as practicable, ensure the residential address is publicly available from the New Zealand register; and
+- (c) the Registrar may make any other relevant alterations to the New Zealand register that they think fit.
+
+(3) Subsection (4) applies if—
+
+- (a) the Registrar has, after receiving an application from a director under [section 360D](#LMS1701739), taken the steps described in [section 360F(2)](#LMS1701742) in relation to a shareholder of the company; and
+- (b) any of the following events occur:
+  - (i) the director notifies the Registrar that they no longer wish to have an alternative address in relation to the company:
+  - (ii) the shareholder notifies the Registrar that they are withdrawing their consent given under [section 360F(1)(b)](#LMS1701742):
+  - (iii) the Registrar becomes aware that the director and the shareholder no longer reside together.
+
+(4) If this subsection applies,—
+
+- (a) [section 360F(2)](#LMS1701742) no longer applies; and
+- (b) the Registrar must, as soon as practicable, ensure the residential address is publicly available from the New Zealand register; and
+- (c) the Registrar may make any other relevant alterations to the New Zealand register that they think fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 360G: inserted, on 18 November 2026, by [section 9](../2025/67-companies-address-information-amendment-act-2025.md#LMS937468) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+
+</details>
+
 <a id="DLM323208"></a>
 
 #### 361 Registrar may direct transfer
@@ -14953,11 +15106,15 @@ s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Companies Act 1993, s 372(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -15804,6 +15961,7 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 - (a) by delivery to the director; or
 - (b) by leaving it at the director's residential address (as that address is shown in the register); or
+- (ba) by leaving it at the director’s alternative address (as that address is shown in the register); or
 - (c) by leaving it at the company's registered office or address for service; or
 - (d) by serving it in accordance with any directions as to service given by the court having jurisdiction in the proceedings; or
 - (e) in accordance with an agreement made with the director; or
@@ -15814,6 +15972,7 @@ Insolvency Rules 1986 rule 4.230 (UK)
 <details><summary>Amendment history</summary>
 
 - Section 387A: inserted, on 1 May 2015, by [section 19](../2014/46-companies-amendment-act-2014.md#DLM4094977) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 387A(1)(ba): inserted, on 18 November 2026, by [section 10](../2025/67-companies-address-information-amendment-act-2025.md#LMS979835) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 
 </details>
 
@@ -15845,8 +16004,8 @@ Insolvency Rules 1986 rule 4.230 (UK)
 
 A document, other than a document in any legal proceedings, may be served on a director as follows:
 
-- (a) by any of the methods set out in paragraphs (a), (b), (c), and (e) of [section 387A](#DLM6461845); or
-- (b) by posting it to the director at the director's residential address (as that address is shown in the register) or delivering it to a box at a document exchange that the director is using at the time; or
+- (a) by any of the methods set out in paragraphs (a), (b), (ba), (c), and (e) of [section 387A](#DLM6461845); or
+- (b) by posting it to the director at the director's residential address or alternative address (as that address is shown in the register) or delivering it to a box at a document exchange that the director is using at the time; or
 - (c) by posting it to the company's registered office or address for service or delivering it to a box at a document exchange that the company is using at the time; or
 - (d) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the director's residential address (as that address is shown in the register); or
 - (e) by sending it by fax machine to a telephone number used for the transmission of documents by fax at the company's registered office or address for service or its head office or principal place of business; or
@@ -15856,6 +16015,8 @@ A document, other than a document in any legal proceedings, may be served on a d
 <details><summary>Amendment history</summary>
 
 - Section 388A: inserted, on 1 May 2015, by [section 21](../2014/46-companies-amendment-act-2014.md#DLM4094981) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 388A(a): amended, on 18 November 2026, by [section 11(1)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979836) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
+- Section 388A(b): amended, on 18 November 2026, by [section 11(2)](../2025/67-companies-address-information-amendment-act-2025.md#LMS979836) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 388A(f): amended, on 16 December 2017, by [section 49(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962190) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 388A(g): amended, on 16 December 2017, by [section 49(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962190) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -15903,7 +16064,7 @@ A document, other than a document in any legal proceedings, may be served on a d
 (1) A notice, statement, report, accounts, or other document to be sent to a shareholder or creditor who is a natural person may be—
 
 - (a) delivered to that person; or
-- (b) posted to that person's address or delivered to a box at a document exchange which that person is using at the time; or
+- (b) posted to that person's address (or alternative address) or delivered to a box at a document exchange which that person is using at the time; or
 - (c) sent by facsimile machine to a telephone number used by that person for the transmission of documents by facsimile.
 
 (2) A notice, statement, report, accounts, or other document to be sent to a shareholder or creditor that is a company or an overseas company may be sent by any of the methods of serving documents referred to in [section 388](#DLM323273) or [section 390](#DLM323275), as the case may be, of this Act.
@@ -15936,6 +16097,7 @@ and the documents are returned unclaimed 3 consecutive times, the liquidator nee
 
 <details><summary>Amendment history</summary>
 
+- Section 391(1)(b): amended, on 18 November 2026, by [section 12](../2025/67-companies-address-information-amendment-act-2025.md#LMS980883) of the Companies (Address Information) Amendment Act 2025 (2025 No 67).
 - Section 391(3)(f): amended, on 13 January 2020, by [section 11(1)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85581) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 391(3)(g): inserted, on 13 January 2020, by [section 11(2)](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85581) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 391(3A): inserted, on 31 August 2012, by [section 10](../2012/60-companies-amendment-act-no-2-2012.md#DLM4443914) of the Companies Amendment Act (No 2) 2012 (2012 No 60).
@@ -16036,7 +16198,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 - (cb) prescribing requirements for the preparation of concise annual reports:
 - (cba) prescribing information that must be contained in a report or statement for the purpose of—
   - (i) [section 239ACZB(3)](#LMS411375), [243A(2)](#LMS411967), [255(2)(c)(ii)](#DLM321907), 255(2)(d), [257(1)(a)](#DLM321914), or 257(1)(c); or
-  - (ii) [section 24(3)](122-receiverships-act-1993.md#DLM327731) or 24A(2) of the Receiverships Act 1993, in relation to a receivership under that Act:
+  - (ii) [section 24(3)](122-receiverships-act-1993.md#DLM327731) or [24A(2)](122-receiverships-act-1993.md#LMS412593) of the Receiverships Act 1993, in relation to a receivership under that Act:
 - (cc) prescribing countries, States, or territories outside New Zealand for the purposes of [section 343A](#DLM322881):
 - (cd) prescribing classes of information or documents for the purposes of [section 343A](#DLM322881):
 - (d) providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
@@ -16051,11 +16213,15 @@ A requirement imposed by any provision of this Act that directors of a company m
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Companies Act 1993, s 395(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -16353,11 +16519,16 @@ A reference in any enactment to a company incorporated under the Companies Act 1
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Companies Act 1993, s 405(2) |  |
+| **Additional information** | Confirmation applies, *see* s 405(6)(b) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -17450,11 +17621,15 @@ A liquidator of a company has power to—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this clause** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Companies Act 1993, Sch 7, cl 3(2)(a) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -18996,6 +19171,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Companies (Address Information) Amendment Act 2025](../2025/67-companies-address-information-amendment-act-2025.md#LMS937458) (2025 No 67)
 
 Companies (Maximum Priority Amount) Order 2024 (SL 2024/176): [clause 3](../../../secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md#LMS983649)
 
