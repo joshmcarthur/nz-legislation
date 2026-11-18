@@ -9,15 +9,15 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2026
+**Version as at:** 18 November 2026
 
 **Assent:** 12 November 2003
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -3135,6 +3135,1175 @@ If a lease under [section 63](#DLM227572) is in the form of a deed and no record
 - Section 65(2)(b): amended, on 13 June 2013, by [section 53(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 65(2)(c): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 65(3): amended, on 13 June 2013, by [section 53(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663318) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="LMS1702503"></a>
+
+### Subpart 3 Time of use charging schemes
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702444"></a>
+
+#### 65A Definitions
+
+In this subpart, unless the context otherwise requires,—
+
+**charging class** means the charging class for a motor vehicle set out in regulations made under [section 65ZO(1)(b)](#LMS1702502)
+
+**enforcement authority** means any 1 or more of the following:
+
+- (a) the Agency:
+- (b) the Police:
+- (c) any local authority that is specified in an Order in Council made under [section 65H](#LMS1702454) as being an enforcement authority
+
+**registered person** means, in relation to a motor vehicle, the person registered under [Part 17](../1998/110-land-transport-act-1998.md#DLM2214226) of the Land Transport Act 1998 in respect of the motor vehicle
+
+**scheme board** means an entity established under [section 65V(3)](#LMS1702475) that is responsible for a time of use charging scheme
+
+**scheme region** means the region in which a time of use charging scheme operates
+
+**time of use charge** is the charge payable by the registered person of a motor vehicle that travels in a time of use charging area when a charge applies
+
+**time of use charging area** means an area within which time of use charges operate, which must be—
+
+- (a) within a time of use scheme area; and
+- (b) described in a notice made under [section 65I](#LMS1702455)
+
+**time of use charging scheme** means a time of use charging scheme established in a scheme region by an Order in Council made under [section 65H](#LMS1702454)
+
+**time of use scheme area** means an area in a scheme region within which the scheme board may impose time of use charges in accordance with an Order in Council made under [section 65H](#LMS1702454).
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702445"></a>
+
+#### 65B Purpose of time of use charging scheme
+
+The purpose of a time of use charging scheme is to improve traffic flow in order to improve network productivity.
+
+<details><summary>Amendment history</summary>
+
+- Section 65B: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Initiation, preparation, and submission of proposed time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702447"></a>
+
+#### 65C Initiation of proposed time of use charging scheme
+
+**Local authority or local authorities may initiate time of use charging scheme**
+
+(1) A local authority (or 2 or more local authorities) may initiate a time of use charging scheme by notifying the responsible Minister, the Agency, and any other local authority within the region in which the proposed scheme will operate.
+
+**Minister may direct Agency to initiate time of use charging scheme**
+
+(2) If no local authority in a region has initiated a time of use charging scheme within 3 years after the commencement of this subpart, the responsible Minister may direct the Agency to initiate a time of use charging scheme if satisfied that a time of use charging scheme is likely to improve traffic flow in that region.
+
+(3) If the responsible Minister directs the Agency to initiate a time of use charging scheme for a region, the Agency must notify the local authorities within the scheme region.
+
+**Notice of charging scheme**
+
+(4) A notice under subsection (1) or (3) must include an outline of the proposed time of use charging scheme that identifies—
+
+- (a) the locations with poor traffic flow; and
+- (b) an indicative proposed time of use scheme area; and
+- (c) all indicative time of use charging areas.
+
+<details><summary>Amendment history</summary>
+
+- Section 65C: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702448"></a>
+
+#### 65D Proposed time of use charging scheme
+
+(1) The scheme board responsible for a time of use charging scheme must develop a scheme proposal that it is satisfied would—
+
+- (a) improve traffic flow, being a combination of travel times and trip volumes; and
+- (b) contribute to an effective, efficient, and safe land transport system in the public interest.
+
+(2) The scheme proposal must set out—
+
+- (a) the proposed time of use scheme area; and
+- (b) the proposed time of use charging areas; and
+- (c) when—
+  - (i) the proposed time of use scheme area is proposed to commence; and
+  - (ii) the proposed time of use charging area or areas are proposed to commence; and
+- (d) the maximum charges proposed for each charging class of motor vehicle (which must be consistent with regulations made under [section 65ZO](#LMS1702502)); and
+- (e) a schedule of the operating times and charges (differentiated by charging class) that are proposed to apply to each time of use charging area; and
+- (f) a methodology for increasing the maximum charges over time; and
+- (g) a methodology or methodologies by which a charge will be triggered (such as by passing a fixed point, or by operating a motor vehicle in an area); and
+- (h) the method or methods of charge collection and billing; and
+- (i) the proposed approach to exemptions from time of use charges for large passenger service vehicles—
+  - (i) used primarily to provide public transport services—
+    - (A) in the proposed time of use scheme area; and
+    - (B) identified as integral under a regional public transport plan; or
+  - (ii) contracted or funded by the Ministry of Education for the sole or primary purpose of transporting school children to and from school; and
+- (j) an investment approach including the activity classes to be funded from net time of use charging scheme revenues and the investment principles to be applied in making funding allocations in accordance with the purpose of this Act.
+
+(3) For each proposed time of use charging area, the scheme proposal must identify the anticipated change in service level (including traffic flow) caused by the proposal, including a representative sample of travel times and travel volumes for trips in the scheme region affected by the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Section 65D: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702449"></a>
+
+#### 65E Consultation on scheme proposal
+
+(1) Before submitting a scheme proposal to the responsible Minister, the scheme board—
+
+- (a) must carry out public consultation in the scheme region; and
+- (b) must consult any local authority in the scheme region that is not a member of the scheme.
+
+(2) When carrying out public consultation under subsection (1)(a), the scheme board must make the impact assessment produced under [section 65ZD(1)(a)](#LMS1702483) available to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 65E: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702450"></a>
+
+#### 65F Submission of scheme proposal to responsible Minister
+
+(1) The scheme board may, in accordance with [section 65ZG](#LMS1702487), submit a scheme proposal to the responsible Minister.
+
+(2) The scheme proposal must be accompanied by—
+
+- (a) a report of the consultation carried out in accordance with [section 65E](#LMS1702449), including—
+  - (i) a summary of the submissions made during the consultation; and
+  - (ii) a description of any changes made as a result of the consultation; and
+- (b) the impact assessment produced under [section 65ZD(1)](#LMS1702483) and updated in accordance with section 65ZD(3); and
+- (c) any other information that the responsible Minister considers necessary.
+
+(3) The responsible Minister may, after receiving a scheme proposal and the information required under subsection (2), request any further information that the responsible Minister considers necessary in order to make a decision under [section 65G](#LMS1702452).
+
+<details><summary>Amendment history</summary>
+
+- Section 65F: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Minister’s decisions concerning time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702452"></a>
+
+#### 65G Minister’s decisions concerning time of use charging scheme
+
+(1) The responsible Minister, after assessing a scheme proposal submitted under [section 65F](#LMS1702450), may—
+
+- (a) recommend to the Governor-General that a time of use charging scheme be established in the manner set out in the scheme proposal; or
+- (b) refer the scheme proposal back to the scheme board, requesting it to reconsider 1 or more of the aspects of the scheme proposal; or
+- (c) decline to recommend that the Governor-General establish a time of use charging scheme in the manner set out in the scheme proposal.
+
+(2) The responsible Minister may make a recommendation under subsection (1)(a) only if the responsible Minister, in consultation with the Minister of Finance, is satisfied that the scheme is consistent with the purposes of time of use charging schemes as set out in [section 65B](#LMS1702445) and this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 65G: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Secondary legislation relating to time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702454"></a>
+
+#### 65H Order in Council establishing time of use charging scheme
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the responsible Minister, establish a time of use charging scheme.
+
+(2) An order made under subsection (1) must—
+
+- (a) specify the date from which the time of use charging scheme will apply; and
+- (b) describe the time of use scheme area; and
+- (c) set the maximum charge payable by each charging class of motor vehicle under the time of use charging scheme in accordance with regulations made under [section 65ZO](#LMS1702502); and
+- (d) set out a methodology by which the maximum charge payable in respect of each charging class of motor vehicle under the time of use charging scheme may be increased over time; and
+- (e) specify any local authorities that are an enforcement authority for the purposes of the time of use charging scheme; and
+- (f) specify the local authorities that may exercise the powers described in [section 65ZJ](#LMS1702493); and
+- (g) identify the anticipated change in service level caused by the time of use charging scheme, including a representative sample of travel times and travel volumes for trips in the scheme region affected by the scheme; and
+- (h) specify an investment approach prescribing the activity classes to be funded from net time of use charging scheme revenues and the investment principles to be applied in making funding allocations in accordance with the purpose of the Act.
+
+(3) An order made under subsection (1) may—
+
+- (a) set a maximum charge payable over a particular time period by each charging class of motor vehicle under the time of use charging scheme in accordance with regulations made under [section 65ZO](#LMS1702502); and
+- (b) include transitional arrangements relating to the termination of the time of use charging scheme.
+
+(4) An order made under subsection (1) may exempt from time of use charges large passenger service vehicles—
+
+- (a) used primarily to provide public transport services—
+  - (i) in the time of use scheme area; and
+  - (ii) identified as integral under a regional public transport plan; or
+- (b) contracted or funded by the Ministry of Education for the sole or primary purpose of transporting school children to and from school.
+
+(5) An order made under this section—
+
+- (a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) must be confirmed by an Act (*see* [subpart 3](../2019/58-legislation-act-2019.md#DLM7298438) of Part 5 of that Act).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65H: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702455"></a>
+
+#### 65I Notification of time of use charging area
+
+(1) Following a direction from a scheme board under [section 65Z](#LMS1702479), the Agency must, by notice, describe each time of use charging area by—
+
+- (a) specifying the area or areas within the time of use scheme area in which the time of use charging scheme will operate; and
+- (b) describing the places within each time of use charging area at which a time of use charge must be paid.
+
+(2) The Agency may make a notice under subsection (1) only if satisfied that the scheme board has publicly consulted on the proposed time of use charging area (including consulting with local authorities that are not members of the scheme).
+
+(3) A notice made under subsection (1) must not come into force less than 28 days before a land transport record is created in respect of the information in that notice.
+
+(4) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65I: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702456"></a>
+
+#### 65J Notification of time of use charges
+
+(1) Following a direction from a scheme board under [section 65Z](#LMS1702479), the Agency must, by notice, set the charges payable in respect of a motor vehicle passing through a place at which a time of use charge must be paid, and those charges must be—
+
+- (a) not more than the maximum charge payable by each charging class of motor vehicle set by an Order in Council made under [section 65H](#LMS1702454); and
+- (b) in accordance with regulations made under [section 65ZO](#LMS1702502) setting out the charging classes and charging ratios for different motor vehicle types.
+
+(2) A notice made under subsection (1) must not come into force before a land transport record is created in respect of the information in that notice.
+
+(3) A notice made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65J: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Termination and variation of time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702458"></a>
+
+#### 65K Termination of time of use charging scheme
+
+(1) A scheme board may, in accordance with [section 65ZG](#LMS1702487), submit a request to the responsible Minister for a time of use charging scheme to be terminated.
+
+(2) A request must specify—
+
+- (a) the name of the time of use charging scheme; and
+- (b) the reasons why the scheme board wants the scheme to be terminated; and
+- (c) a date by which the scheme board wants the scheme to be terminated; and
+- (d) any other information that the responsible Minister considers necessary.
+
+(3) The request must include a report by the scheme board on the views of any local authorities within the scheme region that are not members of the scheme.
+
+(4) The responsible Minister may, in their complete discretion after considering a request for a time of use charging scheme to be terminated,—
+
+- (a) recommend to the Governor-General that the time of use charging scheme be terminated by Order in Council made under [section 65H](#LMS1702454) in the manner set out in the request; or
+- (b) refer the request back to the scheme board, asking it to reconsider the request; or
+- (c) decline to recommend that the Governor-General terminate the time of use charging scheme by Order in Council made under [section 65H](#LMS1702454).
+
+<details><summary>Amendment history</summary>
+
+- Section 65K: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702459"></a>
+
+#### 65L Proposal to vary time of use charging scheme
+
+(1) A scheme board may, in accordance with [section 65ZG](#LMS1702487), develop a proposal to vary a time of use charging scheme established by an Order in Council made under [section 65H](#LMS1702454).
+
+(2) [Sections 65D to 65G](#LMS1702448) apply to a proposal to vary a time of use charging scheme (other than a proposal described in subsection (3)), subject to—
+
+- (a) any reference to a scheme proposal being read as a proposal to vary a time in use charging scheme; and
+- (b) all other necessary modifications.
+
+(3) [Sections 65D](#LMS1702448), [65F](#LMS1702450), and [65G](#LMS1702452) apply to a proposal to increase the maximum charges payable in respect of each charging class of motor vehicle in a time of use charging scheme in accordance with a methodology to increase the maximum charges payable by each charging class of vehicle set out in an Order in Council made under [section 65H](#LMS1702454).
+
+(4) However, when preparing a proposal to vary a time of use charging scheme under subsection (2) or (3), the scheme board may include only the information set out in [section 65D(2)](#LMS1702448) that is necessary or desirable to understand the proposed variation.
+
+(5) Nothing in this section applies to the power of the Agency to make notices under [section 65I](#LMS1702455) or [65J](#LMS1702456).
+
+<details><summary>Amendment history</summary>
+
+- Section 65L: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702460"></a>
+
+#### 65M Responsible Minister may notify scheme board of concerns with time of use charging scheme
+
+(1) This section applies if the responsible Minister is concerned that a time of use charging scheme—
+
+- (a) is failing to deliver the expected benefits of the scheme as described in the scheme proposal submitted to the responsible Minister under [section 65F](#LMS1702450); or
+- (b) is not contributing to an effective, efficient, and safe land transport system in the public interest.
+
+(2) The responsible Minister must notify their concerns to the relevant scheme board.
+
+(3) Within 3 months of a notification made under subsection (2), the scheme board must respond to the responsible Minister’s concerns, stating what actions the scheme board has taken, or intends to take, in respect of those concerns.
+
+<details><summary>Amendment history</summary>
+
+- Section 65M: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702461"></a>
+
+#### 65N Responsible Minister may issue a direction, appoint a scheme commissioner or commissioners, or recommend terminating time of use charging scheme
+
+(1) This section applies if,—
+
+- (a) in accordance with [section 65M(2)](#LMS1702460), the responsible Minister has notified their concerns; but
+- (b) the responsible Minister is not satisfied, on reasonable grounds, that the actions the scheme board has taken or intends to take in response to the concerns notified are an adequate response to those concerns.
+
+(2) The responsible Minister may—
+
+- (a) direct a scheme board with respect to a time of use charging scheme to make changes to time of use charges in accordance with [section 65J](#LMS1702456); or
+- (b) appoint, by notice made in accordance with [section 65O](#LMS1702462), a scheme commissioner or commissioners to assume the functions, duties, and powers of the scheme board; or
+- (c) recommend that the Governor-General, by Order in Council made under [section 65H](#LMS1702454), terminate a time of use charging scheme.
+
+(3) A direction issued under subsection (2)(a) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(4) A notice made under subsection (2)(b) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+(5) A scheme commissioner appointed under subsection (2)(b) is not liable for any act done or omitted to be done by them in good faith in the performance or intended performance of their functions, responsibilities, and duties, or the exercise of their powers, as a commissioner.
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | The maker must publish it in accordance with the [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md#LMS470228) | LA19 [s 74(1)(aa)](../2019/58-legislation-act-2019.md#LMS260122) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65N: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702462"></a>
+
+#### 65O Notice of appointment of commissioner
+
+(1) Prior to making a notice under [section 65N(2)(b)](#LMS1702461), the responsible Minister must notify the scheme board in writing of the appointment.
+
+(2) A notice made under [section 65N(2)(b)](#LMS1702461) must—
+
+- (a) prescribe the term of the scheme commissioner or commissioners; and
+- (b) prescribe the role and functions of the scheme commissioner or commissioners; and
+- (c) describe any other conditions of the appointment; and
+- (d) set out any directions of the responsible Minister to the scheme commissioner or commissioners that the commissioner or commissioners must comply with in carrying out their role and functions.
+
+<details><summary>Amendment history</summary>
+
+- Section 65O: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Liability to pay time of use charge
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702464"></a>
+
+#### 65P Who is liable to pay time of use charge
+
+(1) The registered person in respect of a motor vehicle is liable to pay a time of use charge if—
+
+- (a) the vehicle travels in a time of use charging area when a charge applies; and
+- (b) the vehicle is not exempt in respect of the time of use charge.
+
+(2) However, the registered person is not liable to pay the charge if, within 28 days after being notified by the Agency that the charge has not been paid, the registered person supplies to the Agency a statutory declaration that the vehicle was a stolen vehicle at the relevant time.
+
+(3) The Agency must give notice under subsection (2)—
+
+- (a) by sending a notice, or a copy of it, by post addressed to the registered person at that person’s last known place of residence or business or postal address; or
+- (b) by electronic means of communication delivered to the registered person’s electronic address in compliance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
+
+(4) Unless the registered person proves that through no fault of their own they did not receive the notice given under subsection (3), a notice delivered by—
+
+- (a) ordinary post is to be treated as having been delivered 5 working days after the date on which it was posted:
+- (b) electronic communication is to be treated as having been delivered on the day after the date on which it was delivered to the person’s electronic address.
+
+(5) A time of use charge and the associated enforcement costs are recoverable in a court of competent jurisdiction as a debt due to the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 65P: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702466"></a>
+
+#### 65Q Classes of vehicle in respect of which time of use charge is not payable
+
+(1) A time of use charge is not payable in respect of—
+
+- (a) a motor vehicle that is an emergency vehicle; or
+- (b) a large passenger service vehicle exempted by an Order in Council made under [section 65H](#LMS1702454).
+
+(2) In this section, **emergency vehicle** means a vehicle that is used to attend emergencies and operated as—
+
+- (a) a Police vehicle:
+- (b) an ambulance service vehicle:
+- (c) a vehicle for the delivery of designated services (as defined in [section 6](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678613) of the Fire and Emergency New Zealand Act 2017) by an employee, a volunteer, or a contractor of Fire and Emergency New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 65Q: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702467"></a>
+
+#### 65R How time of use charge is paid
+
+A person liable to pay a time of use charge must pay the charge in accordance with any billing system developed by the Agency under [section 65ZM(1)(b)](#LMS1702499).
+
+<details><summary>Amendment history</summary>
+
+- Section 65R: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Offences and penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702469"></a>
+
+#### 65S Offences and penalties
+
+(1) A person commits an offence if the person, without reasonable excuse, fails to pay a time of use charge payable by that person.
+
+(2) An offence against subsection (1) is a moving vehicle offence under the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+(3) A person commits an offence if, for the purpose of [section 65P(2)](#LMS1702464), the person gives a statutory declaration that contains information that the person knows to be false or misleading.
+
+(4) A person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $500.
+
+(5) Subsection (3) does not limit [section 111](../1961/43-crimes-act-1961.md#DLM328799) of the Crimes Act 1961.
+
+<details><summary>Amendment history</summary>
+
+- Section 65S: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Scheme revenue
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702471"></a>
+
+#### 65T Scheme revenue
+
+(1) Revenue from a time of use charging scheme must be disbursed by the Agency and applied by the Agency or the holder of a time of use disbursement account under [section 65ZB(5)](#LMS1702481)—
+
+- (a) to meet the reasonable—
+  - (i) establishment costs of establishing the scheme board in accordance with [section 65V](#LMS1702475) and developing the scheme incurred by members of the scheme under [section 65D](#LMS1702448); and
+  - (ii) costs incurred by members of the scheme after a scheme proposal is accepted by the responsible Minister under [section 65G](#LMS1702452) (other than those costs set out in subparagraph (iii)); and
+  - (iii) costs of appointing an independent chairperson of a scheme board appointed under [section 65Y(4) or (6)](#LMS1702478) (including remuneration for that chairperson); and
+  - (iv) costs of scheme operation, revenue collection, and billing by the Agency; and
+  - (v) costs of appointing a scheme commissioner or commissioners under [section 65N](#LMS1702461) (including remuneration for that commissioner or those commissioners); and
+  - (vi) costs of the monitoring and reviewing functions of the Secretary under [section 65U](#LMS1702473); and
+- (b) to invest in land transport activities (such as activities involving State highways, local roads, public transport, and active transport) in the scheme region in a way that contributes to an effective, efficient, and safe land transport system in the public interest.
+
+(2) Subsection (3) applies in relation to revenue from a time of use charging scheme to be disbursed by the Agency under subsection (1)(a)(i), (ii) or (iv) to meet any costs of an activity for which payments from the national land transport fund have been approved under section 20.
+
+(3) Any revenue to which this subsection applies must be paid by the Agency into a Crown Bank Account and treated as land transport revenue for the purposes of this Act.
+
+(4) The prioritisation and allocation of revenues under subsection (1)(b) must be in accordance with an investment agreement reached under [section 65ZB(1) or (2)](#LMS1702481).
+
+<details><summary>Amendment history</summary>
+
+- Section 65T: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Secretary must monitor and review time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702473"></a>
+
+#### 65U Secretary must monitor and review time of use charging scheme
+
+(1) The Secretary, for the purpose of enabling well-informed decisions about time of use charging scheme effectiveness by the responsible Minister, must monitor and review each time of use charging scheme.
+
+(2) In monitoring and reviewing a time of use charging scheme, the Secretary must consider whether the scheme is—
+
+- (a) achieving the service level changes identified in the scheme proposal; and
+- (b) contributing to an effective, efficient, and safe land transport system in the public interest in accordance with the purposes of time of use charging schemes as set out in [section 65B](#LMS1702445) and this Act.
+
+(3) The Secretary must report annually to the responsible Minister on the performance of each time of use charging scheme.
+
+(4) All costs incurred by the Secretary in relation to a time of use charging scheme may be recovered from the revenue of the time of use charging scheme in accordance with [section 65T(1)(a)(v)](#LMS1702471).
+
+<details><summary>Amendment history</summary>
+
+- Section 65U: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Scheme boards
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702475"></a>
+
+#### 65V Scheme boards
+
+(1) Each time of use charging scheme must have a scheme board.
+
+(2) A scheme board is a body that directs members of a time of use charging scheme on matters relating to the proposal for, and development and operation of, that scheme.
+
+(3) The Agency and any local authorities involved in initiating the time of use charging scheme must establish the scheme board,—
+
+- (a) if a time of use charging scheme is initiated by 1 or more local authorities under [section 65C(1)](#LMS1702447), on the date that the Agency receives notice of the proposal from that local authority or those local authorities, or as soon as practicable afterwards; or
+- (b) in any other case, on the date that the Agency sends notice that it is initiating a time of use charging scheme to all relevant local authorities under [section 65C(3)](#LMS1702447), or as soon as practicable afterwards.
+
+(4) It is the duty of the local authority members of the scheme, the Agency, and the Secretary to give reasonable assistance to each other to perform their respective functions and duties, and exercise their respective powers, under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 65V: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702476"></a>
+
+#### 65W How local authority may join time of use charging scheme
+
+**Before charging scheme is recommended by responsible Minister**
+
+(1) Subsection (2) applies—
+
+- (a) before the date on which a proposed time of use charging scheme is recommended by the responsible Minister under [section 65G(1)(a)](#LMS1702452); and
+- (b) to a local authority that is located in a scheme region but is not a member of the scheme in that region.
+
+(2) A local authority that has not joined a time of use charging scheme may become a member of a scheme in the region in which that local authority is located by notice in writing to the scheme board and is a member of that scheme from the date of that notice.
+
+**After charging scheme is established by Order in Council**
+
+(3) Subsection (4) applies—
+
+- (a) after a time of use charging scheme has been established by Order in Council made under [section 65H](#LMS1702454); and
+- (b) to any local authority that is not already a member of that scheme.
+
+(4) The local authority may become a member of the scheme with the agreement of the responsible Minister and the existing local authorities that are members of the scheme and is a member of that scheme from the date of that agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 65W: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702477"></a>
+
+#### 65X Agency must reach agreement with local authority members of scheme on any proportion of establishment costs to be incurred by Agency
+
+The Agency must reach agreement with the local authority members of the scheme on any proportion of establishment costs to be incurred by the Agency under [section 65D](#LMS1702448).
+
+<details><summary>Amendment history</summary>
+
+- Section 65X: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702478"></a>
+
+#### 65Y Scheme boards: representatives and voting rights
+
+(1) The scheme board consists of—
+
+- (a) 1 representative of each local authority that is a member of the time of use charging scheme; and
+- (b) if fewer than 3 local authorities are members of the time of use charging scheme, 1 additional representative for each local authority that initiated the scheme under [section 65C](#LMS1702447); and
+- (c) up to 2 representatives of the Agency; and
+- (d) an independent chairperson appointed under subsection (4) or (6).
+
+(2) The board members who are representatives of the Agency hold 50% of the voting rights in relation to decisions made by the scheme board.
+
+(3) The board members who are representatives of local authorities collectively hold 50% of the voting rights in relation to decisions made by the scheme board, divided between them proportionate to the share of the scheme establishment costs that each local authority has agreed to contribute.
+
+(4) If the time of use charging scheme was initiated by 1 or more local authorities, the chairperson of the scheme board must be—
+
+- (a) independent; and
+- (b) appointed by the Agency and the local authority or authorities that initiated the scheme by unanimous agreement.
+
+(5) If the time of use charging scheme was initiated by the Agency and there are no local authority members of the scheme, the chairperson of the scheme board must be appointed by, and a representative of, the Agency.
+
+(6) If the time of use charging scheme was initiated by the Agency and there are 1 or more local authority members of the scheme, the chairperson of the scheme board must be—
+
+- (a) independent; and
+- (b) appointed by the Agency and the local authority members of the scheme by unanimous agreement.
+
+(7) Remuneration for an independent chairperson appointed under subsection (4) or (6) must be determined by the responsible Minister in accordance with the fees framework as defined in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004.
+
+(8) The chairperson of the scheme board holds the casting vote.
+
+(9) This section is subject to [section 65ZG](#LMS1702487) (which sets out certain decisions that, despite the allocation of voting rights under this section, must be ratified by a majority of local authority members of a scheme before action is taken).
+
+<details><summary>Amendment history</summary>
+
+- Section 65Y: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702479"></a>
+
+#### 65Z Responsibilities of scheme board
+
+A scheme board has the following functions and duties:
+
+- (a) developing scheme proposals (including proposals to vary a time of use charging scheme under [section 65L](#LMS1702459)):
+- (b) determining that a local authority that is a member of the scheme must provide secretariat services for the scheme board (*see* [section 65ZM](#LMS1702499), which provides that the Agency is the default secretariat for a scheme board if the scheme board does not determine otherwise):
+- (c) consulting under [sections 65E](#LMS1702449) and [65I](#LMS1702455):
+- (d) directing the operation of the time of use charging scheme by local authority members of the scheme and the Agency:
+- (e) directing the Agency to make notices—
+  - (i) setting out a time of use charging area under [section 65I](#LMS1702455); and
+  - (ii) setting out time of use charges under [section 65J](#LMS1702456):
+- (f) reaching agreement with the Agency on matters relating to the collection of charges for a time of use charging scheme and how the Agency will conduct billing under a time of use charging scheme:
+- (g) monitoring the compliance of the time of use charging scheme with any technical specifications relating to data and security set by the Agency under [section 65ZN](#LMS1702500):
+- (h) monitoring the investment of net revenues of the time of use charging scheme in accordance with investment agreements reached under [section 65ZB(1)](#LMS1702481):
+- (i) reporting on the performance of the time of use charging scheme under [section 65ZC](#LMS1702482).
+
+<details><summary>Amendment history</summary>
+
+- Section 65Z: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702480"></a>
+
+#### 65ZA Procedure of scheme board
+
+The provisions of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) concerning information held by local authorities, so far as they are applicable and with the necessary modifications, apply in respect of information held by a scheme board.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZA: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702481"></a>
+
+#### 65ZB Investment agreements and disbursement accounts
+
+(1) Before a time of use charging scheme comes into operation, and at least every 5 financial years afterwards, the local authority members of the scheme must reach an investment agreement with the responsible Minister.
+
+(2) If there are no local authority members of the scheme, the Agency must reach an investment agreement with the responsible Minister before the time of use charging scheme comes into operation and at least every 5 financial years afterwards.
+
+(3) An investment agreement reached under subsection (1) or (2) must—
+
+- (a) be consistent with the investment approach and investment principles set out in the order establishing the time of use charging scheme; and
+- (b) prioritise land transport activities that improve the ability of people to move into, out of, within, and around the scheme area.
+
+(4) An investment agreement reached under subsection (1) or (2) must—
+
+- (a) include a list of land transport activities (such as activities involving State highways, local roads, public transport, and active transport) to be funded through scheme revenue; and
+- (b) set out whether delivery is the responsibility of—
+  - (i) the Agency; or
+  - (ii) a local authority that is a member of the scheme; or
+  - (iii) a local authority that is not a member of the scheme.
+
+(5) Each local authority receiving funds under subsection (4) must—
+
+- (a) operate a time of use charging disbursement account into which must be paid all money received by the local authority under an investment agreement; and
+- (b) make any payments out of that account only in accordance with—
+  - (i) the investment agreement reached under subsection (1) or (2); and
+  - (ii) a procurement procedure approved under [section 25](#DLM227500).
+
+(6) The Agency need not have a time of use charging disbursement account, but must—
+
+- (a) comply with [section 96](#DLM228047); and
+- (b) ensure that all payments are made in accordance with a procurement procedure approved under [section 25](#DLM227500).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZB: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702482"></a>
+
+#### 65ZC Reporting obligations of scheme boards
+
+(1) The Secretary may request, by notice in writing, any information about a time of use charging scheme from the scheme board or any members of the scheme.
+
+(2) The scheme board must respond to a request under subsection (1) within 20 working days.
+
+(3) A scheme board must, as soon as practicable after the end of each financial year, provide an annual report on the time of use charging scheme to the Secretary.
+
+(4) The annual report must address the following topics:
+
+- (a) the actual change in traffic flow for trips affected by the scheme compared to the anticipated service levels set by Order in Council under [section 65H(2)(g)](#LMS1702454), including—
+  - (i) a representative sample of travel times and traffic volumes; and
+  - (ii) trips taking place entirely outside the scheme area and trips taking place entirely inside the scheme area:
+- (b) the gross revenues, the costs of operating the scheme, and net revenues from the scheme after the costs of operating the scheme have been met:
+- (c) a summary of allocations made under an investment agreement reached under [section 65ZB(1) or (2)](#LMS1702481), including spent and unspent allocations:
+- (d) any other information requested by the Secretary.
+
+(5) The scheme board must ensure that the annual report is available, free of charge, on an Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZC: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702483"></a>
+
+#### 65ZD Time of use charging scheme impact assessments
+
+(1) The scheme board must produce a time of use charging scheme impact assessment for—
+
+- (a) a scheme proposal developed under [section 65D](#LMS1702448); and
+- (b) any proposed variation to a time of use charging scheme under [section 65L](#LMS1702459), except for a proposal to increase the maximum charges payable in respect of each charging class of motor vehicle in a time of use charging scheme in accordance with a methodology to increase the maximum charges payable by each charging class of vehicle set out in an Order in Council made under [section 65H](#LMS1702454); and
+- (c) the purpose of public consultation on a notice proposed to be made under [section 65I](#LMS1702455).
+
+(2) The time of use charging scheme impact assessment must set out and explain the following:
+
+- (a) the current and expected service levels within the scheme region:
+- (b) the expected impacts on the State highway network, local road network, and public transport network in the region in which the charges apply or will apply:
+- (c) the expected impacts on key communities of interest, including the economic, social, cultural, and environmental impacts:
+- (d) any measures in the proposal designed to address negative network and distributional impacts that may be caused by the scheme:
+- (e) the views of any local authorities in the scheme region that are not members of the scheme:
+- (f) the views of Māori in the scheme region on the impacts of the scheme on their interests:
+- (g) the potential impacts on privacy brought about by the scheme, and any measures likely to be needed to address those impacts:
+- (h) a monetised summary of the expected costs and benefits of the scheme, including time savings, reduced vehicle operating costs, any emissions reductions, and safety improvements.
+
+(3) Following consultation carried out in accordance with [section 65E](#LMS1702449), the scheme board must update the time of use charging scheme impact assessment submitted to the responsible Minister under [section 65F](#LMS1702450) to take into account any measures taken in the scheme proposal or proposed variation to a time of use charging scheme in response to that consultation.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZD: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702484"></a>
+
+#### 65ZE Public notification of information relating to time of use charging scheme
+
+The scheme board must ensure that the following is available, free of charge, on a single Internet site:
+
+- (a) the impact assessment or assessments developed under [section 65ZD](#LMS1702483):
+- (b) the scheme proposal developed under [section 65D](#LMS1702448):
+- (c) a report of the consultation carried out in accordance with [section 65E](#LMS1702449), including—
+  - (i) a summary of the submissions made during the consultation; and
+  - (ii) a description of any changes made as a result of the consultation:
+- (d) the scheme proposal submitted to the responsible Minister under [section 65F](#LMS1702450):
+- (e) the time of use charging scheme established under [section 65H](#LMS1702454) and any amendments to it:
+- (f) instructions on how to pay a time of use charge under [section 65R](#LMS1702467):
+- (g) each investment agreement made under [section 65ZB](#LMS1702481):
+- (h) any proposals to vary the time of use charging scheme developed under [section 65L](#LMS1702459):
+- (i) each notice made under [section 65I](#LMS1702455) or [65J](#LMS1702456):
+- (j) each annual report required by [section 65ZC](#LMS1702482):
+- (k) each privacy policy document required by [section 65ZL(4)](#LMS1702497).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZE: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702485"></a>
+
+#### 65ZF Disestablishment of scheme board
+
+**Disestablishment of scheme board before scheme proposal submitted to responsible Minister**
+
+(1) A scheme board may be disestablished by a vote of the scheme board at any point before the scheme board submits a scheme proposal to the responsible Minister under [section 65F(1)](#LMS1702450).
+
+(2) The effect of the disestablishment of the scheme board is that the scheme proposal is terminated.
+
+(3) This section is subject to [section 65ZG](#LMS1702487) (which sets out certain decisions that, despite the allocation of voting rights under [section 65Y](#LMS1702478), must be ratified by a majority of local authority members of a scheme before action is taken).
+
+**Disestablishment of scheme board following termination of time of use charging scheme by Order in Council**
+
+(4) A scheme board is disestablished on the date that a time of use charging scheme is terminated by Order in Council made under [section 65H](#LMS1702454) in accordance with any transitional arrangements provided for in that order.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZF: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Certain decisions of scheme board must be ratified by majority of local authority members of scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702487"></a>
+
+#### 65ZG Certain decisions of scheme board must be ratified by majority of local authority members of scheme
+
+Despite the allocation of voting rights in [section 65Y](#LMS1702478), the following decisions of a scheme board must be ratified by a majority of local authority members of the scheme before any action is taken:
+
+- (a) a decision to submit a scheme proposal to the responsible Minister under [section 65F(1)](#LMS1702450):
+- (b) a decision to submit a proposal to vary a scheme to the responsible Minister under [section 65F(1)](#LMS1702450), as required by [section 65L(2) or (3)](#LMS1702459):
+- (c) a decision to submit a request to terminate a scheme to the responsible Minister under [section 65K(1)](#LMS1702458):
+- (d) a decision to disestablish the scheme board under [section 65ZF](#LMS1702485).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZG: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Responsibilities of territorial authorities that are not members of scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702489"></a>
+
+#### 65ZH Territorial authority that is not member of scheme: collection and billing infrastructure
+
+(1) This section applies to a territorial authority that—
+
+- (a) is not a member of a scheme; but
+- (b) controls local roads that are part of a time of use charging scheme.
+
+(2) The territorial authority must facilitate the scheme board and its members in operating scheme collection and traffic monitoring infrastructure.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZH: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Responsibilities of local authorities that are not members of scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702491"></a>
+
+#### 65ZI Local authority that is not member of scheme: investment
+
+(1) This section applies to a local authority that is not a member of a scheme.
+
+(2) The local authority must undertake any land transport activity investment funded by a scheme’s revenue in accordance with an investment agreement reached under [section 65ZB(1) or (2)](#LMS1702481).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZI: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Works related to time of use charging scheme
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702493"></a>
+
+#### 65ZJ What works may be done in relation to a time of use charging scheme
+
+(1) This section applies to the Agency, and any local authority specified in an order made under [section 65H](#LMS1702454).
+
+(2) The powers in this section do not apply to a private road (within the meaning of [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974).
+
+(3) An entity to which this section applies has the powers listed in subsections (4) to (6)—
+
+- (a) for the purposes of implementing or operating a time of use charging scheme established under [section 65H](#LMS1702454); and
+- (b) subject to any reasonable conditions imposed under [section 65ZK(3)](#LMS1702494).
+
+(4) The entity may construct and maintain works in, on, along, across, or under any road, and for any of these purposes may—
+
+- (a) open or break up any road:
+- (b) alter the position of any of the following that are constructed in, on, along, over, across, or under that road:
+  - (i) pipes (not being a main) for the supply of water or gas; or
+  - (ii) telecommunications lines; or
+  - (iii) works:
+- (c) alter, repair, or remove any of those works, or any part of those works.
+
+(5) The entity may connect infrastructure necessary for time of use charging to the necessary power supply (including within the meaning of the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857)) and necessary telecommunications services (including within the meaning of the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960)).
+
+(6) The entity may access any road necessary for the purposes of doing any work under subsections (4) and (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZJ: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702494"></a>
+
+#### 65ZK Conditions on works
+
+(1) Before doing any work under [section 65ZJ(4) or (5)](#LMS1702493), an entity to which section 65ZJ applies must give notice in writing to—
+
+- (a) the local authority or other body or person that has jurisdiction over the road to which the work relates; and
+- (b) the owner of any pipe, telecommunications line, or works that are constructed in, on, along, over, across, or under that road and that will be affected, or are likely to be affected, by the work.
+
+(2) The notice must specify the location of the proposed work, the nature of the work to be undertaken, and the reasons for it.
+
+(3) The recipient of a notice may, within 15 days of receiving the notice, notify the entity undertaking the work, in writing, of any reasonable conditions it imposes on the work.
+
+(4) Without limiting subsection (3), the local authority or other body or person having jurisdiction over a road may impose a condition requiring the entity undertaking works under [section 65ZJ](#LMS1702493) to meet the reasonable costs and expenses of that local authority or other body or person—
+
+- (a) in processing any notice given under subsection (1); and
+- (b) in supervising the carrying out of the work, where supervision is necessary in the circumstances.
+
+(5) In setting, varying, or revoking reasonable conditions under subsection (3), the local authority or other body or person having jurisdiction over a road may consider all or any of the following matters:
+
+- (a) the safe and efficient flow of traffic (whether pedestrian or vehicular):
+- (b) the health and safety of any person who is, or class of persons who are, likely to be directly affected by the work on the road:
+- (c) the need to lessen the damage that is likely to be caused to property (including the structural integrity of the roads) as a result of work on the road:
+- (d) the need to lessen disruption to the local community (including businesses):
+- (e) co-ordinating the works with the installation of other networks:
+- (f) co-ordinating the works with road construction work by the local authority or other body or person who has jurisdiction over that road.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZK: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Privacy
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702497"></a>
+
+#### 65ZL Privacy
+
+(1) This section applies to personal information held or stored for the purposes of a time of use charging scheme by or on behalf of an enforcement authority or the Agency.
+
+(2) The enforcement authority and the Agency must not use any personal information to which this section applies except for—
+
+- (a) the purpose of collecting time of use charges (including billing); or
+- (b) the purpose of enforcing this subpart.
+
+(3) The disclosure of personal information to which this section applies on any of the grounds set out in information privacy principle 11 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 is not prohibited by subsection (2).
+
+(4) The enforcement authority and the Agency must each set out their privacy policies in a document and make the document available for inspection by the public free of charge on their Internet sites.
+
+(5) In developing their privacy policies under subsection (4), the enforcement authority and the Agency must consult the Privacy Commissioner regarding the collection of personal information.
+
+(6) Personal information to which this section applies may be retained only for as long as it is reasonably necessary to—
+
+- (a) collect the time of use charges that the personal information relates to:
+- (b) enforce the provisions of this Act in relation to unpaid time of use charges that the personal information relates to:
+- (c) comply with any information retention requirements specified in any other enactment that relate to that personal information.
+
+(7) In this section, **personal information** includes any time of use charging scheme information that is linked to registration plates.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZL: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Agency’s responsibilities in respect of time of use charging schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702499"></a>
+
+#### 65ZM Agency’s responsibilities in respect of time of use charging schemes
+
+(1) The Agency has the following functions and duties under this subpart:
+
+- (a) providing secretariat services to scheme boards established under [section 65V](#LMS1702475), unless otherwise determined by the scheme board under [section 65Z](#LMS1702479):
+- (b) collecting charges and conducting billing under a time of use charging scheme as agreed between the Agency and a scheme board:
+- (c) making notices under [sections 65I](#LMS1702455) and [65J](#LMS1702456) following a direction of a scheme board under [section 65Z](#LMS1702479):
+- (d) disbursing revenue in accordance with investment agreements:
+- (e) disbursing revenue to cover establishment, collection, billing, and oversight costs incurred by a time of use charging scheme.
+
+(2) The Agency must make the following available, free of charge, on its Internet site:
+
+- (a) details of any billing system developed for the purposes of subsection (1)(b); and
+- (b) details of any technical specifications relating to data and security set by the Agency under [section 65ZN](#LMS1702500).
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZM: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702500"></a>
+
+#### 65ZN Agency may set technical specifications relating to data and security
+
+The Agency may set technical specifications relating to data and security for the interaction of a time of use charging scheme with the Agency’s systems for billing and collecting time of use charges.
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZN: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
+
+</details>
+
+<a id="LMS1702502"></a>
+
+#### 65ZO Regulations
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) specifying any other information required to be included in a scheme proposal under [section 65D(2)](#LMS1702448):
+- (b) specifying charging classes of motor vehicle for the purpose of setting time of use charges, including specifying which vehicle classes (within the meaning of Land Transport Rule: Vehicle Standards Compliance 2002) are within each charging class:
+- (c) specifying the ratio at which charges are to be set between different classes of motor vehicle:
+- (d) providing for anything that this subpart says may or must be provided for by regulations:
+- (e) providing for anything incidental that is necessary for carrying out, or giving full effect to, this subpart.
+
+(2) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 65ZO: inserted, on 18 November 2026, by [section 4](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016396) of the Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64).
 
 </details>
 
@@ -7954,6 +9123,8 @@ Planning Act 2026 (2026 No 70): [section 343(1), (5), (6)](../2026/70-planning-a
 Regulatory Systems (Transport) Amendment Act 2026 (2026 No 21): [Part 3](../2026/21-regulatory-systems-transport-amendment-act-2026.md#LMS1443571)
 
 Local Government (Auckland Council) (Transport Governance) Amendment Act 2026 (2026 No 15): [section 23](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444726)
+
+Land Transport Management (Time of Use Charging) Amendment Act 2025 (2025 No 64): [Part 1](../2025/64-land-transport-management-time-of-use-charging-amendment-act-2025.md#LMS1016397) (as amended by [Legislation Amendment Act 2026](../2026/7-legislation-amendment-act-2026.md#LMS1009407) (2026 No 7) and [Local Government (Auckland Council) (Transport Governance) Amendment Act 2026](../2026/15-local-government-auckland-council-transport-governance-amendment-act-2026.md#LMS1444634) (2026 No 15))
 
 Land Transport Management (Repeal of Regional Fuel Tax) Amendment Act 2024 (2024 No 9): [sections 4](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927429), [5](../2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md#LMS927430)
 
