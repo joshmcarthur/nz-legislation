@@ -10,7 +10,23 @@ gazetted: "2021-11-08"
 
 # Financial Markets Conduct (Incidental Offers) Exemption Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/359/en/2021-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/359-financial-markets-conduct-incidental-offers-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/359/en/2026-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 November 2026
+
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 8 November 2021.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Incidental Offers) Exemption Notice 2021: revoked, on the close of 17 November 2026, by [clause 3](#LMS583267).
+
+</details>
 
 Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
@@ -231,8 +247,22 @@ The Financial Markets Authority (the **FMA**), after satisfying itself as to the
 - as such, the FMA is satisfied that the granting of the exemptions is desirable in order to promote the purposes of the Act; specifically, it will avoid unnecessary compliance costs and promote flexibility in the financial markets:
 - given that the exemptions will be limited to exempt issuers subject to regulatory oversight broadly equivalent to New Zealand and making offers that only incidentally target New Zealand investors, the FMA is satisfied that the exemptions are not broader than is reasonably necessary to address the matters that gave rise to them.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
+**Notes**
 
-Date of notification in *Gazette*: 8 November 2021.
+### 1 General
 
-This notice is administered by the Financial Markets Authority.
+This is a consolidation of the Financial Markets Conduct (Incidental Offers) Exemption Notice 2021 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Financial Markets Conduct (Incidental Offers) Exemption Notice 2021 (SL 2021/359): [clause 3](#LMS583267)
