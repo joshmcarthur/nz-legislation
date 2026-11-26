@@ -9,15 +9,15 @@ assent: "2024-12-23"
 
 # Fast-track Approvals Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/56-fast-track-approvals-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/56-fast-track-approvals-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/56/en/2026-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 October 2026
+**Version as at:** 26 November 2026
 
 **Assent:** 23 December 2024
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -3715,11 +3715,15 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Fast-track Approvals Act 2024, s 116(1) |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <a id="LMS1001298"></a>
 
@@ -3752,13 +3756,17 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Fast-track Approvals Act 2024, s 117(1) |  |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <a id="LMS1562905"></a>
 
@@ -3781,13 +3789,17 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Fast-track Approvals Act 2024, s 117A(1) |  |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -3809,13 +3821,17 @@ In [subpart 2](#LMS970111) and [sections 104 to 112](#LMS1015675), unless the co
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Fast-track Approvals Act 2024, s 118(1) |  |  |
+| **Administering agency** | Ministry for Cities, Environment, Regions, and Transport |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 ### Amendments
 
@@ -4437,7 +4453,7 @@ If [clause 20](#LMS1691223) applies and a substantive application seeking an app
 | Taharoa Ironsands Limited | Pit 1 Mining Project | In stages, establish and operate a mine site for mineral sand extraction activities | 23 hectares at Taharoa Road, Taharoa, approximately 8 kilometres south of Kāwhia and 45 kilometres northwest of Te Kūiti |
 | Tainui Group Holdings Limited | Ruakura Tuumata Residential and Commercial | Develop approximately 1,100 to 1,300 residential dwellings, a neighbourhood centre, and a retail centre | 68 hectares at Wairere Drive, Hamilton |
 | Tararua Wind Power Limited | Mahinerangi Wind Farm | Construct and operate approximately 44 additional wind turbines, and connect and supply electricity to the national grid | Near Eldorado Track (connecting to Mahinerangi Road), 50 kilometres west of Dunedin and 5 kilometres north of Lake Mahinerangi |
-| Tararua Wind Power Limited | Waikokowai Wind Farm | Construct and operate a wind farm comprising approximately 51 wind turbines, and connect and supply electricity to the national grid | Rotowaro Road, near Glen Afton and Pukemiro, 10 kilometres west of Huntly |
+| Tararua Wind Power Limited | Waikokowai Wind Farm | Construct and operate a wind farm comprising approximately 60 wind turbines (including associated battery energy storage system), and connect and supply electricity to the national grid | Near Glen Afton and Pukemiro, approximately 10 kilometres west of Huntly |
 | Tararua Wind Power Limited | Tararua Wind Farm Repowering | Disestablish and remove approximately 134 existing wind turbines, construct and operate approximately 43 new turbines, including works to connect and supply electricity to the national grid, and works to widen existing local roads approaching the site from the state highway | Foothills of the Tararua Range, south of the Manawatu Gorge and north of the Pahiatua Track, 5.5 kilometres west of Woodville |
 | Tauhara North No.2 Trust | Rotokawa Solar Farm | Construct and operate a solar farm across approximately 362 hectares, and connect and supply electricity to the national grid | 362 hectares at 162 Rapids Road, Rotokawa, Taupō |
 | Pukerua Property Group Limited Partnership | Mt Welcome, Pukerua Bay, Porirua | In stages, develop approximately 950 residential allotments, an allotment and preparatory works to enable a future commercial centre, and associated infrastructure, including roading and improved pedestrian and cycle trails | Lot 1 DP 608433, Lot 1000 DP 608433 (34 Muri Road), Lot 1 DP 534864 (422 State Highway 59), Lot 2 DP 534864 (422A State Highway 59), Part Lot 1 DP 89102 (422A State Highway 59), Lot 2 DP 89102 (422B State Highway 59), and the State Highway 59 corridor legally described as Road Reserve |
@@ -4529,6 +4545,9 @@ If [clause 20](#LMS1691223) applies and a substantive application seeking an app
 - Schedule 2 The Downtown Carpark Redevelopment—Te Pūmanawa o Tāmaki: amended, on 17 December 2025, by [section 52(26)](../2025/78-fast-track-approvals-amendment-act-2025.md#LMS1535323) of the Fast-track Approvals Amendment Act 2025 (2025 No 78).
 - Schedule 2 Tukituki Water Security: amended, on 13 March 2026, by [clause 4(4)(a)](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575814) of the Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026 (SL 2026/43).
 - Schedule 2 Tukituki Water Security: amended, on 13 March 2026, by [clause 4(4)(b)](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575814) of the Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026 (SL 2026/43).
+- Schedule 2 Waikokowai Wind Farm: amended, on 26 November 2026, by [clause 4(1)(a)](../../../secondary-legislation/pco-drafted/2026/335-fast-track-approvals-waikokowai-wind-farm-order-2026.md#LMS1687134) of the Fast-track Approvals (Waikokowai Wind Farm) Order 2026 (SL 2026/335).
+- Schedule 2 Waikokowai Wind Farm: amended, on 26 November 2026, by [clause 4(1)(b)](../../../secondary-legislation/pco-drafted/2026/335-fast-track-approvals-waikokowai-wind-farm-order-2026.md#LMS1687134) of the Fast-track Approvals (Waikokowai Wind Farm) Order 2026 (SL 2026/335).
+- Schedule 2 Waikokowai Wind Farm: amended, on 26 November 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2026/335-fast-track-approvals-waikokowai-wind-farm-order-2026.md#LMS1687134) of the Fast-track Approvals (Waikokowai Wind Farm) Order 2026 (SL 2026/335).
 - Schedule 2 Wairakei South: amended, on 13 March 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md#LMS1575814) of the Fast-track Approvals (Wairakei South and Other Projects) Amendment Order 2026 (SL 2026/43).
 
 </details>
@@ -7268,6 +7287,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fast-track Approvals (Waikokowai Wind Farm) Order 2026](../../../secondary-legislation/pco-drafted/2026/335-fast-track-approvals-waikokowai-wind-farm-order-2026.md#LMS1687128) (SL 2026/335)
 
 Planning Act 2026 (2026 No 70): [section 343(1), (3), (5), (6)](../2026/70-planning-act-2026.md#LMS1633219)
 
