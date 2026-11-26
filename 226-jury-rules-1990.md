@@ -10,9 +10,9 @@ gazetted: "1990-09-06"
 
 # Jury Rules 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2025-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/226/en/2026-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2025
+**Version as at:** 26 November 2026
 
 Paul Reeves, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 3rd day of September 1990
 
 Present:<br>His Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 6 September 1990.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -626,7 +628,7 @@ The fees fixed by these rules are inclusive of goods and services tax under the 
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
 
@@ -634,50 +636,17 @@ The fees fixed by these rules are inclusive of goods and services tax under the 
 
 #### 31 Application of temporary provisions in Schedule 1AA
 
-(1) The temporary provisions set out in [clauses 1](#LMS684077), [2](#LMS684078), [3](#LMS684079), [5](#LMS684081), [6](#LMS684082), [7](#LMS684083), and [8](#LMS684084) of Schedule 1AA apply during the period—
-
-- (a) beginning with the commencement of this rule; and
-- (b) ending on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-(2) The temporary provisions set out in [clause 4](#LMS684080) of Schedule 1AA apply during the period—
-
-- (a) beginning with the commencement of this rule; and
-- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
-
-(3) The temporary provisions have the following effect while they apply:
-
-- (a) [clause 1](#LMS684077) modifies [rule 6](#DLM140687):
-- (b) [clause 2](#LMS684078) modifies [rule 7](#DLM140689):
-- (c) [clause 3](#LMS684079) modifies [rule 10](#DLM141200):
-- (d) [clauses 4](#LMS684080) and [5](#LMS684081) supplement the rules:
-- (e) [clause 6](#LMS684082) modifies [rule 12](#DLM141202):
-- (f) [clause 7](#LMS684083) modifies [rule 13](#DLM141203):
-- (g) [clause 8](#LMS684084) modifies [form 1A](#DLM3298257) of Schedule 1.
-
-(4) If a temporary provision replaces a rule,—
-
-- (a) the application of the rule is suspended; and
-- (b) the rule ceases to apply with respect to any relevant matter that arose before the commencement of this rule.
-
-(5) If a temporary provision is inconsistent with a rule, the temporary provision prevails.
-
-(6) To avoid doubt, a cross-reference in these rules or any other enactment or document to a rule specified in subclause (3) is to be treated as a cross-reference to the corresponding replacement provision on or after the commencement of this rule.
-
-2014 No 71 [s 4](../../../act/public/2014/71-passports-amendment-act-2014.md#DLM6316025)
-
 <details><summary>Amendment history</summary>
 
-- Rule 31: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Rule 31: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684086"></a>
 
 #### 32 Revocation of temporary provisions in Schedule 1AA
-
-(1) [Clause 4](#LMS684080) of Schedule 1AA is revoked on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-(2) This rule, [rule 31](#LMS684069) and the cross-heading above it, and the rest of [Schedule 1AA](#LMS684085) are revoked on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
 2024-11-26
 
@@ -693,9 +662,11 @@ Cross-heading above rule 31, rules 31 and 32, and remainder of Schedule 1AA (see
 
 <details><summary>Amendment history</summary>
 
-- Rule 32: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Rule 32: revoked, on 26 November 2026, by rule 32(2).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684085"></a>
 
@@ -705,7 +676,7 @@ Cross-heading above rule 31, rules 31 and 32, and remainder of Schedule 1AA (see
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
 
@@ -713,43 +684,37 @@ Cross-heading above rule 31, rules 31 and 32, and remainder of Schedule 1AA (see
 
 #### 1 Preparation of provisional panel in manual selection courts
 
-[Rule 6(6)(b)](#DLM140687) is to be read as if it contains, after “section 14C(1)(c)”, “or clause 19(4)(b) of Schedule 2”.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 1: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684078"></a>
 
 #### 2 Preparation of provisional panel in electronic selection courts
 
-[Rule 7(4)(b)](#DLM140689) is to be read as if it contains, after “section 14C(1)(c)”, “or clause 19(4)(b) of Schedule 2”.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 2: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 2: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684079"></a>
 
 #### 3 Registrar to summon jurors
 
-(1) [Rule 10(2)](#DLM141200) is to be read as if it contains, after “section 14C(1)(c)”, “or clause 19(4)(b) of Schedule 2”.
-
-(2) [Rule 10(6)](#DLM141200) is to be read as if it contains, after “section 14C(1)(c)”, “or clause 19(4)(b) of Schedule 2”.
-
-(3) [Rule 10](#DLM141200) is to be read as if it contains, after subclause (7),—
-
-- (8) Subclauses (3) and (4) apply to a written notice under [clause 19(5)](../../../act/public/1981/23-juries-act-1981.md#LMS684241) of Schedule 2 of the Act in the same way as those subclauses apply to a summons issued under [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 3: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 3: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684080"></a>
 
@@ -767,78 +732,49 @@ Cross-heading above rule 31, rules 31 and 32, and remainder of Schedule 1AA (see
 
 #### 5 Appeal under clause 18 of Schedule 2 of Act against Registrar’s decision to decline application for deferral or excusal
 
-(1) This rule applies if a person summoned for jury service applies to the Registrar to—
-
-- (a) defer that person’s jury service under [clause 12](../../../act/public/1981/23-juries-act-1981.md#LMS684231) of Schedule 2 of the Act; or
-- (b) be excused from jury service under [clause 14](../../../act/public/1981/23-juries-act-1981.md#LMS684233) or [22](../../../act/public/1981/23-juries-act-1981.md#LMS684245) of that schedule.
-
-(2) The Registrar must consider the application promptly and inform the applicant of the Registrar’s decision as soon as practicable.
-
-(3) If the Registrar declines the application, the Registrar must inform the applicant promptly of the applicant’s right of appeal against that decision under [clause 18](../../../act/public/1981/23-juries-act-1981.md#LMS684239) of that schedule.
-
-(4) The applicant may appeal against the decision of the Registrar by—
-
-- (a) making oral submissions on the matter to a Judge; or
-- (b) making a written submission to the court concerned and lodging it with the Registrar.
-
-(5) If the applicant lodges an application with the Registrar under subclause (4)(b), the Registrar must refer the application to a Judge as soon as practicable.
-
-(6) When an appeal is determined, the Judge must give their decision, or cause their decision to be given, to the appellant promptly in any manner the Judge thinks fit.
-
-(7) No summoned person’s liability to attend at the appointed time, or liability to serve as a juror, is limited or affected by this rule or merely because the person has—
-
-- (a) made an application under [clause 12](../../../act/public/1981/23-juries-act-1981.md#LMS684231), [14](../../../act/public/1981/23-juries-act-1981.md#LMS684233), or [22](../../../act/public/1981/23-juries-act-1981.md#LMS684245) of Schedule 2 of the Act; or
-- (b) exercised a right of appeal under [clause 18](../../../act/public/1981/23-juries-act-1981.md#LMS684239) of that schedule.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 5: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 5: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684082"></a>
 
 #### 6 Registrar to compile and keep record of jurors summoned
 
-[Rule 12](#DLM141202) is to be read as if it contains, after subclause (2)(c),—
-
-- (d) details, recorded in accordance with [clause 19(2)(a)](../../../act/public/1981/23-juries-act-1981.md#LMS684241) of Schedule 2 of the Act, of the exercise of the power of deferral under [clause 9(1)](../../../act/public/1981/23-juries-act-1981.md#LMS684228) or [12](../../../act/public/1981/23-juries-act-1981.md#LMS684231), or [clauses 15 to 18](../../../act/public/1981/23-juries-act-1981.md#LMS684235), of that schedule in respect of the summons:
-- (e) details of any excusal from jury service under [clause 10](../../../act/public/1981/23-juries-act-1981.md#LMS684229), or [clauses 14 to 18](../../../act/public/1981/23-juries-act-1981.md#LMS684233), or [clauses 20 to 22](../../../act/public/1981/23-juries-act-1981.md#LMS684243) of Schedule 2 of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 6: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 6: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684083"></a>
 
 #### 7 Registrar to prepare jury cards
 
-[Rule 13](#DLM141203) is to be read as if it contains, after subclause (1)(d),—
-
-- (e) has not had their jury service deferred under [clause 9(1)](../../../act/public/1981/23-juries-act-1981.md#LMS684228) or [12](../../../act/public/1981/23-juries-act-1981.md#LMS684231), or [clauses 15 to 18](../../../act/public/1981/23-juries-act-1981.md#LMS684235), of Schedule 2 of the Act; and
-- (f) has not been excused from jury service under [clause 10](../../../act/public/1981/23-juries-act-1981.md#LMS684229), or [clauses 14 to 18](../../../act/public/1981/23-juries-act-1981.md#LMS684233), or [clauses 20 to 22](../../../act/public/1981/23-juries-act-1981.md#LMS684243) of Schedule 2 of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 7: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 7: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS684084"></a>
 
 #### 8 Form of replacement summons in Schedule 1
 
-(1) In Schedule 1, [form 1A](#DLM3298257), the authorisation is to be read as if it contains a reference to [section 13(1)](../../../act/public/1981/23-juries-act-1981.md#DLM44801) and [clause 19(4)(b)](../../../act/public/1981/23-juries-act-1981.md#LMS684241) of Schedule 2 of the Act.
-
-(2) In Schedule 1, [form 1A](#DLM3298257) is to be read as if it contains, after “*section 14B(1)(b)*”, “*or clause 9(3)(b) or 12(3)(b) of Schedule 2 or after an appeal under clause 17(1)(b) of that schedule*”.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 8: inserted, on 21 April 2022, by [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 1AA clause 8: revoked, on 26 November 2026, by [rule 32(2)](#LMS684086).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM141229"></a>
 
@@ -964,10 +900,6 @@ Jury Rules 1982, Amendment No 6 (SR 1989/17)
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 6 September 1990.
-
 **Notes**
 
 ### 1 General
@@ -988,8 +920,6 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 
 Electoral Amendment Act 2025 (2025 No 82): [section 158](../../../act/public/2025/82-electoral-amendment-act-2025.md#LMS1460230)
 
-COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16): [section 3](../../../act/public/2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839)
-
 [Jury Amendment Rules 2020](../2020/167-jury-amendment-rules-2020.md#LMS381257) (LI 2020/167)
 
 Land Transport Amendment Act 2017 (2017 No 34): [section 110(8)](../../../act/public/2017/34-land-transport-amendment-act-2017.md#DLM6960929)
@@ -1008,4 +938,4 @@ Department of Justice (Restructuring) Act 1995 (1995 No 39): [section 12(1)](htt
 
 Jury Rules 1990, Amendment No 1 (SR 1991/184)
 
-Jury Rules 1990 (SR 1990/226): [rule 32(1)](#LMS684086)
+Jury Rules 1990 (SR 1990/226): [rule 32](#LMS684086)
