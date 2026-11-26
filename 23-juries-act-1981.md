@@ -9,15 +9,15 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2026-02-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2026-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 February 2026
+**Version as at:** 26 November 2026
 
 **Assent:** 3 September 1981
 
 **Commencement:** see section 1
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -566,7 +566,7 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (a) must, after a bill for them is submitted, be determined by the Registrar in accordance with any currently in force relevant general directions under subsection (5); and
 - (b) are payable out of public money appropriated by Parliament for the purpose.
 
-(5) The chief executive may from time to time give written general directions  as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
+(5) The chief executive may from time to time give written general directions as to how the Registrar must determine under subsection (4)(a) the fees and expenses.
 
 (6) The general directions are in force until revoked or revoked and replaced in writing, and may (without limitation) require the Registrar, unless satisfied in a particular case that a specified exception applies, to determine the fees and expenses using specified, or specified ranges of, rates or amounts.
 
@@ -1415,11 +1415,15 @@ No verdict shall be in any way affected merely because—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Juries Act 1981, s 35(1) |  |
+| **Administering agency** | Ministry of Justice |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -1503,7 +1507,7 @@ For the purposes of the first compilation of jury lists after 1 January 1982,—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205)
 
 </details>
 
@@ -1511,63 +1515,17 @@ For the purposes of the first compilation of jury lists after 1 January 1982,—
 
 #### 38 Application of temporary provisions in Schedule 2
 
-**When temporary provisions apply**
-
-(1) The temporary provisions set out in [clauses 1](#LMS684216), [4 to 15](#LMS684221), [17](#LMS684238), [20](#LMS684243), [21](#LMS684244), and [23](#LMS684247) of Schedule 2 apply during the period—
-
-- (a) beginning with the commencement of this section; and
-- (b) ending with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md).
-
-(2) The temporary provisions set out in [clauses 3(2)](#LMS684219) and [22](#LMS684245) of Schedule 2 apply during the period—
-
-- (a) beginning with the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
-- (b) ending on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-(3) The temporary provisions set out in [clauses 2](#LMS684218), [3(1)](#LMS684219), [16](#LMS684236), [18](#LMS684239), [19](#LMS684241), and [24](#LMS684249) of Schedule 2 apply during the period—
-
-- (a) beginning with the commencement of this section; and
-- (b) ending on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-**Effect of temporary provisions**
-
-(4) The temporary provisions have the following effect while they apply:
-
-- (a) [clause 1](#LMS684216) modifies [section 2](#DLM44604) and replaces the definition of jury rules in section 2(1):
-- (b) [clause 2](#LMS684218) modifies [section 12A](#DLM44699):
-- (c) [clause 3](#LMS684219) modifies [section 13](#DLM44801):
-- (d) [clauses 4 to 12](#LMS684221) supplement the sections of this Act:
-- (e) [clause 13](#LMS684232) replaces [section 14B(2)(a)](#DLM3297211):
-- (f) [clauses 14 to 22](#LMS684233) supplement the sections of this Act:
-- (g) [clause 23](#LMS684247) modifies [section 18](#DLM44817):
-- (h) [clause 24](#LMS684249) modifies [section 33](#DLM44841):
-- (i) [clauses 25](#LMS684252) and [26](#LMS684253) are transitional, savings, and related provisions that supplement the sections of this Act.
-
-(5) If a temporary provision in [Schedule 2](#LMS684254) replaces a provision in the body of this Act,—
-
-- (a) the application of the provision in the body of this Act is suspended; and
-- (b) the provision in the body of this Act ceases to apply with respect to any relevant matter that arose before the commencement of this section.
-
-(6) If a temporary provision is inconsistent with a provision in the body of this Act, the temporary provision prevails.
-
-(7) To avoid doubt, a cross-reference in this Act or any other enactment or document to a provision in the body of this Act specified in subclause (4) is to be treated as a cross-reference to the corresponding replacement provision on or after the commencement of this section.
-
-2014 No 71 [s 4](../2014/71-passports-amendment-act-2014.md#DLM6316025)
-
 <details><summary>Amendment history</summary>
 
-- Section 38: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Section 38: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS684205"></a>
 
 #### 39 Repeal of temporary provisions in Schedule 2 and revocation
-
-(1) [Clauses 1](#LMS684216), [4 to 15](#LMS684221), [17](#LMS684238), [20](#LMS684243), [21](#LMS684244), [23](#LMS684247), and [25](#LMS684252) of Schedule 2 are repealed on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-(2) This section, [section 38](#LMS684203) and the cross-heading above it, and the rest of [Schedule 2](#LMS684254) are repealed on the second anniversary of the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
-
-(3) A protocol made under [clause 4](#LMS684221) is revoked on the date on which the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) is repealed.
 
 2024-11-26
 
@@ -1583,9 +1541,11 @@ Sections 38 and 39, the cross-heading above section 38, and remainder of Schedul
 
 <details><summary>Amendment history</summary>
 
-- Section 39: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Section 39: repealed, on 26 November 2026, by section 39(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS1574787"></a>
 
@@ -1736,7 +1696,7 @@ Section 13
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -1764,7 +1724,7 @@ Section 13
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -1772,36 +1732,25 @@ Section 13
 
 #### 2 Registrar may amend jury list
 
-[Section 12A(1)](#DLM44699) is to be read as if it contains, after paragraph (da),—
-
-- (db) a person whose jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of Schedule 2 but who has not yet been issued with a replacement summons under [clause 19(4)(b)](#LMS684241) of that schedule; or
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 2: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 2: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS684219"></a>
 
 #### 3 Summoning of jurors
 
-(1) [Section 13(3A)](#DLM44801) is to be read as if it contains, after paragraph (d),—
-
-- (e) the person’s jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of Schedule 2 and—
-  - (i) the person is summoned under a replacement summons issued under [clause 19(4)(b)](#LMS684241) of that schedule (in which case the person is liable to serve until the end of the week for which the person is summoned under the replacement summons); or
-  - (ii) the Registrar has served on the person a written notice under [clause 19(5)](#LMS684241) of that schedule (in which case the person is no longer liable to serve as a juror as a result of the summons in relation to which the powers were exercised under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), of that schedule); or
-- (f) the person has been excused from jury service under [clause 10](#LMS684229) or [clauses 14 to 18](#LMS684233) or [clause 20](#LMS684243) or [21](#LMS684244) of Schedule 2.
-
-(2) [Section 13(3A)](#DLM44801) is to be read as if it contains, after paragraph (f) as inserted by subclause (1),—
-
-- (g) the person has been excused from jury service under [clause 22](#LMS684245) of Schedule 2.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 3: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 3: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Powers of Judges
 
@@ -1963,7 +1912,7 @@ Section 13
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -1983,23 +1932,19 @@ Section 13
 
 #### 16 Registrar may refer application under clause 12, 14, or 22 to Judge
 
-(1) If the Registrar is unsure whether to approve or decline a person’s application for a deferral under [clause 12](#LMS684231) or an excusal under [clause 14](#LMS684233) or [22](#LMS684245), the Registrar may refer the matter to a Judge.
-
-(2) The Judge may approve or decline the application.
-
-(3) The Judge’s decision is final.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 16: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 16: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Appeals
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -2019,33 +1964,19 @@ Section 13
 
 #### 18 Appeal against Registrar’s decision to decline application under clause 12, 14, or 22
 
-(1) If the Registrar declines a person’s application under [clause 12](#LMS684231), [14](#LMS684233), or [22](#LMS684245), the person may, in accordance with the jury rules, appeal against the Registrar’s decision to the court before which the person is summoned to appear.
-
-(2) The court may—
-
-- (a) confirm the decision; or
-- (b) set aside the decision and order that—
-  - (i) the person’s jury service be deferred under [clause 12](#LMS684231); or
-  - (ii) the person be excused from jury service under [clause 14](#LMS684233) or [22](#LMS684245).
-
-(3) The court’s decision under subclause (2) is final.
-
-(4) The court may, in the alternative,—
-
-- (a) treat the appeal as if it were an application under [section 14B](#DLM3297211), [15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808); and
-- (b) decide the matter under [section 14C](#DLM3297212), [15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) instead of under this clause.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 18: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 18: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Further provisions relating to deferrals
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -2053,40 +1984,13 @@ Section 13
 
 #### 19 Further provisions relating to deferral under clause 9(1) or 12
 
-(1) This clause applies if a person’s jury service has been deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231) or [clauses 15 to 18](#LMS684235).
-
-(2) The Registrar must—
-
-- (a) promptly record in some way the deferral; and
-- (b) promptly delete the person’s details from the panel that was—
-  - (i) compiled under [section 13(1)](#DLM44801); and
-  - (ii) the basis of the issue of the summons.
-
-(3) Subclause (4) applies to the person whose jury service was deferred if—
-
-- (a) a later panel is compiled under [section 13(1)](#DLM44801) because jury trials are to be held in the court; and
-- (b) the later panel is compiled at a time that enables the person to be summoned for jury service at a time within the period specified for the person under [clause 9(3)(b)](#LMS684228) or [12(3)(b)](#LMS684231) or after an appeal under [clause 17(1)(b)](#LMS684238).
-
-(4) The Registrar must—
-
-- (a) ensure that the person’s details are included, in accordance with the jury rules, in the later panel; and
-- (b) promptly issue under [section 13(1)](#DLM44801), on the basis of the later panel, a replacement summons that states a time within the specified period.
-
-(5) The Registrar must promptly serve on a person, in accordance with the jury rules, written notice that the person is no longer liable to serve as a juror as a result of the summons if—
-
-- (a) the Registrar is satisfied that no jury trials are to be held in the court during the period specified for the person under [clause 9(3)(b)](#LMS684228) or [12(3)(b)](#LMS684231) or after an appeal under [clause 17(1)(b)](#LMS684238); and
-- (b) the Registrar is satisfied that it is unnecessary to compile under [section 13(1)](#DLM44801) a later panel at a time that would enable the person to be summoned to attend for jury service at a time within that period.
-
-(6) The deferral of jury service does not prevent, in respect of a replacement summons issued under subclause (4)(b),—
-
-- (a) an excusal under [clause 10](#LMS684229), or [clauses 15 to 18](#LMS684235), or [clause 20](#LMS684243):
-- (b) an application under [section 15](#DLM44805), [15A](#DLM5165316), or [16](#DLM44808) or [clause 14](#LMS684233), [21](#LMS684244), or [22](#LMS684245).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 19: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 19: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Further excusals
 
@@ -2124,26 +2028,13 @@ Section 13
 
 #### 22 Excusal from jury service after repeal of COVID-19 Public Health Response Act 2020
 
-(1) The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion if—
-
-- (a) the person’s jury service was deferred under [clause 9(1)](#LMS684228) or [12](#LMS684231), or [clauses 15 to 18](#LMS684235), before the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
-- (b) the person is later issued a replacement summons under [clause 19(4)(b)](#LMS684241) after the repeal of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md); and
-- (c) a written application is made to the Registrar by or on behalf of the person to be excused from jury service; and
-- (d) the Registrar is satisfied that because of 1 or more matters specified in [section 14B(3)](#DLM3297211), attendance on the occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public.
-
-(2) The Registrar may ask a person to provide evidence in support of an application if the Registrar reasonably thinks that evidence of that kind is necessary in order to determine the application.
-
-(3) The jury rules may prescribe the method by which the application is made.
-
-(4) [Section 2(2)](#DLM44604) applies to an application under this clause.
-
-(5) This clause is in addition to [section 15](#DLM44805).
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 22: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 22: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Constitution of jury
 
@@ -2169,7 +2060,7 @@ Section 13
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -2177,22 +2068,19 @@ Section 13
 
 #### 24 Verdict not affected by informalities
 
-[Section 33](#DLM44841) is to be read as if it contains, after paragraph (c),—
-
-- (d) any juror has been erroneously summoned otherwise than as required by a protocol made under [clause 4](#DLM44659) of Schedule 2:
-- (e) of any error, omission, or informality in a deferral of jury service, an excusal from jury service, the selection or swearing in of a person as a juror, or the discharge of a person as a juror under the jury rules or [Schedule 2](#LMS684254) or a protocol made under that schedule.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 24: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 24: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 ### Transitional, savings, and related provisions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Heading: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
 
@@ -2212,23 +2100,13 @@ Section 13
 
 #### 26 Matters that lapse on repeal
 
-(1) A referral that is made under [clause 15](#LMS684235) but not determined before clause 15 is repealed—
-
-- (a) lapses at the same time as the repeal of [clause 15](#LMS684235); and
-- (b) is considered to have been abandoned.
-
-(2) An appeal under [clause 17(1)(a) or (c)](#LMS684238) that is brought but not determined on the repeal of that clause or is brought after the repeal of that clause—
-
-- (a) lapses at the time of the repeal of [clause 17(1)(a) or (c)](#LMS684238) or when the appeal is brought, whichever is later; and
-- (b) is considered to have been abandoned.
-
-(3) If an appeal is considered to have been abandoned under subclause (2), the decision of the Registrar on which the appeal is based (whether the Registrar had deferred a person’s jury service or excused a person from jury service) ceases to have effect at the same time.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 clause 26: inserted, on 21 April 2022, by [section 3](../2022/16-covid-19-response-courts-safety-legislation-act-2022.md#LMS654839) of the COVID-19 Response (Courts Safety) Legislation Act 2022 (2022 No 16).
+- Schedule 2 clause 26: repealed, on 26 November 2026, by [section 39(2)](#LMS684205).
 
 </details>
+
+*\[Repealed\]*
 
 **Notes**
 
@@ -2312,4 +2190,4 @@ Criminal Justice Act 1985 (1985 No 120): [section 150(1)](https://github.com/jos
 
 Juries Amendment Act 1982 (1982 No 174)
 
-Juries Act 1981 (1981 No 23): [section 39(1)](#LMS684205)
+Juries Act 1981 (1981 No 23): [section 39](#LMS684205)
