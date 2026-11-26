@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2026-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 26 November 2026
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 9th day of December 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 12 December 2013.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1169,7 +1171,7 @@ SR 1986/221 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-SR 1986/221 r 23(1)
+SR 1986/221 [r 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
 <a id="DLM3630182"></a>
 
@@ -2166,6 +2168,48 @@ SR 1986/222 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/222 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+
+<a id="LMS1703066"></a>
+
+#### 68A Prohibition on taking or possessing certain aquatic life from Auckland Coromandel intertidal area
+
+(1) A person must not—
+
+- (a) take any animal of a prohibited species of aquatic life from the Auckland Coromandel intertidal area; or
+- (b) possess any animal of a prohibited species of aquatic life that is taken from within the Auckland Coromandel intertidal area.
+
+**Example**
+
+**Guidance note**
+
+*See* the definition of Auckland Coromandel intertidal area set out in [clause 1A](#LMS1703120) of Schedule 14. An effect of paragraph (b) of that definition is that the seaward boundary of the area varies from time to time, including because of the ebb and flow of the tides.
+
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(3) In this regulation, **prohibited species of aquatic life**—
+
+- (a) means any aquatic life that is a species of animal without a backbone or a dorsal spinal column; but
+- (b) does not include any of the following shellfish:
+  - (i) cockle:
+  - (ii) crab:
+  - (iii) kina:
+  - (iv) octopus:
+  - (v) oyster:
+  - (vi) paua (other than virgin paua):
+  - (vii) pipi:
+  - (viii) prawn:
+  - (ix) rock lobster:
+  - (x) scallop:
+  - (xi) sea cucumber:
+  - (xii) shrimp:
+  - (xiii) squid:
+  - (xiv) tuatua.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68A: inserted, on 26 November 2026, by [regulation 4](../2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md#LMS1686516) of the Fisheries (Amateur Fishing) Amendment Regulations 2026 (SL 2026/338).
+
+</details>
 
 <a id="DLM3630245"></a>
 
@@ -5226,7 +5270,7 @@ The diagrams in [clauses 6 to 8](#DLM5790134) depict—
 - (a) the tail-width measuring device and the parts of the body of a rock lobster (except the exoskeleton) referred to in this schedule; and
 - (b) the physical features by which male and female rock lobsters may be distinguished.
 
-SR 1986/221 r 25A(7)
+SR 1986/221 [r 25A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
 <details><summary>Amendment history</summary>
 
@@ -5472,7 +5516,7 @@ Date signed:
 
 Authorisation valid from \[*date, time*\].
 
-SR 1986/221 Schedule
+SR 1986/221 [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
 
 <a id="DLM5790142"></a>
 
@@ -5863,6 +5907,51 @@ SR 1986/222 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Schedule 14 clause 1 **Auckland (East) FMA**: replaced, on 6 October 2023, by [regulation 17](../2023/243-fisheries-amendment-regulations-2023.md#LMS891937) of the Fisheries Amendment Regulations 2023 (SL 2023/243).
+
+</details>
+
+<a id="LMS1703120"></a>
+
+#### 1A Definitions of Auckland Coromandel intertidal area and related term
+
+In these regulations, unless the context requires otherwise,—
+
+**Auckland Coromandel intertidal area** means any area that lies between—
+
+- (a) the mean high-water springs mark that is on or adjacent to a specified Auckland Coromandel coastline; and
+- (b) the line closest to that mean high-water springs mark—
+  - (i) that is seaward of that mark; and
+  - (ii) at each point of which the water is 2 m deep
+
+**specified Auckland Coromandel coastline** means—
+
+**East coast of Auckland Coromandel mainland**
+
+- (a) a line—
+  - (i) commencing at Cape Rodney (at 36°16.655′S and 174°49.296′E); then
+  - (ii) proceeding in a generally south-easterly direction along the mean high-water mark to Houmanga Point (at 37°20.760′S and 175°56.630′E); or
+
+**West coast of Auckland Coromandel mainland**
+
+- (b) a line—
+  - (i) commencing at a point on the mean high-water mark at the mouth of Ōkiritoto Stream (at 36°48.570′S and 174°25.020′E); then
+  - (ii) proceeding in a generally southerly direction along the mean high-water mark to a point on the northern side of the Waikato River (at 37°22.590′S and 174°43.940′E); then
+  - (iii) proceeding in a straight line to a point on the jetty on the south of the Waikato River (at 37°23.160′S and 174°43.940′E); then
+  - (iv) proceeding in a generally north-westerly then southerly direction along the mean high-water mark to a point at the southern end of the Port Waikato sandspit (at 37°23.845′S and 174°42.640′E); or
+
+**Waiheke Island**
+
+- (c) the coastline of Waiheke Island.
+
+**Example**
+
+**Guidance note**
+
+An effect of paragraph (b) of the definition of Auckland Coromandel intertidal area is that the seaward boundary of the area varies from time to time, including because of the ebb and flow of the tides.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 1A: inserted, on 26 November 2026, by [regulation 5](../2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md#LMS1686522) of the Fisheries (Amateur Fishing) Amendment Regulations 2026 (SL 2026/338).
 
 </details>
 
@@ -7061,6 +7150,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 65(1)](#DLM3630255) | Taking or possessing scallops from Auckland (East) FMA or Auckland (West) FMA during closed season | 250 |
 | [r 67(1)](#DLM3630257) | Taking or possessing spotted black groper | 250 |
 | [r 68(1)](#DLM3630244) | Taking or possessing fish from part of Manukau Harbour | 250 |
+| [r 68A(1)](#LMS1703066) | Taking or possessing an animal of a prohibited species of aquatic life from Auckland Coromandel intertidal area | 250 |
 | [r 69(1)](#DLM3630245) | Using prohibited fishing method to take fish from Mimiwhangata Peninsula area | 250 |
 | [r 69(3)(a)](#DLM3630245) | Using, in person or from a vessel, 2 rock lobster pots in Mimiwhangata Peninsula area | 250 |
 | [r 69(3)(b)](#DLM3630245) | Using, in person or from a vessel, 3 rock lobster pots in Mimiwhangata Peninsula area | 500 |
@@ -7074,6 +7164,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 2: amended, on 26 November 2026, by [regulation 6](../2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md#LMS1686524) of the Fisheries (Amateur Fishing) Amendment Regulations 2026 (SL 2026/338).
 - Schedule 19 Part 2: amended, on 28 November 2022, by [section 24](../../../act/public/2022/56-fisheries-amendment-act-2022.md#LMS761993) of the Fisheries Amendment Act 2022 (2022 No 56).
 - Schedule 19 Part 2: amended, on 5 May 2022, by [regulation 23](../2022/96-fisheries-amateur-fishing-amendment-regulations-no-2-2022.md#LMS666413) of the Fisheries (Amateur Fishing) Amendment Regulations (No 2) 2022 (SL 2022/96).
 - Schedule 19 Part 2: amended, on 1 April 2014, by [regulation 15(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907232) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
@@ -7608,10 +7699,6 @@ If there is anything in this statement you do not understand, you should consult
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 12 December 2013.
-
 **Notes**
 
 ### 1 General
@@ -7629,6 +7716,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2026](../2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md#LMS1686508) (SL 2026/338)
 
 Regulatory Systems (Primary Industries) Amendment Act 2026 (2026 No 41): [section 204](../../../act/public/2026/41-regulatory-systems-primary-industries-amendment-act-2026.md#LMS1009300)
 
