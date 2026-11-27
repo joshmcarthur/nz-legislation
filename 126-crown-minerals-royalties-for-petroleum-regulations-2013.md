@@ -10,9 +10,9 @@ gazetted: "2013-04-26"
 
 # Crown Minerals (Royalties for Petroleum) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2023-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/126/en/2026-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2023
+**Version as at:** 27 November 2026
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 22nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 26 April 2013.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -60,8 +62,8 @@ These regulations come into force on 24 May 2013.
 (2) These regulations do not apply to—
 
 - (a) petroleum prospecting permits; or
-- (b) petroleum permits to which clause 4 of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act applies; or
-- (c) petroleum exploration or mining permits granted after the commencement of these regulations that are in exchange for a permit to which clause 4 of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act applies.
+- (b) petroleum permits to which [clause 4](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239324) of Schedule 1 of the Act applies; or
+- (c) petroleum exploration or mining permits granted after the commencement of these regulations that are in exchange for a permit to which [clause 4](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239324) of Schedule 1 of the Act applies.
 
 (3) Despite subclause (2), [Part 3](#DLM5156903) of these regulations applies to petroleum permits to which subclause (2)(b) or (c) applies, except that terms used in that Part and defined in these regulations must be read—
 
@@ -387,14 +389,14 @@ These regulations come into force on 24 May 2013.
 - (a) in the opinion of the Minister, has been unavoidably lost (including gas that is flared for safety reasons or as part of a testing programme approved by the Minister as part of a petroleum exploration or mining permit work programme); or
 - (b) has been mined or otherwise recovered from its natural condition, but—
   - (i) has been returned to a natural reservoir (for example, gas that is re-injected into the well from which it was recovered); or
-  - (ii) *\[Revoked\]*
+  - (ii) is cushion gas (as defined in [regulation 15(5)](#DLM5158702)) extracted from an underground gas storage facility that has had gas mined from land outside the area of the permit injected into it; or
   - (iii) if in a gaseous state, has been injected into an underground gas storage facility that lies within the same permit area (until such time as petroleum is extracted and a royalty becomes payable under subclause (1)).
 
 (3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(2)(b)(ii): revoked, on 23 May 2013, by [regulation 7(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 12(2)(b)(ii): inserted, on 27 November 2026, by [regulation 4](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686541) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026 (SL 2026/339).
 - Regulation 12(2)(b)(iii): replaced, on 23 May 2013, by [regulation 7(2)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 - Regulation 12(3): revoked, on 23 May 2013, by [regulation 7(1)](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210752) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
 
@@ -432,22 +434,35 @@ These regulations come into force on 24 May 2013.
 
 #### 15 Royalty payable on underground gas storage facility
 
-(1) The holder of a mining permit that includes an underground gas storage facility must pay a one-off *ad valorem* royalty of 5% of the estimated value of the original gas in the underground gas storage facility if any of the gas that is injected into the facility is mined from land outside the area of the permit.
+(1) The holder of a mining permit that includes an underground gas storage facility must pay a one-off *ad valorem* royalty of 5% of the estimated value of the qualifying original gas in the underground gas storage facility if any of the gas that is injected into the facility is mined from land outside the area of the permit.
 
 (2) The royalty must be paid—
 
 - (a) at the time the permit is granted, if the permit includes the facility at that time; or
 - (b) at the time the permit is amended, if the permit is amended after its granting to include an underground gas storage facility.
 
-(3) The royalty must be paid as a lump sum, with the estimated value of the original gas based on the value at the time that the royalty must be paid.
+(3) The royalty must be paid as a lump sum, with the estimated value of the qualifying original gas based on the value at the time that the royalty must be paid.
 
 (4) The holder of a mining permit that includes an underground gas storage facility must also pay, for each reporting period, an *ad valorem* royalty of 5% of the sales value of any liquid petroleum extracted from the underground gas storage facility.
 
-(5) In this regulation, **original gas** means the economically recoverable gas in an underground gas storage facility before injection of gas from another permit area. The amount and value of the original gas must be determined by an independent expert who has specialist knowledge in reserves estimation and who is acceptable to the Minister.
+(5) In this regulation,—
+
+**cushion gas** means the gas that is necessary to maintain the minimum pressure needed to operate the underground gas storage facility
+
+**qualifying original gas**—
+
+- (a) means the economically recoverable gas in an underground gas storage facility before injection of gas from another permit area; but
+- (b) does not include cushion gas.
+
+(6) The amount and value of the qualifying original gas and the amount of cushion gas must be determined by an independent expert who has specialist knowledge in reserves estimation and who is acceptable to the Minister.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(1): amended, on 27 November 2026, by [regulation 5(1)](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686546) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026 (SL 2026/339).
 - Regulation 15(1): amended, on 23 May 2013, by [regulation 8](151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md#DLM5210753) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2013 (SR 2013/151).
+- Regulation 15(3): amended, on 27 November 2026, by [regulation 5(1)](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686546) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026 (SL 2026/339).
+- Regulation 15(5): replaced, on 27 November 2026, by [regulation 5(2)](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686546) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026 (SL 2026/339).
+- Regulation 15(6): inserted, on 27 November 2026, by [regulation 5(2)](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686546) of the Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026 (SL 2026/339).
 
 </details>
 
@@ -649,7 +664,7 @@ Development costs that are allowable APR deductions are those incurred by the pe
 (1) Exploration costs that are allowable APR deductions are those incurred by the permit holder (but not previously claimed against another mining permit)—
 
 - (a) in respect only of the area defined in the mining permit, after the date on which the mining permit was granted; and
-- (b) in respect of any area defined in the exploration permit from which the mining permit was derived, after the date on which the exploration permit was granted and before the mining permit was granted (including exploration costs within any part of the exploration permit area, even if the area was relinquished in accordance with section 35C of the Act); and
+- (b) in respect of any area defined in the exploration permit from which the mining permit was derived, after the date on which the exploration permit was granted and before the mining permit was granted (including exploration costs within any part of the exploration permit area, even if the area was relinquished in accordance with [section 35C](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5228929) of the Act); and
 - (c) in respect of any area added by way of an extension to the mining permit, before the inclusion of that area in the mining permit; and
 - (d) to purchase the results of a speculative study or survey that was carried out before the bidding round by a previous prospecting permit holder immediately before the award to the permit holder of an exploration permit and that includes the area defined in the mining permit; and
 - (e) for any mining permit arising from a discovery made between 30 June 2004 and 30 December 2009, the exploration costs incurred by the permit holder or a party to the permit anywhere in New Zealand between those dates carried forward with annual interest at a rate equal to the 10-year government bond rate plus 1 percentage point.
@@ -1054,7 +1069,7 @@ Each royalty return must be accompanied by a statement, in the form prescribed b
 
 (1) This regulation applies to a permit—
 
-- (a) to which clause 4 of [Schedule 1](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM247367) of the Act applies; and
+- (a) to which [clause 4](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5239324) of Schedule 1 of the Act applies; and
 - (b) that, before the commencement of the [Crown Minerals Amendment Act 2013](../../../act/public/2013/14-crown-minerals-amendment-act-2013.md#DLM4756102), had a royalty reporting period other than a calendar year.
 
 (2) If that reporting period ends after 31 December 2013, the permit holder must provide an annual royalty return for the balance of the current reporting period on 31 December 2013.
@@ -1069,10 +1084,6 @@ Each royalty return must be accompanied by a statement, in the form prescribed b
 (5) This regulation overrides [regulation 34](#DLM5156944).
 
 Michael Webster, <br>for Clerk of the Executive Council.
-
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 26 April 2013.
 
 **Notes**
 
@@ -1091,6 +1102,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Crown Minerals (Royalties for Petroleum) Amendment Regulations 2026](../2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md#LMS1686535) (SL 2026/339)
 
 Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023 (2023 No 68): [section 6](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md#LMS927942)
 
