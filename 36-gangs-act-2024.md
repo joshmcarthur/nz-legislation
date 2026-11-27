@@ -9,15 +9,15 @@ assent: "2024-09-23"
 
 # Gangs Act 2024
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2026-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2024/36-gangs-act-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2024/36-gangs-act-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2024/36-gangs-act-2024.md) · [Official version](https://www.legislation.govt.nz/act/public/2024/36/en/2026-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2026
+**Version as at:** 27 November 2026
 
 **Assent:** 23 September 2024
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -618,13 +618,17 @@ Only a constable may file a charging document for an offence against this Act.
 
 **Example**
 
-|  |  |  |
-| --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |  |
+| **Empowering provision** | Gangs Act 2024, s 32(1) |  |  |
+| **Administering agency** | Ministry of Justice |  |  |
+| **Drafter** | PCO | Amends Act | [s 67(1)(d)(ii)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO |  | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required |  | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes |  | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |  |
+| *This note is not part of the legislation.* |  |  |  |
 
 <a id="LMS939423"></a>
 
@@ -641,11 +645,15 @@ Only a constable may file a charging document for an offence against this Act.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Gangs Act 2024, s 33(1) |  |
+| **Administering agency** | Ministry of Justice |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 ### Amendment to Legal Services Act 2011
 
@@ -781,6 +789,7 @@ There are no transitional, savings, or related provisions in this Act as enacted
 - (21) Mangu Kaha
 - (22) Mongols MC
 - (23) Mongrel Mob
+- (23A) Never Snitch Krew
 - (24) New Zealand Nomad
 - (25) Outcasts MC
 - (26) Outlaws MC
@@ -799,6 +808,7 @@ There are no transitional, savings, or related provisions in this Act as enacted
 
 - Schedule 2 item 4A: inserted, on 3 February 2025, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
 - Schedule 2 item 16A: inserted, on 2 February 2026, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554336) of the Gangs (Identified Gangs) Order 2025 (SL 2025/308).
+- Schedule 2 item 23A: inserted, on 27 November 2026, by [clause 4](../../../secondary-legislation/pco-drafted/2026/337-gangs-identified-gangs-order-2026.md#LMS1687775) of the Gangs (Identified Gangs) Order 2026 (SL 2026/337).
 - Schedule 2 item 28: repealed, on 2 February 2026, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2025/308-gangs-identified-gangs-order-2025.md#LMS1554336) of the Gangs (Identified Gangs) Order 2025 (SL 2025/308).
 - Schedule 2 item 33A: inserted, on 3 February 2025, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md#LMS1016815) of the Gangs (Identified Gangs) Order 2024 (SL 2024/270).
 
@@ -847,6 +857,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Gangs (Identified Gangs) Order 2026](../../../secondary-legislation/pco-drafted/2026/337-gangs-identified-gangs-order-2026.md#LMS1687768) (SL 2026/337)
 
 Arms Act 2026 (2026 No 47): [section 394](../2026/47-arms-act-2026.md#LMS1534153)
 
