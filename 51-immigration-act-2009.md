@@ -9,15 +9,15 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2026-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2026-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 July 2026
+**Version as at:** 27 November 2026
 
 **Assent:** 16 November 2009
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -8221,11 +8221,16 @@ An immigration officer who is provided with a document (or a copy of a document)
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Immigration Act 2009, s 295(4) |  |
+| **Additional information** | Definition of **serious default** |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -9604,7 +9609,8 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (a) the person ceases to be liable to arrest and detention under this Part; and
 - (b) an immigration officer must give written notice of that fact,—
   - (i) in the case of a person being detained under a warrant of commitment, to the manager or other person in charge of the prison or premises identified in the warrant; or
-  - (ii) in the case of a person released on conditions under [section 317(1)(b)(ii)](#DLM1441109), [317AA](#LMS1576856), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), [324E](#LMS1561287), or [324F](#LMS1561290), to the person.
+  - (ii) in the case of a person released on conditions under [section 317(1)(b)(ii)](#DLM1441109), [317AA](#LMS1576856), [318(3)(b)](#DLM1441110), [323(3)](#DLM1441115), [324A(6)(b)](#DLM5297329), [324D](#LMS1561286), [324E](#LMS1561287), or [324F](#LMS1561290), to the person; or
+  - (iii) in the case of a person released on an electronic monitoring condition under [section 324F(3)(da)](#LMS1561290), to the person and any chief executive nominated to be responsible for implementing or managing (or both) all or any part of the electronic monitoring conditions under [section 383B](#LMS1703849).
 
 1987 No 74 [s 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -9614,6 +9620,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - Section 322(1)(b): amended, on 28 November 2025, by [section 43(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 322(2)(b): replaced, on 28 November 2025, by [section 43(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 322(2)(b)(ii): amended, on 27 February 2026, by [section 43(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 322(2)(b)(iii): inserted, on 27 November 2026, by [section 43(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425838) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9802,6 +9809,10 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 - (a) must be made on oath; and
 - (b) must include a statement of the reasons why the person should be released on conditions; and
+- (ba) must include information about whether an electronic monitoring condition imposed under [section 324F(3)(da)](#LMS1561290)—
+  - (i) is appropriate; and
+  - (ii) is practicable; and
+  - (iii) can feasibly be implemented at the person’s address, including whether the electronic monitoring equipment will function adequately at that address; and
 - (c) may include any other supporting evidence.
 
 (4) The Judge must determine the application under [section 324D](#LMS1561286).
@@ -9809,6 +9820,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 324B: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324B(3)(ba): inserted, on 27 November 2026, by [section 48](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1550493) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9836,6 +9848,10 @@ A person liable to arrest and detention under this Part may be detained by an im
   - (i) of the reasons why the person should be released on conditions; and
   - (ii) that explains the threat or risk to security that the person poses; and
   - (iii) that explains how releasing the person on conditions is reasonable in all the circumstances, proportionate, and the least restrictive measure necessary to manage the threat or risk to security; and
+- (ba) must include information about whether an electronic monitoring condition imposed under [section 324F(3)(da)](#LMS1561290)—
+  - (i) is appropriate; and
+  - (ii) is practicable; and
+  - (iii) can feasibly be implemented at the person’s address, including whether the electronic monitoring equipment will function adequately at that address; and
 - (c) may include any other supporting evidence.
 
 (4) The Judge must determine the application under [section 324E](#LMS1561287).
@@ -9843,6 +9859,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 <details><summary>Amendment history</summary>
 
 - Section 324C: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324C(3)(ba): inserted, on 27 November 2026, by [section 49](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1550495) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -9928,6 +9945,7 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (d) a condition that the released person provide a guarantor who is responsible for—
   - (i) ensuring compliance with any conditions imposed under this section; and
   - (ii) reporting any failure to comply with those conditions:
+- (da) a condition requiring the person to submit to electronic monitoring in accordance with [section 324J](#LMS1703840) to monitor compliance with a condition imposed under paragraph (b):
 - (e) a condition that the released person refrain from associating with any 1 or more named individuals, or individuals associated with 1 or more named organisations:
 - (f) a condition that the released person take a specified action for the purpose of facilitating the person’s deportation or departure from New Zealand:
 - (g) any other condition relevant to the management of any threat or risk relating to the released person (including any threat or risk that the person may harm themselves or another person or may abscond).
@@ -9942,6 +9960,8 @@ A person liable to arrest and detention under this Part may be detained by an im
 - (a) because there is a threat or risk that the individual may abscond; and
 - (b) in order to be able to place the person on the first available craft leaving New Zealand.
 
+(5A) In determining whether to impose an electronic monitoring condition under subsection (3)(da), the Judge must consider whether imposing the condition is reasonable in all the circumstances, feasible, proportionate, and the least restrictive measure necessary to manage the threat or risk.
+
 (6) If the Judge imposes a condition under subsection (2) or (3), they must specify an initial term, not exceeding 3 months, for which the condition applies (an **initial term**).
 
 (7) An immigration officer may apply to the Judge for an extension of—
@@ -9953,17 +9973,26 @@ A person liable to arrest and detention under this Part may be detained by an im
 
 (9) The Judge may grant an extension if satisfied that the criteria for release on conditions under [section 324D](#LMS1561286) or [324E](#LMS1561287) (as applicable) still apply to that person.
 
-(10) When conditions are imposed on a released person under this section,—
+(10) When conditions are imposed on a released person under this section (except under subsection (3)(da)),—
 
 - (a) the conditions must be notified in writing to the person before their release, and apply from the time the person is released; and
 - (b) the notice of conditions must include a warning that the conditions apply from the time of the person’s release and that, if the person fails to comply with any condition, the person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104).
 
 (11) The released person does not need to obtain agreement from an immigration officer under subsection (3)(c) to seek urgent medical or dental treatment or to take action to avoid or minimise a serious risk of death or injury to the released person or any other person even if doing that thing will mean that they will, or are likely to, breach a condition or conditions imposed on the released person under subsection (3)(a) or (b).
 
+(12) When an electronic monitoring condition is imposed on a released person under subsection (3)(da),—
+
+- (a) the condition must be notified in writing to the person before their release, and applies from a specified date; and
+- (b) the notice of the condition must include a warning that the condition applies from the specified date and that, if the person fails to comply with the condition, the person may be detained under [section 312](#DLM1441103) or arrested and detained under [section 313](#DLM1441104).
+
 <details><summary>Amendment history</summary>
 
 - Section 324F: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324F(1): amended, on 27 February 2026, by [section 50](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425851) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(3)(da): inserted, on 27 November 2026, by [section 51(1)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425852) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(5A): inserted, on 27 November 2026, by [section 51(2)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425852) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(10): amended, on 27 November 2026, by [section 51(3)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425852) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+- Section 324F(12): inserted, on 27 November 2026, by [section 51(4)](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425852) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -10019,6 +10048,68 @@ Conditions imposed under [section 324F](#LMS1561290) or varied under [section 32
 
 - Section 324I: inserted, on 28 November 2025, by [section 47](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425850) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 324I(a)(i): amended, on 27 February 2026, by [section 52](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1550498) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1703840"></a>
+
+#### 324J Provision relating to electronic monitoring condition
+
+(1) This section applies to an electronic monitoring condition imposed under [section 324F(3)(da)](#LMS1561290).
+
+(2) Information about a person that is obtained through electronic monitoring may be used only for the following purposes:
+
+- (a) to verify compliance with a condition imposed under [section 324F(3)(b)](#LMS1561290):
+- (b) to detect non-compliance with a condition imposed under [section 324F(3)(b)](#LMS1561290):
+- (c) to provide evidence of non-compliance with a condition imposed under [section 324F(3)(b)](#LMS1561290):
+- (d) to verify that a person who is subject to a condition imposed under [section 324F(3)(da)](#LMS1561290) has not tampered or otherwise interfered with the ability of electronic monitoring equipment to operate effectively and accurately or attempted to remove it from their body:
+- (e) where reasonably necessary to locate a person who is subject to a condition imposed under [section 324F(3)(b)](#LMS1561290) in order to place them on the first available craft leaving New Zealand.
+
+(3) A person who is subject to an electronic monitoring condition—
+
+- (a) may be required to have attached to their body electronic monitoring equipment that may only be removed by an authorised person or an immigration officer; and
+- (b) must not tamper or otherwise interfere with the ability of the equipment to operate effectively and accurately or attempt to remove it from their body; and
+- (c) must present themselves at any place where the equipment is located when required to do so by an authorised person or an immigration officer; and
+- (d) must allow an authorised person or an immigration officer access to any place where the equipment is located for the purposes of—
+  - (i) inspecting the equipment:
+  - (ii) servicing the equipment:
+  - (iii) removing the equipment from the person’s body:
+  - (iv) recovering the equipment.
+- (e) in addition to complying with conditions notified in writing under [section 324F(10)](#LMS1561290), must comply with written instructions from an authorised person or an immigration officer—
+  - (i) that are reasonably necessary for the effective administration of the electronic monitoring condition (for example, an instruction to regularly charge the equipment); and
+  - (ii) for removal of the equipment from the person’s body; and
+  - (iii) for recovering the equipment; and
+- (f) fails to comply with an electronic monitoring condition if the person does not comply with those written instructions.
+
+(4) An authorised person or an immigration officer must give reasonable notice in writing to the person who is subject to an electronic monitoring condition before accessing any place under subsection (3)(d).
+
+(5) In this section, **authorised person** means a person who—
+
+- (a) is authorised in writing by an immigration officer, whether individually or by class or position, to implement and deliver electronic monitoring services; and
+- (b) has produced that written authority to a person who is subject to an electronic monitoring condition.
+
+<details><summary>Amendment history</summary>
+
+- Section 324J: inserted, on 27 November 2026, by [section 53](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425856) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
+<a id="LMS1703841"></a>
+
+#### 324K Departmental annual report to include information about use of electronic monitoring
+
+The annual report of the Department must include the following information about the use of electronic monitoring in the year reported on:
+
+- (a) the total number of persons who were subject to an electronic monitoring condition during the year reported on:
+- (b) the total number of persons who were subject to an electronic monitoring condition during each month of the year reported on:
+- (c) the average duration of an electronic monitoring condition:
+- (d) the percentage of persons who, while subject to an electronic monitoring condition, were detained under [section 312](#DLM1441103) for failing to comply with an electronic monitoring condition:
+- (e) the percentage of persons who, while subject to an electronic monitoring condition, were arrested and detained under [section 313](#DLM1441104) for failing to comply with an electronic monitoring condition:
+- (f) a description of the processes and systems that relate to electronic monitoring that were in place during the year reported on.
+
+<details><summary>Amendment history</summary>
+
+- Section 324K: inserted, on 27 November 2026, by [section 53](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425856) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 
 </details>
 
@@ -11669,6 +11760,28 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 </details>
 
+<a id="LMS1703849"></a>
+
+#### 383B Responsibility for implementing and managing electronic monitoring conditions
+
+(1) The chief executive may, at any time, by notice in writing, nominate 1 or more chief executives of a public service agency to be responsible for implementing and managing electronic monitoring conditions imposed under [section 324F(3)(da)](#LMS1561290) (**electronic monitoring conditions**).
+
+(2) A chief executive nominated under subsection (1) may be nominated to—
+
+- (a) implement all or any part of the electronic monitoring conditions; or
+- (b) manage all or any part of the electronic monitoring conditions; or
+- (c) implement and manage all or any part of the electronic monitoring conditions.
+
+(3) The chief executive may, at any time, by notice in writing, revoke a nomination made under subsection (1).
+
+(4) Before nominating, or revoking the nomination of, a chief executive of a public service agency, the chief executive and the chief executive of that agency must agree on the nomination or revocation.
+
+<details><summary>Amendment history</summary>
+
+- Section 383B: inserted, on 27 November 2026, by [section 62](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425884) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
+
 ### Endorsement of New Zealand citizenship in foreign passports
 
 <a id="DLM1441203"></a>
@@ -11876,7 +11989,8 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (a) the persons employed in the Department that the chief executive considers are—
   - (i) necessary for the purposes of this Act; and
   - (ii) suitably qualified and trained; and
-- (b) such other agents of or persons in the service of the Government of New Zealand, or persons in the service of the government of another country, as the chief executive determines, whether designated individually or by class or position.
+- (b) such other agents of or persons in the service of the Government of New Zealand, or persons in the service of the government of another country, as the chief executive determines, whether designated individually or by class or position; and
+- (c) for the purpose of electronic monitoring implementation and management, such other persons as the chief executive determines, whether designated individually or by class or position.
 
 (2) The chief executive must specify which functions and powers an immigration officer is authorised to exercise under this Act, and an officer may not perform any functions or exercise any powers under this Act unless specifically authorised by the chief executive.
 
@@ -11909,6 +12023,7 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 <details><summary>Amendment history</summary>
 
+- Section 388(1)(c): inserted, on 27 November 2026, by [section 63](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425885) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
 - Section 388(3)(b): amended, on 7 May 2015, by [section 98(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 388(3)(c): amended, on 6 January 2024, by [section 11](../2023/36-worker-protection-migrant-and-other-employees-act-2023.md#LMS761172) of the Worker Protection (Migrant and Other Employees) Act 2023 (2023 No 36).
 - Section 388(3)(c): amended, on 7 May 2015, by [section 98(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655187) of the Immigration Amendment Act 2015 (2015 No 48).
@@ -11928,7 +12043,14 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 - (a) visa decision-making functions and powers, being the functions and powers set out in [Part 3](#DLM1440643):
 - (b) entry permission decision-making functions and powers, being the functions and powers set out in [Part 4](#DLM1440724):
 - (c) compliance and enforcement functions and powers, being the functions and powers set out in [Part 8](#DLM1441009):
-- (d) the power of detention, being the power set out in [section 312](#DLM1441103).
+- (d) the power of detention, being the power set out in [section 312](#DLM1441103):
+- (e) electronic monitoring implementation and management functions and powers, being the functions and powers set out in [section 324J](#LMS1703840).
+
+<details><summary>Amendment history</summary>
+
+- Section 389(2)(e): inserted, on 27 November 2026, by [section 64](../2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md#LMS1425886) of the Immigration (Fiscal Sustainability and System Integrity) Amendment Act 2025 (2025 No 75).
+
+</details>
 
 <a id="DLM1441219"></a>
 
@@ -12451,11 +12573,15 @@ Section 380(1)(ca) to (cd) and paragraph (da) and subsection (1A) are repealed a
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Immigration Act 2009, s 400(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
