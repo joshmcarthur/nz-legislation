@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2026
+**Version as at:** 30 November 2026
 
 Patsy Reddy, Governor-General
 
@@ -159,19 +159,23 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 [Part 2](#LMS96443) deals with various topics as follows:
 
 - (a) [subpart 1](#LMS96244) ([regulations 6](#LMS96241), [7](#LMS96243), and [7A](#LMS207874)) deals with a beneficiary’s absence from or presence in New Zealand, the treatment of persons who have had income tax deducted or withheld from earnings from employment overseas, and circumstances in which certain holders of, or people who would have been eligible for, a Christchurch response visa are taken to meet the residential requirement:
-- (b) [subpart 2](#LMS96247) ([regulations 8](#LMS96245) and [9](#LMS96246)) deals with prescribing health practitioners for jobseeker support certificates and medical examinations:
-- (c) [subpart 3](#LMS96250) ([regulations 10](#LMS96248) and [11](#LMS96249)) prescribes a minimum period of eligibility for, and health practitioners for certificates and medical examinations for, supported living payments:
+- (b) [subpart 2](#LMS96247) ([regulations 8](#LMS96245) and [9](#LMS96246)) deals with prescribing health practitioners for jobseeker support medical certificates and medical examinations:
+- (c) [subpart 3](#LMS96250) ([regulations 10](#LMS96248) and [11](#LMS96249)) prescribes a minimum period of eligibility for, and health practitioners for medical certificates and medical examinations for, supported living payments:
 - (d) [subpart 4](#LMS96254) ([regulations 12 to 14](#LMS96251)) sets out criteria for youth payment incentive payments:
 - (e) [subpart 5](#LMS96267) ([regulations 15 to 19](#LMS96256)) provides for matters related to accommodation supplements:
 - (f) [subpart 6](#LMS96331) ([regulations 20 to 48](#LMS96298)) provides for childcare assistance:
-- (g) [subpart 7](#LMS96333) ([regulation 49](#LMS96332)) deals with prescribing health practitioners for certificates and medical examinations for child disability allowances:
-- (h) [subpart 8](#LMS96337) ([regulations 50 to 52](#LMS96334)) provides for special categories of eligibility for, and prescribes health practitioners for medical examinations for, disability allowances:
+- (g) [subpart 7](#LMS96333) ([regulation 49](#LMS96332)) deals with prescribing health practitioners for medical certificates and medical examinations for child disability allowances:
+- (h) [subpart 8](#LMS96337) ([regulations 50 to 52](#LMS96334)) provides for special categories of eligibility for, and prescribes health practitioners for medical certificates and medical examinations for, disability allowances:
 - (i) [subpart 9](#LMS96341) ([regulations 53 to 55](#LMS96338)) provides for methods and amounts of payments of funeral grants:
 - (j) [subpart 10](#LMS96442) ([regulations 56 to 71](#LMS96343)) provides for temporary additional support.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(a): replaced, on 3 June 2019, by [regulation 4](../2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md#LMS204481) of the Social Security (Residential Requirement—Christchurch Response Visa) Amendment Regulations 2019 (LI 2019/115).
+- Regulation 5(b): amended, on 30 November 2026, by [section 44(1)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612719) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 5(c): amended, on 30 November 2026, by [section 44(1)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612719) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 5(g): amended, on 30 November 2026, by [section 44(1)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612719) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 5(h): amended, on 30 November 2026, by [section 44(2)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612719) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -258,11 +262,17 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 <a id="LMS96247"></a>
 
-### Subpart 2 Jobseeker Support: certificates and medical examinations
+### Subpart 2 Jobseeker Support: medical certificates and medical examinations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 30 November 2026, by [section 45](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612720) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96245"></a>
 
-#### 8 Certificates: prescribed health practitioners
+#### 8 Medical certificates: prescribed health practitioners
 
 A health practitioner who is any of the following, acting within their scope of practice, is prescribed for the purposes of [section 27](../../../act/public/2018/32-social-security-act-2018.md#DLM6783161) of the Act:
 
@@ -272,6 +282,12 @@ A health practitioner who is any of the following, acting within their scope of 
 - (d) a nurse practitioner.
 
 1964 No 136 [s 88E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); SR 2010/259 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/259-social-security-sickness-benefitmedical-examinations-regulations-2010.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8 heading: amended, on 30 November 2026, by [section 46](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612721) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96246"></a>
 
@@ -299,7 +315,15 @@ SR 1998/241 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="LMS96249"></a>
 
-#### 11 Certificates and medical examinations: prescribed health practitioners
+#### 11 Medical certificates and medical examinations: prescribed health practitioners
+
+**Restricted work capacity or total blindness: medical certificate about applicant**
+
+(1AAA) A health practitioner who is any of the following, acting within their scope of practice, is prescribed for the purposes of [section 36A](../../../act/public/2018/32-social-security-act-2018.md#LMS1704660) of the Act:
+
+- (a) a medical practitioner:
+- (b) a psychologist:
+- (c) a nurse practitioner.
 
 **Restricted work capacity or total blindness: medical examination**
 
@@ -309,7 +333,7 @@ SR 1998/241 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) a psychologist:
 - (c) a nurse practitioner.
 
-**Caring for another person: certificate about person cared for**
+**Caring for another person: medical certificate about person cared for**
 
 (2) A health practitioner who is either of the following, acting within their scope of practice, is prescribed for the purposes of [section 41](../../../act/public/2018/32-social-security-act-2018.md#DLM6783192) of the Act:
 
@@ -324,6 +348,15 @@ SR 1998/241 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (b) a nurse practitioner.
 
 1964 No 136 [ss 40C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [40E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11 heading: amended, on 30 November 2026, by [section 47(1)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612722) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 11(1AAA) heading: inserted, on 30 November 2026, by [section 47(2)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612722) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 11(1AAA): inserted, on 30 November 2026, by [section 47(2)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612722) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 11(2) heading: amended, on 30 November 2026, by [section 47(3)](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612722) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96254"></a>
 
@@ -894,7 +927,7 @@ SR 2004/268 [r 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 A childcare subsidy for a child’s participation in approved early childhood education programmes is payable for up to 50 hours a week if—
 
 - (a) the child is participating in (or will participate in) 1 or more approved early childhood education programmes for a total of 3 or more hours a week; and
-- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
+- (b) MSD is satisfied, in the light of a medical certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
   - (i) has a serious disability or illness; and
   - (ii) needs childcare for the child for more than 9 hours a week; and
 - (c) at least 1 of the following applies:
@@ -908,6 +941,7 @@ SR 2004/268 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 34 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 34(b): amended, on 30 November 2026, by [section 48](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612723) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Regulation 34(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 </details>
@@ -1062,7 +1096,7 @@ SR 2004/268 [r 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 An OSCAR subsidy for a child’s participation in an OSCAR programme is payable for up to 20 hours a week during the school term, or up to 50 hours a week during the school holidays, if—
 
 - (a) the child is participating in (or will participate in) 1 or more OSCAR programmes for a total of 3 or more hours a week; and
-- (b) MSD is satisfied, in the light of a certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
+- (b) MSD is satisfied, in the light of a medical certificate from a medical practitioner or a nurse practitioner, that the child’s principal caregiver or temporary OB or UCB caregiver—
   - (i) has a serious disability or illness; and
   - (ii) needs an OSCAR programme for the child for more than 3 hours a week; and
 - (c) at least 1 of the following applies:
@@ -1076,6 +1110,7 @@ SR 2004/268 [r 22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 <details><summary>Amendment history</summary>
 
 - Regulation 42 heading: amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Regulation 42(b): amended, on 30 November 2026, by [section 49](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612724) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Regulation 42(b): amended, on 1 July 2021, by [section 13](../../../act/public/2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490190) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 
 </details>
@@ -1166,11 +1201,17 @@ SR 2004/268 [r 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="LMS96333"></a>
 
-### Subpart 7 Child disability allowance: certificates and medical examinations
+### Subpart 7 Child disability allowance: medical certificates and medical examinations
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7 heading: amended, on 30 November 2026, by [section 50](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612725) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96332"></a>
 
-#### 49 Certificates and medical examinations: prescribed health practitioners
+#### 49 Medical certificates and medical examinations: prescribed health practitioners
 
 A health practitioner who is either of the following, acting within their scope of practice, is prescribed for the purposes of [sections 80](../../../act/public/2018/32-social-security-act-2018.md#DLM6783273) and [81](../../../act/public/2018/32-social-security-act-2018.md#DLM6783274) of the Act:
 
@@ -1178,6 +1219,12 @@ A health practitioner who is either of the following, acting within their scope 
 - (b) a nurse practitioner.
 
 1964 No 136 [s 39C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49 heading: amended, on 30 November 2026, by [section 51](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612726) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96337"></a>
 
@@ -1189,12 +1236,18 @@ A health practitioner who is either of the following, acting within their scope 
 
 (1) This regulation specifies a special category of eligibility for the purposes of [section 85(1)(b)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act.
 
-(2) MSD may grant a disability allowance to a person who would otherwise be eligible for it but—
+(2) MSD may grant a disability allowance for a person who would otherwise be eligible for it but—
 
 - (a) whose life expectancy is less than 6 months; or
 - (b) in respect of whom it is not possible to determine whether the disability is likely to continue for at least 6 months but that is a reasonably possible prognosis.
 
 1964 No 136 [s 69C(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(2): amended, on 30 November 2026, by [section 52](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612727) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96335"></a>
 
@@ -1202,25 +1255,38 @@ A health practitioner who is either of the following, acting within their scope 
 
 (1) This regulation specifies a special category of eligibility for the purposes of [section 85(1)(b) and (3)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act.
 
-(2) This regulation applies if a person whose application for a disability allowance has been declined only on the ground that the disability is likely to last less than 6 months later satisfies MSD that—
+(2) This regulation applies if an application for a disability allowance for a person (**P**) has been declined only on the ground that P’s disability is likely to last less than 6 months, and MSD is later satisfied (by, or on behalf of, P)—
 
-- (a) the disability is likely to last, or has continued, for 6 months or more; and
-- (b) the person would otherwise have been eligible to receive a disability allowance from the date of the original application.
+- (a) that P’s disability is likely to last, or has continued, for 6 months or more; and
+- (b) that P would otherwise have been eligible under [section 85(1)(a)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783280) of the Act to be granted a disability allowance from the date of the original application.
 
-(3) MSD must grant a disability allowance to the person commencing on the date of the original application.
+(3) MSD must grant a disability allowance for P commencing on the date of the original application.
 
 1964 No 136 [s 69C(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 51(2): replaced, on 30 November 2026, by [section 53](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612729) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Regulation 51(3): replaced, on 30 November 2026, by [section 53](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612729) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="LMS96336"></a>
 
-#### 52 Medical examinations: prescribed health practitioners
+#### 52 Medical certificates and medical examinations: prescribed health practitioners
 
-A health practitioner who is either of the following, acting within their scope of practice, is prescribed for the purposes of [section 88](../../../act/public/2018/32-social-security-act-2018.md#DLM6783284) of the Act:
+A health practitioner who is either of the following, acting within their scope of practice, is prescribed for the purposes of [sections 87A](../../../act/public/2018/32-social-security-act-2018.md#LMS1704768) and [88](../../../act/public/2018/32-social-security-act-2018.md#DLM6783284) of the Act:
 
 - (a) a medical practitioner:
 - (b) a nurse practitioner.
 
 1964 No 136 [s 69C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: replaced, on 30 November 2026, by [section 54](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612731) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS96341"></a>
 
@@ -2150,7 +2216,7 @@ SR 2007/230 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) Before deciding whether to defer a person’s work-test obligations under [regulation 75](#LMS96448) or [76](#LMS96449), MSD must have regard to—
 
-- (a) the certificate for the purpose of [section 27](../../../act/public/2018/32-social-security-act-2018.md#DLM6783161) of the Act and any relevant report obtained under [section 28](../../../act/public/2018/32-social-security-act-2018.md#DLM6783163) of the Act; and
+- (a) the medical certificate for the purpose of [section 27](../../../act/public/2018/32-social-security-act-2018.md#DLM6783161) of the Act and any relevant report obtained under [section 28](../../../act/public/2018/32-social-security-act-2018.md#DLM6783163) of the Act; and
 - (b) any relevant work ability assessment under [sections 115 to 119](../../../act/public/2018/32-social-security-act-2018.md#DLM6783345) of the Act.
 
 1964 No 136 [ss 88H(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [88I(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -2159,6 +2225,7 @@ SR 2007/230 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 79(2): amended, on 8 November 2021, by [section 14(1)](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466984) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 - Regulation 79(3): amended, on 8 November 2021, by [section 14(2)](../../../act/public/2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466984) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
+- Regulation 79(3)(a): amended, on 30 November 2026, by [section 55](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612732) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -2735,13 +2802,13 @@ SR 1998/270 [r 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) [subpart 2](#LMS96540) ([regulations 113 to 117](#LMS96531)) deals with the effect of insurance recovery:
 - (c) [subpart 3](#LMS96553) ([regulations 118 to 123](#LMS96547)) deals with the effect of an entitlement to overseas pensions:
 - (d) [subpart 4](#LMS96601) ([regulations 124 to 136](#LMS96572)) deals with overseas pension deduction:
-- (e) *\[Revoked\]*
+- (e) [subpart 5](#LMS1703965) ([regulation 137](#LMS1703964)) deals with factors affecting benefits: a beneficiary who is required to provide updated medical evidence:
 - (f) [subpart 6](#LMS96652) ([regulations 139 to 153](#LMS96628)) deals with factors affecting benefits: absence from New Zealand:
 - (g) [subpart 7](#LMS96664) ([regulations 154 to 162](#LMS96654)) deals with beneficiaries excluded from provisions about the effect of a warrant for a beneficiary’s arrest.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 108(e): revoked, on 1 April 2020, by [section 13(2)(a)](../../../act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206316) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Regulation 108(e): inserted, on 30 November 2026, by [section 56](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612733) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -3328,6 +3395,48 @@ SR 1996/317 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 1996/317 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/317-social-security-alternative-arrangement-for-overseas-pensions-regulations-1996.md)
 
+<a id="LMS1703965"></a>
+
+### Subpart 5 Factors affecting benefits: beneficiary required to provide updated medical evidence
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5: inserted, on 30 November 2026, by [section 57](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612736) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1703964"></a>
+
+#### 137 When beneficiary excluded from requirements
+
+**What this regulation does**
+
+(1) This regulation excludes a beneficiary who is receiving a medical evidence benefit from requirements under section 205A of the Act, for the purposes of section 205A(1)(d) of the Act.
+
+**When beneficiary excluded**
+
+(2) A beneficiary who is receiving a medical evidence benefit is excluded from requirements under section 205A of the Act if—
+
+- (a) the coverage (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act) of the medical certificate, or other medical evidence, for that benefit includes a period before the review for the medical review date; and
+- (b) that benefit therefore has a medical review date (as defined in section 205C of the Act); and
+- (c) payment of that benefit continues for an ending of benefits period that is mentioned in subclause (3); and
+- (d) the medical review date falls in that ending of benefits period.
+
+**Relevant ending of benefits periods**
+
+(3) Subclause (2)(c) applies only to an ending of benefits period under a section of the Act that is, and in the limited circumstances (if any) that are, specified in any of the following paragraphs:
+
+- (a) [section 326](../../../act/public/2018/32-social-security-act-2018.md#DLM6783803) (after death of beneficiary):
+- (b) [section 327](../../../act/public/2018/32-social-security-act-2018.md#DLM6783804) (benefits payable to sole parent who stops caring for dependent child due to sudden and uncontrollable circumstances), but only if the medical evidence benefit is paid in respect of the dependent child who has left the sole parent’s care:
+- (c) [section 328](../../../act/public/2018/32-social-security-act-2018.md#DLM6783805) (supported living payment payable to beneficiary who stops caring for another person):
+- (d) [section 330](../../../act/public/2018/32-social-security-act-2018.md#DLM6783807) (supported living payment on ground of restricted work capacity or total blindness and cancelled on medical grounds).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 137: inserted, on 30 November 2026, by [section 57](../../../act/public/2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612736) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="LMS96604"></a>
 
 ### Subpart 5 Factors affecting benefits: failure to assist child support
@@ -3658,7 +3767,7 @@ MSD may, in its discretion, pay a supported living payment granted on the ground
 
 (1) This subpart is subject to [sections 114(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783343) and [219(2)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783585) of the Act.
 
-(2) Those sections ensure that section 114 (obligation to notify absence from New Zealand) and section 219 (general rule: benefit not payable while beneficiary absent from New Zealand) of the Act do not apply to a benefit payable under—
+(2) Those sections ensure that [section 114](../../../act/public/2018/32-social-security-act-2018.md#DLM6783343) (obligation to notify absence from New Zealand) and [section 219](../../../act/public/2018/32-social-security-act-2018.md#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand) of the Act do not apply to a benefit payable under—
 
 - (a) [subpart 11](../../../act/public/2018/32-social-security-act-2018.md#LMS4449) of Part 2 (winter energy payment) of the Act; or
 - (b) [sections 21 to 35](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114251) of the New Zealand Superannuation and Retirement Income Act 2001; or
@@ -7402,7 +7511,7 @@ SR 2012/209 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 274 Purpose of information sharing under this subpart
 
-The information sharing permitted by [regulations 276 and 277](#LMS96928)—
+The information sharing permitted by [regulations 276](#LMS96928) and [277](#LMS96929)—
 
 - (a) is for the purpose set out in [clause 19](../../../act/public/2018/32-social-security-act-2018.md#DLM6784935) of Schedule 6 of the Act in relation to a [section 373](../../../act/public/2018/32-social-security-act-2018.md#DLM6783883) services contract (as defined in [regulation 264](#LMS96895)); and
 - (b) is subject to [regulation 281](#LMS96935).
