@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2026-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2026
+**Version as at:** 30 November 2026
 
 **Assent:** 28 September 2018
 
@@ -314,7 +314,7 @@ The dictionary in [Schedule 2](#DLM6784375) defines terms used in this Act.
 (6) Subsections (3) to (5) do not apply—
 
 - (a) to a new law listed in [Schedule 11](#DLM6785169) (identified changes in legislation); or
-- (b) if a new law is affected by an amendment made after the new law’s commencement under section 2, to that new law after the amendment commences.
+- (b) if a new law is affected by an amendment made after the new law’s commencement under [section 2](#LMS41452), to that new law after the amendment commences.
 
 2007 No 97 [s ZA 3(2), (3), (4), (5)](../2007/97-income-tax-act-2007.md#DLM1523178)
 
@@ -487,7 +487,7 @@ A person is not entitled to receive at the same time, in his or her own right,�
 
 #### 20 Jobseeker support: requirements
 
-A person is entitled to jobseeker support if the person—
+A person is entitled to jobseeker support (subject to [sections 22A](#LMS1704555) and [27(6)](#DLM6783161) (entitlement to supported living payment, and medical certificate)) if the person—
 
 - (a) has a work gap; and
 - (b) is available for work; and
@@ -500,6 +500,7 @@ A person is entitled to jobseeker support if the person—
 
 <details><summary>Amendment history</summary>
 
+- Section 20: amended, on 30 November 2026, by [section 4](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612409) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 20(ca): inserted, on 2 November 2026, by [section 4](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607549) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 
 </details>
@@ -538,6 +539,24 @@ A person (**P**) is **available for work** if P—
 - (c) is willing and able to undertake full-time employment but, because of a health condition, injury, or disability, is limited in P’s capacity to seek, undertake, or be available for it.
 
 1964 No 136 [s 88B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<a id="LMS1704555"></a>
+
+#### 22A Jobseeker support: on ground of health condition, injury, or disability: ineligibility if entitlement to supported living payment
+
+(1) Jobseeker support on the ground of a health condition, injury, or disability (*see* [sections 20(b)](#DLM6783145) and [22(c)](#DLM6783149)) cannot be granted to an applicant (**A**) if A is entitled to a supported living payment on the ground of restricted work capacity under [sections 34 to 39](#DLM6783175) for the reasons set out in subsection (2).
+
+(2) The reasons mentioned in subsection (1) are that—
+
+- (a) A has restricted work capacity under [section 35](#DLM6783176); and
+- (b) the restricting health condition, injury, or disability is expected to continue for at least the prescribed general minimum restricting period for a supported living payment on the ground of restricted work capacity; and
+- (c) A meets all other entitlement requirements for that benefit.
+
+<details><summary>Amendment history</summary>
+
+- Section 22A: inserted, on 30 November 2026, by [section 5](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612412) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783152"></a>
 
@@ -1043,7 +1062,15 @@ MSD may determine whether A has a parental support gap with SP2 only after MSD h
 - (a) P has a parental support gap (as defined in [section 52(1)(a), (b), or (c)](#DLM6783210), but not as defined in section 52(1)(d)); or
 - (b) P is in a relationship.
 
+(5) This section is subject to [section 27(6)](#DLM6783161) (medical certificate).
+
 1964 No 136 [s 88C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(5): inserted, on 30 November 2026, by [section 6](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612413) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783159"></a>
 
@@ -1059,35 +1086,116 @@ A person (**P**) is not entitled to, or eligible to be granted, jobseeker suppor
 
 <a id="DLM6783161"></a>
 
-#### 27 Jobseeker support: on ground of health condition, injury, or disability: application must include certificate
+#### 27 Jobseeker support: on ground of health condition, injury, or disability: requirement to provide medical certificate
 
-(1) An applicant (**A**) for jobseeker support on the ground of health condition, injury, or disability must include in the application a certificate that complies with this section.
+**Applicant for benefit must provide medical certificate**
 
-(2) The certificate must be given by a prescribed health practitioner.
+(1) An applicant (**A**) for jobseeker support on the ground of a health condition, injury, or disability (*see* [sections 20(b)](#DLM6783145) and [22(c)](#DLM6783149)) must—
 
-(3) The certificate must—
+- (a) provide a medical certificate that complies with this section; and
+- (b) include that certificate in A’s application for that benefit.
 
-- (a) certify that A’s capacity for work is affected by health condition, injury, or disability; and
-- (b) indicate the nature of the health condition, injury, or disability, the extent to which A’s capacity for work is affected by it, and the length of time that effect is likely to last; and
-- (c) contain any other information that MSD may require.
+**Beneficiary who is to move to benefit in review must provide medical certificate**
 
-1964 No 136 [s 88E(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(2) A beneficiary (**A**) to whom MSD may grant jobseeker support on the ground of health condition, injury, or disability under [section 307](#DLM6783777) or [308](#DLM6783778)  (in a discretionary review under [section 304](#DLM6783774)) or under [section 310R](#LMS1629807) or [310S](#LMS1629808) (in a mandatory review under [section 310A](#LMS1577258)) must—
+
+- (a) provide a medical certificate that complies with this section; and
+- (b) do so before MSD grants that benefit in that way.
+
+**Requirements for medical certificate**
+
+(3) The medical certificate must—
+
+- (a) be given by a prescribed health practitioner (**PHP**); and
+- (b) certify whether, in the PHP’s opinion, A’s capacity for work is affected by any health condition, injury, or disability; and
+- (c) if it certifies that, in the PHP’s opinion, A’s capacity for work is affected by any health condition, injury, or disability, also state—
+  - (i) the nature of the health condition, injury, or disability (which, if A is at least 27 weeks pregnant, and A has no other health condition, injury, or disability, must include the date that the PHP diagnoses is the date on which A may give birth to a child); and
+  - (ii) the extent to which A’s capacity for work is affected by the health condition, injury, or disability; and
+  - (iii) its coverage (*see* subsection (4)).
+
+**Medical certificate’s coverage**
+
+(4) The medical certificate’s **coverage** (which is also the period before the review for the medical review date in [section 205C](#LMS1704843)) means—
+
+- (a) the period for which the health condition, injury, or disability is expected to continue to affect A’s capacity for work; or
+- (b) the period after which a PHP should next review A’s capacity for work, if the PHP is unable to identify the period in paragraph (a).
+
+(5) However, if the health condition is that A is at least 27 weeks pregnant, and A has no other health condition, injury, or disability,—
+
+- (a) the medical certificate’s coverage does not include a period before the review for the medical review date in [section 205C](#LMS1704843); and
+- (b) the period in subsection (4)(a)—
+  - (i) starts when A is 27 weeks pregnant; and
+  - (ii) ends at the close of the date that MSD is satisfied, from relevant information available to MSD (for example, a notification by A to MSD under [section 113](#DLM6783340) that A has given birth), is the date on which A’s pregnancy ended.
+
+**Consequence of not providing medical certificate**
+
+(6) Until MSD has received, from, or on behalf of, A, a medical certificate that complies with this section, MSD must not grant A jobseeker support on the ground of health condition, injury, or disability (as the case requires)—
+
+- (a) in response to A’s application mentioned in subsection (1); or
+- (b) in the review mentioned in subsection (2).
+
+**How this section interacts with others**
+
+(7) Subsection (6)—
+
+- (a) overrides [sections 20](#DLM6783145), [25](#DLM6783157), [301](#DLM6783770), [302](#DLM6783771), [307](#DLM6783777), [308](#DLM6783778), [310R](#LMS1629807), and [310S](#LMS1629808); but
+- (b) does not limit [section 141](#DLM6783379) (jobseeker support: work capacity determination and work test) (for example, MSD’s duty under section 141(3)(a) to make a determination under section 141 after having had regard to a medical certificate under this section).
+
+<details><summary>Amendment history</summary>
+
+- Section 27: replaced, on 30 November 2026, by [section 7](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612423) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783163"></a>
 
 #### 28 Jobseeker support: on ground of health condition, injury, or disability: medical examination
 
-(1) MSD may at any time require an applicant for, or a person receiving, jobseeker support on the ground of health condition, injury or disability (**P**) to undergo an examination by a prescribed health practitioner.
+**This section applies to applicant for, or person receiving, benefit**
 
-(2) The prescribed health practitioner must be agreed for the purpose between P and MSD or, failing agreement, must be nominated by MSD.
+(1) This section applies to an applicant for, or a person receiving, jobseeker support on the ground of a health condition, injury, or disability (**P**) (*see* [sections 20(b)](#DLM6783145) and [22(c)](#DLM6783149)).
 
-(3) The prescribed health practitioner must prepare, and must send MSD a copy of, a report that indicates—
+**MSD may require medical examination by prescribed health practitioner**
 
-- (a) whether P’s capacity for work is affected by health condition, injury, or disability; and
-- (b) the extent to which that capacity is so affected; and
-- (c) how long that capacity is likely to continue to be affected.
+(2) MSD may at any time require P to undergo an examination by a prescribed health practitioner (**PHP**).
 
-1964 No 136 [s 88E(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(3) The PHP must be agreed for the purpose between P and MSD or, failing agreement, must be nominated by MSD.
+
+**Requirements for medical report**
+
+(4) The PHP must prepare, and must send MSD a copy of, a medical report.
+
+(5) The medical report must—
+
+- (a) certify whether, in the PHP’s opinion, P’s capacity for work is affected by any health condition, injury, or disability; and
+- (b) if it certifies that, in the PHP’s opinion, P’s capacity for work is affected by any health condition, injury, or disability, also state—
+  - (i) the nature of the health condition, injury, or disability (which, if P is at least 27 weeks pregnant, must include the date that the PHP diagnoses is the date on which P may give birth to a child); and
+  - (ii) the extent to which P’s capacity for work is affected by the health condition, injury, or disability; and
+  - (iii) its coverage (*see* subsection (6)).
+
+**Medical report’s coverage**
+
+(6) The medical report’s **coverage** (which is also the period before the review for the medical review date in [section 205C](#LMS1704843)) means—
+
+- (a) the period for which the health condition, injury, or disability is expected to continue to affect P’s capacity for work; or
+- (b) the period after which a PHP should next review P’s capacity for work, if the PHP is unable to identify the period in paragraph (a).
+
+(7) However, if the health condition is that P is at least 27 weeks pregnant, and P has no other health condition, injury, or disability,—
+
+- (a) the medical report’s coverage does not include a period before the review for the medical review date in [section 205C](#LMS1704843); and
+- (b) the period in subsection (6)(a)—
+  - (i) starts when P is 27 weeks pregnant; and
+  - (ii) ends at the close of the date that MSD is satisfied, from relevant information available to MSD (for example, a notification by P to MSD under [section 113](#DLM6783340) that P has given birth), is the date on which P’s pregnancy ended.
+
+**How this section interacts with others**
+
+(8) This section does not limit [section 141](#DLM6783379) (jobseeker support: work capacity determination and work test) (for example, MSD’s duty under section 141(3)(a) to make a determination under section 141 after having had regard to a medical report under this section).
+
+<details><summary>Amendment history</summary>
+
+- Section 28: replaced, on 30 November 2026, by [section 7](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612423) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783165"></a>
 
@@ -1217,7 +1325,7 @@ For the purposes of this subpart, MSD may regard a dependent child as being a ch
 
 #### 34 Supported living payment: on ground of restricted work capacity or total blindness: requirements
 
-A person is entitled to the supported living payment if the person—
+A person is entitled to the supported living payment (subject to [section 36A(7)](#LMS1704660) (medical evidence)) if the person—
 
 - (a) has restricted work capacity or is totally blind; and
 - (b) meets the residential requirement; and
@@ -1225,11 +1333,17 @@ A person is entitled to the supported living payment if the person—
 
 1964 No 136 [s 40B(1)–(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 34: amended, on 30 November 2026, by [section 9](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612427) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6783176"></a>
 
 #### 35 When person has restricted work capacity
 
-(1) A person (**P)** has restricted work capacity if P is permanently and severely restricted in P’s capacity for work because of a health condition, or because of injury or disability arising (in either case) from an accident or existing from birth.
+(1) A person (**P**) has restricted work capacity if P is permanently and severely restricted in P’s capacity for work because of a health condition, or because of injury or disability arising (in either case) from an accident or existing from birth.
 
 (2) P is permanently restricted in P’s capacity for work if MSD is satisfied that—
 
@@ -1248,26 +1362,134 @@ A person (**P**) must not be granted a supported living payment if MSD is satisf
 
 1964 No 136 [s 40B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS1704660"></a>
+
+#### 36A Supported living payment: on ground of restricted work capacity or total blindness: requirement to provide medical evidence
+
+**Applicant for benefit must provide medical evidence**
+
+(1) A person (**P**) who applies for a supported living payment on the ground of restricted work capacity or total blindness must—
+
+- (a) provide a medical certificate, or other medical evidence, that complies with this section; and
+- (b) include that medical certificate, or other medical evidence, in P’s application for that benefit.
+
+**Beneficiary who is to move to benefit in review must provide medical evidence**
+
+(2) A beneficiary (**P**) to whom MSD may grant a supported living payment on the ground of restricted work capacity or total blindness under [section 307](#DLM6783777) or [308](#DLM6783778) (in a discretionary review under [section 304](#DLM6783774)) or under [section 310R](#LMS1629807) or [310S](#LMS1629808) (in a mandatory review under [section 310A](#LMS1577258)) must—
+
+- (a) provide a medical certificate, or other medical evidence, that complies with this section; and
+- (b) do so before MSD grants that benefit in that way.
+
+**Exception: requirements do not apply if benefit payable in Australia**
+
+(3) Subsections (1) and (2) do not apply to a supported living payment on the ground of restricted work capacity or total blindness if that benefit is, or would be, payable in Australia.
+
+**Requirements for medical certificate**
+
+(4) The medical certificate must—
+
+- (a) be given by a prescribed health practitioner (**PHP**); and
+- (b) certify whether, in the PHP’s opinion, under [section 34(a)](#DLM6783175),—
+  - (i) P has restricted work capacity because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability; or
+  - (ii) P is totally blind; and
+- (c) if it certifies that, in the PHP’s opinion, under [section 34(a)](#DLM6783175), P has restricted work capacity because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability, or P is totally blind, also state—
+  - (i) the nature of the health condition, injury, or disability, or that P is totally blind; and
+  - (ii) (if P is not totally blind) the extent to which P’s capacity for work is affected by the health condition, injury, or disability; and
+  - (iii) its coverage (*see* subsection (5)).
+
+**Medical evidence’s coverage**
+
+(5) The **coverage** of a medical certificate under this section, or of any other medical evidence accepted under this section, means—
+
+- (a) P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability that—
+  - (i) complies with [sections 34(a)](#DLM6783175) and [35(1), (2)(a), and (3)](#DLM6783176); and
+  - (ii) the PHP expects to continue for at least the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity, but not indefinitely; and
+  - (iii) means that the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability that—
+  - (i) complies with [sections 34(a)](#DLM6783175) and [35(1), (2)(a), and (3)](#DLM6783176); and
+  - (ii) the PHP expects to continue (not for at least the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity, but) indefinitely; and
+  - (iii) means that there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (c) P is ineligible for a supported living payment on the ground of restricted work capacity (so that benefit cannot be granted) because—
+  - (i) the period for which the PHP expects P’s health condition, injury, or disability to continue to affect P’s capacity for work is shorter than the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity; and
+  - (ii) [section 35(2)(b)](#DLM6783176) does not apply; or
+- (d) P is not expected by the PHP to live for the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity because P’s condition is terminal (*see* [section 35(2)(b)](#DLM6783176)), so there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (e) P is totally blind under [section 34(a)](#DLM6783175), so there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
+
+**MSD may accept other medical evidence instead of medical certificate**
+
+(6) MSD may accept, instead of a medical certificate that complies with this section, other medical evidence that MSD is satisfied—
+
+- (a) establishes for P what must be certified by, and stated in, a medical certificate that complies with this section; and
+- (b) that it is appropriate in the circumstances for MSD to accept instead of a medical certificate that complies with this section.
+
+**Consequence of not providing medical evidence**
+
+(7) Until MSD has received, from, or on behalf of, P, a medical certificate or other medical evidence that complies with this section, MSD must not grant P a supported living payment on the ground of restricted work capacity or total blindness (as the case requires)—
+
+- (a) in response to P’s application mentioned in subsection (1); or
+- (b) in the review mentioned in subsection (2).
+
+**How section interacts with others**
+
+(8) Subsection (7) overrides [sections 34](#DLM6783175), [301](#DLM6783770), [302](#DLM6783771), [307](#DLM6783777), [308](#DLM6783778), [310R](#LMS1629807), and [310S](#LMS1629808).
+
+<details><summary>Amendment history</summary>
+
+- Section 36A: inserted, on 30 November 2026, by [section 10](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612437) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6783180"></a>
 
 #### 37 Supported living payment: on ground of restricted work capacity or total blindness: medical examination
 
+**This section applies to applicant for, or person receiving, benefit**
+
 (1) This section applies to a person (**P**) who is an applicant for, or who is receiving, a supported living payment on the ground of restricted work capacity or total blindness.
 
-(2) MSD may at any time require P to undergo an examination by a prescribed health practitioner.
+**MSD may require medical examination by prescribed health practitioner**
 
-(3) The prescribed health practitioner must be agreed for the purpose between P and MSD or, failing agreement, must be nominated by MSD.
+(2) MSD may at any time require P to undergo an examination by a prescribed health practitioner (**PHP**).
 
-(4) The prescribed health practitioner must prepare, and must send MSD a copy of, a report that indicates—
+(3) The PHP must be agreed for the purpose between P and MSD or, failing agreement, must be nominated by MSD.
 
-- (a) whether P is (or whether there is doubt about whether P is)—
-  - (i) permanently and severely restricted in P’s capacity for work; or
-  - (ii) totally blind; and
-- (b) the grounds on which the opinion given in paragraph (a) is based.
+**Requirements for medical report**
 
-(5) The report must, in the case of doubt referred to in subsection (4)(a), and may, in any other case, indicate a date for review of the permanency or severity, or both, of P’s health condition, injury, or disability.
+(4) The PHP must prepare, and must send MSD a copy of, a medical report.
 
-1964 No 136 [s 40C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(5) The medical report must—
+
+- (a) certify whether, in the PHP’s opinion,—
+  - (i) P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability; or
+  - (ii) P is totally blind; and
+- (b) if it certifies that, in the PHP’s opinion, P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability, or P is totally blind, also state—
+  - (i) the nature of the health condition, injury, or disability, or that P is totally blind; and
+  - (ii) (if P is not totally blind) the extent to which P’s capacity for work is affected by the health condition, injury, or disability; and
+  - (iii) its coverage (*see* subsection (6)).
+
+**Medical report’s coverage**
+
+(6) The **coverage** of a medical report under this section means—
+
+- (a) P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability that—
+  - (i) complies with [sections 34(a)](#DLM6783175) and [35(1), (2)(a), and (3)](#DLM6783176); and
+  - (ii) the PHP expects to continue for at least the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity, but not indefinitely; and
+  - (iii) means that the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) P has restricted work capacity under [section 34(a)](#DLM6783175) because P is permanently and severely restricted in P’s capacity for work because of any health condition, injury, or disability that—
+  - (i) complies with [sections 34(a)](#DLM6783175) and [35(1), (2)(a), and (3)](#DLM6783176); and
+  - (ii) the PHP expects to continue (not for at least the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity, but) indefinitely; and
+  - (iii) means that there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (c) P is ineligible for a supported living payment on the ground of restricted work capacity (so that benefit cannot be granted) because—
+  - (i) the period for which the PHP expects P’s health condition, injury, or disability to continue to affect P’s capacity for work is shorter than the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity; and
+  - (ii) [section 35(2)(b)](#DLM6783176) does not apply; or
+- (d) P is not expected by the PHP to live for the prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity because P’s condition is terminal (*see* [section 35(2)(b)](#DLM6783176)), so there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (e) P is totally blind under [section 34(a)](#DLM6783175), so there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
+
+<details><summary>Amendment history</summary>
+
+- Section 37: replaced, on 30 November 2026, by [section 10](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612437) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783182"></a>
 
@@ -1307,7 +1529,7 @@ A person (**P**) must not be granted a supported living payment if MSD is satisf
 
 #### 40 Supported living payment: on ground of caring for another person: requirements
 
-(1) A person (**C**) is entitled to the supported living payment if—
+(1) A person (**C**) is entitled to the supported living payment (subject to [section 41(5)](#DLM6783192) (medical certificate)) if—
 
 - (a) MSD is satisfied that C is required to give full-time care and attention at home to a person (**P**) who would otherwise have to receive institutional care (and who is not C’s spouse or partner); and
 - (b) C meets the residential requirement; and
@@ -1324,28 +1546,101 @@ A person (**P**) must not be granted a supported living payment if MSD is satisf
 
 1964 No 136 [s 40D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 40(1): amended, on 30 November 2026, by [section 11](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612439) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6783192"></a>
 
-#### 41 Supported living payment: on ground of caring for another person: application must include certificate
+#### 41 Supported living payment: on ground of caring for another person: requirement to provide medical certificate
 
-(1) A person (**C**) who applies for a supported living payment on the ground of caring for another person (**P**) must include in the application a certificate that complies with this section.
+**Applicant for benefit must provide medical certificate**
 
-(2) The certificate must be given by a prescribed health practitioner and must certify—
+(1) A person (**C**) who applies for a supported living payment on the ground of caring for another person (**P**) must—
 
-- (a) that P requires C’s full-time care and attention; and
-- (b) that, were it not for that care and attention, P would have to receive institutional care.
+- (a) provide a medical certificate that complies with this section; and
+- (b) include that certificate in C’s application for that benefit.
 
-1964 No 136 [s 40E(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**Medical certificate for beneficiary who is to move to benefit in review**
+
+(2) If a person (**C**) who is required to give full-time care and attention at home to another person (**P**) may be granted by MSD a supported living payment on the ground of caring for another person under [section 307](#DLM6783777) or [308](#DLM6783778) (in a discretionary review under [section 304](#DLM6783774)) or under [section 310R](#LMS1629807) or [310S](#LMS1629808) (in a mandatory review under [section 310A](#LMS1577258)), C must—
+
+- (a) provide a medical certificate that complies with this section; and
+- (b) do so before MSD grants that benefit in that way.
+
+**Requirements for medical certificate**
+
+(3) The medical certificate must—
+
+- (a) be given by a prescribed health practitioner (**PHP**); and
+- (b) certify whether, in the PHP’s opinion,—
+  - (i) P requires C’s full-time care and attention; and
+  - (ii) were it not for that care and attention, P would have to receive institutional care; and
+- (c) if it certifies that, in the PHP’s opinion, P requires C’s full-time care and attention, and were it not for that care and attention, P would have to receive institutional care, state the certificate’s coverage (*see* subsection (4)).
+
+**Medical certificate’s coverage**
+
+(4) The medical certificate’s **coverage** means—
+
+- (a) the period for which P is expected to require C’s full-time care and attention but for which P would have to receive institutional care, and that is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) that P is likely to require C’s full-time care and attention indefinitely, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
+
+**Consequence of not providing medical certificate**
+
+(5) Until MSD has received, from, or on behalf of, C, a certificate that complies with this section, MSD must not grant C a supported living payment on the ground of caring for another person (as the case requires)—
+
+- (a) in response to C’s application mentioned in subsection (1); or
+- (b) in the review mentioned in subsection (2).
+
+**How section interacts with others**
+
+(6) Subsection (5) overrides [sections 40(1)](#DLM6783188), [301](#DLM6783770), [302](#DLM6783771), [307](#DLM6783777), [308](#DLM6783778), [310R](#LMS1629807), and [310S](#LMS1629808).
+
+<details><summary>Amendment history</summary>
+
+- Section 41: replaced, on 30 November 2026, by [section 12](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612452) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783195"></a>
 
 #### 42 Supported living payment: on ground of caring for another person: medical examination
 
-(1) When considering an application for, or reviewing under [subpart 3](#DLM6783773) of Part 6, a supported living payment on the ground of caring for another person, MSD may require that the person being cared for be examined by a prescribed health practitioner nominated for the purpose by MSD.
+**This section applies to applicant for, or person receiving, benefit**
 
-(2) A prescribed health practitioner nominated under subsection (1) must assess whether the person would, were it not for the applicant’s full-time care and attention, have to receive institutional care.
+(1) This section applies if a supported living payment on the ground of caring for another person (**P**) has been applied for by, or granted to, a person (**C**).
 
-1964 No 136 [s 40E(2)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+**MSD may require medical examination by prescribed health practitioner**
+
+(2) MSD may at any time require that P be examined by a prescribed health practitioner (**PHP**).
+
+(3) The PHP must be agreed for the purpose between P and MSD or, failing agreement, must be nominated by MSD.
+
+**Requirements for medical report**
+
+(4) The PHP must prepare, and must send MSD a copy of, a medical report.
+
+(5) The medical report must—
+
+- (a) certify whether, in the PHP’s opinion,—
+  - (i) P requires C’s full-time care and attention; and
+  - (ii) were it not for that care and attention, P would have to receive institutional care; and
+- (b) if it certifies that, in the PHP’s opinion, P requires C’s full-time care and attention, and were it not for that care and attention, P would have to receive institutional care, state the report’s coverage (*see* subsection (6)).
+
+**Medical report’s coverage**
+
+(6) The medical report’s **coverage** means—
+
+- (a) the period for which P is expected to require C’s full-time care and attention but for which P would have to receive institutional care, and that is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) that P is likely to require C’s full-time care and attention indefinitely, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
+
+<details><summary>Amendment history</summary>
+
+- Section 42: replaced, on 30 November 2026, by [section 12](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612452) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="LMS5957"></a>
 
@@ -1871,7 +2166,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
     - (A) under the [Healthy Futures (Pae Ora) Act 2022](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575399); or
     - (B) from funding allocated in accordance with the [Disability Support Services Act 2026](../2026/55-disability-support-services-act-2026.md#LMS1607971) and DSS funding legislation or policy; or
 - (e) P is receiving New Zealand superannuation or a veteran’s pension and—
-  - (i) if P is not a community spouse or partner (as defined in Schedule 2), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5; or
+  - (i) if P is not a community spouse or partner (as defined in [Schedule 2](#DLM6784375)), the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5; or
   - (ii) if P is a community spouse or partner (as so defined), the total income of P alone (disregarding any income of P’s spouse or partner who is receiving long-term residential care in a hospital or rest home) is more than the applicable amount specified in [Part 2](#DLM6784893) of Schedule 5.
 
 1964 No 136 [s 61EA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
@@ -2134,11 +2429,14 @@ The principal caregiver or temporary OB or UCB caregiver of a dependent child is
 - (a) that is operated by an approved voluntary organisation; and
 - (b) the cost of which C’s parent or guardian is required to contribute to.
 
+(3) Subsection (1) is subject to [section 80(5)](#DLM6783273) (medical evidence).
+
 1964 No 136 [s 39A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 78(1)(b)(i): amended, on 1 July 2021, by [section 8](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS490187) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
+- Section 78(3): inserted, on 30 November 2026, by [section 14](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612456) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -2162,19 +2460,88 @@ The principal caregiver or temporary OB or UCB caregiver of a dependent child is
 
 <a id="DLM6783273"></a>
 
-#### 80 Child disability allowance: MSD may require medical certificate
+#### 80 Child disability allowance: requirement to provide medical evidence
 
-MSD may require that an application for a child disability allowance be supported by a medical certificate that certifies whether or not, in the opinion of a prescribed health practitioner, the child is a child with a serious disability within the meaning of [section 79](#DLM6783270).
+**Applicant for benefit must provide medical evidence**
 
-1964 No 136 [s 39C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(1) A person (**A**) who applies for a child disability allowance for a child (**C**) must—
+
+- (a) provide a medical certificate, or other medical evidence, that complies with this section; and
+- (b) include that medical certificate, or other medical evidence, in A’s application for that benefit.
+
+**Requirements for medical certificate**
+
+(2) The medical certificate must—
+
+- (a) be given by a prescribed health practitioner (**PHP**); and
+- (b) certify whether, in the PHP’s opinion, C is a child with a serious disability within the meaning of [section 79](#DLM6783270); and
+- (c) if it certifies that, in the PHP’s opinion, C is a child with a serious disability within that meaning, state the certificate’s coverage (*see* subsection (3)).
+
+**Medical evidence’s coverage**
+
+(3) The **coverage** of a medical certificate under this section, or of other medical evidence accepted under this section, means—
+
+- (a) the period for which C is expected to be a child with a serious disability within the meaning of [section 79](#DLM6783270), which is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) that C is likely to be a child with a serious disability within the meaning of [section 79](#DLM6783270) indefinitely, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
+
+**MSD may accept other medical evidence instead of medical certificate**
+
+(4) MSD may accept, instead of a medical certificate that complies with this section, other medical evidence that MSD is satisfied—
+
+- (a) establishes for C what must be certified by, and stated in, a medical certificate that complies with this section; and
+- (b) that it is appropriate in the circumstances for MSD to accept instead of a medical certificate that complies with this section.
+
+**Consequence of not providing medical evidence**
+
+(5) Until MSD has received, from, or on behalf of, A, a medical certificate or other medical evidence that complies with this section, MSD must not grant a child disability allowance for C in response to A’s application mentioned in subsection (1).
+
+**How section interacts with others**
+
+(6) Subsection (5) overrides [sections 78(1)](#DLM6783267), [301](#DLM6783770), and [302](#DLM6783771).
+
+<details><summary>Amendment history</summary>
+
+- Section 80: replaced, on 30 November 2026, by [section 15](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612466) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783274"></a>
 
-#### 81 Child disability allowance: MSD may require medical examination
+#### 81 Child disability allowance: medical examination
 
-Before granting a child disability allowance, MSD may require the child to be examined by a prescribed health practitioner nominated for the purpose by MSD.
+**This section applies if child disability allowance applied for or granted**
+
+(1) This section applies if a child disability allowance for a child (**C**) has been applied for or granted.
+
+**MSD may require medical examination by prescribed health practitioner**
+
+(2) MSD may at any time require C to be examined by a prescribed health practitioner (**PHP**).
+
+(3) The PHP must be agreed for the purpose between the person who applied for, or who is receiving, the allowance for C and MSD or, failing agreement, must be nominated by MSD.
+
+**Requirements for medical report**
+
+(4) The PHP must prepare, and must send MSD a copy of, a medical report.
+
+(5) The medical report must—
+
+- (a) certify whether, in the PHP’s opinion, C is a child with a serious disability within the meaning of [section 79](#DLM6783270); and
+- (b) if it certifies that, in the PHP’s opinion, C is a child with a serious disability within that meaning, state the report’s coverage (*see* subsection (6)).
+
+**Medical report’s coverage**
+
+(6) The medical report’s **coverage** (which is also the period before the review for the medical review date in [section 205C](#LMS1704843)) means—
+
+- (a) the period for which C is expected to be a child with a serious disability within the meaning of [section 79](#DLM6783270), which is the period before the review for the medical review date (*see* [section 205C](#LMS1704843)); or
+- (b) that C is likely to be a child with a serious disability within the meaning of [section 79](#DLM6783270) indefinitely, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)).
 
 1964 No 136 [s 39C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 81: replaced, on 30 November 2026, by [section 15](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612466) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783275"></a>
 
@@ -2218,10 +2585,21 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 
 #### 85 Disability allowance: discretionary grant
 
-(1) MSD may grant a disability allowance to or on account of a person who—
+(1) MSD may grant a disability allowance for a person (in this section called **the person**) who—
 
-- (a) meets the criteria for eligibility in subsection (2) (or to the dependent spouse or dependent child of that person); or
+- (a) meets the criteria for eligibility in subsection (2); or
 - (b) falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995).
+
+(1A) If the person is not a dependent child, or a dependent spouse or partner, of another person, the grant under subsection (1) is made—
+
+- (a) on an application made by, or on behalf of, the person; and
+- (b) to the person.
+
+(1B) If the person is a dependent child, or a dependent spouse or partner, of another person, the grant under subsection (1) is made—
+
+- (a) on an application made by, or on behalf of, the other person; and
+- (b) to the other person; and
+- (c) on account of the person.
 
 (2) The criteria for eligibility are that—
 
@@ -2241,7 +2619,18 @@ In this subpart, **disability** has the same meaning as in [section 21(1)(h)](..
 - (a) has the same meaning as in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003; and
 - (b) includes a person who is receiving training or gaining experience under the supervision of a health practitioner.
 
+(5) Subsection (1) is subject to [section 87A(4)](#LMS1704768) (medical certificate).
+
 1964 No 136 [s 69C(1), (2), (2A), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): replaced, on 30 November 2026, by [section 16(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612468) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 85(1A): inserted, on 30 November 2026, by [section 16(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612468) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 85(1B): inserted, on 30 November 2026, by [section 16(1)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612468) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 85(5): inserted, on 30 November 2026, by [section 16(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612468) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783282"></a>
 
@@ -2281,13 +2670,99 @@ Despite anything to the contrary in [section 85](#DLM6783280), MSD may refuse to
 
 1964 No 136 [s 69C(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<a id="LMS1704768"></a>
+
+#### 87A Disability allowance: requirement to provide medical certificate
+
+**Applicant for benefit must provide medical certificate**
+
+(1) A person (**A**) who applies for a disability allowance for a person (**P**) must—
+
+- (a) provide a medical certificate that complies with this section; and
+- (b) include that certificate in A’s application for that benefit.
+
+**Requirements for medical certificate**
+
+(2) The medical certificate must—
+
+- (a) be given by a prescribed health practitioner (**PHP**); and
+- (b) certify whether, in the PHP’s opinion, P—
+  - (i) has a disability that complies with the criteria for eligibility in [section 85(2)(a)](#DLM6783280), and has additional expenses of an ongoing kind arising from that disability for the purposes of section 85(2)(d); or
+  - (ii) falls into a special category of eligibility specified (for the purposes of [section 85(1)(b)](#DLM6783280), or of section 85(1)(b) and (3)) in regulations made under [section 425](#DLM6783995); and
+- (c) if it certifies that, in the PHP’s opinion, P does meet those criteria or does fall into a special category of eligibility of that kind, state the certificate’s coverage (*see* subsection (3)).
+
+**Medical certificate’s coverage**
+
+(3) The medical certificate’s **coverage** means—
+
+- (a) the period of less than 6 months for which P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue and that allows a disability allowance to be granted in respect of P because P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the medical certificate’s coverage does not include a period before the review for the medical review date in [section 205C](#LMS1704843)):
+- (b) the period of at least 6 months for which it is a reasonably possible prognosis that P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue, and that allows a disability allowance to be granted in respect of P because P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the period before the review for the medical review date in [section 205C](#LMS1704843) is 6 months after the date on which any disability allowance is granted in respect of P):
+- (c) the period (which is also the period before the review for the medical review date in [section 205C](#LMS1704843)), and that is at least 6 months but that is not indefinitely, for which—
+  - (i) P’s disability that complies with the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue; and
+  - (ii) P is likely to have additional expenses of an ongoing kind arising from that disability for the purposes of [section 85(2)(d)](#DLM6783280):
+- (d) the period, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)), and that is indefinitely, for which—
+  - (i) P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue; and
+  - (ii) P is likely to have additional expenses of an ongoing kind arising from that disability for the purposes of [section 85(2)(d)](#DLM6783280):
+- (e) any other period that means that P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the period before the review for the medical review date in [section 205C](#LMS1704843) is 6 months after a disability allowance is granted for P).
+
+**Consequence of not providing medical certificate**
+
+(4) Until MSD has received, from, or on behalf of, A, a medical certificate that complies with this section, MSD must not grant a disability allowance to or on account of P in response to A’s application mentioned in subsection (1).
+
+**How section interacts with others**
+
+(5) Subsection (4) overrides [sections 85(1)](#DLM6783280), [301](#DLM6783770), and [302](#DLM6783771).
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 30 November 2026, by [section 17](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612478) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6783284"></a>
 
 #### 88 Disability allowance: medical examination
 
-Before granting a disability allowance, MSD may require the applicant (or the spouse or partner or child of the applicant, whichever applies) to be examined by a prescribed health practitioner appointed by MSD.
+**This section applies if disability allowance applied for or granted**
 
-1964 No 136 [s 69C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+(1) This section applies if a disability allowance for a person (**P**) has been applied for or granted.
+
+**MSD may require medical examination by prescribed health practitioner**
+
+(2) MSD may at any time require P to be examined by a prescribed health practitioner (**PHP**).
+
+(3) The PHP must be agreed for the purpose between the person who applied for, or who is receiving, the allowance for P and MSD or, failing agreement, must be nominated by MSD.
+
+**Requirements for medical report**
+
+(4) The PHP must prepare, and must send MSD a copy of, a medical report.
+
+(5) The medical report must—
+
+- (a) certify whether, in the PHP’s opinion, P—
+  - (i) has a disability that complies with the criteria for eligibility in [section 85(2)(a)](#DLM6783280), and has additional expenses of an ongoing kind arising from that disability for the purposes of section 85(2)(d); or
+  - (ii) falls into a special category of eligibility specified (for the purposes of [section 85(1)(b)](#DLM6783280), or of section 85(1)(b) and (3)) in regulations made under [section 425](#DLM6783995); and
+- (b) if it certifies that, in the PHP’s opinion, P does meet those criteria or does fall into a special category of eligibility of that kind, state the report’s coverage (*see* subsection (6)).
+
+**Medical report’s coverage**
+
+(6) The medical report’s **coverage** means—
+
+- (a) the period of less than 6 months for which P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue and that allows a disability allowance to be granted in respect of P because P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the medical report’s coverage does not include a period before the review for the medical review date in [section 205C](#LMS1704843)):
+- (b) the period of at least 6 months for which it is a reasonably possible prognosis that P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue, and that allows a disability allowance to be granted in respect of P because P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the period before the review for the medical review date in [section 205C](#LMS1704843) is 6 months after the date on which any disability allowance is granted in respect of P):
+- (c) the period (which is also the period before the review for the medical review date in [section 205C](#LMS1704843)), and that is at least 6 months but that is not indefinitely, for which—
+  - (i) P’s disability that complies with the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue; and
+  - (ii) P is likely to have additional expenses of an ongoing kind arising from that disability for the purposes of [section 85(2)(d)](#DLM6783280):
+- (d) the period, which means there is no period before the review for the medical review date (*see* [section 205C](#LMS1704843)), and that is indefinitely, for which—
+  - (i) P’s disability that meets the criteria for eligibility in [section 85(2)(a)](#DLM6783280) is likely to continue; and
+  - (ii) P is likely to have additional expenses of an ongoing kind arising from that disability for the purposes of [section 85(2)(d)](#DLM6783280):
+- (e) any other period that means that P falls into a special category of eligibility specified in regulations made under [section 425](#DLM6783995) (in which case the period before the review for the medical review date in [section 205C](#LMS1704843) is 6 months after a disability allowance is granted for P).
+
+<details><summary>Amendment history</summary>
+
+- Section 88: replaced, on 30 November 2026, by [section 17](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612478) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783285"></a>
 
@@ -3126,7 +3601,7 @@ MSD must, at least 20 working days (or, if that period is not possible, as early
 [Sections 103 to 103G](#DLM6783314) override any provisions to the contrary in or under this Act, but do not limit—
 
 - (a) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
-- (b) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (b) [sections 205A to 205I](#LMS1704827) (failure to provide updated medical evidence for medical evidence benefit); or
 - (c) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
 - (d) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
 - (e) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted); or
@@ -3868,7 +4343,7 @@ The purpose of [sections 140 to 154](#DLM6783378) is—
 
 (3) A determination under subsection (1) must be made after having had regard to—
 
-- (a) the relevant certificate given under [section 27](#DLM6783161), and any relevant report obtained under [section 28](#DLM6783163); and
+- (a) the relevant medical certificate given under [section 27](#DLM6783161), and any relevant medical report obtained under [section 28](#DLM6783163); and
 - (b) any relevant work ability assessment under [sections 115 to 119](#DLM6783345).
 
 (4) The consequence of a determination under subsection (1) that the person has, while receiving that benefit, the capacity to seek, undertake, and be available for part-time work is that the person is required to comply with the work test on and after a date specified in a written notice (of the determination’s making and effects) that MSD must give the person.
@@ -3881,6 +4356,13 @@ The purpose of [sections 140 to 154](#DLM6783378) is—
 (6) MSD may at any time, whether on the application of the person or otherwise, review a determination under subsection (1) and may confirm, amend, revoke, or replace it and any related written notice given under subsection (4).
 
 1964 No 136 [s 88F(2)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 141(3)(a): amended, on 30 November 2026, by [section 19(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612522) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Section 141(3)(a): amended, on 30 November 2026, by [section 19(b)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612522) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783380"></a>
 
@@ -4706,6 +5188,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 - (j) a family protection claim:
 - (k) not being ordinarily resident in New Zealand:
 - (l) refugee or protected person status:
+- (la) failure to provide updated medical evidence for a medical evidence benefit:
 - (m) hospitalisation:
 - (n) alcohol and drug treatment:
 - (o) the issue of a warrant for a beneficiary’s arrest:
@@ -4719,6 +5202,7 @@ In [sections 177 to 179](#DLM6783471), **rate**, in relation to an overseas pens
 
 - Section 183(2)(aaa): inserted, on 26 May 2025, by [section 10](../2025/25-social-security-amendment-act-2025.md#LMS1014304) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 183(2)(d): repealed, on 1 April 2020, by [section 5](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206290) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 183(2)(la): inserted, on 30 November 2026, by [section 20](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612523) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 183(2)(r): repealed, on 8 November 2021, by [section 6](../2021/38-social-security-subsequent-child-policy-removal-amendment-act-2021.md#LMS466975) of the Social Security (Subsequent Child Policy Removal) Amendment Act 2021 (2021 No 38).
 
 </details>
@@ -5326,6 +5810,409 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
 (3) This section overrides [section 16](#DLM6783138) (residential requirement) and [section 19](#DLM6783143) (general limitation on receiving benefit: persons unlawfully resident or present in New Zealand and persons holding temporary entry class visa).
 
 1964 No 136 [s 74A(1A), (1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+### Factors affecting benefit: failure to provide updated medical evidence for medical evidence benefit
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704827"></a>
+
+#### 205A Beneficiary required to provide updated medical evidence
+
+**When this section applies**
+
+(1) This section applies if—
+
+- (a) a beneficiary is receiving a medical evidence benefit (as defined in [section 205C](#LMS1704843)); and
+- (b) the coverage (as defined in [Schedule 2](#DLM6784375)) of the medical certificate, or other medical evidence, for that benefit includes a period before the review for the medical review date; and
+- (c) that benefit therefore has a medical review date (as defined in [section 205C](#LMS1704843)); and
+- (d) the beneficiary is not excluded from requirements under this section (in the circumstances, and for the relevant period, specified) by regulations made under [section 434A(1)(a)](#LMS1705030); and
+- (e) the beneficiary’s compliance with requirements under this section has not been deferred under [section 205D](#LMS1704844) (for example, in circumstances, and for the relevant period, specified by regulations made under [section 434A](#LMS1705030)).
+
+**Updated medical evidence required to be provided before medical review date**
+
+(2) The beneficiary must ensure that MSD has received updated medical evidence (as defined in [section 205C](#LMS1704843))—
+
+- (a) for that benefit; and
+- (b) from, or on behalf of, the beneficiary; and
+- (c) before whichever is applicable of the following dates:
+  - (i) the medical review date for that benefit:
+  - (ii) the date to which the beneficiary’s compliance with requirements under this section is deferred under [section 205D](#LMS1704844).
+
+**If benefit granted to other person on account of beneficiary**
+
+(3) Subsection (4) applies if the medical evidence benefit is granted—
+
+- (a) for, or in respect of, the beneficiary; and
+- (b) on an application made by, or on behalf of, any other person; and
+- (c) to any other person on account of the beneficiary.
+
+(4) A reference in subsection (2), or in any of [sections 205B to 205I](#LMS1704828), to the beneficiary includes a reference to the other person to whom the medical evidence benefit is granted on account of the beneficiary.
+
+**Exception**
+
+(5) This section is subject to the exception set out in [section 205B](#LMS1704828).
+
+<details><summary>Amendment history</summary>
+
+- Section 205A: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704828"></a>
+
+#### 205B Exception: if medical evidence benefit suspended or not payable
+
+**When this section applies**
+
+(1) This section applies only if, on the medical review date (as defined in [section 205C](#LMS1704843)), the medical evidence benefit—
+
+- (a) is suspended; or
+- (b) is not for the time being payable under this Act.
+
+**Requirements only if beneficiary contacts MSD, and subject to modifications**
+
+(2) The beneficiary must ensure that MSD has received updated medical evidence under [section 205A](#LMS1704827) only if the beneficiary contacts MSD—
+
+- (a) in the period that—
+  - (i) starts on the medical review date; and
+  - (ii) ends on the day on which the benefit is to be cancelled; and
+- (b) seeking to have the suspension end and the benefit become payable under this Act, or the benefit otherwise become payable under this Act.
+
+(3) If the beneficiary contacts MSD as provided in subsection (2),—
+
+- (a) the requirements of [section 205A](#LMS1704827) apply (despite anything to the contrary in section 205A or [sections 205D to 205I](#LMS1704844)) subject to the modifications set out in this section; and
+- (b) MSD must promptly give the beneficiary a notice advising the beneficiary of the effect of those modifications.
+
+**Modifications required by this section**
+
+(4) The suspension can end and the benefit can become payable under this Act, or the benefit can otherwise become payable under this Act, only after MSD has received updated medical evidence in line with those requirements.
+
+(5) If MSD has not received updated medical evidence in line with those requirements by the day on which the benefit is to be cancelled, MSD must cancel the benefit effective from the date of suspension and, in order to receive it again, the beneficiary must apply for it, and be granted it, again.
+
+(6) [Sections 205A(1)(d) and (e)](#LMS1704827) and [205D to 205G](#LMS1704844) do not apply to the benefit or to the beneficiary ensuring that MSD has received updated medical evidence for the benefit.
+
+(7) The beneficiary must, before a deadline that MSD specifies and that is before the day on which the benefit is to be cancelled, ensure that MSD has received updated medical evidence for the benefit.
+
+<details><summary>Amendment history</summary>
+
+- Section 205B: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704843"></a>
+
+#### 205C Definitions
+
+In [section 205A](#LMS1704827), this section, and [sections 205D to 205I](#LMS1704844),—
+
+**beneficiary receiving a hospital rate of benefit** means a beneficiary whose main benefit under this Act is—
+
+- (a) affected by hospitalisation under [section 206(1)](#DLM6783545); and
+- (b) paid at a rate of benefit under [section 206(2)](#DLM6783545)
+
+**beneficiary receiving residential care subsidy** means a beneficiary—
+
+- (a) to whom all of the following subparagraphs apply:
+  - (i) the beneficiary is aged 65 years or over; and
+  - (ii) the beneficiary is a qualifying person as defined in [section 12](33-residential-care-and-disability-support-services-act-2018.md#LMS41555) of the Residential Care and Disability Support Services Act 2018; and
+  - (iii) the beneficiary must under [section 17](33-residential-care-and-disability-support-services-act-2018.md#LMS41563) of that Act pay a contribution based on income towards the cost of that beneficiary’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act); or
+- (b) to whom all of the following subparagraphs apply:
+  - (i) the beneficiary is aged 50 to 64 years; and
+  - (ii) the beneficiary is a 50+ single person as defined in [section 21](33-residential-care-and-disability-support-services-act-2018.md#LMS41571) of the Residential Care and Disability Support Services Act 2018; and
+  - (iii) the beneficiary is under [section 22](33-residential-care-and-disability-support-services-act-2018.md#LMS41574) of that Act liable to make a contribution based on income towards the cost of the person’s LTR contracted care that is less than the maximum contribution (as defined in [section 15(2)](33-residential-care-and-disability-support-services-act-2018.md#LMS41561) of that Act)
+
+**beneficiary receiving residential support subsidy** means a beneficiary who is—
+
+- (a) receiving, in relation to the beneficiary’s disability or long-term chronic health condition, residential care services that are partly funded by the Crown; and
+- (b) contributing to the cost of those services by a payment redirected under [section 339(1)(a) or (c)(i)](#DLM6783824), or [sections 341](#DLM6783826) and [344](#DLM6783831), of this Act
+
+**hospital or residential care beneficiary** means any of the following:
+
+- (a) a beneficiary receiving a hospital rate of benefit:
+- (b) a beneficiary receiving residential care subsidy:
+- (c) a beneficiary receiving residential support subsidy
+
+**medical evidence benefit** means any of the following:
+
+- (a) jobseeker support on the ground of health condition, injury, or disability (*see* [section 27](#DLM6783161)):
+- (b) a supported living payment on the ground of restricted work capacity or total blindness (*see* [section 36A](#LMS1704660)):
+- (c) a supported living payment on the ground of caring for another person (*see* [section 41](#DLM6783192)):
+- (d) a child disability allowance for a child (*see* [section 80](#DLM6783273)):
+- (e) a disability allowance for a person (*see* [section 87A](#LMS1704768))
+
+**medical review date**, for a medical evidence benefit, means the first date after the end of the period before the review (if any) in the coverage of the medical certificate, or other medical evidence, for that benefit, under—
+
+- (a) [section 27](#DLM6783161) or [28](#DLM6783163):
+- (b) [section 36A](#LMS1704660) or [37](#DLM6783180):
+- (c) [section 41](#DLM6783192) or [42](#DLM6783195):
+- (d) [section 80](#DLM6783273) or [81](#DLM6783274):
+- (e) [section 87A](#LMS1704768) or [88](#DLM6783284)
+
+**updated medical evidence**, for a medical evidence benefit, means a medical certificate or other medical evidence that is equivalent to, and is satisfactory to and accepted by MSD in the same way as, the medical certificate or other medical evidence that any of the following sections requires MSD to receive before MSD may grant that medical evidence benefit:
+
+- (a) [section 27(6)](#DLM6783161):
+- (b) [section 36A(7)](#LMS1704660):
+- (c) [section 41(5)](#DLM6783192):
+- (d) [section 80(5)](#DLM6783273):
+- (e) [section 87A(4)](#LMS1704768).
+
+<details><summary>Amendment history</summary>
+
+- Section 205C: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704844"></a>
+
+#### 205D Deferral of compliance
+
+**Deferral under this section and regulations made under section 434A**
+
+(1) Regulations made under [section 434A(1)(b)](#LMS1705030) for the purposes of [section 205A(1)(e)](#LMS1704827) may, under this subsection, defer compliance with requirements under [section 205A](#LMS1704827) by a specified class of beneficiaries for a specified period not exceeding 52 weeks if MSD is satisfied that—
+
+- (a) a specified area (in or outside New Zealand) is affected by any circumstances specified; and
+- (b) the specified class of beneficiaries is present in or residing in, and cannot reasonably leave, that specified area.
+
+(2) Deferral of compliance under subsection (1) in respect of a beneficiary does not affect or limit MSD’s duty under [section 205E(1)](#LMS1704845) to, at least 20 working days (or, if that period is not possible, as early as practicable) before the medical review date, give the beneficiary notice of the requirement under [section 205A(2)](#LMS1704827).
+
+**Deferral under this section: hospital or residential care beneficiary**
+
+(3) Subsection (4) applies only if a beneficiary receiving jobseeker support on the ground of a health condition, injury, or disability, or a supported living payment on the ground of restricted work capacity or total blindness, is a hospital or residential care beneficiary.
+
+(4) For the purposes of [section 205A(1)(e)](#LMS1704827), the beneficiary’s compliance with requirements under section 205A is deferred under this section until the first Monday after the beneficiary ceases to be a hospital or residential care beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 205D: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704845"></a>
+
+#### 205E Notifying beneficiary of requirement
+
+**MSD must notify beneficiary**
+
+(1) MSD must, at least 20 working days (or, if that period is not possible, as early as practicable) before the medical review date, give the beneficiary notice of the requirement under [section 205A(2)](#LMS1704827) and that, if they do not comply with it, MSD must suspend, with effect from the end of the day before the relevant deadline stated in [section 205G(5)](#LMS1704849),—
+
+- (a) the medical evidence benefit that the beneficiary is receiving; and
+- (b) every other benefit, or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), if any, that—
+  - (i) the beneficiary is receiving; and
+  - (ii) is required to be suspended under [section 205G(2) or (3)](#LMS1704849).
+
+**Exception if medical evidence benefit suspended or not payable**
+
+(2) Subsection (1) does not apply if, when MSD must give notice under that subsection, the medical evidence benefit—
+
+- (a) is suspended; or
+- (b) is not for the time being payable under this Act, for example, under—
+  - (i) [section 217](#DLM6783577) (benefit not payable during custody in prison or on remand); or
+  - (ii) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand).
+
+**If benefit becomes payable, MSD must take reasonable steps to advise**
+
+(3) Subsection (4) applies, despite subsections (1) and (2), if—
+
+- (a) the suspension ends and the medical evidence benefit becomes payable under this Act; or
+- (b) the medical evidence benefit otherwise becomes payable under this Act.
+
+(4) MSD must, as soon as practicable, take reasonable steps to notify the beneficiary of the requirement under [section 205A(2)](#LMS1704827).
+
+**Exception if beneficiary is hospital or residential care beneficiary**
+
+(5) Subsection (1) does not apply if the beneficiary is a hospital or residential care beneficiary.
+
+**If beneficiary, or child or other person for whom benefit granted, has died**
+
+(6) Subsection (1) does not apply if the medical evidence benefit ends under [sections 326 to 329](#DLM6783803) because either of the following people has died:
+
+- (a) the beneficiary who was receiving that benefit:
+- (b) a child, or other person, for whom, or on account of whom, that benefit was granted.
+
+<details><summary>Amendment history</summary>
+
+- Section 205E: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704847"></a>
+
+#### 205F MSD may extend deadline for providing updated medical evidence
+
+**Deadline that may be extended**
+
+(1) This section applies to the deadline under [section 205A(2)](#LMS1704827) (under which the beneficiary (**B**) must ensure that MSD has received updated medical evidence for that benefit from, or on behalf of, the beneficiary, and before whichever is applicable of the following dates:
+
+- (a) the medical review date for that benefit:
+- (b) the date to which B’s compliance with requirements under [section 205A](#LMS1704827) is deferred under [section 205D](#LMS1704844)).
+
+**MSD may extend deadline: general**
+
+(2) MSD may, before, at, or after that deadline, extend that deadline by up to 40 working days if—
+
+- (a) B contacts MSD before that deadline; and
+- (b) MSD is satisfied that B has a good and sufficient reason for not being able to provide the updated medical evidence before that deadline.
+
+**Greater maximum extension in specified circumstances**
+
+(3) MSD may under subsection (2) extend that deadline by more than 40 working days but not more than 52 weeks if B is paid the benefit for B’s absences from New Zealand longer than 4 weeks in any 52-week period—
+
+- (a) under [section 219(3)](#DLM6783585) and regulations made under [section 436](#DLM6784008); and
+- (b) because MSD is satisfied that payment of the benefit complies with the relevant qualifying circumstances set out in subsection (4).
+
+(4) The relevant qualifying circumstances for subsection (3) are that—
+
+- (a) B’s return to New Zealand from an absence in respect of which the benefit is paid has been prevented by new circumstances that—
+  - (i) were not reasonably foreseeable at the time when B last left New Zealand; and
+  - (ii) are outside B’s control; and
+- (b) MSD is satisfied that the extension of the absence is not longer than is necessitated by the new circumstances.
+
+**MSD may extend deadline: exceptional late extension**
+
+(5) MSD may, after that deadline, extend that deadline by up to 40 working days after the medical evidence benefit is suspended under [section 205G](#LMS1704849), if—
+
+- (a) B was a hospital or residential care beneficiary; and
+- (b) B contacts MSD after that deadline; and
+- (c) MSD is satisfied that B had a good and sufficient reason for not being able to provide the updated medical evidence before that deadline.
+
+<details><summary>Amendment history</summary>
+
+- Section 205F: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704849"></a>
+
+#### 205G Consequences if beneficiary fails to comply with requirement
+
+**Suspension of benefits and special assistance**
+
+(1) If the beneficiary fails to comply with a requirement under [section 205A(2)](#LMS1704827), MSD must suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), the medical evidence benefit that the beneficiary is receiving.
+
+(2) On suspending under subsection (1) a child disability allowance or a disability allowance, MSD must also suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), any temporary additional support that the beneficiary is receiving.
+
+(3) On suspending under subsection (1) a medical evidence benefit other than a child disability allowance or a disability allowance, MSD must also suspend, with effect from the end of the day before the relevant deadline stated in subsection (5), every other benefit, or special assistance granted under [section 100](#DLM6783310) or [101](#DLM6783311), if any, that—
+
+- (a) the beneficiary is receiving; and
+- (b) is not of a kind excluded from suspension under subsection (4).
+
+**Kinds of benefits, or special assistance, excluded from suspension**
+
+(4) The following are excluded from suspension under subsection (3):
+
+- (a) orphan’s benefit:
+- (b) unsupported child’s benefit:
+- (c) childcare assistance:
+- (d) child disability allowance:
+- (e) special assistance paid under the Guaranteed Childcare Assistance Payment Programme.
+
+**Relevant deadline**
+
+(5) The **relevant deadline** mentioned in subsections (1) to (3) and (7) is—
+
+- (a) the deadline under [section 205A(2)](#LMS1704827); or
+- (b) if MSD has granted the beneficiary an extended deadline under [section 205F](#LMS1704847), the extended deadline.
+
+**Exception to suspension: resumption if extension under section 205F(5)**
+
+(6) However, every benefit and special assistance must be resumed from when it was suspended under subsection (1), (2), or (3) if the beneficiary—
+
+- (a) was a hospital or residential care beneficiary; and
+- (b) is granted an extension under [section 205F(5)](#LMS1704847).
+
+**Cancellation of benefit and special assistance**
+
+(7) MSD must cancel a benefit or special assistance with effect from when the benefit or special assistance is suspended under subsection (1), (2), or (3) if—
+
+- (a) the benefit or special assistance is suspended under subsection (1), (2), or (3); and
+- (b) the beneficiary fails to comply with a requirement under [section 205A(2)](#LMS1704827) within 8 weeks starting at the relevant deadline stated in subsection (5).
+
+<details><summary>Amendment history</summary>
+
+- Section 205G: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704850"></a>
+
+#### 205H Recognised medical certificate or no relevant change in applicable medical circumstances
+
+**Medical evidence benefit to which this section applies**
+
+(1) This section applies to a medical evidence benefit only if it is—
+
+- (a) jobseeker support on the ground of health condition, injury, or disability (*see* [section 27](#DLM6783161)); or
+- (b) a supported living payment on the ground of restricted work capacity (*see* [section 36A](#LMS1704660)).
+
+**This section applies if recognised medical certificate**
+
+(2) This section applies if the updated medical evidence that MSD received for the medical evidence benefit is a medical certificate that is—
+
+- (a) equivalent to, and satisfactory to and accepted by MSD in the same way as, the medical certificate that [section 27](#DLM6783161) or [36A](#LMS1704660) requires MSD to receive before MSD may grant that benefit; and
+- (b) issued on a date stated in it, and by a prescribed health practitioner who is, or who falls within a class or description that is, recognised by MSD for the purposes of this paragraph; and
+- (c) received by MSD—
+  - (i) using an electronic means recognised by MSD for the purposes of this paragraph; and
+  - (ii) within 20 working days after the date on which it is issued; and
+  - (iii) before the relevant deadline under [section 205G(5)](#LMS1704849).
+
+**Publishing recognition of prescribed health practitioners and electronic means**
+
+(3) MSD must ensure that details of, and of any variation or revocation of, any recognition by MSD of prescribed health practitioners or electronic means for the purposes of subsection (2)(b) or (c), are published as soon as practicable—
+
+- (a) in the *Gazette*; and
+- (b) on an internet site that—
+  - (i) is maintained by, or on behalf of, the responsible department; and
+  - (ii) is publicly available free of charge.
+
+**Section also applies if relevant change in applicable medical circumstances**
+
+(4) This section also applies if MSD is satisfied from the updated medical evidence that MSD received for the medical evidence benefit that no relevant change in the applicable medical circumstances has occurred since whichever is the last to occur of the following dates:
+
+- (a) the date on which that benefit commenced:
+- (b) the date on which MSD last completed consideration of updated medical evidence that MSD received for that benefit.
+
+**Beneficiary remains entitled to medical evidence benefit and rate of benefit**
+
+(5) If this section applies under subsection (2) or (4), the beneficiary remains entitled to receive the following that the beneficiary received immediately before the medical review date:
+
+- (a) the medical evidence benefit:
+- (b) the rate of the medical evidence benefit.
+
+<details><summary>Amendment history</summary>
+
+- Section 205H: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1704851"></a>
+
+#### 205I Other specified provisions not limited
+
+(1) [Sections 205A to 205H](#LMS1704827) do not limit—
+
+- (a) [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old); or
+- (b) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
+- (c) [section 219](#DLM6783585) (general rule: benefit not payable while beneficiary absent from New Zealand); or
+- (d) the exceptions, or other contrary or related provisions, contained in regulations made under [section 436](#DLM6784008) (regulations: factors affecting benefits: absence from New Zealand); or
+- (e) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
+- (f) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
+- (g) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted); or
+- (h) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted); or
+- (i) [sections 325 to 330](#DLM6783802) (ending of benefits); or
+- (j) [Schedule 6](#DLM6784897) (information gathering, disclosure, and matching) and, in particular, [clause 2](#DLM6784901) (power to obtain information) of that schedule.
+
+(2) This section does not limit regulations made under [section 434A(1)(a)](#LMS1705030) excluding a beneficiary who is receiving a medical evidence benefit from requirements under [section 205A](#LMS1704827) because all or any provisions specified in subsection (1)(a) to (j) apply to the beneficiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 205I: inserted, on 30 November 2026, by [section 22](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612550) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 ### Factors affecting benefit: hospitalisation
 
@@ -6207,7 +7094,7 @@ In this subpart,—
 
 **Consequences of replacement sanction**
 
-(3) If a replacement sanction under [section 236(2](#DLM6783630)) is imposed under subsection (2),—
+(3) If a replacement sanction under [section 236(2)](#DLM6783630) is imposed under subsection (2),—
 
 - (a) P is no longer required to meet the requirements that apply to P under [section 236B(4)](#LMS1444299); and
 - (b) the replacement sanction under [section 236(2)](#DLM6783630) operates in the same way as any other reduction of the rate of P’s main benefit by half under section 236(2); and
@@ -8078,9 +8965,23 @@ This Part contains provisions on the following matters:
 
 #### 301 MSD decides whether to grant benefit
 
-MSD must, after a claim for a benefit is made (and, if applicable, inquired into under [section 298](#DLM6783766)), decide whether to grant the benefit.
+(1) MSD must, after a claim for a benefit is made (and, if applicable, inquired into under [section 298](#DLM6783766)), decide whether to grant the benefit.
+
+(2) This section is subject to—
+
+- (a) [section 27(6)](#DLM6783161) (which prevents MSD granting jobseeker support on the ground of a health condition, injury, or disability until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with [section 27](#DLM6783161)); and
+- (b) [section 36A(7)](#LMS1704660) (which prevents MSD granting a supported living payment on the ground of restricted work capacity or total blindness until MSD has received, from, or on behalf of, the applicant, a medical certificate or other medical evidence that complies with [section 36A](#LMS1704660)); and
+- (c) [section 41(5)](#DLM6783192) (which prevents MSD granting a supported living payment on the ground of caring for another person until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with [section 41](#DLM6783192)); and
+- (d) [section 80(5)](#DLM6783273) (which prevents MSD granting a child disability allowance for a child until MSD has received, from, or on behalf of, the applicant, a medical certificate or other medical evidence that complies with [section 80](#DLM6783273)); and
+- (e) [section 87A(4)](#LMS1704768) (which prevents MSD granting a disability allowance to or on account of a person until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with section 87A).
 
 1964 No 136 [s 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 301(2): inserted, on 30 November 2026, by [section 25](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612555) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783771"></a>
 
@@ -8101,7 +9002,21 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 - (a) grant the applicant a benefit of kind A, and commencing on the date on which it would have commenced if the inquiry had been completed before the benefit of kind B was granted; and
 - (b) cancel the benefit of kind B on that date.
 
+(4) This section is subject to—
+
+- (a) [section 27(6)](#DLM6783161) (which prevents MSD granting jobseeker support on the ground of a health condition, injury, or disability until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with section 27); and
+- (b) [section 36A(7)](#LMS1704660) (which prevents MSD granting a supported living payment on the ground of restricted work capacity or total blindness until MSD has received, from, or on behalf of, the applicant, a medical certificate or other medical evidence that complies with section 36A); and
+- (c) [section 41(5)](#DLM6783192) (which prevents MSD granting a supported living payment on the ground of caring for another person until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with section 41); and
+- (d) [section 80(5)](#DLM6783273) (which prevents MSD granting a child disability allowance for a child until MSD has received, from, or on behalf of, the applicant, a medical certificate or other medical evidence that complies with section 80); and
+- (e) [section 87A(4)](#LMS1704768) (which prevents MSD granting a disability allowance to or on account of a person until MSD has received, from, or on behalf of, the applicant, a medical certificate that complies with section 87A).
+
 1964 No 136 [s 12(1AA)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 302(4): inserted, on 30 November 2026, by [section 26](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612556) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
 
 <a id="DLM6783772"></a>
 
@@ -8222,7 +9137,7 @@ MSD must, after a claim for a benefit is made (and, if applicable, inquired into
 - (e) [section 88](#DLM6783284) (disability allowance: medical examination); or
 - (f) [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old); or
 - (g) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
-- (h) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (h) [sections 205A to 205I](#LMS1704827) (failure to provide updated medical evidence for medical evidence benefit); or
 - (i) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
 - (j) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
 - (k) [subpart 3A](#LMS1577256) of Part 6 (mandatory review of entitlement to, or rate of, specified benefit granted); or
@@ -8795,7 +9710,7 @@ In requiring information or answers under [section 310I](#LMS1629779) or [310K(3
 - (e) [section 88](#DLM6783284) (disability allowance: medical examination); or
 - (f) [subpart 18](#DLM6783313) of Part 2 (effect of child turning 18 years old); or
 - (g) [section 113](#DLM6783340) (beneficiary must notify change of circumstances); or
-- (h) sections 205A to 205I (failure to provide updated medical evidence for medical evidence benefit); or
+- (h) [sections 205A to 205I](#LMS1704827) (failure to provide updated medical evidence for medical evidence benefit); or
 - (i) [section 290](#DLM6783747) (offences: false statements, misleading, or attempting to mislead, to receive or continue to receive benefits); or
 - (j) [section 300](#DLM6783768) (information gathering, disclosure, and matching); or
 - (k) [subpart 3](#DLM6783773) of Part 6 (discretionary review of entitlement to, or rate of, benefit granted); or
@@ -12185,7 +13100,7 @@ This Part contains provisions on the following matters:
 
 **Part 2—Assistance**
 
-- (a) [sections 27](#DLM6783161), [28](#DLM6783163), [37](#DLM6783180), [41](#DLM6783192), [42](#DLM6783195), [80](#DLM6783273), [81](#DLM6783274), [88](#DLM6783284), [134](#DLM6783370), [164](#DLM6783433), [167](#DLM6783441), and [379](#DLM6783891) (prescription, for provision’s purposes, of health practitioners acting within their scope of practice (*see* the definition in [Schedule 2](#DLM6784375) of prescribed health practitioner)):
+- (a) [sections 27](#DLM6783161), [28](#DLM6783163), [36A](#LMS1704660), [37](#DLM6783180), [41](#DLM6783192), [42](#DLM6783195), [80](#DLM6783273), [81](#DLM6783274), [87A](#LMS1704768), [88](#DLM6783284), [134](#DLM6783370), [164](#DLM6783433), [167](#DLM6783441), and [379](#DLM6783891) (prescription, for provision’s purposes, of health practitioners acting within their scope of practice (*see* the definition in [Schedule 2](#DLM6784375) of prescribed health practitioner)):
 - (b) [section 35(2)(a)](#DLM6783176) (supported living payment: on ground of restricted work capacity or total blindness: when does person have restricted work capacity: period prescribed):
 - (c) [section 55(1)](#DLM6783217) (youth payment: incentive payments):
 - (d) [section 62(1)](#DLM6783234) (young parent payment: incentive payments):
@@ -12244,6 +13159,7 @@ This Part contains provisions on the following matters:
 
 <details><summary>Amendment history</summary>
 
+- Section 418(1)(a): amended, on 30 November 2026, by [section 37](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612629) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Section 418(1)(i): repealed, on 1 April 2020, by [section 7](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206292) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 418(1)(ia): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
 - Section 418(1)(ib): inserted, on 26 May 2025, by [section 59(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014399) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -12923,6 +13839,43 @@ A power in this Part to make any Orders in Council is not limited by any power o
 <details><summary>Amendment history</summary>
 
 - Section 434(4): inserted, on 28 October 2021, by [section 3](../2021/7-secondary-legislation-act-2021.md#LMS268932) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS1705030"></a>
+
+#### 434A Regulations: factors affecting benefits: beneficiary required to provide updated medical evidence
+
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- (a) excluding a beneficiary who is receiving a medical evidence benefit from requirements under [section 205A](#LMS1704827), for the purposes of section 205A(1)(d):
+- (b) deferring compliance with requirements under [section 205A](#LMS1704827)—
+  - (i) for the purposes of [section 205A(1)(e)](#LMS1704827); and
+  - (ii) under [section 205D(1)](#LMS1704844).
+
+(2) Regulations made under subsection (1)(a) may exclude the beneficiary from those requirements under [section 205A](#LMS1704827)—
+
+- (a) in circumstances specified in those regulations; and
+- (b) for a period that, for each particular circumstance specified,—
+  - (i) is specified in those regulations; and
+  - (ii) starts on the benefit’s medical review date; and
+  - (iii) does not exceed 52 weeks.
+
+(3) Regulations made under this section are secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+**Example**
+
+|  |  |  |
+| --- | --- | --- |
+| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
+| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
+| *This note is not part of the Act.* |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 434A: inserted, on 30 November 2026, by [section 38](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612631) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 
 </details>
 
@@ -15055,7 +16008,7 @@ The repeal or amendment, by [clause 80](#LMS353711), of any provisions does not 
 
 [Section 189(3)](#DLM6783504), as inserted by the [New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242765), does not apply in relation to a person who is qualified to receive (subject to the appropriate income test)—
 
-- (a) New Zealand superannuation at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424819) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (a) New Zealand superannuation at a rate specified in clause 1 of [Part 2](../2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (b) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 <details><summary>Amendment history</summary>
@@ -16169,8 +17122,8 @@ MSD is not required by the provisions specified in [clause 118(1)(a) to (c)](#LM
 (4) The transitional provisions or savings provisions prescribed by regulations made under subclause (1) may be provisions in addition to or instead of all or any of the following provisions as inserted by the amendment Act:
 
 - (a) [clauses 115 to 119](#LMS1630399) of this Part (provisions relating to amendments commencing on 1 July 2026):
-- (b) Part 15 (provisions relating to amendments commencing on 4 September 2026):
-- (c) Part 17 (provisions relating to amendments commencing on 30 November 2026).
+- (b) [Part 15](#LMS1667481) (provisions relating to amendments commencing on 4 September 2026):
+- (c) [Part 17](#LMS1705299) (provisions relating to amendments commencing on 30 November 2026).
 
 **What prescribed transitional provisions or savings provisions may do**
 
@@ -16340,6 +17293,80 @@ The amendments apply, on and after 2 November 2026, only to a relevant benefit�
 
 </details>
 
+<a id="LMS1705299"></a>
+
+## Part 17 Provisions relating to Social Security (Modernisation) Amendment Act 2026 amendments commencing on 30 November 2026
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 17: inserted, on 30 November 2026, by [section 63(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612763) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1705296"></a>
+
+#### 128 Definitions for this Part
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Social Security (Modernisation) Amendment Act 2026](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612367)
+
+**new provision** means a provision of this Act as that provision is amended, inserted, or replaced, at the start of 30 November 2026, by a provision—
+
+- (a) of the amendment Act; and
+- (b) that commences under [section 2(2)(b)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612406) of the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 128: inserted, on 30 November 2026, by [section 63(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612763) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1705297"></a>
+
+#### 129 Application of new provisions: general
+
+**General rule**
+
+(1) A new provision applies, on and after commencement, only to—
+
+- (a) a benefit, or other assistance, granted before commencement; and
+- (b) a benefit, or other assistance, granted at or after commencement.
+
+**Exceptions**
+
+(2) This clause is subject to [clause 130](#LMS1705298).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 129: inserted, on 30 November 2026, by [section 63(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612763) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
+<a id="LMS1705298"></a>
+
+#### 130 Application of new provisions about updated medical evidence
+
+**Clause applies only to new provisions about updated medical evidence**
+
+(1) This clause applies only to the new provisions that are—
+
+- (a) [sections 205A to 205I](#LMS1704827) (as inserted by the amendment Act); and
+- (b) about a failure to provide updated medical evidence for a medical evidence benefit.
+
+**Application to medical evidence benefit granted before commencement**
+
+(2) Those new provisions apply to a medical evidence benefit granted before commencement only on and after the first day after MSD is satisfied that the medical evidence benefit ceases to be supported by medical evidence—
+
+- (a) required under this Act as in force before commencement; and
+- (b) provided to MSD before commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 130: inserted, on 30 November 2026, by [section 63(a)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612763) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -16437,6 +17464,12 @@ In this Act, unless the context otherwise requires,—
   - (i) a person who has been granted a benefit; or
   - (ii) a person in respect of whom a benefit, or part of a benefit, has been granted; but
 - (b) is defined in [clause 13(6)](#DLM6784923) of Schedule 6 for the purposes of clause 13 of Schedule 6
+
+**beneficiary receiving a hospital rate of benefit** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
+
+**beneficiary receiving residential care subsidy** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
+
+**beneficiary receiving residential support subsidy** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
 
 **benefit**—
 
@@ -16585,6 +17618,23 @@ In this Act, unless the context otherwise requires,—
 - (b) is defined in [section 169](#DLM6783446) for the purposes of [section 164](#DLM6783433) and [167](#DLM6783441)
 
 **corresponding assistance** is defined in [clause 4](#DLM6784302) of Schedule 1 for the purposes of that clause
+
+**coverage**, of any medical certificate, medical evidence, or medical report, is defined—
+
+- (a) in [section 27(4)](#DLM6783161) for a medical certificate under section 27; and
+- (b) in [section 28(6)](#DLM6783163) for a medical report under section 28; and
+- (c) in [section 36A(5)](#LMS1704660) for—
+  - (i) a medical certificate under [section 36A](#LMS1704660); and
+  - (ii) other medical evidence under [section 36A(6)](#LMS1704660); and
+- (d) in [section 37(6)](#DLM6783180) for a medical report under section 37; and
+- (e) in [section 41(4)](#DLM6783192) for a medical certificate under section 41; and
+- (f) in [section 42(6)](#DLM6783195) for a medical report under section 42; and
+- (g) in [section 80(3)](#DLM6783273) for—
+  - (i) a medical certificate under [section 80](#DLM6783273); and
+  - (ii) other medical evidence under [section 80(4)](#DLM6783273); and
+- (h) in [section 81(6)](#DLM6783274) for a medical report under section 81; and
+- (i) in [section 87A(3)](#LMS1704768) for a medical certificate under section 87A; and
+- (j) in [section 88(6)](#DLM6783284) for a medical report under section 88
 
 **CPI** is defined in [section 453(6)](#DLM6784028) for the purposes of section 453
 
@@ -16825,6 +17875,8 @@ In this Act, unless the context otherwise requires,—
 - (a) means a hospital care institution as defined in [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; but
 - (b) in [sections 206](#DLM6783545) and [207](#DLM6783547), means a hospital operated by Health New Zealand within the meaning of [section 4](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575481) of the Healthy Futures (Pae Ora) Act 2022
 
+**hospital or residential care beneficiary** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
+
 **housing assistance** is defined in [section 108A(6)](#LMS1576990) for the purposes of section 108A
 
 **in a relationship**, for a person, means that the person is—
@@ -16926,7 +17978,11 @@ In this Act, unless the context otherwise requires,—
 
 **market rent** is defined in [clause 8(3)](#DLM6784823) of Schedule 3 for the purposes of clause 8 of Schedule 3
 
+**medical evidence benefit** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
+
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+**medical review date** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
 
 **Minister**, for the provisions of this Act, means (except so far as any other enactment overrides this definition) the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
 
@@ -17101,7 +18157,12 @@ In this Act, unless the context otherwise requires,—
 - (a) is defined in [section 310G(4)](#LMS1577272) for the purposes of section 310G; and
 - (b) is defined in [section 334(5)](#DLM6783816) for the purposes of section 334
 
-**prescribed health practitioner**, for a provision, means a health practitioner—
+**prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity** means the minimum period (that a person’s health condition, injury, or disability that restricts the person’s capacity for work is expected to continue for at least) that is—
+
+- (a) referred to in [section 35(2)(a)](#DLM6783176); and
+- (b) set out in regulations made under [section 418(1)(b)](#DLM6783988)
+
+**prescribed health practitioner** or **PHP**, for a provision, means a health practitioner—
 
 - (a) prescribed for the purposes of the provision by regulations made under [section 418(1)(a)](#DLM6783988); and
 - (b) acting within that person’s scope of practice
@@ -17163,7 +18224,10 @@ In this Act, unless the context otherwise requires,—
 
 **relevant change** is defined in [section 310N(2)](#LMS1629803) for the purposes of sections 310N and [310O](#LMS1629804)
 
-**relevant deadline** is defined in [section 310L(5)](#LMS1629799) for the purposes of section 310L(1), (3), (4), and (8)
+**relevant deadline**—
+
+- (a) is defined in [section 205G(5)](#LMS1704849) for the purposes of [section 205G(1) to (3) and (7)](#LMS1704849); and
+- (b) is defined in [section 310L(5)](#LMS1629799) for the purposes of [section 310L(1), (3), (4), and (8)](#LMS1629799)
 
 **relevant payment date** is defined in [section 71](#LMS4443) for the purposes of [subpart 11](#LMS4449) of Part 2 (winter energy payment), [section 220](#LMS4643), and [Part 8](#LMS4728) of Schedule 4
 
@@ -17348,6 +18412,8 @@ In this Act, unless the context otherwise requires,—
 
 **unresolved warrant notice** is defined in [section 211](#DLM6783562) for the purposes of [sections 209](#DLM6783555) and [212](#DLM6783564)
 
+**updated medical evidence** is defined in [section 205C](#LMS1704843) for the purposes of [sections 205A to 205I](#LMS1704827)
+
 **upskilling** means the non-financial sanction with that name imposed under [sections 232(2)(a)](#DLM6783617) and [236H](#LMS1551799)
 
 **veteran’s pension** means a veteran’s pension payable under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014
@@ -17469,6 +18535,9 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **applicable parent**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **automated electronic system**: replaced, on 1 July 2026, by [section 41(2)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **average ordinary time weekly earnings**: repealed, on 22 February 2024, by [section 7(1)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
+- Schedule 2 **beneficiary receiving a hospital rate of benefit**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **beneficiary receiving residential care subsidy**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **beneficiary receiving residential support subsidy**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **boarder**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **boarding house**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **C’s 18th birthday**: inserted, on 4 September 2026, by [section 41(6)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
@@ -17484,6 +18553,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **community spouse or partner**: inserted, on 26 November 2022, by [section 8](../2022/65-social-security-accommodation-supplement-amendment-act-2022.md#LMS787972) of the Social Security (Accommodation Supplement) Amendment Act 2022 (2022 No 65).
 - Schedule 2 **community work experience**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **contributions**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **coverage**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **CYPFA order or agreement** paragraph (a): amended, on 26 September 2026, by [section 60](../2026/65-oranga-tamariki-responding-to-serious-youth-offending-amendment-act-2026.md#LMS1007525) of the Oranga Tamariki (Responding to Serious Youth Offending) Amendment Act 2026 (2026 No 65).
@@ -17510,6 +18580,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **Guaranteed Childcare Assistance Payment Programme**: inserted, on 1 July 2026, by [section 41(8)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **hospital** paragraph (b): replaced, on 1 July 2022, by [section 104](../2022/30-pae-ora-healthy-futures-act-2022.md#LMS575632) of the Pae Ora (Healthy Futures) Act 2022 (2022 No 30).
 - Schedule 2 **hospital** paragraph (b): amended, on 10 July 2026, by [section 41(1)](../2026/40-healthy-futures-pae-ora-amendment-act-2026.md#LMS1453628) of the Healthy Futures (Pae Ora) Amendment Act 2026 (2026 No 40).
+- Schedule 2 **hospital or residential care beneficiary**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **housing assistance**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **incentive payment**: amended, on 22 February 2024, by [section 7(2)](../2024/3-social-security-benefits-adjustment-and-income-tax-minimum-family-tax-credit.md#LMS937104) of the Social Security (Benefits Adjustment) and Income Tax (Minimum Family Tax Credit) Amendment Act 2024 (2024 No 3).
 - Schedule 2 **income-related rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -17536,6 +18607,8 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **mandatory review deadline**: repealed, on 1 July 2026, by [section 41(9)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **market rent**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
+- Schedule 2 **medical evidence benefit**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **medical review date**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **mixed child support payment**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **money management**: inserted, on 26 May 2025, by [section 63(1)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **money management manner of payment**: repealed, on 26 May 2025, by [section 63(7)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
@@ -17552,12 +18625,14 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **parental income requirement provisions**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **premises**: repealed, on 2 March 2026, by [section 13(3)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **prescribed circumstances**: replaced, on 1 July 2026, by [section 41(10)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **prescribed general minimum restricting period for supported living payment on the ground of restricted work capacity**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **prescribed health practitioner** or **PHP** (previously **prescribed health practitioner**): amended, on 30 November 2026, by [section 41(4)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **principal temporary caregiver**: inserted, on 1 July 2021, by [section 6](../2021/25-social-security-financial-assistance-for-caregivers-amendment-act-2021.md#LMS475448) of the Social Security (Financial Assistance for Caregivers) Amendment Act 2021 (2021 No 25).
 - Schedule 2 **receiving carer**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **registered community housing provider**: replaced, on 2 March 2026, by [section 13(4)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **relevant benefit**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **relevant change**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
-- Schedule 2 **relevant deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **relevant deadline**: replaced, on 30 November 2026, by [section 41(5)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **relevant period**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **required information**: inserted, on 2 November 2026, by [section 11(1)](../2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md#LMS1607680) of the Social Security (Jobseeker Support and Accommodation Supplement) Amendment Act 2026 (2026 No 54).
 - Schedule 2 **review start deadline**: inserted, on 1 July 2026, by [section 41(11)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
@@ -17586,6 +18661,7 @@ The person’s obligation under [section 147(1)](#DLM6783388) to undertake and p
 - Schedule 2 **tenant**: replaced, on 2 March 2026, by [section 13(7)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
 - Schedule 2 **UCB beneficiary**: inserted, on 1 July 2023, by [section 37(1)](../2023/27-child-support-pass-on-acts-amendment-act-2023.md#LMS825370) of the Child Support (Pass On) Acts Amendment Act 2023 (2023 No 27).
 - Schedule 2 **universal review benefit**: inserted, on 1 July 2026, by [section 41(13)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
+- Schedule 2 **updated medical evidence**: inserted, on 30 November 2026, by [section 41(3)](../2026/27-social-security-modernisation-amendment-act-2026.md#LMS1612709) of the Social Security (Modernisation) Amendment Act 2026 (2026 No 27).
 - Schedule 2 **upskilling**: inserted, on 20 October 2025, by [section 63(6)](../2025/25-social-security-amendment-act-2025.md#LMS1014414) of the Social Security Amendment Act 2025 (2025 No 25).
 - Schedule 2 **week day**: inserted, on 11 March 2026, by [section 6(1)](../2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md#LMS1572751) of the Social Security (Accident Compensation and Calculation of Weekly Income) Amendment Act 2026 (2026 No 6).
 - Schedule 2 **weekly qualifying accommodation costs**: inserted, on 2 March 2026, by [section 13(2)](../2025/27-social-assistance-legislation-accommodation-supplement-and-income-related-rent.md#LMS1443018) of the Social Assistance Legislation (Accommodation Supplement and Income-related Rent) Amendment Act 2025 (2025 No 27).
@@ -19279,7 +20355,7 @@ For a person’s in-cycle payment or out-of-cycle payment, income charging start
 | 4 | To a person who has 1 or more dependent children and who is in a relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $305 a week, if the applicant resides in Area 1:<br>- (b) $220 a week, if the applicant resides in Area 2:<br>- (c) $160 a week, if the applicant resides in Area 3:<br>- (d) $120 a week, if the applicant resides in Area 4 |
 | 5 | To a person who has no dependent children and who is in a relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $235 a week, if the applicant resides in Area 1:<br>- (b) $155 a week, if the applicant resides in Area 2:<br>- (c) $105 a week, if the applicant resides in Area 3:<br>- (d) $80 a week, if the applicant resides in Area 4 |
 | 6 | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly qualifying accommodation costs exceeds 30% of the base rate, but not more than—<br>- (a) $165 a week, if the applicant resides in Area 1:<br>- (b) $105 a week, if the applicant resides in Area 2:<br>- (c) $80 a week, if the applicant resides in Area 3:<br>- (d) $70 a week, if the applicant resides in Area 4 |
-| 6A | The rate of accommodation supplement payable to a community spouse or partner (as defined in Schedule 2) is the rate in items 1 to 6 that would apply to them if they were single (and their other circumstances were unchanged). |  |
+| 6A | The rate of accommodation supplement payable to a community spouse or partner (as defined in [Schedule 2](#DLM6784375)) is the rate in items 1 to 6 that would apply to them if they were single (and their other circumstances were unchanged). |  |
 | 7 | In this Part,—<br>**accommodation income**, for a person (**P**) and a period, means the sum of—<br>- (a) all rent paid to P for the period by other persons (not being additional residents or boarders) residing at the premises at which P resides in consideration of the right to occupy those premises or a non-self-contained part of those premises (excluding any service costs, any arrears, and any rent that is income from a business carried on by P); and<br>- (b) 62% of all contributions received by P for the period from additional residents residing at the premises at which P resides (excluding any arrears); and<br>- (c) 62% of the total amount of all payments for board and lodgings at those premises made to P for the period by boarders residing at those premises (excluding any arrears and any payments that are income from a business carried on by P)<br>**dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid<br>**weekly qualifying accommodation costs**, for a person, means the greater of zero and the amount calculated in accordance with the following formula:<br>a × (1 − ((b + c + d) ÷ e)) − f<br>where—<br>*a* is the person’s weekly accommodation costs<br>*b* is,—<br>- (a) if the person does not use any separately identifiable part of the premises at which they reside primarily for business purposes, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person uses primarily for business purposes<br>*c* is,—<br>- (a) if the person does not let any self-contained part of the premises at which they reside to another person or other persons who reside at those premises, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each self-contained part of the premises at which the person resides that the person lets to another person or other persons who reside at those premises<br>*d* is,—<br>- (a) if the person does not let any separately identifiable part of the premises at which they reside to another person or other persons who do not reside at those premises, zero; or<br>- (b) if paragraph (a) does not apply, the sum of the areas of each separately identifiable part of the premises at which the person resides that the person lets to another person or other persons who do not reside at those premises<br>*e* is the total area of the premises at which the person resides<br>*f* is the person’s weekly accommodation income. |  |
 | 8 | For the purposes of [subpart 10](#DLM6783241) of Part 2 and of this Part of this schedule,— |  |
 |  | **Area 1** means the following parts of New Zealand (as on 26 June 2017 defined by the Government Statistician): |  |
@@ -22015,7 +23091,7 @@ In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [102C(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Section 151(2)](#DLM6783393) ensures the cost of an evidential drug test will be unable to be reimbursed to employers when the incurring of that cost was unnecessary because the person who failed a screening test waived the right to the evidential drug test. |
 | [120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [121](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Sections 247(2)](#DLM6783647) and [248(2)](#DLM6783648) vary ordinary sanctions rules by giving 50% protection (the reduction, suspension, cancellation, or non-entitlement period applies to only half the applicable rate of main benefit before any abatement on account of income) to people with dependent children, or sole parents, subject to a 13-week non-entitlement period under [sections 225](#DLM6783595) and [227](#DLM6783597). |
 | [125F(1) and (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | [Clause 16(1) and (2)(a)](#DLM6784932) of Schedule 6 (which relates to information disclosure for services to young people not in education or training) is extended to add an additional purpose to the list of purposes for which the chief executive of the Ministry of Education may provide specified information to MSD: assessing young people’s risk of long-term welfare dependency. (*See also* [section 2(6)(e)](#LMS41452) and [clauses 75(2)](#DLM6959023) and [76](#DLM6783264) of Schedule 1, which re-enact amendments equivalent to the latent amendments in [section 18(2) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
-| 171A | [Section 165](#DLM6783435) is about a young person aged 18 or 19 years who is receiving jobseeker support in the young person’s own right and who is at significant risk of long-term welfare dependency. [Section 168](#DLM6783443) is about a young person aged 18 or 19 years who is receiving jobseeker support as the spouse or partner of a person granted that benefit, or who is a work-tested spouse or partner of a specified beneficiary, and who is at significant risk of long-term welfare dependency. Sections 165 and 168 commence on a date appointed under [section 2(6)(a)](#LMS41452). They re-enact the latent section 171A to be inserted by section 32 of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016. (*See also* [sections 2(6)(b) to (e)](#LMS41452), [155](#DLM6783411), and [431](#DLM6784002) and [clauses 72 to 74](#LMS37859) and [75(1), (2), and (3)](#DLM6959023) of Schedule 1, and [sections 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), and [45 to 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
+| 171A | [Section 165](#DLM6783435) is about a young person aged 18 or 19 years who is receiving jobseeker support in the young person’s own right and who is at significant risk of long-term welfare dependency. [Section 168](#DLM6783443) is about a young person aged 18 or 19 years who is receiving jobseeker support as the spouse or partner of a person granted that benefit, or who is a work-tested spouse or partner of a specified beneficiary, and who is at significant risk of long-term welfare dependency. Sections 165 and 168 commence on a date appointed under [section 2(6)(a)](#LMS41452). They re-enact the latent section 171A to be inserted by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016. (*See also* [sections 2(6)(b) to (e)](#LMS41452), [155](#DLM6783411), and [431](#DLM6784002) and [clauses 72 to 74](#LMS37859) and [75(1), (2), and (3)](#DLM6959023) of Schedule 1, and [sections 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), and [45 to 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016.) |
 | [Schedule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), clauses 1(ba) and (c), 5A | A person to whom [section 30(1)(e)](#DLM6783167) (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies is treated as a single beneficiary for the purposes of clauses 1(e) and (f) and 6 of [Part 1](#DLM6784850) (jobseeker support) of Schedule 4 (rates of benefits) (*see also* [clause 8](#DLM6784310) of Schedule 1). |
 
 | **Old law** | **New law—identified change related to regulations** |
