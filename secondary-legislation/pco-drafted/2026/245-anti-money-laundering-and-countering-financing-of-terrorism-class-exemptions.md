@@ -10,7 +10,17 @@ gazetted: "2026-08-31"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/245/en/2026-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/245-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/245/en/2026-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2026
+
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 31 August 2026.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry of Justice.
 
 This notice is made by the Associate Minister of Justice under [section 157(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) after—
 
@@ -49,10 +59,17 @@ Note to compiler, each Part has an expiry clause.
 
 In the Schedule,—
 
-- (a) replace [Parts 1 to 4](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52478) with the Parts 1 to 4 set out in Part 1 of the Schedule of this notice; and
-- (b) replace [Parts 7 to 10](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52530) with the Parts 7 to 10 set out in Part 2 of the Schedule of this notice; and
-- (c) replace [Part 12](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52593) with the Part 12 set out in Part 3 of the Schedule of this notice; and
-- (d) replace [Part 15](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS462950) with the Part 15 set out in Part 4 of the Schedule of this notice.
+- (a) replace [Parts 1 to 4](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52478) with the Parts 1 to 4 set out in [Part 1](#LMS1646902) of the Schedule of this notice; and
+- (aa) replace [Parts 5](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52512) and [6](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52527) with the Parts 5 and 6 set out in [Part 1A](#LMS1704719) of the Schedule of this notice; and
+- (b) replace [Parts 7 to 10](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52530) with the Parts 7 to 10 set out in [Part 2](#LMS1646957) of the Schedule of this notice; and
+- (c) replace [Part 12](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52593) with the Part 12 set out in [Part 3](#LMS1646962) of the Schedule of this notice; and
+- (d) replace [Part 15](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS462950) with the Part 15 set out in [Part 4](#LMS1646975) of the Schedule of this notice.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(aa): inserted, on 1 December 2026, by [clause 4](346-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1697523) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2026 Amendment Notice 2026 (SL 2026/346).
+
+</details>
 
 <a id="LMS1646976"></a>
 
@@ -221,6 +238,147 @@ In the Schedule,—
 >   - (b) any benefits of requiring compliance with the Act are not justified given the associated costs owing to the low money laundering and terrorism financing risks raised by the authorised transactions conducted by PAYE intermediaries and the significant compliance costs that would arise in the absence of this exemption.
 > - (5) This exemption comes into force on 31 December 2026.
 > - (6) This exemption will expire at the close of 30 December 2028.
+
+<a id="LMS1704719"></a>
+
+## Part 1A Parts 5 and 6 of Schedule replaced
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 1A: inserted, on 1 December 2026, by [clause 5](346-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1697524) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2026 Amendment Notice 2026 (SL 2026/346).
+
+</details>
+
+> ## Part 5 Reporting entities whose customers are licensed managing intermediaries
+>
+> - (1) As the Associate Minister of Justice, and pursuant to section 157 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include licensed managing intermediaries and LMI customers from carrying out the following requirements in respect of those customers:
+>   - (a) the requirement to conduct standard customer due diligence under sections 14 to 17 of the Act:
+>   - (b) in relation to customers who are LMI customers only, the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under sections 23 and 24(1) of the Act on any beneficial owner of the customer:
+>   - (c) the requirement to conduct enhanced customer due diligence, under sections 23 to 25 of the Act, in circumstances where—
+>     - (i) the customer is a trust; and
+>     - (ii) the reporting entity is only required to conduct enhanced customer due diligence because section 22(1)(a)(i) or (b)(i) of the Act applies.
+> - (2) In this exemption,—
+>
+>   **financial advice provider** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+>
+>   **licensed managing intermediary** means any of the following:
+>
+>   - (a) an NBDT (as defined in section 5 of the Non-bank Deposit Takers Act 2013) holding an NBDT licence granted under section 17 of that Act:
+>   - (b) a registered scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013):
+>   - (c) a person, other than a financial advice provider, who holds, or is authorised to provide services under, a licence under Part 6 of the Financial Markets Conduct Act 2013:
+>   - (d) a financial advice provider who—
+>     - (i) holds, or is authorised to provide services under, a licence under Part 6 of the Financial Markets Conduct Act 2013; and
+>     - (ii) is a reporting entity under regulation 16 of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011:
+>   - (e) a supervisor or statutory supervisor holding a licence under section 10 of the Financial Markets Supervisors Act 2011:
+>   - (f) an FMA appointee (as defined in sections 22(2) and 37(1) of the Financial Markets Supervisors Act 2011)
+>
+>   **LMI customer** means a person—
+>
+>   - (a) that is a customer of a licensed managing intermediary; and
+>   - (b) on whose behalf a transaction is conducted by the licensed managing intermediary giving instructions to the reporting entity (whether alone or together with the person); and
+>   - (c) to whom the reporting entity provides a facility in the name of the person for the purposes of acting on those instructions.
+> - (3) If a customer of a reporting entity is a licensed managing intermediary that is exempt from any of sections 10 to 71 of the Act, this exemption does not apply to the reporting entity to the extent of that exemption.
+> - (4) In respect of a customer that is a licensed managing intermediary, this exemption is made subject to the following conditions:
+>   - (a) the reporting entity must conduct simplified customer due diligence on the licensed managing intermediary in respect of which the exemption is relied on; and
+>   - (b) the reporting entity must conduct enhanced customer due diligence on a customer in accordance with section 22A(2) of the Act if the customer conducts a transaction to which section 22A of the Act applies; and
+>   - (c) the reporting entity must take reasonable steps to verify that a customer in respect of which this exemption is relied on is a licensed managing intermediary (for example, by checking a register kept by the Registrar of Financial Service Providers); and
+>   - (d) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
+> - (5) In respect of an LMI customer, this exemption is made subject to the following conditions:
+>   - (a) the reporting entity must conduct simplified customer due diligence on a licensed managing intermediary that provides 1 or more financial services to the LMI customer in connection with the services provided by the reporting entity to the LMI customer, as if the licensed managing intermediary were the customer of the reporting entity in relation to those services; and
+>   - (b) the reporting entity must conduct enhanced customer due diligence on an LMI customer in accordance with section 22A(2) of the Act if the reporting entity is instructed to conduct a transaction in respect of an LMI customer to which section 22A of the Act applies; and
+>   - (c) the reporting entity—
+>     - (i) must obtain written confirmation, signed by a senior manager of the licensed managing intermediary, that the LMI customer is a customer of the licensed managing intermediary; and
+>     - (ii) must obtain written confirmation that the licensed managing intermediary has undertaken customer due diligence on the LMI customer as required under the Act; but
+>     - (iii) is not required to verify a written confirmation obtained under subparagraphs (i) and (ii) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
+>   - (d) the reporting entity must comply with any requests from its AML/CFT supervisors for the name of 1 or more LMI customers in respect of which the exemption is relied on.
+> - (6) This exemption has been granted for the following reasons:
+>   - (a) there is a low risk of money laundering or terrorism financing in respect of transactions relating to licensed managing intermediaries and LMI customers because licensed managing intermediaries operate within a heavily regulated environment; and
+>   - (b) the requirement for a reporting entity to conduct standard customer due diligence on a licensed managing intermediary or an LMI customer may lead to duplication of customer due diligence obligations; and
+>   - (c) the requirement for a reporting entity to conduct customer due diligence on all beneficial owners of a licensed managing intermediary—
+>     - (i) has associated costs, may give rise to privacy concerns, and may deter international investment; and
+>     - (ii) is out of proportion to the risk of money laundering and terrorism financing posed by licensed managing intermediaries.
+> - (7) This exemption comes into force on 31 December 2026.
+> - (8) This exemption will expire at the close of 31 December 2027.
+>
+> ## Part 6 Reporting entities whose customers are specified managing intermediaries
+>
+> - (1) As the Associate Minister of Justice, and pursuant to section 157 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include specified managing intermediaries from carrying out, in respect of those customers, the requirement to conduct enhanced customer due diligence, under sections 23 to 25 of the Act, in circumstances where—
+>   - (a) the customer is a trust; and
+>   - (b) the reporting entity is only required to conduct enhanced customer due diligence because section 22(1)(a)(i) or (b)(i) of the Act applies.
+> - (2) As the Associate Minister of Justice, and pursuant to section 157 of the Act, I exempt those reporting entities (other than those described in clause 3) whose customers include SMI customers from carrying out the following requirements in respect of those customers:
+>   - (a) the requirement to conduct customer due diligence, under section 11(1)(b) of the Act, on any beneficial owner of a customer:
+>   - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under sections 23 and 24(1) of the Act on any beneficial owner of the customer:
+>   - (c) the requirement to conduct enhanced customer due diligence, under sections 23 to 25 of the Act, in circumstances where—
+>     - (i) the customer is a trust; and
+>     - (ii) the reporting entity is only required to conduct enhanced customer due diligence because section 22(1)(a)(i) or (b)(i) of the Act applies.
+> - (3) This exemption does not apply to reporting entities who are operators of a money or value transfer service (other than registered banks) in respect of customers who are SMI customers.
+> - (4) In this exemption,—
+>
+>   **foreign financial institution** means a financial institution that—
+>
+>   - (a) has its principal place of business in an overseas jurisdiction with sufficient AML/CFT systems and measures in place; and
+>   - (b) is supervised for AML/CFT purposes
+>
+>   **licensed managing intermediary** means any of the following:
+>
+>   - (a) an NBDT (as defined in section 5 of the Non-bank Deposit Takers Act 2013) holding an NBDT licence granted under section 17 of that Act:
+>   - (b) a registered scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013):
+>   - (c) a person who holds, or is authorised to provide services under, a licence under Part 6 of the Financial Markets Conduct Act 2013:
+>   - (d) a supervisor or statutory supervisor holding a licence under section 10 of the Financial Markets Supervisors Act 2011:
+>   - (e) an FMA appointee (as defined in sections 22(2) and 37(1) of the Financial Markets Supervisors Act 2011)
+>
+>   **managed investment scheme** has the same meaning as in section 9 of the Financial Markets Conduct Act 2013
+>
+>   **manager** has the same meaning as in section 6(1) of the Financial Markets Conduct Act 2013
+>
+>   **operator of a money or value transfer service** means a person to whom section 5(1)(f) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 applies
+>
+>   **senior manager** means,—
+>
+>   - (a) in relation to a financial institution to which the Act applies, a senior manager to whom a reporting entity’s AML/CFT compliance officer must report under section 56(4) of the Act:
+>   - (b) in relation to a foreign financial institution, a person holding a comparable position to a senior manager (as defined in paragraph (a)):
+>   - (c) in relation to a managed investment scheme, a senior manager (as defined in paragraph (a) or (b)) of the specified managing intermediary that is the manager, or a trustee, of that scheme
+>
+>   **SMI customer** means a person—
+>
+>   - (a) that is a customer of a specified managing intermediary; and
+>   - (b) on whose behalf a transaction is conducted by the specified managing intermediary giving instructions to the reporting entity (whether alone or together with the person); and
+>   - (c) to whom the reporting entity provides a facility in the name of the person for the purpose of acting on those instructions
+>
+>   **specified managing intermediary**—
+>
+>   - (a) means any of the following:
+>     - (i) a financial institution to which the Act applies:
+>     - (ii) a foreign financial institution:
+>     - (iii) a managed investment scheme, the manager or a trustee of which is a person described in subparagraph (i) or (ii); but
+>   - (b) excludes a licensed managing intermediary.
+> - (5) In respect of a customer that is a specified managing intermediary, this exemption is made subject to the following conditions:
+>   - (a) the reporting entity must conduct enhanced customer due diligence on the customer in accordance with section 22A(2) of the Act if the customer conducts a transaction to which section 22A of the Act applies; and
+>   - (b) the reporting entity—
+>     - (i) must obtain written confirmation, signed by a senior manager of the customer, to the effect that the customer (or, if the customer is a managed investment scheme, the specified managing intermediary that is the manager or a trustee of that scheme)—
+>       - (A) has an AML/CFT programme (or a foreign equivalent); and
+>       - (B) has its principal place of business in a jurisdiction with sufficient AML/CFT systems and measures in place; and
+>       - (C) is supervised for AML/CFT purposes; and
+>       - (D) is conducting customer due diligence in accordance with the Act (or its foreign equivalent); but
+>     - (ii) is not required to verify a written confirmation obtained under subparagraph (i) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
+>   - (c) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
+> - (6) In respect of an SMI customer, this exemption is made subject to the following conditions:
+>   - (a) clause 2(a) and (b) may not be relied on in respect of an SMI customer that has effective control, or owns more than 25%, of the specified managing intermediary; and
+>   - (b) the reporting entity must conduct enhanced due diligence on an SMI customer in accordance with section 22A(2) of the Act if the SMI customer conducts a transaction to which section 22A of the Act applies; and
+>   - (c) the reporting entity—
+>     - (i) must obtain written confirmation, signed by a senior manager of the specified managing intermediary, to the effect that the specified managing intermediary—
+>       - (A) has an AML/CFT programme (or foreign equivalent); and
+>       - (B) has its principal place of business in a jurisdiction with sufficient AML/CFT systems and measures in place; and
+>       - (C) is supervised for AML/CFT purposes; and
+>       - (D) is conducting customer due diligence in accordance with the Act (or its foreign equivalent); but
+>     - (ii) is not required to verify a written confirmation obtained under subparagraph (i) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
+>   - (d) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more SMI customers in respect of which the exemption is relied on.
+> - (7) This exemption has been granted because the requirement for a reporting entity to conduct customer due diligence on all beneficial owners of a specified managing intermediary or on all SMI customers—
+>   - (a) may lead to duplication of customer due diligence obligations; and
+>   - (b) has associated costs, may give rise to privacy concerns, and may deter international investment; and
+>   - (c) is out of proportion to the risk of money laundering and terrorism financing posed.
+> - (8) This exemption comes into force on 31 December 2026.
+> - (9) This exemption will expire at the close of 31 December 2027.
 
 <a id="LMS1646957"></a>
 
@@ -459,55 +617,22 @@ Dated at Wellington this 25th day of August 2026.
 
 Hon Nicole McKee,<br>Associate Minister of Justice.
 
-<a id="LMS1646980"></a>
+**Notes**
 
-## Explanatory note
+### 1 General
 
-**This note is not part of the notice but is intended to indicate its general effect.**
+This is a consolidation of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2026 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
 
-This notice, which comes into force on 31 December 2026, amends the [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52465) (the **principal notice**). This notice amends the [Schedule](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52610) of the principal notice to reissue the following Parts, which grant exemptions (**class exemptions**) from certain provisions of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**):
+### 2 Legal status
 
-- [Part 1](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52478) (bodies corporate and body corporate managers):
-- [Part 2](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52482) (Public Trust, Māori Trustee, and trustee companies):
-- [Part 3](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52500) (services provided in relation to certain retirement schemes):
-- [Part 4](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52506) (PAYE intermediaries):
-- [Part 7](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52530) (shared compliance officer for members of designated business group):
-- [Part 8](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52550) (financial advice providers arranging for relevant services to be provided for retirement schemes):
-- [Part 9](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52570) (specified employee security purchase schemes):
-- [Part 10](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52586) (specified securities investment schemes):
-- [Part 12](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52593) (statutory supervisors of retirement villages):
-- [Part 15](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS462950) (barristers sole).
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
 
-The class exemptions under those Parts expire on 31 December 2026. This amendment notice replaces those Parts to reissue those exemptions. *[Parts 1](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52478)*, *[4](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52506)*, *[10](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52586)*, and *[15](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS462950)* expire at the close of 30 December 2028, and the remainder of the new class exemptions will expire at the close of 30 December 2031.
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
 
-The class exemptions contained in this amendment notice are identical to those currently contained in the principal notice, except—
+### 3 Editorial and format changes
 
-- WSP Downer Retirement Scheme (SCH11472) is no longer a specified retirement scheme in *new Part 3*, as that retirement scheme is no longer operational; and
-- this amendment notice makes minor changes to the wording of the class exemptions.
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
-Other class exemptions have not been reissued and will expire on 31 December 2026. The following Parts of the [Schedule](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52610) of the principal notice have not been reissued:
+### 4 Amendments incorporated in this consolidation
 
-- [Part 5](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52512) (reporting entities whose customers are licensed managing intermediaries):
-- [Part 6](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52527) (reporting entities whose customers are specified managing intermediaries):
-- [Part 11](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52589) (casino loyalty schemes):
-- [Part 13](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS52609) (designated issuers that issue debt securities to specified subscribers through intermediaries):
-- [Part 14](../2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS462855) (transactions of tax pooling intermediaries).
-
-**Consistency with principles of responsible regulation**
-
-The Ministry of Justice provided the following documents relating to its review of this secondary legislation, and its process for developing it, for consistency with the principles of responsible regulation under the [Regulatory Standards Act 2025](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016438):
-
-- a consistency accountability statement on 3 August 2026:
-- a summary of underpinning analysis on 3 August 2026.
-
-Copies of those documents can be found at—
-
-- https://www.justice.govt.nz/justice-sector-policy/regulatory-stewardship/consistency-accountability-statements-and-related-documents/
-
-The Ministry of Justice considers that a statement from the maker under [section 14(1)(b)](../../../act/public/2025/68-regulatory-standards-act-2025.md#LMS1016717) of the Regulatory Standards Act 2025 is not required for this secondary legislation.
-
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 31 August 2026.
-
-This notice is administered by the Ministry of Justice.
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2026 Amendment Notice 2026](346-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS1697517) (SL 2026/346)
