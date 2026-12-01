@@ -10,9 +10,9 @@ gazetted: "2020-08-06"
 
 # Commodity Levies (Milksolids) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/181/en/2021-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/181-commodity-levies-milksolids-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/181/en/2026-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2021
+**Version as at:** 1 December 2026
 
 Patsy Reddy, Governor-General
 
@@ -22,11 +22,19 @@ At Wellington this 3rd day of August 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 6 August 2020.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Milksolids) Order 2020: revoked, on 1 December 2026, by [clause 24](../2026/213-commodity-levies-milksolids-order-2026.md#LMS1637377) of the Commodity Levies (Milksolids) Order 2026 (SL 2026/213).
+
+</details>
 
 This order is made under [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673)—
 
@@ -508,10 +516,6 @@ Before this order, a levy was imposed on milksolids by the [Commodity Levies (Mi
 
 This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 31 December 2021, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. If this order is confirmed, it will be revoked on 30 November 2026 (the day before the sixth anniversary of the date on which it came into force), unless it is extended under [section 13(2)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 6 August 2020.
-
 **Notes**
 
 ### 1 General
@@ -529,5 +533,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Commodity Levies (Milksolids) Order 2026 (SL 2026/213): [clause 24](../2026/213-commodity-levies-milksolids-order-2026.md#LMS1637377)
 
 Subordinate Legislation Confirmation Act 2021 (2021 No 56): [section 8(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/56-subordinate-legislation-confirmation-act-2021.md)
