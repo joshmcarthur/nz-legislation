@@ -10,11 +10,13 @@ gazetted: "2021-10-20"
 
 # Financial Markets Conduct (Equine Bloodstock) Exemption Notice 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/319/en/2025-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/319-financial-markets-conduct-equine-bloodstock-exemption-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/319/en/2026-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2025
+**Version as at:** 1 December 2026
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 20 October 2021.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -112,19 +114,37 @@ An exemption granted under [clause 9(2)](https://github.com/joshmcarthur/nz-legi
 
 #### 6 Exemptions for equity securities
 
-Every specified issuer (**A**) is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of any equity securities of which A is the issuer.
+<details><summary>Amendment history</summary>
+
+- Clause 6: revoked, on the close of 30 November 2026, by [clause 3](#LMS564510).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS564530"></a>
 
 #### 7 Exemptions for managed investment products
 
-Every specified issuer (**A**) is exempted from [Parts 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) and [4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act in respect of any specified managed investment products of which A is the issuer.
+<details><summary>Amendment history</summary>
+
+- Clause 7: revoked, on the close of 30 November 2026, by [clause 3](#LMS564510).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS564531"></a>
 
 #### 8 Offers made in reliance on this notice are not regulated offers
 
-An offer of financial products made in reliance on [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/289-financial-markets-conduct-equine-bloodstock-exemption-notice-2016.md) or [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/289-financial-markets-conduct-equine-bloodstock-exemption-notice-2016.md) of this notice is not a regulated offer.
+<details><summary>Amendment history</summary>
+
+- Clause 8: revoked, on the close of 30 November 2026, by [clause 3](#LMS564510).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS564532"></a>
 
@@ -171,10 +191,6 @@ As such, the FMA is satisfied that—
 - the granting of the exemptions is desirable in order to promote the purposes of the FMC Act, specifically to avoid unnecessary compliance costs and to promote flexibility in financial markets; and
 - as the exemptions would be available only to issuers that are required to comply with the codes of practice of either New Zealand Thoroughbred Racing Incorporated or Harness Racing New Zealand Incorporated made under the [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md#LMS291909), the exemptions are not broader than reasonably necessary to address the matters that gave rise to them.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 20 October 2021.
-
 **Notes**
 
 ### 1 General
@@ -194,3 +210,5 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 ### 4 Amendments incorporated in this consolidation
 
 Regulatory Systems (Economic Development) Amendment Act 2025 (2025 No 11): [section 106(2)](../../../act/public/2025/11-regulatory-systems-economic-development-amendment-act-2025.md#LMS676715)
+
+Financial Markets Conduct (Equine Bloodstock) Exemption Notice 2021 (LI 2021/319): [clause 3](#LMS564510)
