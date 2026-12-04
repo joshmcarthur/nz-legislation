@@ -10,13 +10,17 @@ gazetted: "2026-06-25"
 
 # Local Government Elected Members (2026/27) Determination 2026
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/196/en/2026-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/196-local-government-elected-members-2026-27-determination-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/196/en/2026-12-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2026
+**Version as at:** 4 December 2026
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 25 June 2026.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
+
+This determination is administered by the Remuneration Authority.
 
 This determination is made by the Remuneration Authority under the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of [Schedule 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175643) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule.
 
@@ -1313,10 +1317,10 @@ The governance remuneration pool for the Grey District Council is $368,138. *See
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 200,077 |
-| Deputy Mayor | 135,146 |
-| Committee Chair (5) | 123,000 |
-| Committee Deputy Chair (3) | 114,000 |
-| Councillor with no additional responsibilities | 96,000 |
+| Deputy Mayor | 135,787 |
+| Committee Chair (4) | 123,643 |
+| Committee Deputy Chair (4) | 114,643 |
+| Councillor with no additional responsibilities | 96,643 |
 | Councillor (minimum allowable remuneration) | 92,479 |
 
 **Example**
@@ -3105,6 +3109,7 @@ The governance remuneration pool for the Whangarei District Council is $1,030,36
 <details><summary>Amendment history</summary>
 
 - Schedule Part 2 Auckland Council: amended (with effect on 5 August 2026), on 27 August 2026, by [clause 4](243-local-government-elected-members-2026-27-amendment-determination-2026.md#LMS1660662) of the Local Government Elected Members (2026/27) Amendment Determination 2026 (SL 2026/243).
+- Schedule Part 2 Hamilton City Council: amended (with effect on 20 August 2026), on 4 December 2026, by [clause 4(1)](351-local-government-elected-members-2026-27-amendment-determination-no-2-2026.md#LMS1702635) of the Local Government Elected Members (2026/27) Amendment Determination (No 2) 2026 (SL 2026/351).
 
 </details>
 
@@ -3122,6 +3127,7 @@ Wynand du Plessis,<br>Member.
 
 **The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- Local Government Elected Members (2026/27) Amendment Determination (No 2) 2026
 - Local Government Elected Members (2026/27) Amendment Determination 2026
 
 **This memorandum is not part of the determination but is intended to indicate its general effect.**
@@ -3153,11 +3159,8 @@ The governance remuneration pools for the majority of local authorities are main
 
 **The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- Local Government Elected Members (2026/27) Amendment Determination (No 2) 2026
 - Local Government Elected Members (2026/27) Amendment Determination 2026
-
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 25 June 2026.
 
 **Notes**
 
@@ -3176,5 +3179,7 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Local Government Elected Members (2026/27) Amendment Determination (No 2) 2026](351-local-government-elected-members-2026-27-amendment-determination-no-2-2026.md#LMS1702627) (SL 2026/351)
 
 [Local Government Elected Members (2026/27) Amendment Determination 2026](243-local-government-elected-members-2026-27-amendment-determination-2026.md#LMS1660655) (SL 2026/243)
