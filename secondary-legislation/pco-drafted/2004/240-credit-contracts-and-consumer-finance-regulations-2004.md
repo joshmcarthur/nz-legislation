@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2026-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2026-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 5 December 2026
 
 Silvia Cartwright, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 9th day of August 2004
 
 Present:<br>Her Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 12 August 2004.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -1297,8 +1299,8 @@ Note: For the purpose of this example only, calculations have been rounded to 9 
 
 For the purposes of [section 34](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212779) of the Act—
 
-- (a) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a consumer credit contract other than a revolving credit contract is set out in [form 1](#LMS1631479) of Schedule 2:
-- (b) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a revolving credit contract is set out in [form 2](#LMS1631480) of Schedule 2:
+- (a) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a consumer credit contract other than a revolving credit contract is set out in [form 1](#LMS1705659) of Schedule 2:
+- (b) the model disclosure statement that may be used for the disclosure of information under [section 17(1)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) of the Act for a revolving credit contract is set out in [form 2](#LMS1705660) of Schedule 2:
 - (c) the model disclosure statements in [Schedule 2](#DLM278413) must be used in accordance with [regulations 13 to 16](#DLM277795).
 
 <details><summary>Amendment history</summary>
@@ -1867,15 +1869,17 @@ A lender is exempt from the application of [section 9C(3)(a)(i)](../../../act/pu
 
 <a id="LMS986339"></a>
 
-#### 18L Exemption for certain BNPL contracts from requirement under section 17 to give written notice of right to cancel contract under section 27
+#### 18L Exemption for certain BNPL contracts from requirement under section 17 to give written notice of rights to cancel under section 27 or 27A
 
-(1) A lender is exempt from the requirement of [section 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) and paragraph (s) of [Schedule 1](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543) of the Act to give written notice of the right to cancel the contract under [section 27](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212771) of the Act, if the contract is a BNPL contract.
+(1) A lender is exempt from the requirement of [section 17](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212757) and paragraph (s) of [Schedule 1](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213543) of the Act to give written notice of the right to cancel the contract under [section 27](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212771) of the Act (or to cancel a repayment waiver or an extended warranty under [section 27A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1705356) of the Act), if the contract is a BNPL contract.
 
 (2) However, the exemption applies only if the lender discloses details of its cancellation policy to the borrower.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 18L: inserted, on 2 September 2024, by [regulation 6](../2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md#LMS881887) of the Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023 (SL 2023/221).
+- Regulation 18L heading: amended, on 5 December 2026, by [regulation 8(1)](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622692) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+- Regulation 18L(1): amended, on 5 December 2026, by [regulation 8(2)](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622692) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
@@ -2413,11 +2417,11 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+- Schedule 2: replaced, on 5 December 2026, by [regulation 9](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622693) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
-<a id="LMS1631479"></a>
+<a id="LMS1705659"></a>
 
 ### 1 Disclosure statement for consumer credit contracts (other than revolving credit contracts)
 
@@ -2621,7 +2625,7 @@ Statements will be provided \[*specify frequency, eg, monthly*\].
 
 ###### \*Description of security interest(s)
 
-\*Property that is (or will be) subject to a security interest: \[*clearly describe the property*\].
+\*Property that is (or will be) subject to a security interest: \[*clearly describe the property (including, to the extent that the property is consumer goods, information that specifically identifies the consumer goods). Consumer goods are specifically identified if there is an adequate description of the goods by item that enables the goods to be identified and it is insufficient to merely describe the goods by kind.*\].
 
 \*Nature of the security interest: \[*clearly explain the nature of the security interest*\].
 
@@ -2759,6 +2763,44 @@ A cancellation charge will/will not\* be imposed.
 | --- |
 | \*Delete if no cancellation charge will be imposed. |
 
+###### \*Right to cancel repayment waiver or extended warranty
+
+|  |
+| --- |
+| \*Delete this **Right to cancel repayment waiver or extended warranty** part of the form if the contract does not involve a repayment waiver or an extended warranty (or there is otherwise no right to cancel under [section 27A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1705356) of the Act). |
+
+You are also entitled to cancel the \[*specify repayment waiver or extended warranty (or both)*\] by giving notice to the creditor.
+
+###### Time limits for cancellation
+
+\*You must give notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] within 5 working days of the statement date on the front of this document.
+
+|  |
+| --- |
+| \*Delete if the disclosure is not made in person and on the statement date. |
+
+\*You must give notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] within \[*specify 5, 7, or 9*\] working days of \[*date document is given, emailed or otherwise made available in electronic form, or posted to the debtor*\].
+
+|  |
+| --- |
+| \*Delete if the disclosure is made in person and on the statement date. |
+
+Saturdays, Sundays, and national public holidays are not counted as working days.
+
+###### How to cancel
+
+To cancel, you must give the creditor written notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] by—
+
+- giving notice to the creditor or an employee or agent of the creditor; or
+- posting the notice to the creditor or an agent of the creditor; or
+- emailing the notice to the creditor’s email address (if specified on the front of this disclosure statement); or
+- sending the notice to the creditor’s fax number (if specified on the front of this disclosure statement); or
+- \[*specify other means of giving notice by way of an electronic communication (if any)*\].
+
+###### What you may have to pay if you cancel
+
+If you cancel the \[*specify repayment waiver or extended warranty (or both)*\], the creditor can charge you the amount of any reasonable expenses the creditor had to pay in connection with the \[*specify repayment waiver or extended warranty (or both)*\] and its cancellation.
+
 ###### What to do if you suffer unforeseen hardship
 
 If you are unable reasonably to keep up your payments or other obligations because of illness, injury, loss of employment, the end of a relationship, or other reasonable cause, you may be able to apply to the creditor for a hardship variation.
@@ -2803,11 +2845,11 @@ Do this as soon as possible. If you leave it for too long, the creditor may not 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 1: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+- Schedule 2 form 1: replaced, on 5 December 2026, by [regulation 9](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622693) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
-<a id="LMS1631480"></a>
+<a id="LMS1705660"></a>
 
 ### 2 Disclosure statement for revolving credit contracts
 
@@ -2971,7 +3013,7 @@ Your credit contract may allow the creditor to vary those fees and charges.
 
 ###### \*Description of security interest(s)
 
-\*Property that is (or will be) subject to a security interest: \[*clearly describe the property*\].
+\*Property that is (or will be) subject to a security interest: \[*clearly describe the property (including, to the extent that the property is consumer goods, information that specifically identifies the consumer goods). Consumer goods are specifically identified if there is an adequate description of the goods by item that enables the goods to be identified and it is insufficient to merely describe the goods by kind.*\].
 
 \*Nature of the security interest: \[*clearly explain the nature of the security interest*\].
 
@@ -3061,6 +3103,44 @@ If you cancel the credit contract, the creditor can charge you—
 | †Delete if the credit contract involves a credit sale. |
 | ‡Delete if not applicable. |
 
+###### \*Right to cancel repayment waiver or extended warranty
+
+|  |
+| --- |
+| \*Delete this **Right to cancel repayment waiver or extended warranty** part of the form if the contract does not involve a repayment waiver or an extended warranty (or there is otherwise no right to cancel under [section 27A](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#LMS1705356) of the Act). |
+
+You are also entitled to cancel the \[*specify repayment waiver or extended warranty (or both)*\], by giving notice to the creditor.
+
+###### Time limits for cancellation
+
+\*You must give notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] within 5 working days of the statement date on the front of this document.
+
+|  |
+| --- |
+| \*Delete if the disclosure is not made in person and on the statement date. |
+
+\*You must give notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] within \[*specify 5, 7, or 9*\] working days of \[*date document is given, emailed or otherwise made available in electronic form, or posted to the debtor*\].
+
+|  |
+| --- |
+| \*Delete if the disclosure is made in person and on the statement date. |
+
+Saturdays, Sundays, and national public holidays are not counted as working days.
+
+###### How to cancel
+
+To cancel, you must give the creditor written notice that you intend to cancel the \[*specify repayment waiver or extended warranty (or both)*\] by—
+
+- giving notice to the creditor or an employee or agent of the creditor; or
+- posting the notice to the creditor or an agent of the creditor; or
+- emailing the notice to the creditor’s email address (if specified on the front of this disclosure statement); or
+- sending the notice to the creditor’s fax number (if specified on the front of this disclosure statement); or
+- \[*specify other means of giving notice by way of an electronic communication (if any)*\].
+
+###### What you may have to pay if you cancel
+
+If you cancel the \[*specify repayment waiver or extended warranty (or both)*\] the creditor can charge you the amount of any reasonable expenses the creditor had to pay in connection with the \[*specify repayment waiver or extended warranty (or both)*\] and its cancellation.
+
 ###### What to do if you suffer unforeseen hardship
 
 If you are unable reasonably to keep up your payments or other obligations because of illness, injury, loss of employment, the end of a relationship, or other reasonable cause, you may be able to apply to the creditor for a hardship variation.
@@ -3102,15 +3182,11 @@ Do this as soon as possible. If you leave it for too long, the creditor may not 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 form 2: replaced, on 1 July 2026, by [regulation 7](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622690) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
+- Schedule 2 form 2: replaced, on 5 December 2026, by [regulation 9](../2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md#LMS1622693) of the Credit Contracts and Consumer Finance Amendment Regulations 2026 (SL 2026/180).
 
 </details>
 
 Diane Morcom,<br>Clerk of the Executive Council.
-
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 12 August 2004.
 
 **Notes**
 
