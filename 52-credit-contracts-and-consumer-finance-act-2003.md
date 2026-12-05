@@ -9,15 +9,15 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-07-01B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2026-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2026
+**Version as at:** 5 December 2026
 
 **Assent:** 13 October 2003
 
 **Commencement:** see section 2
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is an official version for the purposes of [section 78](../2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -348,7 +348,10 @@ In this Act, unless the context otherwise requires,—
 
 **related company** has the same meaning as in [section 2(3)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
-**repayment waiver** means an agreement between a creditor or lessor and a debtor or lessee under which the creditor or lessor, for an additional consideration, agrees to waive the creditor's or lessor's right to any amount payable under the credit contract or consumer lease in the event of the unemployment of, sickness of, injury to, or the disability or death of the debtor or lessee
+**repayment waiver** means an agreement between a creditor or lessor and a debtor or lessee under which the creditor or lessor, for an additional consideration, agrees to waive the creditor’s or lessor’s right to any amount payable under the credit contract or consumer lease in the event of any 1 or more of the following:
+
+- (a) the unemployment of, sickness of, injury to, or the disability or death of the debtor or lessee:
+- (b) the amount payable under a contract of insurance on the total loss of the insured property is less than the unpaid balance of the credit contract, where the insured property is subject to a security interest that was taken in connection with the credit contract
 
 **repossession** means the exercise, or purported exercise, of the creditor's rights under a credit contract relating to consumer goods to take possession of those goods, or keys and access devices relating to those goods, whether or not the creditor was previously in actual possession of those goods, keys, or access devices; and **repossess** has a corresponding meaning
 
@@ -438,6 +441,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **public holiday**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **purchase money security interest**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **register of financial service providers**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 5 **repayment waiver**: replaced, on 5 December 2026, by [section 6(4)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS994166) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Section 5 **repossession**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **repossession warning notice**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 5 **residential premises**: inserted, on 6 June 2015, by [section 6(7)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108905) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
@@ -1715,12 +1719,39 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 - (c) a credit sale of property that the debtor wants to keep or of services the debtor wants to obtain:
 - (d) a credit sale of services that have been performed.
 
+(3) If a consumer credit contract involves a repayment waiver or an extended warranty, the waiver or warranty is to be treated as forming part of the contract for the purposes of this section and [sections 28 to 31](#DLM212772) (with the effect that a cancellation of the contract also operates as a cancellation of the waiver or warranty).
+
+(4) *See also* [section 27A](#LMS1705356), which enables a debtor to cancel a repayment waiver or an extended warranty separately from the consumer credit contract.
+
 1981 No 27 s 22(1), (2)
 
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 6 June 2015, by [section 23](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109024) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 27(1)(b): amended, on 6 June 2015, by [section 23](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109024) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 27(3): inserted, on 5 December 2026, by [section 17](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1013226) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Section 27(4): inserted, on 5 December 2026, by [section 17](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1013226) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
+
+<a id="LMS1705356"></a>
+
+#### 27A Right to cancel repayment waiver or extended warranty separately from consumer credit contract
+
+(1) This section—
+
+- (a) applies if a consumer credit contract involves a repayment waiver or an extended warranty (or both); but
+- (b) does not apply if—
+  - (i) the creditor requires the debtor to obtain the repayment waiver or extended warranty (as the case may be); and
+  - (ii) that requirement is not unreasonable under [section 69](#DLM213139).
+
+(2) The debtor under the contract may cancel the repayment waiver or extended warranty (or both) by giving written notice of the cancellation to the creditor under the contract within 5 working days of the day that disclosure is made under [section 17](#DLM212757) (or at any time if that disclosure has not been made).
+
+(3) This section does not limit [section 27(3)](#DLM212771), which provides for a cancellation of a consumer credit contract under that section to also operate as a cancellation of a repayment waiver or an extended warranty.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 5 December 2026, by [section 18](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008239) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -1728,7 +1759,7 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 
 #### 28 Notice of cancellation, return of property, and payment of cash price
 
-(1) Written notice of cancellation may be expressed in any way that shows the intention of the debtor to cancel or withdraw from the consumer credit contract.
+(1) Written notice of cancellation may be expressed in any way that shows the intention of the debtor to cancel or withdraw from the consumer credit contract, repayment waiver, or extended warranty.
 
 (2) Written notice of cancellation may be given, property may be returned, and a cash price paid, to a creditor—
 
@@ -1742,6 +1773,12 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 (5) Written notice of cancellation may be given, property may be returned, and a cash price paid by an agent acting on behalf of a debtor.
 
 1981 No 27 s 22(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): replaced, on 5 December 2026, by [section 19](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008241) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+
+</details>
 
 <a id="DLM212773"></a>
 
@@ -1791,9 +1828,16 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 - (a) no guarantor under the contract is liable to pay any part of the interest charges, fees, or charges provided for in the contract other than the interest charges, expenses, or costs referred to in subsection (2)(a)(i) to (iii) (if those amounts are payable under the guarantee); and
 - (b) the creditor must repay any interest charges, fees, or charges already received by the creditor from the guarantor that the guarantor is not liable to pay under paragraph (a).
 
+(4) If a repayment waiver or an extended warranty is cancelled under [section 27](#DLM212771) or [27A](#LMS1705356), the following rules apply:
+
+- (a) the rights and obligations of the parties under the waiver or warranty cease; and
+- (b) no debtor is liable to pay any amount for the waiver or warranty other than any reasonable expenses necessarily incurred by the creditor in connection with the waiver or warranty and its cancellation; and
+- (c) if the debtor has already paid any amount for the waiver or warranty that the debtor is not liable to pay under paragraph (b), the amount paid is due to the debtor under subsection (1)(c)(ii) or must otherwise be repaid to the debtor.
+
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 6 June 2015, by [section 24](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109025) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Section 30(4): inserted, on 5 December 2026, by [section 20](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008244) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 
 </details>
 
@@ -2298,11 +2342,15 @@ In this Act, unless the context otherwise requires,—
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Credit Contracts and Consumer Finance Act 2003, s 45D(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -2497,11 +2545,15 @@ In addition, C is liable in other ways, for example, to a pecuniary penalty, sta
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Credit Contracts and Consumer Finance Act 2003, s 45J(5) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -5836,11 +5888,15 @@ The FMA must pay all infringement fees received into a Crown Bank Account.
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Credit Contracts and Consumer Finance Act 2003, s 105F(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7235,11 +7291,15 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 |  |  |  |
 | --- | --- | --- |
-| **Legislation Act 2019 requirements for secondary legislation made under this section** |  |  |
-| **Publication** | PCO must publish it on the legislation website and notify it in the *Gazette* | LA19 [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
-| **Presentation** | The Minister must present it to the House of Representatives | LA19 [s 114](../2019/58-legislation-act-2019.md#DLM7298429), Sch 1 [cl 32(1)(a)](../2019/58-legislation-act-2019.md#LMS7911) |
-| **Disallowance** | It may be disallowed by the House of Representatives | LA19 [ss 115](../2019/58-legislation-act-2019.md#DLM7298431), [116](../2019/58-legislation-act-2019.md#DLM7298432) |
-| *This note is not part of the Act.* |  |  |
+| **Legislation Act 2019 requirements for secondary legislation made under this provision** |  |  |
+| **Empowering provision** | Credit Contracts and Consumer Finance Act 2003, s 138(1) |  |
+| **Administering agency** | Ministry of Business, Innovation, and Employment |  |
+| **Drafter** | PCO | [s 67(1)(d)(i)](../2019/58-legislation-act-2019.md#DLM7298346) |
+| **Publisher** | PCO | [s 69(1)(c)](../2019/58-legislation-act-2019.md#DLM7298353) |
+| **Presentation** | Required | [s 114](../2019/58-legislation-act-2019.md#DLM7298429) |
+| **Disallowable** | Yes | [s 115](../2019/58-legislation-act-2019.md#DLM7298431) |
+| **Information as at** | 2 November 2026 |  |
+| *This note is not part of the legislation.* |  |  |
 
 <details><summary>Amendment history</summary>
 
@@ -7340,7 +7400,7 @@ This Act applies to a credit contract, guarantee, lease, or buy-back transaction
 
 - (a) is satisfied, in the case of [section 138A(1)(a)](#LMS1639891), that the declaration—
   - (i) is necessary or desirable to promote certainty about whether this Act applies; and
-  - (ii) is not inconsistent with the purposes of this Act set out in section 3; and
+  - (ii) is not inconsistent with the purposes of this Act set out in [section 3](#DLM211518); and
 - (b) is satisfied, in the case of [section 138A(1)(b) or (c)](#LMS1639891), that—
   - (i) the declaration is necessary or desirable in order to promote any of the purposes of this Act set out in [section 3](#DLM211518); and
   - (ii) an arrangement or a facility of the class to which the declaration relates has, or is intended to have, the effect of a person receiving a loan or goods or services with deferred payment; and
@@ -8317,9 +8377,13 @@ The following information is the key information concerning a consumer credit co
 
 - (q) a description of any security interest that is or may be taken in connection with the contract, including a clear explanation of—
   - (i) the nature of the security interest; and
-  - (ii) the property that is, or is proposed to be, subject to the security interest; and
+  - (ii) the property that is, or is proposed to be, subject to the security interest (including, to the extent that the property is consumer goods, information that specifically identifies<sup>\*</sup> the consumer goods); and
   - (iii) the extent to which the debtor's obligations to the creditor are secured by the security interest, including whether, if the creditor's rights under the security were to be exercised, the debtor would, or may, remain indebted to the creditor (if there is a shortfall in the proceeds of the sale of the property that is subject to the security interest); and
   - (iv) what the consequences would be if the debtor were to give a security interest over the property referred to in subparagraph (ii) to a person other than the creditor and, as a result, the debtor were to be in breach of the contract, including whether the property that would be subject to the security interest would be liable to repossession:
+
+|  |
+| --- |
+| \*For the purposes of determining whether consumer goods are specifically identified,—<br>- (a) the goods are specifically identified if the disclosure contains an adequate description of the goods by item that enables the goods to be identified; and<br>- (b) it is insufficient to merely describe the goods by kind. |
 
 **Disabling devices**
 
@@ -8334,7 +8398,7 @@ The following information is the key information concerning a consumer credit co
 
 **Debtor's right to cancel**
 
-- (s) a statement of the debtor's cancellation rights under [section 27](#DLM212771):
+- (s) a statement of the debtor's cancellation rights under [sections 27](#DLM212771) and [27A](#LMS1705356):
 - (saa) if the consumer credit contract is also a layby sale agreement,—
   - (i) a statement of the debtor’s cancellation rights under [section 36F(1)](../1986/121-fair-trading-act-1986.md#DLM6156626) of the Fair Trading Act 1986; and
   - (ii) whether or not a cancellation charge under [section 36F(3)](../1986/121-fair-trading-act-1986.md#DLM6156626) of that Act will be imposed; and
@@ -8373,9 +8437,12 @@ The following information is the key information concerning a consumer credit co
 - Schedule 1 paragraph (nb): inserted, on 1 May 2020, by [section 55(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (nc): inserted, on 1 June 2020, by [section 55(1)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (q): replaced, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule 1 paragraph (q)(ii): amended, on 5 December 2026, by [section 54(1)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008245) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
+- Schedule 1 paragraph (q) table: inserted, on 5 December 2026, by [section 54(2)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008245) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Schedule 1 paragraph (qa) heading: inserted, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (qa): inserted, on 6 June 2015, by [section 80(2)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (s): replaced, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
+- Schedule 1 paragraph (s): amended, on 5 December 2026, by [section 54(3)](../2026/29-credit-contracts-and-consumer-finance-amendment-act-2026.md#LMS1008245) of the Credit Contracts and Consumer Finance Amendment Act 2026 (2026 No 29).
 - Schedule 1 paragraph (saa): inserted, on 1 June 2020, by [section 55(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184316) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 - Schedule 1 paragraph (sa) heading: inserted, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Schedule 1 paragraph (sa): inserted, on 6 June 2015, by [section 80(3)](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6109203) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
