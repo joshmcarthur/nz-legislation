@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2026-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2026
+**Version as at:** 7 December 2026
 
 Patsy Reddy, Governor-General
 
@@ -3411,14 +3411,14 @@ SR 1996/317 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 **What this regulation does**
 
-(1) This regulation excludes a beneficiary who is receiving a medical evidence benefit from requirements under section 205A of the Act, for the purposes of section 205A(1)(d) of the Act.
+(1) This regulation excludes a beneficiary who is receiving a medical evidence benefit from requirements under [section 205A](../../../act/public/2018/32-social-security-act-2018.md#LMS1704827) of the Act, for the purposes of section 205A(1)(d) of the Act.
 
 **When beneficiary excluded**
 
-(2) A beneficiary who is receiving a medical evidence benefit is excluded from requirements under section 205A of the Act if—
+(2) A beneficiary who is receiving a medical evidence benefit is excluded from requirements under [section 205A](../../../act/public/2018/32-social-security-act-2018.md#LMS1704827) of the Act if—
 
 - (a) the coverage (as defined in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Act) of the medical certificate, or other medical evidence, for that benefit includes a period before the review for the medical review date; and
-- (b) that benefit therefore has a medical review date (as defined in section 205C of the Act); and
+- (b) that benefit therefore has a medical review date (as defined in [section 205C](../../../act/public/2018/32-social-security-act-2018.md#LMS1704843) of the Act); and
 - (c) payment of that benefit continues for an ending of benefits period that is mentioned in subclause (3); and
 - (d) the medical review date falls in that ending of benefits period.
 
@@ -9220,6 +9220,9 @@ The following are exemptions for the purposes of [sections 68(2)(b)(ii)](../../.
 | 6 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 14(a)](#LMS97049) applies | Not cash assets for the person to whom the payment was made |  |
 | 7 | Health services and disability support services funded or provided by the Crown item or payment to which [clause 16(1) or (2)](#LMS97056) applies | Not cash assets for A or, as the case requires, B (referred to in [clause 16(1) or (2)](#LMS97056)) |  |
 | 8 | Lake Alice compensation or *ex gratia* payments to which [clause 19(a)](#LMS97067) applies | Not cash assets for the person to whom the payment was made |  |
+| 8A | A Lake Alice redress payment amount to which [clause 19A(a) or (b)](#LMS1705935) applies, but with this exemption having effect only on and after 1 August 2025 | Not cash assets for the person to whom the payment was made |  |
+| 8B | A Lake Alice *ex gratia* payment amount to which [clause 19B(1)(a) or (b)](#LMS1705937) applies | Not cash assets for the person to whom the payment was made |  |
+| 8C | A Lake Alice lump sum payment amount to which [clause 19C(1)(a) or (b)](#LMS1705941) applies | Not cash assets for the person to whom the payment was made |  |
 | 9 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 23(a)](#LMS97081) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 10 | Superannuation scheme items to which [clause 25(1)](#LMS97117) applies | Not cash assets for the member of the scheme | Only while [clause 25(1)](#LMS97117) applies under clause 25(2) |
 | 11 | Victims of crime payments and income to which [clause 29](#LMS97128) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -9247,6 +9250,9 @@ The following are exemptions for the purposes of [sections 68(2)(b)(ii)](../../.
 - Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 1 item 6: amended, on 21 June 2019, by [regulation 4(1)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 1 item 8: amended, on 1 August 2025, by [regulation 4(1)](../2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md#LMS1455354) of the Social Security (Cash Assets and Income Exemptions—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/157).
+- Schedule 8 clause 1 item 8A: inserted, on 7 December 2026, by [regulation 4(1)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 1 item 8B: inserted, on 7 December 2026, by [regulation 4(1)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 1 item 8C: inserted, on 7 December 2026, by [regulation 4(1)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
 - Schedule 8 clause 1 item 17: inserted, on 30 November 2018, by [regulation 4(1)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 1 item 18: inserted, on 2 April 2019, by [regulation 4(1)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 1 item 18: amended, on 13 March 2020, by [regulation 4(1)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
@@ -9280,6 +9286,9 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 | 3 | Viet Nam veterans *ex gratia* payments to which [clause 31(a)](#LMS97133) applies | Not cash assets for the person to whom the payment was made |  |
 | 4 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 23(a)](#LMS97081) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | Lake Alice compensation or *ex gratia* payments to which [clause 19(a)](#LMS97067) applies, but only if made to the person on or after 26 October 2007 | Not cash assets for the person to whom the payment was made |  |
+| 5A | A Lake Alice redress payment amount to which [clause 19A(a) or (b)](#LMS1705935) applies, but with this exemption having effect only on and after 1 August 2025 | Not cash assets for the person to whom the payment was made |  |
+| 5B | A Lake Alice *ex gratia* payment amount to which [clause 19B(1)(a) or (b)](#LMS1705937) applies | Not cash assets for the person to whom the payment was made |  |
+| 5C | A Lake Alice lump sum payment amount to which [clause 19C(1)(a) or (b)](#LMS1705941) applies | Not cash assets for the person to whom the payment was made |  |
 | 6 | Superannuation scheme items to which [clause 25(1)](#LMS97117) applies | Not cash assets for the member of the scheme | Only while [clause 25(1)](#LMS97117) applies under clause 25(2) |
 | 7 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) to which [clause 35](#LMS97149) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 8 | Viet Nam Veterans and Their Families Trust payments to which [clause 33(a)](#LMS97142) applies | Not cash assets for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -9307,6 +9316,9 @@ The following are exemptions for the purposes of [subpart 16](../../../act/publi
 
 - Schedule 8 clause 2 item 1A: inserted, on 1 April 2019, by [regulation 7(2)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
 - Schedule 8 clause 2 item 5: amended, on 1 August 2025, by [regulation 4(2)](../2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md#LMS1455354) of the Social Security (Cash Assets and Income Exemptions—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/157).
+- Schedule 8 clause 2 item 5A: inserted, on 7 December 2026, by [regulation 4(2)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 2 item 5B: inserted, on 7 December 2026, by [regulation 4(2)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 2 item 5C: inserted, on 7 December 2026, by [regulation 4(2)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
 - Schedule 8 clause 2 item 10: amended, on 21 June 2019, by [regulation 4(2)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 2 item 10: amended, on 21 June 2019, by [regulation 4(2)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 2 item 18: inserted, on 30 November 2018, by [regulation 4(2)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
@@ -9338,6 +9350,9 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 | 1 | An accommodation supplement arrears lump sum payment to which [clause 6](#LMS97018) applies made to a person, and any income derived by the person from that payment | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 1A | An accommodation supplement arrears lump sum payment to which [clause 6A](#LMS181553) applies, and any income derived by the person from that payment | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 2 | Canterbury earthquake payment to which [clause 8(1)](#LMS97030) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
+| 2A | All of the following:<br>- a Lake Alice redress payment amount to which [clause 19A(a)](#LMS1705935) applies, and that is—<br>- made before 7 December 2026 and on and after that date retained (in whole or in part) by the person; or<br>- made on or after 7 December 2026; and<br>- any income derived by the person from a payment described in paragraph (a); and<br>- any income derived by the person from cash assets, or assets (other than cash assets), that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a) | Not chargeable income for the person to whom the payment was made |  |
+| 2B | A Lake Alice *ex gratia* payment amount to which [clause 19B(1)(a) or (d)](#LMS1705937) applies | Not chargeable income for the person to whom the payment was made |  |
+| 2C | A Lake Alice lump sum payment amount to which [clause 19C(1)(a) or (d)](#LMS1705941) applies | Not chargeable income for the person to whom the payment was made |  |
 | 3 | A lump sum payment of arrears of temporary additional support (as defined in [regulation 68(3)](#LMS96427)) made to a person on or after 18 August 2017 | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 4 | Best Start tax credit lump sum payments and income to which [clause 37(a) and (b)](#LMS97156) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 5 | Housing New Zealand Corporation lump sum payment to which [clause 48](#LMS146836) applies | Not chargeable income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
@@ -9353,6 +9368,9 @@ The following are exemptions for the purposes of [regulation 70](#LMS96431):
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 3 item 1A: inserted, on 1 April 2019, by [regulation 7(3)](../2019/28-social-security-amendment-regulations-2019.md#LMS157390) of the Social Security Amendment Regulations 2019 (LI 2019/28).
+- Schedule 8 clause 3 item 2A: inserted, on 7 December 2026, by [regulation 4(3)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 3 item 2B: inserted, on 7 December 2026, by [regulation 4(3)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 3 item 2C: inserted, on 7 December 2026, by [regulation 4(3)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
 - Schedule 8 clause 3 item 5: inserted, on 30 November 2018, by [regulation 4(3)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 3 item 6: inserted, on 2 April 2019, by [regulation 4(3)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 3 item 6: amended, on 13 March 2020, by [regulation 4(3)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
@@ -9387,6 +9405,9 @@ The following are exemptions for the purposes of the Act (*see* [clause 9](../..
 | 6 | Health services and disability support services funded or provided by the Crown item or payment to which [clause 16(1) or (2)](#LMS97056) applies | Not income for A or, as the case requires, B (referred to in [clause 16(1) or (2)](#LMS97056)) |  |
 | 7 | Home-based care payments to which [clause 18](#LMS97065) applies | Not income for the educator to whom the payment was made |  |
 | 8 | Lake Alice compensation or *ex gratia* payments and income to which [clause 19(a) and (b)](#LMS97067) applies | Not income for the person to whom the payment was made |  |
+| 8A | A Lake Alice redress payment amount to which [clause 19A(a) or (d)](#LMS1705935) applies, but with this exemption having effect only on and after 1 August 2025 | Not income for the person to whom the payment was made |  |
+| 8B | A Lake Alice *ex gratia* payment amount to which [clause 19B(1)(a) or (d)](#LMS1705937) applies | Not income for the person to whom the payment was made |  |
+| 8C | A Lake Alice lump sum payment amount to which [clause 19C(1)(a) or (d)](#LMS1705941) applies | Not income for the person to whom the payment was made |  |
 | 9 | Operational allowance payments paid to a member and to which [clause 21](#LMS97074) applies | Not income for the member to whom the payment was made |  |
 | 10 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments and income to which [clause 23(a) and (b)](#LMS97081) applies | Not income for the person to whom the payment was made | Only for the first 12 months after the payment is made |
 | 11 | Superannuation scheme items to which [clause 26(1)](#LMS97118) applies | Not income for the member of the scheme | Only while [clause 26(1)](#LMS97118) applies under clause 26(2) |
@@ -9419,6 +9440,9 @@ The following are exemptions for the purposes of the Act (*see* [clause 9](../..
 - Schedule 8 clause 4 item 5: amended, on 21 June 2019, by [regulation 4(3)(a)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 4 item 5: amended, on 21 June 2019, by [regulation 4(3)(b)](../2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md#LMS209294) of the Social Security (Cash Assets and Income Exemptions—Ex Gratia and Compensation Payments) Amendment Regulations 2019 (LI 2019/128).
 - Schedule 8 clause 4 item 8: amended, on 1 August 2025, by [regulation 4(3)](../2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md#LMS1455354) of the Social Security (Cash Assets and Income Exemptions—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/157).
+- Schedule 8 clause 4 item 8A: inserted, on 7 December 2026, by [regulation 4(4)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 4 item 8B: inserted, on 7 December 2026, by [regulation 4(4)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+- Schedule 8 clause 4 item 8C: inserted, on 7 December 2026, by [regulation 4(4)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
 - Schedule 8 clause 4 item 23: inserted, on 30 November 2018, by [regulation 4(4)](236-social-security-cash-assets-and-income-exemptions-amendment-regulations-2018.md#LMS130093) of the Social Security (Cash Assets and Income Exemptions) Amendment Regulations 2018 (LI 2018/236).
 - Schedule 8 clause 4 item 24: inserted, on 2 April 2019, by [regulation 4(4)](../2019/68-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS179803) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2019 (LI 2019/68).
 - Schedule 8 clause 4 item 24: amended, on 13 March 2020, by [regulation 4(4)](../2020/32-social-security-cash-assets-and-income-exemptionschristchurch-mosques-attack.md#LMS319997) of the Social Security (Cash Assets and Income Exemptions—Christchurch Mosques Attack Support Payments) Amendment Regulations 2020 (LI 2020/32).
@@ -9830,11 +9854,119 @@ This clause applies to—
   - (i) made to a person on or after 1 September 2001 by or on behalf of the Crown; and
   - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
   - (iii) made before 1 August 2025 and on and after that date retained (in whole or in part) by the person, or made on or after 1 August 2025; and
+  - (iv) that is not a Lake Alice redress payment amount to which [clause 19A](#LMS1705935) applies or a Lake Alice *ex gratia* payment amount to which [clause 19B](#LMS1705937) applies; and
 - (b) any income derived (directly or indirectly) by the person from the payment referred to in paragraph (a).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 19(a)(iii): inserted, on 1 August 2025, by [regulation 4(4)](../2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md#LMS1455354) of the Social Security (Cash Assets and Income Exemptions—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/157).
+- Schedule 8 clause 19(a)(iv): inserted, on 7 December 2026, by [regulation 4(5)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705934"></a>
+
+## Part 13A Lake Alice redress payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 13A: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705935"></a>
+
+#### 19A Redress payment amounts
+
+This clause applies to an amount that is any of the following:
+
+- (a) a redress payment—
+  - (i) made to a person on or after 18 December 2024 by or on behalf of the Crown; and
+  - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
+  - (iii) made because the Crown has acknowledged that the person was tortured as defined in Article 1 of the Convention Against Torture and Other Cruel, Inhuman, or Degrading Treatment or Punishment, adopted by the General Assembly of the United Nations on 10 December 1984:
+- (b) cash assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (c) assets (other than cash assets) that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (d) income derived by the person from any payment, cash assets, or assets (other than cash assets), described in paragraph (a), (b), or (c).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 19A: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705936"></a>
+
+## Part 13B Lake Alice *ex gratia* payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 13B: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705937"></a>
+
+#### 19B *Ex gratia* payment amounts
+
+(1) This clause applies to an amount that is any of the following:
+
+- (a) an *ex gratia* payment—
+  - (i) made to a person on or after 7 December 2026 by or on behalf of the Crown; and
+  - (ii) made because the person received a Lake Alice redress payment specified in [clause 19A(a)](#LMS1705935), and made because a backdated grant of assistance is on and after 7 December 2026 not payable to the person:
+- (b) cash assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (c) assets (other than cash assets) that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (d) income derived by the person from any payment, cash assets, or assets (other than cash assets), described in paragraph (a), (b), or (c).
+
+(2) In this clause, **assistance** means any of the following:
+
+- (a) a benefit under the Act or corresponding former legislation:
+- (b) other assistance under the Act or corresponding former legislation (for example, special assistance granted under a programme established, or approved and established, under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act or corresponding former legislation):
+- (c) any other assistance under any other legislation or former legislation (for example, an appropriate income-related rent under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) or corresponding former legislation) any eligibility for which, or the appropriate rate of which, is affected by either or both of the following:
+  - (i) all or any of the exemptions in item 8A of [clause 1](#LMS96992), item 5A of [clause 2](#LMS96995), and item 8A of [clause 4](#LMS97001), of this schedule:
+  - (ii) the exemption in [regulation 18(ba)](203-residential-care-and-disability-support-services-regulations-2018.md#LMS95905) of the Residential Care and Disability Support Services Regulations 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 19B: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705940"></a>
+
+## Part 13C Lake Alice lump sum payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 Part 13C: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
+
+</details>
+
+<a id="LMS1705941"></a>
+
+#### 19C Lump sum payment amounts
+
+(1) This clause applies to an amount that is any of the following:
+
+- (a) a lump sum payment—
+  - (i) made to a person on or after 7 December 2026 by or on behalf of the Crown; and
+  - (ii) made because the person became entitled to assistance, or to a higher rate of assistance, as a result of either or both of the following:
+    - (A) all or any of the exemptions in item 8A of [clause 1](#LMS96992), item 5A of [clause 2](#LMS96995), and item 8A of [clause 4](#LMS97001), of this Schedule:
+    - (B) the exemption in [regulation 18(ba)](203-residential-care-and-disability-support-services-regulations-2018.md#LMS95905) of the Residential Care and Disability Support Services Regulations 2018:
+- (b) cash assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (c) assets (other than cash assets) that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a):
+- (d) income derived by the person from any payment, cash assets, or assets (other than cash assets), described in paragraph (a), (b), or (c).
+
+(2) In this clause, **assistance** means any of the following:
+
+- (a) a benefit under the Act or corresponding former legislation:
+- (b) other assistance under the Act or corresponding former legislation (for example, special assistance granted under a programme established, or approved and established, under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act or corresponding former legislation):
+- (c) any other assistance under any other legislation or former legislation (for example, an appropriate income-related rent under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) or corresponding former legislation) any eligibility for which, or the appropriate rate of which, is affected by either or both of the following:
+  - (i) all or any of the exemptions in item 8A of [clause 1](#LMS96992), item 5A of [clause 2](#LMS96995), and item 8A of [clause 4](#LMS97001), of this schedule:
+  - (ii) the exemption in regulation [regulation 18(ba)](203-residential-care-and-disability-support-services-regulations-2018.md#LMS95905) of the Residential Care and Disability Support Services Regulations 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 19C: inserted, on 7 December 2026, by [regulation 4(6)](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672898) of the Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/311).
 
 </details>
 
@@ -10848,6 +10980,8 @@ The Parliamentary Counsel Office makes editorial and format changes to consolida
 [Social Security (Modernisation) Amendment Regulations (No 2) 2026](../2026/314-social-security-modernisation-amendment-regulations-no-2-2026.md#LMS1673584) (SL 2026/314)
 
 [Social Security (Exemption from Stand Down—Parental Income Requirement) Amendment Regulations 2026](../2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md#LMS1669999) (SL 2026/313)
+
+[Social Security (Cash Assets, Chargeable Income, and Income Exemptions—Lake Alice Payment Amounts) Amendment Regulations 2026](../2026/311-social-security-cash-assets-chargeable-income-and-income-exemptionslake-alice.md#LMS1672880) (SL 2026/311)
 
 [Social Security (Cash Asset Exemption—Bonus Payments) Amendment Regulations 2026](../2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md#LMS1662417) (SL 2026/269)
 
