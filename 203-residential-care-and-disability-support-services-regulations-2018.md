@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Residential Care and Disability Support Services Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/203/en/2026-12-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 September 2026
+**Version as at:** 7 December 2026
 
 Patsy Reddy, Governor-General
 
@@ -22,7 +22,9 @@ At Wellington this 15th day of October 2018
 
 Present:<br>Her Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 18 October 2018.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -380,6 +382,11 @@ For the purpose of paragraph (i) of the definition of income in [clause 5](../..
   - (i) was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War; or
   - (ii) was a dependent child of a person who was a prisoner of war, civilian internee, or victim of persecution of any country during the Second World War:
 - (b) any interest derived from compensation or an *ex gratia* payment referred to in paragraph (a):
+- (ba) either or both of the following, but with this exemption having effect only on and after 1 August 2025:
+  - (i) a Lake Alice redress payment amount to which [clause 9A(a)](#LMS1705408) of Schedule 3 applies, and any income derived by the person from the amount:
+  - (ii) any income derived by the person from assets to which [clause 9A(b)](#LMS1705408) of Schedule 3 applies:
+- (bb) a Lake Alice *ex gratia* payment amount (specified in [clause 9B(1)(a) or (b)](#LMS1705410) of Schedule 3) to which clause 9B of Schedule 3 applies, and any income derived by the person from the amount:
+- (bc) a Lake Alice lump sum payment amount (specified in [clause 9C(1)(a) or (b)](#LMS1705412) of Schedule 3) to which clause 9C of Schedule 3 applies, and any income derived by the person from the amount:
 - (c) any interest derived from any pre-paid funeral of the person or of the person’s spouse or partner that is referred to in paragraph (d) of the definition of exempt assets in [clause 4](../../../act/public/2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41711) of Schedule 2 of the Act:
 - (d) for the first 12 months after the payment concerned is made, any interest derived by a person from any lump sump payment of arrears of accommodation supplement made to the person, on or after 1 November 2016, and as a result of MSD correcting a specified processing error (as defined in [clause 25](#LMS96027) of Schedule 3):
 - (e) for the first 12 months after the payment concerned is made, any income derived from a lump sum payment of arrears of temporary additional support (as defined in [clause 27](#LMS96040) of Schedule 3) made to the person on or after 18 August 2017:
@@ -390,6 +397,9 @@ SR 2005/183 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 18(ba): inserted, on 7 December 2026, by [regulation 4](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672864) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+- Regulation 18(bb): inserted, on 7 December 2026, by [regulation 4](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672864) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+- Regulation 18(bc): inserted, on 7 December 2026, by [regulation 4](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672864) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
 - Regulation 18(f): inserted, on 17 October 2019, by [regulation 4](../2019/216-residential-care-and-disability-support-services-exempt-assets-and-incomemsd.md#LMS254537) of the Residential Care and Disability Support Services (Exempt Assets and Income—MSD Lump Sum Payments) Amendment Regulations 2019 (LI 2019/216).
 - Regulation 18(g): inserted, on 11 June 2021, by [regulation 4](../2021/139-residential-care-and-disability-support-services-income-and-cash-assets.md#LMS501398) of the Residential Care and Disability Support Services (Income and Cash Assets Exemption) Amendment Regulations 2021 (LI 2021/139).
 
@@ -520,11 +530,14 @@ The following are exempt assets (*see* [regulation 16](#LMS95902)):
 | 6 | Personal injury from hepatitis C infection contracted through New Zealand blood supply payments to which [clause 6](#LMS95938) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 7 | Viet Nam veterans *ex gratia* payments to which [clause 8](#LMS95943) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 8 | Lake Alice compensation or *ex gratia* payments to which [clause 9](#LMS95945) applies | Exempt assets of the person or the person’s spouse or partner |  |
+| 8A | Both of the following:<br>- (a) a Lake Alice redress payment amount to which [clause 9A(a)](#LMS1705408) applies, and that is—<br>- (i) made before 7 December 2026 and on and after that date retained (in whole or in part) by the person; or<br>- (ii) made on or after 7 December 2026; and<br>- (b) assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment amount described in paragraph (a) | Exempt assets of the person |  |
+| 8B | Lake Alice *ex gratia* payment amounts (specified in [clause 9B(1)(a) or (b)](#LMS1705410)) to which clause 9B applies | Exempt assets of the person |  |
+| 8C | Lake Alice lump sum payment amounts (specified in [clause 9C(1)(a) or (b)](#LMS1705412)) to which clause 9C applies | Exempt assets of the person |  |
 | 9 | Superannuation scheme items to which [clause 11](#LMS95967) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 10 | Viet Nam Veterans and Their Families Trust payments and income to which [clause 13](#LMS95976) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 11 | *Ex gratia* and compensation payments made by the Crown or a specified other entity and to which [clause 15](#LMS95987) applies | Exempt assets of the person or the person’s spouse or partner |  |
 | 12 | EVSA (Neville Wallace Memorial) Children’s & Grandchildren’s Trust payments and income to which [clause 17](#LMS95991) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
-| 13 | Canterbury earthquake payment to which [clause 19(1), (3), or (5)](#LMS96001) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in clause 20) |
+| 13 | Canterbury earthquake payment to which [clause 19(1), (3), or (5)](#LMS96001) applies | Exempt assets of the person or the person’s spouse or partner | Until the specified time (as defined in [clause 20](#LMS96005)) |
 | 14 | Payments under the [Sleepover Wages (Settlement) Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md), and income, to which [clause 22](#LMS96012) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 15 | Victims of crime payments and income to which [clause 24](#LMS96021) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
 | 16 | An accommodation supplement arrears lump sum payment to which [clause 26](#LMS96028) applies | Exempt assets of the person or the person’s spouse or partner | Only for the first 12 months after the payment is made |
@@ -543,6 +556,7 @@ SR 2005/183 [r 10(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 1 table: amended, on 7 December 2026, by [regulation 5(1)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
 - Schedule 3 clause 1 table: amended, on 1 August 2025, by [regulation 4(1)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
 - Schedule 3 clause 1 table: amended, on 1 October 2024, by [regulation 4(1)](../2024/164-residential-care-and-disability-support-services-exempt-assetsfamilyboost.md#LMS981073) of the Residential Care and Disability Support Services (Exempt Assets—FamilyBoost) Amendment Regulations 2024 (SL 2024/164).
 - Schedule 3 clause 1 table: amended, on 6 November 2023, by [regulation 4(1)](../2023/275-residential-care-and-disability-support-services-exempt-assetssevere-weather.md#LMS913203) of the Residential Care and Disability Support Services (Exempt Assets—Severe Weather Events) Amendment Regulations 2023 (SL 2023/275).
@@ -701,6 +715,8 @@ This clause applies to any compensation payment or *ex gratia* payment—
 
 - (a) made to the person, on or after 26 October 2007, by or on behalf of the Crown; and
 - (b) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
+- (ba) that is not a Lake Alice redress payment amount (specified in [clause 9A(a) or (b)](#LMS1705408) of Schedule 3) to which clause 9A applies; and
+- (bb) that is not a Lake Alice *ex gratia* payment amount (specified in [clause 9B(1)(a) or (b)](#LMS1705410) of Schedule 3) to which clause 9B applies; and
 - (c) made before 1 August 2025 and on and after that date retained (in whole or in part) by the person, or made on or after 1 August 2025.
 
 SR 2005/183 [r 10(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md)
@@ -708,7 +724,109 @@ SR 2005/183 [r 10(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 9(b): replaced, on 1 August 2025, by [regulation 4(2)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
+- Schedule 3 clause 9(ba): inserted, on 7 December 2026, by [regulation 5(2)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+- Schedule 3 clause 9(bb): inserted, on 7 December 2026, by [regulation 5(2)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
 - Schedule 3 clause 9(c): inserted, on 1 August 2025, by [regulation 4(2)](../2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md#LMS1455366) of the Residential Care and Disability Support Services (Exempt Assets—Lake Alice Compensation or Ex Gratia Payments) Amendment Regulations 2025 (SL 2025/156).
+
+</details>
+
+<a id="LMS1705405"></a>
+
+## Part 7A Lake Alice redress payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7A: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+
+</details>
+
+<a id="LMS1705408"></a>
+
+#### 9A Redress payment amounts
+
+This clause applies to an amount that is either of the following:
+
+- (a) a redress payment—
+  - (i) made to a person on or after 18 December 2024 by or on behalf of the Crown; and
+  - (ii) made because the person is a former patient of the Lake Alice Psychiatric Hospital; and
+  - (iii) made because the Crown has acknowledged that the person was tortured as defined in Article 1 of the Convention Against Torture and Other Cruel, Inhuman, or Degrading Treatment or Punishment, adopted by the General Assembly of the United Nations on 10 December 1984:
+- (b) assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9A: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+
+</details>
+
+<a id="LMS1705406"></a>
+
+## Part 7B Lake Alice *ex gratia* payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7B: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+
+</details>
+
+<a id="LMS1705410"></a>
+
+#### 9B *Ex gratia* payment amounts
+
+(1) This clause applies to an amount that is either of the following:
+
+- (a) an *ex gratia* payment—
+  - (i) made to a person on or after 7 December 2026 by or on behalf of the Crown; and
+  - (ii) made because the person received a Lake Alice redress payment specified in [clause 9A(a)](#LMS1705408), and made because a backdated grant of assistance is on and after 7 December 2026 not payable to the person:
+- (b) assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a).
+
+(2) In this clause, **assistance** means any of the following:
+
+- (a) a benefit under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) or corresponding former legislation:
+- (b) other assistance under that Act or corresponding former legislation (for example, special assistance granted under a programme established, or approved and established, under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act or corresponding former legislation):
+- (c) any other assistance under any other legislation or former legislation (for example, an appropriate income-related rent under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) or corresponding former legislation) any eligibility for which, or the appropriate rate of which, is affected by either or both of the following:
+  - (i) the exemption in [regulation 18(ba)](#LMS95905) of these regulations:
+  - (ii) all or any of the exemptions in item 8A of [clause 1](202-social-security-regulations-2018.md#LMS96992), item 5A of [clause 2](202-social-security-regulations-2018.md#LMS96995), and item 8A of [clause 4](202-social-security-regulations-2018.md#LMS97001), of Schedule 8 of the Social Security Regulations 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9B: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+
+</details>
+
+<a id="LMS1705407"></a>
+
+## Part 7C Lake Alice lump sum payment amounts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 7C: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
+
+</details>
+
+<a id="LMS1705412"></a>
+
+#### 9C Lump sum payment amounts
+
+(1) This clause applies to an amount that is either of the following:
+
+- (a) a lump sum payment—
+  - (i) made to a person on or after 7 December 2026 by or on behalf of the Crown; and
+  - (ii) made because the person became entitled to assistance, or to a higher rate of assistance, as a result of either or both of the following:
+    - (A) the exemption in [regulation 18(ba)](#LMS95905) of these regulations:
+    - (B) all or any of the exemptions in item 8A of [clause 1](202-social-security-regulations-2018.md#LMS96992), item 5A of [clause 2](202-social-security-regulations-2018.md#LMS96995), and item 8A of [clause 4](202-social-security-regulations-2018.md#LMS97001), of Schedule 8 of the Social Security Regulations 2018:
+- (b) assets that the person purchased with, purchased with funds derived from, or otherwise derived from, a payment described in paragraph (a).
+
+(2) In this clause, **assistance** means any of the following:
+
+- (a) a benefit under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102) or corresponding former legislation:
+- (b) other assistance under that Act or corresponding former legislation (for example, special assistance granted under a programme established, or approved and established, under [section 100](../../../act/public/2018/32-social-security-act-2018.md#DLM6783310) or [101](../../../act/public/2018/32-social-security-act-2018.md#DLM6783311) of that Act or corresponding former legislation):
+- (c) any other assistance under any other legislation or former legislation (for example, an appropriate income-related rent under the [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM269427) or corresponding former legislation) any eligibility for which, or the appropriate rate of which, is affected by either or both of the following:
+  - (i) the exemption in[regulation 18(ba)](#LMS95905) of these regulations:
+  - (ii) all or any of the exemptions in item 8A of [clause 1](202-social-security-regulations-2018.md#LMS96992), item 5A of [clause 2](202-social-security-regulations-2018.md#LMS96995), and item 8A of [clause 4](202-social-security-regulations-2018.md#LMS97001), of Schedule 8 of the Social Security Regulations 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9C: inserted, on 7 December 2026, by [regulation 5(3)](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672874) of the Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026 (SL 2026/312).
 
 </details>
 
@@ -1482,10 +1600,6 @@ This clause applies to a FamilyBoost payment.
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 18 October 2018.
-
 **Notes**
 
 ### 1 General
@@ -1503,6 +1617,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+[Residential Care and Disability Support Services (Exempt Assets and Income—Lake Alice Payment Amounts) Amendment Regulations 2026](../2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md#LMS1672858) (SL 2026/312)
 
 Disability Support Services Act 2026 (2026 No 55): [section 17](../../../act/public/2026/55-disability-support-services-act-2026.md#LMS1643578)
 
