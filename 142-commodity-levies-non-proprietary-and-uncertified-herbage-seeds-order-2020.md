@@ -10,9 +10,9 @@ gazetted: "2020-06-30"
 
 # Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/2023-01-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/2026-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 January 2023
+**Version as at:** 8 December 2026
 
 Patsy Reddy, Governor-General
 
@@ -22,11 +22,19 @@ At Wellington this 29th day of June 2020
 
 Present:<br>Her Excellency the Governor-General in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 30 June 2020.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
 This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020: revoked, on 8 December 2026, by [clause 25](../2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621990) of the Commodity Levies (Non-proprietary Herbage Seeds) Order 2026 (SL 2026/194).
+
+</details>
 
 This order is made under [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673)—
 
@@ -450,10 +458,6 @@ The [Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2014
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 30 June 2020.
-
 **Notes**
 
 ### 1 General
@@ -471,6 +475,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this consolidation
+
+Commodity Levies (Non-proprietary Herbage Seeds) Order 2026 (SL 2026/194): [clause 25](../2026/194-commodity-levies-non-proprietary-herbage-seeds-order-2026.md#LMS1621990)
 
 Plant Variety Rights Act 2022 (2022 No 61): [section 159](../../../act/public/2022/61-plant-variety-rights-act-2022.md#LMS352274)
 
