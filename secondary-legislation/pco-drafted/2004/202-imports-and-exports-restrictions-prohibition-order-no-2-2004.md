@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2025-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2026-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2025
+**Version as at:** 16 December 2026
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,7 +22,9 @@ At Wellington this 28th day of June 2004
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+This is secondary legislation published under the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104) and is an official version for the purposes of [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of that Act.
+
+Date of notification in *Gazette*: 1 July 2004.
 
 Note 4 at the end of this version provides a list of the amendments included in it.
 
@@ -219,10 +221,31 @@ In this order, unless the context otherwise requires,—
 
 #### 8 Exception for exportation of unintentional trace contaminants and for research
 
-The prohibition in [clause 6](#DLM271753) does not apply to the exportation of quantities of a Stockholm chemical that—
+(1) The prohibition in [clause 6](#DLM271753) does not apply to the exportation of quantities of a Stockholm chemical that—
 
 - (a) are present as unintentional trace contaminants in products and articles; or
 - (b) are to be used for laboratory-scale research or as a reference standard.
+
+(2) Despite subclause (1)(a), the prohibition in [clause 6](#DLM271753) applies to unintentional trace contaminants in products and articles of—
+
+- (a) short-chain chlorinated paraffins that occur in mixtures at concentrations greater than or equal to 1% by weight; or
+- (b) medium-chain chlorinated paraffins (MCCPs), if the total concentration of linear C<sub>14–17</sub> chloroalkanes of any of the following molecular formulae that occur in substances or mixtures is greater than 3% by weight:
+  - (i) C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> (where y ≥ 5):
+  - (ii) C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> (where y ≥ 5):
+  - (iii) C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> (where y ≥ 6):
+  - (iv) C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> (where y ≥ 6).
+
+**Example**
+
+**Guidance note**
+
+Medium-chain chlorinated paraffins (MCCPs) to which the Stockholm Convention applies include substances or mixtures containing linear C<sub>14–17</sub> chloroalkanes of 1 or more of the above molecular formulae.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2): inserted, on 16 December 2026, by [clause 4](../2026/266-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS1661251) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2026 (SL 2026/266).
+
+</details>
 
 <a id="DLM271756"></a>
 
@@ -475,6 +498,18 @@ Hexachlorobutadiene CAS No: 87-68-3
 
 Lindane
 
+Long-chain perfluorocarboxylic acids and their salts, being a homologous series of substances with the molecular formula of C<sub>n</sub>F<sub>2n+1</sub>COOH (where 8 ≤ n ≤ 20)
+
+Compounds related to long-chain perfluorocarboxylic acids, being any substance that is a precursor and may transform to long-chain perfluorocarboxylic acids, where the perfluorinated alkyl moiety—
+
+- (a) has the formula C<sub>n</sub>F<sub>2n+1</sub> (where 8 ≤ n ≤ 20); and
+- (b) is directly bonded to any chemical moiety other than a fluorine, chlorine, or bromine atom
+
+Medium-chain chlorinated paraffins, being substances that contain either or both of the following:
+
+- (a) linear chloroalkanes with carbon chain lengths in the range C<sub>14–17</sub> and chlorination levels at or exceeding 45% chlorine by weight:
+- (b) linear C<sub>14–17</sub> chloroalkanes of the molecular formula C<sub>14</sub>H<sub>(30−y)</sub>Cl<sub>y</sub> (where y ≥ 5), C<sub>15</sub>H<sub>(32−y)</sub>Cl<sub>y</sub> (where y ≥ 5), C<sub>16</sub>H<sub>(34−y)</sub>Cl<sub>y</sub> (where y ≥ 6), or C<sub>17</sub>H<sub>(36−y)</sub>Cl<sub>y</sub> (where y ≥ 6)
+
 Methoxychlor, including any isomer of dimethoxydiphenyltrichloroethane or combination of isomers
 
 Mirex
@@ -509,6 +544,7 @@ UV-328 (CAS No: 25973-55-1; Phenol, 2-(*2H*-benzotriazol-2-yl)-4,6-*bis*(1,1- di
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 16 December 2026, by [clause 5(1)](../2026/266-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS1661252) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2026 (SL 2026/266).
 - Schedule 1: amended, on 14 March 2025, by Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2025 (SL 2025/45).
 - Schedule 1: amended, on 5 October 2023, by [clause 4](../2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS880026) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023 (SL 2023/234).
 - Schedule 1: amended, on 3 December 2020, by [clause 4](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426285) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020 (LI 2020/289).
@@ -1020,10 +1056,6 @@ Methods of disposal that may lead to resource recovery, recycling, reclamation, 
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
-
-Date of notification in *Gazette*: 1 July 2004.
-
 **Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013**
 
 Rt Hon Dame Sian Elias, Administrator of the Government
@@ -1085,6 +1117,8 @@ A consolidation is taken to correctly state, as at its stated date, the law enac
 The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2026](../2026/266-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS1661245) (SL 2026/266)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 3) 2025](../2025/313-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS1543834) (SL 2025/313)
 
