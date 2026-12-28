@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<act id="DLM359106" in.amend="false" instructing.office="Social Development" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F">
+<act id="DLM359106" in.amend="false" instructing.office="Social Development" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F">
 <cover id="DLM359107">
-<reprint-date>2010-07-01</reprint-date>
+<reprint-date>2010-07-07</reprint-date>
 <title xml:lang="en-NZ">Social Security Act 1964</title>
 <assent>1964-12-04</assent>
 <cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
@@ -127,7 +127,7 @@ should be supported in accordance with this Act.</text></para>
 Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
 </history></notes>
 </prov>
-<part id="DLM359116" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
+<part id="DLM359116" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
 <label auto.number="no" denominator="yes">1</label>
 <heading xml:lang="en-NZ">Monetary benefits</heading>
 <prov deletion-status="repealed" id="DLM359117" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Administration</heading>
@@ -2530,8 +2530,7 @@ a right of appeal under <citation jurisdiction="nz">section <intref href="DLM360
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1A</label><para xml:lang="en-NZ"><text>A person
 to whom this section applies may apply in writing for a review of
-the decision to the appropriate district review committee established
-under this section.</text>
+the decision to the appropriate <insertwords>benefits</insertwords> review committee established under this section.</text>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1B</label><para xml:lang="en-NZ"><text>The application
 must be made—</text>
@@ -2657,6 +2656,9 @@ the transitional provisions.</history-note>
 2000</amendment-date>, by section <amending-provision href="DLM79088">8(1)</amending-provision> <amending-leg>Social Welfare
 (Transitional Provisions) Amendment Act 2000</amending-leg> (2000
 No 88).</history-note>
+<history-note id="DLM3101148"><amended-provision>Section 10A(1A)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044305">section 4</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM360771">Subsection <amended-provision>(2)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>1 August 1991</amendment-date>, by section <amending-provision href="DLM247399">3</amending-provision> <amending-leg>Social Security
 Amendment Act (No 2) 1991</amending-leg> (1991 No 78).</history-note>
 <history-note id="DLM360772">Subsection <amended-provision>(2)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 April 1992</amendment-date>, by section <amending-provision href="DLM259673">4(e)</amending-provision> <amending-leg>Social Security
@@ -4168,6 +4170,26 @@ the determination were made under <citation jurisdiction="nz">section <extref hr
 <notes><history>
 <history-note id="DLM361035">Sections <amended-provision>12A to 12R</amended-provision> were <amending-operation>inserted</amending-operation>, as from <amendment-date>1 May 1974</amendment-date>, by section <amending-provision href="DLM410805">4</amending-provision> <amending-leg>Social Security
 Amendment Act 1973</amending-leg> (1973 No 34).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3101102" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="yes">12S</label><heading>Appeals to
+Supreme Court</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">1</label>
+<para><text>Any person affected by a determination of the High Court
+made under <citation jurisdiction="nz"><intref href="DLM361031">section 12Q</intref></citation>, or a determination
+of the Court of Appeal made under <citation jurisdiction="nz"><intref href="DLM361034">section 12R</intref></citation>, may apply, in accordance
+with the <citation jurisdiction="nz"><extref href="DLM214027">Supreme Court Act 2003</extref></citation>, to the Supreme
+Court for leave to appeal against the determination.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">2</label>
+<para><text>Subsection (1) is by way of explanation only.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3101149"><amended-provision>Section 12S</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044306">section 5</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <crosshead id="DLM361036" toc="yes" xml:lang="en-NZ">National superannuation</crosshead>
@@ -10298,10 +10320,9 @@ premises</text></para></def-para>
 <para xml:lang="en-NZ"><text>The total amount of a person's accommodation
 costs for a 12-month period divided by 52; or</text></para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
-<para xml:lang="en-NZ"><text>The amount which, at the time of application
-or subsequent renewal, the person is required to pay weekly for accommodation
-costs or may reasonably be required to set aside weekly to pay accommodation
-costs.</text></para></label-para>
+<para xml:lang="en-NZ"><text>The amount which, at the time of application <insertwords>or any subsequent review</insertwords>, the person is required to
+pay weekly for accommodation costs or may reasonably be required to
+set aside weekly to pay accommodation costs.</text></para></label-para>
 </para></def-para>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>While a person
@@ -10357,6 +10378,10 @@ to apply to a tenant of HNZ housing as if they were still in force
 in relation to the tenant. <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">section <extref href="DLM57867">7(7)</extref> of that Act</citation> which
 states that in <citation jurisdiction="nz">section <extref href="DLM57867">7(6)</extref></citation>, terms defined in <citation jurisdiction="nz">section <intref href="DLM361810">42(1)</intref> of this Act</citation> have
 the meanings given to them by that section.</history-note>
+<history-note id="DLM3101150"><amended-provision>Section 61E(1)</amended-provision> <emphasis style="bold">weekly accommodation costs</emphasis> paragraph
+(b): <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044308">section 6</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM362851">Subsections <amended-provision>(2)</amended-provision> and <amended-provision>(3)</amended-provision> were <amending-operation>inserted</amending-operation>, as from <amendment-date>1 October
 1995</amendment-date>, by section 29(1) <amending-leg>Social Security
 Amendment Act 1996</amending-leg> (1996 No 20).</history-note>
@@ -11177,18 +11202,27 @@ the transitional provisions.</history-note>
 <crosshead id="DLM362996" toc="yes" xml:lang="en-NZ">Miscellaneous
 provisions as to monetary benefits</crosshead>
 <prov id="DLM362997" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">62</label>
-<heading xml:lang="en-NZ">Grant or renewal of benefit after death
-of applicant</heading>
+<heading xml:lang="en-NZ">Grant<struckoutwords/> of
+benefit after death of applicant</heading>
 <prov.body>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Where any applicant
-for a benefit or for the renewal of a benefit dies before the completion
-of the investigation of his application, the <insertwords>chief executive</insertwords> may, <insertwords>in the <insertwords>chief executive's</insertwords> discretion</insertwords>, grant or renew the benefit as if the applicant
-had not died, and in such a case the provisions of <citation jurisdiction="nz"><insertwords>sections <citation jurisdiction="nz"><intref href="DLM362589">61D</intref></citation> and <citation jurisdiction="nz"><intref href="DLM362702">61DA to 61DF</intref></citation></insertwords> of
+for a benefit<struckoutwords/> dies before the completion
+of the investigation of his application, the <insertwords>chief executive</insertwords> may, <insertwords>in the <insertwords>chief executive's</insertwords> discretion</insertwords>, grant<struckoutwords/> the benefit as if the applicant had not died, and in such a case
+the provisions of <citation jurisdiction="nz"><insertwords>sections <citation jurisdiction="nz"><intref href="DLM362589">61D</intref></citation> and <citation jurisdiction="nz"><intref href="DLM362702">61DA to 61DF</intref></citation></insertwords> of
 this Act</citation> shall apply as if the applicant had been in receipt
 of the benefit at the time of his death.</text>
 </para></subprov>
 </prov.body>
 <notes><history>
+<history-note id="DLM3101151"><amended-provision>Section 62 heading</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044310">section 7(1)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
+<history-note id="DLM3101152"><amended-provision>Section 62</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044310">section 7(2)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
+<history-note id="DLM3101153"><amended-provision>Section 62</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044310">section 7(3)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM362998">Section <amended-provision>62</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>12 December 1985</amendment-date>, by section 14 <amending-leg>Social
 Security Amendment (No 2) Act 1985</amending-leg> (1985 No 159) <amending-instruction>by substituting <quote.in>sections 61D and 61DA to 61DF</quote.in> for <quote.in><citation jurisdiction="nz">section 85</citation></quote.in></amending-instruction>.</history-note>
 <history-note id="DLM362999">Section <amended-provision>62</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>23 June 1987</amendment-date>, by section <amending-provision href="DLM118188">2(3)(b)</amending-provision> and <amending-provision href="DLM118188">(d)</amending-provision> <amending-leg>Social Security
@@ -11900,21 +11934,22 @@ anything in this section <insertwords>but subject to <citation jurisdiction="nz"
 or in a civil union <insertwords>or in a de facto relationship</insertwords> (the <def-term id="DLM363197" xml:lang="en-NZ">recipient</def-term>)</insertwords> is in receipt of New Zealand superannuation<struckoutwords/> or a veteran's pension, or of <insertwords>an invalid's
 benefit, or <insertwords>an unemployment benefit or a sickness benefit</insertwords></insertwords>, or a related emergency benefit; and</text></para>
 </label-para>
-<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
-<para xml:lang="en-NZ"><text>The spouse <insertwords>or partner</insertwords> of <insertwords>the recipient</insertwords> is either—</text>
-<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
-<para xml:lang="en-NZ"><text>A patient in a hospital as defined in <citation jurisdiction="nz">section <intref href="DLM363920">75(1)</intref> of this Act</citation>; or</text>
-</para></label-para>
-<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
-<para xml:lang="en-NZ"><text>a resident assessed as requiring care
-(as defined in <citation jurisdiction="nz">section <intref href="DLM366050">136</intref></citation>) in respect of whom
-a funder (as defined in that section) is paying some or all of the
-cost of contracted care services (as defined in that section) under <citation jurisdiction="nz">section <intref href="DLM366308">141</intref></citation> or <citation jurisdiction="nz">section <intref href="DLM366311">142</intref></citation>; and</text></para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the recipient's spouse or partner is either—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>a patient in a hospital (as defined in <citation jurisdiction="nz"><intref href="DLM363920">section 75(1)</intref></citation>) who is in receipt
+of a reduced benefit under section 75(3) or (4); or</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>a resident assessed as requiring care (as defined in <citation jurisdiction="nz"><intref href="DLM366050">section 136</intref></citation>), and in respect
+of whom a funder (as defined in that section) is paying some or all
+of the cost of contracted care services (as defined in that section)
+under <citation jurisdiction="nz"><intref href="DLM366308">section 141</intref> or <intref href="DLM366311">142</intref></citation>,—</text></para>
 </label-para>
 </para></label-para>
-<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
-<para xml:lang="en-NZ"><text>That spouse <insertwords>or partner</insertwords> is in receipt of a reduced benefit under <citation jurisdiction="nz">section <intref href="DLM363920">75(3)</intref> or <intref href="DLM363920">(4)</intref> of this Act</citation>—</text>
-</para></label-para>
+<label-para deletion-status="repealed" skeleton="no" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text/></para></label-para>
 <text>the <insertwords>chief executive</insertwords> shall grant a
 special disability allowance <insertwords>at the rate specified in <citation jurisdiction="nz">Schedule <intref href="DLM367136">19</intref> to this Act</citation></insertwords> to <insertwords>the recipient</insertwords> for the purpose of defraying
 expenses arising from the <insertwords>hospitalisation of the spouse
@@ -12110,23 +12145,12 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by substitu
 (the recipient)</quote.in> for <quote.in>married person</quote.in></amending-instruction>.</history-note>
 <history-note id="DLM363350">Subsection <amended-provision>(5)(a)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 April 2007</amendment-date>, by section <amending-provision href="DLM337176">5</amending-provision> <amending-leg>Social Security
 Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by inserting <quote.in>or in a de facto relationship</quote.in> after <quote.in>union</quote.in></amending-instruction>.</history-note>
-<history-note id="DLM363351">Subsection <amended-provision>(5)(b)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>30 June 1993</amendment-date>, by section <amending-provision href="DLM302666">14</amending-provision> <amending-leg>Social Security
-Amendment Act (No 3) 1993</amending-leg> (1993 No 57).</history-note>
-<history-note id="DLM363352">Subsection <amended-provision>(5)(b)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>26 April 2005</amendment-date>, by section <amending-provision href="DLM337174">3</amending-provision> <amending-leg>Social Security
-Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by inserting <quote.in>or partner</quote.in> after <quote.in>spouse</quote.in></amending-instruction>.</history-note>
-<history-note id="DLM363353">Subsection <amended-provision>(5)(b)(ii)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 January 2001</amendment-date>, by section <amending-provision href="DLM81644">111(1)</amending-provision> <amending-leg>New Zealand Public
-Health and Disability Act 2000</amending-leg> (2000 No 91) <amending-instruction>by substituting <quote.in>that are wholly or partly funded under
-the <citation jurisdiction="nz">New Zealand Public Health and Disability
-Act 2000</citation></quote.in> for <quote.in>purchased by or with
-the assistance of a purchaser</quote.in></amending-instruction>.</history-note>
-<history-note id="DLM363354">Subsection <amended-provision>(5)(b)(ii)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>1 July 2005</amendment-date>, by section <amending-provision href="DLM322940">4(2)</amending-provision> <amending-leg>Social Security
-(Long-term Residential Care) Amendment Act 2004</amending-leg> (2004
-No 101). <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">sections <extref href="DLM323307">7 to 11</extref> of that Act</citation> for
-the transitional provisions.</history-note>
-<history-note id="DLM363355">Subsection <amended-provision>(5)(c)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>1 April 1990</amendment-date>, by section <amending-provision href="DLM204161">14(10)(a)</amending-provision> and <amending-provision href="DLM204161">(b)</amending-provision> <amending-leg>Social Welfare
-(Transitional Provisions) Act 1990</amending-leg> (1990 No 26).</history-note>
-<history-note id="DLM363356">Subsection <amended-provision>(5)(c)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>26 April 2005</amendment-date>, by section <amending-provision href="DLM337174">3</amending-provision> <amending-leg>Social Security
-Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by inserting <quote.in>or partner</quote.in> after <quote.in>spouse</quote.in></amending-instruction>.</history-note>
+<history-note id="DLM3101154"><amended-provision>Section 69C(5)(b)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044311">section 8</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
+<history-note id="DLM3101155"><amended-provision>Section 69C(5)(c)</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044311">section 8</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM363357">Subsections <amended-provision>(6) to
 (8)</amended-provision> were <amending-operation>inserted</amending-operation>, as from <amendment-date>1 July 1995</amendment-date>, by section <amending-provision href="DLM411736">18(3)</amending-provision> <amending-leg>Social Security
 Amendment Act (No 4) 1997</amending-leg> (1997 No 63).</history-note>
@@ -13436,7 +13460,8 @@ benefit or war pension</heading>
 anything to the contrary in <insertwords>this Act</insertwords>,—</text>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
 <para xml:lang="en-NZ"><text>No person is entitled to receive more
-than 1 benefit in his or her own right, except as provided in <citation jurisdiction="nz">sections <intref href="DLM361675">39D</intref>, <intref href="DLM362856">61EA</intref>,<struckoutwords/>, <intref href="DLM362924">61G</intref>, and <intref href="DLM363196">69C</intref></citation>:</text>
+than 1 benefit in his or her own right, except as provided in <citation jurisdiction="nz">sections <intref href="DLM361675">39D</intref>, <intref href="DLM362856">61EA</intref>,<struckoutwords/>, <intref href="DLM362924">61G</intref>, <insertwords><intref href="DLM362956">61GA</intref>, and <intref href="DLM363196">69C</intref>, and <extref href="DLM298071">section 23</extref> of the Social Security (Working
+for Families) Amendment Act 2004</insertwords></citation>:</text>
 <proviso deletion-status="repealed" xml:lang="en-NZ"/>
 </para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
@@ -13485,17 +13510,11 @@ benefit is payable in respect of the spouse <insertwords>or partner</insertwords
 <history-note id="DLM363742">Section <amended-provision>72</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 July 1998</amendment-date>, by section <amending-provision href="DLM425640">2(3)</amending-provision> <amending-leg>Social Security
 Amendment Act 1998</amending-leg> (1998 No 19) <amending-instruction>by substituting <quote.in>this Act</quote.in> for <quote.in>this
 Part of this Act</quote.in></amending-instruction>.</history-note>
-<history-note id="DLM363743">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>11 October 1978</amendment-date>, by section <amending-provision href="DLM22606">21(1)</amending-provision> <amending-leg>Social Security
-Amendment Act 1978</amending-leg> (1978 No 58).</history-note>
-<history-note id="DLM363744">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 October 1986</amendment-date>, by section <amending-provision href="DLM93196">14(4)</amending-provision> <amending-leg>Social Security
-Amendment Act 1986</amending-leg> (1986 No 39) <amending-instruction>by omitting the expression <quote.in>61A</quote.in></amending-instruction>.</history-note>
-<history-note id="DLM363745">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 April 1991</amendment-date>, by section <amending-provision href="DLM228336">26</amending-provision> <amending-leg>Social Security
-Amendment Act 1991</amending-leg> (1991 No 1) by <amending-instruction>omitting the proviso</amending-instruction>.</history-note>
-<history-note id="DLM363746">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>26 October 1992</amendment-date>, by section 5 <amending-leg>Social
-Security Amendment Act (No 3) 1992</amending-leg> (1992 No 80) <amending-instruction>by inserting the expression <quote.in>61FA</quote.in></amending-instruction>. <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">regulation <extref href="DLM167161">2</extref> <leg-title href="DLM167156">Social Security Amendment Act Commencement Order 1992</leg-title> (SR 1992/295)</citation> as
-to that section coming into force on 26 October 1992.</history-note>
 <history-note id="DLM363747">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>3 June 1998</amendment-date>, by section <amending-provision href="DLM426852">7</amending-provision> <amending-leg>Social Security
 Amendment Act (No 2) 1998</amending-leg> (1998 No 60).</history-note>
+<history-note id="DLM3101156"><amended-provision>Section 72(a)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044312">section 9</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM363748">Paragraph <amended-provision>(a)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>17 November 2000</amendment-date>, by section <amending-provision href="DLM57867">7(1)</amending-provision> Housing Restructuring (Income-Related
 Rents) Amendment Act 2000 (2000 No 22) <amending-instruction>by omitting
 the expression <quote.in>61FA, 61FC</quote.in></amending-instruction>. <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">clause <extref href="DLM8296">2</extref> <leg-title href="DLM8291">Housing Restructuring (Income-Related Rents) Amendment Act Commencement
@@ -13542,7 +13561,7 @@ word <quote.in>spouse</quote.in> in both places where it appears</amending-instr
 </prov>
 <prov id="DLM363763" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">73</label>
 <heading xml:lang="en-NZ">Limitation where applicant entitled to claim
-under <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation> or <citation jurisdiction="nz">Maori Affairs Act 1953</citation></heading>
+under <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation><struckoutwords/></heading>
 <prov.body>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Notwithstanding
 anything to the contrary in <insertwords>this Act</insertwords>, the <insertwords>chief executive</insertwords> may, <insertwords>in the <insertwords>chief executive's</insertwords> discretion</insertwords>, refuse
@@ -13553,9 +13572,9 @@ granted, in any case where any person, being a relative of the applicant,
 has died without, in the opinion of the <insertwords>chief executive</insertwords>, making adequate provision under his will for the proper maintenance
 and support of the applicant, and the applicant has, in the opinion
 of the <insertwords>chief executive</insertwords>, failed without
-good and sufficient reason to institute proceedings under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation> or under <citation jurisdiction="nz">Part 11 of the Maori Affairs Act 1953</citation> for a share in or further provision out of the estate of the relative,
+good and sufficient reason to institute proceedings under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation><struckoutwords/> for a share in or further provision out of the estate of the relative,
 and to prosecute with all due diligence any proceedings so instituted
-by him or any such proceedings on an application under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation> or under <citation jurisdiction="nz">Part 11 of the Maori Affairs Act 1953</citation> made or deemed to have been made on his behalf.</text>
+by him or any such proceedings on an application under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation><struckoutwords/> made or deemed to have been made on his behalf.</text>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In any such
 proceedings the <insertwords>chief executive</insertwords> shall be
@@ -13565,11 +13584,17 @@ estate.</text>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>In this section
 the term <def-term id="DLM363764" xml:lang="en-NZ">relative</def-term> means a person out of whose estate the applicant is entitled to
-make a claim for provision under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation> or <citation jurisdiction="nz">Part 11 of the Maori Affairs Act 1953</citation>.</text>
+make a claim for provision under the <citation jurisdiction="nz"><leg-title href="DLM291745">Family Protection Act 1955</leg-title></citation><struckoutwords/>.</text>
 </para></subprov>
 </prov.body>
 <cf><citation jurisdiction="nz">1950 No 49 s 18</citation></cf>
 <notes><history>
+<history-note id="DLM3101157"><amended-provision>Section 73 heading</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044313">section 10(1)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
+<history-note id="DLM3101158"><amended-provision>Section 73(1)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044313">section 10(2)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM363765">Subsection <amended-provision>(1)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 April 1990</amendment-date>, by section <amending-provision href="DLM204161">14(13)</amending-provision> <amending-leg>Social Welfare
 (Transitional Provisions) Act 1990</amending-leg> (1990 No 26) <amending-instruction>by substituting <quote.in>or a veteran's pension</quote.in> for <quote.in>national superannuation</quote.in></amending-instruction>.</history-note>
 <history-note id="DLM363766">Subsection <amended-provision>(1)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 April 1991</amendment-date>, by section <amending-provision href="DLM228338">27</amending-provision> <amending-leg>Social Security
@@ -13587,6 +13612,9 @@ words <quote.in>in its discretion</quote.in> pursuant to section <amending-provi
 Amendment Act 1987</amending-leg> (1987 No 106).</history-note>
 <history-note id="DLM363771">As from <amendment-date>1 October 1998</amendment-date>, references to <quote.in>Director-General</quote.in> were <amending-operation>replaced</amending-operation> by references to <quote.in>chief executive</quote.in>, pursuant to section <amending-provision href="DLM429013">11</amending-provision> <amending-leg>Employment Services
 and Income Support (Integrated Administration) Act 1998</amending-leg> (1998 No 96).</history-note>
+<history-note id="DLM3101159"><amended-provision>Section 73(3)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044313">section 10(3)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <prov id="DLM363772" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">74</label>
@@ -13729,6 +13757,18 @@ in New Zealand for a period of at least 2 years at any one time after
 the day on which <citation jurisdiction="nz">paragraph <intref href="DLM363796">(a)</intref></citation> first applied to
 him or her.</text></para></label-para>
 </para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">1A</label>
+<para><text>Subsection (1) does not apply to a person at a time when—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>there is in force under <citation jurisdiction="nz"><extref href="DLM204446">section 19(1)</extref> of the Social Welfare (Transitional
+Provisions) Act 1990</citation> an order declaring that the provisions
+contained in an agreement or convention with the government of another
+country set out in a schedule to the order have force and effect so
+far as they relate to New Zealand; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>he or she is ordinarily resident in that country.</text>
+</para></label-para>
+</para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The benefits
 referred to in <citation jurisdiction="nz">subsection <intref href="DLM363796">(1)</intref></citation> are a domestic purposes
 benefit, an independent youth benefit, an invalid's benefit, a sickness
@@ -13739,6 +13779,9 @@ benefit, an unemployment benefit, and a widow's benefit.</text>
 <history-note id="DLM363797">Section <amended-provision>74AA</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>2 July 2007</amendment-date>, by section <amending-provision href="DLM408563">10(1)</amending-provision> <amending-leg>Social Security
 Amendment Act 2007</amending-leg> (2007 No 20). <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">section <extref href="DLM408578">20</extref> of that Act</citation> for
 transitional arrangements for financially disadvantaged people.</history-note>
+<history-note id="DLM3101160"><amended-provision>Section 74AA(1A)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044314">section 11</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <prov id="DLM363798" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">74A</label>
@@ -14354,18 +14397,18 @@ while employed overseas deemed to be resident in New Zealand</heading>
 person has been employed outside New Zealand and while so employed
 was liable for the payment of income tax on earnings from that employment,
 then, for the purposes of satisfying the residential qualification
-for any benefit after the return to New Zealand of that person or
-the spouse <insertwords>or partner</insertwords> or any child of that
-person,—</text>
+for any benefit after the return<insertwords>, on or after 23 June
+1987,</insertwords> to New Zealand of that person or the spouse <insertwords>or partner</insertwords> or any child of that person,—</text>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
 <para xml:lang="en-NZ"><text>That person shall be deemed to have been
-resident in New Zealand during the period of such employment outside
-New Zealand:</text></para></label-para>
+resident <insertwords>and present</insertwords> in New Zealand during
+the period of such employment outside New Zealand:</text></para>
+</label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
 <para xml:lang="en-NZ"><text>If the spouse <insertwords>or partner</insertwords> or any child of that person was with the person during that period
-or any part of it, the spouse <insertwords>or partner</insertwords> or child shall be deemed to have been resident in New Zealand during
-that period or that part of it, as the case may be:</text></para>
-</label-para>
+or any part of it, the spouse <insertwords>or partner</insertwords> or child shall be deemed to have been resident <insertwords>and
+present</insertwords> in New Zealand during that period or that part
+of it, as the case may be:</text></para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
 <para xml:lang="en-NZ"><text>Any child of that person born out of
 New Zealand during that period shall be deemed to have been born in
@@ -14378,9 +14421,18 @@ be construed to derogate from the provisions of <citation jurisdiction="nz">sect
 <notes><history>
 <history-note id="DLM364306">Section <amended-provision>79</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>12 December 1985</amendment-date>, by section 18 <amending-leg>Social
 Security Amendment Act 1985</amending-leg> (1985 No 159).</history-note>
+<history-note id="DLM3101161"><amended-provision>Section 79(1)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044315">section 12(1)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM364307">Subsection <amended-provision>(1)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>26 April 2005</amendment-date>, by section <amending-provision href="DLM337174">3</amending-provision> <amending-leg>Social Security
 Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by inserting the words <quote.in>or partner</quote.in> after the
 word <quote.in>spouse</quote.in> wherever it appears</amending-instruction>.</history-note>
+<history-note id="DLM3101162"><amended-provision>Section 79(1)(a)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044315">section 12(2)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
+<history-note id="DLM3101163"><amended-provision>Section 79(1)(b)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044315">section 12(2)</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <prov id="DLM364308" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">80</label>
@@ -14501,16 +14553,25 @@ accepting the offer of the employment; and</text></para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
 <para xml:lang="en-NZ"><text>The benefit was cancelled <insertwords>or suspended</insertwords> because of the employment; and</text></para>
 </label-para>
-<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
-<para xml:lang="en-NZ"><text>The employment was temporary employment,
-whether or not the person was aware it would be temporary employment
-when accepting the offer; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>the employment—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>was temporary employment, whether or not the person was
+aware it would be temporary employment when accepting the offer; or</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>was part-time work for a period of less than 26 weeks,
+whether or not the person was aware it would be part-time work for
+a period of less than 26 weeks when accepting the offer; and</text>
+</para></label-para>
+</para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
 <para xml:lang="en-NZ"><text>The person applies for a benefit following
 the termination of the employment.</text></para></label-para>
 </para></subprov>
 <subprov deletion-status="repealed" skeleton="no" xml:lang="en-NZ">
-<label auto.number="no" denominator="yes">9</label></subprov>
+<label auto.number="no" denominator="yes">9</label><para><text/>
+</para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">10</label><para xml:lang="en-NZ"><text>If a person
 is required to pay all or a part of a benefit towards the cost of
 the person's treatment or care in a residential programme, the <insertwords>chief executive</insertwords> may commence the benefit on any date
@@ -14523,9 +14584,11 @@ the benefit; or</text></para></label-para>
 under the programme.</text></para></label-para>
 </para></subprov>
 <subprov deletion-status="repealed" skeleton="no" xml:lang="en-NZ">
-<label auto.number="no" denominator="yes">11</label></subprov>
+<label auto.number="no" denominator="yes">11</label><para><text/>
+</para></subprov>
 <subprov deletion-status="repealed" skeleton="no" xml:lang="en-NZ">
-<label auto.number="no" denominator="yes">12</label></subprov>
+<label auto.number="no" denominator="yes">12</label><para><text/>
+</para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">13</label><para xml:lang="en-NZ"><text>A benefit
 shall commence on the day on which it was granted if—</text>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
@@ -14644,6 +14707,9 @@ for the benefit,</quote.in></amending-instruction>.</history-note>
 <history-note id="DLM364341">Subsection <amended-provision>(8)(b)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>1 July 2001</amendment-date>, by section <amending-provision href="DLM85695">43(2)(c)</amending-provision> <amending-leg>Social Security
 Amendment Act 2001</amending-leg> (2001 No 1) <amending-instruction>by inserting <quote.in>or suspended</quote.in> after <quote.in>was
 cancelled</quote.in></amending-instruction>.</history-note>
+<history-note id="DLM3101164"><amended-provision>Section 80(8)(c)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044316">section 13</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM364342">Subsections <amended-provision>(9)</amended-provision>, <amended-provision>(11)</amended-provision>, and <amended-provision>(12)</amended-provision> were <amending-operation>repealed</amending-operation>, as from <amendment-date>2 July 2007</amendment-date>, by section <amending-provision href="DLM408565">11(4)</amending-provision> <amending-leg>Social Security
 Amendment Act 2007</amending-leg> (2007 No 20). <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">section <extref href="DLM408578">20</extref> of that Act</citation> for
 transitional arrangements for financially disadvantaged people. <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">section <extref href="DLM408580">21</extref> of that Act</citation> for
@@ -16719,7 +16785,7 @@ Part of this Act</quote.in></amending-instruction>.</history-note>
 </history></notes>
 </prov>
 </part>
-<part deletion-status="repealed" id="DLM364890" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
+<part deletion-status="repealed" id="DLM364890" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
 <label auto.number="no" denominator="yes">1A</label>
 <heading xml:lang="en-NZ">Family care grants</heading>
 <notes><history>
@@ -16729,15 +16795,17 @@ Part of this Act</quote.in></amending-instruction>.</history-note>
 Amendment Act 1986</amending-leg> (1986 No 39).</history-note>
 </history></notes>
 </part>
-<part id="DLM364892" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
+<part id="DLM364892" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
 <label auto.number="no" denominator="yes">2</label>
-<heading xml:lang="en-NZ">Community wage</heading>
+<heading xml:lang="en-NZ"><insertwords>Unemployment benefit and work
+testing</insertwords></heading>
 <notes><history>
 <history-note id="DLM364893">Part <amended-provision>2</amended-provision> (comprising sections 87 to 123A) was <amending-operation>repealed</amending-operation>, as from <amendment-date>1 July 1993</amendment-date>, by section <amending-provision href="DLM295159">24(1)</amending-provision> <amending-leg>Health Reforms
 (Transitional Provisions) Act 1993</amending-leg> (1993 No 23).</history-note>
 <history-note id="DLM364894">A new Part <amended-provision>2</amended-provision> (comprising sections 87 to 100) was <amending-operation>inserted</amending-operation>, as from <amendment-date>1 October 1998</amendment-date>, by section <amending-provision href="DLM425696">53</amending-provision> <amending-leg>Social Security
 Amendment Act 1998</amending-leg> (1998 No 19). <emphasis style="italic">See</emphasis> <citation jurisdiction="nz">section <extref href="DLM425697">54</extref> of that Act</citation> as to
 the transfer of existing beneficiaries to the community wage.</history-note>
+<history-note id="DLM3102102"><amended-provision>Part 2 heading</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>1 July 2001</amendment-date>, by <amending-provision href="DLM85633">section 19</amending-provision> of the <amending-leg>Social Security Amendment Act 2001</amending-leg> (2001 No 1).</history-note>
 </history></notes>
 <prov deletion-status="repealed" id="DLM364895" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">87</label><heading xml:lang="en-NZ">Purposes of
 this Part</heading>
@@ -17249,7 +17317,7 @@ fails to undertake any required pre-benefit activities within 20 working
 days after the date of first contact, any application for an unemployment
 benefit the person has made lapses.</text>
 </para></subprov>
-<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Subsection (7)</citation> overrides <citation jurisdiction="nz"><intref href="DLM1001034">section 11D(5)</intref></citation>.</text>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Subsection (7)</citation> overrides <insertwords><citation jurisdiction="nz"><intref href="DLM1001034">section 11D(7)</intref></citation></insertwords>.</text>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">9</label><para xml:lang="en-NZ"><text>This subsection
 applies to a person if the chief executive considers that he or she
@@ -17314,6 +17382,9 @@ under <citation jurisdiction="nz"><intref href="DLM366038">section 132J</intref>
 <notes><history>
 <history-note id="DLM1001675"><amended-provision>Section 96A</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>24 September 2007</amendment-date>, by <amending-provision href="DLM409016">section 38</amending-provision> of the <amending-leg>Social
 Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
+<history-note id="DLM3101165"><amended-provision>Section 96A(8)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044317">section 14</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <prov id="DLM365226" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">96B</label>
@@ -17699,11 +17770,11 @@ steps to arrange for the person to undertake the activity); and</text>
 set out in the agreement; and</text></para></label-para>
 </para></label-para>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">h</label>
-<para xml:lang="en-NZ"><text>in the case of a beneficiary to whom <citation jurisdiction="nz">subsection (2B)</citation> applies, to undertake,
-when required by the chief executive, any activity (including rehabilitation
-but not medical treatment) the chief executive considers suitable
-for the beneficiary to improve the beneficiary's work-readiness or
-prospects for employment.</text></para></label-para>
+<para xml:lang="en-NZ"><text>in the case of a beneficiary to whom <citation jurisdiction="nz">subsection <insertwords>(2C)</insertwords></citation> applies, to undertake, when required by the chief executive, any
+activity (including rehabilitation but not medical treatment) the
+chief executive considers suitable for the beneficiary to improve
+the beneficiary's work-readiness or prospects for employment.</text>
+</para></label-para>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2A</label><para xml:lang="en-NZ"><text>A person—</text>
 <label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
@@ -17777,6 +17848,9 @@ Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
 Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
 <history-note id="DLM1001682"><amended-provision>Section 102(2)(h)</amended-provision>: <amending-operation>added</amending-operation>, on <amendment-date>24 September 2007</amendment-date>, by <amending-provision href="DLM409021">section 40(1)</amending-provision> of the <amending-leg>Social
 Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
+<history-note id="DLM3101166"><amended-provision>Section 102(2)(h)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044318">section 15</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM1001683"><amended-provision>Section 102(2A)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>24 September 2007</amendment-date>, by <amending-provision href="DLM409021">section 40(2)</amending-provision> of the <amending-leg>Social
 Security Amendment Act 2007</amending-leg> (2007 No 20).</history-note>
 <history-note id="DLM1001684"><amended-provision>Section 102(2B)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>24 September 2007</amendment-date>, by <amending-provision href="DLM409021">section 40(2)</amending-provision> of the <amending-leg>Social
@@ -19014,7 +19088,7 @@ Amendment Act 2001</amending-leg> (2001 No 1).</history-note>
 </history></notes>
 </prov>
 </part>
-<part id="DLM365475" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
+<part id="DLM365475" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
 <label auto.number="no" denominator="yes">3</label>
 <heading xml:lang="en-NZ">General provisions</heading>
 <prov id="DLM365476" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">124</label>
@@ -20071,11 +20145,17 @@ Consumers Price Index from that applying on the date when the requirement
 to make the immediately preceding adjustment under this subsection
 arose is 5% or more.</text></para></label-para>
 </para></subprov>
-<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>For the purposes
-of any adjustment required under <citation jurisdiction="nz">subsection <intref href="DLM366008">(2)</intref></citation>, the amount of any
-increase must be rounded up to the nearest whole dollar amount, but
-any subsequent adjustment must be calculated on the amount of the
-increase without the rounding.</text>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">3</label>
+<para><text>For the purposes of any adjustment required under subsection
+(2), the amount of—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>any income limit to be adjusted is the amount in force
+immediately before the adjustment takes effect; and</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>any increase must be rounded up to the nearest whole dollar
+amount, but any subsequent adjustment must be calculated on the amount
+of the increase without the rounding.</text></para></label-para>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Any adjustment
 required by <citation jurisdiction="nz">subsection <intref href="DLM366008">(2)</intref></citation> contained in regulations
@@ -20093,6 +20173,9 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by adding t
 <history-note id="DLM366011">Subsections <amended-provision>(1)(c)</amended-provision> and <amended-provision>(2)</amended-provision> were <amending-operation>amended</amending-operation>, as from <amendment-date>26 April 2005</amendment-date>, by section <amending-provision href="DLM337174">3</amending-provision> <amending-leg>Social Security
 Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by inserting the words <quote.in>or partner</quote.in> after the
 word <quote.in>spouse</quote.in></amending-instruction>.</history-note>
+<history-note id="DLM3101167"><amended-provision>Section 132AC(3)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044319">section 16</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 </history></notes>
 </prov>
 <prov deletion-status="repealed" id="DLM366012" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">132B</label><heading xml:lang="en-NZ">Regulations
@@ -20635,7 +20718,7 @@ not been passed.</text>
 </history></notes>
 </prov>
 </part>
-<part id="DLM366044" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
+<part id="DLM366044" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" stage="reprint" year="1964" prospective.consolidation="F">
 <label auto.number="no" denominator="yes">4</label>
 <heading xml:lang="en-NZ">Long-term residential care in hospital or
 rest home</heading>
@@ -21778,8 +21861,7 @@ exemption (as defined in <citation jurisdiction="nz">Part <intref href="DLM36746
 must be increased on 1 July <insertwords>2007</insertwords>, and on
 every following 1 July, by an amount that reflects the movement in
 the All Groups index number of the New Zealand Consumers Price Index
-(published by Statistics New Zealand) for the year ending on the previous
-1 March.</text>
+(published by Statistics New Zealand) for the year ending on the previous <insertwords>31 March</insertwords>.</text>
 </para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If the adjusted
 amount of income-from-assets exemption is not a whole number of dollars—</text>
@@ -21813,6 +21895,9 @@ No 67) <amending-instruction>by substituting <quote.in><citation jurisdiction="n
 <history-note id="DLM366358">Subsection <amended-provision>(1)(k)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>22 November 2006</amendment-date>, by section <amending-provision href="DLM392773">18(2)</amending-provision> <amending-leg>Social Security
 (Long-term Residential Care) Amendment Act 2006</amending-leg> (2006
 No 67) <amending-instruction>by omitting <quote.in>, as defined in <citation jurisdiction="nz">Part 3 of Schedule 27</citation></quote.in></amending-instruction>.</history-note>
+<history-note id="DLM3101168"><amended-provision>Section 155(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>7 July 2010</amendment-date>, by <amending-provision href="DLM3044320">section 17</amending-provision> of the <amending-leg>Social
+Security Amendment Act (No 2) 2010</amending-leg> (2010
+No 85).</history-note>
 <history-note id="DLM366359">Subsection <amended-provision>(2)</amended-provision> was <amending-operation>amended</amending-operation>, as from <amendment-date>22 November 2006</amendment-date>, by section <amending-provision href="DLM392773">18(3)</amending-provision> <amending-leg>Social Security
 (Long-term Residential Care) Amendment Act 2006</amending-leg> (2006
 No 67) <amending-instruction>by substituting <quote.in>2007</quote.in> for <quote.in>2006</quote.in></amending-instruction>.</history-note>
@@ -21821,21 +21906,21 @@ No 67) <amending-instruction>by substituting <quote.in>2007</quote.in> for <quot
 </part>
 </body>
 <schedule.group xml:lang="en-NZ">
-<schedule deletion-status="repealed" id="DLM366360" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">1</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361047">15</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366360" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">1</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361047">15</intref></citation></empowering-prov>
 <notes><history>
 <history-note id="DLM366361">Schedule <amended-provision>1</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>9 February 1977</amendment-date>, by section 4(1) <amending-leg>Social
 Security Amendment Act 1976</amending-leg> (1976 No 40).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366362" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">2</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361057">18</intref>, <intref href="DLM361064">20</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366362" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">2</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361057">18</intref>, <intref href="DLM361064">20</intref></citation></empowering-prov>
 <notes><history>
 <history-note id="DLM366363">Schedule <amended-provision>2</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>9 February 1977</amendment-date>, by section 4(1) <amending-leg>Social
 Security Amendment Act 1976</amending-leg> (1976 No 40).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM366364" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">3</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM361067">21</intref>, <intref href="DLM361097">24</intref></citation></empowering-prov>
+<schedule id="DLM366364" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">3</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM361067">21</intref>, <intref href="DLM361097">24</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of widows' benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM366389" leading="13.5" xml:lang="en-NZ">
@@ -21957,7 +22042,7 @@ Order 2006</amending-leg> (SR 2006/44) <amending-instruction>by substituting <qu
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366390" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">4</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361617">29A</intref></citation></empowering-prov>
+<schedule id="DLM366390" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">4</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361617">29A</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Maximum rates of orphans' benefits and unsupported
 childs' benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
@@ -22122,7 +22207,7 @@ Allowances) Order 2006</amending-leg> (SR 2006/44) <amending-instruction>by subs
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366523" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">5</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361635">34</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366523" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">5</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361635">34</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of family benefits</heading>
 <notes><history>
 <history-note id="DLM366524">Schedule <amended-provision>5</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>1 April 1991</amendment-date>, by section <amending-provision href="DLM228309">7(1)</amending-provision> <amending-leg>Social Security
@@ -22130,7 +22215,7 @@ Amendment Act 1991</amending-leg> (1991 No 1).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM366525" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">6</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361810">42</intref>, <intref href="DLM361823">43</intref></citation></empowering-prov>
+<schedule id="DLM366525" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">6</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361810">42</intref>, <intref href="DLM361823">43</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of invalids' benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM366561" leading="13.5" xml:lang="en-NZ">
@@ -22363,7 +22448,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366562" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">7</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361853">49</intref>, <intref href="DLM361870">53</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366562" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">7</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361853">49</intref>, <intref href="DLM361870">53</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of miners' benefits and miners' widows'
 benefits</heading>
 <notes><history>
@@ -22382,7 +22467,7 @@ Amendment Act (No 3) 1993</amending-leg> (1993 No 57).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM366569" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">8</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361935">55(3)</intref></citation></empowering-prov>
+<schedule id="DLM366569" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">8</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361935">55(3)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of benefit payable to person receiving
 a sickness benefit immediately before 1 July 1998</heading>
 <schedule.misc><para xml:lang="en-NZ">
@@ -22528,7 +22613,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366597" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">9</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM362362">60JA</intref>, <intref href="DLM365254">99</intref></citation></empowering-prov>
+<schedule id="DLM366597" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">9</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM362362">60JA</intref>, <intref href="DLM365254">99</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of unemployment benefits and sickness
 benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
@@ -22888,7 +22973,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366655" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">10</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363139">66</intref></citation></empowering-prov>
+<schedule id="DLM366655" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">10</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363139">66</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Special income exemption in respect of sick
 benefits from friendly or like society (<insertwords>New Zealand Superannuation</insertwords> payable under <citation jurisdiction="nz">section <intref href="DLM361050">16</intref> of this Act</citation>, invalids',
 widows', domestic purposes, and sickness benefits only)</heading>
@@ -22920,7 +23005,7 @@ Zealand Superannuation</quote.in> for <quote.in>National Superannuation</quote.i
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366660" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">11</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363160">67</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366660" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">11</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363160">67</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Special income exemption in respect of earnings
 from domestic and nursing service</heading>
 <notes><history>
@@ -22929,7 +23014,7 @@ Security Amendment Act 1969</amending-leg> (1969 No 46).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM366662" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">12</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363181">69</intref></citation></empowering-prov>
+<schedule id="DLM366662" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">12</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363181">69</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Maximum increase in rate of benefit payable
 to parent of deceased member of forces or mercantile marine</heading>
 <schedule.misc><para xml:lang="en-NZ">
@@ -22953,7 +23038,7 @@ Amendment Act 1983</amending-leg> (1983 No 138).</history-note>
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366666" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">13</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM366042">135(1)</intref></citation></empowering-prov>
+<schedule id="DLM366666" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">13</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM366042">135(1)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Enactments repealed</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <list xml:lang="en-NZ">
@@ -23087,7 +23172,7 @@ Amendment Act 1964</citation>.</text></para></item>
 </list>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366667" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">14</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM362550">61A</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366667" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">14</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM362550">61A</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Child supplements</heading>
 <notes><history>
 <history-note id="DLM366668">Schedule <amended-provision>14</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>6 August 1986</amendment-date>, by section <amending-provision href="DLM93196">14(1)(c)</amending-provision> <amending-leg>Social Security
@@ -23095,7 +23180,7 @@ Amendment Act 1986</amending-leg> (1986 No 39).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule deletion-status="repealed" id="DLM366669" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">15</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM365476">124(4)</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM366669" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">15</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM365476">124(4)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Maximum rate of rehabilitation allowances</heading>
 <notes><history>
 <history-note id="DLM366670">Schedule <amended-provision>15</amended-provision> was <amending-operation>repealed</amending-operation> by section
@@ -23103,7 +23188,7 @@ Amendment Act 1986</amending-leg> (1986 No 39).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM366671" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">16</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM361221">27B</intref>, <intref href="DLM361260">27C</intref>, <intref href="DLM361324">27H</intref></citation></empowering-prov>
+<schedule id="DLM366671" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">16</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM361221">27B</intref>, <intref href="DLM361260">27C</intref>, <intref href="DLM361324">27H</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of domestic purposes benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM366683" leading="13.5" xml:lang="en-NZ">
@@ -23194,7 +23279,7 @@ Order 2006</amending-leg> (SR 2006/44) <amending-instruction>by substituting <qu
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366684" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">17</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361308">27G</intref>, <intref href="DLM361324">27H</intref></citation></empowering-prov>
+<schedule id="DLM366684" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">17</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM361308">27G</intref>, <intref href="DLM361324">27H</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of domestic purposes benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM366917" leading="13.5" xml:lang="en-NZ">
@@ -23413,7 +23498,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM366918" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">18</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM362802">61E</intref>, <intref href="DLM362856">61EA</intref>, <intref href="DLM362912">61FC</intref>, <intref href="DLM362918">61FD</intref></citation></empowering-prov>
+<schedule id="DLM366918" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">18</label><empowering-prov><citation jurisdiction="nz">Sections <intref href="DLM362802">61E</intref>, <intref href="DLM362856">61EA</intref>, <intref href="DLM362912">61FC</intref>, <intref href="DLM362918">61FD</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Accommodation supplement</heading>
 <notes><history>
 <history-note id="DLM366919">Schedule <amended-provision>18</amended-provision> was <amending-operation>substituted</amending-operation>, as from <amendment-date>14 October 1981</amendment-date>, by section 8(3) <amending-leg>Social
@@ -24573,7 +24658,7 @@ Amendment Act (No 4)</amending-leg>.</history-note>
 </head1>
 </schedule.misc>
 </schedule>
-<schedule id="DLM367136" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">19</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361667">39B</intref>, <intref href="DLM363196">69C</intref></citation></empowering-prov>
+<schedule id="DLM367136" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">19</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361667">39B</intref>, <intref href="DLM363196">69C</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of <insertwords>child disability allowance</insertwords> and disability allowance</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM367139" leading="13.5" xml:lang="en-NZ">
@@ -24671,7 +24756,7 @@ Allowances) Order 2006</amending-leg> (SR 2006/44) <amending-instruction>by subs
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367157" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">20</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361399">27N(1)</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM367157" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">20</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM361399">27N(1)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of contribution by liable parents
 to cost of domestic purposes benefit</heading>
 <notes><history>
@@ -24682,7 +24767,7 @@ Security Amendment Act (No 5) 1991</amending-leg> (1991 No 143).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367160" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">21</label>
+<schedule deletion-status="repealed" id="DLM367160" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">21</label>
 <notes><history>
 <history-note id="DLM367161">Schedule <amended-provision>21</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>21 November 1984</amendment-date>, by section 12 <amending-leg>Social
 Security Amendment Act 1984</amending-leg> (1984 No 8).</history-note>
@@ -24692,7 +24777,7 @@ the transitional provisions.</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM367163" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">22</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363920">75(3)</intref>, <intref href="DLM363920">(4)</intref></citation></empowering-prov>
+<schedule id="DLM367163" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">22</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363920">75(3)</intref>, <intref href="DLM363920">(4)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of benefits payable to long-term hospital
 patients</heading>
 <schedule.misc><para xml:lang="en-NZ">
@@ -24829,7 +24914,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367400" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">23</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363361">69D</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM367400" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">23</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363361">69D</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Transition to work allowance</heading>
 <notes><history>
 <history-note id="DLM367401">Schedule <amended-provision>23</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>1 April 1990</amendment-date>, by section <amending-provision href="DLM93806">19(1)</amending-provision> <amending-leg>Social Security
@@ -24844,7 +24929,7 @@ Security Amendment Act 1996</amending-leg> (1996 No 20). <emphasis style="italic
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367404" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">24</label>
+<schedule deletion-status="repealed" id="DLM367404" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">24</label>
 <notes><history>
 <history-note id="DLM367405">Schedule <amended-provision>24</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>1 April 1989</amendment-date>, by section <amending-provision href="DLM145901">29(2)</amending-provision> <amending-leg>Finance Act 1989</amending-leg> (1989 No 13).</history-note>
 <history-note id="DLM367406">Schedule <amended-provision>24</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>1 April 1990</amendment-date>, by section <amending-provision href="DLM204161">14(18)</amending-provision> <amending-leg>Social Welfare
@@ -24852,7 +24937,7 @@ Security Amendment Act 1996</amending-leg> (1996 No 20). <emphasis style="italic
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367407" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">25</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363187">69A</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM367407" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">25</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363187">69A</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rate of telephone-service-rental allowance</heading>
 <notes><history>
 <history-note id="DLM367408">Schedule <amended-provision>25</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>1 April 1989</amendment-date>, by section <amending-provision href="DLM145913">34(2)</amending-provision> <amending-leg>Finance Act 1989</amending-leg> (1989 No 13).</history-note>
@@ -24861,7 +24946,7 @@ Amendment Act 1991</amending-leg> (1991 No 1).</history-note>
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM367410" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">26</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM362169">60G</intref></citation></empowering-prov>
+<schedule id="DLM367410" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">26</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM362169">60G</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Rates of independent youth benefits</heading>
 <schedule.misc><para xml:lang="en-NZ">
 <table align="center" fontsize="11.5" frame="none" id="DLM367412" leading="13.5" xml:lang="en-NZ">
@@ -24972,7 +25057,7 @@ Amendment Act 2005</amending-leg> (2005 No 21) <amending-instruction>by insertin
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule id="DLM367436" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">27</label><empowering-prov><citation jurisdiction="nz">s <intref href="DLM366050">136</intref></citation></empowering-prov>
+<schedule id="DLM367436" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">27</label><empowering-prov><citation jurisdiction="nz">s <intref href="DLM366050">136</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Means assessment under <citation jurisdiction="nz">Part <intref href="DLM367134">4</intref></citation></heading>
 <notes><history>
 <history-note id="DLM367437">Schedule <amended-provision>27</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>30 June 1993</amendment-date>, by section <amending-provision href="DLM302691">35</amending-provision> <amending-leg>Social Security
@@ -25487,7 +25572,7 @@ No 67) <amending-instruction>by adding <quote.in>(as defined in <citation jurisd
 </head1>
 </schedule.misc>
 </schedule>
-<schedule id="DLM367486" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">28</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM364384">80BA</intref></citation></empowering-prov>
+<schedule id="DLM367486" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">28</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM364384">80BA</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Period of benefit stand down</heading>
 <notes><history>
 <history-note id="DLM367487">Schedule <amended-provision>28</amended-provision> was <amending-operation>inserted</amending-operation>, as from <amendment-date>1 July 1997</amendment-date>, by section 42 <amending-leg>Social
@@ -25633,7 +25718,7 @@ transitional arrangements for financially disadvantaged people.</history-note>
 </history></notes>
 </para></schedule.misc>
 </schedule>
-<schedule deletion-status="repealed" id="DLM367498" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">29</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM360756">10(1A)</intref></citation></empowering-prov>
+<schedule deletion-status="repealed" id="DLM367498" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">29</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM360756">10(1A)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Powers, functions, and discretions of the
 Director-General that may be delegated to the chief executive of the
 Department of Labour</heading>
@@ -25647,7 +25732,7 @@ and Income Support (integrated Administration) Act 1998</amending-leg> (1998 No 
 </history></notes>
 <schedule.misc/>
 </schedule>
-<schedule id="DLM367702" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">30</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363393">69FA</intref></citation></empowering-prov>
+<schedule id="DLM367702" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">30</label><empowering-prov><citation jurisdiction="nz">Section <intref href="DLM363393">69FA</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Method of calculating ability to make payments
 towards costs of home-based disability support services under <citation jurisdiction="nz">section <intref href="DLM363393">69fa</intref></citation></heading>
 <notes><history>
@@ -25767,7 +25852,7 @@ must convert an assessment made under <citation jurisdiction="nz">clauses <intre
 </prov>
 </schedule.misc>
 </schedule>
-<schedule id="DLM367714" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-01" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">31</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM362709">61DB</intref>, <intref href="DLM362759">61DD</intref>, <intref href="DLM362856">61EA(3)</intref>, <intref href="DLM363196">69C(1)</intref>, <intref href="DLM365476">124(1A)</intref></citation></empowering-prov>
+<schedule id="DLM367714" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="136" act.type="public" date.as.at="2010-07-07" date.assent="1964-12-04" date.first.valid="2007-09-18" stage="reprint" year="1964" prospective.consolidation="F"><label auto.number="no" denominator="yes">31</label><empowering-prov><citation jurisdiction="nz">ss <intref href="DLM362709">61DB</intref>, <intref href="DLM362759">61DD</intref>, <intref href="DLM362856">61EA(3)</intref>, <intref href="DLM363196">69C(1)</intref>, <intref href="DLM365476">124(1A)</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Asset and income limits that may be applied
 to certain assistance</heading>
 <notes><history>
@@ -26183,7 +26268,7 @@ of amendments incorporated in this eprint (most recent first) </text>
 <reprint.note><label auto.number="no" denominator="yes">1</label>
 <heading>General</heading>
 <para><text>This is an eprint of the Social Security Act 1964. The
-eprint incorporates all the amendments to the Act as at 1 July
+eprint incorporates all the amendments to the Act as at 7 July
 2010. The list of amendments at the end of these notes specifies all
 the amendments incorporated into this eprint since 3 September
 2007.</text></para>
@@ -26200,6 +26285,8 @@ about eprints and officialisation, please <emphasis style="italic">see</emphasis
 <reprint.note><label auto.number="no" denominator="yes">3</label>
 <heading>List of amendments incorporated in this eprint<brk/>(most
 recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM3044300">Social Security Amendment Act (No 2) 2010</extref> (2010 No 85)</citation>
+</reprint.amend>
 <reprint.amend><citation jurisdiction="nz"><extref href="DLM2988400">Social Security Amendment Act 2010</extref> (2010 No 30)</citation>
 </reprint.amend>
 <reprint.amend><citation jurisdiction="nz"><extref href="DLM2970406">Social Security (Long-term Residential Care) Amendment Regulations
