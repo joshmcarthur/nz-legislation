@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM196094" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1994" date.as.at="1994-10-06" date.first.valid="1994-10-07" gazette-only="no" imperial="no" date.gazetted="1994-10-06" date.signed="1994-10-03" sr.no="218" stage="in-force" year="1994" sr.type="order">
+<cover id="DLM196095">
+<title xml:lang="en-NZ">Anglican Church Trust Boards Order 1994</title>
+<gg>Catherine A Tizard, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 3rd day of October 1994</made.at>
+<made.present>Present:<brk/>The Right Hon J B Bolger presiding in
+Council</made.present>
+</made></cover>
+<front id="DLM196096" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM110614">section 8</extref> of the Anglican Church Trusts
+Act 1981</citation>, Her Excellency the Governor-General, acting on
+the advice of the Minister of Justice given at the request of the
+General Synod of the Anglican Church, and by and with the advice and
+consent of the Executive Council, hereby makes the following order.</text>
+</para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM196097" prov-type="clause" xml:lang="en-NZ">
+<heading>Order</heading>
+<prov id="DLM196098" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
+<heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This order
+may be cited as the Anglican Church Trust Boards Order 1994.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This order
+shall come into force on the day after the date of its notification
+in the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM196099" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
+<heading xml:lang="en-NZ">Authorised Trust Boards</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM110638">Schedule 1</extref> of the Anglican Church Trusts
+Act 1981</citation> (as amended by <citation jurisdiction="nz"><extref href="DLM83715">clause 2</extref> of the Anglican Church Trust
+Boards Order 1982</citation> (SR 1982/274), <citation jurisdiction="nz"><extref href="DLM101527">clause 2</extref> of the Anglican Church Trust
+Boards Order 1985</citation> (SR 1985/110), <citation jurisdiction="nz"><extref href="DLM142806">clause 2</extref> of the Anglican Church Trust
+Boards Order 1990</citation> (SR 1990/299), and <citation jurisdiction="nz"><extref href="DLM165497">clause 2</extref> of the Anglican Church Trust
+Boards Order 1992</citation> (SR 1992/219)) is hereby amended by adding
+the following names:</text>
+<amend quote="1"><para quote="1" xml:lang="en-NZ"><text>Te Hui Amorangi
+ki te Tai Tokerau Trust Board.</text></para><para quote="1" xml:lang="en-NZ"><text>Te Hui Amorangi ki te Manawa o te Wheke Trust
+Board.</text></para><para quote="1" xml:lang="en-NZ"><text>Te Hui
+Amorangi ki te Tai Rawhiti Trust Board.</text></para><para quote="1" xml:lang="en-NZ"><text>Te Hui Amorangi ki te Waipounamu Trust Board.</text>
+</para><para quote="1" xml:lang="en-NZ"><text>Te Pihopatanga o Aotearoa
+Awhiwhanau Trust Board.</text></para><para quote="1" xml:lang="en-NZ">
+<text>Te Whare Wananga o Te Waipounamu Trust Board.</text></para><para quote="1" xml:lang="en-NZ"><text>The Taranaki Church of England Trust
+Board—also known as the Taranaki Anglican Trust Board.</text>
+</para></amend></para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM196804" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 6 October 1994.</gazette-date>
+<admin-office>This order is administered by the <ministry>Department
+of Justice</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
