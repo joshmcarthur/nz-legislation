@@ -169,10 +169,17 @@ def test_images_are_beside_the_law_while_it_uses_them(repo, monkeypatch):
     repo.git("fsck", "--strict")
 
 
-def test_guide_links_versions_to_their_commits(repo):
+def test_guide_links_versions_to_their_commits(repo, monkeypatch):
+    newest = f"{CRIMES}_en_2020-11-01"
+    title, text, *rest = VERSIONS[newest]
+    picture = "<graphic fileref='images/x.svg'/>"
+    monkeypatch.setitem(VERSIONS, newest, (title, text + picture, *rest))
     add(repo, VERSIONS)
+    monkeypatch.setattr(Site, "get", lambda *_, **__: (b"\xff\xd8\xff", {}))
+    fetch_images(repo, Site())
     history.build(repo, URL)
     Guide(repo, URL).run()
+    assert "3 works, 6 versions, 1 work on `main`" in repo.read("guide", "README.md").decode()
     page = repo.read("guide", "act/public/1961/43-crimes-act-1961.md").decode()
     newest = repo.git("log", "-1", "--format=%H", "main", "--", "act/public/1961").decode().strip()
     assert f"[changes]({URL}/commit/{newest})" in page

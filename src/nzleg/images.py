@@ -1,7 +1,7 @@
 """Downloads the images that the versions on the `xml` branch use.
 
-The website needs no key for them. Each work keeps one copy of an image name,
-because the site encodes the same picture again from time to time.
+No API key is needed. Each work keeps one copy per image name, because the site
+sometimes re-encodes a picture that hasn't changed.
 """
 
 import html

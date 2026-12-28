@@ -1,13 +1,13 @@
 #!/bin/sh
-# Runs one update of the data repository and pushes it. Safe to run again.
-# Needs REMOTE. Keep /data on a volume to avoid a full clone each time.
+# Runs one update of the data repository and pushes it. It's safe to run again.
+# Needs REMOTE. Keep /data on a volume, or every run starts with a full clone.
 set -euf
 repo=/data/legislation.git
 refs='+refs/heads/*:refs/heads/* +refs/works/*:refs/works/* +refs/tags/*:refs/tags/*'
 
 [ -d "$repo" ] || git init -q --bare "$repo"
-# The remote is right if an earlier run stopped before its push.
-# If the remote cannot be read, this line stops the job.
+# An earlier run may have stopped before its push, so trust the remote's copy.
+# This line stops the job if the remote can't be read.
 branches=$(git ls-remote --heads "$REMOTE" xml)
 if [ -n "$branches" ]; then
     # shellcheck disable=SC2086 # three refspecs, split on purpose

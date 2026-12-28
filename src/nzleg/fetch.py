@@ -1,7 +1,8 @@
-"""Downloads every version that the `xml` branch does not have yet.
+"""Downloads every version that the `xml` branch doesn't have yet.
 
-The list comes from the developer API and needs LEGISLATION_API_KEY. The XML
-comes from the website and needs no key. A stopped run continues where it was.
+The list comes from the developer API, which needs LEGISLATION_API_KEY. The XML
+comes from the website, which doesn't. A run that was stopped picks up where it
+left off.
 """
 
 import gzip

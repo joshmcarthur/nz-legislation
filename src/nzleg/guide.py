@@ -1,6 +1,6 @@
 """Builds `guide`: pages that help a reader move between works and versions.
 
-They hold commit ids of `main`, so they cannot be on `main` itself.
+They're on their own branch because they contain commit ids of `main`.
 """
 
 import re
@@ -111,7 +111,7 @@ class Guide:
         if len(versions) > 1 and versions[0]["Version-Date"] < BASELINE <= versions[1]["Version-Date"]:
             out.append(
                 f"> There is no text between {long_date(versions[0]['Version-Date'])} and "
-                f"{long_date(versions[1]['Version-Date'])}. The changes in that time show as one."
+                f"{long_date(versions[1]['Version-Date'])}, so the changes made in that time show up as one."
             )
         rows = ["| Version | Changed by | Read | What changed | Compare with latest |"]
         rows.append("| --- | --- | --- | --- | --- |")
@@ -140,7 +140,7 @@ class Guide:
             ]
             out.append("\n".join(lines))
             if len(effects) > 1000:
-                out.append(f"The first 1,000 of {len(effects):,} are here.")
+                out.append(f"Only the first 1,000 of {len(effects):,} are listed.")
         self.pages[path] = "\n\n".join(out) + "\n"
 
     def listing(self, name, title, works, depth):
@@ -171,9 +171,9 @@ class Guide:
 
         out = [
             "# Guide to New Zealand legislation in git",
-            f"[Read me first]({self.url}#readme) · This branch is generated. Do not edit it.",
+            f"[How to use this repository]({self.url}#readme) · A program writes this branch, so don't edit it by hand.",
             f"{plural(len(self.titles), 'work')}, {plural(len(self.log), 'version')}, "
-            f"{plural(len(self.live) - 2, 'work')} on `main`. "
+            f"{plural(sum(self.paths[work] in self.live for work in self.titles), 'work')} on `main`. "
             f"Newest version: {long_date(max(i['Version-Date'] for i in self.log))}.",
             "## By title",
         ]

@@ -272,8 +272,8 @@ def message(item, work, day, letter, first, sources):
     lines = [f"{item['title']}: {event}" + (f" (version {letter})" if letter else ""), ""]
     if day == BASELINE and not first:
         lines += [
-            "This is the first consolidated text that is published online. It holds all",
-            f"changes since the version before it. Its notes list {item['known_amendments']} amendments.",
+            "This is the first consolidated text published online, so it includes every change",
+            f"made since the version before it. Its notes list {item['known_amendments']} amendments.",
             "",
         ]
     trailers = [("Work", work_path(work)), ("Title", item["title"]), *item["facts"].items()]
@@ -492,7 +492,7 @@ class Writer:
             self.tag(f"enacted/{name}", self.parent)
         if first and item["ended"]:
             self.present.discard(path)
-            self.main(when, f"{item['title']}: remove, because it has ended\n", drop(path))
+            self.main(when, f"{item['title']}: removed because it has ended\n", drop(path))
 
     def late(self, item):
         """True if main already has a newer version than this one."""
@@ -518,8 +518,8 @@ class Writer:
             return
         text = (
             f"Remove {len(gone)} works that ended before {long_date(BASELINE)}\n\n"
-            "The source says that these are not in force, but not when they ended.\n"
-            "Their text stays in the history before this commit.\n\n"
+            "The source says these are no longer in force but doesn't say when they ended.\n"
+            "Their text is still in the history before this commit.\n\n"
             f"Version-Date: {BASELINE}\n"
         )
         self.present -= {self.paths[work] for work in gone}

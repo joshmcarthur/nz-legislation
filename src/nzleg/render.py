@@ -1,7 +1,7 @@
 """Turns one version's XML into Markdown.
 
-Every paragraph is one line, so that a git diff shows the paragraph that
-changed. No word of the law is dropped: tests/test_render.py checks that.
+Each paragraph goes on one line, so a git diff shows which paragraph changed.
+tests/test_render.py checks that no word of the law is dropped.
 """
 
 import json
