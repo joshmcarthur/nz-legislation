@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM170199" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2009" date.as.at="2002-11-22" date.first.valid="2003-01-01" gazette-only="no" imperial="no" date.gazetted="2002-11-21" date.signed="2002-11-18" sr.no="378" stage="reprint" year="2002" sr.type="regulation">
+<cover id="DLM171000">
+<reprint-date>2002-11-22</reprint-date>
+<title xml:lang="en-NZ">Chartered Professional Engineers of New Zealand
+(Appeals) Regulations 2002</title>
+<gg>Silvia Cartwright, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 18th day of November 2002</made.at>
+<made.present>Present:<brk/>Her Excellency the Governor-General in
+Council</made.present>
+</made>
+<cover.reprint-note><para><text>Changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in this reprint.</text>
+</para><para><text>A general outline of these changes is set out in
+the notes at the end of this reprint, together with other explanatory
+material about this reprint.</text></para>
+<admin-office>These regulations are administered by the <ministry>Department of Building and Housing</ministry>.</admin-office>
+
+</cover.reprint-note>
+</cover>
+<front id="DLM171001" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM145107">section 65</extref> of the Chartered Professional
+Engineers of New Zealand Act 2002</citation>, Her Excellency the Governor-General,
+acting on the advice and with the consent of the Executive Council
+and on the recommendation of the Minister of Commerce given after
+consultation with the Chartered Professional Engineers Council, makes
+the following regulations.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM171002" prov-type="regulation" xml:lang="en-NZ">
+<heading>Regulations</heading>
+<prov id="DLM171003" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+are the Chartered Professional Engineers of New Zealand (Appeals)
+Regulations 2002.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171004" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+come into force on 1 January 2003.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171005" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations,
+unless the context otherwise requires,—</text>
+<def-para id="DLM171006" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM171007" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM144380">Chartered Professional Engineers of New Zealand Act 2002</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM171008" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM171009" xml:lang="en-NZ">party to an appeal</def-term> means any of the following:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the appellant:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a party to the original decision who
+has given notice of an intention to be heard on the appeal:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the Registration Authority</text></para>
+</label-para>
+</para></def-para>
+<def-para id="DLM171010" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM171011" xml:lang="en-NZ">party to the original decision</def-term> means any of the following:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the person to whom the decision being
+appealed relates (for example, the person who has been refused registration
+or the chartered professional engineer who has been disciplined):</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if it is a disciplinary matter, the complainant:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the Registration Authority.</text></para>
+</label-para>
+</para></def-para>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2480401" toc="yes">Appeals under section 35 of Act</crosshead>
+<prov id="DLM171013" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">How to commence appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>A person may
+commence an appeal to the Council under <citation jurisdiction="nz"><extref href="DLM144865">section 35</extref> of the Act</citation> by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>lodging a notice of appeal with the Council
+within the time limit under that section; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>sending a copy of that notice to the
+Registration Authority.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The appellant
+must also send a copy of the notice of appeal to any other party to
+the original decision before, or immediately after, lodging it with
+the Council.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171014" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Contents of notice of appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The notice of
+appeal must be in writing and must state—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the appellant's name and the name of
+any other party to the original decision; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the decision or part of the decision
+appealed (and may include a copy of that decision or part); and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the grounds for the appeal in enough
+detail to give a full explanation of the issues involved to the Council,
+the Registration Authority, and any other party to the original decision;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the outcome sought; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>the address to which the appellant wishes
+correspondence on the appeal to be sent.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171015" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Registration Authority must provide information on
+its original decision</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Registration
+Authority must send to the Council, as soon as practicable after receiving
+the notice of appeal,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a copy of the whole decision to which
+the appeal relates and the reasons for the decision that the Registration
+Authority gave the parties; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if the Council requests it, a written
+report setting out any considerations that the Registration Authority
+had regard to in coming to its decision that are not set out in its
+reasons for the decision; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a copy of the other documents and information
+held by the Registration Authority that are relevant to the decision
+and any appeal on it (including, unless the Council otherwise directs,
+a record of the evidence given at any hearing on the decision).</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Registration
+Authority must also send a copy of any written report that it sends
+to the Council to the other parties to the appeal.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171016" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">How Registration Authority may be heard on appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Registration
+Authority may be heard on the appeal only with the permission of the
+Council.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>If the Council
+gives that permission, the Registration Authority must send written
+notice of its intention to be heard to the other parties to the original
+decision.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171017" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">How other parties to original decision may be heard
+on appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Any other
+party to the original decision who wishes to be heard on the appeal
+must lodge with the Council a written notice stating—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>his or her intention to be heard; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the address to which that person wishes
+correspondence on the appeal to be sent.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>That person
+must also send a copy of that notice to the other parties to the original
+decision before, or immediately after, lodging it with the Council.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171018" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">How to commence cross-appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>A person (other
+than the appellant) may argue at the hearing of the appeal that the
+decision, or part of the decision, to which the appeal relates should
+be varied or reversed if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that person lodges a notice of cross-appeal
+and sends copies of it in the same way as is required for a notice
+of appeal (with any necessary modifications); and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that notice of cross-appeal is lodged
+with the Council at least 7 days before the date fixed for the hearing
+of the appeal; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the notice of cross-appeal is in writing
+and has the same contents as are required for a notice of appeal (with
+any necessary modifications).</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171019" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Council must give notice of hearing</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Council
+must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>fix a time and place for the hearing
+of the appeal; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>give at least 14 days' written notice
+to the parties to the appeal of the time and place of the hearing.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The notice
+of the hearing must include information about how the hearing will
+be conducted and who may be heard at the hearing.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171020" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Parties to appeal must provide any additional evidence
+and notify wish to call witnesses</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>A party to the
+appeal must send to the Council and every other party to the appeal,
+before the hearing,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>any evidence that has not already been
+provided to the Council under these regulations that that party wishes
+to be considered at the hearing; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>written notice of any witnesses that
+the party wishes to call (if permitted by the Council) and the reasons
+for doing so.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171021" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Council may adjourn hearing, shorten or waive notice
+periods, waive sending requirements, and address irregularities</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Council
+may, either on its own initiative or on written request by a party
+to the original decision, do 1 or more of the following:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>adjourn a hearing to any time or place:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>shorten or waive any notice period:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>waive any requirement to send anything
+to a party to the original decision or a party to the appeal:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>if there has been a failure to comply
+with a requirement of these regulations, waive that requirement or
+impose a modified requirement.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>However, the
+Council must be satisfied that doing so is not contrary to the rules
+of natural justice.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2480402" toc="yes">Hearing and deciding appeals</crosshead>
+<prov id="DLM171023" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">How hearings are to be conducted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Council
+must conduct hearings with as little formality as it considers is
+consistent with a fair and efficient process and a just and quick
+determination of the appeal.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>At least 3 members
+of the Council must hear an appeal.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Hearings must
+be conducted in private.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171024" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Who may be heard at hearing</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The following
+persons are entitled to be heard at a hearing:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the appellant:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>any other party to the original decision
+who has given notice of an intention to be heard on the appeal:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>representatives of the appellant and
+other parties:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>witnesses (if permitted by the Council):</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>the Registration Authority (if permitted
+by the Council):</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>any other person with the permission
+of the Council.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171025" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">What evidence may be received on appeal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Council
+may receive any evidence that the Registration Authority would have
+been entitled to receive on the decision being appealed.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171026" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Council may decide appeal even if parties not present</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Council
+may hold a hearing and decide an appeal whether or not the appellant
+or any other party to the appeal appears at the hearing.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM171027" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">17</label><heading xml:lang="en-NZ">Council must notify its decision</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Council
+must send to the parties to the appeal a copy of its decision on the
+appeal, and its written reasons for that decision, as soon as practicable
+after making the decision.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2480403" toc="yes">Miscellaneous</crosshead>
+<prov id="DLM171029" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">18</label><heading xml:lang="en-NZ">Lodging and sending things</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Anything may
+be lodged or sent under these regulations by delivering it personally
+or by sending it by post, fax, or email to the last known address
+of the person concerned.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Anything that
+is sent by post is presumed to have been received on the day on which
+it would have been delivered in the ordinary course of post.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Anything that
+is sent by fax or email is presumed to have been received,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>if it is sent before 5 pm on a working
+day, on that day; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if it is sent at any other time, at 9 am
+on the next working day.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>These presumptions
+may be displaced by evidence that they do not apply in a particular
+case.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM171030" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block><explnote id="DLM171031" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2002-11-22" date.first.valid="2003-01-01" gazette-only="no" imperial="no" date.gazetted="2002-11-21" date.signed="2002-11-18" sr.no="378" stage="reprint" year="2002" sr.type="regulation">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the regulations, but is intended to indicate their general
+effect.</emphasis></text></para><para xml:lang="en-NZ"><text>These
+regulations, which come into force on 1 January 2003, set out
+the rules for the conduct of appeals by the Chartered Professional
+Engineers Council (the <emphasis style="bold">Council</emphasis>)
+under the <citation jurisdiction="nz"><leg-title href="DLM144380">Chartered Professional Engineers of New Zealand Act 2002</leg-title></citation> (the <emphasis style="bold">Act</emphasis>).</text></para><para xml:lang="en-NZ"><text>Under <citation jurisdiction="nz"><extref href="DLM144865">section 35</extref> of the Act</citation>, decisions
+of the Registration Authority (which is the Institution of Professional
+Engineers New Zealand Incorporated) may be appealed to the Council
+in the first instance, and then to the District Court. Under <citation jurisdiction="nz"><extref href="DLM144868">section 38</extref> of the Act</citation>, decisions
+may then be appealed, on questions of law, to the High Court. Examples
+of the kinds of decisions that may be appealed are decisions to decline
+to register a person as a chartered professional engineer, decisions
+to remove a chartered professional engineers' registration, and decisions
+on complaints about chartered professional engineers.</text></para>
+<para xml:lang="en-NZ"><text>The key requirements for commencing an
+appeal of a decision to the Council under these regulations are as
+follows:</text>
+<list xml:lang="en-NZ">
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the appellant must lodge a notice of appeal with the Council
+and send a copy to the Registration Authority within the time limit
+under <citation jurisdiction="nz"><extref href="DLM144865">section 35</extref> of the Act</citation> (this
+time limit is 28 days after the person receives notice of the decision,
+but the time limit may be extended by the Council):</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Registration Authority must provide to the Council its decision,
+the reasons it gave for its decision, a written report on other considerations
+to which it had regard (if requested by the Council), and the other
+relevant documents and information:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Registration Authority may be heard on the appeal if the
+Council permits it and any other party to the original decision may
+be heard on the appeal if the party gives notice:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Council must fix a time and place for the hearing of the
+appeal and give 14 days' notice of it to the parties to the appeal:</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the parties to the appeal must provide to the Council and any
+other parties any additional evidence and notify any wish to call
+witnesses (if permitted by the Council) before the hearing:</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Council may adjourn hearings, shorten or waive notice periods,
+waive requirements to send things to other parties, and address any
+failure to comply with the regulations' requirements by waiving that
+requirement or imposing a modified requirement.</text></para></item>
+</list>
+</para><para xml:lang="en-NZ"><text>The key features of hearings on
+appeals by the Council under the Act and these regulations are as
+follows:</text>
+<list xml:lang="en-NZ">
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>under the Act, appeals must be heard as soon as practicable
+after the appeal is lodged:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>hearings must be conducted with as little formality as the Council
+considers consistent with a fair and efficient process and a just
+and quick determination of the appeal:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>appeals must be heard by at least 3 members of the Council:</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>hearings must be in private:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>under the Act, an appeal is a rehearing (which means that judgment
+may be given as if the case were before the Registration Authority
+at that time, rather than at the time of the original hearing). However,
+it is not a complete rehearing. The record of the evidence heard by
+the Registration Authority must be placed before the Council and it
+is not permissible to call witnesses unless the Council otherwise
+directs:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Act also requires the Council to observe the rules of natural
+justice in performing its appeal function:</text></para></item>
+<item>
+<label auto.number="no" denominator="yes"/><para xml:lang="en-NZ">
+<text>the Council must notify its decision on the appeal and the reasons
+for its decision to the parties to the appeal.</text></para></item>
+</list>
+</para><para xml:lang="en-NZ"><text>In addition, under the Act, the
+Council may regulate its own procedure for making decisions where
+the procedure is not set out in the Act or these regulations.</text>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 21 November 2002.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2480404">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Chartered Professional Engineers
+of New Zealand (Appeals) Regulations 2002. The reprint incorporates
+all the amendments to the regulations as at 22 November 2002,
+as specified in the list of amendments at the end of these notes.</text>
+</para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref> of the Acts and Regulations Publication Act
+1989</citation>, reprints are presumed to correctly state, as at the
+date of the reprint, the law enacted by the principal enactment and
+by the amendments to that enactment. This presumption applies even
+though editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in the reprint.</text>
+</para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref> of the Acts and Regulations Publication Act 1989</citation> authorises the making of editorial changes in a reprint as set out
+in <citation jurisdiction="nz"><extref href="DLM195468">sections 17D</extref> and <extref href="DLM195470">17E</extref></citation> of that Act
+so that, to the extent permitted, the format and style of the reprinted
+enactment is consistent with current legislative drafting practice.
+Changes that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of
+the Acts and Regulations Publication Act 1989</citation>, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations Publication Act
+1989</citation> are set out below, and they have been applied, where
+relevant, in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"/></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
