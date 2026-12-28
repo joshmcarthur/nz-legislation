@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM3477" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2000" date.as.at="2000-03-30" date.first.valid="2000-04-01" gazette-only="no" imperial="no" date.gazetted="2000-03-30" date.signed="2000-03-27" sr.no="49" stage="in-force" year="2000" sr.type="notice">
+<cover id="DLM3478">
+<title xml:lang="en-NZ">Fisheries (Quota Management Areas, Total Allowable
+Catches, and Catch Histories) Amendment Notice 2000</title>
+</cover>
+<front id="DLM3479" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM67943">sections 28C</extref></citation> and <citation jurisdiction="nz"><extref href="DLM68162">28OB</extref> of the Fisheries Act 1983</citation>, the Minister of Fisheries, after having regard to the matters specified
+in <citation jurisdiction="nz"><extref href="DLM67955">section 28D</extref> of that Act</citation>, gives
+the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM3480" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM3481" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+is the Fisheries (Quota Management Areas, Total Allowable Catches,
+and Catch Histories) Amendment Notice 2000.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In this notice,
+the <citation jurisdiction="nz"><leg-title href="DLM116139">Fisheries (Quota Management Areas, Total Allowable Catches, and Catch
+Histories) Notice 1986</leg-title></citation> (SR 1986/267)
+is called the <quote.in quote="1">principal notice</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3483" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on 1 April 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3484" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Total allowable commercial catch for southern blue
+whiting</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM116150">Schedule 1</extref> of the principal notice</citation> is amended by inserting, after the items relating to snapper, the
+following items:</text>
+<table align="center" fontsize="11.5" frame="none" id="DLM3485" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="5" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="0.99*"/>
+<colspec colname="col2" colnum="2" colwidth="0.33*"/>
+<colspec colname="col3" colnum="3" colwidth="1.16*"/>
+<colspec colname="col4" colnum="4" colwidth="0.66*"/>
+<colspec align="center" colname="col5" colnum="5" colwidth="2.36*"/>
+<thead>
+<row>
+<entry valign="top">Southern blue whiting (<emphasis style="italic">Micromesistius australis</emphasis>)</entry>
+<entry valign="top">A</entry>
+<entry>Auckland (East), Auckland (West), Central (East), Central (Egmont),
+Challenger/Central (Plateau), South-East (Coast), South-East (Chatham
+Rise), Southland and Kermadec combined</entry>
+<entry valign="top">SBW1</entry>
+<entry valign="top">8</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry colname="col1"/>
+<entry colname="col2">B</entry>
+<entry>Auckland Island</entry>
+<entry>SBW6A</entry>
+<entry>1 640</entry>
+</row>
+<row>
+<entry colname="col1"/>
+<entry colname="col2">C</entry>
+<entry>Bounty Platform</entry>
+<entry>SBW6B</entry>
+<entry>8 000</entry>
+</row>
+<row>
+<entry colname="col1"/>
+<entry colname="col2">D</entry>
+<entry>Campbell Rise</entry>
+<entry>SBW6I</entry>
+<entry>20 000</entry>
+</row>
+<row>
+<entry colname="col1"/>
+<entry colname="col2">E</entry>
+<entry>Pukaki Rise</entry>
+<entry>SBW6R</entry>
+<entry>5 500</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3486" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Quota management areas inserted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM117058">Schedule 2</extref> of the principal notice</citation> is amended by inserting, after the item relating to quota management
+area PAU 7—Challenger (Nelson/Marlborough), the following items:</text>
+<amend quote="1"><para quote="1" xml:lang="en-NZ"><text><emphasis style="italic">Quota management area SBW6A</emphasis>—Auckland
+Islands</text></para><para quote="1" xml:lang="en-NZ"><text>All that
+area of New Zealand fisheries waters within Fishery Management Area
+6 west of 168°30.0′E.</text></para><para quote="1" xml:lang="en-NZ"><text><emphasis style="italic">Quota management area
+SBW6B</emphasis>—Bounty Platform</text></para><para quote="1" xml:lang="en-NZ"><text>All that area of New Zealand fisheries waters
+within Fishery Management Area 6 east of 176°E.</text></para><para quote="1" xml:lang="en-NZ"><text><emphasis style="italic">Quota management
+area SBW6I</emphasis>—Campbell Rise</text></para><para quote="1" xml:lang="en-NZ"><text>All that area of New Zealand fisheries waters
+within Fishery Management Area 6 south of a line at 50°30.0′S,
+which line extends in the west to 168°30.0′E, and in the
+east to 176°E. This area is bounded in the west by a line extending
+due south from a point at 168°30.0′E, and in the east
+by a line extending due south from a point at 176°E.</text></para>
+<para quote="1" xml:lang="en-NZ"><text><emphasis style="italic">Quota
+management area SBW6R</emphasis>—Pukaki Rise</text></para><para quote="1" xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters within Fishery Management Area 6 north of a line at 50°30.0′S,
+which line extends in the west to 168°30.0′E, and in the
+east to 176°E. This area is bounded in the west by a line extending
+due north from a point at 168°30.0′E, and in the east
+by a line extending due north from a point at 176°E.</text></para>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM3487" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 27th day of March 2000.</sig.para>
+<sig.officer align="right">Pete Hodgson,<brk/>Minister of Fisheries.</sig.officer>
+</signature-block><explnote id="DLM3488" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2000-03-30" date.first.valid="2000-04-01" gazette-only="no" imperial="no" date.gazetted="2000-03-30" date.signed="2000-03-27" sr.no="49" stage="in-force" year="2000" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on 1 April 2000, sets new total allowable commercial
+catches for southern blue whiting in various new quota management
+areas which are defined in the notice.</text></para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 30 March 2000.</gazette-date>
+<admin-office>This notice is administered by the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
