@@ -1,3 +1,435 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<regulation id="DLM9104" in.amend="false" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><cover id="DLM9105"><title xml:lang="en-NZ">Diplomatic Privileges (WTO) Order 2000</title><cover.reprint-note><para xml:lang="en-NZ"></para><admin-office>This order is administered in the <ministry>Ministry of Foreign Affairs</ministry> and Trade.</admin-office></cover.reprint-note></cover><front id="DLM9106" xml:lang="en-NZ"><pursuant><para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">section <atidlm:link atidlm:key="10477" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 9" atidlm:xmlId="DLM457566" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>9</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="extref" atidlm:isIncludeOrRef="1" atidlm:seqNum="10924" atidlm:sourceXmlId="DLM457566" atidlm:targetKey="2496032" atidlm:targetXmlId="DLM388030" atidlm:targetName="prov 9" atidlm:sourceName="DLM457566" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM388026.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9104.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM9104" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="196" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Diplomatic Privileges (WTO) Order 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of the <atidlm:link atidlm:key="10478" atidlm:branchLabel="_NOVERSION_" atidlm:name="Diplomatic Privileges and Immunities Act 1968" atidlm:xmlId="DLM457567" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Diplomatic Privileges and Immunities Act 1968</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="10925" atidlm:sourceXmlId="DLM457567" atidlm:targetKey="2495017" atidlm:targetXmlId="DLM387495" atidlm:targetName="Diplomatic Privileges and Immunities Act 1968" atidlm:sourceName="DLM457567" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM387495.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9104.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM9104" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="196" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Diplomatic Privileges (WTO) Order 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.</text></para></pursuant></front><contents><heading xml:lang="en-NZ">Contents</heading><toc></toc></contents><body id="DLM9107" prov-type="clause" xml:lang="en-NZ"><prov id="DLM9108" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>This order is the Diplomatic Privileges (WTO) Order 2000.</text></para></subprov></prov.body></prov><prov id="DLM9109" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>This order comes into force on the 28th day after the date of its notification in the <emphasis style="italic">Gazette</emphasis>.</text></para></subprov></prov.body></prov><part id="DLM9110" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Meaning of WTO</heading><prov id="DLM9111" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Meaning of WTO</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>In this order, <def-term id="DLM9112" xml:lang="en-NZ">WTO</def-term> means the World Trade Organisation, established by the Agreement Establishing the World Trade Organisation done at Marrakesh on 15 April 1994.</text></para></subprov></prov.body></prov></part><part id="DLM9113" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Declaration as to WTO</heading><prov id="DLM9114" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Declaration as to WTO</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO is an organisation of which the Governments of 2 or more States are members.</text></para></subprov></prov.body></prov></part><part id="DLM9115" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Body corporate</heading><prov id="DLM9116" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Body corporate</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO has the legal capacities of a body corporate.</text></para></subprov></prov.body></prov></part><part id="DLM9117" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">WTO's privileges and immunities</heading><prov id="DLM9118" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Immunity from suit</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO has immunity from suit and legal process, except in so far as in any particular case it has expressly waived its immunity.</text></para></subprov></prov.body></prov><prov id="DLM9119" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Inviolability of premises and archives</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO has the like inviolability of official premises and archives as is accorded in respect of official premises and archives of a diplomatic mission.</text></para></subprov></prov.body></prov><prov id="DLM9120" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Immunity of property</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO has immunity in relation to its property and assets from search, requisition, confiscation, expropriation, or any other form of interference.</text></para></subprov></prov.body></prov><prov id="DLM9121" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Exemption from taxes and rates</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO is exempt from taxes and rates (other than taxes on the importation of goods), except for taxes and rates that are charges for public utility services.</text></para></subprov></prov.body></prov><prov id="DLM9122" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Exemption from taxes on importation of goods for official use</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The WTO is exempt from taxes on the importation of goods directly imported by the WTO for its official use in New Zealand or for exportation, or on the importation of any publications of the WTO directly imported by it.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption is subject to compliance with any conditions the Minister of Customs determines for the protection of the revenue.</text></para></subprov></prov.body></prov><prov id="DLM9123" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Exemption from restrictions on importation or exportation of goods for official use</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The WTO is exempt from prohibitions and restrictions on importation or exportation in the case of goods directly imported or exported by the WTO for its official use, and in the case of any publications of the WTO directly imported or exported by it.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption is subject to compliance with any conditions the Minister of Customs determines for the protection of public health, the prevention of diseases in plants and animals, and otherwise in the public interest.</text></para></subprov></prov.body></prov><prov id="DLM9124" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Facilities in respect of telegraphic communications</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The WTO has the right to avail itself, for telegraphic communications sent by it and containing only matter intended for publication by the press or for broadcasting (including communications addressed to or dispatched from places outside New Zealand), of any reduced rates applicable for the corresponding service in the case of press telegrams.</text></para></subprov></prov.body></prov></part><part id="DLM9125" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Privileges and immunities of representatives of member governments</heading><prov id="DLM9126" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Privileges and immunities of representatives of member governments</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>All representatives of member governments, being representatives accredited to the WTO or at any conference convened by the WTO, enjoy, in the exercise of their functions and during their journey to and from the places of meeting—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the like immunity from suit and legal process as is accorded to a diplomatic agent:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>the like inviolability of official archives as is accorded to a diplomatic agent:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>the like exemption from taxes and rates as is accorded to a diplomatic agent.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In this clause, <def-term id="DLM9127" xml:lang="en-NZ">representatives of member governments</def-term>—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>includes all delegates, alternates, advisers, technical experts, and secretaries, of delegations; but</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>does not include any representatives of the Government of New Zealand, or any member of staff of any such representatives, or any New Zealand citizens.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The privileges and immunities conferred by this clause do not apply in so far as in any particular case any privilege or immunity is waived by the member government concerned.</text></para></subprov></prov.body></prov></part><part id="DLM9128" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Officials' privileges and immunities</heading><prov id="DLM9129" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Officials' privileges and immunities</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Officials of the WTO enjoy—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>immunity from suit and legal process in respect of things done or omitted to be done by them in the course of the performance of their official duties:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>exemption from taxes in respect of salaries and emoluments received by them as officials of the WTO:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>exemption from taxes on the importation of furniture and effects imported at the time of first taking up post in New Zealand.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption conferred by <citation jurisdiction="nz">subclause <atidlm:link atidlm:key="10480" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 14" atidlm:xmlId="DLM457569" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>(1)(c)</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="10927" atidlm:sourceXmlId="DLM457569" atidlm:targetKey="2883600" atidlm:targetXmlId="DLM9129" atidlm:targetName="prov 14" atidlm:sourceName="DLM457569" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9128.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9128.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/part[6]/prov[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Officials&apos; privileges and immunities" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="14" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM9104" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="196" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Diplomatic Privileges (WTO) Order 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>does not apply in relation to the importation of furniture and effects by members of staff of the WTO who are New Zealand citizens:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>is subject to compliance with any conditions the Minister of Customs determines for the protection of the revenue.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The privileges and immunities conferred by <citation jurisdiction="nz">subclause <atidlm:link atidlm:key="10481" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 14" atidlm:xmlId="DLM457570" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>(1)</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="10928" atidlm:sourceXmlId="DLM457570" atidlm:targetKey="2883600" atidlm:targetXmlId="DLM9129" atidlm:targetName="prov 14" atidlm:sourceName="DLM457570" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9128.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9128.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/part[6]/prov[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Officials&apos; privileges and immunities" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="14" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM9104" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="196" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Diplomatic Privileges (WTO) Order 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation> do not apply in so far as in any particular case any privilege or immunity is waived by the Director-General of the WTO.</text></para></subprov></prov.body></prov></part><part id="DLM9130" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Privileges and immunities of Director-General and Deputy Directors-General</heading><prov id="DLM9131" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Privileges and immunities of Director-General and Deputy Directors-General</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Director-General, and each Deputy Director-General, of the WTO, enjoys—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the like immunity from suit and legal process as is accorded to a diplomatic agent:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>the like inviolability of residence, official premises, and official archives as is accorded to a diplomatic agent:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>the like exemption from taxes and rates as is accorded to a diplomatic agent.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The privileges and immunities conferred by this clause do not apply in so far as in any particular case any privilege or immunity is waived by the General Council of the WTO.</text></para></subprov></prov.body></prov></part><part id="DLM9132" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Order not in force in Tokelau</heading><prov id="DLM9133" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Order not in force in Tokelau</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>This order is not in force in Tokelau.</text></para></subprov></prov.body></prov></part></body><end id="DLM9134" xml:lang="en-NZ"><signature-block><para xml:lang="en-NZ"><text>Marie Shroff,</text></para><para xml:lang="en-NZ"><text>Clerk of the Executive Council.</text></para></signature-block><explnote id="DLM9135" in.amend="false" xml:lang="en-NZ" irdnumbering="no" rule-before="yes" rule-after="yes" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-10-05" sr.no="196" stage="reprint" year="2000" sr.type="order"><heading xml:lang="en-NZ">Explanatory note</heading><para xml:lang="en-NZ"><text><emphasis style="italic">This note is not part of the order, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This order relates to the World Trade Organisation (WTO). It—</text><list xml:lang="en-NZ"><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>declares the WTO to be an organisation of which the Governments of 2 or more States are members:</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>provides that the WTO has the legal capacities of a body corporate:</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>confers certain privileges and immunities on the WTO, on certain representatives of Governments of States that are members of it, on its officials, and on its Director-General and Deputy Directors-General.</text></para></item></list></para><para xml:lang="en-NZ"><text>The order comes into force on the 28th day after the date of its notification in the <emphasis style="italic">Gazette</emphasis>, and is not in force in Tokelau.</text></para></explnote><promulgation><issue-authority>Issued under the authority of the <citation jurisdiction="nz"><atidlm:link atidlm:key="10479" atidlm:branchLabel="_NOVERSION_" atidlm:name="Acts and Regulations Publication Act 1989" atidlm:xmlId="DLM457568" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Acts and Regulations Publication Act 1989</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="10926" atidlm:sourceXmlId="DLM457568" atidlm:targetKey="1045212" atidlm:targetXmlId="DLM195097" atidlm:targetName="Acts and Regulations Publication Act 1989" atidlm:sourceName="DLM457568" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM195097.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM9104.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/end[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM9104" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="196" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Diplomatic Privileges (WTO) Order 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</issue-authority><gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 5 October 2000.</gazette-date></promulgation></end></regulation>
-
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM9104" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2009-11-26" date.first.valid="2000-11-02" gazette-only="no" imperial="no" date.gazetted="2000-10-05" date.signed="2009-10-02" sr.no="196" stage="reprint" year="2000" sr.type="order">
+<cover id="DLM9105">
+<reprint-date>2009-11-26</reprint-date>
+<title xml:lang="en-NZ">Diplomatic Privileges (WTO) Order 2000</title>
+<gg>Michael Hardie Boys, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 2nd day of October 2000</made.at>
+<made.present>Present:<brk/>The Right Hon Helen Clark presiding in
+Council</made.present>
+</made>
+<cover.reprint-note><para><text>Changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in this reprint.</text>
+</para><para><text>A general outline of these changes is set out in
+the notes at the end of this reprint, together with other explanatory
+material about this reprint.</text></para>
+<admin-office>This order is administered by the <ministry>Ministry
+of Foreign Affairs and Trade</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM9106" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM388030">section 9</extref> of the Diplomatic Privileges
+and Immunities Act 1968</citation>, His Excellency the Governor-General,
+acting on the advice and with the consent of the Executive Council,
+makes the following order.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM9107" prov-type="clause" xml:lang="en-NZ">
+<heading>Order</heading>
+<prov id="DLM9108" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This order is
+the Diplomatic Privileges (WTO) Order 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9109" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This order comes
+into force on the 28th day after the date of its notification in the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060502" toc="yes">Meaning of WTO</crosshead>
+<prov id="DLM9111" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Meaning of WTO</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In this order, <def-term id="DLM9112" xml:lang="en-NZ">WTO</def-term> means the World Trade
+Organisation, established by the Agreement Establishing the World
+Trade Organisation done at Marrakesh on 15 April 1994.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060503" toc="yes">Declaration as to WTO</crosshead>
+<prov id="DLM9114" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Declaration as to WTO</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO is an
+organisation of which the Governments of 2 or more States are members.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060504" toc="yes">Body corporate</crosshead>
+<prov id="DLM9116" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Body corporate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO has
+the legal capacities of a body corporate.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060505" toc="yes">WTO's privileges and immunities</crosshead>
+<prov id="DLM9118" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Immunity from suit</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO has
+immunity from suit and legal process, except in so far as in any particular
+case it has expressly waived its immunity.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9119" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Inviolability of premises and archives</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO has
+the like inviolability of official premises and archives as is accorded
+in respect of official premises and archives of a diplomatic mission.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9120" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Immunity of property</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO has
+immunity in relation to its property and assets from search, requisition,
+confiscation, expropriation, or any other form of interference.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9121" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Exemption from taxes and rates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO is exempt
+from taxes and rates (other than taxes on the importation of goods),
+except for taxes and rates that are charges for public utility services.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9122" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Exemption from taxes on importation of goods for
+official use</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The WTO is
+exempt from taxes on the importation of goods directly imported by
+the WTO for its official use in New Zealand or for exportation, or
+on the importation of any publications of the WTO directly imported
+by it.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption
+is subject to compliance with any conditions the Minister of Customs
+determines for the protection of the revenue.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9123" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Exemption from restrictions on importation or exportation
+of goods for official use</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The WTO is
+exempt from prohibitions and restrictions on importation or exportation
+in the case of goods directly imported or exported by the WTO for
+its official use, and in the case of any publications of the WTO directly
+imported or exported by it.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption
+is subject to compliance with any conditions the Minister of Customs
+determines for the protection of public health, the prevention of
+diseases in plants and animals, and otherwise in the public interest.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM9124" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Facilities in respect of telegraphic communications</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The WTO has
+the right to avail itself, for telegraphic communications sent by
+it and containing only matter intended for publication by the press
+or for broadcasting (including communications addressed to or dispatched
+from places outside New Zealand), of any reduced rates applicable
+for the corresponding service in the case of press telegrams.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2595304" toc="yes">Privileges and immunities of
+representatives of members</crosshead>
+<notes><history>
+<history-note id="DLM2595309"><amended-provision>Heading</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>26 November 2009</amendment-date>, by <amending-provision href="DLM2466214">clause 4</amending-provision> of the <amending-leg>Diplomatic
+Privileges (WTO) Amendment Order 2009</amending-leg> (SR 2009/333).</history-note>
+</history></notes>
+<prov id="DLM2595305" irdnumbering="no" skeleton="no" toc="yes">
+<label auto.number="no" denominator="yes">13</label><heading>Privileges
+and immunities of representatives of members</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">1</label>
+<para><text>All representatives of members, being representatives
+on any organ of the WTO or at any conference convened by the WTO,
+enjoy, in the exercise of their functions and during their journey
+to and from the places of meeting,—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the like immunity from suit and legal process as is accorded
+to a diplomatic agent:</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the like inviolability of official archives as is accorded
+to a diplomatic agent:</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>the like exemption from taxes and rates as is accorded
+to a diplomatic agent.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">2</label>
+<para><text>In this clause, <def-term id="DLM2595306">representatives
+of members</def-term>—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>includes all delegates, alternates, advisers, technical
+experts, and secretaries, of delegations; but</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>does not include any representatives of the Government
+of New Zealand, any member of staff of any such representatives, or
+any New Zealand citizens.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">3</label>
+<para><text>The privileges and immunities conferred by this clause
+do not apply in so far as in any particular case any privilege or
+immunity is waived by the member Government, or the member customs
+territory or union, concerned.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM2595310"><amended-provision>Clause 13</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>26 November 2009</amendment-date>, by <amending-provision href="DLM2466214">clause 4</amending-provision> of the <amending-leg>Diplomatic
+Privileges (WTO) Amendment Order 2009</amending-leg> (SR 2009/333).</history-note>
+</history></notes>
+</prov>
+<crosshead id="DLM2060507" toc="yes">Officials' privileges and immunities</crosshead>
+<prov id="DLM9129" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Officials' privileges and immunities</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Officials
+of the WTO enjoy—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>immunity from suit and legal process
+in respect of things done or omitted to be done by them in the course
+of the performance of their official duties:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>exemption from taxes in respect of salaries
+and emoluments received by them as officials of the WTO:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>exemption from taxes on the importation
+of furniture and effects imported at the time of first taking up post
+in New Zealand.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The exemption
+conferred by subclause (1)(c)—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>does not apply in relation to the importation
+of furniture and effects by members of staff of the WTO who are New
+Zealand citizens:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>is subject to compliance with any conditions
+the Minister of Customs determines for the protection of the revenue.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The privileges
+and immunities conferred by subclause (1) do not apply in so far as
+in any particular case any privilege or immunity is waived by the
+Director-General of the WTO.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060508" toc="yes">Privileges and immunities of
+Director-General and Deputy Directors-General</crosshead>
+<prov id="DLM9131" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Privileges and immunities of Director-General and
+Deputy Directors-General</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Director-General,
+and each Deputy Director-General, of the WTO, enjoys—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the like immunity from suit and legal
+process as is accorded to a diplomatic agent:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the like inviolability of residence,
+official premises, and official archives as is accorded to a diplomatic
+agent:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the like exemption from taxes and rates
+as is accorded to a diplomatic agent.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The privileges
+and immunities conferred by this clause do not apply in so far as
+in any particular case any privilege or immunity is waived by the
+General Council of the WTO.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2060509" toc="yes">Order not in force in Tokelau</crosshead>
+<prov id="DLM9133" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Order not in force in Tokelau</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This order is
+not in force in Tokelau.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM9134" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 5 October 2000.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2709801">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Diplomatic Privileges (WTO) Order
+2000. The reprint incorporates all the amendments to the order as
+at 26 November 2009, as specified in the list of amendments at
+the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref> of the Acts and Regulations Publication Act
+1989</citation>, reprints are presumed to correctly state, as at the
+date of the reprint, the law enacted by the principal enactment and
+by the amendments to that enactment. This presumption applies even
+though editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in the reprint.</text>
+</para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref> of the Acts and Regulations Publication Act 1989</citation> authorises the making of editorial changes in a reprint as set out
+in <citation jurisdiction="nz"><extref href="DLM195468">sections 17D</extref> and <extref href="DLM195470">17E</extref></citation> of that Act
+so that, to the extent permitted, the format and style of the reprinted
+enactment is consistent with current legislative drafting practice.
+Changes that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of
+the Acts and Regulations Publication Act 1989</citation>, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations Publication Act
+1989</citation> are set out below, and they have been applied, where
+relevant, in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM2466207">Diplomatic Privileges (WTO) Amendment Order 2009</extref> (SR 2009/333)</citation>
+</reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
