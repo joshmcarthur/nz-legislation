@@ -1,0 +1,1164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM277911" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2002-07-31" date.first.valid="1999-04-01" gazette-only="no" imperial="no" date.gazetted="1999-03-25" date.signed="1999-03-22" sr.no="71" stage="reprint" year="1999" sr.type="regulation">
+<cover id="DLM277912">
+<reprint-date>2002-07-31</reprint-date>
+<title xml:lang="en-NZ">Pork Industry Board Regulations 1999</title>
+<gg>Michael Hardie Boys, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 22nd day of March 1999</made.at>
+<made.present>Present:<brk/>The Hon Wyatt Creech presiding in Council</made.present>
+</made>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Agriculture and Forestry</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM277913" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM422438">section 50(1)</extref> of the Pork Industry Board
+Act 1997</citation>, His Excellency the Governor-General, acting by
+and with the advice and consent of the Executive Council, makes the
+following regulations.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM277914" prov-type="regulation" xml:lang="en-NZ">
+<heading>Regulations</heading>
+<prov id="DLM277915" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These regulations
+may be cited as the Pork Industry Board Regulations 1999.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>These regulations come into
+force on 1 April 1999.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277916" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations,
+unless the context otherwise requires,—</text>
+<def-para id="DLM277917" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277918" xml:lang="en-NZ">the Act</def-term> means
+the <citation jurisdiction="nz"><leg-title href="DLM421797">Pork Industry Board Act 1997</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM277919" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277920" xml:lang="en-NZ">the Board</def-term> means
+the New Zealand Pork Industry Board established by <citation jurisdiction="nz"><extref href="DLM422263">section 4(1)</extref></citation> of the Act</text>
+</para></def-para>
+<def-para id="DLM277921" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277922" xml:lang="en-NZ">candidate</def-term> means
+a person validly nominated under <citation jurisdiction="nz"><intref href="DLM277961">regulation 24</intref></citation> to be elected as
+a director</text></para></def-para>
+<def-para id="DLM277923" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277924" xml:lang="en-NZ">designated postal operator</def-term> has the meaning given to it by <citation jurisdiction="nz"><extref href="DLM423264">section 2(1)</extref> of the Postal Services Act
+1998</citation></text></para></def-para>
+<def-para id="DLM277925" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277926" xml:lang="en-NZ">director</def-term> means
+a director elected under <citation jurisdiction="nz"><extref href="DLM422272">section 13(2)(a)</extref> of the Act</citation></text>
+</para></def-para>
+<def-para id="DLM277927" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277928" xml:lang="en-NZ">election day</def-term> means, in relation to any election, the day appointed by the Board
+under <citation jurisdiction="nz"><intref href="DLM277960">regulation 23(1)</intref> or <intref href="DLM277965">regulation 28(5)</intref></citation> as the last day
+for the receipt of ballot papers by the returning officer</text></para>
+</def-para>
+<def-para id="DLM277929" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277930" xml:lang="en-NZ">pig farmer</def-term> means
+a person engaged in New Zealand in the business of farming pigs who,
+on 31 March before the day on which the election is held, owned
+in New Zealand 1 or more pigs</text></para></def-para>
+<def-para id="DLM277931" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM277932" xml:lang="en-NZ">returning officer</def-term>,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>if there is for the time being a person
+appointed by the Board under <citation jurisdiction="nz"><intref href="DLM277939">regulation 6(1)</intref></citation> to act as returning
+officer for the purposes of these regulations, means that person;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in any other case, means the Secretary
+of the Board.</text></para></label-para>
+</para></def-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277933" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Application</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These regulations
+apply to the election of directors by pig farmers.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every election
+of directors is to be conducted in accordance with these regulations.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2061600" toc="yes" xml:lang="en-NZ">Regions</crosshead>
+<prov id="DLM277935" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Regions</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>For the purposes
+of these regulations, New Zealand is divided into 3 regions as follows:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>region 1: that part of the North Island
+comprising Far North District, Whangarei District, Kaipara District,
+Rodney District, North Shore City, Waitakere City, Auckland City,
+Manukau City, Papakura District, Franklin District, Thames-Coromandel
+District, Hauraki District, Waikato District, Matamata-Piako District,
+Hamilton City, Waipa District, Otorohanga District, Waitomo District,
+South Waikato District, Taupo District, Western Bay of Plenty District,
+Tauranga District, Rotorua District, Kawerau District, Whakatane District,
+Opotiki District, Gisborne District, and Wairoa District:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>region 2: that part of the North Island
+comprising Ruapehu District, New Plymouth District, Stratford District,
+South Taranaki District, Wanganui District, Rangitikei District, Manawatu
+District, Palmerston North City, Horowhenua District, Kapiti Coast
+District, Porirua City, Upper Hutt City, Lower Hutt City, Wellington
+City, Hastings District, Napier City, Central Hawke's Bay District,
+Tararua District, Masterton District, Carterton District, and South
+Wairarapa District:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>region 3: the South Island, Stewart Island,
+and the Chatham Islands.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The boundaries
+of territorial authority districts within each region are in accordance
+with the <citation jurisdiction="nz"><leg-title href="DLM415531">Local Government Act 1974</leg-title></citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277936" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Number of directors per region</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The number of
+directors representing each region is as follows:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>region 1: <insertwords>1 director</insertwords>:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>region 2: 1 director:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>region 3: 2 directors.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM277937"><amended-provision>Regulation 5(a)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>31 July 2002</amendment-date>, by <amending-provision href="DLM124264">regulation 3</amending-provision> of the <amending-leg>Pork Industry
+Board Amendment Regulations 2002</amending-leg> (SR 2002/105).</history-note>
+</history></notes>
+</prov>
+<crosshead id="DLM2061601" toc="yes" xml:lang="en-NZ">Returning officer</crosshead>
+<prov id="DLM277939" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Returning officer</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Board
+must appoint a person (other than a director or existing employee
+of the Board) to act as returning officer for the purposes of these
+regulations.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Correspondence
+to the returning officer should be sent to The Returning Officer,
+c/o New Zealand Pork Industry Board, [<emphasis style="italic">postal
+address</emphasis>], Wellington.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2061602" toc="yes" xml:lang="en-NZ">Rolls</crosshead>
+<prov id="DLM277941" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Roll</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Board
+must maintain a roll in respect of each region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Each roll
+comprises—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the names, arranged in alphabetical order
+of their surnames, of every person who is—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>registered in accordance with any of
+the provisions of <citation jurisdiction="nz"><intref href="DLM277942">regulations 8 to 12 </intref></citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>nominated in accordance with <citation jurisdiction="nz"><intref href="DLM277947">regulation 13</intref></citation>; and</text></para>
+</label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the address or addresses of the place
+where the person's pigs are farmed or held.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The roll is
+to contain the voting entitlement of each pig farmer (but not the
+number of pigs farmed).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Information
+contained on the roll about a pig farmer may, with the consent of
+that pig farmer, be used for the Board's mailing list.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277942" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Entitlement to be registered as voter</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Subject to
+subclause (2) and to <citation jurisdiction="nz"><intref href="DLM277943">regulations 9 to 13</intref></citation>, any pig farmer
+is qualified to be registered as a voter.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>A pig farmer
+may be registered as a voter as follows:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the region where that pig farmer's
+pigs are farmed or held; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the region of the pig farmer's choice,
+if the farm on which the pigs are farmed or held spans 2 regions;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>in each region in which the pig farmer
+has pigs being farmed or held, if that farmer's pigs are being farmed
+or held on separate farms in separate regions.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277943" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Circumstances in which name may appear on electoral
+roll more than once</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The name of
+a person may appear on an electoral roll more than once if the capacity
+in which that person's name appears is different in each case. This
+will occur, for example, if a person is not only engaged in the business
+of farming pigs on his or her own account but is also 1 or more of
+the following:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the executor or administrator of the
+estate of a deceased pig farmer; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a nominee under <citation jurisdiction="nz"><intref href="DLM277947">regulation 13</intref></citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the manager under any of <citation jurisdiction="nz"><extref href="DLM127010">sections 31 to 33</extref> of the Protection of Personal
+and Property Rights Act 1988</citation> of the place where a pig farmer's
+pigs are farmed or held.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The name of
+a pig farmer may appear on an electoral roll more than once if the
+pig farmer has pigs being farmed or held on 2 or more separate farms
+with separate addresses in that region, in which case that pig farmer's
+name may appear the same number of times as the number of separate
+addresses in the region at which the pig farmer has pigs being separately
+farmed or held.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277944" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Registration as voter</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>A pig farmer,
+or a duly appointed attorney of a pig farmer, may at any time make
+application to the Board, on a form provided by the Board, for the
+registration of that pig farmer as a voter of the region or regions
+in which that pig farmer's pigs are farmed or held.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>If an application
+is made to the Board under subclause (1) by the duly appointed attorney
+of a pig farmer, that application must be accompanied by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a copy of the power of attorney; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a certificate of non-revocation of the
+power of attorney (which certificate must be signed by the person
+appointed as attorney).</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277945" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Registration of executor or administrator</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>If the business
+of a deceased pig farmer is being carried on by the executor or administrator
+of the deceased pig farmer's estate, that executor or administrator
+may apply for registration as a voter of the region or regions in
+which that pig farmer's pigs are farmed or held and may be registered
+as <quote.in quote="1">[<emphasis style="italic">name of executor
+or administrator</emphasis>], executor (<emphasis style="italic">or</emphasis> administrator) of the estate of [<emphasis style="italic">name of
+pig farmer</emphasis>], deceased</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277946" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Registration of manager under Protection of Personal
+and Property Rights Act 1988</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies if a pig farmer is—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a person who is subject to a property
+order made under <citation jurisdiction="nz"><extref href="DLM127010">section 31</extref> of the Protection of Personal
+and Property Rights Act 1988</citation>; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a person for whom a trustee corporation
+is acting as manager under <citation jurisdiction="nz"><extref href="DLM127016">section 32</extref> or <extref href="DLM127020">section 33</extref> of the Protection of Personal
+and Property Rights Act 1988</citation>.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>A person appointed
+or the trustee corporation acting as that pig farmer's manager may
+apply for registration as a voter of the region or regions in which
+that pig farmer's pigs are farmed or held and may be registered as <quote.in quote="1">[<emphasis style="italic">name of person appointed or name
+of trustee corporation</emphasis>], manager under the Protection of
+Personal and Property Rights Act 1988 of the property of [<emphasis style="italic">name of pig farmer</emphasis>]</quote.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If an application
+is made to the Board under subclause (2), the application must be
+accompanied by a copy of the order made under <citation jurisdiction="nz"><extref href="DLM127010">section 31</extref> of the Protection of Personal
+and Property Rights Act 1988</citation> or by a copy of the application
+filed under <citation jurisdiction="nz"><extref href="DLM127016">section 32</extref> or <extref href="DLM127020">section 33</extref> of that Act</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277947" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Nominations in respect of roll</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies to a pig farming business that is carried on—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>by a partnership or a body corporate
+or a trust; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>by 2 or more persons jointly; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>by 2 or more persons as tenants in common;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>by any society or association of persons,
+whether corporate or unincorporate.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The persons
+carrying on business in a region or regions may nominate 1 natural
+person to be registered as a voter of, and to vote on behalf of that
+business in, that region or regions.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>A nomination
+under subclause (2) is effected by delivering to the Board, on a form
+provided by the Board, a written nomination signed by or on behalf
+of the person or persons effecting the nomination.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Any nomination
+under this regulation may at any time, by notice in writing delivered
+to the Board, be revoked in a like manner.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>If any person
+nominated under this regulation is registered as a voter of a region
+or regions, the entry must be followed by the words <quote.in quote="1">Nominee of [<emphasis style="italic">name of partnership, body corporate,
+or trust, etc</emphasis>]</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277948" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Closing date for registration</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Board
+must nominate a closing date for registration before each election
+day in respect of a region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The closing
+date for registration for the 1999 election is 30 April.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277949" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Restriction on registration before election</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies to any application for registration as a voter, or any nomination
+under <citation jurisdiction="nz"><intref href="DLM277947">regulation 13(2)</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Board
+may not register any application or nomination received after the
+closing date for registration.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Despite subclause
+(2), an application or nomination is deemed to have been received
+by the closing date for registration if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the application or nomination or envelope
+in which it is contained bears a postmark or date stamp impressed
+by any designated postal operator by the closing date for registration;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the applicant for registration or nominator
+produces a receipt that relates to the application and that was issued
+by any designated postal operator by the closing date for registration;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the application or nomination is received
+within 7 days after the closing date for registration.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277950" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Electoral rolls</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Board must
+ensure—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that copies of the roll in respect of
+each region are kept for inspection by pig farmers during normal office
+hours; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that copies of the roll that are kept
+for inspection by pig farmers do not include pig numbers; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>that any pig farmer who is not on the
+roll may consult with the Board to ensure his or her name is included
+on the roll.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277951" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">17</label><heading xml:lang="en-NZ">Objections</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An objection
+concerning an electoral roll may be made by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a pig farmer who wishes to be placed
+on the roll and whose application has been declined by the Board;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a registered or non-registered voter
+who wishes to object to another voter's inclusion on the roll; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a candidate (who is not a registered
+voter) who wishes to object to a voter's inclusion on the roll; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>a pig farmer whose name is on the roll
+in respect of his or her voting entitlement; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>a registered or non-registered voter
+in respect of a person's voting entitlement as shown on the roll;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>a candidate (who is not a registered
+voter) in respect of a person's voting entitlement as shown on the
+roll.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every such
+objection must be made in writing to the returning officer, and must
+specify particulars of the objection.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The returning
+officer may require the person making the objection to supply any
+evidence in support of the objection as the returning officer may
+reasonably require in order to determine the objection.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The returning
+officer—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>must consider every objection; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must determine whether or not it should
+be accepted; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>may seek further information from the
+Board before making his or her decision.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>The Board
+must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>implement each decision of the returning
+officer; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>amend the roll as necessary; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>notify the objector, and if relevant,
+the person objected to, accordingly.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>No person's
+name may be removed from a roll as a result of an objection made under
+subclause (1) unless the returning officer has—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>given to that person notice in writing
+of the objection and of the particulars of the objection; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>given that person an opportunity to make
+to the returning officer representations in relation to the objection;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>considered any representations made to
+the returning officer by that person within 15 days after the day
+on which the notice specified in paragraph (a) was given.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text>The notice
+required by subclause (6)(a) must be delivered to that person personally
+or sent to that person by post.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><para xml:lang="en-NZ"><text>If the notice
+required by subclause (6)(a) is sent by post to that person, in proving
+the delivery it is sufficient to prove that the letter was properly
+addressed and posted.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277952" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">18</label><heading xml:lang="en-NZ">Provisions relating to applications for registration
+and nominations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every application
+for registration as a voter and every nomination under <citation jurisdiction="nz"><intref href="DLM277947">regulation 13</intref></citation>—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>must be made in writing to the Board:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must, in the case of an application for
+registration, be accompanied by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>a declaration (in a form approved by
+the Board) that the applicant is a pig farmer and is entitled to be
+registered as a voter in that region; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>a declaration as to the number of pigs
+the pig farmer owned on 31 March before the day on which the
+election is held at each address at which the pigs are farmed or held.</text>
+</para></label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Board
+may require the person to supply such other evidence in support of
+the application or nomination as the Board may reasonably require
+in order to determine the issue.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The Board
+must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>consider every such application or nomination;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>determine whether or not it should be
+accepted; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>amend the relevant roll as necessary;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>if the application or nomination is not
+accepted, notify the applicant or the person or persons effecting
+the nomination accordingly, stating the reasons why it was not accepted.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277953" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">19</label><heading xml:lang="en-NZ">Power of Board to amend roll</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>If the Board
+has reason to believe that any person has changed his or her name,
+the Board may correct the roll.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Board
+may remove any person's name from the roll in respect of a region
+if the Board has reason to believe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that the person has died or has ceased
+to be in the business of farming pigs; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that the person is no longer a pig farmer
+or is not entitled to be registered as a voter in that region; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>that the person is for any other reason
+no longer entitled to be registered as a voter of a region.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The Board
+must, where appropriate, notify a person whose name has been removed
+from the roll by a notice posted to the last known address of that
+person.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>If the Board
+has reason to believe that any person has become entitled to be registered
+as a voter of a region, the Board may enter that person's name on
+the roll for that region accordingly.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>If the Board
+has removed any person's name from any roll in error, the Board may
+re-enter that person's name on that roll.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277954" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">20</label><heading xml:lang="en-NZ">Revision of roll</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Board
+may from time to time inquire about the particulars of all or any
+persons whose names are on the roll for a region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every inquiry—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>must be in writing; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must require the person to whom it is
+addressed to sign and return any form supplied by the Board, together
+with any corrections to the information contained in it.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If any person
+fails to respond to an inquiry under subclause (2), the Board must,
+after making such further inquiry as the Board thinks fit, remove
+the name of that person from the roll.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Every pig
+farmer must notify the Board in writing of any change in pig numbers
+that the pig farmer believes would affect his or her voting entitlement,
+and any change of address.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2061603" toc="yes" xml:lang="en-NZ">Elections</crosshead>
+<prov id="DLM277956" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">21</label><heading xml:lang="en-NZ">Entitlement to vote</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who is registered as a voter of a region is entitled to the following
+number of votes:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a pig farmer who, on the 31 March
+before the day on which the election is held, owned 1 to 500 pigs
+is entitled to 1 vote:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a pig farmer who, on the 31 March
+before the day on which the election is held, owned 501 to 10 000
+pigs is entitled to 1 vote for—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>every 500 pigs; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>any remaining number of pigs that is
+smaller than 500:</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a pig farmer who, on the 31 March
+before the day on which the election is held, owned more than 10 000
+pigs is entitled to 20 votes.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>All votes
+cast by a registered voter on 1 ballot paper must be cast for the
+same candidate.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Every vote
+must be exercised personally, and not by proxy.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM277957"><amended-provision>Regulation 21(1)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>24 May 2002</amendment-date>, by <amending-provision href="DLM124265">regulation 4</amending-provision> of the <amending-leg>Pork Industry
+Board Amendment Regulations 2002</amending-leg> (SR 2002/105).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM277958" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">22</label><heading xml:lang="en-NZ">Election to be held whenever vacancy occurs</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Subject to <citation jurisdiction="nz"><extref href="DLM422468">clause 2(3)(a)</extref> of Schedule 2 of the Act</citation>, the Board must hold an election in each or any region whenever
+there is a vacancy in the office of the director representing that
+region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The order
+of regions in which the Board must hold elections whenever the term
+of office of a director expires is as follows:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>region 1 and region 2:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>region 3:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text><struckoutwords/>region
+3.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Elections
+must be held so as to coincide as closely as practicable with the
+expiry of the term of office of the vacating director, or as soon
+as practicable after his or her resignation, death, or removal from
+office, as the case may be.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM277959"><amended-provision>Regulation 22(2)(c)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>31 July 2002</amendment-date>, by <amending-provision href="DLM124266">regulation 5</amending-provision> of the <amending-leg>Pork Industry
+Board Amendment Regulations 2002</amending-leg> (SR 2002/105).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM277960" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">23</label><heading xml:lang="en-NZ">Pig farmers to be notified of election</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Board
+must determine the date of an election day in respect of a region
+and must give public notice of it.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The notice
+must state—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that an election is to be held by postal
+ballot in respect of that region; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the election day; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>that the Board invites nominations for
+candidates in the election; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the closing date for nominations; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>that pig farmers may apply to the Board
+for registration as voters; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>the form and closing date for applications
+for registration; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>the place or places where a copy of the
+roll is kept for inspection by pig farmers.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The public
+notice must be given in any daily newspapers or such national farming
+newspapers, or both, as the Board considers appropriate.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The election
+day for 1999 is 31 May.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>The closing
+date for nominations for 1999 is 30 April.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277961" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">24</label><heading xml:lang="en-NZ">Nominations of candidates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>No person
+is eligible to be elected as a director unless he or she is nominated
+in accordance with this regulation.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every nomination—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>must be in a form approved by the returning
+officer; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must be made by a person who is registered
+as a voter for the region in respect of which the election is to take
+place and must be seconded by another such person; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>must be assented to by the nominee in
+writing; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>must be sent or given to the returning
+officer.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Nominations
+close at noon on the day specified under either <citation jurisdiction="nz"><intref href="DLM277960">regulation 23(2)(d)</intref></citation> or regulation 23(5),
+and no nomination received after that time will be accepted.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The returning
+officer's decision as to the validity or acceptance of a nomination
+is final.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>As soon as
+practicable after so deciding, the returning officer must give the
+Board written notice of any nomination.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>As soon as
+practicable after the close of nominations, the Board must give public
+notice, in such manner as the Board thinks fit, of the nominations.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277962" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">25</label><heading xml:lang="en-NZ">Position if only 1 candidate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>If at any
+election only 1 candidate is nominated for election for each or any
+region, the returning officer must declare that candidate to be duly
+elected.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>As soon as
+practicable after so declaring, the returning officer must give the
+Board written notice stating that only 1 candidate was nominated for
+election for the region, the name of that candidate, and that the
+person is duly elected.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277963" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">26</label><heading xml:lang="en-NZ">Position if no candidate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>If at any election
+no candidate is nominated for election for each or any region, the
+Board must set a new election day for that region and call again for
+the nomination of candidates in accordance with <citation jurisdiction="nz"><intref href="DLM277965">regulation 28(5)</intref></citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277964" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">27</label><heading xml:lang="en-NZ">Position if more than 1 candidate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>If at any
+election more than 1 candidate is nominated for election for each
+or any region, an election must be conducted by postal ballot of voters
+of that region in accordance with the following provisions:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the returning officer must, immediately
+after the closing day for nominations, arrange for the preparation
+of ballot papers:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the ballot papers must set out the names
+of the candidates in the alphabetical order of their surnames, include
+a provision showing the voting entitlement of the voter at the address
+on the roll, and a statement that to be a valid vote it must reach
+the returning officer by noon on the election day:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the roll as it stands at the closing
+date for registration must be used as the electoral roll in respect
+of the region:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the returning officer must, as soon as
+possible after the ballot papers have been prepared, and not later
+than 10 days after the closing date for registration, arrange for
+1 ballot paper, together with an envelope addressed to The Returning
+Officer, c/o New Zealand Pork Industry Board, [<emphasis style="italic">postal address</emphasis>], Wellington marked <quote.in quote="1">ballot paper</quote.in>, to be sent by post to every person whose
+name is on the roll, at the address appearing on the roll or to any
+other address nominated by the person:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>a ballot paper is not valid unless it
+is received by the returning officer before noon on the election day:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>the person voting must vote for 1 candidate
+only by marking the ballot paper in such a manner that the name of
+the person for whom he or she wishes to vote is clear to the returning
+officer:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>each candidate may, by notice in writing
+to the returning officer, appoint 1 scrutineer to be present when
+the envelopes containing the voting papers of the election in which
+he or she is a candidate are opened and the votes are counted:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">h</label>
+<para xml:lang="en-NZ"><text>the returning officer, with any assistance
+that the returning officer considers necessary, must cause to be counted
+the votes recorded in the ballot papers received by him or her after
+rejecting invalid ballot papers:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>the candidate receiving the greatest
+number of votes is elected:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">j</label>
+<para xml:lang="en-NZ"><text>in the event of the number of votes being
+equal for any 2 or more candidates, the returning officer must, if
+it is necessary to do so, determine by lot which of those candidates
+is elected.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>As soon as
+practicable after the conclusion of an election, the returning officer
+must give the Board written notice stating the number of votes recorded
+for each candidate, and the name of the candidate who has been elected
+for each or any region.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277965" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">28</label><heading xml:lang="en-NZ">Returning officer to be sole judge of regularity
+of election</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The returning
+officer is the sole and absolute judge of the regularity and propriety
+of all matters connected with any election, and no election may be
+called into question on the grounds that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a ballot paper or an addressed envelope
+was not forwarded to any voter; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a ballot paper from any voter was not
+received by the returning officer; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a ballot paper prepared by the returning
+officer was invalid in form; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>any vote was invalidly recorded; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>any other irregularity occurred in connection
+with any election.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Subclause
+(1) does not apply if, in the opinion of the returning officer, any
+such irregularity materially affected the result of the election and
+occurred otherwise than in good faith.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>No election
+may be called into question on the grounds that any time limit prescribed
+by these regulations (other than a time limit prescribed by <citation jurisdiction="nz"><intref href="DLM277949">regulation 15</intref> or <intref href="DLM277961">regulation 24(3)</intref> or <intref href="DLM277964">regulation 27(1)(e)</intref></citation>) was not strictly
+adhered to, unless, in the opinion of the returning officer, the irregularity
+materially affected the result of the election.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>If any election
+is called into question under this regulation, the returning officer
+may ask the Board to obtain further information from a voter with
+respect to that voter's voting entitlement, and the returning officer
+must either—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>recount the votes after—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>including any vote that was not previously
+counted due to the irregularity; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>rejecting any vote that was invalidly
+cast; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>rejecting invalid ballot papers; or</text>
+</para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if the returning officer considers it
+necessary, notify the Board that another election should be held.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>If another
+election is held,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the Board must give public notice of
+the kind specified in <citation jurisdiction="nz"><intref href="DLM277960">regulation 23(1) to (3)</intref></citation> at least 50 days
+before the election day (as determined by the Board) in respect of
+a region; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>nominations close at noon on the day
+35 days before the election day and no nomination received after that
+time will be accepted.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>The returning
+officer must, as soon as practicable after recounting the votes or
+after another election is held, give the Board written notice stating
+the number of votes recorded for each candidate, and the name of the
+candidate who has been elected for each or any region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text>Any person
+who is elected as a result of an irregular election and has taken
+office, but who is not the candidate who is finally elected for the
+region, is deemed to have resigned office.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277966" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">29</label><heading xml:lang="en-NZ">Board to retain ballot papers</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>All ballot
+papers must be held by the Board, and must be available to the returning
+officer for inspection.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>All ballot
+papers must be kept for at least 3 months after the date of the election.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277967" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">30</label><heading xml:lang="en-NZ">Board to inform Minister of elected candidates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>As soon as practicable
+after the conclusion of an election, the Board must give the Minister
+written notice of the name of the person elected for each or any region.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277968" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">31</label><heading xml:lang="en-NZ">Board to publicly notify results of election</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies when the returning officer has given the Board notice under <citation jurisdiction="nz"><intref href="DLM277962">regulation 25(2)</intref> or <intref href="DLM277964">regulation 27(2)</intref> or <intref href="DLM277965">regulation 28(6)</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>As soon as
+practicable after receiving notice under subclause (1), the Board
+must give public notice stating the number of votes recorded for each
+candidate (if a ballot was held), and the candidate who has been elected
+for each or any region.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The public
+notice must be given in any daily newspapers, or any national farming
+newspapers, or both, as the Board considers appropriate.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM277969" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">32</label><heading xml:lang="en-NZ">Director to take office on expiry of term of previous
+director</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>A director may
+not take office before the expiry of the term of the director he or
+she replaces.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM277970" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 25 March 1999.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2797401">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Pork Industry Board Regulations
+1999. The reprint incorporates all the amendments to the regulations
+as at 31 July 2002, as specified in the list of amendments at
+the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM124257">Pork Industry Board Amendment Regulations 2002</extref> (SR 2002/105)</citation>
+</reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
