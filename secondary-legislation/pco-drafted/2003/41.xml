@@ -1,0 +1,1564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM185379" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2009" date.as.at="2003-03-14" date.first.valid="2003-03-14" gazette-only="no" imperial="no" date.gazetted="2003-03-13" date.signed="2003-03-11" sr.no="41" stage="reprint" year="2003" sr.type="notice">
+<cover id="DLM185380">
+<reprint-date>2003-03-14</reprint-date>
+<title xml:lang="en-NZ">Fisheries (Declaration of New Stocks Subject
+to Quota Management System) Notice 2003</title>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>This notice is administered by the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM185381" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM395538">section 18</extref> of the Fisheries Act 1996</citation>, the Minister of Fisheries gives the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM185382" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM185383" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+is the Fisheries (Declaration of New Stocks Subject to Quota Management
+System) Notice 2003.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM185384" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on the day after the date of its notification in
+the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM185385" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">References to quota management areas, species, and
+codes</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>In <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation>,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the quota management areas referred to
+by a reference number are the fishery management areas described by
+reference to the same number in <citation jurisdiction="nz"><extref href="DLM401197">Part 1</extref> of Schedule 1 of the Fisheries
+Act 1996</citation>, except as provided in paragraphs (c) to (d):</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>where 2 or more quota management areas
+are shown as combined in respect of any stock, the combined areas
+together comprise 1 quota management area for that stock:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>in the case of certain giant spider crab
+(<emphasis style="italic">Jacquinotia edwardsii</emphasis>) stocks,
+the references to quota management areas 6A and 6B are references
+to the areas set out in <citation jurisdiction="nz"><intref href="DLM185391">Schedule 2</intref></citation>:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>in the case of certain sea cucumber (<emphasis style="italic">Stichopus mollis</emphasis>) stocks, the references
+to quota management areas 1A, 1B, 2A, 2B, 5A, 5B, 7A, 7B, and 7D are
+references to the areas set out in <citation jurisdiction="nz"><intref href="DLM185394">Schedule 3</intref></citation>.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The references
+to species of fish in this notice are references to the species set
+out in the <citation jurisdiction="nz">first column of <intref href="DLM185389">Schedule 1</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>In <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation>—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the references to fishstock codes are,
+in the case of stocks of horse mussel, sea cucumber, and surf clam,
+references to the existing reporting codes in <citation jurisdiction="nz"><extref href="DLM62960">Schedule 3</extref> of the Fisheries (Reporting)
+Regulations 2001</citation>; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the fishstock codes for the other species
+are those set out in the second column of <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation>; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the references to QMS fishstock codes
+in the <citation jurisdiction="nz">fourth column of <intref href="DLM185389">Schedule 1</intref></citation> are references to
+the codes for the relevant stock once it is introduced to the quota
+management system.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM185386" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">New stocks to be subject to quota management system</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The fishstocks
+specified in the second column of <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation>, in the quota management
+areas specified in the third column of that schedule, are subject
+to the quota management system established under <citation jurisdiction="nz"><extref href="DLM395527">Part 4</extref> of the Fisheries Act 1996</citation> on and from 1 April 2004.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM185387" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Fishing years</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The fishing
+year for each fishstock specified in <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation> is the 12-month
+period beginning on 1 April.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM185388" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">How total allowable commercial catch and annual catch
+entitlements to be expressed</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The total allowable
+commercial catch and annual catch entitlements for all fishstocks
+specified in <citation jurisdiction="nz"><intref href="DLM185389">Schedule 1</intref></citation> are to be expressed
+as greenweight kilograms.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+
+<schedule.group xml:lang="en-NZ">
+<schedule id="DLM185389" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="2003-03-14" date.first.valid="2003-03-14" gazette-only="no" imperial="no" date.gazetted="2003-03-13" date.signed="2003-03-11" sr.no="41" stage="reprint" year="2003" sr.type="notice"><label auto.number="no" denominator="yes">1</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM185386">cls 4</intref>, <intref href="DLM185387">5</intref>, <intref href="DLM185388">6</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">New stocks subject to quota management system</heading>
+<schedule.misc><para xml:lang="en-NZ">
+<table align="left" fontsize="10.5" frame="none" id="DLM185390" leading="11.5" xml:lang="en-NZ">
+<tgroup align="left" cols="6">
+
+<colspec colname="col1" colwidth="51.15*"/>
+<colspec colname="COLSPEC1" colwidth="12.04pt"/>
+<colspec colname="col2" colwidth="22.84*"/>
+<colspec colname="col3" colwidth="33.76*"/>
+<colspec colname="COLSPEC0" colwidth="10.04pt"/>
+<colspec colname="col4" colwidth="29.09*"/>
+<thead>
+<row valign="bottom">
+<entry colsep="0" rowsep="0"><emphasis style="bold">Species</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"><emphasis style="bold">Fishstock</emphasis></entry>
+<entry colsep="0" rowsep="0"><emphasis style="bold">Quota management
+area</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"><emphasis style="bold">QMS fishstock
+code</emphasis></entry>
+</row>
+</thead>
+<tbody>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Giant spider crab <emphasis style="italic">(Jacquinotia edwardsii)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC1</entry>
+<entry colsep="0" rowsep="0">1, 2, 7, 8, and 9 (combined)</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC3</entry>
+<entry colsep="0" rowsep="0">3 and 4 (combined)</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC6</entry>
+<entry colsep="0" rowsep="0">6A</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC6A</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC6</entry>
+<entry colsep="0" rowsep="0">6B</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC6B</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC10</entry>
+<entry colsep="0" rowsep="0">10</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">GSC10</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Horse mussel <emphasis style="italic">(Atrina zelandica)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR6</entry>
+<entry colsep="0" rowsep="0">6</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR6</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR10</entry>
+<entry colsep="0" rowsep="0">10</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">HOR10</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">King crab <emphasis style="italic">(Lithodes murrayi and Neolithodes brodiei)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC6</entry>
+<entry colsep="0" rowsep="0">6</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC6</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC10</entry>
+<entry colsep="0" rowsep="0">10</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">KIC10</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Red crab <emphasis style="italic">(Chaceon bicolor)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHCl</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC6</entry>
+<entry colsep="0" rowsep="0">6</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC6</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC10</entry>
+<entry colsep="0" rowsep="0">10</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">CHC10</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="1" rowsep="0">Sea cucumber <emphasis style="italic">(Stichopus mollis)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC1</entry>
+<entry colsep="0" rowsep="0">1A</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC1A</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC1</entry>
+<entry colsep="0" rowsep="0">1B</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC1B</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC2</entry>
+<entry colsep="0" rowsep="0">2A</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC2A</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC2</entry>
+<entry colsep="0" rowsep="0">2B</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC2B</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC5</entry>
+<entry colsep="0" rowsep="0">5A</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC5A</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC5</entry>
+<entry colsep="0" rowsep="0">5B</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC5B</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC6</entry>
+<entry colsep="0" rowsep="0">6</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC6</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7</entry>
+<entry colsep="0" rowsep="0">7A</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7A</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7</entry>
+<entry colsep="0" rowsep="0">7B</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7B</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7</entry>
+<entry colsep="0" rowsep="0">7D</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC7D</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC10</entry>
+<entry colsep="0" rowsep="0">10</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SCC10</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—deepwater
+tuatua <emphasis style="italic">(Paphies donacina)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">PDO9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—frilled
+venus shell <emphasis style="italic">(Bassina yatei)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">BYA9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—ringed
+dosinia <emphasis style="italic">(Dosinia anus)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DAN9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—silky dosinia <emphasis style="italic">(Dosinia subrosea)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">DSU9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—triangle
+shell <emphasis style="italic">(Spisula aequilatera)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">SAE9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="2" rowsep="0">Surf clam—trough
+shell <emphasis style="italic">(Mactra discors)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MDI9</entry>
+</row>
+<row valign="top">
+<entry colsep="0" morerows="4" rowsep="0">Surf clam—large trough
+shell <emphasis style="italic">(Mactra murchisoni)</emphasis></entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI1</entry>
+<entry colsep="0" rowsep="0">1</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI1</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI2</entry>
+<entry colsep="0" rowsep="0">2</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI2</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI3</entry>
+<entry colsep="0" rowsep="0">3</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI3</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI4</entry>
+<entry colsep="0" rowsep="0">4</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI4</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI5</entry>
+<entry colsep="0" rowsep="0">5</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI5</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI7</entry>
+<entry colsep="0" rowsep="0">7</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI7</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI8</entry>
+<entry colsep="0" rowsep="0">8</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI8</entry>
+</row>
+<row valign="top">
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI9</entry>
+<entry colsep="0" rowsep="0">9</entry>
+<entry colsep="0" rowsep="0"/>
+<entry colsep="0" rowsep="0">MMI9</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</para></schedule.misc>
+</schedule>
+
+<schedule id="DLM185391" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="2003-03-14" date.first.valid="2003-03-14" gazette-only="no" imperial="no" date.gazetted="2003-03-13" date.signed="2003-03-11" sr.no="41" stage="reprint" year="2003" sr.type="notice"><label auto.number="no" denominator="yes">2</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM185385">cl 3(1)(c)</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Quota management areas for certain giant
+spider crab stocks</heading>
+<schedule.misc>
+<head6 id="DLM1910134" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area GSC6A—Southern
+Islands</label></head6>
+<para xml:lang="en-NZ"><text>All those areas of New Zealand fisheries
+waters within fisheries management area 6 enclosed within either of
+the following areas:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>an area enclosed by a line commencing
+at a point 49°30.0′S and 165°00.0′E, then—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>proceeding east along the 49°30.0′S
+line of latitude to longitude 168°00.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>proceeding south along the 168°00.0′E
+line of longitude to latitude 51°30.0′S; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>proceeding west along the 51°30.0′S
+line of latitude to longitude 165°00.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iv</label>
+<para xml:lang="en-NZ"><text>proceeding north along the 165°00.0′E
+line of longitude to the point of commencement:</text></para>
+</label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>an area enclosed by a line commencing
+at a point 51°30.0′S line of latitude to longitude 168°00.0′E,
+then—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>proceeding east along the 51°30.0′S
+line of latitude to longitude 171°00.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>proceeding south along the 171°00.0′E
+line of longitude to latitude 53°30.0′S; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>proceeding west along the 53°30.0′S
+line of latitude to longitude 168°00.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iv</label>
+<para xml:lang="en-NZ"><text>proceeding north along the 168°00.0′E
+line of longitude to the point of commencement.</text></para>
+</label-para>
+</para></label-para>
+</para>
+<head6 id="DLM1910135" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area GSC6B—Sub-Antarctic</label>
+</head6>
+<para xml:lang="en-NZ"><text>All those areas of New Zealand fisheries
+waters within fisheries management area 6 other than those lying within
+quota management area GSC6A.</text></para></schedule.misc>
+</schedule>
+
+<schedule id="DLM185394" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="2003-03-14" date.first.valid="2003-03-14" gazette-only="no" imperial="no" date.gazetted="2003-03-13" date.signed="2003-03-11" sr.no="41" stage="reprint" year="2003" sr.type="notice"><label auto.number="no" denominator="yes">3</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM185385">cl 3(1)(d)</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Quota management areas for certain sea cucumber
+stocks</heading>
+<schedule.misc>
+<head6 id="DLM1910136" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC1A—East
+Northland</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the North Island at the north-easternmost point of Te Arai Point
+(approximately 36°09.5′S and 174°39.1′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally northerly direction
+along the mean high-water mark of the North Island to the easternmost
+point of North Cape (approximately 34°24.8′S and 173°02.8′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding north along this line of longitude
+from the easternmost point of North Cape to the exclusive economic
+zone boundary (approximately 30°53.1′S and 173°02.8′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction along the exclusive economic zone boundary to latitude 33°20.0′S
+off the north-east coast of the North Island (longitude approximately
+177°51.0′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-westerly
+direction directly to the point of commencement.</text></para>
+</label-para>
+</para>
+<head6 id="DLM1910137" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC1B—Hauraki
+Gulf and Bay of Plenty</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the North Island at the north-easternmost point of Te Arai Point
+(approximately 36°09.5′S and 174°39.1′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction along the mean high-water mark of the North Island to the
+northernmost point of Cape Runaway (approximately 37°32.3′S
+and 177°59.0′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding north along this line of longitude
+to the exclusive economic zone boundary (at approximately 33°27.7′S
+and 177°59.0′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-westerly
+direction along the exclusive economic zone boundary to latitude 33°20.0′S
+off the north-east coast of the North Island (longitude approximately
+177°51.0'E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-westerly
+direction directly to the point of commencement.</text></para>
+</label-para>
+</para>
+<head6 id="DLM1910138" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC2A—East
+Coast and Gisborne</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the North Island at the northernmost point of Cape Runaway (approximately
+37°32.3′S and 177°59.0′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding north along this line of longitude
+to the exclusive economic zone boundary (at approximately 33°27.7′S
+and 177°59.0′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction along the exclusive economic zone boundary to the easternmost
+point of the exclusive economic zone boundary nearest 34°22.1′S
+and 179°29.6′E; then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally easterly direction
+directly to the westernmost point of the exclusive economic zone boundary
+nearest 34°34.2′S and 179°51.2′W; then</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction along the exclusive economic zone boundary to latitude 39°29.0′S
+(longitude approximately 177°35.0′W); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding west along the 39°29.0′S
+line of latitude directly to the mean high-water mark of the North
+Island adjacent to Bluff Hill, Napier (longitude approximately 176°55.3′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-easterly
+direction along the mean high-water mark of the eastern coast of the
+North Island to the point of commencement.</text></para></label-para>
+</para>
+<head6 id="DLM1910139" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC2B—Wairarapa
+and Wellington</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the North Island adjacent to Bluff Hill, Napier (approximately
+39°29′S and 176°55.3′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding east along the 39°29′E
+line of latitude directly to the exclusive economic zone boundary
+(longitude approximately 177°35′W); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction along the exclusive economic zone boundary to latitude 42°10.0′S
+(longitude approximately 171°59.1′W); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding west along the 42°10.0′S
+line of latitude to longitude 174°42.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-westerly
+direction directly to the Brothers Island light (approximately 41°06.2′S
+and 174°26.5′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally easterly direction
+directly to the mean high-water mark of the North Island at the westernmost
+point of Te Paokapo at the northern end of Titahi Bay (approximately
+41°06.0′S and 174°50.0′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>proceeding in generally southerly, easterly,
+and north-easterly directions along the mean high-water mark along
+the western, southern, and eastern coasts of the North Island to the
+point of commencement.</text></para></label-para>
+</para>
+<head6 id="DLM1910140" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC5A—Fiordland</label>
+</head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the South Island at the westernmost point of Awarua Point (approximately
+44°15.6′S and 168°03.1′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding west along the line of this
+latitude to the exclusive economic zone boundary (approximately 44°15.6′S
+and 162°12.9′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally southerly direction
+along the exclusive economic zone boundary to latitude 49°00.0′S
+(longitude approximately 161°26.2′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding east along the 49°00.0′S
+line of latitude to longitude 166°05.0′E; then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-easterly
+direction directly to the mean high-water mark of the South Island
+at the southernmost point of the western bank of the Waiau River mouth
+(approximately 46°11.6′S and 167°36.9′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding in generally westerly and
+north-easterly directions along the mean high-water mark of the South
+Island to the point of commencement.</text></para></label-para>
+</para>
+<head6 id="DLM1910141" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC5B—Southland
+and Stewart Island</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand Fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing at a point at the mean high-water
+mark of the South Island at the southernmost point of the western
+bank of the Waiau River mouth (approximately 46°11.6′S
+and 167°36.9′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-westerly
+direction directly to a point at 49°00.0′S and 166°05.0′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding east along the 49°00.0′S
+line of latitude to a point at 49°00.0′S and 169°00.0′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-easterly
+direction directly to a point at 48°19.0′S and 170°31.0′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-westerly
+direction directly to the mean high-water mark of the South Island
+at the southernmost point of Slope Point (approximately 46°40.5′S
+and 169°00.0′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding along the mean high-water
+mark of the South Island in a generally westerly direction to the
+point of commencement.</text></para></label-para>
+</para>
+<head6 id="DLM1910142" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC7A—Challenger
+(Marlborough Sounds)</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing at the northernmost point
+of Stephens Island (at approximately 40°39.0′S and 173°59.3′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding north along this line of longitude
+to the northern boundary of fishery management area 7 (as defined
+in <citation jurisdiction="nz"><extref href="DLM401190">Schedule 1</extref> of the Fisheries Act 1996</citation> ) at approximately 40°16.0′S and 173°59.3′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction directly to a point at 40°32.0′S and 173°59.3′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally southerly direction
+directly to the Brothers Island light (approximately 41°06.2′S
+and 174°26.5′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally southerly direction
+directly to a point at 42°10.0′S and 174°42.0′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding west along the 42°10.0′S
+line of latitude to the mean high-water mark of the South Island near
+Clarence Point (approximate longitude 173°56.5′E); then</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>proceeding along the mean high-water
+mark of the South Island in generally northerly and westerly directions
+to the Channel Point light (at 40°55.50′S and 173°50.10′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">h</label>
+<para xml:lang="en-NZ"><text>proceeding in a straight line to Reef
+Point at French Pass (at 40°55.18′S and 173°50.04′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally northerly direction
+along the mean high-water mark along the eastern side of D’Urville
+Island to Cape Stephens (at approximately 40°41.55′S and
+173°57.37′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">j</label>
+<para xml:lang="en-NZ"><text>proceeding in a straight line to the
+southernmost point of Stephens Island (at approximately 40°40.66′S
+and 173°59.21′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">k</label>
+<para xml:lang="en-NZ"><text>proceeding along the eastern side of
+Stephens Island in a north-easterly direction along the mean high-water
+mark to the point of commencement.</text></para></label-para>
+</para>
+<head6 id="DLM1910143" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC7B—Challenger
+(Nelson)</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the west coast of the South Island at the westernmost point of
+Kahurangi Point (at approximately 40°47.0′S and 172°13.0′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding west along this line of latitude
+to the easternmost point of the exclusive economic zone boundary (at
+longitude approximately 167°04.2′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally north-easterly
+direction along the exclusive economic zone boundary to the easternmost
+point of the exclusive economic zone boundary nearest 37°35.6′S
+and 170°05.7′E; then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-easterly
+direction directly along the northern boundary of fisheries management
+area 7 (as defined in <citation jurisdiction="nz"><extref href="DLM401190">Schedule 1</extref> of the Fisheries Act 1996</citation> ) to a point at approximately 40°16.0′S and 173°59.3′E;
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding south along this line of longitude
+to the northernmost point of Stephens Island (at approximately 40°39.0′S
+and 173°59.3′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>proceeding along the western side of
+Stephens Island in a south-westerly direction along the mean high-water
+mark until reaching the southernmost point of Stephens Island (at
+approximately 40°40.66′S and 173°59.21′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>proceeding in a straight line to Cape
+Stephens (at approximately 40°41.55′S and 173°57.37′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">h</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally southerly direction
+along the mean high-water mark along the western side of D’Urville
+Island to Reef Point at French Pass (at 40°55.18′S and
+173°50.04′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>proceeding in a straight line to Channel
+Point light (at approximately 40°55.44′S and 173°50.09′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">j</label>
+<para xml:lang="en-NZ"><text>proceeding along the mean high-water
+mark of the South Island in generally south-westerly, north-easterly,
+and south-westerly directions to the point of commencement.</text>
+</para></label-para>
+</para>
+<head6 id="DLM1910144" toc="yes">
+<label auto.number="yes" denominator="yes">Quota management area SCC7D—Challenger
+(Westland)</label></head6>
+<para xml:lang="en-NZ"><text>All that area of New Zealand fisheries
+waters enclosed by a line—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>commencing on the mean high-water mark
+of the west coast of the South Island at the westernmost point of
+Kahurangi Point (at approximately 40°47.0′S and 172°13.0′E);
+then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>proceeding west along this line of latitude
+to the easternmost point of the exclusive economic zone boundary (at
+longitude approximately 167°04.2′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>proceeding in a generally south-westerly
+direction along the exclusive economic zone boundary to a point on
+the latitude of the westernmost point of Awarua Point (approximately
+44°15.6′S and 162°12.9′E); then</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>proceeding east along this line of latitude
+to the mean highwater mark of the west coast of the South Island at
+the westernmost point of Awarua Point (approximately 44°15.6′S
+and 168°03.1′E); then</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>proceeding along the mean high-water
+mark of the South Island in a generally north-easterly direction to
+the point of commencement.</text></para></label-para>
+</para></schedule.misc>
+</schedule>
+</schedule.group>
+<end id="DLM186304" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 11th day of March 2003.</sig.para>
+<sig.officer align="right">Pete Hodgson,<brk/>Minister of Fisheries.</sig.officer>
+</signature-block><explnote id="DLM186305" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2003-03-14" date.first.valid="2003-03-14" gazette-only="no" imperial="no" date.gazetted="2003-03-13" date.signed="2003-03-11" sr.no="41" stage="reprint" year="2003" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice adds stocks
+from 12 species to the quota management system established under <citation jurisdiction="nz"><extref href="DLM395527">Part 4</extref> of the Fisheries Act 1996</citation> with effect on and from 1 April 2004.</text></para><para xml:lang="en-NZ"><text>The stocks concerned are certain species of
+giant spider crab, horse mussel, king crab, red crab, sea cucumber,
+and surf clam.</text></para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the Acts and Regulations
+Publication Act 1989.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 13 March 2003.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2290500">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Fisheries (Declaration of New
+Stocks Subject to Quota Management System) Notice 2003. The reprint
+incorporates all the amendments to the notice as at 14 March
+2003, as specified in the list of amendments at the end of these notes.</text>
+</para>
+<para><text>Relevant provisions of any amending enactments that contain
+transitional, savings, or application provisions are also included,
+after the principal enactment, in chronological order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of Acts and Ordinances
+and Statutory Regulations and Deemed Regulations in Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"/></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
