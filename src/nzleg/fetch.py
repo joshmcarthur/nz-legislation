@@ -8,6 +8,7 @@ import gzip
 import json
 import os
 import queue
+import re
 import sys
 import threading
 import time
@@ -27,6 +28,8 @@ SEARCHES = (
     {"legislation_type": "secondary_legislation", "publisher": "Parliamentary Counsel Office"},
 )
 BASELINE = "2007-09-03"
+# These ids become file paths. "~" marks an id that the API can change later.
+VERSION_ID = re.compile(r"[a-z-]+_[a-z-]+_\d{4}_\d+[A-Za-z-]*_en_\d{4}-\d\d-\d\d[A-Z]*")
 # The limit is 2,000 requests in five minutes, which is 6.6 a second.
 SECONDS_BETWEEN_REQUESTS = 0.2
 API_CALLS_KEPT_BACK = 100
@@ -99,8 +102,9 @@ def list_works(client):
             body = client.api("?" + query)
             for work in body["results"]:
                 latest = work["latest_matching_version"]
-                if "~" in latest["version_id"]:
-                    continue  # the API can change this id later
+                if not VERSION_ID.fullmatch(latest["version_id"]):
+                    print(f"skipped: {latest['version_id']}")
+                    continue
                 works[work["work_id"]] = {
                     "work_id": work["work_id"],
                     "title": latest["title"],
@@ -125,7 +129,7 @@ def list_versions(client, work_id):
         body = client.api(f"{work_id}/versions?per_page=100&sort=asc&page={page}")
         found += [version["version_id"] for version in body["results"]]
         if not body["results"] or len(found) >= body["total"]:
-            return found
+            return [version for version in found if VERSION_ID.fullmatch(version)]
         page += 1
 
 

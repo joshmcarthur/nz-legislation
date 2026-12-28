@@ -311,6 +311,7 @@ def choose_paths(repo, first_versions, xml):
 
 
 def build(repo, url, rebuild=False):
+    rebuild = rebuild or not repo.tip(MAIN)
     xml, works = repo.xml_versions(), read_works(repo)
     done = set() if rebuild else versions_on_main(repo)
     by_work = defaultdict(list)
@@ -330,7 +331,8 @@ def build(repo, url, rebuild=False):
             f"delete {ref}\n" for ref in old_refs.split()
             if ref.startswith(("refs/works/", "refs/tags/enacted/", "refs/tags/in-force/"))
         ).encode())
-        repo.git("update-ref", "-d", MAIN)
+        if repo.tip(MAIN):
+            repo.git("update-ref", "-d", MAIN)
         old_refs = ""
 
     shared.update(repo=repo, xml=xml, url=url)
