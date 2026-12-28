@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM6049" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2001" date.as.at="2001-03-22" date.first.valid="2000-07-01" gazette-only="no" imperial="no" date.gazetted="2000-06-29" date.signed="2000-06-26" sr.no="121" stage="in-force" year="2000" sr.type="notice">
+<cover id="DLM6050">
+<title xml:lang="en-NZ">Accident Insurance (Accredited Employers Framework)
+Amendment Notice 2000</title>
+</cover>
+<front id="DLM6051" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">section 326C of the Accident Insurance Act 1998</citation>, the Minister
+for Accident Insurance gives the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM6052" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM6053" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+is the Accident Insurance (Accredited Employers Framework) Amendment
+Notice 2000.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In this notice,
+the <citation jurisdiction="nz"><leg-title href="DLM5329">Framework for the Accredited Employers Programme</leg-title></citation> (SR 2000/111)
+is called <quote.in>the principal notice</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6055" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on 1 July 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6056" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Premium (Part 1)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5367">Paragraph 6</extref> of the principal notice</citation> is amended by revoking paragraph 6.3, and substituting the following
+paragraph:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">6.3</label><para xml:lang="en-NZ"><text>The Manager
+is to remain liable to meet bulk funded health costs including public
+health acute services. <quote.in>BHC</quote.in> is intended to meet
+an Accredited Employer's contribution to such costs. <quote.in>BHC</quote.in> is to be fixed by the Manager from year to year based (to the extent
+reasonably practicable) on the following formula:</text>
+<graphic border="no" id="DLM6057" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2000_121_BDY_CL.3_SCL.1_GPH.3_V1.svg"/>
+</para></subprov>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5367">Paragraph 6.6(a)</extref> of the principal notice</citation> is amended by adding the words <amend.in>, and the applicable level
+of the Limit</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6058" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Premium (Part 2)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5385">Paragraph 9</extref> of the principal notice</citation> is amended by revoking paragraph 9.3, and substituting the following
+paragraph:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">9.3</label><para xml:lang="en-NZ"><text>The Manager
+is to remain liable to meet bulk funded health costs including public
+health acute services. <quote.in>BHC</quote.in> is intended to meet
+an Accredited Employer's contribution to such costs. <quote.in>BHC</quote.in> is to be fixed by the Manager from year to year based (to the extent
+reasonably practicable) on the following formula:</text>
+<graphic border="no" id="DLM6059" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2000_121_BDY_CL.3_SCL.1_GPH.3_V1.svg"/>
+</para></subprov>
+</amend></para></subprov>
+<subprov deletion-status="revoked" skeleton="no" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><para><text/>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM6060"><amended-provision>Clause 4(2)</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>22 March 2001</amendment-date>, by <amending-provision href="DLM23157">clause 13</amending-provision> of the <amending-leg>Accident
+Insurance (Accredited Employers Framework) Amendment Notice 2001</amending-leg> (SR 2001/41).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM6061" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Injured employees</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5600">Paragraph 13.2(c)</extref></citation> of the principal
+notice is amended by omitting the words <amend.in>and ambulance expenses</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6062" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Employee review rights</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5607">Paragraph 15.2(c)</extref> of the principal notice</citation> is amended by omitting the word <amend.in>and</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5607">Paragraph 15.2</extref> of the principal notice</citation> is amended by adding to subparagraph (d) the expression <amend.in>; and</amend.in>, and adding the following subparagraph:</text>
+<amend increment="1">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>If an appeal is brought under any of <citation jurisdiction="nz">sections 154, 165, and 166 of the Act</citation> in relation to a claim by an employee for a work-related personal
+injury allegedly suffered during a Cover Period, the Accredited Employer
+must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>Promptly notify the Manager and provide
+full details to the Manager; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>Consult the Manager prior to initiating
+any appeal.</text></para></label-para>
+</para></label-para>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6063" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Employer Liability Cap</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5612">Paragraph 16</extref> of the principal notice</citation> is amended by revoking paragraphs 16.1, 16.2, and 16.3<atidlm:delete atidlm:key="6012" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/>, and substituting
+the following paragraphs:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">16.1</label><para xml:lang="en-NZ"><text>For the
+purpose of this <citation jurisdiction="nz">paragraph 16</citation></text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text><def-term id="DLM6064" xml:lang="en-NZ">Limit</def-term> means any liability to provide statutory entitlements
+in respect of work-related personal injuries suffered by its employees
+in any one Cover Period in excess of the percentage of the <quote.in>Risk</quote.in> (as defined in <citation jurisdiction="nz">paragraph
+16.4</citation>) as is nominated under <citation jurisdiction="nz">paragraph 16.2 or 16.3</citation>:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>If the Limit applies, the Manager will
+be responsible, on the terms in this <citation jurisdiction="nz">paragraph
+16</citation>, for any statutory entitlement in excess of the Limit.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">16.2</label><para xml:lang="en-NZ"><text>An Accredited
+Employer within the Full Self Cover Plan is not to be liable for more
+than 200% of the Risk but may elect not to be liable for more than
+150% of the Risk.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">16.3</label><para xml:lang="en-NZ"><text>An Accredited
+Employer within the Partnership Discount Plan may elect to be protected
+from liability in excess of either</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>200% of the Risk; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>150% of the Risk.</text></para>
+<para xml:lang="en-NZ"><text>However, cover will be conditional on
+the Accredited Employer paying the additional premium that then arises
+from the election.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">16.3A</label><para xml:lang="en-NZ"><text>The elections
+referred to in <citation jurisdiction="nz">paragraphs 16.2 and 16.3</citation> are to be contained in the Accreditation Agreement or, if not there,
+may be exercised by notice in writing to the Manager not less than
+1 month before the Commencement of the Cover Period to which it relates.
+Such notice is irrevocable.</text>
+</para></subprov>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5612">Paragraph 16.6</extref></citation> of the principal
+notice is amended by omitting the expression <amend.in>10.5</amend.in>, and substituting the expression <amend.in>10.4</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5612">Paragraph 16</extref></citation> of the principal
+notice is amended by adding the following paragraph:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">16.9</label><para xml:lang="en-NZ"><text>For the
+avoidance of doubt, all calculations (including the level of the Limit
+and whether it has been or is likely to be exceeded) are to be made
+exclusive of goods and services tax.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM6065" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Cancellation or termination</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM5628">Paragraph 23</extref></citation> of the principal
+notice is amended by inserting, after paragraph 23.2, the following
+paragraph:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no">23.2A</label><para xml:lang="en-NZ"><text>For the
+avoidance of doubt, it is acknowledged that, if <citation jurisdiction="nz">paragraph 23.1</citation> applies, the amount payable
+under <citation jurisdiction="nz">paragraph 23.1(b)</citation> is
+in lieu of an additional premium for the remainder of the then Cover
+Period (had it continued). That is, for that limited period, the Accredited
+Employer is not liable for a premium calculated as though it were
+not an Accredited Employer.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM6066" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 26th day of June 2000.</sig.para>
+<sig.officer align="right">Michael Cullen,<brk/>Minister for Accident
+Insurance.</sig.officer>
+</signature-block><explnote id="DLM6067" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2001-03-22" date.first.valid="2000-07-01" gazette-only="no" imperial="no" date.gazetted="2000-06-29" date.signed="2000-06-26" sr.no="121" stage="in-force" year="2000" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on 1 July 2000, amends the Framework for the Accredited
+Employers Programme.</text></para><para xml:lang="en-NZ"><text>The
+main change relates to the provision of additional stop-loss cover
+and allows the Accident Compensation Corporation to provide those
+employers on the Full Self Cover Plan with an optional stop-loss insurance
+cover for potential claim costs in excess of 150% of their standard
+premium. Some technical changes are also included in the notice.</text>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 29 June 2000.</gazette-date>
+<admin-office>This notice is administered by the <ministry>Department
+of Labour</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
