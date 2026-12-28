@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<act id="DLM93150" in.amend="false" instructing.office="Justice" irdnumbering="no" xml:lang="en-NZ" year.imprint="2005" act.no="33" act.type="public" date.as.at="2005-05-20" date.assent="1986-07-11" date.first.valid="1986-08-08" stage="in-force" year="1986">
+<cover id="DLM93151">
+<title xml:lang="en-NZ">Homosexual Law Reform Act 1986</title>
+<assent>1986-07-11</assent>
+<commencement>see section 1(2)</commencement>
+</cover>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<front id="DLM93152" xml:lang="en-NZ">
+<long-title id="DLM93153" toc="yes" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>An Act to amend the Crimes Act 1961 by removing
+criminal sanctions against consensual homosexual conduct between males,
+and by consequentially amending the law relating to consensual anal
+intercourse</text></para></long-title>
+<enactment>BE IT ENACTED by the General Assembly of New Zealand in
+Parliament assembled, and by the authority of the same, as follows:</enactment>
+</front>
+<body id="DLM93154" prov-type="section" xml:lang="en-NZ">
+<prov id="DLM93155" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Short Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This Act may
+be cited as the Homosexual Law Reform Act 1986.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This Act shall
+come into force on the 28th day after the date on which it receives
+the Governor-General’s assent.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2305100" xml:lang="en-NZ" toc="yes">Amendments of Crimes Act
+1961</crosshead>
+<prov id="DLM93157" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Act to be read with Crimes Act 1961</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This Act shall
+be read together with and deemed part of the <citation jurisdiction="nz"><leg-title href="DLM327381">Crimes Act 1961</leg-title></citation> (hereinafter referred
+to as the <def-term id="DLM2305101">principal Act</def-term>).</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov deletion-status="repealed" id="DLM93158" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Two new sections (relating to indecency with boys)
+substituted</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM93159"><amended-provision>Section 3</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>20 May 2005</amendment-date>, by <amending-provision href="DLM346420">section 11</amending-provision> of the <amending-leg>Crimes
+Amendment Act 2005</amending-leg> (2005 No 41).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="repealed" id="DLM93160" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Indecent assault on man or boy</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM93161"><amended-provision>Section 4</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>20 May 2005</amendment-date>, by <amending-provision href="DLM346420">section 11</amending-provision> of the <amending-leg>Crimes
+Amendment Act 2005</amending-leg> (2005 No 41).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="repealed" id="DLM93162" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Anal intercourse</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM93164"><amended-provision>Section 5</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>20 May 2005</amendment-date>, by <amending-provision href="DLM346420">section 11</amending-provision> of the <amending-leg>Crimes
+Amendment Act 2005</amending-leg> (2005 No 41).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM93165" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Keeping place of resort for homosexual acts</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM329274">Section 146</extref> of the principal Act</citation> is hereby repealed.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM329276">Section 147(2)</extref> of the principal Act</citation> is hereby amended by omitting the word <amend.in quote="1">woman</amend.in>, and substituting the word <amend.in quote="1">person</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM93166" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Past offences</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>No person
+shall be liable to be convicted of an offence against any of <citation jurisdiction="nz"><extref href="DLM329236">sections 140</extref>, <extref href="DLM329246">141</extref>, or <extref href="DLM329251">142</extref> of the principal Act</citation> committed before the commencement of this Act if the act that constituted
+the offence does not constitute an offence after the commencement
+of this Act.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Subject to
+subsection (1), where, before the commencement of this Act, any person
+has been charged with any offence against <citation jurisdiction="nz"><extref href="DLM329236">section 140</extref> or <extref href="DLM329246">section 141</extref> or <extref href="DLM329251">section 142</extref> of the principal Act</citation>, the proceedings in respect of the charge shall continue as if this
+Act had not been passed, except that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>where the person is charged with an offence
+against <citation jurisdiction="nz"><extref href="DLM329246">section 141</extref> of the principal Act</citation> and the charge relates to a boy of or over the age of 12 years and
+under the age of 16 years, he shall be entitled to raise any defence
+that he would have been entitled to raise if the charge had been brought
+under <citation jurisdiction="nz"><extref href="DLM329241">section 140A</extref> of the principal Act</citation> (as substituted by <citation jurisdiction="nz"><intref href="DLM93158">section 3</intref> of this Act</citation>); and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>where the person is charged with an offence
+against <citation jurisdiction="nz"><extref href="DLM329251">section 142</extref> of the principal Act</citation>, he shall be entitled to raise any defence that he would have been
+entitled to raise if the charge had been brought under section 142
+of the principal Act (as substituted by <citation jurisdiction="nz"><intref href="DLM93162">section 5</intref> of this Act</citation>).</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov deletion-status="repealed" id="DLM93167" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading>Savings
+in respect of Armed Forces</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM93168"><amended-provision>Section 8</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>1 February 1994</amendment-date>, by <amending-provision href="DLM305712">section 146</amending-provision> of the <amending-leg>Human
+Rights Act 1993</amending-leg> (1993 No 82).</history-note>
+</history></notes>
+</prov>
+</body>
+<end id="DLM2305102">
+<admin-office>This Act is administered by the <ministry>Ministry of
+Justice</ministry></admin-office>
+</end>
+</act>
