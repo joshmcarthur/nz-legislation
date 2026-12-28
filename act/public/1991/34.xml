@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<act id="DLM229502" in.amend="false" instructing.office="Te Puni Kokiri" irdnumbering="no" xml:lang="en-NZ" year.imprint="1991" act.no="34" act.type="public" date.as.at="1991-05-14" date.assent="1991-05-14" date.first.valid="1991-05-14" stage="in-force" year="1991">
+<cover id="DLM229503">
+<title xml:lang="en-NZ">Runanga Iwi Act Repeal Act 1991</title>
+<assent>1991-05-14</assent>
+<commencement>14 May 1991</commencement>
+</cover>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<front id="DLM229504" xml:lang="en-NZ">
+<long-title id="DLM229505" toc="yes" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>An Act to repeal the Runanga Iwi Act 1990,
+and to make provision incidental thereto</text></para></long-title>
+<enactment>BE IT ENACTED by the Parliament of New Zealand as follows:</enactment>
+</front>
+<body id="DLM229506" prov-type="section" xml:lang="en-NZ">
+<prov id="DLM229507" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Short Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This Act may
+be cited as the Runanga Iwi Act Repeal Act 1991.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM229508" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Repeal and revocation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> is hereby repealed.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz">Runanga Iwi Regulations 1990</citation> are hereby
+revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM229509" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Transitional provisions</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every application
+under the <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> that is pending at the commencement of this Act and every decision
+or determination that, under the <citation jurisdiction="nz">Runanga
+Iwi Act 1990</citation>, is in force immediately before the commencement
+of this Act shall, as from the commencement of this section, cease
+to have effect.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Where before
+the commencement of this Act a Registrar of the Maori Land Court has,
+in his or her capacity as a Registrar of Runanga or a Registrar of
+Authorised Voices, received from any person the application fee prescribed
+by <citation jurisdiction="nz">regulation 3(2) of the Runanga Iwi
+Regulations 1990</citation> or the application fee prescribed by <citation jurisdiction="nz">regulation 15(2)</citation> of those regulations,
+that Registrar of the Maori Land Court shall, as soon as practicable
+after the commencement of this Act, refund the amount of that fee
+to the person by whom that fee was paid.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>All proceedings
+pending immediately before the commencement of this Act under the <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> shall, as from the
+commencement of this Act, be deemed to have been discontinued.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>All rights,
+powers, and obligations conferred by the <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> or as the result of any proceeding,
+decision, determination, or application taken or made under that Act
+shall, as from the commencement of this Act, be deemed to have been
+cancelled.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>Without limiting
+the generality of subsections (1) and (4)<atidlm:delete atidlm:key="320400" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/>, it is
+hereby declared that, where a body corporate has been registered under
+the <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> as
+the authorised voice of an iwi, the registration of that body corporate
+as the authorised voice of that iwi shall, as from the commencement
+of this Act, be deemed to have been cancelled.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz">Runanga Iwi Act 1990</citation> shall not continue
+or be in force for the purpose of continuing or perfecting under that
+Act any act, matter, or thing, or any proceedings commenced or in
+progress under that Act on its repeal by this Act.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM2226449">
+<admin-office>This Act is administered by <ministry>Te Puni Kokiri</ministry>.</admin-office>
+</end>
+</act>
