@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM284279" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1999" date.as.at="1999-05-20" date.first.valid="1999-05-21" gazette-only="no" imperial="no" date.gazetted="1999-05-20" date.signed="1999-05-18" sr.no="121" stage="in-force" year="1999" sr.type="notice">
+<cover id="DLM284280">
+<title xml:lang="en-NZ">Fisheries (Declaration of New Stock Subject
+to Quota Management System) Amendment Notice (No 2) 1999</title>
+</cover>
+<front id="DLM284281" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM67918">section 28B</extref> of the Fisheries Act 1983</citation>, the Minister for Food, Fibre, Biosecurity and Border Control gives
+the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM284282" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM284283" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+may be cited as the Fisheries (Declaration of New Stock Subject to
+Quota Management System) Amendment Notice (No 2) 1999, and is
+part of the <citation jurisdiction="nz"><extref href="DLM239998">Fisheries (Declaration of New Stock Subject to Quota Management System)
+Notice 1997</extref></citation> (SR 1997/279)
+(<quote.in quote="1">the principal notice</quote.in>).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This notice
+comes into force on the day after the date of its notification in
+the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM284285" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Scampi to become subject to quota management system
+on 1 October 2000</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM240908">Clause 3(3)</extref></citation> of the principal
+notice is amended by omitting the expression <amend.in quote="1">1 October
+1999</amend.in>, and substituting the expression <amend.in quote="1">1 October 2000</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM284286" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 18th day of May 1999.</sig.para>
+<sig.officer align="right">John Luxton,<brk/>Minister for Food, Fibre,
+Biosecurity and Border Control.</sig.officer>
+</signature-block><explnote id="DLM284287" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1999-05-20" date.first.valid="1999-05-21" gazette-only="no" imperial="no" date.gazetted="1999-05-20" date.signed="1999-05-18" sr.no="121" stage="in-force" year="1999" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on the day after the date of its notification in the <emphasis style="italic">Gazette</emphasis>, amends the <citation jurisdiction="nz"><extref href="DLM239998">Fisheries (Declaration of New Stock Subject to Quota Management System)
+Notice 1997</extref></citation> by deferring from
+1 October 1999 to 1 October 2000 the introduction of scampi
+into the quota management system under the <citation jurisdiction="nz"><leg-title href="DLM66581">Fisheries Act 1983</leg-title></citation>.</text></para>
+</explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the Acts and <citation jurisdiction="nz"><leg-title href="DLM195097">Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 20 May 1999.</gazette-date>
+<admin-office>This notice is administered in the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
