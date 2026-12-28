@@ -35,6 +35,8 @@ VERSION_ID = re.compile(r"[a-z-]+_[a-z-]+_\d{4}_\d+[A-Za-z-]*_en_\d{4}-\d\d-\d\d
 SECONDS_BETWEEN_REQUESTS = 0.2
 API_CALLS_KEPT_BACK = 100
 WORKERS = 12
+# The site is behind CloudFront. Its firewall adds this header to a challenge page.
+CHALLENGE = "x-amzn-waf-action"
 BOT = "NZ Legislation bot <bot@nz-legislation.invalid>"
 PARSER = {"resolve_entities": False, "no_network": True, "huge_tree": True}
 
@@ -43,12 +45,21 @@ class QuotaUsed(Exception):
     pass
 
 
+class Blocked(Exception):
+    """The site's firewall refuses this computer. More requests won't help."""
+
+
 class Client:
     def __init__(self, key):
         self.key = key
         self.lock = threading.Lock()
         self.next_time = 0.0
         self.calls_left = None
+        self.blocked = None
+
+    def block(self, reason, url):
+        self.blocked = self.blocked or f"{reason} from {url.partition('?')[0]}"
+        raise Blocked(self.blocked)
 
     def wait(self):
         with self.lock:
@@ -63,18 +74,28 @@ class Client:
         )
         if key:
             request.add_unredirected_header("X-Api-Key", key)
+        refused = False
         for attempt in range(4):
             self.wait()
+            if self.blocked:
+                raise Blocked(self.blocked)
             try:
                 with urllib.request.urlopen(request, timeout=120) as response:
+                    if response.headers.get(CHALLENGE):
+                        self.block("a firewall challenge", url)
                     body = response.read()
                     if response.headers.get("Content-Encoding") == "gzip":
                         body = gzip.decompress(body)
                     return body, response.headers
             except urllib.error.HTTPError as error:
+                if error.headers.get(CHALLENGE):
+                    self.block("a firewall challenge", url)
                 if error.code == 429 and key:
                     raise QuotaUsed from error
-                if error.code in (403, 429):  # the limit for one IP address
+                if error.code in (403, 429):  # the limit for one IP address, or a block
+                    if refused:
+                        self.block(f"HTTP {error.code} twice, five minutes apart,", url)
+                    refused = True
                     with self.lock:
                         self.next_time = max(self.next_time, time.monotonic() + 310)
                 elif error.code < 500 or error.code in final:
@@ -168,6 +189,7 @@ class Fetch:
         # A work that leaves the API's list stays in ours. Its history is still true.
         self.works = {**old, **self.works}
         self.failures = []
+        self.missing = []  # the site lists these versions but has no XML for them
         self.queue = queue.Queue(maxsize=WORKERS)
         done = [w for w in self.works.values() if w["checked"] == w["latest"]]
         again = {
@@ -193,6 +215,8 @@ class Fetch:
                 break
             try:
                 self.fetch_work(work)
+            except Blocked:
+                break
             except Exception as error:  # one bad work must not stop the others
                 self.failures.append((work["work_id"], repr(error)))
         self.queue.put(None)
@@ -208,9 +232,12 @@ class Fetch:
             url = SITE + version.replace("_", "/") + ".xml"
             try:
                 body, _ = self.client.get(url)
-                etree.fromstring(body, etree.XMLParser(**PARSER))
-            except (OSError, etree.XMLSyntaxError) as error:
-                self.failures.append((version, repr(error)))
+                root = etree.fromstring(body, etree.XMLParser(**PARSER))
+                if root.tag not in ("act", "regulation"):
+                    raise ValueError(f"not legislation: <{root.tag}>")
+            except (OSError, ValueError, etree.XMLSyntaxError) as error:
+                gone = getattr(error, "code", None) == 404
+                (self.missing if gone else self.failures).append((version, repr(error)))
                 complete = False
                 continue
             self.queue.put((version, body))
@@ -258,7 +285,11 @@ class Fetch:
         self.report(saved)
         for name, reason in self.failures:
             print(f"failed: {name}: {reason}")
-        return saved
+        for name, _ in self.missing:
+            print(f"no XML at the source: {name}")
+        if self.client.blocked:
+            raise Blocked(self.client.blocked)
+        return len(self.failures)
 
     def report(self, saved):
         left = sum(w["checked"] != w["latest"] for w in self.works.values())
@@ -270,6 +301,7 @@ class Fetch:
 
 
 def fetch(repo, recheck=0):
+    """Returns the number of failures that need a look."""
     key = os.environ.get("LEGISLATION_API_KEY")
     if not key:
         sys.exit("Set LEGISLATION_API_KEY")

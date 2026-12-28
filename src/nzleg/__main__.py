@@ -4,12 +4,13 @@ import argparse
 import sys
 from pathlib import Path
 
-from .fetch import fetch
+from .fetch import Blocked, fetch
 from .guide import Guide
 from .history import build
 from .images import fetch_images
 from .repo import Repo
 
+INCOMPLETE = 75  # job.sh pushes what is here, and then fails so that someone looks
 URL = "https://github.com/joshmcarthur/nz-legislation"
 
 
@@ -29,16 +30,24 @@ def main():
     )
     args = parser.parse_args()
     repo = Repo(args.repo)
-    if args.command in ("fetch", "update"):
-        fetch(repo, args.recheck)
-    if args.command != "build":
-        fetch_images(repo)
+    failures = 0
+    try:
+        if args.command in ("fetch", "update"):
+            failures = fetch(repo, args.recheck)
+        if args.command != "build":
+            fetch_images(repo)
+    except Blocked as error:
+        # No build: main can't be corrected later, so it must not miss an image.
+        print(f"Blocked: {error}", file=sys.stderr)
+        sys.exit(INCOMPLETE)
     if args.command in ("build", "update"):
         if not repo.xml_versions():
             sys.exit("The xml branch has no versions. Run fetch first.")
         count = build(repo, args.url.rstrip("/"), args.rebuild)
         if count or not repo.tip("refs/heads/guide"):
             print(f"{Guide(repo, args.url.rstrip('/')).run()} guide pages")
+    if failures:
+        sys.exit(INCOMPLETE)
 
 
 if __name__ == "__main__":

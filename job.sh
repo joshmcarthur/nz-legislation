@@ -16,9 +16,13 @@ fi
 
 command=$1
 shift
-python -m nzleg "$command" --repo "$repo" "$@"
+status=0
+python -m nzleg "$command" --repo "$repo" "$@" || status=$?
+# 75 means that the site blocked us or some files failed. What is here is still good.
+[ "$status" -eq 0 ] || [ "$status" -eq 75 ] || exit "$status"
 
 # No force: the push fails if someone else changed these branches.
 git -C "$repo" push -q --atomic "$REMOTE" refs/heads/main refs/heads/guide refs/heads/xml \
     'refs/works/*:refs/works/*' 'refs/tags/*:refs/tags/*'
 git -C "$repo" gc -q --auto
+exit "$status"

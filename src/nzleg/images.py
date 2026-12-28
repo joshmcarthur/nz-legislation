@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from itertools import batched
 from urllib.parse import quote
 
-from .fetch import SITE, WORKERS, Client, stamp
+from .fetch import SITE, WORKERS, Blocked, Client, stamp
 from .history import batches, in_parallel, shared, split_version, work_path
 from .render import picture_name
 from .repo import Blobs, Importer
@@ -59,6 +59,8 @@ def download(client, uses):
                 continue
             if body.startswith(b"\xff\xd8\xff"):
                 return body
+            if body.lstrip().startswith(b"<"):
+                raise Blocked(f"a web page in place of an image from {SITE}")
     return None
 
 
@@ -70,22 +72,24 @@ def fetch_images(repo, client=None):
     if not todo:
         return saved
     start, importer = repo.tip("refs/heads/xml"), Importer(repo)
-    with ThreadPoolExecutor(WORKERS) as pool:
-        for part in batched(todo, IMAGES_IN_A_COMMIT):
-            bodies = list(pool.map(lambda item: download(client, item[1]), part))
-            good = [(path, body) for (path, _), body in zip(part, bodies) if body]
-            missing += [path for (path, _), body in zip(part, bodies) if not body]
-            if good:
-                now = stamp()
-                importer.commit("refs/heads/xml", *now, f"Add {len(good)} images\n", start)
-                start = None
-                for path, body in good:
-                    importer.write(f"M 100644 inline {path}\n")
-                    importer.data(body)
-                importer.write("checkpoint\n")
-                saved += len(good)
-            print(f"{saved} images saved, {len(missing)} not found", flush=True)
-    importer.close()
+    try:
+        with ThreadPoolExecutor(WORKERS) as pool:
+            for part in batched(todo, IMAGES_IN_A_COMMIT):
+                bodies = list(pool.map(lambda item: download(client, item[1]), part))
+                good = [(path, body) for (path, _), body in zip(part, bodies) if body]
+                missing += [path for (path, _), body in zip(part, bodies) if not body]
+                if good:
+                    now = stamp()
+                    importer.commit("refs/heads/xml", *now, f"Add {len(good)} images\n", start)
+                    start = None
+                    for path, body in good:
+                        importer.write(f"M 100644 inline {path}\n")
+                        importer.data(body)
+                    importer.write("checkpoint\n")
+                    saved += len(good)
+                print(f"{saved} images saved, {len(missing)} not found", flush=True)
+    finally:  # keep what is here if the site blocks us
+        importer.close()
     for path in missing:
         print(f"image not found: {path}")
     return saved
