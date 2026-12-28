@@ -5,6 +5,7 @@ import pytest
 
 from nzleg import history
 from nzleg.guide import Guide
+from nzleg.images import fetch_images
 from nzleg.repo import Importer, Repo
 
 URL = "https://example.test/law"
@@ -119,6 +120,44 @@ def test_new_and_late_versions_are_added_on_top(repo):
     times = [int(when) for when in log(repo, "%ct")]
     assert times == sorted(times)
     assert history.build(repo, URL) == 0
+
+
+class Site:
+    """Has the JPEG of the newest version only, under the upper-case ending."""
+
+    def __init__(self):
+        self.asked = []
+
+    def get(self, url, final=()):
+        self.asked.append(url)
+        if url.endswith("/2007-09-03/images/Map%281%29.JPG"):
+            return b"\xff\xd8\xff map", {}
+        raise OSError("HTTP 500")
+
+
+def test_images_are_beside_the_law_while_it_uses_them(repo, monkeypatch):
+    picture = "map <graphic fileref='images/Map(1).svg'/>"
+    for day in ("1961-11-01", "2007-09-03"):
+        version = f"{CRIMES}_en_{day}"
+        old = VERSIONS[version]
+        monkeypatch.setitem(VERSIONS, version, (old[0], picture + day, *old[2:]))
+    add(repo, VERSIONS)
+    site = Site()
+    assert fetch_images(repo, site) == 1
+    asked = len(site.asked)
+    assert fetch_images(repo, site) == 0 and len(site.asked) == asked
+    history.build(repo, URL)
+
+    page, image = "act/public/1961/43-crimes-act-1961.md", "act/public/1961/43-crimes-act-1961/map(1).jpg"
+    added = repo.git("log", "--format=", "--name-status", "main", "--", image).decode().split()
+    assert added == ["D", image, "A", image]
+    assert names(repo) == [".gitattributes", "README.md", page]  # the 2020 version has no image
+    first = repo.git("rev-list", "--max-parents=0", "refs/works/act/public/1961/43").decode().strip()
+    assert repo.read(first, "43-crimes-act-1961/map(1).jpg") == b"\xff\xd8\xff map"
+    assert b"](43-crimes-act-1961/map%281%29.jpg)" in repo.read(first, "43-crimes-act-1961.md")
+    # An image is not a law: the next build must not take its folder for one.
+    assert sorted(history.paths_on_main(repo)) == ["act/public/1950/9", "act/public/1961/43", "act/public/2020/5"]
+    repo.git("fsck", "--strict")
 
 
 def test_guide_links_versions_to_their_commits(repo):

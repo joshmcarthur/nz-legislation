@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-from nzleg.render import SKIP, clean, parse, render
+from nzleg.render import SKIP, clean, parse, picture_name, render
 
 MARKUP = re.compile(r'<a id="[^"]*"></a>|<br>|</?su[bp]>|</?details>|</?summary>|\]\([^)]*\)')
 
@@ -59,8 +59,8 @@ def act(body):
     )
 
 
-def body_of(xml, link=None):
-    page = render(act(xml), [], link=link)
+def body_of(xml, link=None, image=None):
+    page = render(act(xml), [], link=link, image=image)
     return page.split("# Test Act 2001\n\n", 1)[1].strip()
 
 
@@ -95,6 +95,31 @@ def test_a_mixed_fraction_does_not_become_another_number():
 def test_links_only_go_to_known_places():
     xml = "<para><text><extref href='K'>s 1</extref> and <extref href='U'>s 2</extref></text></para>"
     assert body_of(xml, {"K": "x.md#K"}.get) == "[s 1](x.md#K) and s 2"
+
+
+def test_an_image_shows_if_we_have_it_and_keeps_its_words_if_not():
+    xml = """<para><graphic alt-text='Map [1]' fileref='images/Map(1).svg'/></para>
+    <table><tgroup><colspec colname='a'/><tbody><row><entry colname='a'><para><graphic
+    fileref='images/x.svg'/></para></entry></row></tbody></tgroup></table>"""
+    known = {"images/Map(1).svg": "1-act/map%281%29.jpg", "images/x.svg": "1-act/x.jpg"}
+    page = body_of(xml, image=known.get)
+    assert page.startswith("![Map \\[1\\]](1-act/map%281%29.jpg)\n")
+    assert "| ![Image](1-act/x.jpg) |" in page
+    assert "Image: Map" in body_of(xml)
+
+
+@pytest.mark.parametrize(
+    "fileref, name",
+    [
+        ("images/Form1(a),v2.svg", "form1(a),v2.jpg"),
+        ("images/../../x.svg", "x.jpg"),
+        ("images/..svg", None),
+        ("images/a\nD main.svg", None),
+        (None, None),
+    ],
+)
+def test_an_image_name_is_safe_as_a_file_name(fileref, name):
+    assert picture_name(fileref) == name
 
 
 def test_a_table_keeps_columns_when_cells_span_but_drops_spacers():

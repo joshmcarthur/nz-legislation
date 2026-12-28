@@ -48,6 +48,7 @@ In the text:
 
 - **Headings** are Parts, schedules and sections. For a list of them, choose the outline button at the top right of the file.
 - **Links** in the text go to the section that the law refers to. If the other law is not in this repository, or has ended, there is no link or the link does not open.
+- **Images**, such as maps, forms and formulas, are in a folder beside the file, with the same name. A commit shows when the law adds or removes one.
 - **`[Repealed]`** marks a provision that was taken out. The law keeps its number.
 - **Amendment history**, below a section, opens a list of each change to that section: what was done, when, and by which law.
 - **Anchors:** each section has a permanent id from the official source. Add it to the address to link to one section: `…/61-citizenship-act-1977.md#DLM443820`.
@@ -244,7 +245,9 @@ git show SOURCE_COMMIT:act/public/1977/61.xml
 - **"On `main`" is not always "in force".** A law that is made but has not started is here too. So is a law that the source says has ended, if it gives no end date after 2007. Look at the status on the law's page in the guide.
 - **`Amended-By` comes from the notes in the text.** It is only as complete as they are. PCO's own editorial changes are counted in `Changes` but have no `Amended-By`.
 - **A version can come late.** Then its commit is on top, with its true author date, and it does not change the file. Its text is on the law's page in the guide.
-- **The words are the source's, but the layout is not.** Every word is kept. Pictures and formulas show as `[Image: …]`, and wide tables are simpler. Use the official version for these.
+- **The words are the source's, but the layout is not.** Every word is kept, but wide tables are simpler. Use the official version for these.
+- **Images are small copies, and some are cut off at the edge.** Many formulas and forms are images. They are the JPEGs from the official web pages, so a formula can miss its last part. Check the official PDF before you use one. You cannot search the words in an image, and a missing image shows as `[Image: …]`.
+- **There is one copy of each image name in a law.** If the source changed a picture but kept its name, older versions show the copy that this repository has.
 - **GitHub does not show everything.** It may show a very large law, such as the Income Tax Act 2007, as plain text, and it cuts very large diffs. Git on your computer has no such limit.
 
 ### What is not here

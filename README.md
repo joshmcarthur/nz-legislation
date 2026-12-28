@@ -7,6 +7,7 @@ Keeps New Zealand legislation as git history. This branch (`code`) holds the pro
 | Step | Module | Result |
 | --- | --- | --- |
 | Fetch | `fetch.py` | Every version as raw XML on the `xml` branch. This is the only stored state. |
+| Images | `images.py` | One JPEG for each image name in each law, also on `xml` |
 | Render | `render.py` | Markdown, one paragraph on each line. No word is dropped. |
 | History | `history.py` | `main` in date order, tags, and one short history for each law in `refs/works` |
 | Guide | `guide.py` | Version pages and indexes on the `guide` branch |
@@ -19,13 +20,15 @@ You need [uv](https://docs.astral.sh/uv/), git, and a [developer API](https://ww
 uv run python -m nzleg update --repo ../nz-legislation
 ```
 
-- `fetch` only downloads, and `build` only makes `main` and `guide`. `update` does both.
+- `fetch` only downloads, and `build` only makes `main` and `guide`. `update` does both. `images` gets only the missing images and needs no key.
 - `--rebuild` makes `main` again from nothing. **All commit ids can change, so do not use it after `main` is public.**
 - `--recheck 300` also looks for late versions of 300 works that were not checked for the longest time.
 - `--url` sets the web address for links. The default is `https://github.com/joshmcarthur/nz-legislation`.
 - `--repo` must be the repository's folder. Its checked-out files do not change. Run `git reset --hard` there after a build if `main` is checked out and has no work of yours in it.
 
 The API allows 10,000 calls a day. If they run out, the fetch gets the newest version of each remaining law and stops. The next day's run gets the rest.
+
+An image that the site does not have shows as `[Image: …]`, and each run looks for it again.
 
 ## The scheduled job
 

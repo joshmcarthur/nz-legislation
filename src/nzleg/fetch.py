@@ -55,7 +55,8 @@ class Client:
             self.next_time = at + SECONDS_BETWEEN_REQUESTS
         time.sleep(max(0.0, at - time.monotonic()))
 
-    def get(self, url, key=None):
+    def get(self, url, key=None, final=()):
+        """Tries again after an error, but not for the HTTP codes in `final`."""
         request = urllib.request.Request(
             url, headers={"User-Agent": "nzleg/0.1", "Accept-Encoding": "gzip"}
         )
@@ -75,7 +76,7 @@ class Client:
                 if error.code in (403, 429):  # the limit for one IP address
                     with self.lock:
                         self.next_time = max(self.next_time, time.monotonic() + 310)
-                elif error.code < 500:
+                elif error.code < 500 or error.code in final:
                     raise
                 failure = error
             except OSError as error:
@@ -146,6 +147,11 @@ def xml_path(version_id):
 def read_works(repo):
     lines = (repo.read("refs/heads/xml", "works.jsonl") or b"").decode().splitlines()
     return {work["work_id"]: work for work in map(json.loads, lines)}
+
+
+def stamp():
+    now = f"{BOT} {int(time.time())} +0000"
+    return now, now
 
 
 class Fetch:
@@ -224,7 +230,7 @@ class Fetch:
     def run(self):
         importer = Importer(self.repo)
         self.start = self.repo.tip("refs/heads/xml")
-        self.save_works(importer, self.stamp())
+        self.save_works(importer, stamp())
         threads = [threading.Thread(target=self.worker, daemon=True) for _ in range(WORKERS)]
         for thread in threads:
             thread.start()
@@ -238,24 +244,20 @@ class Fetch:
                 item["checked_on"] = date.today().isoformat()
             else:
                 version, body = item
-                importer.commit("refs/heads/xml", *self.stamp(), version + "\n")
+                importer.commit("refs/heads/xml", *stamp(), version + "\n")
                 importer.write(f"M 100644 inline {xml_path(version)}\n")
                 importer.data(body)
                 saved += 1
             if time.monotonic() - last > 300:
                 last = time.monotonic()
-                self.save_works(importer, self.stamp())
+                self.save_works(importer, stamp())
                 self.report(saved)
-        self.save_works(importer, self.stamp())
+        self.save_works(importer, stamp())
         importer.close()
         self.report(saved)
         for name, reason in self.failures:
             print(f"failed: {name}: {reason}")
         return saved
-
-    def stamp(self):
-        now = f"{BOT} {int(time.time())} +0000"
-        return now, now
 
     def report(self, saved):
         left = sum(w["checked"] != w["latest"] for w in self.works.values())

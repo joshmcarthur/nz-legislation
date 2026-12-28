@@ -11,9 +11,19 @@ from collections import Counter, defaultdict
 from datetime import UTC, date, datetime, timedelta, timezone
 from importlib.resources import files
 from pathlib import Path
+from urllib.parse import quote
 
 from .fetch import BASELINE, BOT, SITE, read_works
-from .render import ATIDLM, long_date, parse, plain, real, render, title_of
+from .render import (
+    ATIDLM,
+    long_date,
+    parse,
+    picture_name,
+    plain,
+    real,
+    render,
+    title_of,
+)
 from .repo import Blobs, Importer
 
 MAIN = "refs/heads/main"
@@ -78,6 +88,21 @@ def linker(work):
         return f"{posixpath.relpath(shared['paths'][other], here)}#{target}"
 
     return link
+
+
+def imager(work, used):
+    """Gives the address of an image, and puts its file in `used`."""
+    folder = posixpath.basename(shared["paths"][work])[:-3]
+
+    def image(fileref):
+        name = picture_name(fileref)
+        blob = shared["pictures"].get(f"{work_path(work)}/{name}")
+        if blob is None:
+            return None
+        used[name] = blob
+        return quote(f"{folder}/{name}")
+
+    return image
 
 
 def notes_of(root):
@@ -165,8 +190,13 @@ def render_batch(batch):
             title, facts = title_of(root), facts_of(root, work)
             constant = {"title": title, "work": work_path(work)}
             constant |= {name.lower(): value for name, value in facts.items() if value}
+            pictures = {}
             page = render(
-                root, constant.items(), page_links(work, path, version), linker(work)
+                root,
+                constant.items(),
+                page_links(work, path, version),
+                linker(work),
+                imager(work, pictures),
             ).encode()
             importer.blob(page)
             notes = notes_of(root)
@@ -179,6 +209,7 @@ def render_batch(batch):
                 {
                     "version": version,
                     "blob": hashlib.sha1(b"blob %d\0" % len(page) + page).hexdigest(),
+                    "pictures": pictures,
                     "title": title,
                     "facts": facts
                     | {
@@ -274,6 +305,18 @@ def code_commit():
     return done.stdout.strip() or None
 
 
+def put(path, item):
+    """The file changes that make `path` and its folder of images this version."""
+    folder = path[:-3]
+    lines = [f"D {folder}", f"M 100644 {item['blob']} {path}"]
+    lines += [f"M 100644 {blob} {folder}/{name}" for name, blob in sorted(item["pictures"].items())]
+    return "\n".join(lines) + "\n"
+
+
+def drop(path):
+    return f"D {path}\nD {path[:-3]}\n"
+
+
 # -- the build -------------------------------------------------------------
 
 
@@ -292,7 +335,7 @@ def paths_on_main(repo):
     found = {}
     for path in names.decode().splitlines():
         folder, name = posixpath.split(path)
-        if folder:
+        if folder and name.endswith(".md"):
             found[f"{folder}/{name.partition('-')[0]}"] = path
     return found
 
@@ -335,7 +378,7 @@ def build(repo, url, rebuild=False):
             repo.git("update-ref", "-d", MAIN)
         old_refs = ""
 
-    shared.update(repo=repo, xml=xml, url=url)
+    shared.update(repo=repo, xml=xml, url=url, pictures=repo.pictures())
     shared["paths"] = choose_paths(repo, {w: v[0] for w, v in by_work.items()}, xml)
     scan = [(w, v if rebuild else v[-1:], None) for w, v in by_work.items()] if todo else []
     ids = {}
@@ -430,15 +473,15 @@ class Writer:
         clock = self.clock
         mark = self.commit(chain, when, text, before and (before if before[0] == ":" else f"{before}^0"))
         self.clock = clock
-        self.out.write(f"M 100644 {item['blob']} {posixpath.basename(path)}\n\n")
+        self.out.write(put(posixpath.basename(path), item) + "\n")
         self.chains[work] = f":{mark}"
 
         newest = self.by_work[work][-1] == item["version"]
         if item["ended"] and path in self.present:
-            change = f"D {path}\n"
+            change = drop(path)
             self.present.discard(path)
         elif first or (newest and not item["ended"]) or path in self.present and not self.late(item):
-            change = f"M 100644 {item['blob']} {path}\n"
+            change = put(path, item)
             self.present.add(path)
         else:
             # Older than the text on main, or a note on law that has ended. The
@@ -449,7 +492,7 @@ class Writer:
             self.tag(f"enacted/{name}", self.parent)
         if first and item["ended"]:
             self.present.discard(path)
-            self.main(when, f"{item['title']}: remove, because it has ended\n", f"D {path}\n")
+            self.main(when, f"{item['title']}: remove, because it has ended\n", drop(path))
 
     def late(self, item):
         """True if main already has a newer version than this one."""
@@ -480,7 +523,7 @@ class Writer:
             f"Version-Date: {BASELINE}\n"
         )
         self.present -= {self.paths[work] for work in gone}
-        self.main(timestamp(BASELINE), text, "".join(f"D {self.paths[work]}\n" for work in gone))
+        self.main(timestamp(BASELINE), text, "".join(drop(self.paths[work]) for work in gone))
 
     def tag(self, name, target):
         if f"refs/tags/{name}" not in self.refs:

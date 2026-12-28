@@ -1,4 +1,4 @@
-"""python -m nzleg {fetch,build,update} --repo DIR"""
+"""python -m nzleg {fetch,images,build,update} --repo DIR"""
 
 import argparse
 import sys
@@ -7,6 +7,7 @@ from pathlib import Path
 from .fetch import fetch
 from .guide import Guide
 from .history import build
+from .images import fetch_images
 from .repo import Repo
 
 URL = "https://github.com/joshmcarthur/nz-legislation"
@@ -16,8 +17,9 @@ def main():
     parser = argparse.ArgumentParser(description="Keeps New Zealand legislation as git history.")
     parser.add_argument(
         "command",
-        choices=("fetch", "build", "update"),
-        help="fetch: XML to the xml branch. build: main and guide from it. update: both.",
+        choices=("fetch", "images", "build", "update"),
+        help="fetch: XML and images to the xml branch. images: only the images. "
+        "build: main and guide from it. update: fetch and build.",
     )
     parser.add_argument("--repo", type=Path, required=True)
     parser.add_argument("--url", default=URL, help="the repository's web address, for links")
@@ -27,9 +29,11 @@ def main():
     )
     args = parser.parse_args()
     repo = Repo(args.repo)
-    if args.command != "build":
+    if args.command in ("fetch", "update"):
         fetch(repo, args.recheck)
-    if args.command != "fetch":
+    if args.command != "build":
+        fetch_images(repo)
+    if args.command in ("build", "update"):
         if not repo.xml_versions():
             sys.exit("The xml branch has no versions. Run fetch first.")
         count = build(repo, args.url.rstrip("/"), args.rebuild)

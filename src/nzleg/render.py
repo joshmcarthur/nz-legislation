@@ -5,6 +5,7 @@ changed. No word of the law is dropped: tests/test_render.py checks that.
 """
 
 import json
+import posixpath
 import re
 from datetime import date
 
@@ -30,6 +31,8 @@ SPECIAL = re.compile(r"([\\`*_\[\]<>~|])")
 ENTITY = re.compile(r"&(?=#?\w+;)")
 # GitHub reads "$...$" as mathematics when the second sign touches a word.
 MATHS = re.compile(r"\$[^$\n]*[^\s($]\$")
+# An image name becomes a file name, so only plain characters are allowed.
+PICTURE = re.compile(r"\w[\w(),.&' -]*", re.ASCII)
 BLOCK_START = re.compile(r"^(#{1,6}(?=\s|$)|[-+](?=\s|$)|=+$|\d+(?=[.)](?:\s|$)))")
 
 HEADING_LEVEL = {
@@ -109,6 +112,15 @@ def real(value):
     return None if value in (None, "", "nulldate") else value
 
 
+def picture_name(fileref):
+    """The file name that an image has here, or None if its name is not safe.
+
+    The XML names an .svg, but the source publishes only JPEGs. Lower case,
+    because some names differ only in case and some file systems ignore it."""
+    stem = posixpath.basename(fileref or "").rpartition(".")[0]
+    return stem.lower() + ".jpg" if PICTURE.fullmatch(stem) else None
+
+
 def plain(element):
     return clean("".join(element.itertext())).strip() if element is not None else ""
 
@@ -145,8 +157,9 @@ def long_date(iso):
 
 
 class Renderer:
-    def __init__(self, link=None):
+    def __init__(self, link=None, image=None):
         self.link = link or (lambda target: None)
+        self.image = image or (lambda fileref: None)
         self.lines = []  # (is list item, prefix, text)
 
     # -- running text -----------------------------------------------------
@@ -199,15 +212,18 @@ class Renderer:
 
     def picture(self, element):
         words = escape(element.get("alt-text")).strip()
-        note = f"Image: {words}" if words else "Image"
         more = " ".join(self.flat(part) for part in element)
+        url = self.image(element.get("fileref"))
+        if url:
+            return f"![{words or 'Image'}]({url})" + (f" {more}" if more else "")
+        note = f"Image: {words}" if words else "Image"
         return f"*[{note}]*".replace("[", "\\[").replace("]", "\\]") + (f" {more}" if more else "")
 
     def flat(self, element):
         """Block content on one line, for table cells and footnotes."""
         if not any(isinstance(child.tag, str) and child.tag in BLOCKS for child in element):
             return self.inline(element).strip()
-        inner = Renderer(self.link)
+        inner = Renderer(self.link, self.image)
         inner.blocks(element, "", 0)
         return "<br>".join(text for _, _, text in inner.lines if text)
 
@@ -446,9 +462,11 @@ def title_of(root):
     return plain(root.find("cover/title"))
 
 
-def render(root, facts, links=(), link=None):
-    """`facts` are pairs for the top of the file. `links` are ready Markdown."""
-    page = Renderer(link)
+def render(root, facts, links=(), link=None, image=None):
+    """`facts` are pairs for the top of the file. `links` are ready Markdown.
+
+    `link` and `image` give the address for an id and for an image, or None."""
+    page = Renderer(link, image)
     front = "\n".join(f"{name}: {json.dumps(value, ensure_ascii=False)}" for name, value in facts)
     page.add(f"---\n{front}\n---")
     if root.get("id"):

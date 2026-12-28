@@ -43,6 +43,14 @@ class Repo:
                     found.setdefault(version, (line.split()[3], commit_id))
         return found
 
+    def pictures(self):
+        """{path: blob id} for every image on the `xml` branch."""
+        if not self.tip("refs/heads/xml"):
+            return {}
+        listing = self.git("ls-tree", "-r", "-z", "refs/heads/xml").decode()
+        entries = (entry.split("\t", 1) for entry in listing.split("\0") if entry)
+        return {path: facts.split()[2] for facts, path in entries if path.endswith(".jpg")}
+
 
 class Blobs:
     """Reads many blobs through one `git cat-file` process."""
