@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM280958" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2009" date.as.at="2009-08-31" date.first.valid="2004-08-31" gazette-only="no" imperial="no" date.gazetted="2004-08-26" date.signed="2004-08-23" sr.no="259" stage="reprint" terminated="expired" year="2004" date.terminated="2009-08-31" sr.type="notice">
+<cover id="DLM280959">
+<reprint-date>2009-08-31</reprint-date>
+<title xml:lang="en-NZ">Securities Act (New Zealand Post Limited)
+Exemption Notice 2004</title>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>This notice is administered by the <ministry>Securities
+Commission</ministry>.</admin-office>
+</cover.reprint-note>
+<notes><history>
+<history-note id="DLM2321801"><amended-provision>Securities Act (New
+Zealand Post Limited) Exemption Notice 2004</amended-provision>: <amending-operation>expired</amending-operation>, on <amendment-date>31 August 2009</amendment-date>, by <amending-provision href="DLM280964">clause 3</amending-provision>.</history-note>
+</history></notes>
+</cover>
+<front id="DLM280960" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to the <citation jurisdiction="nz"><leg-title href="DLM25999">Securities Act 1978</leg-title></citation>, the Securities
+Commission gives the following notice (to which is appended a <citation jurisdiction="nz"><intref href="DLM280982">statement of reasons</intref></citation> of the Securities
+Commission).</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+
+<body id="DLM280961" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM280962" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+is the Securities Act (New Zealand Post Limited) Exemption Notice
+2004.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280963" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on 31 August 2004.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280964" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Expiry</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+expires on the close of 30 August 2009.</text>
+</para></subprov>
+</prov.body>
+<notes>
+<amends-note><amends-effective>
+<date>2009-08-31</date>
+</amends-effective>
+<amends-affect><citation jurisdiction="nz"><intref href="DLM280958">Securities Act (New Zealand Post Limited) Exemption Notice 2004 </intref></citation></amends-affect>
+</amends-note>
+</notes>
+</prov>
+<prov id="DLM280965" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>In this notice,
+unless the context otherwise requires,—</text>
+<def-para id="DLM280966" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM280967" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM25999">Securities Act 1978</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM280968" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM280969" xml:lang="en-NZ">company</def-term> means
+New Zealand Post Limited</text></para></def-para>
+<def-para id="DLM280970" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM280971" xml:lang="en-NZ">net amount</def-term>,
+in relation to specified debt securities, means an amount equivalent
+to the face value of all specified debt securities issued by the company
+on a particular day less any amounts paid by the company for the redemption
+or cancellation of specified debt securities on that day</text></para>
+</def-para>
+<def-para id="DLM280972" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM280973" xml:lang="en-NZ">Regulations</def-term> means
+the <citation jurisdiction="nz"><leg-title href="DLM85800">Securities Regulations 1983</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM280974" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM280975" xml:lang="en-NZ">specified debt securities</def-term> means call debt securities in the form of money orders issued by
+the company in favour of security holders.</text></para></def-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Any term or
+expression that is defined in the Act or the Regulations and used,
+but not defined, in this notice has the same meaning as in the Act
+or the Regulations.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280976" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Exemptions</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The company
+and every person acting on its behalf are, in respect of the specified
+debt securities, exempted from—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM28187">section 33(2)</extref> of the Act</citation>; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM28351">section 37A(1)(c)</extref> of the Act</citation> and <citation jurisdiction="nz"><extref href="DLM86745">clauses 7</extref>, <extref href="DLM86755">8</extref>, <extref href="DLM86763">13</extref>, <extref href="DLM86768">15 to 32</extref>, <extref href="DLM87134">35</extref>, and <extref href="DLM87136">36</extref> of Schedule 2 of the Regulations</citation>; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM29104">section 51(2)(a)</extref> of the Act</citation> in so
+far as that provision requires a register kept for the purposes of <citation jurisdiction="nz"><extref href="DLM29104">section 51(1)(b)</extref> of the Act</citation> to contain
+the address of a holder; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM29108">section 52(1)</extref> of the Act</citation>; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM29108">section 52(3)</extref> of the Act</citation>; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM29133">section 54</extref> of the Act</citation>.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280977" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Conditions of exemption in clause 5(a)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The exemption
+in <citation jurisdiction="nz"><intref href="DLM280976">clause 5(a)</intref></citation> is subject to the
+conditions that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>as soon as practicable, the company deposits
+the net amount received in respect of specified debt securities into
+a bank account kept specially for that purpose with a registered bank;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the company is liable as a term of the
+offer to repay the face value of any specified debt securities from
+the time the payment for the specified debt securities is received.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280978" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Conditions of exemptions in clause 5(b)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The exemptions
+in <citation jurisdiction="nz"><intref href="DLM280976">clause 5(b)</intref></citation> are subject to the
+conditions that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>every registered prospectus containing
+or referring to an offer of specified debt securities contains, or
+is accompanied by, a copy of the most recent—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>audited financial statements of the company
+that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">A</label>
+<para xml:lang="en-NZ"><text>comply with the <citation jurisdiction="nz"><leg-title href="DLM323597">Financial Reporting Act 1993</leg-title></citation>; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">B</label>
+<para xml:lang="en-NZ"><text>have either been laid before the House
+of Representatives in accordance with <citation jurisdiction="nz"><extref href="DLM98054">section 17(2)</extref> of the State-Owned Enterprises
+Act 1986</citation> or have been published in accordance with section
+17(2A) of that Act; and</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>certificate prepared in accordance with
+paragraph (b); and</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>during the period that the offer of specified
+debt securities remains open for subscription, the company lodges
+with the Registrar certificates that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>refer to the most recent audited financial
+statements of the company; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>are accompanied by the most recent audited
+financial statements of the company; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>are signed on behalf of the directors
+by at least 2 directors of the company; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iv</label>
+<para xml:lang="en-NZ"><text>state that, in the opinion of the directors
+of the company after due enquiry by them, the registered prospectus
+is not, at the date of the certificate, false or misleading in a material
+particular by reason of failing to refer or give proper emphasis to
+adverse circumstances; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">v</label>
+<para xml:lang="en-NZ"><text>either—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">A</label>
+<para xml:lang="en-NZ"><text>state that the information contained
+in the registered prospectus under <citation jurisdiction="nz"><extref href="DLM86761">clause 12</extref> of Schedule 2 of the Regulations</citation> is correct; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">B</label>
+<para xml:lang="en-NZ"><text>contain a current statement of the information
+specified in <citation jurisdiction="nz"><extref href="DLM86761">clause 12</extref> of Schedule 2 of the Regulations</citation>; and</text></para></label-para>
+</para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the company lodges the certificates referred
+to in paragraph (b) with the Registrar before the expiry of 7 days
+after the most recent audited financial statements of the company
+have, in accordance with paragraph (a)(i)(B), either been laid before
+the House of Representatives or been published.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280979" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Condition of exemption in clause 5(d)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The exemption
+in <citation jurisdiction="nz"><intref href="DLM280976">clause 5(d)</intref></citation> is subject to the
+condition that the register kept by the company under <citation jurisdiction="nz"><extref href="DLM29104">section 51(1)(b)</extref> of the Act</citation> is, except
+when duly closed (but subject to any reasonable restrictions that
+the company may impose, so that not less than 2 hours in each
+day is allowed for inspection), open, without fee, to the inspection
+of any holder of specified debt securities in respect of the specified
+debt securities of that holder.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM280980" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Condition of exemption in clause 5(e)</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The exemption
+in <citation jurisdiction="nz"><intref href="DLM280976">clause 5(e)</intref></citation> is subject to the
+condition that, on payment by a holder of specified debt securities
+of the fee prescribed for the purposes of <citation jurisdiction="nz"><extref href="DLM29108">section 52(4)</extref> of the Act</citation>, the
+company provides to the holder of specified debt securities a copy
+of any part of the register kept under <citation jurisdiction="nz"><extref href="DLM29104">section 51(1)(b)</extref></citation> of the Act that
+relates to the specified debt securities of the security holder.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM280981" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 23rd day of August
+2004.</sig.para>
+<sig.para align="justify">The Common Seal of the Securities Commission
+was affixed in the presence of:</sig.para>
+<sig.para align="right">[Seal]</sig.para>
+<sig.officer align="right">J Diplock,<brk/>Chairperson.</sig.officer>
+</signature-block><explnote id="DLM280982" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2009-08-31" date.first.valid="2004-08-31" gazette-only="no" imperial="no" date.gazetted="2004-08-26" date.signed="2004-08-23" sr.no="259" stage="reprint" year="2004" date.terminated="2009-08-31" sr.type="notice">
+<heading xml:lang="en-NZ">Statement of reasons</heading>
+<para xml:lang="en-NZ"><text>This notice, which comes into force on
+31 August 2004 and expires on 30 August 2009, exempts New
+Zealand Post Limited (<emphasis style="bold">NZ Post</emphasis>),
+subject to conditions, from certain provisions of the <citation jurisdiction="nz"><leg-title href="DLM25999">Securities Act 1978</leg-title></citation> and the <citation jurisdiction="nz"><leg-title href="DLM85800">Securities Regulations 1983</leg-title></citation> in respect of money
+orders issued by NZ Post.</text></para><para xml:lang="en-NZ"><text>This notice replaces the <citation jurisdiction="nz">Securities Act
+(New Zealand Post Limited) Exemption Notice 1999 (SR 1999/304)</citation>, which expired on 30 August 2004. However, some of the conditions
+in this notice are different to those in the 1999 notice.</text></para>
+<para xml:lang="en-NZ"><text>The Securities Commission considers that
+it is appropriate to grant the exemptions because—</text>
+<list xml:lang="en-NZ">
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>the trustee's role in monitoring and intervention would be of
+limited benefit to security holders as money orders are more in the
+nature of a transaction for a cash equivalent than an investment.
+Purchasers of money orders will not be entitled to a return on their
+funds. The exemption is subject to the condition that NZ Post has
+a bank account specially for the purpose of setting aside the net
+amount received in respect of the money orders purchased and NZ Post
+will be liable to repay money orders as soon as they have been purchased;
+and</text></para></item>
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>the nature of the money order scheme means that no change in
+the description of the details of the scheme is likely to occur. If
+changes do occur, NZ Post is still subject to the general requirements
+of the <citation jurisdiction="nz"><leg-title href="DLM25999">Securities Act 1978</leg-title></citation> relating to false
+or misleading information. NZ Post is still required to supply the
+most recent financial statements of the company and its directors
+are required to certify, on lodging the company's accounts each year,
+that the prospectus is not false or misleading; and</text></para></item>
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>money order transactions are likely to be of short-term duration
+and therefore the information on the register kept by NZ Post in accordance
+with <citation jurisdiction="nz"><extref href="DLM29104">section 51(1)(b)</extref> of the Securities Act 1978</citation> would become outdated quickly. A money order is usually redeemed
+before a certificate would be required to be sent to the holder (within
+30 days) if that were required. On payment of the prescribed fee,
+NZ Post is liable to provide to the money order holder a copy of any
+part of the register that relates to that holder.</text></para></item>
+</list>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 26 August 2004.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2224700">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Securities Act (New Zealand Post
+Limited) Exemption Notice 2004. The reprint incorporates all the amendments
+to the notice as at 31 August 2009, as specified in the list
+of amendments at the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that contain
+transitional, savings, or application provisions are also included,
+after the principal enactment, in chronological order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz">Securities Act (New Zealand
+Post Limited) Exemption Notice 2004 (SR 2004/259): <intref href="DLM280964">clause 3</intref></citation></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
