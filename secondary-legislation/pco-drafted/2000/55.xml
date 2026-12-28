@@ -1,1 +1,884 @@
-<?xml version="1.0" encoding="UTF-8"?><regulation id="DLM3817" irdnumbering="no" xml:lang="en-NZ" year.imprint="2014" date.as.at="2014-08-28" date.first.valid="2000-04-14" gazette-only="no" imperial="no" date.gazetted="2000-04-13" date.signed="2000-04-10" description="" hard.copy.reprint="nulldate" sonz="" sr.no="55" stage="reprint" terminated="revoked" year="2000" series="statutory-regulation" date.terminated="2014-08-28" sr.type="regulation" prospective.consolidation="F" prospective.consolidation.based.on="" prospective.consolidation.base.version=""><cover id="DLM3818"><reprint-date>2014-08-28</reprint-date><title xml:lang="en-NZ">Forestry (East Coast) Grants Regulations 2000</title><gg>Michael Hardie Boys, Governor-General</gg><made><heading>Order in Council</heading><made.at>At Wellington this 10th day of April 2000</made.at><made.present>Present:<brk/>The Right Hon Helen Clark presiding in Council</made.present></made><cover.reprint-note><para><text>Changes authorised by <citation jurisdiction="nz"><extref href="DLM2998524">subpart 2</extref></citation> of Part 2 of the Legislation Act 2012 have been made in this official reprint.</text></para><para><text>Note 4 at the end of this reprint provides a list of the amendments incorporated.</text></para><admin-office>These regulations are administered by the <ministry>Ministry for Primary Industries</ministry>.</admin-office></cover.reprint-note><notes><history><history-note id="DLM6248703"><amended-provision>Forestry (East Coast) Grants Regulations 2000</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>28 August 2014</amendment-date> (but continuing to apply to landholders to whom approval certificates were issued before that date as if these regulations had not been revoked, but ceasing to apply to a landowner on and from the expiration date of the landowner’s covenant registered under regulation 13(4)(a) or non-use agreement entered into under regulation 13(4)(b)), by <amending-provision href="DLM6200016">clause 3(1)</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Regulations Revocation Order 2014</amending-leg> (LI 2014/249).</history-note></history></notes></cover><front id="DLM3819" xml:lang="en-NZ"><pursuant><para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM257413">section 72</extref> of the Forests Act 1949</citation>, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.</text></para></pursuant></front><contents><heading xml:lang="en-NZ">Contents</heading><toc/></contents><body id="DLM3820" prov-type="regulation" xml:lang="en-NZ"><heading>Regulations</heading><prov id="DLM3821" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations are the Forestry (East Coast) Grants Regulations 2000.</text></para></subprov></prov.body></prov><prov id="DLM3822" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations come into force on 14 April 2000.</text></para></subprov></prov.body></prov><prov id="DLM3823" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations, unless the context otherwise requires,—</text><def-para id="DLM3824" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3825" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM255625">Forests Act 1949</leg-title></citation></text></para></def-para><def-para id="DLM3826" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3827" xml:lang="en-NZ">application</def-term> means an application in the prescribed form in which a landholder applies for an approval certificate</text></para></def-para><def-para id="DLM3828" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3829" xml:lang="en-NZ">approval certificate</def-term> means a certificate in the prescribed form<struckoutwords/> approved by an approving authority and certifies—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>that the land specified in the certificate is an approved area; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>subject to the conditions stated in the certificate, that the applicant is entitled to be paid the grant specified by the certificate after carrying out the work specified by the certificate</text></para></label-para></para></def-para><def-para id="DLM3831" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3832" xml:lang="en-NZ">approved area</def-term> means any area of land in respect of which an approving authority has issued an approval certificate</text></para></def-para><def-para id="DLM3833" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3834" xml:lang="en-NZ">approving authority</def-term> means the Minister or a person to whom the Minister has<struckoutwords/> delegated authority to approve a grant under <citation jurisdiction="nz"><extref href="DLM256241">section 15</extref> of the Act</citation></text></para></def-para><def-para id="DLM3836" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3837" xml:lang="en-NZ">certified account</def-term> means a statement in the prescribed form—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>that contains such information relating to expenditure incurred on an approved area as may be required by these regulations to support an application or claim for payment of a grant; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>that has been certified correct (which certificate includes the due payment of amounts purporting to have been disbursed) and issued in the prescribed form by a company auditor or a chartered accountant</text></para></label-para></para></def-para><def-para id="DLM3838" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3839" xml:lang="en-NZ">closed canopy indigenous scrub</def-term> means indigenous scrub or tree vegetation that is at least 2 metres tall and has touching or interwoven branches</text></para></def-para><def-para id="DLM3841" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3842" xml:lang="en-NZ">Commissioner</def-term> means the Commissioner of Inland Revenue</text></para></def-para><def-para id="DLM3843" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3844" xml:lang="en-NZ">East Coast forestry grant</def-term> or <def-term id="DLM3845" xml:lang="en-NZ">grant</def-term> means a grant made under <citation jurisdiction="nz"><extref href="DLM256241">section 15</extref> of the Act</citation> and in accordance with these regulations; and includes any part of a grant</text></para></def-para><def-para id="DLM3846" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3847" xml:lang="en-NZ">East Coast region</def-term> means the Gisborne region (as defined in the <emphasis style="italic">Gazette</emphasis> 1989, at page 2328)</text></para></def-para><def-para id="DLM3848" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3849" xml:lang="en-NZ">erosion control treatments</def-term> include—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>forestry, being the planting of trees approved for providing effective erosion control; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>reversion, being regeneration of indigenous vegetation either—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label><para xml:lang="en-NZ"><text>by unassisted regeneration; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label><para xml:lang="en-NZ"><text>by enhanced regeneration involving the planting of indigenous trees</text></para></label-para></para></label-para></para></def-para><def-para id="DLM3850" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3851" xml:lang="en-NZ">landholder</def-term> includes any person who is entitled by virtue of that person's interest in any landholding to carry out erosion control treatments on that landholding</text></para></def-para><def-para id="DLM3852" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3853" xml:lang="en-NZ">landholding</def-term>—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>includes every estate, right, title, or interest of any kind in or over any land within the boundaries of the East Coast region, otherwise than by way of charge or security, under which the holder may carry out erosion control treatments; but</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>does not include any land held in co-ownership of any kind, unless all the co-owners are applicants under these regulations in respect of that land</text></para></label-para></para></def-para><def-para id="DLM3854" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3855" xml:lang="en-NZ">payment approval certificate</def-term> means a certificate in the prescribed form issued by a Forestry Officer to the effect that the work on an approved area has been satisfactorily completed on that area</text></para></def-para><def-para id="DLM3856" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3857" xml:lang="en-NZ">prescribed form</def-term> means a form provided, required, or approved by the Secretary</text></para></def-para><def-para id="DLM3858" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3859" xml:lang="en-NZ">sustainable land management</def-term> means the management of an area of qualifying land in a way that controls present and future erosion</text></para></def-para><def-para id="DLM3860" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3861" xml:lang="en-NZ">year</def-term> means—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>a period of 12 months ending with the last day of March; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>where the consent of the Commissioner has been obtained under <citation jurisdiction="nz"><extref href="DLM351171">section 38</extref> of the Tax Administration Act 1994</citation>, ending with the date of the annual balance of the landholder's accounts.</text></para></label-para></para></def-para></para></subprov></prov.body><notes><history><history-note id="DLM3830"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">approval certificate</emphasis>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439549">regulation 4(1)</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note><history-note id="DLM3835"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">approving authority</emphasis>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439549">regulation 4(2)</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note><history-note id="DLM3840"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">closed canopy indigenous scrub</emphasis>: <amending-operation>inserted</amending-operation>, on <amendment-date>28 March 2002</amendment-date>, by <amending-provision href="DLM111671">regulation 3</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2002</amending-leg> (SR 2002/37).</history-note></history></notes></prov><prov id="DLM3862" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">East Coast forestry grants</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The approving authority may, in the authority's discretion, approve an East Coast forestry grant and, after executing an approval certificate, pay the grant in such manner and on such conditions as may be specified in these regulations and in the approval certificate.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approval and payment of a grant is subject to—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>compliance by a landholder with these regulations; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>such money as may be fixed or allocated for the purpose; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>such priorities as may be established under <citation jurisdiction="nz"><intref href="DLM3882">regulation 10</intref></citation>.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3863" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Applications for approval certificates</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Any person may apply for an approval certificate if—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the person is a landholder; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>the person provides written evidence acceptable to the Secretary of an intention to become a landholder.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3864" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Information to accompany application for approval certificate</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An application under <citation jurisdiction="nz"><intref href="DLM3863">regulation 5</intref></citation> must be made to the Secretary and be accompanied by—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>sufficient particulars of the landholding, and the area proposed for approval, to enable the Secretary to identify them; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>a land use certificate from a land use consultant approved by the Secretary to the effect that the consultant has accurately identified the land use capability classes for the land (as defined in the <emphasis style="italic">New Zealand Land Resource Inventory</emphasis>, 2nd edition 1999 or the equivalent units in the 1st edition 1974); and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>a plan for the proposed grant area superimposed on a recent aerial photograph that shows—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label><para xml:lang="en-NZ"><text>the boundaries of the proposed grant area; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label><para xml:lang="en-NZ"><text>any internal planting boundaries where different planting years, species, or erosion control treatments are intended; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label><para xml:lang="en-NZ"><text>any existing or proposed fencing; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iv</label><para xml:lang="en-NZ"><text>any excluded forest or closed canopy indigenous scrub within the proposed grant area.</text></para></label-para></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approving authority may, if it thinks fit, exempt an applicant from the requirement to provide a land use certificate in accordance with subclause (1)(b).</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If forestry treatments are proposed, an applicant for an approval certificate must also provide,—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>if archaeological sites within the proposed area are identified by the Secretary, an archaeological survey conducted by an archaeologist approved by the Secretary; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>if treatments involving indigenous vegetation clearance are proposed, a copy of any resource consent required for the clearance.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The information listed in subclause (3)(a) and (b) need not accompany the application but must be provided to the Secretary, if a certificate is issued, before the grant is paid.</text></para></subprov></prov.body><notes><history><history-note id="DLM3867"><amended-provision>Regulation 6</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439550">regulation 5</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov deletion-status="revoked" id="DLM3868" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6A</label><heading xml:lang="en-NZ">Applicant must provide additional information if forestry treatment proposed</heading><prov.body/><notes><history><history-note id="DLM3870"><amended-provision>Regulation 6A</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439552">regulation 6</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov deletion-status="revoked" id="DLM3871" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6B</label><heading xml:lang="en-NZ">Applicant must provide additional information and register covenant if reversion proposed</heading><prov.body/><notes><history><history-note id="DLM2423901"><amended-provision>Regulation 6B</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439552">regulation 6</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov id="DLM3874" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Approval certificate to be issued to landholder only</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approval certificate in respect of any approved area must not be issued unless the applicant is the landholder for that area.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>An approval certificate may be issued in respect of an application at any time before 30 June in the year that forest establishment commences.</text></para></subprov></prov.body><notes><history><history-note id="DLM3875"><amended-provision>Regulation 7(2)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>28 March 2002</amendment-date>, by <amending-provision href="DLM111678">regulation 5</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2002</amending-leg> (SR 2002/37).</history-note></history></notes></prov><prov id="DLM3876" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Time for applications for approval certificate</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Applications for approval certificates relating to areas of 50 hectares or more must be lodged with the Secretary before the close of 30 April in each calendar year.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Applications for approval certificates relating to areas of less than 50 hectares must be lodged with the Secretary before the close of 30 June in each calendar year.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The Minister may, by public notification, extend the time for lodging applications for approval certificates.</text></para></subprov></prov.body></prov><prov id="DLM3877" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Qualifying land</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approval certificate must not be granted in respect of any area of land—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>that is less than 5 hectares and any individual blocks that will be subject to erosion control treatments that are less than 2 hectares; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>that is an area of forest or closed canopy indigenous scrub greater than 1 hectare; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>that is greater than 1 hectare if, in the opinion of the Secretary, the area has recently been cleared of indigenous scrub, in order to support the application; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ"><text>that is a site of special wildlife interest or a recommended area for protection, as certified by the Department of Conservation; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label><para xml:lang="en-NZ"><text>that is an archaeological site.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>An approval certificate can only be granted in respect of land—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>that contains class VII, subclass <quote.in quote="1">e</quote.in> units 18, 19, 21, 22, 23, 24, and 25 (as defined in the <emphasis style="italic">New Zealand Land Resource Inventory</emphasis>, 2nd edition 1999 or the equivalent units in the 1st edition 1974); or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>that contains class VIII, subclass <quote.in quote="1">e</quote.in> units 2, 3, 4, 5, 6, 7, 8, and 9 (as so defined).</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Land that does not meet the class VII and class VIII, subclass <quote.in quote="1">e</quote.in> units requirements, may be included in an approval certificate if,—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>in the opinion of the Secretary, it is within the same tributary watershed as land that does meet the requirements; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>it is based on practical and workable catchment or subcatchment boundaries.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>In the case of an area of land that is not less than 5 hectares but less than 50 hectares, an application for an approval certificate may be granted to the extent that the effect of the grant does not increase the total of such approved areas for the year for which the grant is sought to an area exceeding 500 hectares.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>In the case of an area of 50 hectares or more, an application for an approval certificate may be granted to the extent that the effect of the grant does not increase the total of such approved areas for the year for which the grant is sought to an area exceeding 6 500 hectares.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>If, in any year, less than 500 hectares of land specified in subclause (4) is approved for the purposes of grants, the maximum area specified in subclause (5) is deemed to be increased by the amount by which the other approved area is less than 500 hectares.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text>If, in any year, less than 6 500 hectares of land specified in subclause (5) is approved for the purposes of grants, the maximum area specified in subclause (4) is deemed to be increased by the amount by which the other approved area is less than 6 500 hectares.</text></para></subprov></prov.body><notes><history><history-note id="DLM3879"><amended-provision>Regulation 9(1)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note><history-note id="DLM3881"><amended-provision>Regulation 9(2)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note><history-note id="DLM2423904"><amended-provision>Regulation 9(3)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov id="DLM3882" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Priorities</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Minister may, in respect of all applications for approval certificates, or for any class or kind of those applications, fix priorities among them.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>If any applications are accorded equal priority under subclause (1), the applications have precedence according to the order of their receipt.</text></para></subprov></prov.body></prov><prov id="DLM3883" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Level of grant</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The approving authority—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>must, in the approving authority's discretion, determine the amount of the grant, the manner of payment, and the conditions of payment; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>must specify those matters in the approval certificate the authority issues in respect of the grant.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3884" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Entitlement to grants</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The execution of the approval certificate by the approving authority entitles the landholder to receive the grant up to the amount, at the times, and subject to the conditions, specified in these regulations and in the approval certificate.</text></para></subprov></prov.body></prov><prov id="DLM3885" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Approval certificate may include conditions</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approving authority may include in an approval certificate any reasonable conditions relating to the work specified in the certificate or to the repayment of the grant (or both) that the approving authority thinks fit.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The conditions that may be included in an approval certificate include conditions relating to—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the exclusion of stock from the area specified in the certificate:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>the maintenance of fences on the boundary of the area specified in the certificate:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>the maintenance of vegetation or seed sources:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ"><text>the repayment of the grant (together with any interest due and payable) if the certificate holder does not comply with any conditions in the approval certificate or in any non-use covenant, replanting covenant, or non-use agreement required by subclause (4).</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Subclause (2) does not limit subclause (1).</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>It is a condition of every grant that the certificate holder must—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>register a non-use covenant or replanting covenant, of at least 50 years' duration, against the title of the land that includes the conditions specified in the certificate of approval; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>if the Secretary thinks fit, execute a non-use agreement in relation to the land that includes the conditions specified in the certificate of approval.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>The Secretary may exercise his or her discretion under subclause (4)(b) only after consultation with the Director-General of Conservation.</text></para></subprov></prov.body><notes><history><history-note id="DLM3886"><amended-provision>Regulation 13</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439554">regulation 8</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov id="DLM3887" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Variation of approval certificates</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>With the agreement of the holder of an approval certificate, the approving authority may, in writing, at any time while the certificate is in force, vary any term or condition of the certificate to reflect any change—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>in the boundaries of the area specified in the certificate; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>in the operation to which the certificate relates.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>With the agreement of the holder of an approval certificate, the approving authority may, in writing, at any time while the certificate is in force, vary the certificate to apply it to any specified additional area if—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the additional area is contiguous to the approved area; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>the holder of the certificate is the landholder for the additional area; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>the additional area does not exceed 25 hectares; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ"><text>the approving authority is satisfied that the addition of the area to the approved area will provide more effective land stabilisation boundaries for the approved area; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label><para xml:lang="en-NZ"><text>the landholder holds a certificate in respect of the additional area that complies with <citation jurisdiction="nz"><intref href="DLM3864">regulation <insertwords>6(1)(b)</insertwords></intref></citation>; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label><para xml:lang="en-NZ"><text>the landholder has furnished a plan in respect of the additional area that complies with <citation jurisdiction="nz"><intref href="DLM3864">regulation <insertwords>6(1)(c)</insertwords></intref></citation>.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Every additional area to which an approval certificate is applied under subclause (2) forms part of the approved area and is subject to all the terms and conditions applying in respect of the approved area under these regulations.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>A variation made under subclause (1) or subclause (2) is effective on and from the date it is made or such later date as may be specified by the approving authority.</text></para></subprov></prov.body><notes><history><history-note id="DLM3888"><amended-provision>Regulation 14(2)(e)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439556">regulation 9(1)</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note><history-note id="DLM3889"><amended-provision>Regulation 14(2)(f)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439556">regulation 9(2)</amending-provision> of the <amending-leg>Forestry (East Coast) Grants Amendment Regulations 2007</amending-leg> (SR 2007/154).</history-note></history></notes></prov><prov id="DLM3890" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Maximum amount of grant payable in any 1 year</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The amount of any forestry grant that may be paid in any 1 year must not exceed the amount approved for that year in the approval certificate.</text></para></subprov></prov.body></prov><prov id="DLM3891" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Claims for payment</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Every claim for payment under an East Coast forestry grant must—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>be made in the prescribed form by or on behalf of the landholder of the approved area in respect of which the claim is made; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>be made after the work specified for any year in an approval certificate has been carried out by the landholder; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>be accompanied by a certified account as to the expenditure incurred, and as may otherwise be reasonably required by the Secretary; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ"><text>be accompanied by evidence, with appropriate and reasonable accuracy, as to the area of established trees or reversion, as the case may be.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3892" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">17</label><heading xml:lang="en-NZ">Time for claim for payment</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>All claims for payment must be lodged with an approving authority within 3 months after the end of the year for which payment is claimed.</text></para></subprov></prov.body></prov><prov id="DLM3893" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">18</label><heading xml:lang="en-NZ">Payment</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every payment under a grant is subject to the prior issue of a payment approval certificate endorsed by an approving authority.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approving authority must not endorse any payment approval certificate for the purpose of approving any payment under a grant unless the authority is satisfied that—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the required work for the relevant year has been carried out; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>such work has been carried out to a satisfactory standard.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3894" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">19</label><heading xml:lang="en-NZ">Effect of application and claim</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The receipt by the Secretary of any application for an approval certificate or claim for payment authorises the Secretary, in respect of that application or claim,—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>to obtain all such information and require all such inspections to be made as the Secretary certifies are necessary to verify that the application or claim is in order for the purposes of these regulations; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>to supply the Commissioner particulars of—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label><para xml:lang="en-NZ"><text>the application, the claim, any approval certificate, any payment approval certificate, or certified account relating to that application; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label><para xml:lang="en-NZ"><text>any claim for which application is made or under which payment is claimed; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label><para xml:lang="en-NZ"><text>any payments made or payable under the grant; and</text></para></label-para></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>upon compliance by the landholder with all requirements under these regulations, to arrange payment of money by way of a grant to the landholder or to an authorised agent of the landholder.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM3895" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">20</label><heading xml:lang="en-NZ">Transfer of grants</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Upon the transfer (whether by sale, exchange, gift, transmission, or otherwise) of ownership of a landholding that is wholly or in part an approved area, the landholder by whom that area is acquired may apply to the Secretary for the transfer into the landholder's name of the approval certificate.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Secretary may, if the Secretary thinks fit, approve the transfer, subject, with any necessary modifications, to the terms and conditions on which it was originally issued and to all the requirements of these regulations.</text></para></subprov></prov.body></prov><prov id="DLM3896" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">21</label><heading xml:lang="en-NZ">Termination of grant</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Subject to <citation jurisdiction="nz"><intref href="DLM3895">regulation 20</intref></citation>, the right to receive an East Coast forestry grant is deemed to be terminated if the landholder ceases to be a landholder for the approved area in respect of which the grant has been approved.</text></para></subprov></prov.body></prov><prov id="DLM3897" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">22</label><heading xml:lang="en-NZ">Offences</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person commits an offence against these regulations who—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>applies for an initial approval certificate knowing that the person is not entitled to one under these regulations; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>claims any payment under these regulations to which the person knows the person is not entitled; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>supplies any information in relation to an application or claim under these regulations knowing that the information is misleading or incorrect.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person who commits an offence against these regulations is liable on <struckoutwords/>conviction,—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>in the case of an individual, to a fine not exceeding $2,000, and, if the offence is a continuing one, to a further fine not exceeding $200 for every day during which the offence continues:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>in the case of a body corporate, to a fine not exceeding $12,000, and, if the offence is a continuing one, to a further fine not exceeding $1,200 for every day during which the offence continues.</text></para></label-para></para></subprov></prov.body><notes><history><history-note id="DLM5438002"><amended-provision>Regulation 22(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 July 2013</amendment-date>, by <amending-provision href="DLM3360714">section 413</amending-provision> of the <amending-leg>Criminal Procedure Act 2011</amending-leg> (2011 No 81).</history-note></history></notes></prov><prov id="DLM3898" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">23</label><heading xml:lang="en-NZ">Revocation</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">The Forestry (East Coast) Grants Regulations 1992 (SR 1992/301)</citation> are revoked.</text></para></subprov></prov.body></prov></body><end id="DLM3899" xml:lang="en-NZ"><signature-block><sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive Council.</sig.officer></signature-block><promulgation><issue-authority>Issued under the authority of the <citation jurisdiction="nz"><extref href="DLM2997643">Legislation Act 2012</extref></citation>.</issue-authority><gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 13 April 2000.</gazette-date></promulgation><end.reprint-note id="DLM6248704"><reprint.index><heading/><para/></reprint.index><reprint.notes><heading>Reprints notes</heading><reprint.note><label auto.number="no" denominator="yes">1</label><heading>General</heading><para><text>This is a reprint of the Forestry (East Coast) Grants Regulations 2000 that incorporates all the amendments to those regulations as at the date of the last amendment to them.</text></para></reprint.note><reprint.note><label auto.number="no" denominator="yes">2</label><heading>Legal status</heading><para><text>Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. <citation jurisdiction="nz"><extref href="DLM2998516">Section 18</extref></citation> of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under <citation jurisdiction="nz"><extref href="DLM2998515">section 17</extref></citation> of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.</text></para></reprint.note><reprint.note><label auto.number="no" denominator="yes">3</label><heading>Editorial and format changes</heading><para><text>Editorial and format changes to reprints are made using the powers under <citation jurisdiction="nz"><extref href="DLM2998532">sections 24 to 26</extref></citation> of the Legislation Act 2012. See also <citation jurisdiction="nz"><extref href="http://www.pco.parliament.govt.nz/editorial-conventions/">http://www.pco.parliament.govt.nz/editorial-conventions/</extref></citation>.</text></para></reprint.note><reprint.note><label auto.number="no" denominator="yes">4</label><heading>Amendments incorporated in this reprint</heading><reprint.amend><citation jurisdiction="nz">Forestry (East Coast) Grants Regulations Revocation Order 2014 (LI 2014/249): <extref href="DLM6200016">clause 3(1)</extref></citation></reprint.amend><reprint.amend><citation jurisdiction="nz"><extref href="DLM439540">Forestry (East Coast) Grants Amendment Regulations 2007</extref> (SR 2007/154)</citation></reprint.amend><reprint.amend><citation jurisdiction="nz"><extref href="DLM111664">Forestry (East Coast) Grants Amendment Regulations 2002</extref> (SR 2002/37)</citation></reprint.amend></reprint.note></reprint.notes></end.reprint-note></end></regulation>
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM3817" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2007-06-15" date.first.valid="2000-04-14" gazette-only="no" imperial="no" date.gazetted="2000-04-13" date.signed="2000-04-10" sr.no="55" stage="reprint" year="2000" sr.type="regulation">
+<cover id="DLM3818">
+<reprint-date>2007-06-15</reprint-date>
+<title xml:lang="en-NZ">Forestry (East Coast) Grants Regulations 2000</title>
+<gg>Michael Hardie Boys, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 10th day of April 2000</made.at>
+<made.present>Present:<brk/>The Right Hon Helen Clark presiding in
+Council</made.present>
+</made>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Agriculture and Forestry</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM3819" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM257413">section 72</extref> of the Forests Act 1949</citation>, His Excellency the Governor-General, acting on the advice and with
+the consent of the Executive Council, makes the following regulations.</text>
+</para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM3820" prov-type="regulation" xml:lang="en-NZ">
+<heading>Regulations</heading>
+<prov id="DLM3821" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+are the Forestry (East Coast) Grants Regulations 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3822" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+come into force on 14 April 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3823" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations,
+unless the context otherwise requires,—</text>
+<def-para id="DLM3824" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3825" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM255625">Forests Act 1949</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM3826" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3827" xml:lang="en-NZ">application</def-term> means
+an application in the prescribed form in which a landholder applies
+for an approval certificate</text></para></def-para>
+<def-para id="DLM3828" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3829" xml:lang="en-NZ">approval certificate</def-term> means a certificate in the prescribed form<struckoutwords/> approved by an approving authority and certifies—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that the land specified in the certificate
+is an approved area; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>subject to the conditions stated in the
+certificate, that the applicant is entitled to be paid the grant specified
+by the certificate after carrying out the work specified by the certificate</text>
+</para></label-para>
+</para></def-para>
+<def-para id="DLM3831" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3832" xml:lang="en-NZ">approved area</def-term> means
+any area of land in respect of which an approving authority has issued
+an approval certificate</text></para></def-para>
+<def-para id="DLM3833" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3834" xml:lang="en-NZ">approving authority</def-term> means the Minister or a person to whom the Minister has<struckoutwords/> delegated authority to approve a grant under <citation jurisdiction="nz"><extref href="DLM256241">section 15</extref> of the Act</citation></text>
+</para></def-para>
+<def-para id="DLM3836" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3837" xml:lang="en-NZ">certified account</def-term> means a statement in the prescribed form—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that contains such information relating
+to expenditure incurred on an approved area as may be required by
+these regulations to support an application or claim for payment of
+a grant; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that has been certified correct (which
+certificate includes the due payment of amounts purporting to have
+been disbursed) and issued in the prescribed form by a company auditor
+or a chartered accountant</text></para></label-para>
+</para></def-para>
+<def-para id="DLM3838" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3839" xml:lang="en-NZ">closed canopy indigenous
+scrub</def-term> means indigenous scrub or tree vegetation that is
+at least 2 metres tall and has touching or interwoven branches</text>
+</para></def-para>
+<def-para id="DLM3841" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3842" xml:lang="en-NZ">Commissioner</def-term> means
+the Commissioner of Inland Revenue</text></para></def-para>
+<def-para id="DLM3843" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3844" xml:lang="en-NZ">East Coast forestry grant</def-term> or <def-term id="DLM3845" xml:lang="en-NZ">grant</def-term> means
+a grant made under <citation jurisdiction="nz"><extref href="DLM256241">section 15</extref> of the Act</citation> and in
+accordance with these regulations; and includes any part of a grant</text>
+</para></def-para>
+<def-para id="DLM3846" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3847" xml:lang="en-NZ">East Coast region</def-term> means the Gisborne region (as defined in the <emphasis style="italic">Gazette</emphasis> 1989, at page 2328)</text></para></def-para>
+<def-para id="DLM3848" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3849" xml:lang="en-NZ">erosion control treatments</def-term> include—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>forestry, being the planting of trees
+approved for providing effective erosion control; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>reversion, being regeneration of indigenous
+vegetation either—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>by unassisted regeneration; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>by enhanced regeneration involving the
+planting of indigenous trees</text></para></label-para>
+</para></label-para>
+</para></def-para>
+<def-para id="DLM3850" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3851" xml:lang="en-NZ">landholder</def-term> includes
+any person who is entitled by virtue of that person's interest in
+any landholding to carry out erosion control treatments on that landholding</text>
+</para></def-para>
+<def-para id="DLM3852" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3853" xml:lang="en-NZ">landholding</def-term>—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>includes every estate, right, title,
+or interest of any kind in or over any land within the boundaries
+of the East Coast region, otherwise than by way of charge or security,
+under which the holder may carry out erosion control treatments; but</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>does not include any land held in co-ownership
+of any kind, unless all the co-owners are applicants under these regulations
+in respect of that land</text></para></label-para>
+</para></def-para>
+<def-para id="DLM3854" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3855" xml:lang="en-NZ">payment approval certificate</def-term> means a certificate in the prescribed form issued by a Forestry
+Officer to the effect that the work on an approved area has been satisfactorily
+completed on that area</text></para></def-para>
+<def-para id="DLM3856" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3857" xml:lang="en-NZ">prescribed form</def-term> means a form provided, required, or approved by the Secretary</text>
+</para></def-para>
+<def-para id="DLM3858" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3859" xml:lang="en-NZ">sustainable land management</def-term> means the management of an area of qualifying land in a way that
+controls present and future erosion</text></para></def-para>
+<def-para id="DLM3860" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM3861" xml:lang="en-NZ">year</def-term> means—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a period of 12 months ending with the
+last day of March; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>where the consent of the Commissioner
+has been obtained under <citation jurisdiction="nz"><extref href="DLM351171">section 38</extref> of the Tax Administration Act
+1994</citation>, ending with the date of the annual balance of the
+landholder's accounts.</text></para></label-para>
+</para></def-para>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3830"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">approval certificate</emphasis>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439549">regulation 4(1)</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+<history-note id="DLM3835"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">approving authority</emphasis>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439549">regulation 4(2)</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+<history-note id="DLM3840"><amended-provision>Regulation 3</amended-provision> <emphasis style="bold">closed canopy indigenous scrub</emphasis>: <amending-operation>inserted</amending-operation>, on <amendment-date>28 March 2002</amendment-date>, by <amending-provision href="DLM111671">regulation 3</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2002</amending-leg> (SR
+2002/37).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3862" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">East Coast forestry grants</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The approving
+authority may, in the authority's discretion, approve an East Coast
+forestry grant and, after executing an approval certificate, pay the
+grant in such manner and on such conditions as may be specified in
+these regulations and in the approval certificate.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approval
+and payment of a grant is subject to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>compliance by a landholder with these
+regulations; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>such money as may be fixed or allocated
+for the purpose; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>such priorities as may be established
+under <citation jurisdiction="nz"><intref href="DLM3882">regulation 10</intref></citation>.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3863" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Applications for approval certificates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Any person may
+apply for an approval certificate if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the person is a landholder; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the person provides written evidence
+acceptable to the Secretary of an intention to become a landholder.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3864" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Information to accompany application for approval
+certificate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An application
+under <citation jurisdiction="nz"><intref href="DLM3863">regulation 5</intref></citation> must be made to
+the Secretary and be accompanied by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>sufficient particulars of the landholding,
+and the area proposed for approval, to enable the Secretary to identify
+them; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a land use certificate from a land use
+consultant approved by the Secretary to the effect that the consultant
+has accurately identified the land use capability classes for the
+land (as defined in the <emphasis style="italic">New Zealand Land
+Resource Inventory</emphasis>, 2nd edition 1999 or the equivalent
+units in the 1st edition 1974); and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a plan for the proposed grant area superimposed
+on a recent aerial photograph that shows—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>the boundaries of the proposed grant
+area; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>any internal planting boundaries where
+different planting years, species, or erosion control treatments are
+intended; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>any existing or proposed fencing; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iv</label>
+<para xml:lang="en-NZ"><text>any excluded forest or closed canopy
+indigenous scrub within the proposed grant area.</text></para>
+</label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approving
+authority may, if it thinks fit, exempt an applicant from the requirement
+to provide a land use certificate in accordance with subclause (1)(b).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If forestry
+treatments are proposed, an applicant for an approval certificate
+must also provide,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>if archaeological sites within the proposed
+area are identified by the Secretary, an archaeological survey conducted
+by an archaeologist approved by the Secretary; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if treatments involving indigenous vegetation
+clearance are proposed, a copy of any resource consent required for
+the clearance.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The information
+listed in subclause (3)(a) and (b) need not accompany the application
+but must be provided to the Secretary, if a certificate is issued,
+before the grant is paid.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3867"><amended-provision>Regulation 6</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439550">regulation 5</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="revoked" id="DLM3868" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6A</label><heading xml:lang="en-NZ">Applicant must provide additional information if
+forestry treatment proposed</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM3870"><amended-provision>Regulation 6A</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439552">regulation 6</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="revoked" id="DLM3871" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6B</label><heading xml:lang="en-NZ">Applicant must provide additional information and
+register covenant if reversion proposed</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM2423901"><amended-provision>Regulation 6B</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439552">regulation 6</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3874" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Approval certificate to be issued to landholder only</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approval
+certificate in respect of any approved area must not be issued unless
+the applicant is the landholder for that area.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>An approval
+certificate may be issued in respect of an application at any time
+before 30 June in the year that forest establishment commences.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3875"><amended-provision>Regulation 7(2)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>28 March 2002</amendment-date>, by <amending-provision href="DLM111678">regulation 5</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2002</amending-leg> (SR
+2002/37).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3876" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Time for applications for approval certificate</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Applications
+for approval certificates relating to areas of 50 hectares or more
+must be lodged with the Secretary before the close of 30 April
+in each calendar year.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Applications
+for approval certificates relating to areas of less than 50 hectares
+must be lodged with the Secretary before the close of 30 June
+in each calendar year.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The Minister
+may, by public notification, extend the time for lodging applications
+for approval certificates.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3877" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Qualifying land</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approval
+certificate must not be granted in respect of any area of land—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that is less than 5 hectares and any
+individual blocks that will be subject to erosion control treatments
+that are less than 2 hectares; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that is an area of forest or closed canopy
+indigenous scrub greater than 1 hectare; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>that is greater than 1 hectare if, in
+the opinion of the Secretary, the area has recently been cleared of
+indigenous scrub, in order to support the application; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>that is a site of special wildlife interest
+or a recommended area for protection, as certified by the Department
+of Conservation; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>that is an archaeological site.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>An approval
+certificate can only be granted in respect of land—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that contains class VII, subclass <quote.in quote="1">e</quote.in> units 18, 19, 21, 22, 23, 24, and 25 (as defined
+in the <emphasis style="italic">New Zealand Land Resource Inventory</emphasis>, 2nd edition 1999 or the equivalent units in the 1st edition 1974);
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>that contains class VIII, subclass <quote.in quote="1">e</quote.in> units 2, 3, 4, 5, 6, 7, 8, and 9 (as so defined).</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Land that
+does not meet the class VII and class VIII, subclass <quote.in quote="1">e</quote.in> units requirements, may be included in an approval certificate
+if,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the opinion of the Secretary, it is
+within the same tributary watershed as land that does meet the requirements;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>it is based on practical and workable
+catchment or subcatchment boundaries.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>In the case
+of an area of land that is not less than 5 hectares but less than
+50 hectares, an application for an approval certificate may be granted
+to the extent that the effect of the grant does not increase the total
+of such approved areas for the year for which the grant is sought
+to an area exceeding 500 hectares.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>In the case
+of an area of 50 hectares or more, an application for an approval
+certificate may be granted to the extent that the effect of the grant
+does not increase the total of such approved areas for the year for
+which the grant is sought to an area exceeding 6 500 hectares.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>If, in any
+year, less than 500 hectares of land specified in subclause (4) is
+approved for the purposes of grants, the maximum area specified in
+subclause (5) is deemed to be increased by the amount by which the
+other approved area is less than 500 hectares.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text>If, in any
+year, less than 6 500 hectares of land specified in subclause
+(5) is approved for the purposes of grants, the maximum area specified
+in subclause (4) is deemed to be increased by the amount by which
+the other approved area is less than 6 500 hectares.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3879"><amended-provision>Regulation 9(1)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+<history-note id="DLM3881"><amended-provision>Regulation 9(2)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+<history-note id="DLM2423904"><amended-provision>Regulation 9(3)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439553">regulation 7</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3882" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Priorities</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Minister
+may, in respect of all applications for approval certificates, or
+for any class or kind of those applications, fix priorities among
+them.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>If any applications
+are accorded equal priority under subclause (1), the applications
+have precedence according to the order of their receipt.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3883" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Level of grant</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The approving
+authority—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>must, in the approving authority's discretion,
+determine the amount of the grant, the manner of payment, and the
+conditions of payment; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must specify those matters in the approval
+certificate the authority issues in respect of the grant.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3884" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Entitlement to grants</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The execution
+of the approval certificate by the approving authority entitles the
+landholder to receive the grant up to the amount, at the times, and
+subject to the conditions, specified in these regulations and in the
+approval certificate.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3885" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Approval certificate may include conditions</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approving
+authority may include in an approval certificate any reasonable conditions
+relating to the work specified in the certificate or to the repayment
+of the grant (or both) that the approving authority thinks fit.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The conditions
+that may be included in an approval certificate include conditions
+relating to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the exclusion of stock from the area
+specified in the certificate:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the maintenance of fences on the boundary
+of the area specified in the certificate:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the maintenance of vegetation or seed
+sources:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the repayment of the grant (together
+with any interest due and payable) if the certificate holder does
+not comply with any conditions in the approval certificate or in any
+non-use covenant, replanting covenant, or non-use agreement required
+by subclause (4).</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Subclause
+(2) does not limit subclause (1).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>It is a condition
+of every grant that the certificate holder must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>register a non-use covenant or replanting
+covenant, of at least 50 years' duration, against the title of
+the land that includes the conditions specified in the certificate
+of approval; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if the Secretary thinks fit, execute
+a non-use agreement in relation to the land that includes the conditions
+specified in the certificate of approval.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>The Secretary
+may exercise his or her discretion under subclause (4)(b) only after
+consultation with the Director-General of Conservation.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3886"><amended-provision>Regulation 13</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439554">regulation 8</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3887" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Variation of approval certificates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>With the agreement
+of the holder of an approval certificate, the approving authority
+may, in writing, at any time while the certificate is in force, vary
+any term or condition of the certificate to reflect any change—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the boundaries of the area specified
+in the certificate; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the operation to which the certificate
+relates.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>With the agreement
+of the holder of an approval certificate, the approving authority
+may, in writing, at any time while the certificate is in force, vary
+the certificate to apply it to any specified additional area if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the additional area is contiguous to
+the approved area; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the holder of the certificate is the
+landholder for the additional area; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the additional area does not exceed 25
+hectares; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the approving authority is satisfied
+that the addition of the area to the approved area will provide more
+effective land stabilisation boundaries for the approved area; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>the landholder holds a certificate in
+respect of the additional area that complies with <citation jurisdiction="nz"><intref href="DLM3864">regulation <insertwords xmlns:atidlm="http://www.arbortext.com/namespace/atidlm">6(1)(b)</insertwords></intref></citation>; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>the landholder has furnished a plan in
+respect of the additional area that complies with <citation jurisdiction="nz"><intref href="DLM3864">regulation <insertwords xmlns:atidlm="http://www.arbortext.com/namespace/atidlm">6(1)(c)</insertwords></intref></citation>.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Every additional
+area to which an approval certificate is applied under subclause (2)
+forms part of the approved area and is subject to all the terms and
+conditions applying in respect of the approved area under these regulations.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>A variation
+made under subclause (1) or subclause (2) is effective on and from
+the date it is made or such later date as may be specified by the
+approving authority.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM3888"><amended-provision>Regulation 14(2)(e)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439556">regulation 9(1)</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+<history-note id="DLM3889"><amended-provision>Regulation 14(2)(f)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>15 June 2007</amendment-date>, by <amending-provision href="DLM439556">regulation 9(2)</amending-provision> of the <amending-leg>Forestry
+(East Coast) Grants Amendment Regulations 2007</amending-leg> (SR
+2007/154).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM3890" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Maximum amount of grant payable in any 1 year</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The amount of
+any forestry grant that may be paid in any 1 year must not exceed
+the amount approved for that year in the approval certificate.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3891" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Claims for payment</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Every claim
+for payment under an East Coast forestry grant must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>be made in the prescribed form by or
+on behalf of the landholder of the approved area in respect of which
+the claim is made; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>be made after the work specified for
+any year in an approval certificate has been carried out by the landholder;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>be accompanied by a certified account
+as to the expenditure incurred, and as may otherwise be reasonably
+required by the Secretary; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>be accompanied by evidence, with appropriate
+and reasonable accuracy, as to the area of established trees or reversion,
+as the case may be.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3892" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">17</label><heading xml:lang="en-NZ">Time for claim for payment</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>All claims for
+payment must be lodged with an approving authority within 3 months
+after the end of the year for which payment is claimed.</text>
+</para></subprov>
+</prov.body>
+</prov>
+
+<prov id="DLM3893" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">18</label><heading xml:lang="en-NZ">Payment</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every payment
+under a grant is subject to the prior issue of a payment approval
+certificate endorsed by an approving authority.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The approving
+authority must not endorse any payment approval certificate for the
+purpose of approving any payment under a grant unless the authority
+is satisfied that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the required work for the relevant year
+has been carried out; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>such work has been carried out to a satisfactory
+standard.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3894" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">19</label><heading xml:lang="en-NZ">Effect of application and claim</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The receipt
+by the Secretary of any application for an approval certificate or
+claim for payment authorises the Secretary, in respect of that application
+or claim,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>to obtain all such information and require
+all such inspections to be made as the Secretary certifies are necessary
+to verify that the application or claim is in order for the purposes
+of these regulations; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>to supply the Commissioner particulars
+of—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>the application, the claim, any approval
+certificate, any payment approval certificate, or certified account
+relating to that application; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>any claim for which application is made
+or under which payment is claimed; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>any payments made or payable under the
+grant; and</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>upon compliance by the landholder with
+all requirements under these regulations, to arrange payment of money
+by way of a grant to the landholder or to an authorised agent of the
+landholder.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3895" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">20</label><heading xml:lang="en-NZ">Transfer of grants</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Upon the transfer
+(whether by sale, exchange, gift, transmission, or otherwise) of ownership
+of a landholding that is wholly or in part an approved area, the landholder
+by whom that area is acquired may apply to the Secretary for the transfer
+into the landholder's name of the approval certificate.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Secretary
+may, if the Secretary thinks fit, approve the transfer, subject, with
+any necessary modifications, to the terms and conditions on which
+it was originally issued and to all the requirements of these regulations.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3896" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">21</label><heading xml:lang="en-NZ">Termination of grant</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Subject to <citation jurisdiction="nz"><intref href="DLM3895">regulation 20</intref></citation>, the right to receive
+an East Coast forestry grant is deemed to be terminated if the landholder
+ceases to be a landholder for the approved area in respect of which
+the grant has been approved.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3897" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">22</label><heading xml:lang="en-NZ">Offences</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+commits an offence against these regulations who—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>applies for an initial approval certificate
+knowing that the person is not entitled to one under these regulations;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>claims any payment under these regulations
+to which the person knows the person is not entitled; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>supplies any information in relation
+to an application or claim under these regulations knowing that the
+information is misleading or incorrect.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+who commits an offence against these regulations is liable on summary
+conviction,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the case of an individual, to a fine
+not exceeding $2,000, and, if the offence is a continuing one, to
+a further fine not exceeding $200 for every day during which the offence
+continues:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of a body corporate, to a
+fine not exceeding $12,000, and, if the offence is a continuing one,
+to a further fine not exceeding $1,200 for every day during which
+the offence continues.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM3898" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">23</label><heading xml:lang="en-NZ">Revocation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">The Forestry (East Coast) Grants Regulations 1992
+(SR 1992/301)</citation> are revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM3899" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 13 April 2000.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2722500">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Forestry (East Coast) Grants
+Regulations 2000. The reprint incorporates all the amendments to the
+regulations as at 15 June 2007, as specified in the list of amendments
+at the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM439540">Forestry (East Coast) Grants Amendment Regulations 2007</extref> (SR 2007/154)</citation>
+</reprint.amend>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM111664">Forestry (East Coast) Grants Amendment Regulations 2002</extref> (SR 2002/37)</citation>
+</reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
