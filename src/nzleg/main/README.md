@@ -19,7 +19,7 @@ This repository holds New Zealand's Acts and regulations as git history.
 | The title | Open the [guide]({{url}}/blob/guide/README.md) and choose the first letter. |
 | The year and number | The path is `act/public/1977/61-citizenship-act-1977.md` for the Citizenship Act 1977 (1977 No 61). |
 | The agency | Open the [guide]({{url}}/blob/guide/README.md#by-agency) and choose the agency. |
-| Some words in the text | Use GitHub's search box: `repo:OWNER/NAME "words"`. It searches the text on `main` only. |
+| Some words in the text | Use GitHub's search box: for example `"civil union"`. It searches the text on `main` only. |
 | The official web address | It has the same parts. `legislation.govt.nz/act/public/1977/61/` is `act/public/1977/61-….md` here. |
 
 The folders are:
@@ -98,7 +98,7 @@ First-Valid: 2007-09-18
 Version-Date: 2026-06-06
 Version-Id: act_public_1977_61_en_2026-06-06
 Amended-By: act/public/2026/26 Regulatory Systems (Internal Affairs) Amendment Act 2026
-Changes: amended 14
+Changes: amended 55, inserted 1
 Official-Url: https://www.legislation.govt.nz/act/public/1977/61/en/2026-06-06/
 Source-Commit: …
 Code-Commit: …
@@ -215,7 +215,7 @@ F=act/public/1977/61-citizenship-act-1977.md
 | The text on a date | `git show "$(git rev-list -1 --before='2015-06-30 23:59 +1200' HEAD):$F"` |
 | The changes between two dates | `git diff "$(git rev-list -1 --before=2015-01-01 HEAD)" "$(git rev-list -1 --before=2020-01-01 HEAD)" -- $F` |
 | Everything that one Act changed | `git log --oneline --grep='^Amended-By: act/public/2020/40 '` |
-| Which laws changed the most | `git log --format='%(trailers:key=Work,valueonly)' \| sort \| uniq -c \| sort -rn \| head` |
+| Which laws changed the most | `git log --format='%(trailers:key=Work,valueonly)' \| grep . \| sort \| uniq -c \| sort -rn \| head` |
 | One trailer, for a program | `git log --format='%(trailers:key=Version-Date,valueonly)' -- $F` |
 
 ### Add your own data

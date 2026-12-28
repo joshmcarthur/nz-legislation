@@ -1,6 +1,7 @@
 """python -m nzleg {fetch,build,update} --repo DIR"""
 
 import argparse
+import sys
 from pathlib import Path
 
 from .fetch import fetch
@@ -29,6 +30,8 @@ def main():
     if args.command != "build":
         fetch(repo, args.recheck)
     if args.command != "fetch":
+        if not repo.xml_versions():
+            sys.exit("The xml branch has no versions. Run fetch first.")
         count = build(repo, args.url.rstrip("/"), args.rebuild)
         if count or not repo.tip("refs/heads/guide"):
             print(f"{Guide(repo, args.url.rstrip('/')).run()} guide pages")
