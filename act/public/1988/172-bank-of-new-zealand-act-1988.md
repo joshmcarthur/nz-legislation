@@ -1,0 +1,15 @@
+# Bank of New Zealand Act 1988
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/172/en/latest/) · [All legislation](../../../README.md)
+
+**1988 No 172** · In force. On `main` · The Treasury
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/807b52a8e98b4f040efc2f5ec6d5e975e98de334/act/public/1988/172-bank-of-new-zealand-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/807b52a8e98b4f040efc2f5ec6d5e975e98de334) |  |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cfa3aaa0c5b825457999bf50dc9c2bbde566e07/act/public/1988/172-bank-of-new-zealand-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cfa3aaa0c5b825457999bf50dc9c2bbde566e07) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c4d2aaf9e00cd13e6fa9a5adb23b1ee0d62e39e..26a7c0907c3626ea94e5df8bc1001eb0c66de560) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/473e6a86738edea3f7777ad194d7dbf000bb651d/act/public/1988/172-bank-of-new-zealand-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/473e6a86738edea3f7777ad194d7dbf000bb651d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3458caf3ca88dc8ac22863b1086eaaac85aecc19..26a7c0907c3626ea94e5df8bc1001eb0c66de560) |
+| 31 July 1989 | [Bank of New Zealand Amendment Act 1989](../../../act/public/1989/53-bank-of-new-zealand-amendment-act-1989.md)<br>[Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bf503e16234c3110e0793b21319f68d3cd95fe0/act/public/1988/172-bank-of-new-zealand-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9bf503e16234c3110e0793b21319f68d3cd95fe0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/33abb62b8a7e253ac7ca41f0a4338c7948378396..26a7c0907c3626ea94e5df8bc1001eb0c66de560) |
+| 13 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d97257c503edc937467985af94d6288b6b5022fa/act/public/1988/172-bank-of-new-zealand-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/367d326c4393c7f2437efa911332f54d8dfebaec..26a7c0907c3626ea94e5df8bc1001eb0c66de560) |

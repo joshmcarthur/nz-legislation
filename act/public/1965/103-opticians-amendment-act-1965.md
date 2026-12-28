@@ -1,0 +1,11 @@
+# Opticians Amendment Act 1965
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/59dca294ad1b6587608e884ddf7799ebe236abc6/103-opticians-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/103-opticians-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/103/en/latest/) · [All legislation](../../../README.md)
+
+**1965 No 103** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b852934185a6680de97f2dc26da27b1bf2c48bde/act/public/1965/103-opticians-amendment-act-1965.md) | first version |  |

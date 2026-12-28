@@ -1,0 +1,13 @@
+# Infrastructure Funding and Financing (Western Bay of Plenty Transport System Plan Levy) Order 2022
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/308/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2022/308** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 23 December 2023 | [Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0376293c36b11d84cf599225697367600025c00b/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0376293c36b11d84cf599225697367600025c00b) |  |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8510d625c7e6b9c115445357b39de27eee7801dd/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8510d625c7e6b9c115445357b39de27eee7801dd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44787c186067aa8b6004b99bf004b147dfe69159..e67ae1cfc68d5dbaba40e6f24354c291e9ebf0d3) |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29d568f2e190f0a15f852120558d3577b92ef926/secondary-legislation/pco-drafted/2022/308-infrastructure-funding-and-financing-western-bay-of-plenty-transport-system.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee0e2d431449dc283cd991093363758acf55eaec..e67ae1cfc68d5dbaba40e6f24354c291e9ebf0d3) |

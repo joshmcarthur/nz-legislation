@@ -1,0 +1,11 @@
+# Dairy Industry Amendment Act 1976
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5890c1577fd1321d203fd1d2e6d2e8c0a45827c/47-dairy-industry-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/47-dairy-industry-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/47/en/latest/) · [All legislation](../../../README.md)
+
+**1976 No 47** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 19 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ecc31340e3f5495f6b5e248566a904eb43a7a37/act/public/1976/47-dairy-industry-amendment-act-1976.md) | first version |  |

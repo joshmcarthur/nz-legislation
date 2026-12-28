@@ -1,0 +1,14 @@
+# Titi (Muttonbird) Islands Regulations 1978
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1978/59/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1978/59** · In force. On `main` · Department of Conservation
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 February 2020 | [Conservation (Infringement Offences in Regulations) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/51a7f79766a3532075bc504dc315869c028b7b9f/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51a7f79766a3532075bc504dc315869c028b7b9f) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/43b2618ada6d529877a64ff1390cc08ad3293f59/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43b2618ada6d529877a64ff1390cc08ad3293f59) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d82c6723d325457fa8308dd07ef94bc9f90ea545..3b4ea818c1102873b9931e4e672c680a161918ce) |
+| 3 January 2008 | [Titi (Muttonbird) Islands Amendment Regulations 2007](../../../secondary-legislation/pco-drafted/2007/375-titi-muttonbird-islands-amendment-regulations-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f6bb8fa4a100a663b0c8543e5bd18b3e71f22b/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29f6bb8fa4a100a663b0c8543e5bd18b3e71f22b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82acf7de5f5565b134d34f521175ecb666bb62d0..3b4ea818c1102873b9931e4e672c680a161918ce) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f88cdeed53372abe2d4cfd3446cc73f7e9ac4037/secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e27eba64019784c8ad111774aa9ee256e3f4bab..3b4ea818c1102873b9931e4e672c680a161918ce) |

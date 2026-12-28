@@ -1,0 +1,17 @@
+# Hawke's Bay Crematorium Act 1944
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) · [Official version](https://www.legislation.govt.nz/act/local/1944/7/en/latest/) · [All legislation](../../../README.md)
+
+**1944 No 7** · In force. On `main` · Ministry of Health
+
+## 5 versions
+
+> There is no text between 29 September 1944 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef8510615f82b28f378c4e352e3bf5707b9a3395/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef8510615f82b28f378c4e352e3bf5707b9a3395) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec2ae6e2b470d2df8ecfedf2c2cd9245d594f8ea/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ec2ae6e2b470d2df8ecfedf2c2cd9245d594f8ea) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4850b0011574f56e958fcd7c6429c6196ede0d5..cf9c9756c72c53db97560f772f0b11635a685e3c) |
+| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfa9b64a3182bbe919d05b6e56a71c7712c7d32c/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa9b64a3182bbe919d05b6e56a71c7712c7d32c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/741a14011ff9a6bc821fd257fdb57c649f1237e3..cf9c9756c72c53db97560f772f0b11635a685e3c) |
+| 3 September 2007 | Hawke's Bay Crematorium Amendment Act 1967<br>[Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md)<br>[Income Tax Act 1976](../../../act/public/1976/65-income-tax-act-1976.md)<br>[Local Authorities Loans Act 1956](../../../act/public/1956/63-local-authorities-loans-act-1956.md)<br>[Local Authorities (Members' Contracts) Act 1954](../../../act/public/1954/49-local-authorities-members-contracts-act-1954.md)<br>and 13 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/114e2d988fe2ad7f3fc929a4a85ba3e6bd6dc675/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/114e2d988fe2ad7f3fc929a4a85ba3e6bd6dc675) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22b78cd71e95206a130d5ad230a8207f74bb58a8..cf9c9756c72c53db97560f772f0b11635a685e3c) |
+| 29 September 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6dde7dda250d61bbf52d05639d51d9f21454460/act/local/1944/7-hawkes-bay-crematorium-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be911e929243effe129889fc704c5066c45da8fe..cf9c9756c72c53db97560f772f0b11635a685e3c) |

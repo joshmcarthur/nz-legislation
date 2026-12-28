@@ -1,0 +1,16 @@
+# Biosecurity (National American Foulbrood Pest Management Plan) Order 1998
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/260/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1998/260** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+> There is no text between 20 November 2003 and 18 September 2012. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 March 2018 | [Food Safety Law Reform Act 2018](../../../act/public/2018/3-food-safety-law-reform-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/322fd6c331d498fa63dac3c12904189158f55cf7/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/322fd6c331d498fa63dac3c12904189158f55cf7) |  |
+| 5 September 2013 | [Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013](../../../secondary-legislation/pco-drafted/2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/142b2e7c025ea356be9add81a922dcf629928bbb/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/142b2e7c025ea356be9add81a922dcf629928bbb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e038cee9db12f9abc165c06c6616b701f7e474a7..2f85d50b72d3f287d246bb27fb7a5235e5550bcf) |
+| 18 September 2012 | [Biosecurity Law Reform Act 2012](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f37c56ff115f7a5dc635cb016b1a0536d82e15b4/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f37c56ff115f7a5dc635cb016b1a0536d82e15b4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f08b097917f4050a09a3220ea23d7afcef7ad7df..2f85d50b72d3f287d246bb27fb7a5235e5550bcf) |
+| 20 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2efc3badaef1bb5c4673979bd5482d08031d92b/secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a2d792f4904e962784bd9d8b25de47eee58c62b..2f85d50b72d3f287d246bb27fb7a5235e5550bcf) |

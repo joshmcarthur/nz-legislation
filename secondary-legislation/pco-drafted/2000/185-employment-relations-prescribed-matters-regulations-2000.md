@@ -1,0 +1,16 @@
+# Employment Relations (Prescribed Matters) Regulations 2000
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/185/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2000/185** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 4 versions
+
+> There is no text between 1 April 2004 and 12 March 2015. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 5 April 2026 | [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7203280200e20e9f48a3e781f33831f04876f6/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df7203280200e20e9f48a3e781f33831f04876f6) |  |
+| 28 June 2020 | [Employment Relations (Prescribed Matters) Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe1a13fe5917e0188b88a2cb1d5da21b01a6dfd9/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe1a13fe5917e0188b88a2cb1d5da21b01a6dfd9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6486bcc59e27b8e8ad90ac604b71d1768f31c558..967bf4c6bb9faf15c9e9c77c98a883bd6865771f) |
+| 12 March 2015 | [Employment Relations (Prescribed Matters) Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6baffb7a36db81f17493afa317d9d4a6acfb776/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6baffb7a36db81f17493afa317d9d4a6acfb776) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/529ab8ae9b7b97d76783c8e0500688fe61ffd5a8..967bf4c6bb9faf15c9e9c77c98a883bd6865771f) |
+| 1 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/879533424baf6965965114d9ab5c914cff54777f/secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0427819edf33c5d3e347ca0f47868cbbd6f26ff..967bf4c6bb9faf15c9e9c77c98a883bd6865771f) |

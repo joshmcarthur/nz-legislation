@@ -1,0 +1,11 @@
+# Navy Amendment Act 1962
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0fb017930de9a5f62c5e63e129efd4ec1c6bf198/87-navy-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/87-navy-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/87/en/latest/) · [All legislation](../../../README.md)
+
+**1962 No 87** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28d7c396ed8048d136f70e57194e69dad83a529c/act/public/1962/87-navy-amendment-act-1962.md) | first version |  |

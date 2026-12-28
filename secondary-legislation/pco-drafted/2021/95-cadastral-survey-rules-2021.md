@@ -1,0 +1,15 @@
+# Cadastral Survey Rules 2021
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/95/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2021/95** · In force. On `main` · Land Information New Zealand
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2024 | [Cadastral Survey Amendment Rules 2023](../../../secondary-legislation/pco-drafted/2023/287-cadastral-survey-amendment-rules-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ace19f07022dc20ab38c4b742fef8440f10653fa/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ace19f07022dc20ab38c4b742fef8440f10653fa) |  |
+| 23 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6da3145d6e6f6368329908c8563339906ebe08c2/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6da3145d6e6f6368329908c8563339906ebe08c2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c84fba8e105095befb933e9c4fe3896680c0451f..593c3d32b73ee7605c874e7431d8bfb1cd9a15e6) |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0817279e4766ba63a17a8063fc9d372ab01c44b9/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0817279e4766ba63a17a8063fc9d372ab01c44b9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f321024ba64eb419ba1db1c01fb119a1cfe9f2d..593c3d32b73ee7605c874e7431d8bfb1cd9a15e6) |
+| 3 May 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd5cd32370ad2a6394bdc5b5bef1fa5ca400accd/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd5cd32370ad2a6394bdc5b5bef1fa5ca400accd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45bc2cac025199ef51542594c191cdf22f361ab6..593c3d32b73ee7605c874e7431d8bfb1cd9a15e6) |
+| 3 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/891409ecc0631e4a0aaaffccb381ce903694869d/secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46a657fdcf969f679d8f120d509ee046a92af433..593c3d32b73ee7605c874e7431d8bfb1cd9a15e6) |

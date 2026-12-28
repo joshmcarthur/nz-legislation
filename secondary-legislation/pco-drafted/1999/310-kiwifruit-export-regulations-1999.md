@@ -1,0 +1,17 @@
+# Kiwifruit Export Regulations 1999
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/310/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1999/310** · In force. On `main` · Ministry for Primary Industries
+
+## 5 versions
+
+> There is no text between 25 January 2005 and 1 July 2013. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 22 October 2026 | [India Export Quotas (Apples, Kiwifruit, and Mānuka Honey) Act 2026](../../../act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fb3d83892b4b246a9c4e7bcf899bb881d726220/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9fb3d83892b4b246a9c4e7bcf899bb881d726220) |  |
+| 1 August 2017 | [Kiwifruit Export Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/159-kiwifruit-export-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5380cb4d8662cc4dcf675ed6611e16275dbfef36/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5380cb4d8662cc4dcf675ed6611e16275dbfef36) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2ac77bac9f5b7b58afe34d3ca145fc3058fb9d2..003ecab2d789adeb8b0bf2fa9eae56921761c617) |
+| 1 April 2014 | [Kiwifruit Export Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/46-kiwifruit-export-amendment-regulations-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4fe9a459e5af7fd6f9647cefad39ff0fd3ca83f/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9a459e5af7fd6f9647cefad39ff0fd3ca83f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c4de6c5cf6a2d5d978fd01505c7000de5351485..003ecab2d789adeb8b0bf2fa9eae56921761c617) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bddfc5faa4b1bd8b2d211cff18fbec7ea4630354/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bddfc5faa4b1bd8b2d211cff18fbec7ea4630354) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1847ac120a5c99e7f6c4b1ad50711c2d32ec8686..003ecab2d789adeb8b0bf2fa9eae56921761c617) |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cbdc41dde01bfaad8b585c822ed9fae524db463/secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63a0eec2ac39370824b37ad1a3820b89201dcabc..003ecab2d789adeb8b0bf2fa9eae56921761c617) |

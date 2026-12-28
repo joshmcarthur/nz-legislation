@@ -1,0 +1,15 @@
+# Anglican (Diocese of Christchurch) Church Property Trust Act 2003
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/private/2003/1/en/latest/) · [All legislation](../../../README.md)
+
+**2003 No 1** · In force. On `main`
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee40a9b559bdc5d9055ad0369138a8f1e012f8d0/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee40a9b559bdc5d9055ad0369138a8f1e012f8d0) |  |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6bed3d4df90b83262240d122c15987f05d02eb7/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6bed3d4df90b83262240d122c15987f05d02eb7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d74bfac097dfc2b1aac09f187393717fbe90d4ae..1677f0e9317f5c54c47f7c658baf1a4c6f703017) |
+| 20 June 2011 | [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f7b9d8aba28e553ed25fee4285050bc4f54c1b3/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f7b9d8aba28e553ed25fee4285050bc4f54c1b3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6f0beeb858ab9d7968e6f9bb7bf0cc641f7c139..1677f0e9317f5c54c47f7c658baf1a4c6f703017) |
+| 6 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/160ccd1661883c452b3f2f12f3c50714727627a7/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/160ccd1661883c452b3f2f12f3c50714727627a7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/301c6072c7d5301317b202e6c3b0c9bc0e5c3fa4..1677f0e9317f5c54c47f7c658baf1a4c6f703017) |
+| 5 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc368eb8fdc530d0e88bea943c8222fc491f5579/act/private/2003/1-anglican-diocese-of-christchurch-church-property-trust-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60dd4f41eb939ba29174a50db9873c8d4e0b2eb6..1677f0e9317f5c54c47f7c658baf1a4c6f703017) |

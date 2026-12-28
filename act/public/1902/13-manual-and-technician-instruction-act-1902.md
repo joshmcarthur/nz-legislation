@@ -1,0 +1,11 @@
+# Manual and Technician Instruction Act 1902
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2420072dc385498543455fcd1e5c427be70214c/13-manual-and-technician-instruction-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/13-manual-and-technician-instruction-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/13/en/latest/) · [All legislation](../../../README.md)
+
+**1902 No 13** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/532e8fdb47c3ff1e1ef3a5d4b8e5c99570c45011/act/public/1902/13-manual-and-technician-instruction-act-1902.md) | first version |  |

@@ -1,0 +1,11 @@
+# Summary Proceedings Amendment Act 1986
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d901a40a73a7b15343eaf490bb799b98a996015/73-summary-proceedings-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/73-summary-proceedings-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/73/en/latest/) · [All legislation](../../../README.md)
+
+**1986 No 73** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 September 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ebd8a01b79a7e79278f390d04130450a468f2c9/act/public/1986/73-summary-proceedings-amendment-act-1986.md) | first version |  |

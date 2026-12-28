@@ -1,0 +1,14 @@
+# Commodity Levies (Paua) Order 2013
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/26/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2013/26** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 February 2023 | [Commodity Levies (Paua) Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/12186ef3e889dd280eb0482517f61881064b2329/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12186ef3e889dd280eb0482517f61881064b2329) |  |
+| 1 February 2018 | [Commodity Levies (Paua) Amendment Order 2017](../../../secondary-legislation/pco-drafted/2017/296-commodity-levies-paua-amendment-order-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6f431425e30267bbbbb3411ff9beb25840826dc/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6f431425e30267bbbbb3411ff9beb25840826dc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11d1ae5ca4ec9977d5b88edb296a28e4d934a1f4..c01af97d513b00937c00213b4cd4e55335434210) |
+| 18 December 2013 | [Subordinate Legislation (Confirmation and Validation) Act 2013](../../../act/public/2013/142-subordinate-legislation-confirmation-and-validation-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e35015a30216cc3aa416a0c27a8c8e0181191932/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e35015a30216cc3aa416a0c27a8c8e0181191932) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1d6f7909c0bdcb39a5a2a1e93a674a69720f7af..c01af97d513b00937c00213b4cd4e55335434210) |
+| 25 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cddae9bc322ea654540920ba7e7ef4f5d55cc692/secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5fe895982e933ad61700aba8159fcfa0c5ae0a4..c01af97d513b00937c00213b4cd4e55335434210) |

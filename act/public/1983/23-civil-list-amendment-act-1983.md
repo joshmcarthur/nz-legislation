@@ -1,0 +1,11 @@
+# Civil List Amendment Act 1983
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4e333c3c5ec01246ace7c3f4e2fa5d2d890ad8d/23-civil-list-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/23-civil-list-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/23/en/latest/) · [All legislation](../../../README.md)
+
+**1983 No 23** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 7 October 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d86f295a592fed995b30127742bfffc469090fe/act/public/1983/23-civil-list-amendment-act-1983.md) | first version |  |

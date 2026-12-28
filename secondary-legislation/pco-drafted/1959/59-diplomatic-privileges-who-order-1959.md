@@ -1,0 +1,11 @@
+# Diplomatic Privileges (WHO) Order 1959
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1959/59/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1959/59** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41f9ba0c34ed4de632b4b1ace7a0f581671241a6/secondary-legislation/pco-drafted/1959/59-diplomatic-privileges-who-order-1959.md) | first version |  |

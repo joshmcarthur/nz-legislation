@@ -1,0 +1,32 @@
+# Te Urewera Act 2014
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/latest/) · [All legislation](../../../README.md)
+
+**2014 No 51** · In force. On `main` · Department of Conservation
+
+## 7 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 5 April 2025 | [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e139aebd879a31291b80f01555a523c63eb38778/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e139aebd879a31291b80f01555a523c63eb38778) |  |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/54d10d0a6cab8a8316c0b7c9cec86cd8522facbb/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54d10d0a6cab8a8316c0b7c9cec86cd8522facbb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c61803d7803f92c145888aaf751d8bffe76b42f..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/49fdde95bc18b7adf5bd11a26c22b5939aa50535/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/49fdde95bc18b7adf5bd11a26c22b5939aa50535) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6d9c354d352e7ae2b608400f90445fed1f885c1..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fce62ab5a253175af50ca2970c5b596283cf1e39/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fce62ab5a253175af50ca2970c5b596283cf1e39) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/918b62fc3127c31be7ec6afe0e93049358043abe..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/839d5d4cc5ebc5404534b8eddf050912242c31f2/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/839d5d4cc5ebc5404534b8eddf050912242c31f2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/911f62909be8992bf2a9bf3a91ce41dcf868e0f3..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcb72df16bbbeb3493db2effe8895a7bf83663ad/act/public/2014/51-te-urewera-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dcb72df16bbbeb3493db2effe8895a7bf83663ad) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/386e1ceebce61efa18a7b4c9d1be80b7370da405..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+| 27 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ab5f9677a0a932b861b58c7a2755dade26bd460/act/public/2014/51-te-urewera-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27b5f0974060e7cf7119236c32379ff6c07b8592..3e2cacdf3ef234a2cf86f94ca80cf01d23d037db) |
+
+## What this law changed (12)
+
+- 28 July 2014: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2f4b954ad3cc83563e1d1c3cfc17a37e38b8f80))
+- 28 July 2014: [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/044bde97e428faa7c27e650e9b160479f2f20b97))
+- 28 July 2014: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/482db84eab533bbfb751dbe190e388ef45dd406a))
+- 28 July 2014: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6b2f1649ca0c8338fd597a6516259087f2cde6b))
+- 28 July 2014: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd5d5f1800847ac66620c7d809b14b286878eea6))
+- 28 July 2014: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3765d9030eba97baec5d608caf131fa2e33e06fc))
+- 28 July 2014: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8eefacffb92b7353162a817707af3787622a47f))
+- 28 July 2014: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7e88708229f88cc373325a8a5d7abd79b865213))
+- 28 July 2014: [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5bf895cd4d534a0910bbc33ebdd52e5caf000e4))
+- 28 July 2014: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36b657740b6edbbf7baa8d910089cc486c98570d))
+- 28 July 2014: [Ngāti Manawa Claims Settlement Act 2012](../../../act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/663ab9629908db691edadc406f0e8537d374b7ee))
+- 2 February 2015: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/062a29664d67576758e1ee48f9a97d12d1bf27ef))

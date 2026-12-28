@@ -1,0 +1,21 @@
+# Rangitāne o Manawatu Claims Settlement Act 2016
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/100/en/latest/) · [All legislation](../../../README.md)
+
+**2016 No 100** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 April 2022 B | [Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/36de1d40600ec65d52b15aef92398cec21f80a3c/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/36de1d40600ec65d52b15aef92398cec21f80a3c) |  |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/53a5fcf3935019bb839673b4315b4e8f607a165f/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53a5fcf3935019bb839673b4315b4e8f607a165f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e8ba5bdc514bf99662b7be7d0c0ac495418dfeb..766283ba3a0a7f5e6f55cdae8235ad37ab0d2ed6) |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1758a4153afd9b6fe6d6383e632fe2193d7ff7fb/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1758a4153afd9b6fe6d6383e632fe2193d7ff7fb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/acb14cc29600f1d57d1a2418138b698e9aae1ed2..766283ba3a0a7f5e6f55cdae8235ad37ab0d2ed6) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/987101b17332b5fb422874fca151f9350d05a7e5/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/987101b17332b5fb422874fca151f9350d05a7e5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53593e2285fbd390f24ce6e90fc7e91a80f9b75f..766283ba3a0a7f5e6f55cdae8235ad37ab0d2ed6) |
+| 1 September 2017 | [Contract and Commercial Law Act 2017](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/926d189eac50f6c11fa579f7f3fe28fc675bd861/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/926d189eac50f6c11fa579f7f3fe28fc675bd861) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8933012df03aa56f556273f922de19779b729ae..766283ba3a0a7f5e6f55cdae8235ad37ab0d2ed6) |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd2406dbf9372f5a69d5d8d8f8c5d663c0936e4c/act/public/2016/100-rangitane-o-manawatu-claims-settlement-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a336ef758fa1ac87e0daf48c0bfc2892444f8270..766283ba3a0a7f5e6f55cdae8235ad37ab0d2ed6) |
+
+## What this law changed (2)
+
+- 13 December 2016: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5db53614a2ba26ef4a6531a7f26ec93499b69e73))
+- 13 December 2016: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d2c5a87eade848956c49ca39da6cb25f376b5b3))

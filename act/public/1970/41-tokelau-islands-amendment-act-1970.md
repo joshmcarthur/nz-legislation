@@ -1,0 +1,11 @@
+# Tokelau Islands Amendment Act 1970
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ed909dc19250e87a2222e9ef27f091877305666/41-tokelau-islands-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/41-tokelau-islands-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/41/en/latest/) · [All legislation](../../../README.md)
+
+**1970 No 41** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 13 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30a063633e4c9583e40a0db27dc26b4267d9e411/act/public/1970/41-tokelau-islands-amendment-act-1970.md) | first version |  |

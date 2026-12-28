@@ -1,0 +1,11 @@
+# Auckland Harbour Bridge Repeal Act 1948
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3997a72078075ce289b3188195f38b28ab2b7e3a/7-auckland-harbour-bridge-repeal-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/7-auckland-harbour-bridge-repeal-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/7/en/latest/) · [All legislation](../../../README.md)
+
+**1948 No 7** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 14 July 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5006c2384cf22fb931e7203879dccf421fdae626/act/public/1948/7-auckland-harbour-bridge-repeal-act-1948.md) | first version |  |

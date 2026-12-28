@@ -1,0 +1,17 @@
+# Atomic Energy Act 1945
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1945/41-atomic-energy-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/41-atomic-energy-act-1945.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1945/41-atomic-energy-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/41/en/latest/) · [All legislation](../../../README.md)
+
+**1945 No 41** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 5 versions
+
+> There is no text between 7 December 1945 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4d536d20c67962e3e94eaeacea98820061b08b/act/public/1945/41-atomic-energy-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd4d536d20c67962e3e94eaeacea98820061b08b) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb2d7e62f797decfcec9c43a6b435583bc2457c3/act/public/1945/41-atomic-energy-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb2d7e62f797decfcec9c43a6b435583bc2457c3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0da9453e6667cdd353b14a9f3e9f8c57692fcc22..82abec4d64bc84e19954dca9d53a85ffe4cdbe1f) |
+| 1 February 2011 | [Research, Science, and Technology Act 2010](../../../act/public/2010/131-research-science-and-technology-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/427367c2594b04ec2ea23a00b84895d93e6dc050/act/public/1945/41-atomic-energy-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/427367c2594b04ec2ea23a00b84895d93e6dc050) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e7efa98d11f223d9eb233a437266012cbe12483..82abec4d64bc84e19954dca9d53a85ffe4cdbe1f) |
+| 3 September 2007 | [Atomic Energy Amendment Act 1957](../../../act/public/1957/12-atomic-energy-amendment-act-1957.md)<br>Ministry of Energy Act 1977<br>[Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md)<br>[Crown Research Institutes Act 1992](../../../act/public/1992/47-crown-research-institutes-act-1992.md)<br>[Western Samoa Act 1961](../../../act/public/1961/68-western-samoa-act-1961.md)<br>and 4 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff4cd2552bc796e6b77fef9d2e624b6715c63b59/act/public/1945/41-atomic-energy-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff4cd2552bc796e6b77fef9d2e624b6715c63b59) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df714f7704c8818f9e8044280f0e851e63bbaba6..82abec4d64bc84e19954dca9d53a85ffe4cdbe1f) |
+| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd7739c519432829590879e8eeecbc6fbe025d0/act/public/1945/41-atomic-energy-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/431ef7d3bdb8ddced7311b61112166b2f8f3cef0..82abec4d64bc84e19954dca9d53a85ffe4cdbe1f) |

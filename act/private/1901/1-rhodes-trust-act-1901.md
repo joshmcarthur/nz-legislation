@@ -1,0 +1,14 @@
+# Rhodes Trust Act 1901
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1901/1-rhodes-trust-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1901/1-rhodes-trust-act-1901.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1901/1-rhodes-trust-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/private/1901/1/en/latest/) · [All legislation](../../../README.md)
+
+**1901 No 1** · In force. On `main`
+
+## 2 versions
+
+> There is no text between 12 September 1901 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbfac16cac03b1cff32ba2a788ad77e50c7a6118/act/private/1901/1-rhodes-trust-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbfac16cac03b1cff32ba2a788ad77e50c7a6118) |  |
+| 12 September 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acfe76175be3873e83ff66b2346243693f6e4319/act/private/1901/1-rhodes-trust-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7d2cdc07b3f0fd5b183e168e34895d214ac22a7..4ff0a79eaf039f4c7ec210087331ca5161364a5b) |

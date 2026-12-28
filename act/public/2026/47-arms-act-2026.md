@@ -1,0 +1,58 @@
+# Arms Act 2026
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2026/47-arms-act-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2026/47-arms-act-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2026/47-arms-act-2026.md) · [Official version](https://www.legislation.govt.nz/act/public/2026/47/en/latest/) · [All legislation](../../../README.md)
+
+**2026 No 47** · In force. On `main` · Ministry of Justice
+
+## 2 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 4 September 2026 B | [Emergency Management Act 2026](../../../act/public/2026/53-emergency-management-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/25f57b2312b054959da722612a57f83df2f202ad/act/public/2026/47-arms-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/25f57b2312b054959da722612a57f83df2f202ad) |  |
+| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b45f8921b7406e6ae23232bbe01e0ffe0f170ad4/act/public/2026/47-arms-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/111121834ad710964d77404bcd9c6bdb35e892f7..0b04df14268e13cfa37c5a3ab5c057a2ca0b541d) |
+
+## What this law changed (43)
+
+- 23 September 2026: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b0c8e997615924c5b138a1e14a4cac725caa96c))
+- 23 September 2026: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21798e9259e0ff38625dd90b12356b89eba0ccca))
+- 23 September 2026: [Marine Reserves Act 1971](../../../act/public/1971/15-marine-reserves-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09a2c23c00e2445cbc7964f5f76ad882ecb3b5f4))
+- 23 September 2026: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8b0e33ba5a5e8f3a9e4f438967114ca765840a8))
+- 23 September 2026: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb5d24eb8fc0610006a7e0d30865bf721d228bcc))
+- 23 September 2026: [Trespass Act 1980](../../../act/public/1980/65-trespass-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88d87fc4ba38f981008a8332c520cd8317f8e8a2))
+- 23 September 2026: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f460f6e62555ca8124b932c67373ee6007abdbde))
+- 23 September 2026: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc6c1e85809ec82caa6611c10cbe585e0bdcacfa))
+- 23 September 2026: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/487e6990b7db0bdd830bd9b8c402682bcdf49eee))
+- 23 September 2026: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce5ee9ccb75dad9e235dba0e343f5e30d9cd4c91))
+- 23 September 2026: [Anti-Personnel Mines Prohibition Act 1998](../../../act/public/1998/111-anti-personnel-mines-prohibition-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f93796adbc2795428601971dc37330ea7d140e37))
+- 23 September 2026: [Courts Security Act 1999](../../../act/public/1999/115-courts-security-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4e3289bf42efd354284d3a14f0c0de8d7dd35bf))
+- 23 September 2026: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d35414a8d4f5a9e9d21b9fbd64a841c450280be1))
+- 23 September 2026: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c604eb24bb65ba73c633cba4c216478d813102ff))
+- 23 September 2026: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f04f9828ef133ec1ae14539094dc063d0411d6b1))
+- 23 September 2026: [Prostitution Reform Act 2003](../../../act/public/2003/28-prostitution-reform-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f352a3b8517e24bb82bf24e6067f3ad1a54ac848))
+- 23 September 2026: [Maritime Security Act 2004](../../../act/public/2004/16-maritime-security-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b178a6ec59ec6f585756b480be823044d2d69a02))
+- 23 September 2026: [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f37abd9675f7b0b31c86b403cecd3d13b0168411))
+- 23 September 2026: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/692d4127dd78fe204d6cb317299e7f3d7bc0932b))
+- 23 September 2026: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7813c13f9ef7a6ad521bc70cec7ea21be536fc7a))
+- 23 September 2026: [Outdoor Access Act 2008](../../../act/public/2008/101-walking-access-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e7511a607c15c2a56c300bdc567b87630fb02cc))
+- 23 September 2026: [Cluster Munitions Prohibition Act 2009](../../../act/public/2009/68-cluster-munitions-prohibition-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8b412e5fd3e19b84f7a00078ba23a7d987df991))
+- 23 September 2026: [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20c6e18df32c86f76effe5feaa03216f3b86e80a))
+- 23 September 2026: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d59a0f6f59f50e94c7cc43649607c25b40e1f5e4))
+- 23 September 2026: [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13bb5dfafdd2518a569cd4a01b40908b53980f73))
+- 23 September 2026: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f399fd91797bb5888d592b941aa5aed3a1bd44a))
+- 23 September 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a7f7db97c46dea67401106e32b014ceb70fce6a))
+- 23 September 2026: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0700354bbd7fa890a9038281dac50dcd5d6fe62))
+- 23 September 2026: [Gangs Act 2024](../../../act/public/2024/36-gangs-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18c19220a32bc1d042720c35523972665573f37f))
+- 23 September 2026: [Parliament Act 2025](../../../act/public/2025/62-parliament-act-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/265e87b7be3743e60078c1e99dc7713daf97b8c1))
+- 23 September 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/533a34a77c578ed9b60a5daf9429640986fe73c8))
+- 23 September 2026: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4067860d8017c36bc9a2da3d459ef9f9561d9177))
+- 23 September 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e21c3ae8d0d546618348fa2c25b3c4c7ecb5670))
+- 23 September 2026: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c00adf47fc45d0b8ffa91c999642652bce7f8b7))
+- 23 September 2026: [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d1cc2270cb4427cbc786a9ea4b2363223690ea6))
+- 23 September 2026: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3ceea5a582c7d74cd5edd7a594836a8a84c8ede))
+- 23 September 2026: [Private Security Personnel and Private Investigators Regulations 2011](../../../secondary-legislation/pco-drafted/2011/44-private-security-personnel-and-private-investigators-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1b135af40e5d24b2130d18909b3d6bc0db03380))
+- 23 September 2026: [Children’s (Requirements for Safety Checks of Children’s Workers) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/106-vulnerable-children-requirements-for-safety-checks-of-childrens-workers.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9282b778d93235dfdab812994e6713936b417ef1))
+- 23 September 2026: [Health and Safety at Work (Infringement Offences and Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/30-health-and-safety-at-work-infringement-offences-and-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14fdd5ab2ea6cc29e553519c486f09fef74427b2))
+- 23 September 2026: [Health and Safety at Work (Hazardous Substances) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85929a3920180cd82004b0514463dc104aa51517))
+- 23 September 2026: [Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f153311e9ee4ce57259e0ab1537383d10ddbea3))
+- 23 September 2026: [Family Violence Regulations 2019](../../../secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afb89fcdb0e9e3e516f0577150674cda485c77a5))
+- 23 September 2026: [Customs Import Prohibition (Offensive Weapons) Order 2021](../../../secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c567e0e4921489de7a9fe17af2dcbf6747bc104))

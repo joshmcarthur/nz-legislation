@@ -1,0 +1,11 @@
+# Racing Amendment Act (No 2) 1995
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c52dbb2feb7ec51bc7364087bf66bdf2f949bc5d/81-racing-amendment-act-no-2-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/81-racing-amendment-act-no-2-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/81/en/latest/) · [All legislation](../../../README.md)
+
+**1995 No 81** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2b3141ff29de9d8cc60b78018c9eff186b92a89/act/public/1995/81-racing-amendment-act-no-2-1995.md) | first version |  |

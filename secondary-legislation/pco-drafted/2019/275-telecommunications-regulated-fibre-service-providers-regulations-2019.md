@@ -1,0 +1,13 @@
+# Telecommunications (Regulated Fibre Service Providers) Regulations 2019
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/275/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2019/275** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2022 | [Telecommunications (Regulated Fibre Service Providers) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/156-telecommunications-regulated-fibre-service-providers-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/156d38804bd86569a0cbd8d10713dcdc1db07726/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/156d38804bd86569a0cbd8d10713dcdc1db07726) |  |
+| 31 December 2021 | [Telecommunications (Regulated Fibre Services) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/259-telecommunications-regulated-fibre-services-regulations-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e06dd29b9817840a00e002c3aad7d34acea070ca/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e06dd29b9817840a00e002c3aad7d34acea070ca) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57f9867089f5a9fd489ee5b238b3c44b78dc9bb6..b138a77389588d44d1243ead9a4ac4ac87476abe) |
+| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed7e0ddd690e58bd391c3081fc8d3fec1646878c/secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1e391f5f0802b793b65df812491a50b7c90c6e0..b138a77389588d44d1243ead9a4ac4ac87476abe) |

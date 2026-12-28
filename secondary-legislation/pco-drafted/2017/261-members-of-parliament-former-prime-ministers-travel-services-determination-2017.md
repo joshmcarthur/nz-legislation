@@ -1,0 +1,13 @@
+# Members of Parliament (Former Prime Ministers Travel Services) Determination 2017
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/261/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2017/261** · In force. On `main` · Remuneration Authority
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 13 November 2025 | [Parliament (Repeals and Amendments) Act 2025](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8a475387d31e70a9215fb655710c0ca710532ea/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8a475387d31e70a9215fb655710c0ca710532ea) |  |
+| 18 April 2024 | [Members of Parliament (Former Prime Ministers Travel Services) Amendment Determination 2024](../../../secondary-legislation/pco-drafted/2024/48-members-of-parliament-former-prime-ministers-travel-services-amendment.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1eb14690a734234bac778575f369dffd131f64b7/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1eb14690a734234bac778575f369dffd131f64b7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fa67d99042c73b75fa12c3818d7b736c61ea852..f59013efa64f092f5ae525ab86243310637a819c) |
+| 25 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6133b668b9f8a133fab0dd4fa8ebe726ecee1ef/secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95e78ac9180209bd6a0588ea954091ec8e2a0647..f59013efa64f092f5ae525ab86243310637a819c) |

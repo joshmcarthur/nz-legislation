@@ -1,0 +1,11 @@
+# Dietitians Amendment Act 1994
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1cc8bee61efcaab16a85bef1558e07f8c069a56e/91-dietitians-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/91-dietitians-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/91/en/latest/) · [All legislation](../../../README.md)
+
+**1994 No 91** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 20 October 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e97c513e4d60e9f87ee0678028f88c1da2b0568/act/public/1994/91-dietitians-amendment-act-1994.md) | first version |  |

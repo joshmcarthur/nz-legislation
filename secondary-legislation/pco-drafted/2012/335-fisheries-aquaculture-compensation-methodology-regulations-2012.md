@@ -1,0 +1,14 @@
+# Fisheries (Aquaculture Compensation Methodology) Regulations 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/335/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2012/335** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 October 2026 | [Planning Act 2026](../../../act/public/2026/70-planning-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ead7259639598ce6f6ca8e83aa7e688742b6fd94/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ead7259639598ce6f6ca8e83aa7e688742b6fd94) |  |
+| 23 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90dd287113746af7650647180e51c991d37b83a9/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90dd287113746af7650647180e51c991d37b83a9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1eb60c58a8764fe7c82eab74725375cda2bf765c..9af94e91de2da6e812c830f7bb2df1ca3a72211c) |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3513aac11a7d1a4b0f7e28e18ae411043f7763e0/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3513aac11a7d1a4b0f7e28e18ae411043f7763e0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7407891f81a2e28e8f92413bba988e5d779550cf..9af94e91de2da6e812c830f7bb2df1ca3a72211c) |
+| 5 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46f18e1c8c27aa0ec52086b93963aaf6676d027d/secondary-legislation/pco-drafted/2012/335-fisheries-aquaculture-compensation-methodology-regulations-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4cae3fe0d048a68acf185ff9216fec6f9677f8b..9af94e91de2da6e812c830f7bb2df1ca3a72211c) |

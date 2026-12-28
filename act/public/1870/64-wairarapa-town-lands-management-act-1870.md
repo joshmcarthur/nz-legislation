@@ -1,0 +1,11 @@
+# Wairarapa Town Lands Management Act 1870
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e98617ea8413e61b34da864d28b37de7acef293e/64-wairarapa-town-lands-management-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/64-wairarapa-town-lands-management-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/64/en/latest/) · [All legislation](../../../README.md)
+
+**1870 No 64** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9160bfa0f3a1556c78044348e7ad0edf2eb8d02/act/public/1870/64-wairarapa-town-lands-management-act-1870.md) | first version |  |

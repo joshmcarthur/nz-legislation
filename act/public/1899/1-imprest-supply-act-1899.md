@@ -1,0 +1,11 @@
+# Imprest Supply Act 1899
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a9510432944a7eb637f8dcf8298866974222a75/1-imprest-supply-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/1-imprest-supply-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/1/en/latest/) · [All legislation](../../../README.md)
+
+**1899 No 1** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 June 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44c8e6c1d3997efa3d4ebacce30622fe625f55ad/act/public/1899/1-imprest-supply-act-1899.md) | first version |  |

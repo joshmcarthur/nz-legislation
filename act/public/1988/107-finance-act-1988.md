@@ -1,0 +1,17 @@
+# Finance Act 1988
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1988/107-finance-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/107-finance-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/107-finance-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/107/en/latest/) · [All legislation](../../../README.md)
+
+**1988 No 107** · In force. On `main` · Reserve Bank of New Zealand, The Treasury
+
+## 5 versions
+
+> There is no text between 30 June 1988 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b1f2a4cb19572a79b133c99d259fb33ca6b7778/act/public/1988/107-finance-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b1f2a4cb19572a79b133c99d259fb33ca6b7778) |  |
+| 16 December 2013 | [Members of Parliament (Remuneration and Services) Act 2013](../../../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e228e5627e8ebf97879b6a32f4cf89cd6fac2739/act/public/1988/107-finance-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e228e5627e8ebf97879b6a32f4cf89cd6fac2739) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/156f97f64f312866742505bd2c75428c5b72bd29..f847fa51479ed8a50f33212da8db9db070ecbbae) |
+| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d720191c8a6ad562c2897e5be3e9572a701273/act/public/1988/107-finance-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8d720191c8a6ad562c2897e5be3e9572a701273) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4f2debe3e5e4b20fd22b6a8c1206815388e5013..f847fa51479ed8a50f33212da8db9db070ecbbae) |
+| 3 September 2007 | [Finance Act (No 2) 1988](../../../act/public/1988/128-finance-act-no-2-1988.md)<br>[Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md)<br>[Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md)<br>[Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md)<br>[Crown Research Institutes Act 1992](../../../act/public/1992/47-crown-research-institutes-act-1992.md)<br>and 2 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/171684a4b3678961c78d6c6d0600ca3e972ed1dd/act/public/1988/107-finance-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/171684a4b3678961c78d6c6d0600ca3e972ed1dd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b56cb1852b49f3a6b8498f1095f3248c806249b..f847fa51479ed8a50f33212da8db9db070ecbbae) |
+| 30 June 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e4d7e0f639ed003741a921dbf54f880a64b500d/act/public/1988/107-finance-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d20cf266301bbc3dd392aa3787581decc2b83d66..f847fa51479ed8a50f33212da8db9db070ecbbae) |

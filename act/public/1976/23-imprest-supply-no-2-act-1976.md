@@ -1,0 +1,11 @@
+# Imprest Supply (No 2) Act 1976
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4a50b24694246b36076655cbc1c3e67a1d7424e/23-imprest-supply-no-2-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/23-imprest-supply-no-2-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/23/en/latest/) · [All legislation](../../../README.md)
+
+**1976 No 23** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 26 September 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ece268ec137f1b0a5c15bec42e7f0b294247c4b4/act/public/1976/23-imprest-supply-no-2-act-1976.md) | first version |  |

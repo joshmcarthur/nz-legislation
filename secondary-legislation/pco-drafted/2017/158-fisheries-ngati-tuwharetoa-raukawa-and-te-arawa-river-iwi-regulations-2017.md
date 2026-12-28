@@ -1,0 +1,18 @@
+# Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Regulations 2017
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/158/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2017/158** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 10 April 2025 | [Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/36-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/032750468cb6be1a0a36391eb151f79df95794ba/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/032750468cb6be1a0a36391eb151f79df95794ba) |  |
+| 6 October 2023 | [Fisheries (Ngāti Tūwharetoa, Raukawa, and Te Arawa River Iwi) Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/244-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-amendment-regulations.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/67a1300ab00ded59e430f00ddde2438c8be70782/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67a1300ab00ded59e430f00ddde2438c8be70782) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62f95e13d92325f9a7d32014b156f88a46a7539b..0ec2a0bd6272e5d90d949cfa128752a0b55c3896) |
+| 28 October 2021 | [Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f09d5ac5e9995e2ffe5d9fe19bd8be5070362fb7/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f09d5ac5e9995e2ffe5d9fe19bd8be5070362fb7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f020429555858344d72862be1fd1cd0a343f95a..0ec2a0bd6272e5d90d949cfa128752a0b55c3896) |
+| 10 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/840041a2b44245d884606981ffa695e73866293e/secondary-legislation/pco-drafted/2017/158-fisheries-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-regulations-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a83885cae49581bb0e1e788e2a01bbbcea942981..0ec2a0bd6272e5d90d949cfa128752a0b55c3896) |
+
+## What this law changed (1)
+
+- 10 August 2017: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c95d5836b6140e4a2558102b38afdc3f4559baa))

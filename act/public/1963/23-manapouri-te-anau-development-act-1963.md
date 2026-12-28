@@ -1,0 +1,13 @@
+# Manapouri - Te Anau Development Act 1963
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1963/23-manapouri-te-anau-development-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/23/en/latest/) · [All legislation](../../../README.md)
+
+**1963 No 23** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 June 2012 | [Public Finance (Mixed Ownership Model) Amendment Act 2012](../../../act/public/2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/63ee4b8374d027c83c35a2d50a7f24ef538405a5/act/public/1963/23-manapouri-te-anau-development-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63ee4b8374d027c83c35a2d50a7f24ef538405a5) |  |
+| 25 January 2005 | [Electricity Industry Reform Act 1998](../../../act/public/1998/88-electricity-industry-reform-act-1998.md)<br>[Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md)<br>[Manapouri-Te Anau Development Amendment Act 1981](../../../act/public/1981/129-manapouri-te-anau-development-amendment-act-1981.md)<br>[Electricity Operators Act 1987](../../../act/public/1987/109-electricity-operators-act-1987.md)<br>[Public Finance Amendment Act 2004](../../../act/public/2004/113-public-finance-amendment-act-2004.md)<br>and 7 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/98f9fe3fad530b2ce9c392a4004c6afca4c8c74a/act/public/1963/23-manapouri-te-anau-development-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/98f9fe3fad530b2ce9c392a4004c6afca4c8c74a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbfb50269f7412a1ffac62d15e0ed28fc2ac1cd4..3a10e9da23cb7d8d86ff1c4ae7e4c9f991d6272a) |
+| 16 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2007bb3844be26f09ce094ff9bddfdb1a7f9ef7a/act/public/1963/23-manapouri-te-anau-development-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/760860b5ee3da7283dacaf9e91c5614129490c40..3a10e9da23cb7d8d86ff1c4ae7e4c9f991d6272a) |

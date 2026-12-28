@@ -1,0 +1,15 @@
+# Local Authorities (Members' Interests) Amendment Act 1982
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c7f4f533b324369fb2718d312007d83f59ed46cf/37-local-authorities-members-interests-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/37-local-authorities-members-interests-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/37/en/latest/) · [All legislation](../../../README.md)
+
+**1982 No 37** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 5 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62fbc2f792edbf06466d4b676aa68902bf46e5e4/act/public/1982/37-local-authorities-members-interests-amendment-act-1982.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45a94ac38a5c165df62d637c9eb42970c730427))

@@ -1,0 +1,23 @@
+# Ngāti Whare Claims Settlement Act 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/latest/) · [All legislation](../../../README.md)
+
+**2012 No 28** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 April 2022 B | [Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/afbc8b9414b29d65b517698e1a16a361f80a2954/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/afbc8b9414b29d65b517698e1a16a361f80a2954) |  |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b5ae77015307ff764bea0e03522ae06ca1ff6b7/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b5ae77015307ff764bea0e03522ae06ca1ff6b7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d4634596cafa3b8f40d64c49961b39d85bb4a7f4..ac6766fcafa415f23578459abe42409326214de8) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0945d4f1046339cf3668dc6463119d2c9b558152/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0945d4f1046339cf3668dc6463119d2c9b558152) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af65b503ff081f98368a832e883bed6e3a16a1e7..ac6766fcafa415f23578459abe42409326214de8) |
+| 20 May 2014 | [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd9714527734a93e4363daa314bb490cd78f163/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bdd9714527734a93e4363daa314bb490cd78f163) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10f1f531e48df73fc4a382044eebb1d341974f8e..ac6766fcafa415f23578459abe42409326214de8) |
+| 1 January 2014 | [Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c9bb3eec0f8ed3eb732ec41b223102313bab449/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c9bb3eec0f8ed3eb732ec41b223102313bab449) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/852a8820707b38da10b17705125946d87b670beb..ac6766fcafa415f23578459abe42409326214de8) |
+| 5 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a80dba00db7e625d9cedca454140ecc7a851c4f8/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/235c662765c077a2b7a48eb384e300d095705a0c..ac6766fcafa415f23578459abe42409326214de8) |
+
+## What this law changed (4)
+
+- 6 April 2012: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ada1c0a9339937337227d2bfc92885871f9ac843))
+- 6 April 2012: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f4e2ac36de1f51ecb6e925a6f6e198c4f857021))
+- 6 April 2012: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/142fda84c50bf307f0931e4df546cc907b51bb14))
+- 24 May 2013: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99a43811849a7a9db5379b7e0b2bb39bbe2bad95))

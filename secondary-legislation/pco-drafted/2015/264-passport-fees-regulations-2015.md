@@ -1,0 +1,14 @@
+# Passport (Fees) Regulations 2015
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/264/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2015/264** · In force. On `main` · Department of Internal Affairs
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 May 2025 | [Passport (Fees) Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/75-passport-fees-amendment-regulations-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ec6c768e4762ddee497e8380b158af41bc5000d/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ec6c768e4762ddee497e8380b158af41bc5000d) |  |
+| 25 May 2022 | [Passport (Fees) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/144-passport-fees-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a37098a877b0de6f14fcd626afdead312b3e99ac/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a37098a877b0de6f14fcd626afdead312b3e99ac) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/215b21b2486b052edc2c09b10dbed3ec924543c5..b738604886eeecf8fe7efffc87a5276760b2047e) |
+| 1 March 2019 | [Passport (Fees) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/9-passport-fees-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/28f43ce06d5e959a12103260997310fc21affe52/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28f43ce06d5e959a12103260997310fc21affe52) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/917fff503177cf0750a64ae500a2ac21dedc41b7..b738604886eeecf8fe7efffc87a5276760b2047e) |
+| 9 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4770d6ce207d942251c56a4da0a939d2fe42f289/secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98687ad081c4a2b363dd266d29278f16e73bcb7c..b738604886eeecf8fe7efffc87a5276760b2047e) |

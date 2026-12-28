@@ -1,0 +1,32 @@
+# Taxation (Annual Rates for 2021–22, GST, and Remedial Matters) Act 2022
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/10/en/latest/) · [All legislation](../../../README.md)
+
+**2022 No 10** · In force. On `main` · Inland Revenue Department
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 31 March 2025 B | [Taxation (Annual Rates for 2024–25, Emergency Response, and Remedial Measures) Act 2025](../../../act/public/2025/9-taxation-annual-rates-for-202425-emergency-response-and-remedial-measures-act.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7fd287f8e70842babf2485c8a28b118b137e141/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7fd287f8e70842babf2485c8a28b118b137e141) |  |
+| 28 March 2024 | [Taxation (Annual Rates for 2023–24, Multinational Tax, and Remedial Matters) Act 2024](../../../act/public/2024/11-taxation-annual-rates-for-202324-multinational-tax-and-remedial-matters-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a11e7e8705b7236938c7b86bd83992ed6c66eae2/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a11e7e8705b7236938c7b86bd83992ed6c66eae2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3eeb63189398ae0996087cb68387f4638ecbee80..fd84f5f909a102ec284d2ab57ab665be31065a8a) |
+| 31 March 2023 | [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../../../act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce7466b47afd88243ddfa6eb9b8c4a7551469377/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7466b47afd88243ddfa6eb9b8c4a7551469377) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/735d8bfd622904594f7920e684f4e75d684e4e1e..fd84f5f909a102ec284d2ab57ab665be31065a8a) |
+| 30 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ad8045a3db5e727edb774f852c45027e26a3aac/act/public/2022/10-taxation-annual-rates-for-202122-gst-and-remedial-matters-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da56fc7f9010dd95f5112c8cb6b1f2d52462c729..fd84f5f909a102ec284d2ab57ab665be31065a8a) |
+
+## What this law changed (15)
+
+- 30 March 2022: [Unclaimed Money Act 1971](../../../act/public/1971/28-unclaimed-money-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/238039e5c66e5e20ae20dd95594641506356458b))
+- 30 March 2022: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4cdb2d09805af29eee6cfa863a30471cbfed390))
+- 30 March 2022: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f20792f82b6802c7b2df345f9e27ac61e9b29f2c))
+- 30 March 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b7404186e64bc7c86cc313470118e846bc3b9ab))
+- 30 March 2022: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9e1fff733e5d2283af1c3f0c77ab3ef4894ea6f))
+- 30 March 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7c70916eeca2ffb92766067f3f7581cafa027e6))
+- 30 March 2022: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8988f40d6752f5b1ac5265052918fb9b024a381))
+- 30 March 2022: [Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020](../../../act/public/2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e10d7d027b3e212ba41466ddade613a29e97ab85))
+- 31 March 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79fb3f1a11eccb3c581f0e00ebe62b998039b360))
+- 31 March 2022: [Child Support Amendment Act 2021](../../../act/public/2021/6-child-support-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e8e584ff2e8d0fa08ca71ec9a21524d58d5d3ab))
+- 1 April 2022: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d533c8faa3ef658957eb359c17daa5a35e66586b))
+- 1 April 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97a02c389286901f603f33cbeacb4fa01cff4cd5))
+- 1 April 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99411c6b7d69370054bb158273593ab0b4289119))
+- 1 April 2023: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd41ac46c5408784688f8ea8e32d1b0385006135))
+- 1 April 2023: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73d13f3ca64e43f1041e280d1b89e745a569824c))

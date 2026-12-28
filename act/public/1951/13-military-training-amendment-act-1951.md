@@ -1,0 +1,11 @@
+# Military Training Amendment Act 1951
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/71daf2da60733d64430fbff6c81bf6790265af95/13-military-training-amendment-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/13-military-training-amendment-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/13/en/latest/) · [All legislation](../../../README.md)
+
+**1951 No 13** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 26 October 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/653b963461b231376c5d9bad8ec70d237f7f593e/act/public/1951/13-military-training-amendment-act-1951.md) | first version |  |

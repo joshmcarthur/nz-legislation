@@ -1,0 +1,13 @@
+# Private Security Personnel and Private Investigators (Fees) Regulations 2011
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/45/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2011/45** · In force. On `main` · Ministry of Justice
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2026 | [Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2026](../../../secondary-legislation/pco-drafted/2026/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d2865c1891605466be08961bee2bcee5a15326c/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d2865c1891605466be08961bee2bcee5a15326c) |  |
+| 1 July 2024 | [Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c6531f2e9d2c6c924fd53e483fbd622393f54d/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05c6531f2e9d2c6c924fd53e483fbd622393f54d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04f538e4f079227435fef8077dfa6c40fb94fce1..a30464b675a2656ecae2cd9a1c0a4782772fd983) |
+| 14 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a8e70ecf2454ed571eb27bd9b1f89b787fb663f/secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb804794eaaa40a9b662529049bf5e6dcc05cd8e..a30464b675a2656ecae2cd9a1c0a4782772fd983) |

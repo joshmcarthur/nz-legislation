@@ -1,0 +1,16 @@
+# Westland and Nelson Coal Fields Administration Act 1877
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/73/en/latest/) · [All legislation](../../../README.md)
+
+**1877 No 73** · In force. On `main` · Land Information New Zealand
+
+## 4 versions
+
+> There is no text between 8 December 1877 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d97afa0e7578955e00428f348fef0e3fe17c364/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d97afa0e7578955e00428f348fef0e3fe17c364) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20c431c54e981a85fff899beda3a110c5e245561/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20c431c54e981a85fff899beda3a110c5e245561) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/332e9d94ce4a1bd135248e8d88b6d0b2fbf1acab..06ce70d38097b157f2a0a0e2863fb1a4ff564b64) |
+| 3 September 2007 | [Reserves and Other Lands Disposal Act 1977](../../../act/public/1977/104-reserves-and-other-lands-disposal-act-1977.md)<br>[Reserves and Other Lands Disposal Act 1982](../../../act/public/1982/133-reserves-and-other-lands-disposal-act-1982.md)<br>[Ministry of Works Act 1943](../../../act/public/1943/3-ministry-of-works-act-1943.md)<br>[Public Works Amendment Act 1973](../../../act/public/1973/44-public-works-amendment-act-1973.md)<br>[Greymouth Harbour Board Amendment Act 1935](../../../act/public/1935/26-greymouth-harbour-board-amendment-act-1935.md)<br>and 5 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8162513f71943a84e4c45069a463c10159f8377/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8162513f71943a84e4c45069a463c10159f8377) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f5ff02646c48ddbe4b087addf99b093fc3f515b..06ce70d38097b157f2a0a0e2863fb1a4ff564b64) |
+| 8 December 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef46621954c6ee6251dd4883f66572f241c087d/act/local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b3139ccd5ec8a5f27db6d49797d7901076aedd4..06ce70d38097b157f2a0a0e2863fb1a4ff564b64) |

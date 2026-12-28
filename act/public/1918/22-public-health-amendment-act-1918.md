@@ -1,0 +1,11 @@
+# Public Health Amendment Act 1918
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4cffeac77fb5f30f06692c00575841b2abc51c5/22-public-health-amendment-act-1918.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1918/22-public-health-amendment-act-1918.md) · [Official version](https://www.legislation.govt.nz/act/public/1918/22/en/latest/) · [All legislation](../../../README.md)
+
+**1918 No 22** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2a68d3665d01d24fe6bc9a319bf3316a7800af2/act/public/1918/22-public-health-amendment-act-1918.md) | first version |  |

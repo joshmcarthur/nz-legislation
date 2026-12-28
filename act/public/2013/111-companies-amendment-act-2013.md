@@ -1,0 +1,68 @@
+# Companies Amendment Act 2013
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2013/111-companies-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/111-companies-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/111-companies-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/111/en/latest/) · [All legislation](../../../README.md)
+
+**2013 No 111** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1aba40511696b651afbbf799ec3131327a9a82f/act/public/2013/111-companies-amendment-act-2013.md) | first version |  |
+
+## What this law changed (54)
+
+- 5 December 2013: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbad60529c00b4014dc53418de46baf0ce712170))
+- 5 December 2013: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5942d4401d98fc7a32f8faac408f1e1a03f879a9))
+- 5 December 2013: [Trade Unions Act 1908](../../../act/public/1908/196-trade-unions-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55ac363a8a07e10daa4a203f825386c60692db7c))
+- 5 December 2013: [Industrial and Provident Societies Amendment Act 1919](../../../act/public/1919/41-industrial-and-provident-societies-amendment-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2964b0cd10cbaaa04fc553f98efc09fa5bdd0280))
+- 5 December 2013: [Rural Intermediate Credit Act 1927](../../../act/public/1927/45-rural-intermediate-credit-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca3bdfd92c78b6cad6b343693156fc5d16d11cac))
+- 5 December 2013: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f46d0a8f116b6740b561e5b1bbf7b2f78d27ed72))
+- 5 December 2013: [Rural Intermediate Credit Amendment Act 1946](../../../act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94ef86c4ce08e2ed9026857ab18072884d672b40))
+- 5 December 2013: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a1d8d14f2df030b9134e41a4f4d253afd179fe3))
+- 5 December 2013: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b9159e09195737e03006ec4aa86b861d5b17f8d))
+- 5 December 2013: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c4c281742566157a5879ba2f79cf641e23359a7))
+- 5 December 2013: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c13248a8a39725976d96d881dfbda0f1da152dbb))
+- 5 December 2013: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/322d7daf82d81d22fdce0d5dc65450289f1cbf4d))
+- 5 December 2013: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b966ce05a7a7178a50fe11f5bd9c8aaf6d2f41e))
+- 5 December 2013: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/721d4ab6a84210574c6fba0ffdda8f429be653c2))
+- 5 December 2013: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcee96f2b4e5214f399b2ac7955be85d2fd865ea))
+- 5 December 2013: [Unclaimed Money Act 1971](../../../act/public/1971/28-unclaimed-money-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d162f2fdb23318def8c17ba7981d4af63d3688e1))
+- 5 December 2013: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a95cdc66781658a61b99b8e7f22d21f6980942))
+- 5 December 2013: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b572e56f1ea9493af9b885a84dea72d226faa6d4))
+- 5 December 2013: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab99d92677f46d9bd2912fdb1bcc7bd067126194))
+- 5 December 2013: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fe53cb7d3c2b59f5404b529f77d2578488e5723))
+- 5 December 2013: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85d92cbbedec4e718a2fcc3fbd5fccc2891973e1))
+- 5 December 2013: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe826c87e6705c49e551176e411c3af47581fbb2))
+- 5 December 2013: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/931eb9d1f24976747a4b56602bb90c6466a605d3))
+- 5 December 2013: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38b837a4a041a113d21a53c65cd8cb80dae893f2))
+- 5 December 2013: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3344adba00c09ee2da9303f9f738637ad31cfe16))
+- 5 December 2013: [Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d1c0b01c4899adf8133a610a48b0eb0db9ad53c))
+- 5 December 2013: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f312a2dc2b4c4da1627b77d322b176164e1c3904))
+- 5 December 2013: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bde4b52cf15f1178928f054c87fbefa9161bf927))
+- 5 December 2013: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cf112ad5027023bdd85feb6b455a14334732e2))
+- 5 December 2013: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e256e5afcbd2770c5e0fba14070f531da0e89ad))
+- 5 December 2013: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4980fa0239a5781a25bbcf6a7c52d461c673c4d))
+- 5 December 2013: [Crown Research Institutes Act 1992](../../../act/public/1992/47-crown-research-institutes-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8050b5eec91fadd0954724743eced0b9bfba8780))
+- 5 December 2013: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e4857cd4f2585c35ad0835f7d920483f8b70741))
+- 5 December 2013: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0342ef17f69d91b35623dba29d4744f27829381a))
+- 5 December 2013: [Defamation Act 1992](../../../act/public/1992/105-defamation-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a6ebad5a6d3fb96b9d1279045a5ce0eed674ae3))
+- 5 December 2013: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88fd0c1d1cba738c13011934cbe12ec95b17be48))
+- 5 December 2013: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ec838469bf8322f312f95c3a79da199320b9e2f))
+- 5 December 2013: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6fae27af278b3e2d2b6c110c3848d22ca2acb84))
+- 5 December 2013: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b95cb99c12aff9f18579e3feadaf04f2443e986))
+- 5 December 2013: [Agricultural and Pastoral Societies Amendment Act 1993](../../../act/public/1993/110-agricultural-and-pastoral-societies-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68d6268cdf561c19e2c7fdf01e5729c9fd209dc4))
+- 5 December 2013: [Building Societies Amendment Act 1993](../../../act/public/1993/111-building-societies-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d71f27602cf1cbe3fe964e3e844705fb9624aa3))
+- 5 December 2013: [Charitable Trusts Amendment Act 1993](../../../act/public/1993/112-charitable-trusts-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/064d9543c998a736cb44be36315b4165482806d5))
+- 5 December 2013: [Industrial and Provident Societies Amendment Act 1993](../../../act/public/1993/115-industrial-and-provident-societies-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b0d4c1de0fe43f3173853f669bb5019f03d1bab))
+- 5 December 2013: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae20fa15402bd08b310686dcdfad98ade6fd57a3))
+- 5 December 2013: [Insurance Intermediaries Act 1994](../../../act/public/1994/41-insurance-intermediaries-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8aa7f57c00d75d95c2f96844e2ce8c7cc8ff8d))
+- 5 December 2013: [Finance Act 1994](../../../act/public/1994/73-finance-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9368cdb788a521ef2f7978db3e9bbb7eef82a52f))
+- 5 December 2013: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/892f8ca150e267281d2dc7f8e96e346d25327a3a))
+- 5 December 2013: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/addf79bb576d4233664abcb9248b0ddbd50077ce))
+- 5 December 2013: [Radio New Zealand Act 1995](../../../act/public/1995/52-radio-new-zealand-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08d14684a46478f3b87d08f4f8802a4dddaa6006))
+- 5 December 2013: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e7b595eed9e4f2507ffb356c346dea5f597f1e6))
+- 5 December 2013: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ebb076abe1bd4c8b7a22224e5c3043ae22eb001))
+- 5 December 2013: [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7d7cc0edffdf240fdd7476a43a077813abfe543))
+- 5 December 2013: [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bed259ceac5c68c8c6f1df1228248d1391fee15e))
+- 5 December 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78817e5d87a7b83683fd6d15e19c84ab53387970))

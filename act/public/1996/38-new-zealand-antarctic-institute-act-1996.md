@@ -1,0 +1,24 @@
+# New Zealand Antarctic Institute Act 1996
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/38/en/latest/) · [All legislation](../../../README.md)
+
+**1996 No 38** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba3214bd7ee94146e07de583e761804536d39a0/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dba3214bd7ee94146e07de583e761804536d39a0) |  |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/150b7f6b4e9563918868f47fffef0cd595604960/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/150b7f6b4e9563918868f47fffef0cd595604960) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19b15e6a2d506b19e9cf1ed63582218cb182e3d2..29885e0a9b833c328574cadc27ac6fae449058a8) |
+| 1 July 2014 | [Crown Entities Amendment Act 2013](../../../act/public/2013/51-crown-entities-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b6d9f7c338db6ce44ecf6f5c4e950dcf1ea03f0/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b6d9f7c338db6ce44ecf6f5c4e950dcf1ea03f0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c493bc10e319ac7c37d7e0c2b6161ad2733e97b..29885e0a9b833c328574cadc27ac6fae449058a8) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fe3a7dc3ffc9e84093900903857a66f3e20caea/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fe3a7dc3ffc9e84093900903857a66f3e20caea) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2252c9aa7dea0049bfd1c2e2d769ed94e419af4..29885e0a9b833c328574cadc27ac6fae449058a8) |
+| 25 January 2005 | [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d8e6e0d1e6a02871d9c8ceb5bab7752231bce1b/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d8e6e0d1e6a02871d9c8ceb5bab7752231bce1b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8e01a57397bb3ea2ae57cdbe0eb89a7eb3f7b8d..29885e0a9b833c328574cadc27ac6fae449058a8) |
+| 24 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09bfdaff9ba3721ff2b9da430a027dd985f0b37a/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/951d6dc932309b0b09c3c7d8e09a4e3373c6acc7..29885e0a9b833c328574cadc27ac6fae449058a8) |
+
+## What this law changed (5)
+
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70aa993ddc6dcde32c91a0a618c4655082fd4357))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45a94ac38a5c165df62d637c9eb42970c730427))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43d588f6f30fcd27b1f07be19e5b4cf124d203a5))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac716dcd6dcde5d14a7863f0501578d32b705b4f))

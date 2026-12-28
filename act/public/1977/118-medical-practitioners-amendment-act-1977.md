@@ -1,0 +1,11 @@
+# Medical Practitioners Amendment Act 1977
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1cee69088ce23d2bcf5a99d00d7ed40b8c59819/118-medical-practitioners-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/118-medical-practitioners-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/118/en/latest/) · [All legislation](../../../README.md)
+
+**1977 No 118** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 16 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec53c8e47bebfceccbe19335870754eed287ea0/act/public/1977/118-medical-practitioners-amendment-act-1977.md) | first version |  |

@@ -1,0 +1,17 @@
+# Taupo Fishery Regulations 2004
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2004/135** · In force. On `main` · Department of Conservation
+
+## 5 versions
+
+> There is no text between 28 May 2004 and 1 July 2013. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 February 2020 | [Conservation (Infringement Offences in Regulations) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f8ffcea1a446fa34001156a303bcaba80bb8c30/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f8ffcea1a446fa34001156a303bcaba80bb8c30) |  |
+| 19 December 2018 | [Ngāti Tūwharetoa Claims Settlement Act 2018](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d48ba296f41a436898f75fef3891e63ac6c86e33/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d48ba296f41a436898f75fef3891e63ac6c86e33) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52843410c2baa3b5a1b07cda4e6df20225bf0355..f5724eaf017c4254c60746fb7fec6bce043b5915) |
+| 1 July 2016 | [Taupo Fishery Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/82-taupo-fishery-amendment-regulations-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6affaa67a55944c99b4af47761044efc48a69fb5/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6affaa67a55944c99b4af47761044efc48a69fb5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/018d15df881795c11b6703e3a8554eff6349cec3..f5724eaf017c4254c60746fb7fec6bce043b5915) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ed77d636432eb0ddb9a569ed4233b35f38b094/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1ed77d636432eb0ddb9a569ed4233b35f38b094) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2276ffed146e1eae49a7e4c4b33798ede097daf..f5724eaf017c4254c60746fb7fec6bce043b5915) |
+| 28 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce67b1b96fea59850c42eccad6a538e37bb12309/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9b371392e0f268476b43081d8ccda6f278ca91a..f5724eaf017c4254c60746fb7fec6bce043b5915) |

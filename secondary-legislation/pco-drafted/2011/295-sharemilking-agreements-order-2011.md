@@ -1,0 +1,14 @@
+# Sharemilking Agreements Order 2011
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/295/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2011/295** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 23 December 2023 | [Resource Management (Natural and Built Environment and Spatial Planning Repeal and Interim Fast-track Consenting) Act 2023](../../../act/public/2023/68-resource-management-natural-and-built-environment-and-spatial-planning-repeal.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c49ce0cec6165f1ab084cc2d0d0e3039e03f5d36/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c49ce0cec6165f1ab084cc2d0d0e3039e03f5d36) |  |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/541de871ae4e2b81391550750e61cb961335f531/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/541de871ae4e2b81391550750e61cb961335f531) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63e49ae1fe97d58550358d53e5d377d2d6d2e372..71cd03165108243ab64b8287df9945b21de8a524) |
+| 1 January 2018 | [Interest on Money Claims Act 2016](../../../act/public/2016/51-interest-on-money-claims-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/69388d84406c65c284fffe71d93f53314b942a8a/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69388d84406c65c284fffe71d93f53314b942a8a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67e7c3efeb8833e51f1f4392d74e429d4b605527..71cd03165108243ab64b8287df9945b21de8a524) |
+| 22 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bfc742f365f6330b3b1c4c7a5d07c11e20bb95b/secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11f3d1e5e8c51347b172fb668ca36175639c8798..71cd03165108243ab64b8287df9945b21de8a524) |

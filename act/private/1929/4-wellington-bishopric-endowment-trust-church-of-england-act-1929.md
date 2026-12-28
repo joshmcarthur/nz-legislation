@@ -1,0 +1,14 @@
+# Wellington Bishopric Endowment Trust (Church of England) Act 1929
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/private/1929/4/en/latest/) · [All legislation](../../../README.md)
+
+**1929 No 4** · In force. On `main`
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 February 2025 | [Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025](../../../act/public/2025/1-te-ture-whakatupua-mo-te-kahui-tupua-2025-taranaki-maunga-collective-redress.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1574111ce02a357c860a50bb67f3c4d17d41c4f2/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1574111ce02a357c860a50bb67f3c4d17d41c4f2) |  |
+| 3 September 2007 | [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/430a3ead1f16e8d279ebcff4672f1f34f340c1be/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/430a3ead1f16e8d279ebcff4672f1f34f340c1be) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f1f04959bcc233f230c6e3ca91ba6188b96340a..595128dd6907ab3acd80a108de0234d276671fe5) |
+| 31 October 1934 | Wellington Bishopric Endowment Trust (Church of England) Amendment Act 1934 | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e87f82cd7392d531c60624258937750a45786b5/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e87f82cd7392d531c60624258937750a45786b5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/33eaae7578bdcecb0c0db8ca3bea0e261900f402..595128dd6907ab3acd80a108de0234d276671fe5) |
+| 11 October 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a720a43ffabbda08557fb43f76dc5fdfae5dcf/act/private/1929/4-wellington-bishopric-endowment-trust-church-of-england-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb311ed3509c77973c2dd5fe776339a7447d5689..595128dd6907ab3acd80a108de0234d276671fe5) |

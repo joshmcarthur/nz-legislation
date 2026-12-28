@@ -1,0 +1,15 @@
+# Local Government Amendment Act 1987
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c383e7b8464dd0e45d87abc0356e402aae816fdb/149-local-government-amendment-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/149-local-government-amendment-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/149/en/latest/) · [All legislation](../../../README.md)
+
+**1987 No 149** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 10 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5eca974be3fa067c8d0b205329fdbfadbb349d1/act/public/1987/149-local-government-amendment-act-1987.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea5cea62d997da0e1b232a9635a4cfd22c52e03))

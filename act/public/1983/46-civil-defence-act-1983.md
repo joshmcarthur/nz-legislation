@@ -1,0 +1,11 @@
+# Civil Defence Act 1983
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a31595db5a86ae32ead85e3f372d43f3d31d18ae/46-civil-defence-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/46-civil-defence-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/46/en/latest/) · [All legislation](../../../README.md)
+
+**1983 No 46** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 29 November 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeb28c768442ad3afd05e2064d492ef34e56c400/act/public/1983/46-civil-defence-act-1983.md) | first version |  |

@@ -1,0 +1,11 @@
+# Insurance Companies' Deposits Amendment Act 1950
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/275c6dfce3d600fd41c4d4f21f93e647ee7c9ae2/82-insurance-companies-deposits-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/82-insurance-companies-deposits-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/82/en/latest/) · [All legislation](../../../README.md)
+
+**1950 No 82** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5e3c0dc7077483a887b644ecb4fe6b71b014323/act/public/1950/82-insurance-companies-deposits-amendment-act-1950.md) | first version |  |

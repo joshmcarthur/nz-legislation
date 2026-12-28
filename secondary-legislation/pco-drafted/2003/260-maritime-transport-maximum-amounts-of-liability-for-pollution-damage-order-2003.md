@@ -1,0 +1,11 @@
+# Maritime Transport (Maximum Amounts of Liability for Pollution Damage) Order 2003
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2003/260-maritime-transport-maximum-amounts-of-liability-for-pollution-damage-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/260-maritime-transport-maximum-amounts-of-liability-for-pollution-damage-order-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/260-maritime-transport-maximum-amounts-of-liability-for-pollution-damage-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/260/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2003/260** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport, Ministry of Transport
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892106c3e49910a5c7cd11442393090e6edc2ba7/secondary-legislation/pco-drafted/2003/260-maritime-transport-maximum-amounts-of-liability-for-pollution-damage-order-2003.md) | first version |  |

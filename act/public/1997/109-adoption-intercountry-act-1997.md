@@ -1,0 +1,21 @@
+# Adoption (Intercountry) Act 1997
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/109-adoption-intercountry-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/109/en/latest/) · [All legislation](../../../README.md)
+
+**1997 No 109** · In force. On `main` · Ministry of Justice
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/028ebffabb32ef59fe92c9cfaeb670a51387bff8/act/public/1997/109-adoption-intercountry-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/028ebffabb32ef59fe92c9cfaeb670a51387bff8) |  |
+| 14 July 2017 | [Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a1f99a5da7f508a40ded2ddd2cdd0399c32cd15/act/public/1997/109-adoption-intercountry-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a1f99a5da7f508a40ded2ddd2cdd0399c32cd15) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfae325d9db9b561ddf5896fc7852707b272134e..3da5ae1144be72d3b9997eb5e190c8aa579097e7) |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f7bd5e305956fa1038b728e920199a38dd2aecd/act/public/1997/109-adoption-intercountry-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f7bd5e305956fa1038b728e920199a38dd2aecd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16096a494e73d22f9fbfdd2aeb8e2ba7320f7df8..3da5ae1144be72d3b9997eb5e190c8aa579097e7) |
+| 8 September 2010 | [Privacy (Cross-border Information) Amendment Act 2010](../../../act/public/2010/113-privacy-cross-border-information-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/78bbbc859fb9ab04e2326d23a8fe1003778e6c6c/act/public/1997/109-adoption-intercountry-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78bbbc859fb9ab04e2326d23a8fe1003778e6c6c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c93bd91d0a5b47460c99b447be9362c30640d88b..3da5ae1144be72d3b9997eb5e190c8aa579097e7) |
+| 21 April 2005 | Adoption (Intercountry) Act Commencement Order 1998<br>[Department of Child, Youth and Family Services Act 1999](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md)<br>[Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ca640eda682f8109228c1a5d1a27eddfe6bc2d7/act/public/1997/109-adoption-intercountry-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ca640eda682f8109228c1a5d1a27eddfe6bc2d7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01d8c9e3390f88aae44e75d3f379ce9ab2fe481b..3da5ae1144be72d3b9997eb5e190c8aa579097e7) |
+| 17 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/811e14db66390684199c597c66a19abdb68329fb/act/public/1997/109-adoption-intercountry-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ba647c28ac7e75e51ef2a322390d4fcf1343f1f..3da5ae1144be72d3b9997eb5e190c8aa579097e7) |
+
+## What this law changed (2)
+
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0101a3c15b174c5ece573a82f62b6ddbb92aacc6))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb499ebd63592829656d66219cb1cd33ee6b7b14))

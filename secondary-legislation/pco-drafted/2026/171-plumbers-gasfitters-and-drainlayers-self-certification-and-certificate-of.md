@@ -1,0 +1,11 @@
+# Plumbers, Gasfitters, and Drainlayers (Self-certification and Certificate of Compliance Information) Regulations 2026
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/171/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2026/171** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 8 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1c21591b08cb6e70b6aa1364097b3d36b902e14/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) | first version |  |

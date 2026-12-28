@@ -1,0 +1,30 @@
+# Reserves and other Lands Disposal and Public Bodies Empowering Act 1924
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/55/en/latest/) · [All legislation](../../../README.md)
+
+**1924 No 55** · In force. On `main` · Land Information New Zealand
+
+## 2 versions
+
+> There is no text between 6 November 1924 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 September 2007 | [Land Act 1948](../../../act/public/1948/64-land-act-1948.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md)<br>[Hospitals and Charitable Institutions Act 1909](../../../act/public/1909/11-hospitals-and-charitable-institutions-act-1909.md)<br>[Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md)<br>and 35 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/be79c17b8994417ed1308c837c14bb44ce252a9d/act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be79c17b8994417ed1308c837c14bb44ce252a9d) |  |
+| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/959ade2725b422fe67152b90ba8263cf194afe15/act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71743471a7f095407684b2ed5d4a4bc5cbde7fa0..8b5d2e08ef4a8195670c39b9b7bbd48ad22ebcdc) |
+
+## What this law changed (13)
+
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1907](../../../act/public/1907/72-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1907.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07d712f1dfdd640d43f06425f4aeb974f66e3ce8))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1912](../../../act/public/1912/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c647fcc29beb3a829787d20bc231e714a8f01c63))
+- 3 September 2007: [Westport Public Parks Vesting Act 1913](../../../act/local/1913/14-westport-public-parks-vesting-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98d05895a63fb6a149c8c63db0b6e8c4d4186649))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1913](../../../act/public/1913/67-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c77391e1054a7293c6254f1e01919ec443ec83ac))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915](../../../act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a2ca4de5aaba05360d1f4852b0128fa723fc31e))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915](../../../act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a2ca4de5aaba05360d1f4852b0128fa723fc31e))
+- 3 September 2007: [Westport Technical School Site Act 1919](../../../act/local/1919/12-westport-technical-school-site-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3678218bdf7e7c9a549cee1b05ce643de343e78a))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98072011cce76e6c682c972b4e26219cfe5b82c7))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22](../../../act/public/1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cb41295c4b4ef3fcc045c654d81e02685371e18))
+- 3 September 2007: [Waimakariri River Improvement Act 1922](../../../act/local/1922/22-waimakariri-river-improvement-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/792c21b51721c30491134381942601717e8186e3))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1922](../../../act/public/1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a355485548141919bfea63a243291101254ab8e))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1922](../../../act/public/1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a355485548141919bfea63a243291101254ab8e))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1923](../../../act/public/1923/35-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1923.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac401334327d4b49496b2be723382d03765023c8))

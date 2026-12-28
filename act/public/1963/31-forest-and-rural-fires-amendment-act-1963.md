@@ -1,0 +1,11 @@
+# Forest and Rural Fires Amendment Act 1963
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5818aa7bd48341b0df56dfd1c51c4b1f83eac768/31-forest-and-rural-fires-amendment-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/31-forest-and-rural-fires-amendment-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/31/en/latest/) · [All legislation](../../../README.md)
+
+**1963 No 31** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 18 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcfccdbf93c886c495239e1859856650e0745b9c/act/public/1963/31-forest-and-rural-fires-amendment-act-1963.md) | first version |  |

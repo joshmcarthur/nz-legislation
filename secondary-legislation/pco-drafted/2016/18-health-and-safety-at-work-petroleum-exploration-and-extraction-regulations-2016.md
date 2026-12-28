@@ -1,0 +1,13 @@
+# Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2016/18** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 March 2025 | [Regulatory Systems (Immigration and Workforce) Amendment Act 2025](../../../act/public/2025/10-regulatory-systems-immigration-and-workforce-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/86edfdb773572f12343ca0e6603b2ca3cb104a75/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86edfdb773572f12343ca0e6603b2ca3cb104a75) |  |
+| 15 May 2017 | [Health and Safety at Work (Petroleum Exploration and Extraction) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/61-health-and-safety-at-work-petroleum-exploration-and-extraction-amendment.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b87885c42bb5ca0ea7b6c17615b5aa8d4a985788/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b87885c42bb5ca0ea7b6c17615b5aa8d4a985788) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1a808e28f41930eeb5d1d8920f58ccd9de39fa22..bd3b5ee6164258ed8413145a3f475d10022b431d) |
+| 15 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54a059cd5acd749d7274ecd501fedcbb14bb29c0/secondary-legislation/pco-drafted/2016/18-health-and-safety-at-work-petroleum-exploration-and-extraction-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/02361f978bfb64c389419d2d9391fc747628e787..bd3b5ee6164258ed8413145a3f475d10022b431d) |

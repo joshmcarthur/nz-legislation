@@ -1,0 +1,11 @@
+# Herd Testing Regulations 1958
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8861991a0455ddc25170fabc0493ab3c79107036/44-herd-testing-regulations-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1958/44/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1958/44** · Ended on 1 June 2021. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8861991a0455ddc25170fabc0493ab3c79107036/44-herd-testing-regulations-1958.md) | first version |  |

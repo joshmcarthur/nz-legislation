@@ -1,0 +1,11 @@
+# Meredith and Others Pension Act 1870
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5401d9b692826060bb5979b618cd8990af92ab9/49-meredith-and-others-pension-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/49-meredith-and-others-pension-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/49/en/latest/) · [All legislation](../../../README.md)
+
+**1870 No 49** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41eef6a6fd6b069ecb250ed7afe13cf5b2a87c60/act/public/1870/49-meredith-and-others-pension-act-1870.md) | first version |  |

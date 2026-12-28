@@ -1,0 +1,11 @@
+# Bryant House Trust Board Enabling Act 1960
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/private/1960/3/en/latest/) · [All legislation](../../../README.md)
+
+**1960 No 3** · In force. On `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 8 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7faf91d6c27fd4ce68efc7ecd1c1bc3481324b5a/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | first version |  |

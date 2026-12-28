@@ -1,0 +1,11 @@
+# Hive Levy Amendment Act Commencement Order 1984
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7c285f579530239502b6248bbf8576d9ed54b580/272-hive-levy-amendment-act-commencement-order-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/272-hive-levy-amendment-act-commencement-order-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/272/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1984/272** · Ended on 6 November 2008. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c285f579530239502b6248bbf8576d9ed54b580/272-hive-levy-amendment-act-commencement-order-1984.md) | first version |  |

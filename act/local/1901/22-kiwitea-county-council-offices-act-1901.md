@@ -1,0 +1,11 @@
+# Kiwitea County Council Offices Act 1901
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/767df574589e0c74ff0300dd2183dc31ff287879/22-kiwitea-county-council-offices-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1901/22-kiwitea-county-council-offices-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/local/1901/22/en/latest/) · [All legislation](../../../README.md)
+
+**1901 No 22** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65d7b25fec7b0c13ec3465524acd3ed8ed643b91/act/local/1901/22-kiwitea-county-council-offices-act-1901.md) | first version |  |

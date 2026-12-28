@@ -1,0 +1,11 @@
+# Immigration Restriction Amendment Act 1962
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/88b9361f3939835c4698cbe71194a5bc4ed0c0dc/77-immigration-restriction-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/77-immigration-restriction-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/77/en/latest/) · [All legislation](../../../README.md)
+
+**1962 No 77** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bc01ff62246219e4cb39fc817bbc17e03ba2638/act/public/1962/77-immigration-restriction-amendment-act-1962.md) | first version |  |

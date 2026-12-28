@@ -1,0 +1,11 @@
+# Native Land (Validation of Titles) Act 1892
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a30eca058bea0fc420d1c532ff621f0fc1e5e4e5/40-native-land-validation-of-titles-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/40-native-land-validation-of-titles-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/40/en/latest/) · [All legislation](../../../README.md)
+
+**1892 No 40** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/361313e6d8db7ebeea433950cbfc707c4b1f9a58/act/public/1892/40-native-land-validation-of-titles-act-1892.md) | first version |  |

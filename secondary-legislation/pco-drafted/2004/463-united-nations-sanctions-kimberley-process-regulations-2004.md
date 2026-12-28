@@ -1,0 +1,14 @@
+# United Nations Sanctions (Kimberley Process) Regulations 2004
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/463/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2004/463** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 7 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/244ff1d6aef55bffeb97d3c443db0ed9d5d6a202/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/244ff1d6aef55bffeb97d3c443db0ed9d5d6a202) |  |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f48d43c6cef14ba38f22c91ccbcf9bbaeb9d47dc/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f48d43c6cef14ba38f22c91ccbcf9bbaeb9d47dc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7d9db5ddcab194f4e88d9daf8fc86bb127d1223c..840df0cee25cc1d636defaa6580af03443f4b1c8) |
+| 20 November 2008 | [United Nations Sanctions (Kimberley Process) Amendment Regulations 2008](../../../secondary-legislation/pco-drafted/2008/393-united-nations-sanctions-kimberley-process-amendment-regulations-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f290f7069b3d60dd8a83e57dc9fefa7bcb8c3f9/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f290f7069b3d60dd8a83e57dc9fefa7bcb8c3f9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b033e2563e4213e84197656e974f40b003c94303..840df0cee25cc1d636defaa6580af03443f4b1c8) |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be358d3a624727d056b16c3769024889722e369c/secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2840eade38e84bdbea86d8d48655e87e2dbff8a3..840df0cee25cc1d636defaa6580af03443f4b1c8) |

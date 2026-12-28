@@ -1,0 +1,23 @@
+# Trans-Tasman Proceedings Act 2010
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/108-trans-tasman-proceedings-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/108/en/latest/) · [All legislation](../../../README.md)
+
+**2010 No 108** · In force. On `main` · Ministry of Justice
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a36ee7b8bdec0179e0ebd4a3409785835794be6f/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a36ee7b8bdec0179e0ebd4a3409785835794be6f) |  |
+| 1 March 2017 | [Trans-Tasman Proceedings Amendment Act 2016](../../../act/public/2016/70-trans-tasman-proceedings-amendment-act-2016.md)<br>[District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7687ef86b0f2172ec75a7067e436485c835f239/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a7687ef86b0f2172ec75a7067e436485c835f239) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3ca8e40ff884eb5d7bf1b4715a42c0e36d64582..447b567819b6f59d6c1b74538e5b1a5aacc87b6d) |
+| 11 October 2013 | Trans-Tasman Proceedings Act Commencement Order 2013 | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9e89cedb17791f6da4d66ea3307a89daf5d8bf9/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e89cedb17791f6da4d66ea3307a89daf5d8bf9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/263952bfa3f39c290768f1f57579c88cec2763f7..447b567819b6f59d6c1b74538e5b1a5aacc87b6d) |
+| 5 August 2013 | [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/88fbfbb6621a5118bd59712405a522d6872ab9bb/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88fbfbb6621a5118bd59712405a522d6872ab9bb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e59e214b9e9335e54c7d1b57a74540e2f7e60ea..447b567819b6f59d6c1b74538e5b1a5aacc87b6d) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/426f653e153c30b7019fe276f6f6a8c6808cd294/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/426f653e153c30b7019fe276f6f6a8c6808cd294) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb0bad8275c81c175763ae4e9360d666eded6ca7..447b567819b6f59d6c1b74538e5b1a5aacc87b6d) |
+| 31 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5ac994ae8e4b93ab968f2fdd74648f484a3fe69/act/public/2010/108-trans-tasman-proceedings-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4178a0f5ebfa60590bab53d98f30ffcfea0096f..447b567819b6f59d6c1b74538e5b1a5aacc87b6d) |
+
+## What this law changed (4)
+
+- 11 October 2013: [Reciprocal Enforcement of Judgments Act 1934](../../../act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c176caeab3916afc8d4ff02e3e085f56f027a22b))
+- 11 October 2013: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93e4931f0a30fd38dc2f711f8eee6c2476eadde5))
+- 11 October 2013: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1013c70bda00e655f120078ca31d463a12646de))
+- 11 October 2013: [Reciprocal Enforcement of Judgments Order 1940](../../../secondary-legislation/pco-drafted/1940/88-reciprocal-enforcement-of-judgments-order-1940.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53f05de87c2ce07ddb26a02508d0655f241511b2))

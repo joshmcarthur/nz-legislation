@@ -1,0 +1,21 @@
+# Heretaunga Tamatea Claims Settlement Act 2018
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/14/en/latest/) · [All legislation](../../../README.md)
+
+**2018 No 14** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/053905b3dde4d016d901868204511f56988a3a2a/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/053905b3dde4d016d901868204511f56988a3a2a) |  |
+| 12 April 2022 | [Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/250fc7a63d80afb2e6b41104fdcd56e55b0d2609/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/250fc7a63d80afb2e6b41104fdcd56e55b0d2609) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ef93b4d6d112e03dad470f8ca9a8ece11c5a236e..3bd9886f377cee07e7c249b6f2c991699af61397) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b32c8f250cfaedeb233123b812273dff190b1cc/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b32c8f250cfaedeb233123b812273dff190b1cc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49110116577245e2f77daa07d507fa89049b9693..3bd9886f377cee07e7c249b6f2c991699af61397) |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4fea8b4b598adc25ce30abd3051dd8aa3a9c774/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4fea8b4b598adc25ce30abd3051dd8aa3a9c774) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40265a3633a8c144f6c095afbb3c9d726672b705..3bd9886f377cee07e7c249b6f2c991699af61397) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5051abb5010a52ba5580b5d429df21330485c138/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5051abb5010a52ba5580b5d429df21330485c138) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7060cf0e6afbd73b23a9d56f92011845f2823f5b..3bd9886f377cee07e7c249b6f2c991699af61397) |
+| 26 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/685e43834841dc4f72aa189b81e4424fc5a36287/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54541b5c8e550e8574b6d9cb731bd6b3859b5444..3bd9886f377cee07e7c249b6f2c991699af61397) |
+
+## What this law changed (2)
+
+- 27 June 2018: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e0063000f6468870ab5eca687634547f89b8e08))
+- 27 June 2018: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05b2f09a6d60c092460bcf5d8c0754508291066a))

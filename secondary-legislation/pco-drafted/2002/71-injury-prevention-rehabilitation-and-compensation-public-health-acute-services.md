@@ -1,0 +1,16 @@
+# Injury Prevention, Rehabilitation, and Compensation (Public Health Acute Services) Regulations 2002
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/71/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2002/71** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 4 versions
+
+> There is no text between 18 September 2004 and 1 April 2014. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 10 July 2026 | [Healthy Futures (Pae Ora) Amendment Act 2026](../../../act/public/2026/40-healthy-futures-pae-ora-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f97234a12a6b6aecc2bf424b7108f7fd50edf12b/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f97234a12a6b6aecc2bf424b7108f7fd50edf12b) |  |
+| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9df91f7e154e7660ee8852ee72515c81dc65d0c3/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9df91f7e154e7660ee8852ee72515c81dc65d0c3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b27c3555b870d76d1234e67d5b060ac7d9dad711..528d8b673b3e45143e7808969288799dc212fd5f) |
+| 1 April 2014 | [Accident Compensation (Ancillary Services) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/29-accident-compensation-ancillary-services-amendment-regulations-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2833dfdebcb67316ae2b20aef15bb551348f1b85/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2833dfdebcb67316ae2b20aef15bb551348f1b85) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b7b89a3784c831f652376cd431a1f691b2a0ab2..528d8b673b3e45143e7808969288799dc212fd5f) |
+| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/465072edd3d88f8e805ff5a2f7e722ffa5f8bfb9/secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8594c3564a2d1525392da4bfb33da6d6593cea7d..528d8b673b3e45143e7808969288799dc212fd5f) |

@@ -1,0 +1,16 @@
+# Human Rights Review Tribunal Regulations 2002
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2002/19** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+> There is no text between 1 October 2003 and 29 October 2019. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 25 December 2025 | [Human Rights Review Tribunal Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/270-human-rights-review-tribunal-amendment-regulations-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f8c6fe53cdb435f861551d78e16772af0fedd52/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f8c6fe53cdb435f861551d78e16772af0fedd52) |  |
+| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md)<br>[Human Rights Review Tribunal Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/195-human-rights-review-tribunal-amendment-regulations-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b48797a1cf834486f47c158586dfa86650e0ff0d/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b48797a1cf834486f47c158586dfa86650e0ff0d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8df80851c6f46531f135fb646d5652c28443c06..6736fae8045851b81b7b59cff6b26a2c204127af) |
+| 29 October 2019 | [Tribunals Powers and Procedures Legislation Act 2018](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md)<br>[Human Rights Review Tribunal Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/227-human-rights-review-tribunal-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dd31529d3d7c2b89a3ed15831ac2eed3fc5d29b/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1dd31529d3d7c2b89a3ed15831ac2eed3fc5d29b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e363ba2e7e2e5804ee74c924a2aac72c092cd623..6736fae8045851b81b7b59cff6b26a2c204127af) |
+| 1 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e728eec0d70d1c8f4870b55609a3da676090eb9/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/916fd10cb767eeebb919e22663ad54e6eacd36c3..6736fae8045851b81b7b59cff6b26a2c204127af) |

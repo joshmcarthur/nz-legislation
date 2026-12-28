@@ -1,0 +1,15 @@
+# Family Dispute Resolution Act 2013
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/79-family-dispute-resolution-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/79/en/latest/) · [All legislation](../../../README.md)
+
+**2013 No 79** · In force. On `main` · Ministry of Justice
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 16 August 2023 | [Family Court (Supporting Children in Court) Legislation Act 2021](../../../act/public/2021/33-family-court-supporting-children-in-court-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d0bdc5886826cd2851e1b6f5c308c9f3a34b0d4/act/public/2013/79-family-dispute-resolution-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d0bdc5886826cd2851e1b6f5c308c9f3a34b0d4) |  |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fdb0e2cabe26f1a4bb7f2535292a529d1c1231d/act/public/2013/79-family-dispute-resolution-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdb0e2cabe26f1a4bb7f2535292a529d1c1231d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c64c30afcfb3867dc76303718a9465dd67a80eb7..20ef9e65b5e86a2fda3e3611ff9b746e1a076353) |
+| 1 July 2019 | [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c66214ac34f0c41736da46801c54612afffaa65/act/public/2013/79-family-dispute-resolution-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c66214ac34f0c41736da46801c54612afffaa65) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8baf7e96f900b553127ba5161b16fbd278dc8de2..20ef9e65b5e86a2fda3e3611ff9b746e1a076353) |
+| 31 March 2014 | Family Dispute Resolution Act Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d88bd28207b7aeb5ff9571fb4e73398349cbb08/act/public/2013/79-family-dispute-resolution-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d88bd28207b7aeb5ff9571fb4e73398349cbb08) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c974bb1fb7e216c97657b5b3d3f6001e07a7bfb..20ef9e65b5e86a2fda3e3611ff9b746e1a076353) |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96db5b28280a2497d8d462a5659fbeeec0f9247f/act/public/2013/79-family-dispute-resolution-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7c1b30630f55becfd4b040656d5d15d3e1d709f..20ef9e65b5e86a2fda3e3611ff9b746e1a076353) |

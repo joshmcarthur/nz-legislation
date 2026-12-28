@@ -1,0 +1,14 @@
+# Kahurangi National Park Bylaws 2009
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/14/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2009/14** · In force. On `main` · Department of Conservation
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 October 2017 | [Kahurangi National Park Amendment Bylaws 2017](../../../secondary-legislation/pco-drafted/2017/268-kahurangi-national-park-amendment-bylaws-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4b31f73806b23baf9bc0202ab8f0271810e9053/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4b31f73806b23baf9bc0202ab8f0271810e9053) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/17644a170d9a29d40e90bb11a55b887b7bfa82d4/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17644a170d9a29d40e90bb11a55b887b7bfa82d4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ed0d14b6b4a0ad1a99197eeef34dc9dbc1c63a1..7247b1bc93cd70c8576ad19e9e23c6b8c7a0e9c1) |
+| 21 April 2011 | [Kahurangi National Park Amendment Bylaws 2011](../../../secondary-legislation/pco-drafted/2011/57-kahurangi-national-park-amendment-bylaws-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c664f771268466bc014342f2a7355e4a1636b47/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c664f771268466bc014342f2a7355e4a1636b47) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea91e2056515c24274988ba5cdaae51b5d5fcdf5..7247b1bc93cd70c8576ad19e9e23c6b8c7a0e9c1) |
+| 15 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3f2e61b84b7cc81c041250947f7fe68125d64b3/secondary-legislation/pco-drafted/2009/14-kahurangi-national-park-bylaws-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/943469e47977e2ec94afb261edb478b394fdb907..7247b1bc93cd70c8576ad19e9e23c6b8c7a0e9c1) |

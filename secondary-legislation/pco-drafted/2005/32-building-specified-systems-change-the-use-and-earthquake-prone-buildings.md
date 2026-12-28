@@ -1,0 +1,15 @@
+# Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/32/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2005/32** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 3 versions
+
+> There is no text between 12 January 2006 and 1 July 2017. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 16 December 2019 | [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c4e0aeb345f8152837720c8db902bfe06024b08/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c4e0aeb345f8152837720c8db902bfe06024b08) |  |
+| 1 July 2017 | [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/136-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md)<br>[Building (Earthquake-prone Buildings) Amendment Act 2016](../../../act/public/2016/22-building-earthquake-prone-buildings-amendment-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c40272897d689c19ccd4d68400f786eda92d05a7/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c40272897d689c19ccd4d68400f786eda92d05a7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a571813fd2e57c250ec5e1ae9c9716960ce7392..e39bf18ebabe18d6350e3be36cfa528bde0cd7c6) |
+| 12 January 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/493e88f900ef7abf0d41fbe0ef523e2ccdd0c12a/secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f40ca05bbe305127176e55482aa09e6c6ebc1ced..e39bf18ebabe18d6350e3be36cfa528bde0cd7c6) |

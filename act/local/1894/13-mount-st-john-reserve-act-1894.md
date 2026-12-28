@@ -1,0 +1,11 @@
+# Mount St. John Reserve Act 1894
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd2bddb5c5d768d84bf9a6a9e33ae648ce68aef4/13-mount-st-john-reserve-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1894/13-mount-st-john-reserve-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/local/1894/13/en/latest/) · [All legislation](../../../README.md)
+
+**1894 No 13** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 8 September 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5479720fa2ce98024e9cdfa182c42adf31b1bb5/act/local/1894/13-mount-st-john-reserve-act-1894.md) | first version |  |

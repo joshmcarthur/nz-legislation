@@ -1,0 +1,14 @@
+# Constituency Election Petition Rules 2008
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/383/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2008/383** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 18 October 2016 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e01027cd4e3b2e53fc9f88bd91af1b12ad3560a/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e01027cd4e3b2e53fc9f88bd91af1b12ad3560a) |  |
+| 4 February 2013 | [Constituency Election Petition Amendment Rules 2012](../../../secondary-legislation/pco-drafted/2012/403-constituency-election-petition-amendment-rules-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e478aa78a0d17d7d627f76c70febe0108740c48/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e478aa78a0d17d7d627f76c70febe0108740c48) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45a8fad87ef6c2a1fe67680df83ef031c2b0ff41..12717ab8d4aeadadbab46e8245b665d9c96ed6bf) |
+| 1 October 2010 | [Electoral (Administration) Amendment Act 2010](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c036a87e9720b832316c6c115ba089874a14681/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c036a87e9720b832316c6c115ba089874a14681) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c1ce6954f196f61b2cc085591612fa06b0204b3..12717ab8d4aeadadbab46e8245b665d9c96ed6bf) |
+| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6d36523c93b36b381eaee3a45a4a14b0ba60a8e/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77cceb5f9c995d16780b39f98b90f0ff34a7277d..12717ab8d4aeadadbab46e8245b665d9c96ed6bf) |

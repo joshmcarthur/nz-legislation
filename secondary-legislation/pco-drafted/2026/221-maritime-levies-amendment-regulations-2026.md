@@ -1,0 +1,11 @@
+# Maritime Levies Amendment Regulations 2026
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/221/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2026/221** · Not yet in force. On `main` · Ministry for Cities, Environment, Regions, and Transport
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce164547b6d4b8677b56fdc7a371e1cd08f1e82/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) | first version |  |

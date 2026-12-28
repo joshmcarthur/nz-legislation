@@ -1,0 +1,11 @@
+# Securities Markets Amendment Act 2006 Commencement Order 2007
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/367/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2007/367** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eced866701d9dcbb8555aac75b0a84f1f9a9681/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) | first version |  |

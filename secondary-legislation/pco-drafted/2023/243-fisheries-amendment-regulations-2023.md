@@ -1,0 +1,31 @@
+# Fisheries Amendment Regulations 2023
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/243/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2023/243** · In force. On `main` · Ministry for Primary Industries
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12027614d3d7fb1aa7bda76b7c35127d6a47cded/secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) | first version |  |
+
+## What this law changed (17)
+
+- 6 October 2023: [Fisheries (Auckland and Kermadec Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/216-fisheries-auckland-and-kermadec-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0d7ec8cf5fa330a5b82c96cddae666dc23bb1cd))
+- 6 October 2023: [Fisheries (Central Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3eb241966cef6d001f8bc2682766131cf666ac30))
+- 6 October 2023: [Fisheries (Challenger Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f47469358b71b3631d346f278a836efda71b0bf6))
+- 6 October 2023: [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa2364bcd118aa32c46c69c8f7bf2db607fc3106))
+- 6 October 2023: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c65bf642811248c51f07e071f12d72309f5515bd))
+- 6 October 2023: [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../../../secondary-legislation/pco-drafted/1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/627c5e2df622d6c188c52a645647d7108bdd528e))
+- 6 October 2023: [Fisheries (Licensed Fish Receivers) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74a1e59fb1c6ade2397534ff9f77bcee4fcd3b6a))
+- 6 October 2023: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5af263b34efa910eddada264f9c5aad06a3bfcce))
+- 6 October 2023: [Fisheries (South Island Customary Fishing) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2225a55ee384d7959e8e84fc5f3bbd4ac8db892))
+- 6 October 2023: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c06d13b895b399893849cbf642b3fa8506fac0d0))
+- 6 October 2023: [Fisheries (Over-Fishing Thresholds for Quota Management Stocks) Order 2001](../../../secondary-legislation/pco-drafted/2001/257-fisheries-over-fishing-thresholds-for-quota-management-stocks-order-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2040bc55cf39e04cb5d2bb76a8160e5551cba3f))
+- 6 October 2023: [Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2002](../../../secondary-legislation/pco-drafted/2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1715287ee955586c6ce4e283f005d94202841a7))
+- 6 October 2023: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e63563a63b4dc61b0538ebf0ca6a4fa8d6446647))
+- 6 October 2023: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1593f7ea5c2df1332f1ddb7d2c20487ed440536))
+- 6 October 2023: [Fisheries (Electronic Monitoring on Vessels) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37d6ccb130d537081ceac1eeebb4030e73e86c35))
+- 1 April 2024: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/063ca137c9c371eb467fd4e5214fefa1ce405287))
+- 1 April 2024: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fcb621f876afeaf1d0e4e339e99050939e88c19))

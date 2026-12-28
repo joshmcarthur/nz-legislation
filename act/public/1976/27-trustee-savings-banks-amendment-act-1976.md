@@ -1,0 +1,11 @@
+# Trustee Savings Banks Amendment Act 1976
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d313059d481d2976742b1aecfdf8afdf4217b6c3/27-trustee-savings-banks-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/27-trustee-savings-banks-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/27/en/latest/) · [All legislation](../../../README.md)
+
+**1976 No 27** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ac765dd52ea1af5b75183837859b33cefbb93cb/act/public/1976/27-trustee-savings-banks-amendment-act-1976.md) | first version |  |

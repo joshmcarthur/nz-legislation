@@ -1,0 +1,11 @@
+# Public Works Act 1880
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/06f26c6750c7d11f49926e695c071fd9d841da98/54-public-works-act-1880.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1880/54-public-works-act-1880.md) · [Official version](https://www.legislation.govt.nz/act/public/1880/54/en/latest/) · [All legislation](../../../README.md)
+
+**1880 No 54** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 September 1880 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3474e2b29c591a596e6a90efb94ef3b5c7ca0b2e/act/public/1880/54-public-works-act-1880.md) | first version |  |

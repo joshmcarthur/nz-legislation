@@ -1,0 +1,21 @@
+# Ngāti Koroki Kahukura Claims Settlement Act 2014
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/74/en/latest/) · [All legislation](../../../README.md)
+
+**2014 No 74** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 5 April 2026 | [Incorporated Societies Act 2022](../../../act/public/2022/12-incorporated-societies-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d0ed3be0a932df354c346131bde2f45c603eb9/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72d0ed3be0a932df354c346131bde2f45c603eb9) |  |
+| 12 April 2022 | [Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f8fd34412a0d312669f401a87c11ead062b13c3/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f8fd34412a0d312669f401a87c11ead062b13c3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9840441b8379984f55f967c8ef25280a63c04d4..c9ea17fbb3b7c94707f16f37c62e2728c925bb1f) |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c4ff80a401cfae7042d7ca41806bb08cf56d7ed/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c4ff80a401cfae7042d7ca41806bb08cf56d7ed) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c93c830b28c732b416aaf11fdb4b19d3cb321cb..c9ea17fbb3b7c94707f16f37c62e2728c925bb1f) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91fda514c325c9afbec8c2aac2fb91ca5ad2b5a8/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91fda514c325c9afbec8c2aac2fb91ca5ad2b5a8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aeeaa9ddb9188e76435426d71816a03ad2d5c075..c9ea17fbb3b7c94707f16f37c62e2728c925bb1f) |
+| 1 September 2017 | [Contract and Commercial Law Act 2017](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ff34cfde4a41e28cba811b1173c01ff58679b2b/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ff34cfde4a41e28cba811b1173c01ff58679b2b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29e2dba6e7dccc59a4cb97e333d612017b2faa9c..c9ea17fbb3b7c94707f16f37c62e2728c925bb1f) |
+| 15 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfb8d3e08af4aff527cbd9e578d200104d6b842f/act/public/2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a63fad7964c5654d0a327b2ca708c411212dc3e..c9ea17fbb3b7c94707f16f37c62e2728c925bb1f) |
+
+## What this law changed (2)
+
+- 16 December 2014: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52b78e1f95a610177f124725c96438dc7141ce46))
+- 16 December 2014: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9acb0dcbce89921125ea17294c7b0f7d65862903))

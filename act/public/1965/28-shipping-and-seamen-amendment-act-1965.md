@@ -1,0 +1,11 @@
+# Shipping and Seamen Amendment Act 1965
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/52865d74dd7164326fb5d63499c940faedf95ef1/28-shipping-and-seamen-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/28-shipping-and-seamen-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/28/en/latest/) · [All legislation](../../../README.md)
+
+**1965 No 28** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 24 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a04cb04c803321ea8ed74af73adcf620566b98c/act/public/1965/28-shipping-and-seamen-amendment-act-1965.md) | first version |  |

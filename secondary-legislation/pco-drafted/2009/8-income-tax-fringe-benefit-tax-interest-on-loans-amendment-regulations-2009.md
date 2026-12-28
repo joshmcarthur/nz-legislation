@@ -1,0 +1,11 @@
+# Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2009
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd971174a69eaa3552ee263847a0d7e1afa0ae16/8-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/8-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/8/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2009/8** · Ended on 31 March 2026. Not on `main` · Inland Revenue Department
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 31 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd971174a69eaa3552ee263847a0d7e1afa0ae16/8-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2009.md) | first version |  |

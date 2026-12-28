@@ -1,0 +1,11 @@
+# Arms Amendment Act 1930
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/250a9235e1704e64feac61bb11d2f96522f7ee70/30-arms-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/30-arms-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/30/en/latest/) · [All legislation](../../../README.md)
+
+**1930 No 30** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 25 October 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e1bfe5f5ed1a53888432aaea5d1d682b89635de/act/public/1930/30-arms-amendment-act-1930.md) | first version |  |

@@ -1,0 +1,11 @@
+# Municipal Corporations Amendment Act 1915
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/806ffaec3b9ea755c595abe6ae7df59b4d42cbb0/78-municipal-corporations-amendment-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/78-municipal-corporations-amendment-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/78/en/latest/) · [All legislation](../../../README.md)
+
+**1915 No 78** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e75f75b98ea397304d84164084b3110cac4b2b13/act/public/1915/78-municipal-corporations-amendment-act-1915.md) | first version |  |

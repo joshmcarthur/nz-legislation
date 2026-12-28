@@ -1,0 +1,17 @@
+# Patents Regulations 1954
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1954/211/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1954/211** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 5 versions
+
+> There is no text between 1 August 2007 and 1 July 2013. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 13 February 2020 | [Patents Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/220-patents-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3da58f64d051d6312adcb3aa42eb40430057fb4b/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3da58f64d051d6312adcb3aa42eb40430057fb4b) |  |
+| 24 February 2017 | [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016](../../../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8e9f1c9ac4128a5876041f86475cb766d0cdc2c/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8e9f1c9ac4128a5876041f86475cb766d0cdc2c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb7b6c7c1f5948d856660b23bbf935d54b4312b5..7608484dc92f0fd240dee0cecd3526985deac62b) |
+| 13 September 2014 | [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be581394f70cee11d98756a5ebeb4c6f42f68ad9/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be581394f70cee11d98756a5ebeb4c6f42f68ad9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fbaefbdfdf50949fd219db196f1fb047e1b94c7b..7608484dc92f0fd240dee0cecd3526985deac62b) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b2487105f18938ad6caf60b3bf0ebd08efa8484/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b2487105f18938ad6caf60b3bf0ebd08efa8484) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/926b3de8eca1ebbb25ea52863c221bed93908d07..7608484dc92f0fd240dee0cecd3526985deac62b) |
+| 1 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eb8d77073d0b488403e23b45f1122b8ad55731c/secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b7ef583c90af48cefb5f3839dcd91257879e318..7608484dc92f0fd240dee0cecd3526985deac62b) |

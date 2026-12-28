@@ -1,0 +1,13 @@
+# Road User Charges (Classes of RUC Vehicles) Exemption Order 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/139/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2012/139** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport, Ministry of Transport
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 April 2024 | [Road User Charges (Light Electric RUC Vehicles) Amendment Act 2024](../../../act/public/2024/12-road-user-charges-light-electric-ruc-vehicles-amendment-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ce051449ab8795b1c4b9d2da23fdcd57f9389d4/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ce051449ab8795b1c4b9d2da23fdcd57f9389d4) |  |
+| 1 June 2013 | [Road User Charges (Classes of RUC Vehicles) Exemption Amendment Order 2013](../../../secondary-legislation/pco-drafted/2013/134-road-user-charges-classes-of-ruc-vehicles-exemption-amendment-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/86e222143ef368a006b42595ffb17cbeb8b452f7/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86e222143ef368a006b42595ffb17cbeb8b452f7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85ad9420a91a38c59a192b1763d69dc309e13320..3ba7e3037f579bac9dcf4309eff394ee40fff217) |
+| 11 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f9ef3691f3360b5f17b3478741bee5682c3a742/secondary-legislation/pco-drafted/2012/139-road-user-charges-classes-of-ruc-vehicles-exemption-order-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25dae35d5515caa9bd13495f58e5d9714a0731b8..3ba7e3037f579bac9dcf4309eff394ee40fff217) |

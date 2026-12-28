@@ -1,0 +1,13 @@
+# National Animal Identification and Tracing (Infringement Offences) Regulations 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/396/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2012/396** · In force. On `main` · Ministry for Primary Industries
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 14 December 2019 | [National Animal Identification and Tracing Amendment Act 2019](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0275499992fc2ae02ad1685a943d612839f104/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f0275499992fc2ae02ad1685a943d612839f104) |  |
+| 23 August 2018 | [National Animal Identification and Tracing Amendment Act 2018](../../../act/public/2018/26-national-animal-identification-and-tracing-amendment-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b03f8ae0c4324bf23428c0075e82f18fd5376118/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b03f8ae0c4324bf23428c0075e82f18fd5376118) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6cfac49b0c80eb2b4ae591716b2e1b99e78682db..442198a81caf63c93e419e704c0b681b88467e76) |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00a2ea3f0e5a77e1be7fe1dee92e57da2228cbbf/secondary-legislation/pco-drafted/2012/396-national-animal-identification-and-tracing-infringement-offences-regulations.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7154b6d612ea68cfda108afe2b1fa67fcc480c6d..442198a81caf63c93e419e704c0b681b88467e76) |

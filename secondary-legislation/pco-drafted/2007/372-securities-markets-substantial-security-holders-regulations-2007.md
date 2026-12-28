@@ -1,0 +1,11 @@
+# Securities Markets (Substantial Security Holders) Regulations 2007
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c88e55a7a639f8c5f495f43014210471d84a8eb/372-securities-markets-substantial-security-holders-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/372/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2007/372** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c88e55a7a639f8c5f495f43014210471d84a8eb/372-securities-markets-substantial-security-holders-regulations-2007.md) | first version |  |

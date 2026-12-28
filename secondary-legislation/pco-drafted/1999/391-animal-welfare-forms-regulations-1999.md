@@ -1,0 +1,14 @@
+# Animal Welfare (Forms) Regulations 1999
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/391/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1999/391** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 August 2016 | [Animal Welfare (Calves) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/170-animal-welfare-calves-regulations-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e10f9cf75bf9d030e51cc25756131ccf75cade50/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e10f9cf75bf9d030e51cc25756131ccf75cade50) |  |
+| 1 October 2012 | [Animal Welfare (Forms) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/230-animal-welfare-forms-amendment-regulations-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8264eaf27436e3799ab22690924576a4ba0476/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8264eaf27436e3799ab22690924576a4ba0476) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/389918971b705d3a3cb2ae0ec2aa724a3586b45e..9af47ae023e15f3d92bda0842021f7dc0a38f701) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/346ad5a9a8e26824a0fd6650e6d037fda98725e1/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/346ad5a9a8e26824a0fd6650e6d037fda98725e1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9bd0a436ba7ba64841ec8d0a0ef7154a4e25a5e..9af47ae023e15f3d92bda0842021f7dc0a38f701) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c9dd3b40a6ebebb335d9a9a521f04985bb202a4/secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38147698b2642cc1f0c5e178a0fcdbcdec979ca9..9af47ae023e15f3d92bda0842021f7dc0a38f701) |

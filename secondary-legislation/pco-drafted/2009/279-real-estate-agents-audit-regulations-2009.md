@@ -1,0 +1,14 @@
+# Real Estate Agents (Audit) Regulations 2009
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/279/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2009/279** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 April 2014 | [Real Estate Agents (Audit) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/28-real-estate-agents-audit-amendment-regulations-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b20739d049ab4e3440f8cbaf5144361b8326c29/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b20739d049ab4e3440f8cbaf5144361b8326c29) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/63cccc4d7a28fc63e0f7653815c183d6a52a88c8/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63cccc4d7a28fc63e0f7653815c183d6a52a88c8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e416e682bb92fd4fcae641d8f35e4e4975415b7e..9d70b000f6bd86238f03dfbc02c608a714aa77b2) |
+| 7 July 2010 | [New Zealand Institute of Chartered Accountants Amendment Act 2010](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4af8f21da44864f233de15b5c5daea56889a6a60/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4af8f21da44864f233de15b5c5daea56889a6a60) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c5626527cbac1099e5a0618b5ed269dd508ed1c..9d70b000f6bd86238f03dfbc02c608a714aa77b2) |
+| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9be8b81b1da3152dd3a7d1b66784814965af7423/secondary-legislation/pco-drafted/2009/279-real-estate-agents-audit-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40cbb327446e76b59423f56fd8c7c688d210f19b..9d70b000f6bd86238f03dfbc02c608a714aa77b2) |

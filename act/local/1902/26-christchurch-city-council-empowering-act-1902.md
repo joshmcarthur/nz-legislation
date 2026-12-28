@@ -1,0 +1,11 @@
+# Christchurch City Council Empowering Act 1902
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f29459585114bf08665714157e453ab1f3e9800/26-christchurch-city-council-empowering-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/26-christchurch-city-council-empowering-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/26/en/latest/) · [All legislation](../../../README.md)
+
+**1902 No 26** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf5a168e0091b0aae5a2f3024d5362a90ff54de6/act/local/1902/26-christchurch-city-council-empowering-act-1902.md) | first version |  |

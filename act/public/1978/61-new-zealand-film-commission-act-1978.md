@@ -1,0 +1,20 @@
+# New Zealand Film Commission Act 1978
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/61-new-zealand-film-commission-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/61/en/latest/) · [All legislation](../../../README.md)
+
+**1978 No 61** · In force. On `main` · Ministry for Culture and Heritage
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/506317443f72819017d18b8f881fea94621640fc/act/public/1978/61-new-zealand-film-commission-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/506317443f72819017d18b8f881fea94621640fc) |  |
+| 24 October 2019 | [Statutes Amendment Act 2019](../../../act/public/2019/56-statutes-amendment-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/46e92ed8458bbb55ac16894d8742b03d935dc61e/act/public/1978/61-new-zealand-film-commission-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/46e92ed8458bbb55ac16894d8742b03d935dc61e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c999666fa147c78bb55fa42b953577a1057468d6..be49432f7ebe85fc15ee0e65ccc0b7a25957616b) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e785ba6b83d80e531e4773f5a1891ace9c863c84/act/public/1978/61-new-zealand-film-commission-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e785ba6b83d80e531e4773f5a1891ace9c863c84) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2331c5c3a4c29d762eb8823804ef0b77978be4ea..be49432f7ebe85fc15ee0e65ccc0b7a25957616b) |
+| 25 January 2005 | New Zealand Film Commission Act Commencement Order 1978<br>[Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md)<br>[Archives, Culture, and Heritage Reform Act 2000](../../../act/public/2000/32-archives-culture-and-heritage-reform-act-2000.md)<br>[New Zealand Film Commission Amendment Act 1994](../../../act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md)<br>[New Zealand Film Commission Amendment Act 1985](../../../act/public/1985/187-new-zealand-film-commission-amendment-act-1985.md)<br>and 6 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2539df2feedcae1e7aa054e8767681cf36b41d3/act/public/1978/61-new-zealand-film-commission-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d2539df2feedcae1e7aa054e8767681cf36b41d3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0b6792e882fe8afb4625a3a424cbb1d658913ed..be49432f7ebe85fc15ee0e65ccc0b7a25957616b) |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d84f91d578620843c6fcb20cc26395e76e422e17/act/public/1978/61-new-zealand-film-commission-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c25423dc582179baee20b1aec280561aea55b8b..be49432f7ebe85fc15ee0e65ccc0b7a25957616b) |
+
+## What this law changed (2)
+
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad5261ad8f48c0fcf13d6c5713ff5089395d50ef))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45a94ac38a5c165df62d637c9eb42970c730427))

@@ -1,0 +1,11 @@
+# Shipping and Seamen’s Act Amendment Act 1895
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f9b23d2e2e04dd7d41c95581d23755c59679b6b6/51-shipping-and-seamens-act-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/51-shipping-and-seamens-act-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/51/en/latest/) · [All legislation](../../../README.md)
+
+**1895 No 51** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 31 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9c3aa20c27e024f38901575ba7bf21bac9003d1/act/public/1895/51-shipping-and-seamens-act-amendment-act-1895.md) | first version |  |

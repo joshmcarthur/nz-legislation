@@ -1,0 +1,11 @@
+# Climate Change (Synthetic Greenhouse Gas Levies) Amendment Regulations 2024
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2024/201-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/201-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/201-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/201/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2024/201** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport, Ministry for the Environment
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3c296e0a889e11643eb088a17cc9771b24f311e/secondary-legislation/pco-drafted/2024/201-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2024.md) | first version |  |

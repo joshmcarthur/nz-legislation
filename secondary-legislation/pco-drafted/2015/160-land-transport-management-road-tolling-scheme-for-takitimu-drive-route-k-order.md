@@ -1,0 +1,13 @@
+# Land Transport Management (Road Tolling Scheme for Takitimu Drive (Route K)) Order 2015
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/160/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2015/160** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/737869d06f8ae91b37dacdc9eed47b4906b40756/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/737869d06f8ae91b37dacdc9eed47b4906b40756) |  |
+| 28 October 2021 | [Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/40fefbecfc37b82a6c1ce67ad83c7b86378d042b/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40fefbecfc37b82a6c1ce67ad83c7b86378d042b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c142f7b17286470132d63d84ef5c8ca686a7d1e3..5c0c7ea1ea51a9929c33dae1c2eec495241014a3) |
+| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9442db9046f61039e27f651572b70bb94b208a1/secondary-legislation/pco-drafted/2015/160-land-transport-management-road-tolling-scheme-for-takitimu-drive-route-k-order.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/950c9d0598cf2272471a0fa191e1f5566ac64102..5c0c7ea1ea51a9929c33dae1c2eec495241014a3) |

@@ -1,0 +1,13 @@
+# Diplomatic Privileges and Immunities Act 1968
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/36/en/latest/) · [All legislation](../../../README.md)
+
+**1968 No 36** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c45bca547e05f103cef71619cd2eff046810608d/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c45bca547e05f103cef71619cd2eff046810608d) |  |
+| 25 January 2005 | [Diplomatic Privileges and Immunities Amendment Act 1985](../../../act/public/1985/12-diplomatic-privileges-and-immunities-amendment-act-1985.md)<br>[Foreign Affairs Amendment Act 1993](../../../act/public/1993/48-foreign-affairs-amendment-act-1993.md)<br>[Foreign Affairs Amendment Act 1969](../../../act/public/1969/78-foreign-affairs-amendment-act-1969.md)<br>[Diplomatic Privileges and Immunities Amendment Act 1994](../../../act/public/1994/83-diplomatic-privileges-and-immunities-amendment-act-1994.md)<br>[Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md)<br>and 13 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba51267d00dc89f4a3d5d9a5fca1089c5762c479/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba51267d00dc89f4a3d5d9a5fca1089c5762c479) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bb3862e84a22ffa7995d61a379a61ff38edfe38..efb37573a4d7436be7bac6ac2a505dc5304771a8) |
+| 25 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9d7ee4fe500a8db40ccc0d705543e9bc136518/act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f742d7731061705807ac708562f08f1f2ed20e48..efb37573a4d7436be7bac6ac2a505dc5304771a8) |

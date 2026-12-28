@@ -1,0 +1,11 @@
+# Electric-power Boards Amendment Act 1928
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dc39939ae7ee1d0da35699896b7d1f54f6380049/41-electric-power-boards-amendment-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/41-electric-power-boards-amendment-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/41/en/latest/) · [All legislation](../../../README.md)
+
+**1928 No 41** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bebc0641343f7011ddda09b5684408072edc8cf/act/public/1928/41-electric-power-boards-amendment-act-1928.md) | first version |  |

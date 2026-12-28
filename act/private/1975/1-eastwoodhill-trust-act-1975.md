@@ -1,0 +1,15 @@
+# Eastwoodhill Trust Act 1975
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1975/1-eastwoodhill-trust-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/private/1975/1/en/latest/) · [All legislation](../../../README.md)
+
+**1975 No 1** · In force. On `main`
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/821c9530d994805c65420df0f3109aa5445f6bbf/act/private/1975/1-eastwoodhill-trust-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/821c9530d994805c65420df0f3109aa5445f6bbf) |  |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef8377298407f6c942921f0d6ef786b416860ad/act/private/1975/1-eastwoodhill-trust-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ef8377298407f6c942921f0d6ef786b416860ad) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50a2ea00d2e8b46cc836889bd7979b9556530e57..6e78df30fdb38af6b160e8b79e352208c3850afc) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c51812a9e48721de5c330f35cbeaeaaae3cbdea/act/private/1975/1-eastwoodhill-trust-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c51812a9e48721de5c330f35cbeaeaaae3cbdea) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10b79cbabee4b43fda5ad15475f440d97f840915..6e78df30fdb38af6b160e8b79e352208c3850afc) |
+| 15 December 1994 | Eastwoodhill Trust Amendment Act 1994<br>[Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md)<br>[Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md)<br>[Companies Act Repeal Act 1993](../../../act/public/1993/126-companies-act-repeal-act-1993.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fde46686a29dd00c79239486709d63413036b983/act/private/1975/1-eastwoodhill-trust-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fde46686a29dd00c79239486709d63413036b983) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca80ef8328a56ccbb5b9d62f06e6e726891e2b6d..6e78df30fdb38af6b160e8b79e352208c3850afc) |
+| 13 June 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccdf0c8d47472cc28ce9689276e5c8660cc79f13/act/private/1975/1-eastwoodhill-trust-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92413c4551b5f9f53a704b032480e78e00ae7530..6e78df30fdb38af6b160e8b79e352208c3850afc) |

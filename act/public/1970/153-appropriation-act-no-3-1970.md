@@ -1,0 +1,11 @@
+# Appropriation Act (No. 3) 1970
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a4790274d1a4724bb1231a9de488063098a72eb/153-appropriation-act-no-3-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/153-appropriation-act-no-3-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/153/en/latest/) · [All legislation](../../../README.md)
+
+**1970 No 153** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6da059fa19b6301f17c1c08b71b2e506299daf67/act/public/1970/153-appropriation-act-no-3-1970.md) | first version |  |

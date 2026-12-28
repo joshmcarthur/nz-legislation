@@ -1,0 +1,14 @@
+# Loyal Orange Institution of New Zealand (Incorporated) Trust Act 1954
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/private/1954/3/en/latest/) · [All legislation](../../../README.md)
+
+**1954 No 3** · In force. On `main`
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf4589b4bc002edee5a5037bb117010e8bb8dd8b/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf4589b4bc002edee5a5037bb117010e8bb8dd8b) |  |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0edc1bf7dab9825e7f49e5651dc6f0ce401db31/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0edc1bf7dab9825e7f49e5651dc6f0ce401db31) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14eb4d63dd88e79d7c4da26e0b70b002ed161555..8d1c61b040b6d22f6184300604096903a29d4bd9) |
+| 1 April 1980 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[District Courts Amendment Act 1979](../../../act/public/1979/125-district-courts-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b970fdfcaf65f6139d2aea9a3c56c00bb539dcf/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b970fdfcaf65f6139d2aea9a3c56c00bb539dcf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f664dd7b9677f72167e54c1ce74984c1664314f..8d1c61b040b6d22f6184300604096903a29d4bd9) |
+| 28 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b60b2419ee70edae53822a7c9a7845ccb0b2a72/act/private/1954/3-loyal-orange-institution-of-new-zealand-incorporated-trust-act-1954.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc3a2757f359597a2b1c40fccfdac76d490cb8a0..8d1c61b040b6d22f6184300604096903a29d4bd9) |

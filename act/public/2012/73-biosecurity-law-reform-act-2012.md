@@ -1,0 +1,37 @@
+# Biosecurity Law Reform Act 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/73-biosecurity-law-reform-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/73/en/latest/) · [All legislation](../../../README.md)
+
+**2012 No 73** · In force. On `main` · Ministry for Primary Industries
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/936f1c325702c34a84dd7645fd46781ee4bcd16b/act/public/2012/73-biosecurity-law-reform-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/936f1c325702c34a84dd7645fd46781ee4bcd16b) |  |
+| 8 September 2017 | Biosecurity Law Reform Act 2012 Commencement Order 2017 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2bf96ba8051ab126efbd234ae8e8270518ec7e8/act/public/2012/73-biosecurity-law-reform-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2bf96ba8051ab126efbd234ae8e8270518ec7e8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ac848eaa6e7e91ba94f46cbe617a683d115ded3..2864add4b343e0314989cfd7478109f7af1e4660) |
+| 17 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b680c3372d2c14319b1542b99e4bf4612c20bb22/act/public/2012/73-biosecurity-law-reform-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a63ddda99035aab6f7c61c9c5002a71c5337d2f..2864add4b343e0314989cfd7478109f7af1e4660) |
+
+## What this law changed (21)
+
+- 18 September 2012: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e6d7b9eed546c6cfb04119109ccf58379e0bf22))
+- 18 September 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e49d4e0d8f95037debe15a1caabd17ce635e4c6f))
+- 18 September 2012: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e46159cc5622d4b79e531f5082fae912c65542b9))
+- 18 September 2012: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e3086ad0cdbd629f13e280d295c743b8f8e8e13))
+- 18 September 2012: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca2bdf843f7801dc7fa86491342e2e8ccfc794d2))
+- 18 September 2012: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08bb20ea37e0b690933ab7e557f2290e730bc359))
+- 18 September 2012: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fc79da1a6a27f07314c68e9e1eccd2ad9c3034d))
+- 18 September 2012: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb84e25c48e0867f238027643fc807249b81f08e))
+- 18 September 2012: [Outdoor Access Act 2008](../../../act/public/2008/101-walking-access-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/012b2f323d42c3ed42b1ff2f1fcb84eafe175851))
+- 18 September 2012: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb33b189c5a6b0de4040cf5f1d0cb7ea165bc945))
+- 18 September 2012: [Biosecurity (Small Scale Organism Management) Order 1993](../../../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ee568bfc665e8388dd28ce4d5ae70c951a4e631))
+- 18 September 2012: [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998](../../../secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/186838a0034c901922d5e8265af146d0e4d14e4f))
+- 18 September 2012: [Biosecurity (National American Foulbrood Pest Management Plan) Order 1998](../../../secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f37c56ff115f7a5dc635cb016b1a0536d82e15b4))
+- 18 September 2012: [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44548cc165613ecb073624b8acfe58bfbcd057ce))
+- 18 September 2012: [Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003](../../../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bee857db6401d6ae5cd177a344aa13dbb628b53))
+- 18 September 2012: [Biosecurity (Infringement Offences) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80dd63288a49bdc34b62a4b2eca3e66fd10f303e))
+- 18 September 2012: [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7df53b2d48d09c1f21e60edf082c94cb86781233))
+- 8 September 2017: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12565b5c27ed7f112258c3d552f9dcffa2602239))
+- 8 September 2017: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d64c1a1e8877e7e0c695851cc51a7d56833d8e6))
+- 8 September 2017: [Resource Management (Marine Pollution) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/208-resource-management-marine-pollution-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/707521ce64ee55dafd0e712a5c9c4bf3a3f71350))
+- 8 September 2017: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f3ef12d993f844a6d71fc88e83c58cde65c6fdf))

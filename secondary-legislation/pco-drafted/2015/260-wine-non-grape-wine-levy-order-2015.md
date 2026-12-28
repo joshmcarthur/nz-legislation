@@ -1,0 +1,11 @@
+# Wine (Non-grape Wine Levy) Order 2015
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/260/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2015/260** · Revoked. On `main` · Ministry for Primary Industries
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 9 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d465c0d8382b77a6f93b78f63d71b569937bcb82/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) | first version |  |

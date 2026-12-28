@@ -1,0 +1,14 @@
+# Sale and Supply of Alcohol (Fees) Regulations 2013
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/452/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2013/452** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2026 | [Sale and Supply of Alcohol (Fees) Amendment Regulations 2026](../../../secondary-legislation/pco-drafted/2026/110-sale-and-supply-of-alcohol-fees-amendment-regulations-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/deeec7e34a1a12390ceaa266cdce13ff1b42396a/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/deeec7e34a1a12390ceaa266cdce13ff1b42396a) |  |
+| 1 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bda045cbfa1e35bfa1308f893bb328cbdf8a509/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7bda045cbfa1e35bfa1308f893bb328cbdf8a509) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71e8335ecc35eee44cc02d47721d91e0d3bef5bb..b7096418d4faf934cde3553a29329a3ebc8d6df9) |
+| 1 July 2024 | [Sale and Supply of Alcohol (Fees) Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/105-sale-and-supply-of-alcohol-fees-amendment-regulations-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a329015c5fd86593ca6c68568394093f088a6e3d/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a329015c5fd86593ca6c68568394093f088a6e3d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1a333876491764a5d4884c81ac133d929a1f41d..b7096418d4faf934cde3553a29329a3ebc8d6df9) |
+| 18 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f2edc8be43bceba15927e1313afc2e89040a7f4/secondary-legislation/pco-drafted/2013/452-sale-and-supply-of-alcohol-fees-regulations-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c98cfe44a52ad0a39a374872dd1e83a82fce888b..b7096418d4faf934cde3553a29329a3ebc8d6df9) |

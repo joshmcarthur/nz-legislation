@@ -1,0 +1,11 @@
+# Securities Act (Australian Registered Managed Investment Schemes) Exemption Notice 2008
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b2ead363df71d42245a6533c1dfc896d4a9f1de8/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/327/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2008/327** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2ead363df71d42245a6533c1dfc896d4a9f1de8/327-securities-act-australian-registered-managed-investment-schemes-exemption.md) | first version |  |

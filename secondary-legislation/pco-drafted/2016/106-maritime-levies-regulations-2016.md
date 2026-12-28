@@ -1,0 +1,14 @@
+# Maritime Levies Regulations 2016
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/106/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2016/106** · In force. On `main` · Ministry of Transport
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2024 | [Maritime Levies Amendment Regulations 2024](../../../secondary-legislation/pco-drafted/2024/80-maritime-levies-amendment-regulations-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c816b86c14fc273e170c5f92d815da3b9bf2ba0/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c816b86c14fc273e170c5f92d815da3b9bf2ba0) |  |
+| 1 July 2019 | [Maritime Levies Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/109-maritime-levies-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/62b5bf8842a36c4b2bfae1997aa3ac97a3b41047/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62b5bf8842a36c4b2bfae1997aa3ac97a3b41047) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bca688a9506bfc4e5d8144ed6ab581ff576041bf..03e70df383060b5a50ad9314a89887e9f31a16ab) |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac6ec8efa9050c6e1bba6b43bcc7e343b86c3a7c/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac6ec8efa9050c6e1bba6b43bcc7e343b86c3a7c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8bb2e7bf964b83098b28709684efe8912cf8425..03e70df383060b5a50ad9314a89887e9f31a16ab) |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b35e49972a265c9e6e058774e2b054f73295c1d0/secondary-legislation/pco-drafted/2016/106-maritime-levies-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6b0a45f226dad42c2133174849e9ad57ee01566..03e70df383060b5a50ad9314a89887e9f31a16ab) |

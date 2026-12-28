@@ -1,0 +1,14 @@
+# Trans-Tasman Proceedings Regulations and Rules 2013
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/350/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2013/350** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 March 2017 | [Judicial Review Procedure Act 2016](../../../act/public/2016/50-judicial-review-procedure-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/31eac2e26b27907f49247d8896d81fb01ffe5058/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31eac2e26b27907f49247d8896d81fb01ffe5058) |  |
+| 18 October 2016 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/65e3a09a18c695a2079a0a3eb32aa7a47f8d307f/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65e3a09a18c695a2079a0a3eb32aa7a47f8d307f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4229d070cd37d06caf049e3710202f117a45a6ae..2be688e7b68302740920d41447dd44bf19a1f765) |
+| 1 July 2014 | [Trans-Tasman Proceedings Regulations and Rules Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2014/182-trans-tasman-proceedings-regulations-and-rules-amendment-rules-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e022f23fb23e16c35c01ce37621726e983d70f04/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e022f23fb23e16c35c01ce37621726e983d70f04) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/019d1764f60365ffbb68d270573ab101adc7b957..2be688e7b68302740920d41447dd44bf19a1f765) |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2264178056302bc66c45f26ba62395f270cb765/secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc050a5a73f0bae2878a3fd5f777b542d336a200..2be688e7b68302740920d41447dd44bf19a1f765) |

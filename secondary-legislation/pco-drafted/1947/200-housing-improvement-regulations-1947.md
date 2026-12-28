@@ -1,0 +1,14 @@
+# Housing Improvement Regulations 1947
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1947/200/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1947/200** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 25 September 2025 | [Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a011a59b2d2b7b50ee0358588fc018c43f24c4d/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a011a59b2d2b7b50ee0358588fc018c43f24c4d) |  |
+| 15 November 2021 | [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/33a6d5e58f28506a848614d824b4c85c97e3740f/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33a6d5e58f28506a848614d824b4c85c97e3740f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b78ef8561401b7a7732b87961d2b6d45c17bbf47..ce7919f410a8840476865416c85fa9c1cd2d34e0) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ec0a4715242773e2f90022abbba30b1d3e19bc2/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ec0a4715242773e2f90022abbba30b1d3e19bc2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fae1b52578f4b568e9d7067be2e16be944ba28f5..ce7919f410a8840476865416c85fa9c1cd2d34e0) |
+| 1 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30437d99191e9086ad8affb2bf8d61b975468de0/secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9e291f1cadde725c15ee907842bb1bb2ff2f363..ce7919f410a8840476865416c85fa9c1cd2d34e0) |

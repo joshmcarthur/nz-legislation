@@ -1,0 +1,15 @@
+# Auckland City Council (St Heliers Bay Reserve) Act 1995
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/local/1995/4/en/latest/) · [All legislation](../../../README.md)
+
+**1995 No 4** · In force. On `main`
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 23 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cbabad20abd543c2686e154497e70eee968137d/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cbabad20abd543c2686e154497e70eee968137d) |  |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4da3d2fa9e2391ce6cfc9d4ef8a1ea72a848fdf1/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4da3d2fa9e2391ce6cfc9d4ef8a1ea72a848fdf1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5e012344160fb78b03dcf3e9c73df1b502b5818..03ad7006a3c527abe3bddcc04324c246858ae54f) |
+| 1 November 2010 | [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1caa4f2f0124d6f48ff765ab43b4a38c00e453a/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a1caa4f2f0124d6f48ff765ab43b4a38c00e453a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/18441f65f51d13843526abab971dcb80e9c70882..03ad7006a3c527abe3bddcc04324c246858ae54f) |
+| 26 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/445554c0814e0eac0d0bb6d93b2ad606793de783/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/445554c0814e0eac0d0bb6d93b2ad606793de783) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06c4d8b4d4ee22245e74db8001c0b375dfddf8dc..03ad7006a3c527abe3bddcc04324c246858ae54f) |
+| 25 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a55db161af098d4b60036036b9dbfd1c61db7732/act/local/1995/4-auckland-city-council-st-heliers-bay-reserve-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6efe21d253a7479b880c4164970381dc563a438..03ad7006a3c527abe3bddcc04324c246858ae54f) |

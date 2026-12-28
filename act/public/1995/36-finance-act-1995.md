@@ -1,0 +1,11 @@
+# Finance Act 1995
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1995/36-finance-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/36-finance-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/36-finance-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/36/en/latest/) · [All legislation](../../../README.md)
+
+**1995 No 36** · In force. On `main` · The Treasury
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16e45ee575a0a959c87ecf4158337ee818e6bf53/act/public/1995/36-finance-act-1995.md) | first version |  |

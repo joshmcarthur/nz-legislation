@@ -1,0 +1,11 @@
+# Customs Export Prohibition Amendment Order 1999
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7b23c6f954f8a1a7de0810024a261926b8abd1ff/270-customs-export-prohibition-amendment-order-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/270-customs-export-prohibition-amendment-order-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/270/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1999/270** · Ended on 1 October 2002. Not on `main` · New Zealand Customs Service
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b23c6f954f8a1a7de0810024a261926b8abd1ff/270-customs-export-prohibition-amendment-order-1999.md) | first version |  |

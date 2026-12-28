@@ -1,0 +1,11 @@
+# Married Women's Property Act 1908
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9fba33915a36dc39a25b3b4939b5714d723f3eef/114-married-womens-property-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/114-married-womens-property-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/114/en/latest/) · [All legislation](../../../README.md)
+
+**1908 No 114** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa7eada907118e705d8365f0b703c1b223fe9913/act/public/1908/114-married-womens-property-act-1908.md) | first version |  |

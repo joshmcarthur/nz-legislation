@@ -1,0 +1,17 @@
+# Wildlife Regulations 1955
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/28/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1955/28** · In force. On `main` · Department of Conservation
+
+## 5 versions
+
+> There is no text between 25 January 2005 and 1 July 2013. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Legislation Act (Sub-delegated Secondary Legislation) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/248-legislation-act-sub-delegated-secondary-legislation-regulations-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b8db265680f122de16ed0b401223ee3b395b75/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0b8db265680f122de16ed0b401223ee3b395b75) |  |
+| 25 June 2021 | [Wildlife Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/129-wildlife-amendment-regulations-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aea05e6b18cd154bf731126aadddb300868d8a08/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aea05e6b18cd154bf731126aadddb300868d8a08) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/031cc656780048da685a751edc5e378bf7794468..8eec19b42b73a6eee69efa93b21ee6177011079d) |
+| 3 February 2020 | [Conservation (Infringement Offences in Regulations) Amendment Regulations 2019](../../../secondary-legislation/pco-drafted/2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a988d97e6410f59a67f63440c3366ae33b83bad3/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a988d97e6410f59a67f63440c3366ae33b83bad3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/39522a4dfe565c7f61b0b2edfd3ce3f3c2cb29e1..8eec19b42b73a6eee69efa93b21ee6177011079d) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c65ec680c89a1053bf1d2b56064d925e9fda476/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c65ec680c89a1053bf1d2b56064d925e9fda476) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c1fea49c3e28fe37716df5c5de0a7af82aef468..8eec19b42b73a6eee69efa93b21ee6177011079d) |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7fe6df55b487d200cf4afa32887d8da385ddae9/secondary-legislation/pco-drafted/1955/28-wildlife-regulations-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/166ddf945cc7385f6ff048573aaf93fb9786c6fa..8eec19b42b73a6eee69efa93b21ee6177011079d) |

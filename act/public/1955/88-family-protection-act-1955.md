@@ -1,0 +1,22 @@
+# Family Protection Act 1955
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1955/88-family-protection-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/88-family-protection-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/88-family-protection-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/88/en/latest/) · [All legislation](../../../README.md)
+
+**1955 No 88** · In force. On `main` · Ministry of Justice
+
+## 6 versions
+
+> There is no text between 26 October 1955 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 February 2021 | [Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/00f7920effeca365014db8539b910611cc47b6dd/act/public/1955/88-family-protection-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00f7920effeca365014db8539b910611cc47b6dd) |  |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md)<br>[Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20392e22755eb9465390af2e5a1bc7c08f651fa0/act/public/1955/88-family-protection-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20392e22755eb9465390af2e5a1bc7c08f651fa0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f99ba1974777bf2a3e4cf4e9c37c030e168c13f..1928a5a0ed4cb670afb38d58d0c0a4ff07492447) |
+| 18 October 2016 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/44b1cdc639fd59e54a60e57b3938875c6037d652/act/public/1955/88-family-protection-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44b1cdc639fd59e54a60e57b3938875c6037d652) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b73b1d7ea8dfb8a326c8d6e4a7ac9fdef98975c..1928a5a0ed4cb670afb38d58d0c0a4ff07492447) |
+| 18 May 2009 | [Family Protection Amendment Act 2008](../../../act/public/2008/80-family-protection-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ebc0e94c5825fd41c7ae59fa09099ecb53d0c6d/act/public/1955/88-family-protection-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ebc0e94c5825fd41c7ae59fa09099ecb53d0c6d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c3c1b0964e278f1505150842386448d59032f04..1928a5a0ed4cb670afb38d58d0c0a4ff07492447) |
+| 3 September 2007 | [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md)<br>[Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md)<br>[Family Protection Amendment Act 1991](../../../act/public/1991/65-family-protection-amendment-act-1991.md)<br>[Family Protection Amendment Act 2001](../../../act/public/2001/8-family-protection-amendment-act-2001.md)<br>[Berryfruit Levy Act 1967](../../../act/public/1967/47-berryfruit-levy-act-1967.md)<br>and 7 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c79be68e8a9b072dd90ec87ff290e1785076274/act/public/1955/88-family-protection-act-1955.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c79be68e8a9b072dd90ec87ff290e1785076274) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/154f9deb6d5427d6e9bc7a6bb699afbb4caf5cd9..1928a5a0ed4cb670afb38d58d0c0a4ff07492447) |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7052976263d7318b8a99f5878e321a665ed42fe/act/public/1955/88-family-protection-act-1955.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca920f7744661a82698d806ff2a4371695427f68..1928a5a0ed4cb670afb38d58d0c0a4ff07492447) |
+
+## What this law changed (1)
+
+- 3 September 2007: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c32c8bc90b38506ff6bcb8f6331a6186f1978d1a))

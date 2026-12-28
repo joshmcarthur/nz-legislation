@@ -1,0 +1,11 @@
+# Law Practitioners Amendment Act 1969
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85d9f6bc32414d7df3f50305371fdc7a130b97c0/88-law-practitioners-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/88-law-practitioners-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/88/en/latest/) · [All legislation](../../../README.md)
+
+**1969 No 88** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 23 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c634ee9aa19bf0561394a3a0332877f8fb08948/act/public/1969/88-law-practitioners-amendment-act-1969.md) | first version |  |

@@ -1,0 +1,14 @@
+# Otago Regional Council (Kuriwao Endowment Lands) Act 1994
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/local/1994/4/en/latest/) · [All legislation](../../../README.md)
+
+**1994 No 4** · In force. On `main`
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b73acc82be0deadbf1fb28fcf943be8399af5acf/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b73acc82be0deadbf1fb28fcf943be8399af5acf) |  |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/660ff1a5ce67189b21009cd108db547ea6d08739/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/660ff1a5ce67189b21009cd108db547ea6d08739) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a7aeb1b010d28fc9ab84d7ef213e1811a142276..d7d34866c8c5299f709a0ba7262670a1db2c5d7f) |
+| 1 June 2002 | [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](../../../act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md)<br>[Rating Valuations Act 1998](../../../act/public/1998/69-rating-valuations-act-1998.md)<br>[Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/18120f6d622a792ad780549d4956f433017d63f8/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18120f6d622a792ad780549d4956f433017d63f8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ff02ae7a089f415ad823fe69796fc9a674c986f..d7d34866c8c5299f709a0ba7262670a1db2c5d7f) |
+| 16 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b860f374bef8d21beaeb17c5f0f1068f5346fde/act/local/1994/4-otago-regional-council-kuriwao-endowment-lands-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bff57204f07cea1540348c023d6b4ed65a9ed86a..d7d34866c8c5299f709a0ba7262670a1db2c5d7f) |

@@ -1,0 +1,21 @@
+# Trade (Safeguard Measures) Act 2014
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/66-trade-safeguard-measures-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/66/en/latest/) · [All legislation](../../../README.md)
+
+**2014 No 66** · In force. On `main` · Ministry of Business, Innovation, and Employment
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 May 2024 | [European Union Free Trade Agreement Legislation Amendment Act 2024](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/26f3fe127b3fefb462d612a259c947d102b32942/act/public/2014/66-trade-safeguard-measures-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26f3fe127b3fefb462d612a259c947d102b32942) |  |
+| 12 April 2022 | [Te Ture mō te Hararei Tūmatanui o te Kāhui o Matariki 2022](../../../act/public/2022/14-te-ture-mo-te-hararei-tumatanui-o-te-kahui-o-matariki-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/807a88a037d6a8a1043cc9d363bee2ff083948b0/act/public/2014/66-trade-safeguard-measures-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/807a88a037d6a8a1043cc9d363bee2ff083948b0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61b376485d2e97eb08ca551948aeab6862694e22..21e244a3663ac9a3fd6b34d441db5d0ab24ec3fb) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/95972ac508d1fe266a0d82ee9ebc82d7b0814e36/act/public/2014/66-trade-safeguard-measures-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95972ac508d1fe266a0d82ee9ebc82d7b0814e36) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c067f75947f2f75d8dee97049862c0b0af40e868..21e244a3663ac9a3fd6b34d441db5d0ab24ec3fb) |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4b1ed868c849ffc0659dc3e6a8c81a9f31ae2ac/act/public/2014/66-trade-safeguard-measures-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4b1ed868c849ffc0659dc3e6a8c81a9f31ae2ac) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5077e8618fe93a0e609a284885942a3eba61107f..21e244a3663ac9a3fd6b34d441db5d0ab24ec3fb) |
+| 29 November 2017 | [Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017](../../../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa481db7a409cc8e6805bd0728c0a04459b987d9/act/public/2014/66-trade-safeguard-measures-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa481db7a409cc8e6805bd0728c0a04459b987d9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f81b3a976779015d3a2788b4f88cb14e11f9a5d..21e244a3663ac9a3fd6b34d441db5d0ab24ec3fb) |
+| 11 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84452ad723e7ae79b8b4ce82a0775f39d3042d4d/act/public/2014/66-trade-safeguard-measures-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/72902b561895545c6f56068976a1e0ed904e0eeb..21e244a3663ac9a3fd6b34d441db5d0ab24ec3fb) |
+
+## What this law changed (2)
+
+- 12 November 2014: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/241bbcee59f53fc3d2036e176380ef0e5f9daf51))
+- 12 November 2014: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2b4f88fd4c2f4baae6e6b7df904bfd03b162825))

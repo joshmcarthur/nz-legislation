@@ -1,0 +1,11 @@
+# Electoral Amendment Act Commencement Order 2002
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/55/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2002/55** · In force. On `main` · Ministry of Justice
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7158800c399411c86df813262f838c01f7bf3f3b/secondary-legislation/pco-drafted/2002/55-electoral-amendment-act-commencement-order-2002.md) | first version |  |

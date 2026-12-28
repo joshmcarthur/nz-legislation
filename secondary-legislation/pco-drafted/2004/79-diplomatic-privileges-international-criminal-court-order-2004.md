@@ -1,0 +1,14 @@
+# Diplomatic Privileges (International Criminal Court) Order 2004
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/79/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2004/79** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/448add7cd7f066ca93244760e3538a092f4a7fa0/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/448add7cd7f066ca93244760e3538a092f4a7fa0) |  |
+| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3add1f403ce61c44ee13f5eab79eefeb823547ac/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3add1f403ce61c44ee13f5eab79eefeb823547ac) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad678c17910fac3c4940b43f938abf1dbbebbffc..8aafdf20b4bb69fb622e0a395308f7ff726bba77) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c8114bc33ab95912bef7643d1f4c6c7cfba6e82/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c8114bc33ab95912bef7643d1f4c6c7cfba6e82) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f246db572a90ef74848ace1a6dac8ce6320c3000..8aafdf20b4bb69fb622e0a395308f7ff726bba77) |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d57a3777a93c5ffd2d8d8cdc3da91a8bd0daff9/secondary-legislation/pco-drafted/2004/79-diplomatic-privileges-international-criminal-court-order-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3add208f956d26eb4a56b9580a58ee65eabc3541..8aafdf20b4bb69fb622e0a395308f7ff726bba77) |

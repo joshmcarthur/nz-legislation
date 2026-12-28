@@ -1,0 +1,16 @@
+# Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/61/en/latest/) · [All legislation](../../../README.md)
+
+**2015 No 61** · In force. On `main` · Ministry of Social Development
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 24 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bdd563513bf576a3402e29e1a60b607a613ccc6/act/public/2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md) | first version |  |
+
+## What this law changed (2)
+
+- 1 July 2015: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69e5521d05d700d3e06fe9de21ef0237cf2d02a5))
+- 1 July 2015: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01d3718655beef30b5f59ea7ba22abd7e1f04487))

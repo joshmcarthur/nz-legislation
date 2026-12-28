@@ -1,0 +1,11 @@
+# Animal Remedies Regulations 1980
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d460309db8e8fcaf6c02405d3770ebac687ff6b4/145-animal-remedies-regulations-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1980/145-animal-remedies-regulations-1980.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1980/145/en/latest/) · [All legislation](../../../README.md)
+
+**SR 1980/145** · Ended on 6 November 2008. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d460309db8e8fcaf6c02405d3770ebac687ff6b4/145-animal-remedies-regulations-1980.md) | first version |  |

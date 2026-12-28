@@ -1,0 +1,11 @@
+# Fire Services Amendment Act 1959
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4be6a7551d54905568d17f79e45ea32dc5cf5c1c/28-fire-services-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/28-fire-services-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/28/en/latest/) · [All legislation](../../../README.md)
+
+**1959 No 28** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa071e5ede8d96e77a48cf56a7f92976bbc8ced2/act/public/1959/28-fire-services-amendment-act-1959.md) | first version |  |

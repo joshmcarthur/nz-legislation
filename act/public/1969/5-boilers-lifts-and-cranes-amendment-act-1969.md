@@ -1,0 +1,11 @@
+# Boilers, Lifts, and Cranes Amendment Act 1969
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0777e634ea1e2df63930ad2a1ce8c471007266f4/5-boilers-lifts-and-cranes-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/5-boilers-lifts-and-cranes-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/5/en/latest/) · [All legislation](../../../README.md)
+
+**1969 No 5** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 22 July 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eadf0654ba9b2bfd36f3a0eafefe6baccad25076/act/public/1969/5-boilers-lifts-and-cranes-amendment-act-1969.md) | first version |  |

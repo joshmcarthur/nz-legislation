@@ -1,0 +1,11 @@
+# Deceased Persons' Estates Duties Act 1881 Amendment Act 1885
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54ead0900bc40b523fc78af8b0a382cd7015417f/21-deceased-persons-estates-duties-act-1881-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/21-deceased-persons-estates-duties-act-1881-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/21/en/latest/) · [All legislation](../../../README.md)
+
+**1885 No 21** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 11 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09906def95f4a225e3479ac16928a4c3e3ccfa59/act/public/1885/21-deceased-persons-estates-duties-act-1881-amendment-act-1885.md) | first version |  |

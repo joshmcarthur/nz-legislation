@@ -1,0 +1,11 @@
+# Selwyn Plantation Board Amendment Act 1977
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec18082cce73c65a7adf8246777eb761371b5eb1/9-selwyn-plantation-board-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1977/9-selwyn-plantation-board-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/local/1977/9/en/latest/) · [All legislation](../../../README.md)
+
+**1977 No 9** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 16 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9349157d668e1ac6e517b71b788cf51246120e0f/act/local/1977/9-selwyn-plantation-board-amendment-act-1977.md) | first version |  |

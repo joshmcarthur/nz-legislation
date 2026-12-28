@@ -1,0 +1,11 @@
+# Shops and Offices Amendment Act 1965
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dae9b0bf9a2d9b75d7dd58d8a1eac4ee428bd2c8/8-shops-and-offices-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/8-shops-and-offices-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/8/en/latest/) · [All legislation](../../../README.md)
+
+**1965 No 8** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 10 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b802e494c5e64985433e903f4c6b5078772ba8e4/act/public/1965/8-shops-and-offices-amendment-act-1965.md) | first version |  |

@@ -1,0 +1,30 @@
+# Te Ture mō Te Reo Māori 2016
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/latest/) · [All legislation](../../../README.md)
+
+**2016 No 17** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 5 April 2023 | [Coroners Amendment Act 2023](../../../act/public/2023/8-coroners-amendment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d4a2c585c476ef85454ae1ee86ba2bd7963804f/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d4a2c585c476ef85454ae1ee86ba2bd7963804f) |  |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/275196f17bd018732d7ff513caef299c1260d0ff/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/275196f17bd018732d7ff513caef299c1260d0ff) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da7bc48b588f3c7bb56ed8e154d415ef5d3d80fd..9eab2460a5ddc47ae9a79a0227cc330ab72eb7a1) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a5428e75c6fa2042ca385528e72a3875005307/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8a5428e75c6fa2042ca385528e72a3875005307) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5082e457d294a1d9911fa1e558fbced213e70ef7..9eab2460a5ddc47ae9a79a0227cc330ab72eb7a1) |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1a75663b02a0ca14f5ee32098a5c1186180c5a3/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1a75663b02a0ca14f5ee32098a5c1186180c5a3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22e0b6970d1413e9ebfbc173141c584c19f0d664..9eab2460a5ddc47ae9a79a0227cc330ab72eb7a1) |
+| 29 April 2016 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be558832f40ccaa217ace81392322cd9f4236acc/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be558832f40ccaa217ace81392322cd9f4236acc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/026649343ad801039f3a134885fa34cbce25faf1..9eab2460a5ddc47ae9a79a0227cc330ab72eb7a1) |
+| 29 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36eef01ac4807a955aa942d518585a3b216c5c54/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b9d4bddae7fd30c87a08c53779804fd2d3c1fc8a..9eab2460a5ddc47ae9a79a0227cc330ab72eb7a1) |
+
+## What this law changed (11)
+
+- 30 April 2016: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de23f785d9bc155ccfbf9fa2276bae8e48fbb49b))
+- 30 April 2016: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5253d87f2f6391e2a8530fc67a451c7a66193430))
+- 30 April 2016: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97b4c349eaf2e695519c710c5a7f2fe03de11724))
+- 30 April 2016: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/415edfe586bb9071a39ab88265f5efb4ce1538af))
+- 30 April 2016: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20a900998e8df1db289b69f95f4bc65e7b2e1779))
+- 30 April 2016: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5a889ce4d9f7db60c53ec08193823d2b593282d))
+- 30 April 2016: [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ef7a9f3bc0fb7cb6d055fe8474c0275131595a7))
+- 30 April 2016: [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/120a7a2af6369b63d8f4ce442b8bf31600e73d3c))
+- 30 April 2016: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7f45daadb5f5482dfb848ff081babfc58d2eb9a))
+- 30 April 2016: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e398bd0bd6d91f6f5bd4c8962c17f97e6a4c661))
+- 30 March 2017: [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../../../act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8cc0d0377aa3fc9d4ff298a4efa964063f31f05))

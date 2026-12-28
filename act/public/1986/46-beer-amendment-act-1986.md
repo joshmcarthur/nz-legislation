@@ -1,0 +1,11 @@
+# Beer Amendment Act 1986
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04d3d6ac1c36cb8e41d1f078ea020691513e9ca1/46-beer-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/46-beer-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/46/en/latest/) · [All legislation](../../../README.md)
+
+**1986 No 46** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 14 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6da9a0622453c5c28c755a8a6744810ccba51623/act/public/1986/46-beer-amendment-act-1986.md) | first version |  |

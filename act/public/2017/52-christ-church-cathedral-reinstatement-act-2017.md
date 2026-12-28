@@ -1,0 +1,15 @@
+# Christ Church Cathedral Reinstatement Act 2017
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/52/en/latest/) · [All legislation](../../../README.md)
+
+**2017 No 52** · In force. On `main` · The Treasury
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 13 November 2025 | [Parliament (Repeals and Amendments) Act 2025](../../../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/12991e63ec69977985b7180f8b5fa8b91bca3b24/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12991e63ec69977985b7180f8b5fa8b91bca3b24) |  |
+| 23 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f989e92c6d7578214ed8852e24c47d67157ead28/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f989e92c6d7578214ed8852e24c47d67157ead28) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da0bf7a207eb4438e158050f35cc70f1d267008a..0fe2365ba6150bac6e5af5dab5221051afeddef9) |
+| 24 August 2023 | [Natural and Built Environment Act 2023](../../../act/public/2023/46-natural-and-built-environment-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/08992b08d40c39867954a16716537b0f18882a61/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/08992b08d40c39867954a16716537b0f18882a61) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b056708fcaf1e14ef1e1896ebf3506ffcf987736..0fe2365ba6150bac6e5af5dab5221051afeddef9) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/69ca828c44e427f24ea97bedad5b0a2ace4b98d8/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69ca828c44e427f24ea97bedad5b0a2ace4b98d8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f606d2b02184f7d70b1764ac48d4bdad0261590a..0fe2365ba6150bac6e5af5dab5221051afeddef9) |
+| 21 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55fb1fef6b47412761ade5a8caeb399f6dec003f/act/public/2017/52-christ-church-cathedral-reinstatement-act-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53ad7331eda7b126c02498bc93020be3d08a449d..0fe2365ba6150bac6e5af5dab5221051afeddef9) |

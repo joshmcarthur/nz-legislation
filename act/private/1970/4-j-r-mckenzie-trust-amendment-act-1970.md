@@ -1,0 +1,11 @@
+# J. R. McKenzie Trust Amendment Act 1970
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0316229c50cc62147dc660eae71c0c05a5d1174a/4-j-r-mckenzie-trust-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1970/4-j-r-mckenzie-trust-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/private/1970/4/en/latest/) · [All legislation](../../../README.md)
+
+**1970 No 4** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370f9e96c0ae118912420054ea2680a58b2819f9/act/private/1970/4-j-r-mckenzie-trust-amendment-act-1970.md) | first version |  |

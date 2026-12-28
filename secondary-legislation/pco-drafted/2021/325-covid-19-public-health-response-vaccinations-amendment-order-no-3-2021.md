@@ -1,0 +1,11 @@
+# COVID-19 Public Health Response (Vaccinations) Amendment Order (No 3) 2021
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9acdcbfd4d85a224c81cc92999f64e08f2b70f3b/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/325/en/latest/) · [All legislation](../../../README.md)
+
+**LI 2021/325** · Ended on 26 September 2022. Not on `main` · Ministry of Health
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 26 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9acdcbfd4d85a224c81cc92999f64e08f2b70f3b/325-covid-19-public-health-response-vaccinations-amendment-order-no-3-2021.md) | first version |  |

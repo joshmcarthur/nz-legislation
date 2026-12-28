@@ -1,0 +1,14 @@
+# Biosecurity (Meat and Food Waste for Pigs) Regulations 2005
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/150/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2005/150** · In force. On `main` · Ministry for Primary Industries
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 March 2016 | [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca0af7ad0952dd23957c9e2334314ccf95e55834/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca0af7ad0952dd23957c9e2334314ccf95e55834) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b21363ceee5ae4886e8b788b55850df5d29fe58/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9b21363ceee5ae4886e8b788b55850df5d29fe58) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9bb1dfcdc5b82092c043c266bd61de652808df1..06ca31950222813b2abc13b8f9ab8b8aed3c3952) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3cc9f97b0db580ddff281739e3db83217f955eb/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3cc9f97b0db580ddff281739e3db83217f955eb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ad04662f1a9076c6400388bc0ea5e5ea42fb95d..06ca31950222813b2abc13b8f9ab8b8aed3c3952) |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff45645b8c4ba467daae66fe42af29b35e6be1be/secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cadf11e30093719c4cd9928a26f2dab71703588..06ca31950222813b2abc13b8f9ab8b8aed3c3952) |

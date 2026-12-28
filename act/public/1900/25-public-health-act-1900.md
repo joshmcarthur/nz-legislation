@@ -1,0 +1,11 @@
+# Public Health Act 1900
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1f8a3725610c5dda2ff8a6c7eef03d9402a1a4a/25-public-health-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/25-public-health-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/25/en/latest/) · [All legislation](../../../README.md)
+
+**1900 No 25** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 13 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c0da93d7090927c880530fcfde0e04ce6f4ccb8/act/public/1900/25-public-health-act-1900.md) | first version |  |

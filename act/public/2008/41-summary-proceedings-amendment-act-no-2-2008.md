@@ -1,0 +1,38 @@
+# Summary Proceedings Amendment Act (No 2) 2008
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/41/en/latest/) · [All legislation](../../../README.md)
+
+**2008 No 41** · In force. On `main` · Ministry of Justice
+
+## 4 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 July 2013 | [Summary Proceedings Amendment Act (No 2) 2011](../../../act/public/2011/94-summary-proceedings-amendment-act-no-2-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b50e1e768c3acd93920ddfc89f85ab7c0a14cc50/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b50e1e768c3acd93920ddfc89f85ab7c0a14cc50) |  |
+| 1 October 2010 | [Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010](../../../act/public/2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b8ea53867603148cbcbf416791aaddc97de389c/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b8ea53867603148cbcbf416791aaddc97de389c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a58faa1d32a1e4f3407e051e892fed41d05684ec..517bcda7cf4a7947a05c6ed3497e8014d0c21ec8) |
+| 29 June 2009 | [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/578f78fac5d1485b6e877d4afec28cd1f563bcb1/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/578f78fac5d1485b6e877d4afec28cd1f563bcb1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb4d9cf9a9caaa2c776172841a4b5c3984f17200..517bcda7cf4a7947a05c6ed3497e8014d0c21ec8) |
+| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ffcb6988a6c67c7ecfad313de84ed65020b83b0/act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6e38a5c51bcf72ced22a1ae8f237cc00a524918..517bcda7cf4a7947a05c6ed3497e8014d0c21ec8) |
+
+## What this law changed (21)
+
+- 26 June 2008: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53c6df6bf73b23a3509fd0d9d583a7cc463a6f24))
+- 29 June 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7376e442427ae8eee4a74a72518069635d6c7e4d))
+- 29 June 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46cab51b233954bd7c02977070604018986b1aaa))
+- 29 June 2009: [Costs in Criminal Cases Act 1967](../../../act/public/1967/129-costs-in-criminal-cases-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0b28f64aee2cb316d032c3519e1cafecd11e458))
+- 29 June 2009: [Summary Proceedings Amendment Act 1976](../../../act/public/1976/169-summary-proceedings-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e0c4ef7598dca0add2b340e14c08fb38dc2fbc7))
+- 29 June 2009: [Summary Proceedings Amendment Act (No 4) 1985](../../../act/public/1985/162-summary-proceedings-amendment-act-no-4-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfa44db58b0818ba1f4b12b686e9b0ee33d21274))
+- 29 June 2009: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b007bc2ce39ac719227e465a47fa317b1006cd0a))
+- 29 June 2009: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36e19b81cc1918835c714aad8c14b2b1a15f743f))
+- 29 June 2009: [Summary Proceedings Amendment Act 1993](../../../act/public/1993/47-summary-proceedings-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bce99363572d09f3d8e10775fa374a5c9c8ab7bb))
+- 29 June 2009: [Crimes Amendment Act (No 2) 1995](../../../act/public/1995/68-crimes-amendment-act-no-2-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7879577ce235240fc75b279861e6f3a031af4bae))
+- 29 June 2009: [Summary Proceedings Amendment Act (No 2) 1996](../../../act/public/1996/146-summary-proceedings-amendment-act-no-2-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ac2327b50fa3e4f761ae30abb11d4b443f19403))
+- 29 June 2009: [Summary Proceedings Amendment Act 1998](../../../act/public/1998/61-summary-proceedings-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed64ccdc38de5b2a38d7bd0e3c5dd13a5fe904f9))
+- 29 June 2009: [Summary Proceedings Amendment Act (No 2) 1998](../../../act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01db01121bae1a0dcd02806a8300c37ca6daf89d))
+- 29 June 2009: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ab547a052740cb1a36dc03a5c926d667ba27cba))
+- 29 June 2009: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b14cdba732357e07f16028ef98f1ad5e773c5567))
+- 29 June 2009: [International Crimes and International Criminal Court Act 2000](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e58c0b8a97112adbbc11217164d6430dcd23e145))
+- 29 June 2009: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3fdf7fe5079531f7f50724bd73f68014f452623))
+- 29 June 2009: [Summary Proceedings Amendment Act 2000](../../../act/public/2000/82-summary-proceedings-amendment-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0076dbbca8756e62f9b2746db285b16b9e33a5cf))
+- 29 June 2009: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/227cc21b35dc038cfb08b5580f91aada3ddba4fd))
+- 29 June 2009: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eedd58c89aa4ad6f22dc1395e67f17bf26065c21))
+- 29 June 2009: [Costs in Criminal Cases Regulations 1987](../../../secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e59a419b966b30a96668e2d34976f2ab34becbc))

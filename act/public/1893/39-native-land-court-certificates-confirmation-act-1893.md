@@ -1,0 +1,11 @@
+# Native Land Court Certificates Confirmation Act 1893
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bd1db9cacd81b27591e3ecaa0a07e9ccafdac21/39-native-land-court-certificates-confirmation-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/39-native-land-court-certificates-confirmation-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/39/en/latest/) · [All legislation](../../../README.md)
+
+**1893 No 39** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2f764317039a8d634b3202724476df7dfe51f00/act/public/1893/39-native-land-court-certificates-confirmation-act-1893.md) | first version |  |

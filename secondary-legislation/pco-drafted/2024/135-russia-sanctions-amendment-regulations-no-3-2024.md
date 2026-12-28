@@ -1,0 +1,15 @@
+# Russia Sanctions Amendment Regulations (No 3) 2024
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2024/135-russia-sanctions-amendment-regulations-no-3-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/135-russia-sanctions-amendment-regulations-no-3-2024.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2024/135-russia-sanctions-amendment-regulations-no-3-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/135/en/latest/) · [All legislation](../../../README.md)
+
+**SL 2024/135** · In force. On `main` · Ministry of Foreign Affairs and Trade
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 8 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f15cf45b73acbda12944d15e6031925417b8a59e/secondary-legislation/pco-drafted/2024/135-russia-sanctions-amendment-regulations-no-3-2024.md) | first version |  |
+
+## What this law changed (1)
+
+- 12 July 2024: [Russia Sanctions Regulations 2022](../../../secondary-legislation/pco-drafted/2022/74-russia-sanctions-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab7bd211f38299e762263ebb7739d82b78ce2505))

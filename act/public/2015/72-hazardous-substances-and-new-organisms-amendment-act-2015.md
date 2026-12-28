@@ -1,0 +1,35 @@
+# Hazardous Substances and New Organisms Amendment Act 2015
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/72/en/latest/) · [All legislation](../../../README.md)
+
+**2015 No 72** · In force. On `main` · Ministry for Cities, Environment, Regions, and Transport
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 December 2017 | Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2017 | [text](https://github.com/joshmcarthur/nz-legislation/blob/8581804edb9326468f42d49de05b3fe610c70d5a/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8581804edb9326468f42d49de05b3fe610c70d5a) |  |
+| 1 July 2016 | Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/194746192dc36edfe160a06959a0ebaafd5e58e4/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/194746192dc36edfe160a06959a0ebaafd5e58e4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/48ef63594adebac147d5d82588ffed3b3707e508..197dfdf3e37a4f8e922ae473bea25523b22f1936) |
+| 4 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46689cf299650b3bf821381abea829a6ea1da897/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6789a23b90fdc4ed84d94edc7e90fbbbcfc2502a..197dfdf3e37a4f8e922ae473bea25523b22f1936) |
+
+## What this law changed (19)
+
+- 5 September 2015: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a36a8801d2ce48d1771bbd9e0d89cc20d49b73e))
+- 1 July 2016: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3df631b3011e266dc0fe53d9235f6e11860e4ec5))
+- 1 December 2017: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2823976446d1157a19786be994835e3628c4bf6b))
+- 1 December 2017: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33f3fd703d6a2ba825b262ec0cdaa127e5699905))
+- 1 December 2017: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/835a0159f94e2102aff6d8d2a282b4be061e88f5))
+- 1 December 2017: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7aa5db7680599f25d0061bc96a547cf3d121a76))
+- 1 December 2017: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e51d6b2f28f95d4ff76eb51203173e50ed154030))
+- 1 December 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c73e718a881768cd54001ea79a82c14f284b44f5))
+- 1 December 2017: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89f3509043d9ae76a43d65f0130cb1cd09b99bcb))
+- 1 December 2017: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99fc51a809a5cf964353318b24860c1fa6e54714))
+- 1 December 2017: [Auckland International Airport By-laws Approval Order 1989](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea083fb1d5de0a17162e9e4f7e0b2b5ef16424cb))
+- 1 December 2017: [Christchurch International Airport By-laws Approval Order 1989](../../../secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a29d5067cf8402a01991830556f832969a903f4a))
+- 1 December 2017: [Hazardous Substances (Fireworks) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/121-hazardous-substances-fireworks-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f1f01093b741ae674274b18a2bd057223c78b37))
+- 1 December 2017: [Palmerston North International Airport Bylaws Approval Order 2003](../../../secondary-legislation/pco-drafted/2003/144-palmerston-north-international-airport-bylaws-approval-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ea9dd9207f381b1f9dc48ab9386b0150513eb0e))
+- 1 December 2017: [Far North Holdings Limited Bylaws Approval Order 2005](../../../secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c2ab27d5054722d6bfc70e6f3d92d418ba87545))
+- 1 December 2017: [Dunedin International Airport Bylaws Approval Order 2005](../../../secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3ab302e551da055f5476cb65427b66b6ba2581f))
+- 1 December 2017: [Nelson Airport Bylaws Approval Order 2007](../../../secondary-legislation/pco-drafted/2007/361-nelson-airport-bylaws-approval-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/039f14cbf04729b6b0b85af8c413fd9aefc9e4d1))
+- 1 December 2017: [Hawke's Bay Airport Bylaws Approval Order 2009](../../../secondary-legislation/pco-drafted/2009/217-hawkes-bay-airport-bylaws-approval-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3941f03a8b7197c3fc82eb64b79c22fd5c745005))
+- 1 December 2017: [Queenstown Airport Bylaws Approval Order 2009](../../../secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57075e63c3cbe8848b135dfcaeb5b8db8907b769))

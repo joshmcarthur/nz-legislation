@@ -1,0 +1,13 @@
+# Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/310/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2008/310** · In force. On `main` · Ministry of Justice
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 30 January 2021 | [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2afe693c48d1d73572becf3b7c17480eae8d726c/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2afe693c48d1d73572becf3b7c17480eae8d726c) |  |
+| 16 March 2017 | [Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/024aef7f9be97171e678a6c80c6ee3ec94955e68/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/024aef7f9be97171e678a6c80c6ee3ec94955e68) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/89feff59af74699e6caca5c61c9cbce21311a877..1cfdd579cc66386dc1c723f37c6b45eac81ce910) |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1d41a085c84314f90a952e4f12c56e6367510b8/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9d2341ebe49d54e1eb649c0744d8cd01f8d65b5..1cfdd579cc66386dc1c723f37c6b45eac81ce910) |

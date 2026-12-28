@@ -1,0 +1,11 @@
+# Companies' Branch Registers Act 1886
+
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69e9f7fb01d9bd355052e20ae94d3fb37d68bd1d/29-companies-branch-registers-act-1886.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1886/29-companies-branch-registers-act-1886.md) · [Official version](https://www.legislation.govt.nz/act/public/1886/29/en/latest/) · [All legislation](../../../README.md)
+
+**1886 No 29** · Repealed. Not on `main`
+
+## 1 version
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 17 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b610a2d655df1a96e8f129bb71e4415b5e79d0/act/public/1886/29-companies-branch-registers-act-1886.md) | first version |  |

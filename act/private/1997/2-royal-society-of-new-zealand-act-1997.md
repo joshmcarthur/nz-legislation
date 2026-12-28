@@ -1,0 +1,15 @@
+# Royal Society of New Zealand Act 1997
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/2/en/latest/) · [All legislation](../../../README.md)
+
+**1997 No 2** · In force. On `main`
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3595dcd97ded6c790ff21e006842c979d2bae98f/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3595dcd97ded6c790ff21e006842c979d2bae98f) |  |
+| 1 April 2014 | [Financial Reporting (Amendments to Other Enactments) Act 2013](../../../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad39721baa0d74720e7c1ac9ba1a2491eb0c7707/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad39721baa0d74720e7c1ac9ba1a2491eb0c7707) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d8a864744874a188f2e4570209590258837a1f4..71f300565221d507c9a29aa04c38cb169d9c95bd) |
+| 3 March 2012 | [Royal Society of New Zealand Amendment Act 2012](../../../act/private/2012/1-royal-society-of-new-zealand-amendment-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/12e408bf0eec8ac2e9d6bc866963127a59f500bf/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12e408bf0eec8ac2e9d6bc866963127a59f500bf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22f1e5a7bf48bd58d7a9c93935b7e32b6bf89ed3..71f300565221d507c9a29aa04c38cb169d9c95bd) |
+| 15 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c1abc2714555408cf237607bbf378558bc51247/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c1abc2714555408cf237607bbf378558bc51247) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9559098ce2dd9a584fb8764eb89a890fbed2463..71f300565221d507c9a29aa04c38cb169d9c95bd) |
+| 14 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67f3c586f5bd6deee067f9b8ef9db91646adb8ea/act/private/1997/2-royal-society-of-new-zealand-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6f091e77660f85460fc7ef6d27e716891eba5e4..71f300565221d507c9a29aa04c38cb169d9c95bd) |

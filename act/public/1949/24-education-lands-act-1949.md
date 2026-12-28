@@ -1,0 +1,26 @@
+# Education Lands Act 1949
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1949/24-education-lands-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/24-education-lands-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/24-education-lands-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/24/en/latest/) · [All legislation](../../../README.md)
+
+**1949 No 24** · In force. On `main` · Ministry of Education
+
+## 5 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd2265772e0c7f571e9a400c30aa69c823a921a7/act/public/1949/24-education-lands-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd2265772e0c7f571e9a400c30aa69c823a921a7) |  |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f781be0aeda7ff5dd10c5a742234da11916016e/act/public/1949/24-education-lands-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f781be0aeda7ff5dd10c5a742234da11916016e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5a096e6d8339a4e9750c26bbe6acfdb7d220439..4ec68206ff49656a53a8f699560fb9dfffabe014) |
+| 5 August 2013 | [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5510f412bd9976d70f54afc52b58ff459a4bc04/act/public/1949/24-education-lands-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5510f412bd9976d70f54afc52b58ff459a4bc04) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/203f38699c9bd62c38f7016ba7ffdc8acc44999a..4ec68206ff49656a53a8f699560fb9dfffabe014) |
+| 17 May 2006 | [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md)<br>[Education Act 1989](../../../act/public/1989/80-education-act-1989.md)<br>[Education Act 1964](../../../act/public/1964/135-education-act-1964.md)<br>[Education Lands Amendment](../../../act/public/1991/141-education-lands-amendment.md)<br>[Education Lands Amendment Act 1975](../../../act/public/1975/12-education-lands-amendment-act-1975.md)<br>and 10 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/dac96b6bf6a9c1516f3570279e9702254fe99182/act/public/1949/24-education-lands-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dac96b6bf6a9c1516f3570279e9702254fe99182) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31a23668b3df8bf0678cef1a5c9290bdb6a2817d..4ec68206ff49656a53a8f699560fb9dfffabe014) |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69f7a226282421200f5888f43bfde3df8bf55a7d/act/public/1949/24-education-lands-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb7a8a9b33e784e6e1f44dcd1eefc04bb3668128..4ec68206ff49656a53a8f699560fb9dfffabe014) |
+
+## What this law changed (8)
+
+- 3 September 2007: [Akaroa High School Act 1881](../../../act/local/1881/16-akaroa-high-school-act-1881.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dc35b82ec48a40234854a188a2f7dad4dfd3e18))
+- 3 September 2007: [Napier High School Act 1882](../../../act/local/1882/11-napier-high-school-act-1882.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca951422d457c47e9def03a8d4a3b27e0bd8d085))
+- 3 September 2007: [Napier High School Act 1882](../../../act/local/1882/11-napier-high-school-act-1882.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca951422d457c47e9def03a8d4a3b27e0bd8d085))
+- 3 September 2007: [Westland High School Act 1883](../../../act/local/1883/7-hokitika-high-school-act-1883.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60502f477185d5bcf440093ecbc1ae585b8f1292))
+- 3 September 2007: [Gisborne High School Act 1885](../../../act/local/1885/8-gisborne-high-school-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fe956e60d53a3c67c363a99b3649b739d9c0369))
+- 3 September 2007: [Marlborough Colleges Act 1899](../../../act/local/1899/27-marlborough-high-school-act-1899.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87684e7da81f97e4e393bc5eda1306f5a2ebad25))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22](../../../act/public/1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cb41295c4b4ef3fcc045c654d81e02685371e18))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../../../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6e14ac136026c05c9f5ca6bec7bb8b8643a2992))

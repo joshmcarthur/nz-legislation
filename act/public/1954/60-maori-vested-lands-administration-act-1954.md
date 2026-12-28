@@ -1,0 +1,22 @@
+# Maori Vested Lands Administration Act 1954
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1954/60-maori-vested-lands-administration-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/60/en/latest/) · [All legislation](../../../README.md)
+
+**1954 No 60** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
+
+## 6 versions
+
+> There is no text between 29 September 1954 and 3 September 2007. The changes in that time show as one.
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5d81e2f692be96de715b81086f6b5af30187e7/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d5d81e2f692be96de715b81086f6b5af30187e7) |  |
+| 19 August 2013 | [Marriage (Definition of Marriage) Amendment Act 2013](../../../act/public/2013/20-marriage-definition-of-marriage-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8662d1b61134555059665fd618c13990b3dea3e0/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8662d1b61134555059665fd618c13990b3dea3e0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8d554e0a41d07fcb6235f1268e3e04b226d0d1fc..aae722320fac76b5521ec435f019fdcb607afb0b) |
+| 1 July 2009 | [Māori Trustee Amendment Act 2009](../../../act/public/2009/12-maori-trustee-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/128971a2b1e9aa3dbb67988180ff52fb3b343813/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/128971a2b1e9aa3dbb67988180ff52fb3b343813) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9561ba6f7f4617aa09367ec057c76fb64def683b..aae722320fac76b5521ec435f019fdcb607afb0b) |
+| 1 January 2008 | [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1e27be9bd7fee8c5149ef8438fec77af2e966b9/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1e27be9bd7fee8c5149ef8438fec77af2e966b9) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/165eab7098225e13aeb922059f24d993bf6eca4c..aae722320fac76b5521ec435f019fdcb607afb0b) |
+| 3 September 2007 | [Land Valuation Proceedings Amendment Act 1977](../../../act/public/1977/15-land-valuation-proceedings-amendment-act-1977.md)<br>[Land Valuation Proceedings Amendment Act 1968](../../../act/public/1968/42-land-valuation-proceedings-amendment-act-1968.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Judicature Amendment Act 1991](../../../act/public/1991/60-judicature-amendment-act-1991.md)<br>[Maori Purposes Act 1975](../../../act/public/1975/135-maori-purposes-act-1975.md)<br>and 12 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/1984d89b185f2655978f1e6eb7020e73dfb09140/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1984d89b185f2655978f1e6eb7020e73dfb09140) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7c04bd421e093b21af0a740c53104af51692ae7..aae722320fac76b5521ec435f019fdcb607afb0b) |
+| 29 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2937abe102f02b9e1955fc75a6f7897f2753709/act/public/1954/60-maori-vested-lands-administration-act-1954.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b54cc7a807328bb814c16925594289f9aadb0584..aae722320fac76b5521ec435f019fdcb607afb0b) |
+
+## What this law changed (1)
+
+- 3 September 2007: [Maori Purposes Act 1951](../../../act/public/1951/75-maori-purposes-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4e1b2bd49758b2a8d7f8335819d66f5097fcd13))

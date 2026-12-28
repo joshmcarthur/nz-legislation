@@ -1,0 +1,13 @@
+# National Animal Identification and Tracing (Fees and Forms) Regulations 2012
+
+[Read the current text](https://github.com/joshmcarthur/nz-legislation/blob/main/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/114/en/latest/) · [All legislation](../../../README.md)
+
+**SR 2012/114** · In force. On `main` · Ministry for Primary Industries
+
+## 3 versions
+
+| Version | Changed by | Read | What changed | Compare with latest |
+| --- | --- | --- | --- | --- |
+| 14 December 2019 | [National Animal Identification and Tracing Amendment Act 2019](../../../act/public/2019/74-national-animal-identification-and-tracing-amendment-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8061ba66910d2ca09b385d158d644d048d0c444a/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8061ba66910d2ca09b385d158d644d048d0c444a) |  |
+| 10 January 2013 | [National Animal Identification and Tracing (Fees and Forms) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/394-national-animal-identification-and-tracing-fees-and-forms-amendment-regulations.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5b0c14f8fed4e687f6e0cc480ad2dea6c624c3/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d5b0c14f8fed4e687f6e0cc480ad2dea6c624c3) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7e9c875dacc2f6a47bd06785fad2d0bfb6b6618..b3701caab0920d94f7f4632dd5cc390a4afbf9a5) |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d2be8f7d756d889792524651e6ea5bec0036713/secondary-legislation/pco-drafted/2012/114-national-animal-identification-and-tracing-fees-and-forms-regulations-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/901acfec5fb00d9f5ce03ea9806e554dd01bb64e..b3701caab0920d94f7f4632dd5cc390a4afbf9a5) |
