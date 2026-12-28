@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ad251aa6a50e3f4f9daf22ee2ad0a421835ed4/act/private/1978/1-dunedin-anglican-social-services-child-welfare-act-1978.md) | first version |  |
+| 1 April 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1f3625e37c9c9917d4a4aed52ea2d58f1614bad/act/private/1978/1-dunedin-anglican-social-services-child-welfare-act-1978.md) | first version |  |

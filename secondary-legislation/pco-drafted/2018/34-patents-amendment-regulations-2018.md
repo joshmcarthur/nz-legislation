@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37da745a7a7c7989a36993d172f734576cda39ae/secondary-legislation/pco-drafted/2018/34-patents-amendment-regulations-2018.md) | first version |  |
+| 5 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45edd8262de8ced66b0d11aefa0548deafca617b/secondary-legislation/pco-drafted/2018/34-patents-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 April 2018: [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/734cc303f01d5613cffbef85211240139915f4ae))
+- 5 April 2018: [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b688bd8fd5c58fe10ad5e56f4225a33b1e7f5388))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cca12dd975604492a005080ba844582a6c7b9ead/secondary-legislation/pco-drafted/2006/266-gambling-infringement-notices-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d29366df9a63e4968bf8639958e114e752b6aa/secondary-legislation/pco-drafted/2006/266-gambling-infringement-notices-amendment-regulations-2006.md) | first version |  |

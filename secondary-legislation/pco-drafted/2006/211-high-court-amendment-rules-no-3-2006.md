@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cd659c8b03ce54da4baeaa6ceda6044180f725e/secondary-legislation/pco-drafted/2006/211-high-court-amendment-rules-no-3-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47338a5893ecc08aceca0f4d672af51051a7b876/secondary-legislation/pco-drafted/2006/211-high-court-amendment-rules-no-3-2006.md) | first version |  |

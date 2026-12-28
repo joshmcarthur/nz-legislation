@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce1142324fdca999d4c04aea401a476eea53ffd9/secondary-legislation/pco-drafted/2015/81-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |
+| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5da3a444a7969d81b0a05a80771f6b486ca157d/secondary-legislation/pco-drafted/2015/81-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cf71af44f5abe9bcc78763ce6d71b78e5f150a8/secondary-legislation/pco-drafted/2004/129-national-library-requirement-books-and-periodicals-notice-2004.md) | first version |  |
+| 21 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f03c7b1da1d8c175eff99f0009dbafc6d1815a44/secondary-legislation/pco-drafted/2004/129-national-library-requirement-books-and-periodicals-notice-2004.md) | first version |  |

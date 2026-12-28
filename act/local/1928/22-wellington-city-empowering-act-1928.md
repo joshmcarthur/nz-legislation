@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36199f977310c748d25670d5df420a5f800f7743/act/local/1928/22-wellington-city-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/36199f977310c748d25670d5df420a5f800f7743) |  |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/903044f09e6ac6396772ff8344e9ecd935429ec0/act/local/1928/22-wellington-city-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdcc7b874cafdd7c68354875c8e50d8102e4626e..07629b1500b081419ad72e98d81ce6edd7326860) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9985c90a40cf0e84a3ccfc886418572c39c00a95/act/local/1928/22-wellington-city-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9985c90a40cf0e84a3ccfc886418572c39c00a95) |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dd9d1a5f6b11bdc2d03d06a957fced850eb17d6/act/local/1928/22-wellington-city-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d80ceb3aa6dd3529b878c75f02b3ba401596a05f..83c96a1732a32b0c08abe972a916d0ed623c5230) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d65f8c4f67ddbdd008cd2647c5c6c665032274fa/act/public/1947/3-contributory-negligence-act-1947.md) | first version |  |
+| 1 February 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6c729dbf4e4bc951917fb89edf9c0c5bf66e283/act/public/1947/3-contributory-negligence-act-1947.md) | first version |  |

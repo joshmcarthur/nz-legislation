@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e453e168edc0805efeac85ccdae7e2cf85706cf1/secondary-legislation/pco-drafted/2008/180-local-government-elected-members-determination-2008-amendment-determination-2008.md) | first version |  |
+| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7133457f18a846f9ca573e9db060707217bccae/secondary-legislation/pco-drafted/2008/180-local-government-elected-members-determination-2008-amendment-determination-2008.md) | first version |  |

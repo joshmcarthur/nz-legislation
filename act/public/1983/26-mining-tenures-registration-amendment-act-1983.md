@@ -1,6 +1,6 @@
 # Mining Tenures Registration Amendment Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7247b7e5289491fb77ae86a7f44b7fd7348f5456/26-mining-tenures-registration-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/26-mining-tenures-registration-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/21fe7148376fb5f0b3b7426644752d9230e817f8/26-mining-tenures-registration-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/26-mining-tenures-registration-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/26/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/724f879830fa125a16c187974df7bae50bf9bb7f/act/public/1983/26-mining-tenures-registration-amendment-act-1983.md) | first version |  |
+| 7 October 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/543c066e52accc4edd14aa8a1f5a6303a65175aa/act/public/1983/26-mining-tenures-registration-amendment-act-1983.md) | first version |  |

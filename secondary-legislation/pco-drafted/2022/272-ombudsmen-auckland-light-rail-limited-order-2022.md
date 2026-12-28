@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d843aab02fc4d0d3b35f76dc6c601ce59ce67f6/secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md) | first version |  |
+| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7703f16c955bd92d2d6099a956045022f9c29d19/secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 October 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d9224d4984737da325cfceb97e54c59cb049e5c))
+- 6 October 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9bb0891fb9f676043a85955ccb588901c00916e1))

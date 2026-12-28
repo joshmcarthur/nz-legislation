@@ -1,6 +1,6 @@
 # Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c624aefb237b95064fc3da4d1d19e915331659fe/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/202/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/23326bcb940180a3a30ccf8c82ac4a6197ee274e/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/202/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/202** · Ended on 29 March 2013. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c624aefb237b95064fc3da4d1d19e915331659fe/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) | first version |  |
+| 29 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23326bcb940180a3a30ccf8c82ac4a6197ee274e/202-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2009.md) | first version |  |

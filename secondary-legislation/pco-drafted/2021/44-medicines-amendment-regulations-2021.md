@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff6ce8903f26d35132dc624dbc92c475de36d12/secondary-legislation/pco-drafted/2021/44-medicines-amendment-regulations-2021.md) | first version |  |
+| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3687fc85683f7f4da14a651fe503def3cb911b0c/secondary-legislation/pco-drafted/2021/44-medicines-amendment-regulations-2021.md) | first version |  |

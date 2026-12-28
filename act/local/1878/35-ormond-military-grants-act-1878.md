@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae5b40fb580092f221ea0d8d904bb44c67ca8701/act/local/1878/35-ormond-military-grants-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae5b40fb580092f221ea0d8d904bb44c67ca8701) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f1b6f6d14796b0479e4afd6762b991a12af09c6/act/local/1878/35-ormond-military-grants-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f395dcaf18d8fe18c7d0a8ce9da3dd73a3a822de..3e5a109f21a631e48c063444f40f319722eee55f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eb87c8b72df6ca70f88a693f5cb5e19fe144e9a/act/local/1878/35-ormond-military-grants-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6eb87c8b72df6ca70f88a693f5cb5e19fe144e9a) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04875a0607705155c485e1f5dc1b7162259cae7d/act/local/1878/35-ormond-military-grants-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87091f2162b31c20824c6996e3aaa6af52bd718f..d4d8b593184d81f3c9375b9f15a905db9d2508f0) |

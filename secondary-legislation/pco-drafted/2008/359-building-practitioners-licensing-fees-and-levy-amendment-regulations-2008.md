@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa6a7e4faac815c386f4f24c4c2be1ccd173e52b/secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c9057f5a7370eb15d9186e1d21d28b241a5613c/secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | first version |  |

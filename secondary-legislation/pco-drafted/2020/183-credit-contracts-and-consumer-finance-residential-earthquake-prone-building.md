@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4f331eb4edfe01b63d5c85c2f04e9bae241d51a/secondary-legislation/pco-drafted/2020/183-credit-contracts-and-consumer-finance-residential-earthquake-prone-building.md) | first version |  |
+| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8008e98eea61824eb86468e30f70c684467abc0/secondary-legislation/pco-drafted/2020/183-credit-contracts-and-consumer-finance-residential-earthquake-prone-building.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2020: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b50f695d4e4fa1b40d48db147b92adc7aae9b37))
+- 3 September 2020: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4ecc224cd06a78914ab78e6df0d8c3fdc154fd9))

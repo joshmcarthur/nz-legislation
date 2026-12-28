@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d2c10c053e3dfa68fbf091c5c34936a60bcb0a/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00d2c10c053e3dfa68fbf091c5c34936a60bcb0a) |  |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff883351bd70aab5b6f3b9d3deb9cdde531514a0/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19e0b66f998d4b63df06c53377c0d03615f6857f..bdc81b8605f695021def7f864ba94f1fadb1f0bb) |
+| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f1eed763821a9d07e0b9e4051dfe06c7d6b7d09/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f1eed763821a9d07e0b9e4051dfe06c7d6b7d09) |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21dbb40f50af973eee51d70f7d6c48244a8d483b/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b2cadb4aab2bbb1cdb4338e5d7b65be2d1ce781..66066f5de975cca1c2d95e72cb2961f6a9cbd2fb) |
 
 ## What this law changed (1)
 
-- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11c91524e6e431b723e5a2d8d72b7381dd0b5f74))
+- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b5300ffe3c464f6eb174e62566dcb408a93ac70))

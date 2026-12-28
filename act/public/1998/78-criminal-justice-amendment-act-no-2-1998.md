@@ -1,6 +1,6 @@
 # Criminal Justice Amendment Act (No 2) 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b72b324de792b0c984bb5371f2f0e682bad0a9f/78-criminal-justice-amendment-act-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/78-criminal-justice-amendment-act-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28c3d3a660f1d2e5f6c3ee16e53ed0dfbd24dcd1/78-criminal-justice-amendment-act-no-2-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/78-criminal-justice-amendment-act-no-2-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/78/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 78** · Ended on 1 July 2013. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b72b324de792b0c984bb5371f2f0e682bad0a9f/78-criminal-justice-amendment-act-no-2-1998.md) | first version |  |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28c3d3a660f1d2e5f6c3ee16e53ed0dfbd24dcd1/78-criminal-justice-amendment-act-no-2-1998.md) | first version |  |

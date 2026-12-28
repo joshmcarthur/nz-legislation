@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e44e2815373a6f6da1c50993bbea1e1bf905be4c/secondary-legislation/pco-drafted/2023/278-severe-weather-emergency-recovery-kiwirail-holdings-limited-order-2023.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf092df228cbe791944180e5d19280954c751ab9/secondary-legislation/pco-drafted/2023/278-severe-weather-emergency-recovery-kiwirail-holdings-limited-order-2023.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9505d237121ecfe23b3ee2184c2c4927a021801e/act/public/2019/17-local-government-community-well-being-amendment-act-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c013bb0dabc899b10414f947e3254b092e43b6/act/public/2019/17-local-government-community-well-being-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 May 2019: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fae6ef2c5cb34ad8befb89d9e24b8923b9fe74db))
+- 14 May 2019: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ea4ec5550d63f1138a44eaeb0b2450f0a3139b7))

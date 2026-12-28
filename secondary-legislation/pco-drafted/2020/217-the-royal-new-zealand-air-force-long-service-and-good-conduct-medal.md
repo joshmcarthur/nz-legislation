@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c36361923333de90adf8e7f669eed017c171aef/secondary-legislation/pco-drafted/2020/217-the-royal-new-zealand-air-force-long-service-and-good-conduct-medal.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/537fc0af7e26b32a49590f15d8fb009c033148f5/secondary-legislation/pco-drafted/2020/217-the-royal-new-zealand-air-force-long-service-and-good-conduct-medal.md) | first version |  |

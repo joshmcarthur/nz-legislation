@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2010 | [Juries Amendment Act 2008](../../../act/public/2008/40-juries-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/974ad4e893975dd1473804cd7cbc117b85559688/act/public/2000/2-juries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/974ad4e893975dd1473804cd7cbc117b85559688) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40cd6a325345dd8cfc7930909ebf537a5fadffa2/act/public/2000/2-juries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40cd6a325345dd8cfc7930909ebf537a5fadffa2) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfa0bcd1ae2b86df3a8b0f1167548c7d3eae1d7a..612ea1bd88533afeb5ca904280242ce114217e8f) |
-| 29 February 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75223775f94c6b2ebf490a6a54028f1f408a5f8b/act/public/2000/2-juries-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e7566ef0252389abe9f1c189513d2f701a8d85de..612ea1bd88533afeb5ca904280242ce114217e8f) |
+| 4 October 2010 | [Juries Amendment Act 2008](../../../act/public/2008/40-juries-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cb1433523137acc4782c0e80d460b159eb32a40/act/public/2000/2-juries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cb1433523137acc4782c0e80d460b159eb32a40) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dda781ecf87ca7286dfb94018b3dbd9374c083a/act/public/2000/2-juries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5dda781ecf87ca7286dfb94018b3dbd9374c083a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5863244ee3b273d4ef6859fd4ea8a1b0e41ad24b..c35f2d8efd1e980edf91daa34d1f8dfc04c1692f) |
+| 29 February 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44324afacbb181534e9e12201b31a8e1646a2b26/act/public/2000/2-juries-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/224f535f06b06d2c61448f9f29badc73cdbf2c69..c35f2d8efd1e980edf91daa34d1f8dfc04c1692f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ecb6b221126a96377af51df34490bfe898ed95c))
+- 3 September 2007: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5684b6bbdc596d50c7a6a968613ba4c5dbe732a))

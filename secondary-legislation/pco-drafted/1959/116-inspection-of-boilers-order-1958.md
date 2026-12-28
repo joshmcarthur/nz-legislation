@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 July 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245ba9f91b2d19f02a5ae2b5ee5d2949347b9a56/secondary-legislation/pco-drafted/1959/116-inspection-of-boilers-order-1958.md) | first version |  |
+| 24 July 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d74f821946fcac15fed35d361304de32faaf3c6/secondary-legislation/pco-drafted/1959/116-inspection-of-boilers-order-1958.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/854c1884c4f119a6bdac3d63d111bb138964cdb8/secondary-legislation/pco-drafted/2012/185-wildlife-black-shag-and-little-shag-notice-2012.md) | first version |  |
+| 10 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78b84d6771298d99451dcd89faac5ba4ac5809e3/secondary-legislation/pco-drafted/2012/185-wildlife-black-shag-and-little-shag-notice-2012.md) | first version |  |

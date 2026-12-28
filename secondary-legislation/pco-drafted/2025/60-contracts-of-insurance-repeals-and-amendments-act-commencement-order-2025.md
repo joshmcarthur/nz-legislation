@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c347324c2ccdfdcb692e32c7741055bd217ee00/secondary-legislation/pco-drafted/2025/60-contracts-of-insurance-repeals-and-amendments-act-commencement-order-2025.md) | first version |  |
+| 31 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec248bf1aa390ad06fc038a545f746506af65cac/secondary-legislation/pco-drafted/2025/60-contracts-of-insurance-repeals-and-amendments-act-commencement-order-2025.md) | first version |  |

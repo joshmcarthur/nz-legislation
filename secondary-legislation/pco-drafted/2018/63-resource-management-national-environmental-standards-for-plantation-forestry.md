@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb7405412051a91a0886bc00f133fb6f08e56453/secondary-legislation/pco-drafted/2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md) | first version |  |
+| 24 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7620544300dcfb4da1ab93abfee00b5edb24faeb/secondary-legislation/pco-drafted/2018/63-resource-management-national-environmental-standards-for-plantation-forestry.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2018: [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac07c26cec145fd1763841a5bcf5936b0b752a2e))
+- 1 May 2018: [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/740c4f1817ff022624bdac448fb5698dea44922c))

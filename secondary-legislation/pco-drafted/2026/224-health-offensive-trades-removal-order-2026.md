@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2fd9575d2ade987d24b2d016865ae71b57b4536/secondary-legislation/pco-drafted/2026/224-health-offensive-trades-removal-order-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12c11093c4f4b15c1460fe6149f379a7c497906d/secondary-legislation/pco-drafted/2026/224-health-offensive-trades-removal-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2026: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e50ef281808821f3fe8ee4687aace39a6d42a456))
+- 10 September 2026: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23c4cfbd7b6d1b9e4ead6885e5a3a3afe84cbecb))

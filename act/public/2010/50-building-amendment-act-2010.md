@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993a18c47ade90a70a6cf5520941de22a273286d/act/public/2010/50-building-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7a28350805643516716f31b43831c65f1f550c0/act/public/2010/50-building-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02904f5ba28cc3f7e1dc9836ee80a72a933b4fe9))
+- 7 July 2010: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56d7e6490c59e38c83555c19567d1231f5572ffd))

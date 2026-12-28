@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20dac6c7d2b24e07c086e4eb56c001e7d9308c86/act/public/2014/57-land-transport-amendment-act-no-2-2014.md) | first version |  |
+| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bc091263b108cf35dfbc426388d97216c7ed93c/act/public/2014/57-land-transport-amendment-act-no-2-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 December 2014: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/577edbc395c07f89ce0d94baade9de01a7d42783))
-- 1 December 2014: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4258c82151f54017083ad79c0241ec7466c1db9a))
+- 1 December 2014: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ca203cbb6a6235a431f51e7bfe367d80239bcc5))
+- 1 December 2014: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb37fcb3064c67d40f457cccf17e425c73468208))

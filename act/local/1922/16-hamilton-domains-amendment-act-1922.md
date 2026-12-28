@@ -1,6 +1,6 @@
 # Hamilton Domains Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a98983066e6dd54b833b4672b446202047d448d/16-hamilton-domains-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/16-hamilton-domains-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/16/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75d1b40095fb8201eb27809d5971e573f5ad3f26/16-hamilton-domains-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/16-hamilton-domains-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/16/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 16** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebe31fe6ae2f7bc8698fa54e04db34bd13b15ecd/act/local/1922/16-hamilton-domains-amendment-act-1922.md) | first version |  |
+| 17 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca5e6ea86892e67e0adb6c2542e19c3ff005afdd/act/local/1922/16-hamilton-domains-amendment-act-1922.md) | first version |  |

@@ -1,6 +1,6 @@
 # West Coast Settlement Reserves Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11ded4a5496cdb2709767a77590cc5ec7a0026b6/22-west-coast-settlement-reserves-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/22-west-coast-settlement-reserves-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c64dfa7d0a26fd9e0c272b4d4287f96e5de37f1/22-west-coast-settlement-reserves-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/22-west-coast-settlement-reserves-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/22/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d51fd8763c869593fe6e11d241c24ed283654d/act/public/1892/22-west-coast-settlement-reserves-act-1892.md) | first version |  |
+| 24 September 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d80f6ad48e77219983398323318e74c0531313f/act/public/1892/22-west-coast-settlement-reserves-act-1892.md) | first version |  |

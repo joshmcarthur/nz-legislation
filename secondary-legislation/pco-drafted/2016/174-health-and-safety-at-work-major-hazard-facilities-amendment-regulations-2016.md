@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6195ac8e7ffb8d393e5ed90f3f81626a9335025d/secondary-legislation/pco-drafted/2016/174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md) | first version |  |
+| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5ba32c720266dfdc8f8b84ffed191efeebcf890/secondary-legislation/pco-drafted/2016/174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2016: [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e214850dd0f819fe97c74417fb4c343caa57da03))
+- 1 September 2016: [Health and Safety at Work (Major Hazard Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b344a858d49a50275c1598279f86d0ee116593d))

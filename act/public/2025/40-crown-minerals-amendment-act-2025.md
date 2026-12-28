@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6851afd874aa438b4297b15038947d72cd3f8480/act/public/2025/40-crown-minerals-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6851afd874aa438b4297b15038947d72cd3f8480) |  |
-| 5 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46eeba271e2b9a4a76ee03a53980c6f04c50540e/act/public/2025/40-crown-minerals-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67ce9c167a418abbe30546fa976b0ba1eaef7e59..48e59ab371f6d1fd301f67b1163b6752e6d19e67) |
+| 5 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb7f13a0ba1d1de2bf9a38b31fe5cd7148e8e7b5/act/public/2025/40-crown-minerals-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb7f13a0ba1d1de2bf9a38b31fe5cd7148e8e7b5) |  |
+| 5 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7ab543e5e3c41391ce2ebf5d25eb38e99ba4580/act/public/2025/40-crown-minerals-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d718aa59aa29a7d4d787523a7727da4653811039..3f9714ba2bf8c3745c4bdd9acd9d238f2c6a6e8a) |
 
 ## What this law changed (2)
 
-- 6 August 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d74e4f7daf54bb929ddf249483c16e9a25e2c7c))
-- 25 September 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf6462ab8cad880a13762f51670637188d4c1698))
+- 6 August 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/659accfcd4942d98d5ba7af5cc033fc70c73cb57))
+- 25 September 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd6046c678950750f4d821f1429d38beaddbdc10))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d6043d4bd15559ffcef6c29443c4f8a37477579/secondary-legislation/pco-drafted/1959/55-diplomatic-privileges-itu-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/474b88b02211b5a1cd090b74ab7977d732ec684e/secondary-legislation/pco-drafted/1959/55-diplomatic-privileges-itu-order-1959.md) | first version |  |

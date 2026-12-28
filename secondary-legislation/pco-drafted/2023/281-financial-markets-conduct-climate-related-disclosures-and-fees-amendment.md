@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21319588e6a8f3acb16f204161ff5a74f1d52f4c/secondary-legislation/pco-drafted/2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd3680bcf3cf71509d522bf386c0bb7ea789787e/secondary-legislation/pco-drafted/2023/281-financial-markets-conduct-climate-related-disclosures-and-fees-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2024: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f63d916b326dacb464f1db8990dc13e856c285ab))
-- 1 January 2024: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0825a0700714325cfe39cdd740bb296736877ebb))
+- 1 January 2024: [Financial Markets Conduct (Fees) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/843e21588e270da5acdc3ee17a167f35e6af84c1))
+- 1 January 2024: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5597e997500af887ab943bf3f6418030eb6781b8))

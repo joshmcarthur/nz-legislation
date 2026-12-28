@@ -1,6 +1,6 @@
 # Wages Protection Act 1899
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/493a2c3b5f34538cbdbdd66d29d862b11d5f9eaf/12-wages-protection-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/12-wages-protection-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5904f28e24fbf69f0c597a76291017ac3d975423/12-wages-protection-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/12-wages-protection-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/12/en/latest/) · [All legislation](../../../README.md)
 
 **1899 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8335129ec97888fe427feab29b7c04790d857f5a/act/public/1899/12-wages-protection-act-1899.md) | first version |  |
+| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e09bda4390629aa8a064ac6bde6a4d07d2ac0b8/act/public/1899/12-wages-protection-act-1899.md) | first version |  |

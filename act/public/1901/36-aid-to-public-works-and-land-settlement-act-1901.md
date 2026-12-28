@@ -1,6 +1,6 @@
 # Aid to Public Works and Land Settlement Act 1901
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d48f907e5a4c9f310751829b4a8303a66f5574b2/36-aid-to-public-works-and-land-settlement-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/36-aid-to-public-works-and-land-settlement-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1dbd62d3f2962892c0569b4e00b951b6c259734/36-aid-to-public-works-and-land-settlement-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/36-aid-to-public-works-and-land-settlement-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/36/en/latest/) · [All legislation](../../../README.md)
 
 **1901 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeb349583ae79cc1dfe32606f35f7c2839184476/act/public/1901/36-aid-to-public-works-and-land-settlement-act-1901.md) | first version |  |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/692c586f7eaddfd851c76aafca27be305d2cbf07/act/public/1901/36-aid-to-public-works-and-land-settlement-act-1901.md) | first version |  |

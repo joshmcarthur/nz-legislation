@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f039445ada976c4ac5608f43ff19f14b9b55d820/secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4da469b24ea24e3c1f24a2724457d46f66cf426/secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2023: [Grocery Industry Competition Act 2023](../../../act/public/2023/31-grocery-industry-competition-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e55d940042d4cccdae5dce4885fba214916f56e8))
+- 28 September 2023: [Grocery Industry Competition Act 2023](../../../act/public/2023/31-grocery-industry-competition-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bf11dfbc58b0be3263b7f721a18ae20c761c286))

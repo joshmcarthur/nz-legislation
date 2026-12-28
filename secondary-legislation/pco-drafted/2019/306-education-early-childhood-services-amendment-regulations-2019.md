@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a03d0dd92948232468f68d5bf6dbc88272b8ce5/secondary-legislation/pco-drafted/2019/306-education-early-childhood-services-amendment-regulations-2019.md) | first version |  |
+| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b66e6e4a54725fa2a3980b1c4094f5bef57509ac/secondary-legislation/pco-drafted/2019/306-education-early-childhood-services-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 January 2020: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2b7ac6666b3c329eb8efddbf138d0b3c9d6a0aa))
+- 9 January 2020: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e741b07337cdc7bbc29b7ba1ebb6d7e2f86c157))

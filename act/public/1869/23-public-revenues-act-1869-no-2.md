@@ -1,6 +1,6 @@
 # Public Revenues Act 1869 (No. 2)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b4599714848bb510b9bf2a47189b40ff29ab460/23-public-revenues-act-1869-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/23-public-revenues-act-1869-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/63808db6224900d9f59a465a94164063fc81e772/23-public-revenues-act-1869-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/23-public-revenues-act-1869-no-2.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/23/en/latest/) · [All legislation](../../../README.md)
 
 **1869 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd3740b7f7bb56ed519dc7451027ac37e3d5f039/act/public/1869/23-public-revenues-act-1869-no-2.md) | first version |  |
+| 2 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/044ea22931a212978728acbb1b92908fcd59554c/act/public/1869/23-public-revenues-act-1869-no-2.md) | first version |  |

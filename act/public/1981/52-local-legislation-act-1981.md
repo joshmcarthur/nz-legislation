@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e1bd7aa5eb1b18c438953408fcac442909d8b0/act/public/1981/52-local-legislation-act-1981.md) | first version |  |
+| 21 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13b888acc065145ae9fa220acb115e6e3ef0b28b/act/public/1981/52-local-legislation-act-1981.md) | first version |  |

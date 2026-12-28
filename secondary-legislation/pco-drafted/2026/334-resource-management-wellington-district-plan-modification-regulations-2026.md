@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01e16db96393efe57cc6bd63a28d1a5c13a51266/secondary-legislation/pco-drafted/2026/334-resource-management-wellington-district-plan-modification-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d2021aa47d8c65e4a42c88aeb12bff8d9a0821a/secondary-legislation/pco-drafted/2026/334-resource-management-wellington-district-plan-modification-regulations-2026.md) | first version |  |

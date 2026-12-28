@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 3) 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5fb418a3fd663b19f64f33e057bf5a500212b4aa/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c3c7de00aa229e04ee5f65444469ae6fcdcccd8/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/13/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/13** · Ended on 28 February 2021. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fb418a3fd663b19f64f33e057bf5a500212b4aa/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) | first version |  |
+| 28 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c3c7de00aa229e04ee5f65444469ae6fcdcccd8/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md) | first version |  |

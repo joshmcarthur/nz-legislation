@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/865f77fde8db20166d4ac79d5b40e5d23a73304a/act/public/2010/89-taratahi-agricultural-training-centre-wairarapa-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf8b0d9bf48c36f2930d2f81a142bd082fe2365/act/public/2010/89-taratahi-agricultural-training-centre-wairarapa-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0aacbbe3ffa9135a0273fa0bd89fedc09cde00d))
+- 7 July 2010: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85e7ce2159253ae5ed79715e66f54850e9bab935))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0a9af4a7b10dda8b458b8a5df94ee8fd17490fc/secondary-legislation/pco-drafted/1998/355-disputes-tribunals-amendment-rules-no-4-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8869fc866859cc25d6dffbb81f50bb3724ea738/secondary-legislation/pco-drafted/1998/355-disputes-tribunals-amendment-rules-no-4-1998.md) | first version |  |

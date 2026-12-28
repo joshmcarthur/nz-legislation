@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination 2024
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e57ca6495b650cee4aff20a0d0c2a2fc89849c6/251-parliamentary-annuities-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/251/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bc9b865060059f97176da446db42dbb3895f4f5/251-parliamentary-annuities-determination-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/251/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2024/251** · Ended on 1 January 2026. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e57ca6495b650cee4aff20a0d0c2a2fc89849c6/251-parliamentary-annuities-determination-2024.md) | first version |  |
+| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bc9b865060059f97176da446db42dbb3895f4f5/251-parliamentary-annuities-determination-2024.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 January 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03863b296c89529f1a1eb8bc5115e4f65e38f6bd/secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | first version |  |
+| 24 January 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/671abc3a1de2f1aadd83271d2071fd680fddbf7b/secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | first version |  |

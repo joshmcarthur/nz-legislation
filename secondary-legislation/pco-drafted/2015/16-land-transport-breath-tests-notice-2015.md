@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ff993d6425491fb0c9742209072d1ccb57e97c/secondary-legislation/pco-drafted/2015/16-land-transport-breath-tests-notice-2015.md) | first version |  |
+| 3 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b505601202646f4f48f7e6bbf6a65a0bcb77a245/secondary-legislation/pco-drafted/2015/16-land-transport-breath-tests-notice-2015.md) | first version |  |

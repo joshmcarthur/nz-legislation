@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ea554f9a4c8c42297e187998e48e936c7fd41f1/secondary-legislation/pco-drafted/1993/256-transport-vehicle-and-driver-registration-and-licensing-amendment-act.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c88a618b06294fcdc4b2347bb1310c641cf14cb/secondary-legislation/pco-drafted/1993/256-transport-vehicle-and-driver-registration-and-licensing-amendment-act.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7884775d648c0ed69c080f42eb18ac2bb1d0c0d2/secondary-legislation/pco-drafted/2015/256-construction-contracts-amendment-regulations-2015.md) | first version |  |
+| 2 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be4a237d9cfe77f968b57a0bfead3b740fb6a7a9/secondary-legislation/pco-drafted/2015/256-construction-contracts-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2015: [Construction Contracts Regulations 2003](../../../secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa63889a3a023fd47b49141479c53f71dda5fd7b))
+- 1 December 2015: [Construction Contracts Regulations 2003](../../../secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb58f626a953c1cb737f368046f6d12f9bb886c6))

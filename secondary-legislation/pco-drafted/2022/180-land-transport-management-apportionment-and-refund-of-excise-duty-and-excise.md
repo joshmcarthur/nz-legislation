@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ad7933ff91cb39896d7976c23c01fdb5b540f6/secondary-legislation/pco-drafted/2022/180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c82553e1c77e110ed2272f81dce51c256158bc6d/secondary-legislation/pco-drafted/2022/180-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
 
 ## What this law changed (2)
 
-- 14 June 2022: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3b7b7d46f2bb27facb3ff2ae8933c88454af419))
-- 22 July 2022: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad74201b36ad4f39dd807e987ca8c30bb4b6c92f))
+- 14 June 2022: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9799f93f2df288c98cec2838ccaf51df09d2b8e7))
+- 22 July 2022: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/64-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/482e51c9fa4343d87a90e27fc058caf7068ec424))

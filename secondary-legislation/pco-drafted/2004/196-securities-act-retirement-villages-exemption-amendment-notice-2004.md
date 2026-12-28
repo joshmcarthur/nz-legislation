@@ -1,6 +1,6 @@
 # Securities Act (Retirement Villages) Exemption Amendment Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0394fd6c8358d83972de8b89c769885936b7b39/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/196/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d81b01f363b069c7dcf3da827dad50e60fccc81/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/196/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/196** · Ended on 1 February 2008. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0394fd6c8358d83972de8b89c769885936b7b39/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) | first version |  |
+| 1 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d81b01f363b069c7dcf3da827dad50e60fccc81/196-securities-act-retirement-villages-exemption-amendment-notice-2004.md) | first version |  |

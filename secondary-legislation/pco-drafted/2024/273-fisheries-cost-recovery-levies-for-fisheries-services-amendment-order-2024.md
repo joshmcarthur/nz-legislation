@@ -1,6 +1,6 @@
 # Fisheries (Cost Recovery Levies for Fisheries Services) Amendment Order 2024
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3226e31baad50221fc82ed7af85a61cfcf583348/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/273/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/01025edfd5ec11e4013b6f9a51bb7ee755e922b3/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2024/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2024/273/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2024/273** · Ended on 1 October 2025. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3226e31baad50221fc82ed7af85a61cfcf583348/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) | first version |  |
+| 1 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01025edfd5ec11e4013b6f9a51bb7ee755e922b3/273-fisheries-cost-recovery-levies-for-fisheries-services-amendment-order-2024.md) | first version |  |

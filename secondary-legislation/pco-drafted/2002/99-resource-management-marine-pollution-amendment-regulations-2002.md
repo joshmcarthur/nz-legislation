@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2764cdfdf13a6c5d721aaa4f2332d13aabd12c10/secondary-legislation/pco-drafted/2002/99-resource-management-marine-pollution-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dce92669e14aa44b5ff973f18885029a29e6b85/secondary-legislation/pco-drafted/2002/99-resource-management-marine-pollution-amendment-regulations-2002.md) | first version |  |

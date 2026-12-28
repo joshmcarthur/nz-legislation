@@ -1,6 +1,6 @@
 # Public Revenues Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5ba4a933dcab4b077a422a14e015d5dc0cb15a16/38-public-revenues-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/38-public-revenues-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/06b2cf784d62b4455fb7298e5e3d2fa4cafd8817/38-public-revenues-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/38-public-revenues-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/38/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 38** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c00fac4336be780653de3e89c363ffb7ba16a6f0/act/public/1885/38-public-revenues-act-1885.md) | first version |  |
+| 17 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de4a67356bf29abe341f34bcc6cce0ca592e8d07/act/public/1885/38-public-revenues-act-1885.md) | first version |  |

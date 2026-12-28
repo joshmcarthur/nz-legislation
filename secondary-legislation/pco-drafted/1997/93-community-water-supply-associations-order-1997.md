@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ca2604039a351a51f1a84ea2defde6dc24b243e/secondary-legislation/pco-drafted/1997/93-community-water-supply-associations-order-1997.md) | first version |  |
+| 30 May 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da5b2064a27c86cfe2ae23f29a609d6a5adeabcd/secondary-legislation/pco-drafted/1997/93-community-water-supply-associations-order-1997.md) | first version |  |

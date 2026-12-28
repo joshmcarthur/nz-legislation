@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82d8c256ff4987a471c232ef2f76fee1f6a299ea/secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md) | first version |  |
+| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e60ae10ea2c8e3fdd96f464fd7c7527d0d28e5/secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 December 2020: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/065eb938f1ad55c97da3588032287609cbe515f9))
+- 3 December 2020: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53d99b65845a35cd9e98ff95ec007948e06aab55))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dc42108a97733f10ffc0462de69814cc37a5967/secondary-legislation/pco-drafted/1954/14-the-air-efficiency-award.md) | first version |  |
+| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c24dfe277098ca370d8c76ad3d7b55dd71f0637a/secondary-legislation/pco-drafted/1954/14-the-air-efficiency-award.md) | first version |  |

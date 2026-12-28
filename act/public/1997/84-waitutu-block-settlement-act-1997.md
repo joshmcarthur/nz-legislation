@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91cfce3f4b051da03d4293ebbe8d8328a3e22d21/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0e338218234650e10c550ee207de4a51e338bb3/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30387b2949523d95ff477733d76484638c486a08))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cf32fcdc0f15a6c4b06f3cf0c7418754b1ed6))

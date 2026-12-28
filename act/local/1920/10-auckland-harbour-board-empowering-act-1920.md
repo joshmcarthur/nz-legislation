@@ -1,6 +1,6 @@
 # Auckland Harbour Board Empowering Act 1920
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2ae0b02475a72402a367b672a614458ed0f79d0b/10-auckland-harbour-board-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/10-auckland-harbour-board-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9673b2e7617900d40c810c41a754c781cc9a7e8/10-auckland-harbour-board-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/10-auckland-harbour-board-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/10/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce15c2064b0dec7c66f7f9245caa46a64eadfe07/act/local/1920/10-auckland-harbour-board-empowering-act-1920.md) | first version |  |
+| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/083ad07e0c3b5083edbdbd85b7f952e4fad85ed4/act/local/1920/10-auckland-harbour-board-empowering-act-1920.md) | first version |  |

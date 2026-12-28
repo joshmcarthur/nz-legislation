@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb0b930d5dc44e8a9a0c3f8533fa023e9824fcd/secondary-legislation/pco-drafted/2024/2-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md) | first version |  |
+| 29 January 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eadcd245e22a2f412d6fc7dfccc6aff278e93513/secondary-legislation/pco-drafted/2024/2-non-bank-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment.md) | first version |  |

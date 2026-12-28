@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e007fc8f9c8839c4870f06aa99e241ed5516009/act/public/2015/115-waitangi-national-trust-board-amendment-act-2015.md) | first version |  |
+| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0dbc0c2492e4e7c1e5491949c70331255e2d4de/act/public/2015/115-waitangi-national-trust-board-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 November 2015: [Waitangi National Trust Board Act 1932](../../../act/public/1932/28-waitangi-national-trust-board-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff5532bd88c735bd5620bd73949001e27906e2b9))
+- 24 November 2015: [Waitangi National Trust Board Act 1932](../../../act/public/1932/28-waitangi-national-trust-board-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/639cb25000aba24339fcbec03f7b7efda1ebffb2))

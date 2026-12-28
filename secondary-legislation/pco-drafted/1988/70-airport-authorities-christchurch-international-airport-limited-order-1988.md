@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63d437f781f135a6f28921e7d80ef60cad408e21/secondary-legislation/pco-drafted/1988/70-airport-authorities-christchurch-international-airport-limited-order-1988.md) | first version |  |
+| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/042be70f878ec75c173af81e5bfef2cab703e4dd/secondary-legislation/pco-drafted/1988/70-airport-authorities-christchurch-international-airport-limited-order-1988.md) | first version |  |

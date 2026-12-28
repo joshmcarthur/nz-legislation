@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/112dba86ed02fc75a4735fd353ca4bfe1d94e674/secondary-legislation/pco-drafted/1993/263-maori-education-foundation-recognition-of-successor-order-1993.md) | first version |  |
+| 20 August 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f0a5cced53c88ea1433b128aad3bc1e0b56838c/secondary-legislation/pco-drafted/1993/263-maori-education-foundation-recognition-of-successor-order-1993.md) | first version |  |

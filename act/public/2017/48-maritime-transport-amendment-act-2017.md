@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78c66e0fcf7d695b90437ae5f5938433138e6bfe/act/public/2017/48-maritime-transport-amendment-act-2017.md) | first version |  |
+| 15 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f0064a5160ca5083986df6292da9c6b3ed5ba33/act/public/2017/48-maritime-transport-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (3)
 
-- 16 December 2017: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9514b65220ee6b00e656d740b53e37494f474e7b))
-- 15 June 2018: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18b2d3a8503a86d52d5ca3b9431dd758c7432fae))
-- 15 June 2018: [Maritime Transport (International Oil Pollution Compensation Levies) Order 1996](../../../secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf8042810cba9889b8679bda28e2d023afc15e94))
+- 16 December 2017: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69ec710b7d42fdaf3649eeb04025fa984df3b1e1))
+- 15 June 2018: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8e9b92954cc8f70dae29831de7beca1c343a20a))
+- 15 June 2018: [Maritime Transport (International Oil Pollution Compensation Levies) Order 1996](../../../secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a609666d0d16fd364e9eeb899eecf45e6a453d6))

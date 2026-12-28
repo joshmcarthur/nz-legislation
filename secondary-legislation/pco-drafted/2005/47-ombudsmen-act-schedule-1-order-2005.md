@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2af8cf4a5e4b473f8f583cb18f439495409eb72/secondary-legislation/pco-drafted/2005/47-ombudsmen-act-schedule-1-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a792c93b3ab1ea1ee45ec7defbb4fffff88080/secondary-legislation/pco-drafted/2005/47-ombudsmen-act-schedule-1-order-2005.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))

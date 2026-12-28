@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cc9f2e36c9f2624d7d1cbd6d0a1feb2b4298d6d/act/public/2015/26-national-animal-identification-and-tracing-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35bce0c106198b9cb27236da971366edb0096c5f/act/public/2015/26-national-animal-identification-and-tracing-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95e89bd682d711a097a03a7209aabb9964466413))
+- 26 March 2015: [National Animal Identification and Tracing Act 2012](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27c11b4f33e831ae408547bab751435f99657e0))

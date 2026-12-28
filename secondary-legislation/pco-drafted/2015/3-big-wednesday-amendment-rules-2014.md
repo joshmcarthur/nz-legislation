@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3b94577844ad54872209d7b90663034b28a22eb/secondary-legislation/pco-drafted/2015/3-big-wednesday-amendment-rules-2014.md) | first version |  |
+| 22 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a340c1190f330b5b4c54182dbdb05944f05a80e/secondary-legislation/pco-drafted/2015/3-big-wednesday-amendment-rules-2014.md) | first version |  |

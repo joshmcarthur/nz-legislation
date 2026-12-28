@@ -1,6 +1,6 @@
 # Waimakariri Harbour Board Loan Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/daef56a6c064e91dba7558b14617b419f11f1cb0/5-waimakariri-harbour-board-loan-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1906/5-waimakariri-harbour-board-loan-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/local/1906/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81eed6fb838f9d67ecb1090ef6f5f76dd390d6b7/5-waimakariri-harbour-board-loan-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1906/5-waimakariri-harbour-board-loan-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/local/1906/5/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/117aa514fec6a686aef6b12e6256a0966676b132/act/local/1906/5-waimakariri-harbour-board-loan-act-1906.md) | first version |  |
+| 8 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c23212f7f3754f187aa25a8da6c2393853da377f/act/local/1906/5-waimakariri-harbour-board-loan-act-1906.md) | first version |  |

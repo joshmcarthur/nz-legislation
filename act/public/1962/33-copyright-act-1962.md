@@ -1,6 +1,6 @@
 # Copyright Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35e382bb8b950df403c7fa8b21c15c78db1c7ebd/33-copyright-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/33-copyright-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33520ca8e92c03d610e45e23de15ffe7c7c23f16/33-copyright-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/33-copyright-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/33/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/997245b88e364f7cdf08e33a2db7b23c9c2dffa6/act/public/1962/33-copyright-act-1962.md) | first version |  |
+| 5 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4813b0f43f03f2c89090b0b6d98b270633a4e5e5/act/public/1962/33-copyright-act-1962.md) | first version |  |

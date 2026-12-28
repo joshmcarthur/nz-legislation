@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfee8d0707613048d717674545bcea5569470a2a/act/public/2010/126-holidays-amendment-act-2010.md) | first version |  |
+| 29 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8522a2ad04c0090b57d6ac8b553dc2eaa1f5146b/act/public/2010/126-holidays-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 27 November 2010: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d4f81de10b0c21a0465c22284d1d85c9182a742))
-- 1 April 2011: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aedccbc26582b25569bb7ac27a5fcb874605a29d))
-- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7edf5e701bae788d4ea2c4e845ccfb7c1bf72a1f))
+- 27 November 2010: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c812fdee00bb332a4b2a2bdb5fdfc66ab9658cb))
+- 1 April 2011: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88c35cb602d03c452e4aacbd104c1005beebf7b4))
+- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/249b32c7f29f6dff1b8c9ff9501c995e42cd9412))

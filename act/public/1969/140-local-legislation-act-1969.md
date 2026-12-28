@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/782623e80e3e8afc77983b281316a5770c2983c7/act/public/1969/140-local-legislation-act-1969.md) | first version |  |
+| 8 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8070fb3bbd8e3ff1b6dcd6b51b4c187025f4d08/act/public/1969/140-local-legislation-act-1969.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f0ebd1c6d6e2783f625b1500fdc73fc4555c0fb))
+- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4f50ece996cc93f78a34a02126a026bffa0acfa))

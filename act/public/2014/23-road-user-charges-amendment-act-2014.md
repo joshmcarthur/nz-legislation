@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23f3d7f420ce2ece4b3332d167f76ea4c5d29a9d/act/public/2014/23-road-user-charges-amendment-act-2014.md) | first version |  |
+| 22 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcb80c6bcb08f9996c47118c2c7c39738c230c05/act/public/2014/23-road-user-charges-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 23 April 2014: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c53aedb0cf9b6868cc62c71596a6da418182e410))
-- 23 April 2014: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29af18982134258ede39d647f61f591447486b51))
+- 23 April 2014: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe6ffad7b4d3f4c7d837200dd9dc87447d122319))
+- 23 April 2014: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61051244174f3784592a7a34bb038918e637f29c))

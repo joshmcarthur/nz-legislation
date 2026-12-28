@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/195a3e7b15fe551b1fe8663374bc7077906fbc4e/secondary-legislation/pco-drafted/2010/149-double-tax-agreements-dominica-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/426df8a1159008f6f9a84fd64e10fa1af2228827/secondary-legislation/pco-drafted/2010/149-double-tax-agreements-dominica-order-2010.md) | first version |  |

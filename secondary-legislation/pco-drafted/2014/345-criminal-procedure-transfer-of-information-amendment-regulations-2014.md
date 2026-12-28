@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2014 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd9c614cec4b57fc476089b7d809423c69d7d991/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd9c614cec4b57fc476089b7d809423c69d7d991) |  |
-| 17 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245a66a31d61077c1efb02e54ccf761ca61005c6/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b35f152a97a979a9f100daef999d877d3e88aa78..ac9d4cd3c6b6ed8dd2c99673638e73d3d22654ad) |
+| 17 November 2014 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2acbea81850004b48253ce1bcb738a31da904019/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2acbea81850004b48253ce1bcb738a31da904019) |  |
+| 17 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d93ba9da98b14356ac13ad4d55027b26f1b62a4/secondary-legislation/pco-drafted/2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1a7327ddbbf31f7eff6a2f807cc473156925b74..8b872a097ac5516eb267c4a059d186e2f9e1bbf1) |
 
 ## What this law changed (1)
 
-- 1 January 2015: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da166284cbaee9662894f9442e898f5cb261e673))
+- 1 January 2015: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd86189be2be186b5389635d6728d16aa203da1d))

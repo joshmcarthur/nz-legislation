@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc0e71e4ffcb38c73ebc5fbfbab918756c8fbc6a/act/public/2008/107-bail-amendment-act-2008.md) | first version |  |
+| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056d981c8cb4e2c58f7913be1eea3d792552abdc/act/public/2008/107-bail-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 December 2008: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d704406bb7ec4b79346a07d53db6e106c55d54d))
+- 17 December 2008: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06683c00ee10f5358d37c70cd1f38e450ba86efe))

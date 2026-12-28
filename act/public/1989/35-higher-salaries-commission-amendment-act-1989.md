@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/561ff343577891fa3274a2d6996716eaedf364e1/act/public/1989/35-higher-salaries-commission-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/561ff343577891fa3274a2d6996716eaedf364e1) |  |
-| 6 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da2d6a1a457196cd98953e77b00616b07427a074/act/public/1989/35-higher-salaries-commission-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/214eecf40b3e49805232220271c24215b54902e4..79547408512ceab782ab31b59870d3a7deda5e4b) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/41168bc0e46d6d76409c55c36d23be118e5d2f40/act/public/1989/35-higher-salaries-commission-amendment-act-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41168bc0e46d6d76409c55c36d23be118e5d2f40) |  |
+| 6 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca64517eb8f58eb160186e878c2ddfe2b1a273a6/act/public/1989/35-higher-salaries-commission-amendment-act-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14124a1c5b36123b39558a377f82b22b8d95d9eb..87341166ada1e18a0ba64b7b0b2a008a3571461e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77d97ab0e661ae3020b7a87df2b703517acfadd5))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27c9b21baf272ef6eba15f5fac0f80ab334d4340))

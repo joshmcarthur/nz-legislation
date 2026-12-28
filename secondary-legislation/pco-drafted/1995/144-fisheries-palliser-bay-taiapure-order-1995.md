@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db26876f0ddd9e6ffaace3852059fdc1c1318e5a/secondary-legislation/pco-drafted/1995/144-fisheries-palliser-bay-taiapure-order-1995.md) | first version |  |
+| 14 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/133cdbc95198c56c2632965216f3b184f56a1cc4/secondary-legislation/pco-drafted/1995/144-fisheries-palliser-bay-taiapure-order-1995.md) | first version |  |

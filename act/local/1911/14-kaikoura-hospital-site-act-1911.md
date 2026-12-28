@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c04e0af1501c37c1e22c99adb44b578adf649d9/act/local/1911/14-kaikoura-hospital-site-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c04e0af1501c37c1e22c99adb44b578adf649d9) |  |
-| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1ddf34f9cbf75d881e5d0ff5f901c7f072b684d/act/local/1911/14-kaikoura-hospital-site-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df2a9b9072c7265c38698a1d53281c1ace3e8973..70bd2b40277f94ae7dbd10e1d245a0d9344975db) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e2e87c719ec7ff5d96f51485abe30f0b7f983f9/act/local/1911/14-kaikoura-hospital-site-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e2e87c719ec7ff5d96f51485abe30f0b7f983f9) |  |
+| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80d350a138f9f1bbc78a6487b3e3544a3a677816/act/local/1911/14-kaikoura-hospital-site-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7046274676db5f006c50189ada7029db104bab1e..878046eac2040baf40f227b8059cdaaf32591d94) |

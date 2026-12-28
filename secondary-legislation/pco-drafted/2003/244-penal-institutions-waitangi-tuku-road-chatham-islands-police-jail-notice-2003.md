@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c91d045c93d224ad21c8c67ee7bc58ba7171d0ca/secondary-legislation/pco-drafted/2003/244-penal-institutions-waitangi-tuku-road-chatham-islands-police-jail-notice-2003.md) | first version |  |
+| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c0547b3a749f028c35d278d71a4ee7179250d61/secondary-legislation/pco-drafted/2003/244-penal-institutions-waitangi-tuku-road-chatham-islands-police-jail-notice-2003.md) | first version |  |

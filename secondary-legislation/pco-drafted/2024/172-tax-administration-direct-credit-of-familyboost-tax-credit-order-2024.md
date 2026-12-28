@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cccb0843c217b03189f473acf04756b471c28c4b/secondary-legislation/pco-drafted/2024/172-tax-administration-direct-credit-of-familyboost-tax-credit-order-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/966a37d0c26429448dd3318b6b30915c7527268a/secondary-legislation/pco-drafted/2024/172-tax-administration-direct-credit-of-familyboost-tax-credit-order-2024.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4356b0af18bcaebb061fd520829506c7a9809b05/secondary-legislation/pco-drafted/2025/267-inquiries-public-inquiry-into-disappearance-of-phillips-children-order-2025.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c42aaa562d43958c54a49ff0c6856b3db116a9b0/secondary-legislation/pco-drafted/2025/267-inquiries-public-inquiry-into-disappearance-of-phillips-children-order-2025.md) | first version |  |

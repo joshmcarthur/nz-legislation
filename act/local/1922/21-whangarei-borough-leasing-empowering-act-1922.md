@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee0b11843863e199400f10ddf55a60d126df595/act/local/1922/21-whangarei-borough-leasing-empowering-act-1922.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee0b11843863e199400f10ddf55a60d126df595) |  |
-| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21613d08c59aa9fb659f60f85160936642da5cb0/act/local/1922/21-whangarei-borough-leasing-empowering-act-1922.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46cd4ca61568ad4e3e86c0e16780a72db2bd09e9..5c5d2b0225d2359f01dbad3764e6b9f3b1c03a83) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e897ededd409b709329aa7867800afdf17448a0/act/local/1922/21-whangarei-borough-leasing-empowering-act-1922.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e897ededd409b709329aa7867800afdf17448a0) |  |
+| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aac91afe1f8ef832c418718a41f8a51b17c0affb/act/local/1922/21-whangarei-borough-leasing-empowering-act-1922.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85368c35aef41f02a740b34f8ac00934ac090ccc..fcd3d50cf251a958e63ea2937b8316134eadccd0) |

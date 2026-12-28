@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dae4e1f728dda4ab54eb04aef4e6330d2c1aa9d6/secondary-legislation/pco-drafted/2010/157-cluster-munitions-prohibition-act-commencement-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9105c10db39053525a033ded86575435860f13d/secondary-legislation/pco-drafted/2010/157-cluster-munitions-prohibition-act-commencement-order-2010.md) | first version |  |

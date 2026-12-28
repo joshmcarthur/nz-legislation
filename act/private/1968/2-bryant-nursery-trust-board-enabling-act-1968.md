@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f319280f491e4cf5ceffcc9e476fbfc9fd5260f2/act/private/1968/2-bryant-nursery-trust-board-enabling-act-1968.md) | first version |  |
+| 18 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/777dd55cb8a2a9c5a999f8870724aad94eb89a53/act/private/1968/2-bryant-nursery-trust-board-enabling-act-1968.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/020f5cd4d3d7365dae43b2eb32a88f54ca743b99/secondary-legislation/pco-drafted/2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b43db8ba3bfc3dc1cee526dc4670ee91fe34c4/secondary-legislation/pco-drafted/2023/159-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
 
 ## What this law changed (3)
 
-- 31 July 2023: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9367423b05ffeecba57eb9698e9c6554092ecd86))
-- 1 June 2024: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec76884ba1a8d988b8a47587394adb20c8da185d))
-- 1 June 2025: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/850a5d53c1f9840ad373b826d5bd95fdbed861ef))
+- 31 July 2023: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16734c31676a6d12754a9e1f18635b9a62d114d8))
+- 1 June 2024: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e02406b9b465436fd7bd5f00854dfb961eef704f))
+- 1 June 2025: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6aa4b2872e5d5b4e835eecc38e95f84cd6fc03c1))

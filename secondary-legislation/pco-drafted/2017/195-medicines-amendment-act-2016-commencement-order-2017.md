@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae77d9c213bc3d943a17c8576b6b491cd7bf82b5/secondary-legislation/pco-drafted/2017/195-medicines-amendment-act-2016-commencement-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1df9ff36b9b532bb9dabe0352f3ba928e208efe9/secondary-legislation/pco-drafted/2017/195-medicines-amendment-act-2016-commencement-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Medicines Amendment Act 2016](../../../act/public/2016/78-medicines-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f1bb2d80393a047572e36c611ec5d13a38facb4))
+- 31 January 2018: [Medicines Amendment Act 2016](../../../act/public/2016/78-medicines-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff733260d64ba7b801a7be815384e3b62738e947))

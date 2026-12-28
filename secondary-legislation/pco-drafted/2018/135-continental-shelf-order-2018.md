@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9b3477fea7815489706bc0efe8243cd2433a59c/secondary-legislation/pco-drafted/2018/135-continental-shelf-order-2018.md) | first version |  |
+| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1af2fd65cf67982a181852b3bbe27516357af94a/secondary-legislation/pco-drafted/2018/135-continental-shelf-order-2018.md) | first version |  |

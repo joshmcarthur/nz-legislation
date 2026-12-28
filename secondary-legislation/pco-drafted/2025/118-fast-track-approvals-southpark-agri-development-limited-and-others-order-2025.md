@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39544892723c1d3266e54a99d42cf390880e3edf/secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md) | first version |  |
+| 26 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6202707e1a01e1a8635780f6592386bc82bc7c2/secondary-legislation/pco-drafted/2025/118-fast-track-approvals-southpark-agri-development-limited-and-others-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 May 2025: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/393fd5cbe078f02325950827cb8f9e54a20786fb))
+- 30 May 2025: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8426d7f968b0a6b756bc18a4b9bd9758df411507))

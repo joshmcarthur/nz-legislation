@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e393f5676c798c211f6109ce124233695fb2d62d/secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8465882f0cc0b3180a6033b70b41aa05abbed8a6/secondary-legislation/pco-drafted/1965/183-wildlife-sanctuary-mokohinau-islands-order-1965.md) | first version |  |

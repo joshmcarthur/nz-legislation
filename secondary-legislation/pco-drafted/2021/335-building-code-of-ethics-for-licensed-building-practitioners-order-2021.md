@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fd42be0f72779e456322a85b181be312be674b6/secondary-legislation/pco-drafted/2021/335-building-code-of-ethics-for-licensed-building-practitioners-order-2021.md) | first version |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/052dc06e1ce332c7f5164bc74ef4134778b18dfc/secondary-legislation/pco-drafted/2021/335-building-code-of-ethics-for-licensed-building-practitioners-order-2021.md) | first version |  |

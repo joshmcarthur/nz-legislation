@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a945319eb09f1c41a7ef03ee75ed2e45ecfd50e/act/imperial/1751/23-calendar-new-style-act-1751.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98776d80e16b90af502cd083f214306b95176c7d/act/imperial/1751/23-calendar-new-style-act-1751.md) | first version |  |

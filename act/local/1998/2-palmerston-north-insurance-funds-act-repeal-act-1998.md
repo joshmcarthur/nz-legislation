@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca5e3db2880f15f331700172da50ac228dcf8024/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | first version |  |
+| 20 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf87ee53f72d3a038566c115ed15dd00550bbfd2/act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88fb1c832d05c1f606228ede3fb26e60b244e201/secondary-legislation/pco-drafted/2004/367-customs-and-excise-fees-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700dcab907dd493c3e493a4ffa2f07a710c7da9a/secondary-legislation/pco-drafted/2004/367-customs-and-excise-fees-regulations-2004.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcba870506efedf8f50fc53f8703aa6b1141ec2e/secondary-legislation/pco-drafted/2026/212-education-and-training-system-reform-amendment-act-2026-commencement-order-2026.md) | first version |  |
+| 27 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dce096c47f9f9a11c676ba3034508fc4b2d7d3c8/secondary-legislation/pco-drafted/2026/212-education-and-training-system-reform-amendment-act-2026-commencement-order-2026.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db5a4f74076001a118b689de05e2df78d18a935b/act/public/2022/4-sunscreen-product-safety-standard-act-2022.md) | first version |  |
+| 8 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3490f775edc9d0f0526d9f3c03e5a9e4504a9299/act/public/2022/4-sunscreen-product-safety-standard-act-2022.md) | first version |  |

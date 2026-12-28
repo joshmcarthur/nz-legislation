@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0e14b7423d63fed03d326d77284f426f6179b48/secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f0b299a6be8c055d1ab22aae013dd7454c656d5/secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md) | first version |  |

@@ -1,6 +1,6 @@
 # Volunteer Act 1881 Amendment Act 1883
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/48f379bba1d3eec851e4562b8a308feb03675ea9/15-volunteer-act-1881-amendment-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/15-volunteer-act-1881-amendment-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f5bd1cc4fbe4ce3695f9503fee26b63273c49f4/15-volunteer-act-1881-amendment-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/15-volunteer-act-1881-amendment-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/15/en/latest/) · [All legislation](../../../README.md)
 
 **1883 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/105c842bb6ae2439a45e82e70853a9b101e49bf8/act/public/1883/15-volunteer-act-1881-amendment-act-1883.md) | first version |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca07efcd8074a1a3b2f44b0d2794e4ab199dfc6f/act/public/1883/15-volunteer-act-1881-amendment-act-1883.md) | first version |  |

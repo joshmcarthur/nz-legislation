@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/40bcd8a4cfb7656c9dfae4b620f0ea23f5c77584/act/local/1924/11-whakatane-borough-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40bcd8a4cfb7656c9dfae4b620f0ea23f5c77584) |  |
-| 24 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4cd266bc3386c1a1350ef672b8dcb708e1dc97/act/local/1924/11-whakatane-borough-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63ac9eb0ad58cca0c931576206ff92ac92c5e75a..589bba55596734b0a58baf3f9f639ebc5a3fe342) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/024a5472d4cc853dcffb938744104b0e76367569/act/local/1924/11-whakatane-borough-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/024a5472d4cc853dcffb938744104b0e76367569) |  |
+| 24 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12c2a5a7212038ed43dd9698c6f60dc0d15496b4/act/local/1924/11-whakatane-borough-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/249bdf4a835b17b13c5521ffb97ec55c2bb95985..b49615aadc9fce08fb8f861b3fc837779ec63618) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4e62c4780a1de486ed8937fda58f50321ed1c0d/secondary-legislation/pco-drafted/2025/72-financial-markets-conduct-financial-reportingdims-licensees-exemption-notice.md) | first version |  |
+| 30 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26e5ee42007edfcbdb1064d5f6cccee14a284f11/secondary-legislation/pco-drafted/2025/72-financial-markets-conduct-financial-reportingdims-licensees-exemption-notice.md) | first version |  |

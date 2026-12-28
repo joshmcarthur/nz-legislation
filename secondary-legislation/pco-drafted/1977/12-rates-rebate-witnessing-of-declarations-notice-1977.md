@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 February 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/100a22563d422e2357f601c97ddebd4dfa5d4dae/secondary-legislation/pco-drafted/1977/12-rates-rebate-witnessing-of-declarations-notice-1977.md) | first version |  |
+| 11 February 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f8805a199ff03fa461bf631e62638d859257c66/secondary-legislation/pco-drafted/1977/12-rates-rebate-witnessing-of-declarations-notice-1977.md) | first version |  |

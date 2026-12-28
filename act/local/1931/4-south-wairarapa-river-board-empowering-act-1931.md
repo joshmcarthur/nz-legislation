@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bdfa860275833714267b00c3b6e4c88e275befb/act/local/1931/4-south-wairarapa-river-board-empowering-act-1931.md) | first version |  |
+| 17 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69fb69ee3549a9c7d48af23e96ff6e54938cc903/act/local/1931/4-south-wairarapa-river-board-empowering-act-1931.md) | first version |  |

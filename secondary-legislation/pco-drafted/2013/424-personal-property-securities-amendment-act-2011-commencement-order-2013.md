@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12af9f74cd276f7ece868039d4fd6514cf3189d5/secondary-legislation/pco-drafted/2013/424-personal-property-securities-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f892eb35809d8f6ebf944760dfd51f174dfd453/secondary-legislation/pco-drafted/2013/424-personal-property-securities-amendment-act-2011-commencement-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 April 2014: [Personal Property Securities Amendment Act 2011](../../../act/public/2011/42-personal-property-securities-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bf03e63e8a84d677d892e30b875c4e3cc6e3095))
+- 14 April 2014: [Personal Property Securities Amendment Act 2011](../../../act/public/2011/42-personal-property-securities-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3429efd413fd1a9ef3a59ae4e70a7934fea832fc))

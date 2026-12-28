@@ -1,6 +1,6 @@
 # Civil Aviation (Montreal Convention) Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c158fb45d748ef119d1b2f2e5caf5937a32e5a9d/367-civil-aviation-montreal-convention-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/367/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8ac0bb7f7e0bef7a3470dc083bdceedbfe99c24/367-civil-aviation-montreal-convention-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/367/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/367** · Ended on 5 April 2025. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c158fb45d748ef119d1b2f2e5caf5937a32e5a9d/367-civil-aviation-montreal-convention-order-2010.md) | first version |  |
+| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8ac0bb7f7e0bef7a3470dc083bdceedbfe99c24/367-civil-aviation-montreal-convention-order-2010.md) | first version |  |

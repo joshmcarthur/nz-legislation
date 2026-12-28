@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e200e10a31b00c7fa8db60464d6a7c944f435a8b/secondary-legislation/pco-drafted/2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md) | first version |  |
+| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74fa67dd71fd6bfe2d87db4b3174a0ef4528f1d2/secondary-legislation/pco-drafted/2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2011: [Resource Management (National Environmental Standards for Air Quality) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e41854d0fa639bb096d9c5959813fccfe282884))
+- 1 June 2011: [Resource Management (National Environmental Standards for Air Quality) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a047d3a05f097867605a0a98a9122cf56b7bbb94))

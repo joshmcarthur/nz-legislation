@@ -1,6 +1,6 @@
 # Trading with the Enemy Amendment Act 1915
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/51bba1af3eb583b2140f4f2351ffc3c5035306f2/11-trading-with-the-enemy-amendment-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/11-trading-with-the-enemy-amendment-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82634c3f5b74953212d88546c97dc8dd24df47cd/11-trading-with-the-enemy-amendment-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/11-trading-with-the-enemy-amendment-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/11/en/latest/) · [All legislation](../../../README.md)
 
 **1915 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3924ad25adda32e406ffc8fc86beedaec01a7f13/act/public/1915/11-trading-with-the-enemy-amendment-act-1915.md) | first version |  |
+| 28 July 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43c78315f312551cf9ffde0b6e2c33cc98ddde92/act/public/1915/11-trading-with-the-enemy-amendment-act-1915.md) | first version |  |

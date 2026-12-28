@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/631596fba871ea41b928bee7c903933e43abf52d/secondary-legislation/pco-drafted/2012/109-land-transport-amendment-act-2011-commencement-order-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67d9aa12de755152438820abdc7f9b8e9efe59cc/secondary-legislation/pco-drafted/2012/109-land-transport-amendment-act-2011-commencement-order-2012.md) | first version |  |

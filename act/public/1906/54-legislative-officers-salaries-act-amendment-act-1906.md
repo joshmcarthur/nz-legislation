@@ -1,6 +1,6 @@
 # Legislative Officers’ Salaries Act Amendment Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/faa6840273a5ec4f19eec62613f6ef72c9306326/54-legislative-officers-salaries-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/54-legislative-officers-salaries-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/54/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b75b5e97dfe79e48f92dbb069d16cb2fb778d462/54-legislative-officers-salaries-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/54-legislative-officers-salaries-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/54/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 54** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1d385fd5e366aa8a02fe950b1fe4a430f5dffa8/act/public/1906/54-legislative-officers-salaries-act-amendment-act-1906.md) | first version |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18906e74a68bad51f12631d959f25769535cb40c/act/public/1906/54-legislative-officers-salaries-act-amendment-act-1906.md) | first version |  |

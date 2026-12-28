@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e668c541d11d103f9df471e074c1d09f2f5ef97e/secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e668c541d11d103f9df471e074c1d09f2f5ef97e) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0d056981b7464a4ae50861af4a02655ec9d8a8f/secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c69b35490fb1cb978baa824b13169cafab8a2cb5..ef092f87ff0b3197b824950bb879b1cc10cd64f2) |
+| 20 September 2007 | [Tokelau Amendment Act 2007](../../../act/public/2007/84-tokelau-amendment-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/57b3aa5fffc1492c828898236c65b48b31a5a611/secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57b3aa5fffc1492c828898236c65b48b31a5a611) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0253544a1835c6ee6b7b4de9c6df23f51d73694/secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e4d445190ba9e81d0432f60a9da9b543430f103..612771839ac8f8dc37ddbd8da5d3d072338890ef) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e661c5f8fde30d9efa4d2869f557c961a80f42b6))
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e661c5f8fde30d9efa4d2869f557c961a80f42b6))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf731c6377ed59641fcdbf5985be05ddd4b0a09c))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf731c6377ed59641fcdbf5985be05ddd4b0a09c))

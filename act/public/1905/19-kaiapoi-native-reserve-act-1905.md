@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e62272816b90bea454cebc0a9d2698950dd2508d/act/public/1905/19-kaiapoi-native-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e62272816b90bea454cebc0a9d2698950dd2508d) |  |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a019ab4fb6ec8d4f2285c4ae69a9917319535df9/act/public/1905/19-kaiapoi-native-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d8f3f4e620d55ca3fabc6f2ade796af697798c2..77bf46508d34577918b855d1821889ffa20841b2) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e9f4ae2ef45d6098be92e8008b4e02a34249fb2/act/public/1905/19-kaiapoi-native-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e9f4ae2ef45d6098be92e8008b4e02a34249fb2) |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ccce6414d505523cc105ec5c0e9b738b1d28581/act/public/1905/19-kaiapoi-native-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e275e885f2c674221eceafa95a6793e5868963f..61f21c25fdc2618203b93d606b42db5dc0510567) |

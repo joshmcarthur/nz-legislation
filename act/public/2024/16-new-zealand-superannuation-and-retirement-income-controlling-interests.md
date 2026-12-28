@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb39319439c7c61c1f9da93f214e655918bc8ef2/act/public/2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b6da127190b1de83960b4ff7e85e82a5d70d6dd/act/public/2024/16-new-zealand-superannuation-and-retirement-income-controlling-interests.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 June 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b553b8dce98ddb18c0121e5c895eef721688b46))
-- 5 June 2024: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4474228733b8a5a2093320412836eccdd83382c1))
-- 5 June 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4be86851b53401d16fc1afb0cfef3b031c99742))
+- 5 June 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1a2538a4d55f0295ad69f7aa70735da1fc44738))
+- 5 June 2024: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f714590b0d323c968d78ebe18fba7d7cd58c356))
+- 5 June 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/520f95bedfc9fa0ad78cbba39aed22e8f391befe))

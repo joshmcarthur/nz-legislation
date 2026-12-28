@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95a719394b9d75a1490c6dae04024d79990cb9df/secondary-legislation/pco-drafted/2021/254-building-infringement-offences-fees-and-forms-amendment-regulations-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cb95858ceda1d07ec26824de5199169208909a5/secondary-legislation/pco-drafted/2021/254-building-infringement-offences-fees-and-forms-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 October 2021: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/475ded504efc664ba40619ddbaecf6055177af7b))
+- 14 October 2021: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f94a204997f45aa7ad34e92e5acda9e38f65c647))

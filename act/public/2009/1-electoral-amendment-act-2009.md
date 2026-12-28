@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88282c502c7ae2fb0f0d4b765cc378d4f54c83c7/act/public/2009/1-electoral-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88282c502c7ae2fb0f0d4b765cc378d4f54c83c7) |  |
-| 24 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80cb32d1edbad51355f5b69bcde993d30908c1bb/act/public/2009/1-electoral-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55eaee1b73635d792976777985b24e55834eca5a..f102d88e9419052b342121dc0e87974229e8050d) |
+| 2 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0feda0e0f217ac2416d2a3a7c0c11e93189cbbf6/act/public/2009/1-electoral-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0feda0e0f217ac2416d2a3a7c0c11e93189cbbf6) |  |
+| 24 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c120ec986b842da45618a06e327bf5dad94c370/act/public/2009/1-electoral-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdafe64d991fcfcb99218cf564e8c82d0c749f79..3f3ca0e55e2152e8911b9a808363cd209a8ed16c) |
 
 ## What this law changed (3)
 
-- 1 March 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb569423631a784fb4621f09cf40301b118fb293))
-- 1 March 2009: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1a7356676cf821c8672b6bef370cbcdeded4aed))
-- 1 March 2009: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c029d8bee1aeafe1fad03ebf383f29bb6a65a032))
+- 1 March 2009: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88406a5a742ab2742ec15e2961950c74777aa3cd))
+- 1 March 2009: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63518b964eb691bdec5a58d43f27a1b918f1a0ea))
+- 1 March 2009: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a0991b75d50acd891a0a97efdb0bf5be1b44680))

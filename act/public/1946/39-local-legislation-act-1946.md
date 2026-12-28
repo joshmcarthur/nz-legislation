@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4262fd3663e91e6d4d05aadf2066a68acd7caff8/act/public/1946/39-local-legislation-act-1946.md) | first version |  |
+| 29 January 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e8b6f90625655f48eaa29e5a170135c015ae91/act/public/1946/39-local-legislation-act-1946.md) | first version |  |

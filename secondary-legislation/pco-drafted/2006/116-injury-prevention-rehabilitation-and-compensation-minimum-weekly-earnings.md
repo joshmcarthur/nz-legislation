@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a88039cb08494332f2b769c2724af12de5f5af7a/secondary-legislation/pco-drafted/2006/116-injury-prevention-rehabilitation-and-compensation-minimum-weekly-earnings.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fed552be849a441abe0cc3031c419d4a16dc699/secondary-legislation/pco-drafted/2006/116-injury-prevention-rehabilitation-and-compensation-minimum-weekly-earnings.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39213704ca64b91f2f1fa574c7b09dbfb1fb3902/secondary-legislation/pco-drafted/2026/163-health-practitioners-protected-quality-assurance-activityevolution-healthcare.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f87399081dc1753a7c849815cc7226aeee49b063/secondary-legislation/pco-drafted/2026/163-health-practitioners-protected-quality-assurance-activityevolution-healthcare.md) | first version |  |

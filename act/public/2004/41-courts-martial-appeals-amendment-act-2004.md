@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76e95e8554d41391f2855966bd926cb3e87fb5d4/act/public/2004/41-courts-martial-appeals-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/76e95e8554d41391f2855966bd926cb3e87fb5d4) |  |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd07913e1c5ac1e1c524420382815c3736852bc2/act/public/2004/41-courts-martial-appeals-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98c2ec7e008ccaeccd5c21858c18feb4778c139c..b8784532cd4b3a8658463789427732d19439187f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22570f14b33195bdea9792ad928187c1648a6995/act/public/2004/41-courts-martial-appeals-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22570f14b33195bdea9792ad928187c1648a6995) |  |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0212845c739a93774517da61617e41f0727c9f59/act/public/2004/41-courts-martial-appeals-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1816ba98eb5b792893389178888b8886438e5b3..1ac6f808119aec56d1b90d1438b37002764f99d0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b803777c24effa0c7d3d74e5e2a627b30a86756))
+- 3 September 2007: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2897d17f2569fa741fce5345c9e435b02372f51d))

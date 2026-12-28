@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/476bc9e16907d9d8b493c98201762361ba87ebfb/secondary-legislation/pco-drafted/2010/471-double-tax-agreements-vanuatu-order-2010.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e98e7e0811fe84cbd096447c93d05972b1a98e6a/secondary-legislation/pco-drafted/2010/471-double-tax-agreements-vanuatu-order-2010.md) | first version |  |

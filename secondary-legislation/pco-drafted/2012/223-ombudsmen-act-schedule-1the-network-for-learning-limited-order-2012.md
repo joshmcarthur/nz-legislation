@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/602dacd5b6254b64934c24cb1ff95cb939f06f4d/secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md) | first version |  |
+| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a027a07b11ea79489ebd4a879429d790e823bc08/secondary-legislation/pco-drafted/2012/223-ombudsmen-act-schedule-1the-network-for-learning-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 September 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/178f81b2b54fd74660b56ee92c9779131abb89cb))
+- 27 September 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f11edfa30bc3c020762fa2b92b191b0eea1d4f3b))

@@ -1,6 +1,6 @@
 # Coroners Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/964b74ef50c3a58b6353e74eab4a7d42a8d13519/30-coroners-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/30-coroners-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ddec8352960e33fec6d3dbf6cd4da0202e0c056d/30-coroners-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/30-coroners-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/30/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565f968841dffb1cd9e8164b6add9d513ef2b44b/act/public/1908/30-coroners-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/064eaecc13956428b701d3afa71ca802502bc23a/act/public/1908/30-coroners-act-1908.md) | first version |  |

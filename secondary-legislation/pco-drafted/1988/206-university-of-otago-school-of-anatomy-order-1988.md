@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d476f84ecde0b7149d330da2a0ff6ad0036cf94/secondary-legislation/pco-drafted/1988/206-university-of-otago-school-of-anatomy-order-1988.md) | first version |  |
+| 9 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3bbf31cc435250716445d694cced32055d7201c/secondary-legislation/pco-drafted/1988/206-university-of-otago-school-of-anatomy-order-1988.md) | first version |  |

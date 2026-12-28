@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14516fb0f8adb094dc8a628869bf741b369f7a55/secondary-legislation/pco-drafted/2002/186-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f661ac12297307ad89fdce2cba2d7133b438c78/secondary-legislation/pco-drafted/2002/186-accident-insurance-insurers-liability-to-pay-cost-of-treatment-amendment.md) | first version |  |

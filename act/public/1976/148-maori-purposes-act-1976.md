@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72acd93c68463e5312a8d250441ef1e2f074a316/act/public/1976/148-maori-purposes-act-1976.md) | first version |  |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1864473f155f4f6f09fe08bdd4268af3dfedbd67/act/public/1976/148-maori-purposes-act-1976.md) | first version |  |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb3849b10756206231465d002e58451b8156ea22))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Maori Vested Lands Administration Act 1954](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1984d89b185f2655978f1e6eb7020e73dfb09140))
-- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1dc5c5dc6bedfe6db4dc4a409a3bff81fdbaa1b5))
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43d588f6f30fcd27b1f07be19e5b4cf124d203a5))
+- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f6c79a07937177b96898e74996ba06eecfe4577))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Maori Vested Lands Administration Act 1954](../../../act/public/1954/60-maori-vested-lands-administration-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d59b6cad8ca8956541edddd1a9856eb4c1b62b3))
+- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/115a3695b20edb48d0c1b605ca773718655a6af9))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))

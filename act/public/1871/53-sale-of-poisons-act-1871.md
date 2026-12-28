@@ -1,6 +1,6 @@
 # Sale of Poisons Act 1871
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0dd41b4668c279b4f428ed21d255ec710ff8d213/53-sale-of-poisons-act-1871.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1871/53-sale-of-poisons-act-1871.md) · [Official version](https://www.legislation.govt.nz/act/public/1871/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54af3460f1b543473a6d1f5a5e82d7667e692e9c/53-sale-of-poisons-act-1871.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1871/53-sale-of-poisons-act-1871.md) · [Official version](https://www.legislation.govt.nz/act/public/1871/53/en/latest/) · [All legislation](../../../README.md)
 
 **1871 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1871 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99b829da28107e4b7be2c06c1bd96cf5c9568def/act/public/1871/53-sale-of-poisons-act-1871.md) | first version |  |
+| 14 November 1871 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34c75e828d0cfc243e5e20cf5382beb73c076ec0/act/public/1871/53-sale-of-poisons-act-1871.md) | first version |  |

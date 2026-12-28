@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5aec6f4a5273d425f5b0d558029c1a629008e5b0/secondary-legislation/pco-drafted/2023/6-land-transport-blood-test-fee-notice-2023.md) | first version |  |
+| 7 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fe9e4f96bfbd904adf17b9736a702dae703c162/secondary-legislation/pco-drafted/2023/6-land-transport-blood-test-fee-notice-2023.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5bfe31fe394997edf4aca48f9bbf630c5c94990/secondary-legislation/pco-drafted/2026/148-wildlife-order-2026.md) | first version |  |
+| 25 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3952dd89692afa4cca4153eb5f04dbaffabe352/secondary-legislation/pco-drafted/2026/148-wildlife-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 June 2026: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6260e764cb40f0f6dd72010719edd90e14db818))
+- 25 June 2026: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09e5456082f980603377e6ff7f98906fa406690d))

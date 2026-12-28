@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dbf2a4d607124a3ca14ebb3e2c1106043d9fb2e/secondary-legislation/pco-drafted/2023/91-financial-market-infrastructures-regulations-2023.md) | first version |  |
+| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64cbda9791033632de5c317909fecf1e271b2b4f/secondary-legislation/pco-drafted/2023/91-financial-market-infrastructures-regulations-2023.md) | first version |  |

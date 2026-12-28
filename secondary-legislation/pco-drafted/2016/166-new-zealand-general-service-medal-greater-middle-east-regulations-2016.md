@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88ea8b45ba8d2896380e91801d831048c8e85652/secondary-legislation/pco-drafted/2016/166-new-zealand-general-service-medal-greater-middle-east-regulations-2016.md) | first version |  |
+| 6 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abd7cb59bcb8fc8dddbe38bf7ff10c7be3f5545c/secondary-legislation/pco-drafted/2016/166-new-zealand-general-service-medal-greater-middle-east-regulations-2016.md) | first version |  |

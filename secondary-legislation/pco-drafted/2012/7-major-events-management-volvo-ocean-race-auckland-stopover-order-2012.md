@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d4c316d5a66173508787d18d16951136580eab2/secondary-legislation/pco-drafted/2012/7-major-events-management-volvo-ocean-race-auckland-stopover-order-2012.md) | first version |  |
+| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/607fb21823cc901a306dd9512368e427d3378708/secondary-legislation/pco-drafted/2012/7-major-events-management-volvo-ocean-race-auckland-stopover-order-2012.md) | first version |  |

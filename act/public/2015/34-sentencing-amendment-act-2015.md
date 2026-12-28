@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8908c73688546a4d863c80c9e993f9c1dc5db353/act/public/2015/34-sentencing-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7902729822e5c3f7a2c56217ee035e683f8df8a2/act/public/2015/34-sentencing-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c862da60b3619daf1f5b005a55e7959dc3565108))
+- 26 March 2015: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fab0f62ba29ef3c3bf45b21ae4e439e94a138ee1))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97fed5f060a758327946dfdff129fee4568f85bc/secondary-legislation/pco-drafted/2020/169-crown-prosecution-amendment-regulations-2020.md) | first version |  |
+| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d43739865a2a81be825a5d242856d45fd57ef636/secondary-legislation/pco-drafted/2020/169-crown-prosecution-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2020: [Crown Prosecution Regulations 2013](../../../secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdad8e23fd3e5ee3cf1ac58c5391532c92f805b))
+- 28 August 2020: [Crown Prosecution Regulations 2013](../../../secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/718fc8ce843f4bade03a3ca9c62a02b299589ce4))

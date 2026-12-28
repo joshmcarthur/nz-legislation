@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ac04bd3d4fff16aa32481a3e6ad5966b172d2ef/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | first version |  |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddb53dbdf485501b8df58195567961bc5e485f46/act/local/1956/9-petone-borough-council-empowering-act-1956.md) | first version |  |

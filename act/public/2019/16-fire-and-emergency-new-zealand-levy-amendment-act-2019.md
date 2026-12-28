@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e66063a19a55182bab38a9bf32134b0c13bda6bd/act/public/2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md) | first version |  |
+| 7 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffd2673689208d4599e0b273f091086e7f6b4cac/act/public/2019/16-fire-and-emergency-new-zealand-levy-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 May 2019: [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a550905afc60ab06fb8e33c65cdd6a23ba60106))
-- 1 July 2019: [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f04933a854689e751a5766d673dd7c7ffd37e1c))
+- 8 May 2019: [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcb55f3bb96dc2214c118b68faeed9dabff704d1))
+- 1 July 2019: [Fire and Emergency New Zealand Act 2017](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2b67559175912f1e846168afbe367bca075c536))

@@ -1,6 +1,6 @@
 # Inland Revenue Department Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b052dec163d098938060ee5a55f1d65f95da1fe/137-inland-revenue-department-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/137-inland-revenue-department-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/099a147e9ef61677b361b69312946fb153e01bb8/137-inland-revenue-department-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/137-inland-revenue-department-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/137/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 137** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55c15ba3751c38ba478858c71af212131be1fad6/act/public/1961/137-inland-revenue-department-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dafe3f5511d52425d7820e6ff279bae63912cb5d/act/public/1961/137-inland-revenue-department-amendment-act-1961.md) | first version |  |

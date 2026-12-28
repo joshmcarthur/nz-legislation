@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cac8b66a03972e22d555bad3818866a938a5ac28/secondary-legislation/pco-drafted/2002/374-medicines-amendment-regulations-no-2-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b212dc16dfb0b177a3dd7c9d73d85bc807c68c6/secondary-legislation/pco-drafted/2002/374-medicines-amendment-regulations-no-2-2002.md) | first version |  |

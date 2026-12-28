@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82a3d1abca514519bbae4a5445e29ad166a21a5c/act/public/2015/118-taxation-support-for-children-in-hardship-act-2015.md) | first version |  |
+| 9 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ed7878855b2229d8d971c98ae84dcfb3687058/act/public/2015/118-taxation-support-for-children-in-hardship-act-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 10 December 2015: [Taxation (Annual Rates and Budget Measures) Act 2011](../../../act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e09d408e5a461fd391b5012fbeda9ba32206f5b0))
-- 1 April 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6e02315c6931b0e500ff7c4fdf439ca1636714c))
+- 10 December 2015: [Taxation (Annual Rates and Budget Measures) Act 2011](../../../act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9ac384e9ed969cbcfe2ef5ac98c72262b56e1a2))
+- 1 April 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/709b7734defa1275ea16bd144c4be31ce06852c9))

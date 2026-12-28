@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b5e1d97cfa4391e71bff8eb097d870d93742ea/act/local/1983/6-wanganui-city-council-vesting-and-empowering-act-1983.md) | first version |  |
+| 8 October 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a569a2f3b6d41e48194a90fba8934c8f53cc2fa/act/local/1983/6-wanganui-city-council-vesting-and-empowering-act-1983.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7e5ff87bbe92f19c088374cf88b6bb07595af5/secondary-legislation/pco-drafted/2007/116-the-new-zealand-distinguished-service-decoration.md) | first version |  |
+| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39a32dad716efcfaf01a3b2980cec384681b65e7/secondary-legislation/pco-drafted/2007/116-the-new-zealand-distinguished-service-decoration.md) | first version |  |

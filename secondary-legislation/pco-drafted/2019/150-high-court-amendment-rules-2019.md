@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3faf495bb899a26e1da374a1201c799da0c7b14a/secondary-legislation/pco-drafted/2019/150-high-court-amendment-rules-2019.md) | first version |  |
+| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45187c955dc1529f01b353bee67e2cb338e502bb/secondary-legislation/pco-drafted/2019/150-high-court-amendment-rules-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2019: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f9be8fe0a2b38372509e2e2c5b79e858ed41f66))
+- 1 August 2019: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc09963ccee1419402dc3a4059a4d6d86b9d093c))

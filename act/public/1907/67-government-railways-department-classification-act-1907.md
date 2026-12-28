@@ -1,6 +1,6 @@
 # Government Railways Department Classification Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c0217980bdf852560aa25b6ab5dee39aa19b0e9/67-government-railways-department-classification-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/67-government-railways-department-classification-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ea1899bdef05ace2a239768ac47dc2148d102bd3/67-government-railways-department-classification-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/67-government-railways-department-classification-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/67/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 67** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0531435c935e7ca3a6679ab6689ae40edc6988d/act/public/1907/67-government-railways-department-classification-act-1907.md) | first version |  |
+| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4160ddb001f36a3413dee46d32df2965a80bb62e/act/public/1907/67-government-railways-department-classification-act-1907.md) | first version |  |

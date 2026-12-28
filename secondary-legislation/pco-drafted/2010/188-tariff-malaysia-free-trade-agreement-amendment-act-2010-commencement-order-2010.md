@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1d2e41c8e74f37aa3c2e7f3db7a499ba92fb1ce/secondary-legislation/pco-drafted/2010/188-tariff-malaysia-free-trade-agreement-amendment-act-2010-commencement-order-2010.md) | first version |  |
+| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f1889bed9e96d34ad10dc18564b638af801b3a0/secondary-legislation/pco-drafted/2010/188-tariff-malaysia-free-trade-agreement-amendment-act-2010-commencement-order-2010.md) | first version |  |

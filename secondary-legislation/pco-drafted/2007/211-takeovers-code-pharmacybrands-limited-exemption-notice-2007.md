@@ -1,6 +1,6 @@
 # Takeovers Code (Pharmacybrands Limited) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe0c763d5b014e6abf23a2d79708e60eda6117fc/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/211/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7014bdd1dea54c62ed41507b5b8ed5f0abd955f9/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/211/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/211** · Ended on 21 September 2007. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe0c763d5b014e6abf23a2d79708e60eda6117fc/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) | first version |  |
+| 21 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7014bdd1dea54c62ed41507b5b8ed5f0abd955f9/211-takeovers-code-pharmacybrands-limited-exemption-notice-2007.md) | first version |  |

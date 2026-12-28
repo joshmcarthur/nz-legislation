@@ -1,6 +1,6 @@
 # Servants' Registry Offices Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a7c4dcd9d2e713361dcd45e5cac7bded8bfa27e1/174-servants-registry-offices-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/174-servants-registry-offices-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/174/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6e85522dab0af4ca1419089e55cca544dcefbe6/174-servants-registry-offices-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/174-servants-registry-offices-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/174/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 174** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0d7435e9bda9e5883e6ac6090bfef967394b221/act/public/1908/174-servants-registry-offices-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f2e51cfd8a54fb07820ac009fcb9e3e3be163ca/act/public/1908/174-servants-registry-offices-act-1908.md) | first version |  |

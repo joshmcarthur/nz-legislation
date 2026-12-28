@@ -1,6 +1,6 @@
 # Securities Act (Calibre Asset Services Limited) Exemption Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a2d17069206053bce64cec49c3883edcf780758/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/12c7d5d67ffb6f0dacf7514cce1da10dad205a3a/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/4/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/4** · Ended on 1 January 2009. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a2d17069206053bce64cec49c3883edcf780758/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) | first version |  |
+| 1 January 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12c7d5d67ffb6f0dacf7514cce1da10dad205a3a/4-securities-act-calibre-asset-services-limited-exemption-notice-2004.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d2f98f3d36e2a0c3d0246599a664ebbf921712b/secondary-legislation/pco-drafted/2014/88-care-of-children-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d476a20427c9d785413b415e7d35a0050299ff1d/secondary-legislation/pco-drafted/2014/88-care-of-children-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |

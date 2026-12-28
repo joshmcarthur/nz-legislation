@@ -1,6 +1,6 @@
 # Local Authorities (Petroleum Tax) Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a38220d94a32fbb2dbcbfa0ebf175b740f8a8936/134-local-authorities-petroleum-tax-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/134-local-authorities-petroleum-tax-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/134/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3191ebfa5635d49dc731e7aa74527e8c4cb218d1/134-local-authorities-petroleum-tax-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/134-local-authorities-petroleum-tax-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/134/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 134** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f102fc02b321721db2e54cf29e34d8233e9adc5a/act/public/1970/134-local-authorities-petroleum-tax-act-1970.md) | first version |  |
+| 1 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d35a82ccdacfce98bcbb3175bc9f98e8051b0c62/act/public/1970/134-local-authorities-petroleum-tax-act-1970.md) | first version |  |

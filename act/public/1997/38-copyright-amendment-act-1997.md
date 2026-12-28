@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9ceebda93ec1244753534418cf47ae29b91a6d2/act/public/1997/38-copyright-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9ceebda93ec1244753534418cf47ae29b91a6d2) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee79185106b84b87f987e41c55992e7e1746ac8/act/public/1997/38-copyright-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0576df3194acaa5aedfae0996d8dc5df258ba5eb..2711e5d989165f7a53e7d58e710579a7ae9dded2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9f5d507b51170bf1416a2c96208484d398d40f8/act/public/1997/38-copyright-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9f5d507b51170bf1416a2c96208484d398d40f8) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de08056cc9b2dc898bb65b1942257cb99f18140a/act/public/1997/38-copyright-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/718358935dc98ece436b1e671379d31dabbc27b4..6b7478db5ebe09c90608a4851e0216c69a5504b8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b91ff8a9fd609f7072489aeb1f9ada58617f12b9))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9212e2b369e8fcab5a3c3232e92801be0bd0806b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2786767b75b245409bad95e16fcb5c2e3ff3b23/act/private/1953/1-auckland-hospital-board-trusts-empowering-act-1953.md) | first version |  |
+| 24 September 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4865b222ef2a6574fae400e2f8c840eb6c42caa3/act/private/1953/1-auckland-hospital-board-trusts-empowering-act-1953.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/533555dad6f9b8e7db3bd2b00e71d2717ddd1742/act/public/2012/112-real-estate-agents-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d034b55384743e06f3e4586f6e751827bcf4cffd/act/public/2012/112-real-estate-agents-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1274356e4b55a0d34d6991399e038cae829d8955))
+- 12 December 2012: [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d639f461152f0e5751d3ade1512d6f80c7c806ca))

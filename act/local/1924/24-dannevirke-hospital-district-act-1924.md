@@ -1,6 +1,6 @@
 # Dannevirke Hospital District Act 1924
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b0b1ae8bc0b9166ab818bbb3e1489ee14d45cd19/24-dannevirke-hospital-district-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/24-dannevirke-hospital-district-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f7e3c6f996db86994b7aaa5fe27bb9edffe43ae/24-dannevirke-hospital-district-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/24-dannevirke-hospital-district-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/24/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409139687d262d13bb829c8074ea15ff19235f6a/act/local/1924/24-dannevirke-hospital-district-act-1924.md) | first version |  |
+| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8778404aee0f5065cee9a0227c7dba45b8a4866/act/local/1924/24-dannevirke-hospital-district-act-1924.md) | first version |  |

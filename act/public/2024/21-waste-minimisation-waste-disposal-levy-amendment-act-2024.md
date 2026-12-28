@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8083b35fd07920a58477a9837280aafe0510e091/act/public/2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3cd1073db15384f8041c4d96cec03657a51a506/act/public/2024/21-waste-minimisation-waste-disposal-levy-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2024: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba2d9d12af893cc6e7a7e94355d9d2f027b45c0e))
-- 1 July 2024: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ef9ace00b9c9d8956b408ad97a0232980c79c6a))
+- 1 July 2024: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/becbe6a33278ae3ba3a1af7620b0c5f967c07c0a))
+- 1 July 2024: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33faec6fcda4a24b63e9798e08f29f264c5eece))

@@ -1,6 +1,6 @@
 # Whanganui River Maori Trust Board Order 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4847ac78d55ae9aa275aa1cb34d1d9fe78f07765/120-whanganui-river-maori-trust-board-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/120-whanganui-river-maori-trust-board-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65ff72edf9fb42640aa5320012753560b74d5195/120-whanganui-river-maori-trust-board-order-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/120-whanganui-river-maori-trust-board-order-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/120/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/120** · Ended on 12 May 2011. Not on `main` · Te Puni Kōkiri
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4847ac78d55ae9aa275aa1cb34d1d9fe78f07765/120-whanganui-river-maori-trust-board-order-2005.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ff72edf9fb42640aa5320012753560b74d5195/120-whanganui-river-maori-trust-board-order-2005.md) | first version |  |

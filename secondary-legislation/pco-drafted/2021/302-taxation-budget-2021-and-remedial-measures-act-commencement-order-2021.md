@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/036a3a6b234067e20a338d4eb815631bc1ce3226/secondary-legislation/pco-drafted/2021/302-taxation-budget-2021-and-remedial-measures-act-commencement-order-2021.md) | first version |  |
+| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50a3d8f1b3c50499abc4c7523cfb800944230816/secondary-legislation/pco-drafted/2021/302-taxation-budget-2021-and-remedial-measures-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2021: [Taxation (Budget 2021 and Remedial Measures) Act 2021](../../../act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c05e72c4b146806ec8152cb8d04c9ac7901febc6))
+- 1 November 2021: [Taxation (Budget 2021 and Remedial Measures) Act 2021](../../../act/public/2021/19-taxation-budget-2021-and-remedial-measures-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2186a0947814f7eabf9b62071fe5b75b3573dbfd))

@@ -1,6 +1,6 @@
 # Broadcasting Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b21949a1d412012178cca176eb6dac81f0abe8ae/6-broadcasting-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/6-broadcasting-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/42d301e54af21e8b95e97ed638f6664d207e55b7/6-broadcasting-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/6-broadcasting-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/6/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb7b8fb7a1e1ab7cd9cf1046ac608b7a5fc3d001/act/public/1982/6-broadcasting-amendment-act-1982.md) | first version |  |
+| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/741699e55c1553161541a4fa0d5b920ff8bfe64a/act/public/1982/6-broadcasting-amendment-act-1982.md) | first version |  |

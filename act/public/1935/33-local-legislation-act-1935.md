@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/118ab47a4148af74ca0649b32fcf7d710ac176cc/act/public/1935/33-local-legislation-act-1935.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9e7827b578b2bd48191fbeef485d994ce6d65b7/act/public/1935/33-local-legislation-act-1935.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af047c791ecad6e82d49a7e5db9c81581c51a1f))
+- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/202d3ef279a6b5a382fc549687e978dbb068f47a))

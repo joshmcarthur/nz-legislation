@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a9e5c6e3a95f8851e2f23d82bb4a4ddb3932977/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9a9e5c6e3a95f8851e2f23d82bb4a4ddb3932977) |  |
-| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33e2d55ba9392f8ec8bea598fc73cfe5ae84be46/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9dfefb79b53525b23f7d08f7c72acd68f8378cb9..9b06f26bf118d0862352c5ec8f07efa96c017a57) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4a41e80e6ee658003239599799a1410d823a339/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4a41e80e6ee658003239599799a1410d823a339) |  |
+| 9 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bf448d5f379e3c2ac81548886a1a803d13f1759/act/public/1999/113-transport-accident-investigation-commission-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95d3c16503f4b95cf2c41cfdff6a2fc963686358..d361123d760447fbc040abd91d04af97b9d69d54) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9d9fa4afea6a6e93b6895a21e0d4167e30e8620))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69aef52889c991e53f174c36378ca036776296b3))

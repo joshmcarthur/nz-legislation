@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d077f08d96016dd3b644cd28ea890302719453e/act/local/1931/3-rotorua-borough-reclamation-empowering-act-1931.md) | first version |  |
+| 4 October 1931 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc8f0dc7dd4270abd48e8235ff386f87d8809f85/act/local/1931/3-rotorua-borough-reclamation-empowering-act-1931.md) | first version |  |

@@ -1,6 +1,6 @@
 # Electoral Amendment Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dacba3d67b3c129522217431a4721ef6a848a8a8/6-electoral-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/6-electoral-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f104b5e697d4ee7fab7d3c4a7036801ff3a80e6/6-electoral-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/6-electoral-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/6/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4379157f3e18a5eeabab73f6af7a3d1bc2e0789/act/public/1954/6-electoral-amendment-act-1954.md) | first version |  |
+| 30 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b268f282a1f46448fa9695d1b926a03a10bee805/act/public/1954/6-electoral-amendment-act-1954.md) | first version |  |

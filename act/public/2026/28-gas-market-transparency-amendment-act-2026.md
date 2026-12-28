@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4190fc15654c303f3092ec88dd857a1c05b9f7df/act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4190fc15654c303f3092ec88dd857a1c05b9f7df) |  |
-| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b802e766c7f6db0296fd9f73986e7241b879f0a/act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ebfb3f03665e78d1f2d329e471c3d30d906abb3..e0123a718f88dc8487b883a3914f9b36f0500d94) |
+| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9c5d7c48a470271824bbed806d567eb02131481/act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9c5d7c48a470271824bbed806d567eb02131481) |  |
+| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/633638eddc87a32a7b03e6b0ea8410269274b2a1/act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1a93246b3e064557f451cebb6d110bdda2f3211c..8971440d98cefbd7019f2bb39b18f5fee6cdd216) |
 
 ## What this law changed (1)
 
-- 6 June 2026: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8f47ef9d993d56f7645bc55a504d6cf65f1cb65))
+- 6 June 2026: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d34bc35eb1108fadffb39c4bab9271cf4976f538))

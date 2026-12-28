@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d19525ac0d98713972df81ec3c6ead4d0cb3929/act/public/2013/31-misuse-of-drugs-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d45c82931a4dfb1577e4976d2c840afc18c093f/act/public/2013/31-misuse-of-drugs-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b09ebd4b151df3a816ee492c07b67b3582c7d00))
+- 1 July 2013: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7209c2452f72256d5af94c19b68d2424a4012aa6))

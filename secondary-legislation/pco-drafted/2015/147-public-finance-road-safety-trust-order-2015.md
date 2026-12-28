@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3ed6712c2c6c96b8939915f3ff2207e71eba35/secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md) | first version |  |
+| 22 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fe3221a5a81fd1ec26434a5c03ee2ae742fed01/secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 July 2015: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dfaae9b88d8260c0937439932a94c15c9cc9e1c))
+- 23 July 2015: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbb8ba3d7831a1019015c4c978a192eb0059f845))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2075700c5e0869786f28ec37bdf9f40afb64e9b2/secondary-legislation/pco-drafted/1988/189-double-taxation-relief-ireland-order-1988.md) | first version |  |
+| 1 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7c3d277e544b74bcd463aea915b9842d83ee5a/secondary-legislation/pco-drafted/1988/189-double-taxation-relief-ireland-order-1988.md) | first version |  |

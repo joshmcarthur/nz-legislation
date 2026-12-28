@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99693af85dcec0f80df08d0278cdb416097d7e94/secondary-legislation/pco-drafted/2009/31-taxation-review-authorities-amendment-regulations-2009.md) | first version |  |
+| 23 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/305830d7c895c5dcc30c018bd8fef22a52bbaed7/secondary-legislation/pco-drafted/2009/31-taxation-review-authorities-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2009: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e443b2468b4bc2f33667d629c90e13c35b58a73c))
+- 26 March 2009: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc7fa2f9b40cf70e4310198968acfd638d9624ff))

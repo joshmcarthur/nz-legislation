@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f0394b8a81ef5b38daad927bc9669c8cb7f1a1a/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | first version |  |
+| 17 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d45bd5029b3326ef286dca321f48f94e348cce3c/act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/779bdb7877796e7e0b2febae43d955f883fe49fe/act/public/2026/48-employment-leave-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/779bdb7877796e7e0b2febae43d955f883fe49fe) |  |
-| 6 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c98d905b8dd88769050b41ad7f481c3e51f3676/act/public/2026/48-employment-leave-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87142d5eeac746cd003d79e20976dbd5e19c136d..32b667786469e8219e40f9cb666bd9750757a68f) |
+| 6 August 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e19af6b7e0218b57220505a2289c839d697ae406/act/public/2026/48-employment-leave-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e19af6b7e0218b57220505a2289c839d697ae406) |  |
+| 6 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d0a379e0867c8a8a2dd00e9fe7679c1c09873ab/act/public/2026/48-employment-leave-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43593fe53275ba16bf8b5fc1142e529d3dadbd0c..83a3ad47b273f43c4c75e321856ead531760b027) |

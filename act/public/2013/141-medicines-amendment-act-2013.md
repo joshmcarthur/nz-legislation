@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea57adc928aa3ee845d8b676a5e80ab987a2031/act/public/2013/141-medicines-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ea57adc928aa3ee845d8b676a5e80ab987a2031) |  |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c47b93919263cdc2cea14636f0f646d8a6966f21/act/public/2013/141-medicines-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67201145ebf0bc2ae4f1f5a17ff0753c82e2286e..215a83709dbcd9b01ee89c5149b2f4559d7f8499) |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/93015dcf6b6e91eda661be9ead704abeac266acb/act/public/2013/141-medicines-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93015dcf6b6e91eda661be9ead704abeac266acb) |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aeeebdbd3fb39d81b0b63a8e52d06ab95b5ff2d/act/public/2013/141-medicines-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ab390c9bbfaeb1267595166d0a4dbb6a3217b66d..447c37bbdb6ce00ac0d0d8ef8fde2793e97f8967) |
 
 ## What this law changed (4)
 
-- 1 July 2014: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4da44547a794a13e807c9bb43de282264139432c))
-- 1 July 2014: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/158fb82d8d12e9ae553ea58a57153ccc41ca5309))
-- 1 July 2014: [Medicines (Database of Medical Devices) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88433ebfdaada0fe4310bdf35f989e0ccc83328b))
-- 1 July 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d50bcab51429af2bc7d47ede25bd2c2d0557e511))
+- 1 July 2014: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf59dec430209df5b76e5f29a25b48f106f29293))
+- 1 July 2014: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5a8a6e06e23ea96ee8c196e262120f909610821))
+- 1 July 2014: [Medicines (Database of Medical Devices) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b4d066b03865a80fdc0bd7024c418e3e13b016b))
+- 1 July 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c012e4f0eef370604f3795f5d8df56993718afe))

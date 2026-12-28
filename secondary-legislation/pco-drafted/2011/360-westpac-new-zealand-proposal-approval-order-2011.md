@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef0e5ccb9df1e4fc72ee19c54b8b707d1c79746/secondary-legislation/pco-drafted/2011/360-westpac-new-zealand-proposal-approval-order-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d8c43ab46453613f8fd7079746e80484eba9d4d/secondary-legislation/pco-drafted/2011/360-westpac-new-zealand-proposal-approval-order-2011.md) | first version |  |

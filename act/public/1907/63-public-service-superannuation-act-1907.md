@@ -1,6 +1,6 @@
 # Public Service Superannuation Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/230dbd19bc08c0e238803f38adda56011cad07a3/63-public-service-superannuation-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/63-public-service-superannuation-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9caaa5177c057cc4a8dfaee1842d02276fa43b9/63-public-service-superannuation-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/63-public-service-superannuation-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/63/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 63** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a115fcb10f5966ecfdab9b9a2fe38be0631bded/act/public/1907/63-public-service-superannuation-act-1907.md) | first version |  |
+| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c11660af887d352a6aaeab13b7f61c9f999885d7/act/public/1907/63-public-service-superannuation-act-1907.md) | first version |  |

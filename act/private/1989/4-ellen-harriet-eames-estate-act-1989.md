@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e5a60e6a6eed3615e805142d1afb4b54aff52a0/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | first version |  |
+| 14 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b5088f2070ab7de7660bd405b4f07dd55db79b1/act/private/1989/4-ellen-harriet-eames-estate-act-1989.md) | first version |  |

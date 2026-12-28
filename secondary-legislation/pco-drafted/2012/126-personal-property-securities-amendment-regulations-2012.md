@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/605d4b9faa46b8e58362f35999e70c587b0746f5/secondary-legislation/pco-drafted/2012/126-personal-property-securities-amendment-regulations-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f921357fdfc2a0d767783988a2e83267e999c392/secondary-legislation/pco-drafted/2012/126-personal-property-securities-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/117a884a120ff6234619f4372813938ce3faf5d4))
+- 1 August 2012: [Personal Property Securities Regulations 2001](../../../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37d187a6de8048b97ee8640c32e377dd5f37bf69))

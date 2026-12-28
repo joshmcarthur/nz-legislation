@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0d4427ee6b429d7d75dc5c9ed26d7610a03e7e/act/private/1974/1-wrightson-nma-limited-transfer-of-incorporation-act-1974.md) | first version |  |
+| 13 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/051707c60036f7f3f10bb7d92caae40d7b2668bf/act/private/1974/1-wrightson-nma-limited-transfer-of-incorporation-act-1974.md) | first version |  |

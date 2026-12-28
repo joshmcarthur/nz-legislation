@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cec8c2cb6b8f7b77ec425dd4f03ea4b75dee8160/act/public/1942/17-local-legislation-act-1942.md) | first version |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58b14f850a6340f120a348f21baa270286f271a3/act/public/1942/17-local-legislation-act-1942.md) | first version |  |

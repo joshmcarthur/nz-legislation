@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9727e6b4f5b827a58feea7a50f054513a256edf/secondary-legislation/pco-drafted/2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b8fe514128dc7147275b9f0a36f70d80314ed69/secondary-legislation/pco-drafted/2022/314-fisheries-hectors-and-maui-dolphin-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 30 December 2022: [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff31950fffe01bbef029a48feeab09f188489201))
-- 30 December 2022: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69917e0340072d409bdfa9cceeae876dbd51364b))
-- 30 December 2022: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abf499684fcb332fa00aba99991a60ff2943520d))
+- 30 December 2022: [Fisheries (South-East Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f48ef56030bca797676244810dd735a5d666737))
+- 30 December 2022: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a2f4c41c464e48364f05759b5e61656d7685bd3))
+- 30 December 2022: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe088f943ae208cc33f5102a21d84358426a5c15))

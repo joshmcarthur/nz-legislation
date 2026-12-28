@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a6adef022209c9f067c177e450f7a6197748a55/secondary-legislation/pco-drafted/2022/81-climate-change-eligible-industrial-activities-amendment-regulations-2022.md) | first version |  |
+| 21 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8bacfcd0ce8ead84a99eedf316c1c6aa3ad7c55/secondary-legislation/pco-drafted/2022/81-climate-change-eligible-industrial-activities-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 April 2022: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e696418c503f975303961bbc1c62c278633030b8))
+- 21 April 2022: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a779c6ea89730122fef7367916d8947ba70e2287))

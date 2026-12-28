@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/485c27ad3ad82f7f006ae49ff855214f3ee52e36/secondary-legislation/pco-drafted/2012/176-community-work-centre-bell-road-taumarunui-revocation-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/088bffcc9cff491e9807e81727cd3bdeccf3d9a4/secondary-legislation/pco-drafted/2012/176-community-work-centre-bell-road-taumarunui-revocation-notice-2012.md) | first version |  |

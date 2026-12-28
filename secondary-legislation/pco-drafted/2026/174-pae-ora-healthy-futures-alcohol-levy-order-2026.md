@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55dfce7555c4d864c58b369567aaa407c499e9f3/secondary-legislation/pco-drafted/2026/174-pae-ora-healthy-futures-alcohol-levy-order-2026.md) | first version |  |
+| 8 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6215d7defc8a7f775885b55b7ffc9aa2dccebed3/secondary-legislation/pco-drafted/2026/174-pae-ora-healthy-futures-alcohol-levy-order-2026.md) | first version |  |

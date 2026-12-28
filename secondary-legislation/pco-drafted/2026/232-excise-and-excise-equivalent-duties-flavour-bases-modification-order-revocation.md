@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/880f57bb222c79b84adbf6d64b4528e5c1ae37f2/secondary-legislation/pco-drafted/2026/232-excise-and-excise-equivalent-duties-flavour-bases-modification-order-revocation.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d404f445ea6207ec2916a0838392f35c1e56534e/secondary-legislation/pco-drafted/2026/232-excise-and-excise-equivalent-duties-flavour-bases-modification-order-revocation.md) | first version |  |

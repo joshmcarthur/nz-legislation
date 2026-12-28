@@ -1,6 +1,6 @@
 # Shipping and Seamen Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/987be4830f153c74abf622044827ddad6a2e38c3/99-shipping-and-seamen-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/99-shipping-and-seamen-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/99/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/191d905e54c45ef6047127526e3517186cee561e/99-shipping-and-seamen-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/99-shipping-and-seamen-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/99/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 99** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3662776d666641cbb06eddd22d781874ddebcab9/act/public/1982/99-shipping-and-seamen-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f0ee93bff72461ced67bbf27e3453b12ff87c82/act/public/1982/99-shipping-and-seamen-amendment-act-1982.md) | first version |  |

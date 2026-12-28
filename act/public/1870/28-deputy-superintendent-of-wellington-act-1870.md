@@ -1,6 +1,6 @@
 # Deputy Superintendent of Wellington Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91875383d73da19eeb41727fe3a4435d7d8f2deb/28-deputy-superintendent-of-wellington-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/28-deputy-superintendent-of-wellington-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20e075e9326de90debb433e1d0912c83e2f797eb/28-deputy-superintendent-of-wellington-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/28-deputy-superintendent-of-wellington-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/28/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34723608edebf421ccccc866f5a93079f3fae0fc/act/public/1870/28-deputy-superintendent-of-wellington-act-1870.md) | first version |  |
+| 13 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23060fa38c89a1ef86c16d1c7d224965b2ac2f1c/act/public/1870/28-deputy-superintendent-of-wellington-act-1870.md) | first version |  |

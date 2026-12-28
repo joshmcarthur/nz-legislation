@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/002b6ec1c801bab9a2d909f011ea20bdd760fc77/secondary-legislation/pco-drafted/2000/233-horticultural-prescribed-products-table-grapes-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e0aae72f8fda626310db03a53f79350e27276a9/secondary-legislation/pco-drafted/2000/233-horticultural-prescribed-products-table-grapes-amendment-order-2000.md) | first version |  |

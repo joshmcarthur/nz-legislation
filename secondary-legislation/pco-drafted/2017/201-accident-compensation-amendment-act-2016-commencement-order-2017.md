@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1726705100c253b7f5fc14d2d69d2e50a1e4899/secondary-legislation/pco-drafted/2017/201-accident-compensation-amendment-act-2016-commencement-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62e6930131ba75b7d2956d276e99bcf097f2b175/secondary-legislation/pco-drafted/2017/201-accident-compensation-amendment-act-2016-commencement-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Accident Compensation Amendment Act 2016](../../../act/public/2016/73-accident-compensation-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76773fff44fa57868a19ec770dbfade1991c20c0))
+- 31 January 2018: [Accident Compensation Amendment Act 2016](../../../act/public/2016/73-accident-compensation-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5df852ba8592177d44bcf3ddb1b8dfcebee40e81))

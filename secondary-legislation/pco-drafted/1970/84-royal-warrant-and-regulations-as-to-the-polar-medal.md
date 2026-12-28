@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 February 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/176f27a7f3a053fc408a4501b51f15fc90ddc7f5/secondary-legislation/pco-drafted/1970/84-royal-warrant-and-regulations-as-to-the-polar-medal.md) | first version |  |
+| 5 February 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac20bebff78f5125585bb090a303bba7cb18052d/secondary-legislation/pco-drafted/1970/84-royal-warrant-and-regulations-as-to-the-polar-medal.md) | first version |  |

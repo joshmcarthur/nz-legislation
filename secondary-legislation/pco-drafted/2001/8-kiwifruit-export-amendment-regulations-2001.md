@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae608a4e12d7e56ed08a5def0a512551550a90b2/secondary-legislation/pco-drafted/2001/8-kiwifruit-export-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23a6779c9bd78f840119e92511d91b2f6ce6b4ea/secondary-legislation/pco-drafted/2001/8-kiwifruit-export-amendment-regulations-2001.md) | first version |  |

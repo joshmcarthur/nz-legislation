@@ -1,6 +1,6 @@
 # Juries Act Amendment Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/934b9a3bcb130a46d89f72bc0c13992b3f63ab51/35-juries-act-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/35-juries-act-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65d8e0340ea0bb39279e43fa3ab554f052b0a466/35-juries-act-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/35-juries-act-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/35/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df31291b14095c3a8b4c5e23c4db49255f1a21f7/act/public/1898/35-juries-act-amendment-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ba9ec60bfcd2c9a4ea487f77e340155a7f3f2c3/act/public/1898/35-juries-act-amendment-act-1898.md) | first version |  |

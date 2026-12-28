@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e084d3579298111fa9a3eae9ba4c5e2f0c1427/secondary-legislation/pco-drafted/2020/212-the-new-zealand-air-efficiency-award.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f53ae4cf236ffec40e5949eed4092abb2b2e703/secondary-legislation/pco-drafted/2020/212-the-new-zealand-air-efficiency-award.md) | first version |  |

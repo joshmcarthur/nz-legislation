@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a3a8be54ff557b0a2810a89eead1b5cf7706507/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3a3a8be54ff557b0a2810a89eead1b5cf7706507) |  |
-| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4edf0fda1ab81d3db735730f6265761d0000509a/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11da702984723de1cbdcf3152f118c8bba94b2bb..7b7c63cf4aed10935fe017df7d1ebcdbd4a14f96) |
+| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b45b89548e17f21e11b165c563fdf8dd3b113711/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b45b89548e17f21e11b165c563fdf8dd3b113711) |  |
+| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3afa09295df1d515480f73c5cd19f4cfa5fe6a5c/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16922f3a52dff34278988f02519b01e5b9ccfd57..2e0a3e76b10d0323272ddfa9ba779b196d40253c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af5a6d173e8be94bd904dabf3411495e71841a19))
+- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/073fba51a84715f9de48b73f1b2a32f65e272ed5))

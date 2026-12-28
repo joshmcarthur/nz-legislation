@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb82397849e964e1e062fdb927471232bfb6cbc/secondary-legislation/pco-drafted/2021/86-supreme-court-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8852e39044bab0c8176639de69f1d08e622d3b74/secondary-legislation/pco-drafted/2021/86-supreme-court-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244f19558c4e58eacb03e0a999b26438775ecd3b))
+- 20 May 2021: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9967f429c070adff158b1d952ec13384fdb26f9))

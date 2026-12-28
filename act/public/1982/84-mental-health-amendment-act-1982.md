@@ -1,6 +1,6 @@
 # Mental Health Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d5586971198c2c21c077438a60773a76594fd58/84-mental-health-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/84-mental-health-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2485643edb036aa98dd2c724a414df061886adbe/84-mental-health-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/84-mental-health-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/84/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d346eced77ef731fc87ffa2f43a86b10b2b988f7/act/public/1982/84-mental-health-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/197ff81a5731aae9f1c5abafc6acad74341f304d/act/public/1982/84-mental-health-amendment-act-1982.md) | first version |  |

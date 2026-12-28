@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5f924ae5f7d63c0bd84338d06fe9523906bdea9/secondary-legislation/pco-drafted/2026/253-education-school-attendance-amendment-regulations-2026.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af16aaa17197cc41ba7da70c572377b3906fe635/secondary-legislation/pco-drafted/2026/253-education-school-attendance-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Education (School Attendance) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7c996b6c17cc67d9bafc3b73098c0d8befd7174))
+- 1 October 2026: [Education (School Attendance) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/214-education-school-attendance-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2364c17b650f266b05a183a8ac777318db5e415))

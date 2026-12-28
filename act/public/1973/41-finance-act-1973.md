@@ -1,6 +1,6 @@
 # Finance Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8eca109047bae1614e0abe591a43193413ee44a4/41-finance-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/41-finance-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd195cc4b8a7b3c43419a453df40cd75e2c14129/41-finance-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/41-finance-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/41/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 41** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eca109047bae1614e0abe591a43193413ee44a4/41-finance-act-1973.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd195cc4b8a7b3c43419a453df40cd75e2c14129/41-finance-act-1973.md) | first version |  |

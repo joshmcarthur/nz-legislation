@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2c4f70f00a86dc1f475baff16961dd7d6ed178a/secondary-legislation/pco-drafted/2011/372-dog-control-prescribed-forms-amendment-regulations-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5722eb0243efac45c7c2b89f33c6c5ed2a39a4c4/secondary-legislation/pco-drafted/2011/372-dog-control-prescribed-forms-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 November 2011: [Dog Control (Prescribed Forms) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a49eee839cd85bc014404429d49566941a36d569))
+- 10 November 2011: [Dog Control (Prescribed Forms) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/629fa071a7a90e015f3068bcf0abd33c9d7fe657))

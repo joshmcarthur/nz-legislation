@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b626b88edfad2ed947cd5c7e4bbb1635c183d71/act/public/1967/142-reserves-and-other-lands-disposal-act-1967.md) | first version |  |
+| 7 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fc172241d157772bac758c8534f62d79805dbf9/act/public/1967/142-reserves-and-other-lands-disposal-act-1967.md) | first version |  |

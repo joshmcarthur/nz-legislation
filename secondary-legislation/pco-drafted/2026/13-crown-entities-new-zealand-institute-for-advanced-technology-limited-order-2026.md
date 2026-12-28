@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a73a07d3c756ef071e4f8a597c2e0164cb8e164c/secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72600c81427787da8ab83cb071db3184e573e6ad/secondary-legislation/pco-drafted/2026/13-crown-entities-new-zealand-institute-for-advanced-technology-limited-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 March 2026: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f58a2d953d2e46be120dc6b1aa7f78f97de9707))
+- 20 March 2026: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f591972bbadde11112e695722d1ecf766c59ab6))

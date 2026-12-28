@@ -1,6 +1,6 @@
 # Education (2021 School Staffing) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bab2b6488473e55cd5513a7cb51f0315eeabeb3b/177-education-2021-school-staffing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/177-education-2021-school-staffing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/177/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f7cccd72464cfcd2bd2799e1c9be437dc982593/177-education-2021-school-staffing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/177-education-2021-school-staffing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/177/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/177** · Ended on 5 September 2022. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bab2b6488473e55cd5513a7cb51f0315eeabeb3b/177-education-2021-school-staffing-order-2020.md) | first version |  |
+| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f7cccd72464cfcd2bd2799e1c9be437dc982593/177-education-2021-school-staffing-order-2020.md) | first version |  |

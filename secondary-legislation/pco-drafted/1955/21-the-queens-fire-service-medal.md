@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a87af9acf8f345e6651367e04fe83115b371ee8e/secondary-legislation/pco-drafted/1955/21-the-queens-fire-service-medal.md) | first version |  |
+| 8 October 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7e54d3187c53166bbde4fa7eddcaf95cfbb124c/secondary-legislation/pco-drafted/1955/21-the-queens-fire-service-medal.md) | first version |  |

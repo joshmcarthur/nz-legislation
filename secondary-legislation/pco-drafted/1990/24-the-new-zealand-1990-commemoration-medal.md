@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b874f95b0ef7e91c73133d61573ba996c15eeaae/secondary-legislation/pco-drafted/1990/24-the-new-zealand-1990-commemoration-medal.md) | first version |  |
+| 16 February 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d706eaadec813a9bf00e4b66ed51813117f05171/secondary-legislation/pco-drafted/1990/24-the-new-zealand-1990-commemoration-medal.md) | first version |  |

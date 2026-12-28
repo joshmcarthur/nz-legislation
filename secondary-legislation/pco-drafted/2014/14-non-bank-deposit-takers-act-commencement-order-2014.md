@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f4f21300ec790f99238d6b4a3e9118f62355359/secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06b83a94d4928305bf55af65e99e38441f4a838c/secondary-legislation/pco-drafted/2014/14-non-bank-deposit-takers-act-commencement-order-2014.md) | first version |  |

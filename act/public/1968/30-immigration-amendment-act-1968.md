@@ -1,6 +1,6 @@
 # Immigration Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d24286102f53fac9084815b1225adf2d8e7c54e/30-immigration-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/30-immigration-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89fcacd173d36a35ef1fb2d35dfcc7e1e8be7417/30-immigration-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/30-immigration-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/30/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c11a18c3b4f2cdd690b0778431268b92d9aaa63d/act/public/1968/30-immigration-amendment-act-1968.md) | first version |  |
+| 25 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ba84a1daa8e1f0ea5e49d990e6ea9f47dad50d6/act/public/1968/30-immigration-amendment-act-1968.md) | first version |  |

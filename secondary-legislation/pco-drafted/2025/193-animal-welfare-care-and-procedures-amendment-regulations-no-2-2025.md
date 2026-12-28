@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ce14a3e63b08e5f2a1f797f02a1844b0f9274e8/secondary-legislation/pco-drafted/2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cecebc0a2effb4590fb939da0e30ed5ec265587/secondary-legislation/pco-drafted/2025/193-animal-welfare-care-and-procedures-amendment-regulations-no-2-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f1c0c174c6c486242ee7ab2d69d948a7502e663))
+- 25 September 2025: [Animal Welfare (Care and Procedures) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cc8859ecb582489d6c5ceed0238f4b675463202))

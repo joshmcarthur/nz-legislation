@@ -1,6 +1,6 @@
 # Patents, Designs, and Trade-marks Amendment Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b440b29f52bc8e41161b42a5b10dfedf221db9ff/26-patents-designs-and-trade-marks-amendment-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/26-patents-designs-and-trade-marks-amendment-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/458a9d0b75aac95b5974e3ede5fb1a8c1e2ebb02/26-patents-designs-and-trade-marks-amendment-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/26-patents-designs-and-trade-marks-amendment-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/26/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36da7a7a59f5170738b7fae22ec304b0da8e51ac/act/public/1939/26-patents-designs-and-trade-marks-amendment-act-1939.md) | first version |  |
+| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bea8e56f185316ebe53885df36d0bef2d2bef378/act/public/1939/26-patents-designs-and-trade-marks-amendment-act-1939.md) | first version |  |

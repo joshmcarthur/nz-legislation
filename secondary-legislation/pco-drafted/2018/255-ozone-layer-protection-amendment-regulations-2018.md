@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdae1af28cf9c1d20f2f1b116bb6118528c00233/secondary-legislation/pco-drafted/2018/255-ozone-layer-protection-amendment-regulations-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bac3169c55fee9f4f6ab6002be455ca04f83038/secondary-legislation/pco-drafted/2018/255-ozone-layer-protection-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 February 2019: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e97861ed79fe68f40d1a38d6727e9cad29efb9d3))
-- 1 January 2020: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5c2221c5d3305a072e28a674deedabe36a3718b))
+- 18 February 2019: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/767a89eb5b38cbcf1ccf9080deb38ed1ac4c94a8))
+- 1 January 2020: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ff8003bc618942d3e8cdc7e9a7b8abdc6de6542))

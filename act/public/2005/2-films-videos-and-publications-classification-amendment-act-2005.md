@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86cb6ecbc3d93bbd2858ff6d8d533890b207e89e/act/public/2005/2-films-videos-and-publications-classification-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86cb6ecbc3d93bbd2858ff6d8d533890b207e89e) |  |
-| 21 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d97a10adc6a7a344ae02814a7c23005c632c84d1/act/public/2005/2-films-videos-and-publications-classification-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d422d78f4c64ce56731d3c5cac84101b17e7ac7f..bbf00f0291310fa908ac5c1f5288f9e8642bf0cf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0160131534362d9e3b6f5f2213ae814781a3d355/act/public/2005/2-films-videos-and-publications-classification-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0160131534362d9e3b6f5f2213ae814781a3d355) |  |
+| 21 February 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b45ffce48cb8116a8f3aa49a31ae55c00ef7c0cd/act/public/2005/2-films-videos-and-publications-classification-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8af824e5c1650d08b1bc332849d31805fe0982b7..87e172fcfd55efe70b2fcf33cc702cbd20c18967) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67aa5489a080521c16c1e0aa996e3037eef6ab0b))
-- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/903cf8ecb51861402fa554beb8e84537a1e2bf7d))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29e96311d43d941718d2a1b09466050355f99935))
+- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0697843734afcdff69f17b685bd1f1be4bf8c0c7))

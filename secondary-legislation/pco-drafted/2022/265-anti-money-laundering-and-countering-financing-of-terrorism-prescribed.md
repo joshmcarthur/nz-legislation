@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f485f0c818a815a8258ff2e6c06986a977c71533/secondary-legislation/pco-drafted/2022/265-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) | first version |  |
+| 27 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc0b6e0140e57e988f6e183f77185198c4ad32ba/secondary-legislation/pco-drafted/2022/265-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2022: [Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e45600222a9b96864c16994cd16c1bd78ced46e2))
+- 28 October 2022: [Anti-Money Laundering and Countering Financing of Terrorism (Prescribed Transactions Reporting) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/258-anti-money-laundering-and-countering-financing-of-terrorism-prescribed.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac8ef1e3cece1c0f393c087ccca46358697e313e))

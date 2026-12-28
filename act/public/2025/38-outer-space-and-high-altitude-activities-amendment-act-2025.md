@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bd958b479dacf39e0eda1ad1bda4cfca3fcaf65/act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md) | first version |  |
+| 25 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ca2f9f41025d507ea360a36276a65375f459d74/act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 29 July 2025: [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef106e8a5edabfc9d48a6291cabffcaf05292d5d))
-- 29 July 2025: [Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f09e427b2f25d13397a3cc65f149baed365a23c))
+- 29 July 2025: [Outer Space and High-altitude Activities Act 2017](../../../act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34348188476060bba781a7f0f83e20ad1de8fd1e))
+- 29 July 2025: [Outer Space and High-altitude Activities (Licences, Permits, and Authorisations) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/250-outer-space-and-high-altitude-activities-licences-and-permits-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8da53da93dc2c2fd0dde3e3155f273f2104651))

@@ -1,6 +1,6 @@
 # Disqualification Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9530e511be8d957088fae5550e8c54445863266/32-disqualification-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/32-disqualification-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7462946a277f93c3514a3f366ea1fd651f10ed6e/32-disqualification-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/32-disqualification-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/32/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 32** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/055f3636c18ecd6cc395112a7a2f123d297a0e04/act/public/1858/32-disqualification-act-1858.md) | first version |  |
+| 21 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da2b8860dc8280377cd7e375d28bec92b0e5c288/act/public/1858/32-disqualification-act-1858.md) | first version |  |

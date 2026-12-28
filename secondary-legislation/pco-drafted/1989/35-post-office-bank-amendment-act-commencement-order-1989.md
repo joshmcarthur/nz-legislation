@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5b0ea3568f6ce89bdea4f768dcf6b80366c8008/secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9990aadadd8e0a35dc1defd089f6037fb834b409/secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md) | first version |  |

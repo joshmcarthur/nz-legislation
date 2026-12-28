@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0ff31d05ea1fb1e4a938ba88c742f8f60b1b5f4/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0ff31d05ea1fb1e4a938ba88c742f8f60b1b5f4) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a6450601783e257468b75832f83d3cb30b1b753/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/65f9328b3f9504929b8da32188e37bc703ae743f..7e0074eeca2e320dc6fedd008a4f3de796b0205a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cb92b57e3f25af2aa67b63f7eb960316e72fb77/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5cb92b57e3f25af2aa67b63f7eb960316e72fb77) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/127e26749f1a072d9b5060b37f15fce02607bfeb/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/91325bce48f2ce1ee628d68df2dfdcfecafac4ba..71e4c0d32900064ba4a6e0aa66b621d05282917c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0c759094f8e5b733b946832b28acd645cf16fb2))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03ea46eb1554f03968a93139ce2e6e42218fc046))

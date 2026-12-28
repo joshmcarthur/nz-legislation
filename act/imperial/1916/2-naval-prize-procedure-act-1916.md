@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 1916 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6da05ab7a1020ec091437be3c99a16ef9d393b69/act/imperial/1916/2-naval-prize-procedure-act-1916.md) | first version |  |
+| 3 March 1916 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00843b68e802f5a1646fb0c625769016a4580232/act/imperial/1916/2-naval-prize-procedure-act-1916.md) | first version |  |

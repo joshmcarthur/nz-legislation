@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82b3af3a2dc37b3e17d97bf827a56e77b058a58a/act/public/2007/34-building-consent-authorities-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7cc3d23cda32ba641fb201357a1bb95497b297e/act/public/2007/34-building-consent-authorities-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f01e1b6daf3ecb58b49dadba052714530fb2221))
-- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f01e1b6daf3ecb58b49dadba052714530fb2221))
+- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9aad0d3b3d7ac4faf4c85382790f48cddb6cf80))
+- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9aad0d3b3d7ac4faf4c85382790f48cddb6cf80))

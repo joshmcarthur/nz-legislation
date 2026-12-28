@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/298b24a722b8d4cca9f2ad0f191ea25df8352abc/act/local/1905/14-dannevirke-education-reserve-transfer-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/298b24a722b8d4cca9f2ad0f191ea25df8352abc) |  |
-| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b55fceaecb5193ecaa295daddfd5dd9b5ad91b25/act/local/1905/14-dannevirke-education-reserve-transfer-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7703b3af2c3db4724a52798d6a068f2750550b3..d5e1f8294f6b7c9a7623383dee51da9416becae4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40633a48e0ea604e24fe327a60c205643ad1103e/act/local/1905/14-dannevirke-education-reserve-transfer-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40633a48e0ea604e24fe327a60c205643ad1103e) |  |
+| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b37e187c5dbacf574075cf073321fd7f86fba09/act/local/1905/14-dannevirke-education-reserve-transfer-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5d53fbff0f6807a04108d11cc97eba87b3de021..878a5e3c0d94cf3f9072a6c35fdc9808562c311a) |

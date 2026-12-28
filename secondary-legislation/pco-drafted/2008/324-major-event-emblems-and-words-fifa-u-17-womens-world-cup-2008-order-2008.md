@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/978ff2b04a9560fbdc436410aaa548586ed0d26f/secondary-legislation/pco-drafted/2008/324-major-event-emblems-and-words-fifa-u-17-womens-world-cup-2008-order-2008.md) | first version |  |
+| 22 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ab1be43e3615eb47a383b24bf2f905a1ddeec9d/secondary-legislation/pco-drafted/2008/324-major-event-emblems-and-words-fifa-u-17-womens-world-cup-2008-order-2008.md) | first version |  |

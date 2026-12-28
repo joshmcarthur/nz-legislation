@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9825755dcbd5224f254b11d9e453bd28bd2cc84f/act/public/1876/74-dunedin-wharves-and-quays-reserves-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9825755dcbd5224f254b11d9e453bd28bd2cc84f) |  |
-| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c64c5d178b7608b71c6360619b291205cc01185/act/public/1876/74-dunedin-wharves-and-quays-reserves-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61c7ca80dedab3b44f57acc1da85edba6710a537..1a5ab41b47ce07d8265913c41250837e4a2f95f8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68d8254a50b38d8412569dc6025e8a58e9b14510/act/public/1876/74-dunedin-wharves-and-quays-reserves-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68d8254a50b38d8412569dc6025e8a58e9b14510) |  |
+| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/591c84ebbf583e40939f37594b0b2957b60ec414/act/public/1876/74-dunedin-wharves-and-quays-reserves-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82fbeb9b517a9d266ad248a71429c2275636b304..0c1b4c81e0f3fb94e160956d13cb08b94b0ae293) |

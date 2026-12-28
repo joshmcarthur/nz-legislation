@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [State-Owned Enterprises Amendment Act 1987](../../../act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/144f3a19b663b85a3154973449b730406185b135/act/public/1960/62-forests-amendment-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/144f3a19b663b85a3154973449b730406185b135) |  |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/391d75415c91ab3ee22fb7b82a6c25c22e4e53c3/act/public/1960/62-forests-amendment-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b91049e56901092ff66b1963a9e1ffd9ac63083d..d7201588076d587ac68cacaeb919ff7bcbe1a937) |
+| 3 September 2007 | [State-Owned Enterprises Amendment Act 1987](../../../act/public/1987/117-state-owned-enterprises-amendment-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9428ce3a7143165e88bfbaf17ef5acca470283f4/act/public/1960/62-forests-amendment-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9428ce3a7143165e88bfbaf17ef5acca470283f4) |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a41c79aa5c7208e9fdeceb958f4f20628b5f50/act/public/1960/62-forests-amendment-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e908c05cf5fdf1c5a8532195194b78164fec767f..aa2ffb30b30aeeca509df9c16612b4ced8ecfe7e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33392b2cd2e9ea4039a3214212c55fba9fac6fdf))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8e3b8c86800e0e2f50c5ae480d1fc730a012dc))

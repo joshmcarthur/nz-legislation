@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d59ad1968f106e1c59cb0aa0f58945007cd81c3a/secondary-legislation/pco-drafted/2020/5-airport-authorities-auckland-transport-order-2020.md) | first version |  |
+| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39f5cbfe0ede9986012b89617769d41caed6aebc/secondary-legislation/pco-drafted/2020/5-airport-authorities-auckland-transport-order-2020.md) | first version |  |

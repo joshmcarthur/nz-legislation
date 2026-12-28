@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c77a8da167af39319c9a9860b8c0899922ca010c/secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md) | first version |  |
+| 16 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ac851d3230db032c56545aeccda1ec2f89c85a5/secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fec49ae51b3fe8c7baec9d05222b7eac7871659b))
+- 1 July 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07b825f991c6bb9f37727ed4849ea9d09285264c))

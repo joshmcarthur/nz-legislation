@@ -1,6 +1,6 @@
 # Securities Act (Real Property Developments) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a999ead78d40ec0e3fb8146b2679395c11b58c91/378-securities-act-real-property-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/378/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5f91ab3333d2fafe96550cb1e0c9c3615829763/378-securities-act-real-property-developments-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/378-securities-act-real-property-developments-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/378/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/378** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a999ead78d40ec0e3fb8146b2679395c11b58c91/378-securities-act-real-property-developments-exemption-notice-2007.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5f91ab3333d2fafe96550cb1e0c9c3615829763/378-securities-act-real-property-developments-exemption-notice-2007.md) | first version |  |

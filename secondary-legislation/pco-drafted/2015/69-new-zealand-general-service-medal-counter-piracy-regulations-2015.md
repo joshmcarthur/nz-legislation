@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb106496e5e079223faf1ec10dcb52b620d094c5/secondary-legislation/pco-drafted/2015/69-new-zealand-general-service-medal-counter-piracy-regulations-2015.md) | first version |  |
+| 27 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee36e79d0d2e57f5ccb420ddaf931d6d8e7aaa5/secondary-legislation/pco-drafted/2015/69-new-zealand-general-service-medal-counter-piracy-regulations-2015.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0272f3d26e0ec36a99cbf0b602aabc79e8091ad8/act/private/1974/6-macdonald-adoption-act-1974.md) | first version |  |
+| 9 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0548106ff72a33bc24d712fc706be882b2d9e951/act/private/1974/6-macdonald-adoption-act-1974.md) | first version |  |

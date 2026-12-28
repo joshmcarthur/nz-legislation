@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbedcc475d226f7c099f970c8f2895d8882a1ca1/act/local/1962/7-gore-borough-empowering-act-1962.md) | first version |  |
+| 8 September 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b3bde3aaa443ccee31db6c32b8bf5b60ef8aa3/act/local/1962/7-gore-borough-empowering-act-1962.md) | first version |  |

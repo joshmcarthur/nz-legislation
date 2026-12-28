@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a6d4428bb32f120a7026a34935d4134618046cc/secondary-legislation/pco-drafted/2026/349-financial-markets-conduct-equine-bloodstock-exemption-notice-2026.md) | first version |  |
+| 11 November 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1e07bf0901bdda7a9536a7134e8f9f379c087c5/secondary-legislation/pco-drafted/2026/349-financial-markets-conduct-equine-bloodstock-exemption-notice-2026.md) | first version |  |

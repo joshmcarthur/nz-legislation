@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4efcae90a7a705f4e7c3e7b1c6c4d56f7fa7da9/act/public/1963/128-reserves-and-other-lands-disposal-act-1963.md) | first version |  |
+| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20381a62418f1829f023aa0feb39fd6f2d3fc3a/act/public/1963/128-reserves-and-other-lands-disposal-act-1963.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Tourist and Health Resorts Control Act 1908](../../../act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/789ad84d9cb7e63f48205a191c870757111c0424))
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98072011cce76e6c682c972b4e26219cfe5b82c7))
+- 3 September 2007: [Tourist and Health Resorts Control Act 1908](../../../act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/478a54863e588ebcd010497b1a83ef190d18639a))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c70098e10885c27ff633b667675727b398dc92b))

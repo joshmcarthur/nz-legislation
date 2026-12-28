@@ -1,6 +1,6 @@
 # New Zealand Debenture Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ffa33500b6f64658e172311c55f71fef2f348e2f/14-new-zealand-debenture-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/14-new-zealand-debenture-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9198eda2384f550f6d1a97d66904c947bb3050f/14-new-zealand-debenture-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/14-new-zealand-debenture-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/14/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/588e8e073ac25a8159d6af62b43c2b757f27d424/act/public/1856/14-new-zealand-debenture-act-1856.md) | first version |  |
+| 29 July 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02ddd6aef354dbc9c1615289e663f21f850f9ef2/act/public/1856/14-new-zealand-debenture-act-1856.md) | first version |  |

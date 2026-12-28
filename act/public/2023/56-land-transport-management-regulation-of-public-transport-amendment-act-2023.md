@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a0a737ac2b9fff93adfba0dc7716e552e678682/act/public/2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md) | first version |  |
+| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0571283a3f41b432a6e01ad25f40009341c54e6f/act/public/2023/56-land-transport-management-regulation-of-public-transport-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2023: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08a94cc8b49931df89735b26567ae74fcd8f3e7f))
+- 31 August 2023: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/695ed40e00cdb04b1c6ed06f20bec0b73ba583f9))

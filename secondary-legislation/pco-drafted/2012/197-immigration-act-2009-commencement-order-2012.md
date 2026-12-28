@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e43243b51c2195f926ff33ccbd9c8a78ddf22e37/secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md) | first version |  |
+| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30e2d61c99e2ef9b865c6317f651f647e2c920b7/secondary-legislation/pco-drafted/2012/197-immigration-act-2009-commencement-order-2012.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2725358b511badd801204354d406d09eae7cb5db/secondary-legislation/pco-drafted/1992/71-marine-reserve-kapiti-order-1992.md) | first version |  |
+| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7285c5a53f2752bd27d85def48134129df40ff05/secondary-legislation/pco-drafted/1992/71-marine-reserve-kapiti-order-1992.md) | first version |  |

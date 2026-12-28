@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea49328ceee129f9d298b7b135dfbff19d3dd068/secondary-legislation/pco-drafted/2008/393-united-nations-sanctions-kimberley-process-amendment-regulations-2008.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e41a05306953967a5d32e70ffcbf0b5a1e4dedf/secondary-legislation/pco-drafted/2008/393-united-nations-sanctions-kimberley-process-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2008: [United Nations Sanctions (Kimberley Process) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f290f7069b3d60dd8a83e57dc9fefa7bcb8c3f9))
+- 20 November 2008: [United Nations Sanctions (Kimberley Process) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/463-united-nations-sanctions-kimberley-process-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2981a9770ba5476c25522431fb045c99b5fa4fb3))

@@ -1,6 +1,6 @@
 # Arms Amendment Regulations 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72d4261af30839705d7af4f9a866079db229a1b0/291-arms-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/291/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/97a699cf32238a0c8a5fbc177ae2b537063b76bd/291-arms-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/291-arms-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/291/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/291** · Ended on 23 September 2026. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d4261af30839705d7af4f9a866079db229a1b0/291-arms-amendment-regulations-2022.md) | first version |  |
+| 23 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97a699cf32238a0c8a5fbc177ae2b537063b76bd/291-arms-amendment-regulations-2022.md) | first version |  |

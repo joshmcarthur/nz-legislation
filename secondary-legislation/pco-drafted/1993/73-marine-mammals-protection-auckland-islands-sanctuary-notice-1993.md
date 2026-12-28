@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/279c4c140c82932531aeb2a22814e913c7086176/secondary-legislation/pco-drafted/1993/73-marine-mammals-protection-auckland-islands-sanctuary-notice-1993.md) | first version |  |
+| 1 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79b110db01bb8d414abcc9a706c904ff2d79be6d/secondary-legislation/pco-drafted/1993/73-marine-mammals-protection-auckland-islands-sanctuary-notice-1993.md) | first version |  |

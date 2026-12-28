@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f04c50bee22ccb5c35edea11540902109557338f/secondary-legislation/pco-drafted/2010/377-corporations-investigation-and-management-order-no-5-2010.md) | first version |  |
+| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c0a7c8bc04adeffb520cda4f7574005308005b2/secondary-legislation/pco-drafted/2010/377-corporations-investigation-and-management-order-no-5-2010.md) | first version |  |

@@ -1,6 +1,6 @@
 # Westland and Nelson Coalfields Administration Act 1877 Amendment Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20103863afaf2fe5d0f96b5411d3880d9f9566bb/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1894/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/local/1894/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a0846a82bbcaf8f4cda771c8cf5faf723b2488f7/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1894/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/local/1894/25/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f03cfc325d6180ceedc758dd0ae75ed2e11878c/act/local/1894/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) | first version |  |
+| 29 September 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfa7a93c4b6270a9a2d38facebbc8d558898bb3/act/local/1894/25-westland-and-nelson-coalfields-administration-act-1877-amendment-act-1894.md) | first version |  |

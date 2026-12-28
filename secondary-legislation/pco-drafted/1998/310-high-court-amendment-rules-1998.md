@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/083b044b2d5f6ce8568f85fab89bf681b2886e7a/secondary-legislation/pco-drafted/1998/310-high-court-amendment-rules-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30650a92ade985cd441925c2f635134b1856d195/secondary-legislation/pco-drafted/1998/310-high-court-amendment-rules-1998.md) | first version |  |

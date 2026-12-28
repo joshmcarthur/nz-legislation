@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b10c7fd56d26664222b5c0e9959420ed308efc9/act/public/2012/106-local-government-act-1974-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f92908f75489f5d74f8d23d0af15359aa8602e3/act/public/2012/106-local-government-act-1974-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f9012e06dc94f5895e6524b5c556fca7c68aba2))
+- 12 December 2012: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0110ced417b195099ff8555db4a3cb55214eefa))

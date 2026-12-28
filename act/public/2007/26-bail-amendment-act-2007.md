@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/47330a91cc1ccd6bb1b5df6499bbdb965e9a7543/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47330a91cc1ccd6bb1b5df6499bbdb965e9a7543) |  |
-| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097f24e47d759ac46d802f618f9e66fdbe144b50/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cae3d12aa84d2272229946c8cad912d46414935b..8e6e9b5c1d8b60717db8aae1b0aaf0e1f625352c) |
+| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/24e5ae4449b298b7b90968b1868462113891eba4/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24e5ae4449b298b7b90968b1868462113891eba4) |  |
+| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/712ff767fbbcf99eefa6cae5cb56bdc8aa451023/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c98913f5bc67c79cbdf9d9dad2b61132c684bb0f..b65f020047a96b60570453f3d526c187d26aabf8) |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cb520afc67cdb62eb6dedcc19b9bd4a8155cd50))
+- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26a11ba13b1b5d6bcec30585e3fd022422085d57))

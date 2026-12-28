@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89f8936219bf824e788d7f936f6036fa20b828a/act/public/2003/99-tokelau-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b89f8936219bf824e788d7f936f6036fa20b828a) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de7db3ffc960b26638d6a027589f2e0a864870e3/act/public/2003/99-tokelau-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9b6205e8f2e512e3233182d999d8d931960904c..f970f41a297aefee65d64f81e2a17ec51ced5fa8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b4f187e93f3daf95e8661f8c635c6a41854ac2b/act/public/2003/99-tokelau-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b4f187e93f3daf95e8661f8c635c6a41854ac2b) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49a5056c33b61d7632ccd4eb0b4827e9d6f21e32/act/public/2003/99-tokelau-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7acaea8f983050d63463c2d5c3af8afb0b8f217e..f2f76bb5b466f5db42a76a0bbd38ca2de670e66c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aea5c05bc1e986f99ab1d904fc61ddf69a95ff0))
+- 3 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c684c1912c5aa3038b3f023dc6e08915c99eaa5))

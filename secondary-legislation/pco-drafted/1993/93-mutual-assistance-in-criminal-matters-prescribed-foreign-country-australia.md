@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0436ec05e1e4a578d564609efaa8511a071ee0d1/secondary-legislation/pco-drafted/1993/93-mutual-assistance-in-criminal-matters-prescribed-foreign-country-australia.md) | first version |  |
+| 23 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95289802a2995b78400b046577718882d0ffc29d/secondary-legislation/pco-drafted/1993/93-mutual-assistance-in-criminal-matters-prescribed-foreign-country-australia.md) | first version |  |

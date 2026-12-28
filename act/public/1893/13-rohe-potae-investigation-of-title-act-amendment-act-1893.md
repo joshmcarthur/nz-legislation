@@ -1,6 +1,6 @@
 # Rohe Potae Investigation of Title Act Amendment Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8e41833c31a662471cf0c441f598e9007b89b2a/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abcff43cfe9c0f2c284c42473c8e2da994c96ff0/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/13/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b072713272e49500c57cc52d555b04dac6c24abc/act/public/1893/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) | first version |  |
+| 2 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be7c62db19ee27beb501fbbbf0e002fecefb03b8/act/public/1893/13-rohe-potae-investigation-of-title-act-amendment-act-1893.md) | first version |  |

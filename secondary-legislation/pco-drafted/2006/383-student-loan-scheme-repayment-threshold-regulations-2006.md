@@ -1,6 +1,6 @@
 # Student Loan Scheme (Repayment Threshold) Regulations 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f93514894349fb6574a8593e6978f9d32ec77a1e/383-student-loan-scheme-repayment-threshold-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/383-student-loan-scheme-repayment-threshold-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/383/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed8cf0a58ba655395cf961fc747f4ced4859be1c/383-student-loan-scheme-repayment-threshold-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/383-student-loan-scheme-repayment-threshold-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/383/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/383** · Ended on 1 April 2008. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f93514894349fb6574a8593e6978f9d32ec77a1e/383-student-loan-scheme-repayment-threshold-regulations-2006.md) | first version |  |
+| 1 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed8cf0a58ba655395cf961fc747f4ced4859be1c/383-student-loan-scheme-repayment-threshold-regulations-2006.md) | first version |  |

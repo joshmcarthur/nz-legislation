@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b880244f49e75ac669e5300997f6478353e0e1c4/secondary-legislation/pco-drafted/1996/184-financial-transactions-reporting-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/939c554334ca9ce971dec4c68b51b741cac19ce1/secondary-legislation/pco-drafted/1996/184-financial-transactions-reporting-act-commencement-order-1996.md) | first version |  |

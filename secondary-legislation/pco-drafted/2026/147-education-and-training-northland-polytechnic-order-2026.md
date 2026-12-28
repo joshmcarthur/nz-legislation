@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b9bba08ef7781c7ac19a361b17b48fc18e72dd8/secondary-legislation/pco-drafted/2026/147-education-and-training-northland-polytechnic-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/442086f943f4a945fbcb74ebb27520f874ba5034/secondary-legislation/pco-drafted/2026/147-education-and-training-northland-polytechnic-order-2026.md) | first version |  |

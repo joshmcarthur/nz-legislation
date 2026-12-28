@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61dbffe2e98e92bbdb92d841a967cf9361b7eb3e/act/public/2006/17-new-zealand-council-of-law-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/61dbffe2e98e92bbdb92d841a967cf9361b7eb3e) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56efa2e9346c27acc9d96946289de80b61eecfcd/act/public/2006/17-new-zealand-council-of-law-reporting-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8dbc1d3e539386513dd0870cbc9b7356c8e1223..c0d6360163bae201c125ed549d2c0b5d9618a6f8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4b6c7636a6d0e035d9431acd5f732c627fadc2/act/public/2006/17-new-zealand-council-of-law-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d4b6c7636a6d0e035d9431acd5f732c627fadc2) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4d09ea246fc50fe65b899242b8a2e934b52951/act/public/2006/17-new-zealand-council-of-law-reporting-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ac3a1b86cf34aed335ff83e7a66fda294a90f5c..0e99be85f5742e2d45c0d81a38406268bc063a4d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Council of Law Reporting Act 1938](../../../act/public/1938/2-new-zealand-council-of-law-reporting-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/53e02d466b325970d2fd71316603b47a0099c5a8))
+- 3 September 2007: [New Zealand Council of Law Reporting Act 1938](../../../act/public/1938/2-new-zealand-council-of-law-reporting-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f70e9ba82570ba3e7274e0c66751b873418997ec))

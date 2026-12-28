@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a2c98fda60b6bdfe1e8c4c2c7141dd086debae8/secondary-legislation/pco-drafted/2026/263-resource-management-national-environmental-standards-for-marine-aquaculture.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d64ab8d9ea26caf5fe6ef5902202233eebbfd09/secondary-legislation/pco-drafted/2026/263-resource-management-national-environmental-standards-for-marine-aquaculture.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 October 2026: [Resource Management (National Environmental Standards for Marine Aquaculture) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b10f76fe4af5401bc3bf6d893f8767d1722a085c))
+- 8 October 2026: [Resource Management (National Environmental Standards for Marine Aquaculture) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/170-resource-management-national-environmental-standards-for-marine-aquaculture.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0948d65487a3a608ec92076f6f670f68a0e5491d))

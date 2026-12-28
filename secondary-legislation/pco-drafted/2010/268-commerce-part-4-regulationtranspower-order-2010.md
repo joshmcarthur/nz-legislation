@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6f9a724bac86c30f2cd991e7fbba5c50df1ad31/secondary-legislation/pco-drafted/2010/268-commerce-part-4-regulationtranspower-order-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3acdda1cd35fb5f20a3c1beb98c5a57601d6ab6f/secondary-legislation/pco-drafted/2010/268-commerce-part-4-regulationtranspower-order-2010.md) | first version |  |

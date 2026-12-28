@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c805f7bca7007ce766eb2b4e2bfb0e70bde1fe9e/secondary-legislation/pco-drafted/2014/266-marine-reserve-hautai-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a52a2b55d93530d1807c53d9e7f004a3594224b4/secondary-legislation/pco-drafted/2014/266-marine-reserve-hautai-order-2014.md) | first version |  |

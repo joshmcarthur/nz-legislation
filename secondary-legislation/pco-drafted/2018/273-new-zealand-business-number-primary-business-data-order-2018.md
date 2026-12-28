@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d689b65f9de8d8e2bf367400ed785eeb65ad870d/secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md) | first version |  |
+| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b98bcb30a8287c56132a58783e2b2a3521641ce3/secondary-legislation/pco-drafted/2018/273-new-zealand-business-number-primary-business-data-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 March 2019: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e42729f4ab9b0cde4f2c381962eda20e18a88400))
+- 30 March 2019: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/147c67df636dd3bf096dfa367fb27be7086c8dad))

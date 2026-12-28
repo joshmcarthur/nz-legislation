@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7002bc8f6bb1911af8ffd0addfb199948c2f6ad8/act/public/2007/4-te-ture-whenua-maori-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef34133bbd170541ead469a03bb24ba9117e09a/act/public/2007/4-te-ture-whenua-maori-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ca0788064ebd77ce37b153f5b82311cfaa11825))
+- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c2a9c31abf431f89120630ac75d089aeb98e211))

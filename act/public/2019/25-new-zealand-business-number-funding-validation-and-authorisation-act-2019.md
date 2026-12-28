@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee93068ba664409b4064e9ac7863d515d7b386f5/act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md) | first version |  |
+| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fa881878723d05052906bd830534243d3f97df3/act/public/2019/25-new-zealand-business-number-funding-validation-and-authorisation-act-2019.md) | first version |  |
 
 ## What this law changed (3)
 
-- 6 June 2019: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/753d509462ed1eff17b64063c3c1670a836a76af))
-- 6 June 2019: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3260f8d405a65e8eaa9878db00f8f6bf80f0da37))
-- 6 June 2019: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48ac6eca7a8fdbc44266390b824bd9ae8717aad0))
+- 6 June 2019: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0a554a94bd73f5b979a31d5dd5ff81d74c5f2e3))
+- 6 June 2019: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2488b0998b4b746384252214a4730d81242082ef))
+- 6 June 2019: [Companies Act 1993 Regulations 1994](../../../secondary-legislation/pco-drafted/1994/118-companies-act-1993-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9652c1854eea6ee747b55967ff9463570e292108))

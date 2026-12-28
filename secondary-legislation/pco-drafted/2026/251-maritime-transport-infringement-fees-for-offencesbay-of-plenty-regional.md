@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b59de5e126ef56364e5801fb1e9c625c1b76f981/secondary-legislation/pco-drafted/2026/251-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac96adcd37712df416e480972ba4260dcef309e5/secondary-legislation/pco-drafted/2026/251-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) | first version |  |

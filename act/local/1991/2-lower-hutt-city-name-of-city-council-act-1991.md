@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7d04a3ee88390b2a9eccd8c2c67940eb6138601/act/local/1991/2-lower-hutt-city-name-of-city-council-act-1991.md) | first version |  |
+| 9 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c9074bb58eee09c40cf48ab8d4e8b5b0c328d1c/act/local/1991/2-lower-hutt-city-name-of-city-council-act-1991.md) | first version |  |

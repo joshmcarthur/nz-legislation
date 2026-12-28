@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3100ac8f09ee346b0c25dbd323dc11b376ffecfd/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3100ac8f09ee346b0c25dbd323dc11b376ffecfd) |  |
-| 26 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b747e152570748ce52831bc3549d2022c98e3f2/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77153618855b6fb5df4509534f612e6f8bc73142..4e62cf21254ead86f5169e597352dac44dd54a2f) |
+| 26 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b1d7168010666154ae4210aad19abaadfe7e146/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b1d7168010666154ae4210aad19abaadfe7e146) |  |
+| 26 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95d08189da920a355c2011a243906a4dcb1a996e/secondary-legislation/pco-drafted/2025/142-land-transport-alcohol-interlock-devices-amendment-notice-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d16062c82932b817a91661f205727904fbf7828a..60bc086b21a68ea86760bd369a8cd6b1bbf0c039) |
 
 ## What this law changed (1)
 
-- 31 July 2025: [Land Transport (Alcohol Interlock Devices) Notice 2012](../../../secondary-legislation/pco-drafted/2012/215-land-transport-alcohol-interlock-devices-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b7c9ca83ac77396263dd4f47bdab3be6e59ac28))
+- 31 July 2025: [Land Transport (Alcohol Interlock Devices) Notice 2012](../../../secondary-legislation/pco-drafted/2012/215-land-transport-alcohol-interlock-devices-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2704c60cfca38a9755cd422d2dc95f9cc46dd283))

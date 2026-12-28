@@ -1,6 +1,6 @@
 # Hauraki Plains Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/365dd4c3f49fff6470880215486bb1021270f17e/9-hauraki-plains-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/9-hauraki-plains-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8fe4a63f4340d1077a0013d11724986a08376ed/9-hauraki-plains-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/9-hauraki-plains-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/9/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e86f17c7cb396bf2a57210d828f825e3c4547aac/act/local/1922/9-hauraki-plains-amendment-act-1922.md) | first version |  |
+| 9 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73cae35e65b73a320986a0c115f38dd89f8b6d8f/act/local/1922/9-hauraki-plains-amendment-act-1922.md) | first version |  |

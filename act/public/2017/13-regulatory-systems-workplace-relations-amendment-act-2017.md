@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01685bfa5af3915b007f25413f181e1c563691d5/act/public/2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md) | first version |  |
+| 30 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f26f52f5c2a65aace138c77b5bfb4b19b554c518/act/public/2017/13-regulatory-systems-workplace-relations-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 March 2017: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6ed657f4eaeb8dce6c317d0692f53f8efd1709f))
-- 1 June 2017: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bff6a2fe516a29bb0082bc5e2c9414a49569c337))
+- 31 March 2017: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61f4d97267f2fac4f259072c8254e9a9927dbd9b))
+- 1 June 2017: [Parental Leave and Employment Protection Act 1987](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f2cdaa43e8ae9d196e07185095b7600cb1470cc))

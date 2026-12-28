@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f37ca9838199111df1ebf744f9141ea938033e0/secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md) | first version |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eed7d347c8a1dd8462c77c51154179cbd8200094/secondary-legislation/pco-drafted/2021/187-ombudsmen-health-new-zealand-and-maori-health-authority-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/708f82e887fe52ecaad624b8794bd7914f4e1e7d))
+- 1 September 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/829ed2c9eb50fcf4a4012df44ffa38f03d725d84))

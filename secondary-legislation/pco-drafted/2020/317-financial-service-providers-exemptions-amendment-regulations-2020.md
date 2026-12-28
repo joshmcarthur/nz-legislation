@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9667c851c2f859ad1ffc46dc7fd349786df3e2c/secondary-legislation/pco-drafted/2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b730b1ae61350fac7e5944d0f781ecab6449321/secondary-legislation/pco-drafted/2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Financial Service Providers (Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4df0a913ed75d3d0d398077191430f2b4c7e7c4))
+- 15 March 2021: [Financial Service Providers (Exemptions) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f79104b8544cedbef979ebb1162ac6eced694c6))

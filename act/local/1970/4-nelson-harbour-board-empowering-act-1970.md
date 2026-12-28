@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc8031075b1a2001f4429fddee0a65d63a6658a6/act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) | first version |  |
+| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fa0940f6dc6785ff1a0699871cdf94798d4a7d6/act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) | first version |  |

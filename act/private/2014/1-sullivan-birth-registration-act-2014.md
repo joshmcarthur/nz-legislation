@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9395dade0549c9e2667eb703b0c2f8dc7b499e2c/act/private/2014/1-sullivan-birth-registration-act-2014.md) | first version |  |
+| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83d4b4b988fe4000f4110a5f0b129194505d86f0/act/private/2014/1-sullivan-birth-registration-act-2014.md) | first version |  |

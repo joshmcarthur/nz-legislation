@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbfefcac40b429dcca300c875158670dab0f8fb2/act/local/1881/12-timaru-harbour-board-act-1876-amendment-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dbfefcac40b429dcca300c875158670dab0f8fb2) |  |
-| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad934e4918b0acd41effa43f711145cf99818173/act/local/1881/12-timaru-harbour-board-act-1876-amendment-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b16a3abf87d46316fecdb29268f1d4c32826f66a..a236c0016fb5da4e09bb7cab5014bd50dc0b0919) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ae4b1cdeae1935a8ca0bdce8c24b70f8a90b187/act/local/1881/12-timaru-harbour-board-act-1876-amendment-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ae4b1cdeae1935a8ca0bdce8c24b70f8a90b187) |  |
+| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f0e5bf37952ac48a377ff246c7d856f807aca10/act/local/1881/12-timaru-harbour-board-act-1876-amendment-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b367e7fb947b159dd18002dbc6811e0c363a44c7..4831fc2550520f82c0f41d3d5d616f72fa397c2d) |

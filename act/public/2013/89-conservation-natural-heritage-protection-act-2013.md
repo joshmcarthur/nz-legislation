@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edaa892cef0e6fe654445d2fe0a6512b8f16396d/act/public/2013/89-conservation-natural-heritage-protection-act-2013.md) | first version |  |
+| 24 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/139f0fe8f4cddb69e1e34ae9962e75989fd91e19/act/public/2013/89-conservation-natural-heritage-protection-act-2013.md) | first version |  |
 
 ## What this law changed (6)
 
-- 25 October 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf5a8aaa866d0aa6107b0bda1f9e6b1dd8aec434))
-- 25 October 2013: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6e863bc09abbde5d062ba06be159f0ded2b0f3e))
-- 25 October 2013: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/056a5e414c682f164190648ed3cd6d6d73751016))
-- 25 October 2013: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66ef63bb35712e78358044fb8ccfb2dc82d53078))
-- 25 October 2013: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02f952603f0cc2bd4887a658284e9c88e857e512))
-- 25 October 2013: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4993bfd6960be5b6a0fbfe059a4e0eb5d191e1))
+- 25 October 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e85bd06473d5b9ff12fc6fd4d4e73656e381504b))
+- 25 October 2013: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b35999062daef9b2215677f40ca0402b0f26ddc2))
+- 25 October 2013: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25de108d51d4750ac9638e77fd6f42fabf842c45))
+- 25 October 2013: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fdf6d907afc635fde371cf998416ad3928b17ae))
+- 25 October 2013: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd4713f450dd07cadbd7b554c44e19e23a04f615))
+- 25 October 2013: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c915612c48302db31593927eba2a3b9f6178c1c))

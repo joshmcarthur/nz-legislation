@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90c2e9dc4fd8d2615710f5662c16e4930d6e1150/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90c2e9dc4fd8d2615710f5662c16e4930d6e1150) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4a4bfe407e22687671834e80ebbbb3635174034/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ea0c9b78a57405a3f58ab9c52f53632a8fb0f8d..ec6d319cd84fecb62ff9a7c3864d9d1bd0d0944f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d72d4155639e172bd6fbeaa2d11ad2733eaa4580/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d72d4155639e172bd6fbeaa2d11ad2733eaa4580) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03c52818f95d80e202924398c98c2f2cd5db6136/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da8a34cd9cf1d2480c626b700386a7d848697f95..8bf8f587c7beaf01fa47a26b1ad4b37d55d84bac) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5898deffce667040f021f49c4ffbfb5f0bd63dbe/act/public/2013/33-summary-offences-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16ee7041b79f100b44ac1450d7ffcc1b2a509493/act/public/2013/33-summary-offences-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2263905fb2b38dabbafea8083165b2f9d5a4e1e8))
+- 1 July 2013: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c78b64fa847042734f8e5f6c4a3b30c83a30b216))

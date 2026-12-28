@@ -1,6 +1,6 @@
 # Petroleum Amendment Act (No. 2) 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/01d3d3601338ed31b1ebec5678843aba481c03b6/72-petroleum-amendment-act-no-2-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/72-petroleum-amendment-act-no-2-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ddd8ebd63f76ead28cc7c2332e26e56e734628c1/72-petroleum-amendment-act-no-2-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/72-petroleum-amendment-act-no-2-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/72/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e7a31200812673df0de8a820d0bdf034ec5de23/act/public/1980/72-petroleum-amendment-act-no-2-1980.md) | first version |  |
+| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3697a5e7252f660c489eda4f3ceb31e2c55deb4/act/public/1980/72-petroleum-amendment-act-no-2-1980.md) | first version |  |

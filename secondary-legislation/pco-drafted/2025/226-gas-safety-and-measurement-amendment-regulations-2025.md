@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e38e8d9081dda7ff187a5b1e3ad83daa147cef5/secondary-legislation/pco-drafted/2025/226-gas-safety-and-measurement-amendment-regulations-2025.md) | first version |  |
+| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ee6b90f5930f4751f0be8333a4a26a8c1fc011e/secondary-legislation/pco-drafted/2025/226-gas-safety-and-measurement-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 November 2025: [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ab19cde7800185b6144c8440d8881aa0e28211b))
+- 13 November 2025: [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed8e392ddc3efc945d33c17c7f2074072a266625))

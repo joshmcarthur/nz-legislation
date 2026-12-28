@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Equal Pay Amendment Act 1991](../../../act/public/1991/25-equal-pay-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f757ac49a31e93ae88f754fd23a53f22230a4ad/act/public/1976/49-equal-pay-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f757ac49a31e93ae88f754fd23a53f22230a4ad) |  |
-| 14 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c53fc02fe74b889cb3278eda09bc3ab8697d290/act/public/1976/49-equal-pay-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b8b763e204aa155d31b94f83fb4d4127f10b123..0c91e413f84af15519f1b3cf8aebbfa352b5c3a4) |
+| 3 September 2007 | [Equal Pay Amendment Act 1991](../../../act/public/1991/25-equal-pay-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dbd50b6333cf06fab1c43b064fe254ce903f581/act/public/1976/49-equal-pay-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8dbd50b6333cf06fab1c43b064fe254ce903f581) |  |
+| 14 November 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc09797f285f4848344feadb1290d2f78a5def46/act/public/1976/49-equal-pay-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccaff6804c3aba6bfad7b45661a95f0e0ec3c3e4..c5f2581cb52d8f84d8553e11c4423775da5b9c8e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Equal Pay Act 1972](../../../act/public/1972/118-equal-pay-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ab506765bbe7778606e6b64fc016e974091fe50))
+- 3 September 2007: [Equal Pay Act 1972](../../../act/public/1972/118-equal-pay-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd684140ec2deb8e903e3a72c6502cff980bb824))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80a2624bf151d0aa37fa1f3b74d7e0928a148eff/secondary-legislation/pco-drafted/1992/164-district-courts-amendment-act-commencement-order-1992.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcaaf8510158e294d6f63aae4ec895fdba3af447/secondary-legislation/pco-drafted/1992/164-district-courts-amendment-act-commencement-order-1992.md) | first version |  |

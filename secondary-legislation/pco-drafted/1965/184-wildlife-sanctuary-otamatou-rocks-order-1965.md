@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6563c1df56f127f196e8e4443195ad1b71a159ea/secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4536eaca7cc1e3fe9a15a0a11d540e032cdceda/secondary-legislation/pco-drafted/1965/184-wildlife-sanctuary-otamatou-rocks-order-1965.md) | first version |  |

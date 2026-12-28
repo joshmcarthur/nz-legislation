@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24be070bd03eb2ab80042f4253ac85ed17d2400f/secondary-legislation/pco-drafted/1954/6-the-efficiency-decoration.md) | first version |  |
+| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a3f157111aa9ced1af025855b97b3cdfaf78250/secondary-legislation/pco-drafted/1954/6-the-efficiency-decoration.md) | first version |  |

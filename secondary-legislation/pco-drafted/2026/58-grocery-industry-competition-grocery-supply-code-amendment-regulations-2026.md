@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e233dd24ea04fdd1b07453ad90c55ac6fa2b412a/secondary-legislation/pco-drafted/2026/58-grocery-industry-competition-grocery-supply-code-amendment-regulations-2026.md) | first version |  |
+| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a3774e6459a1c88f53d2ee1810411b3ececf657/secondary-legislation/pco-drafted/2026/58-grocery-industry-competition-grocery-supply-code-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2026: [Grocery Industry Competition Regulations 2023](../../../secondary-legislation/pco-drafted/2023/193-grocery-industry-competition-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2680080233ae88a39cb10debb5ec13889634eec))
+- 1 May 2026: [Grocery Industry Competition Regulations 2023](../../../secondary-legislation/pco-drafted/2023/193-grocery-industry-competition-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5abe8ef876ef21009dea6e8890530febc04a9e2c))

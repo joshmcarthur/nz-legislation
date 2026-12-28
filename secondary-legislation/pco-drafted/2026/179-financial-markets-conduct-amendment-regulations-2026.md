@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb64a72283a44677754c18838d4fd0c3a83c1d64/secondary-legislation/pco-drafted/2026/179-financial-markets-conduct-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6728544990a36d015045114ca58514e42eb7a061/secondary-legislation/pco-drafted/2026/179-financial-markets-conduct-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bba5915ff585b747cf4ae632fe9dde064e95496))
+- 1 July 2026: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63e0ede7209dbf5f04e6ef4ebc262eb743231986))

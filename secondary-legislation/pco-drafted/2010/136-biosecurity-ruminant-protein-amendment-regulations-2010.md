@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7792708f11a26c24195cd6a88c9f3c39b6c19f00/secondary-legislation/pco-drafted/2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md) | first version |  |
+| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3862cf79464a12950f765bf93ccda31fa70bcbd2/secondary-legislation/pco-drafted/2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Biosecurity (Ruminant Protein) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09e8aac6fcd2be7306d5f23c3303565a8aca8a40))
+- 1 July 2011: [Biosecurity (Ruminant Protein) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7715323045c62aee57c5a0687af1e9b73bde660d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7baffe09062e3bbd588c4bc35b09f82ab5c71a5a/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | first version |  |
+| 31 October 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190a38c04d0337238588e24644d25fa18397c7b7/act/local/1944/9-auckland-harbour-board-empowering-act-1944.md) | first version |  |

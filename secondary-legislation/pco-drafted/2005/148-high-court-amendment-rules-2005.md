@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/195ecf715badea043d80a8ba7e71fbd2141d5682/secondary-legislation/pco-drafted/2005/148-high-court-amendment-rules-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e02a30fd53e53a0de93b8f63750332229bf2c325/secondary-legislation/pco-drafted/2005/148-high-court-amendment-rules-2005.md) | first version |  |

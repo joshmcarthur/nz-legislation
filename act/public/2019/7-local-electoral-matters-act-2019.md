@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e1fa552e9616e69916e34bd65b67cc2b11fab75/act/public/2019/7-local-electoral-matters-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e1fa552e9616e69916e34bd65b67cc2b11fab75) |  |
-| 8 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d87d3d4814c88233b494d74a235dc1b031b52ce5/act/public/2019/7-local-electoral-matters-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7641e92cd071f4e096b021682a8927a382916ec9..566d9e7ad48c69613e7917a0c1cfbf0d4f038615) |
+| 8 April 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29e7131485b2d98af8b21b492dcba28cc97a1395/act/public/2019/7-local-electoral-matters-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29e7131485b2d98af8b21b492dcba28cc97a1395) |  |
+| 8 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e5d3ea3e0b989b4148ed1489963270f8c3f9360/act/public/2019/7-local-electoral-matters-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f1e4bb0da0a6bdea8a0f0b136e8d6d388b5e93b7..56063a6ad3adfdb2fb05ad9db05f9930fbf5def6) |
 
 ## What this law changed (3)
 
-- 9 April 2019: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e3f1966842d305fc169320decef85201c6b0e3f))
-- 9 April 2019: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/754f0acd3488b1987e3b6be5b251de502407c4ef))
-- 9 April 2019: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c76e37bdcd6443b377de2bc970e26136372eaccc))
+- 9 April 2019: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/564a9c2d5071c4011e956c4e924bbee53dd4acd3))
+- 9 April 2019: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e59822d080c717ca6cfffb9ff7fb917628e003d))
+- 9 April 2019: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2928f638401ebdbc5835cb1aafbe802dd188cf63))

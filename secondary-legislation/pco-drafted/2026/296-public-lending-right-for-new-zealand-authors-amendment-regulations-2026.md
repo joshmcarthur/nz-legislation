@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80545f2ffe9d773affa820e8cf64aba97567dcb2/secondary-legislation/pco-drafted/2026/296-public-lending-right-for-new-zealand-authors-amendment-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90890cebc4df2d619f5378ae27b22b6963bc881f/secondary-legislation/pco-drafted/2026/296-public-lending-right-for-new-zealand-authors-amendment-regulations-2026.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b85c525a605d16848c8c51c0dd2f95788a98777d/secondary-legislation/pco-drafted/1998/347-carriage-by-air-new-zealand-currency-equivalents-notice-no-2-1998.md) | first version |  |
+| 13 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3e0ae45d211f4b3da2a23a71ce0d3b82ccaf395/secondary-legislation/pco-drafted/1998/347-carriage-by-air-new-zealand-currency-equivalents-notice-no-2-1998.md) | first version |  |

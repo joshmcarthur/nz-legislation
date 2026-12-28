@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1613727ba11429303e57350ef18acf5df7f19541/secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md) | first version |  |
+| 31 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad401cc482574615241f4f3cdf75ef93e088d63b/secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92adfc0a959ce3558ebfbc84afb070abc0d31043))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/251760fdfd037af35bf1f639f4585cc4dde3c3a7))

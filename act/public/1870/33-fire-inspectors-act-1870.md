@@ -1,6 +1,6 @@
 # Fire Inspectors Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/643910642207de8ec80986e284684719cac90a08/33-fire-inspectors-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/33-fire-inspectors-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58f9499e00d337658d5df8faf0a31c67aabfc5d3/33-fire-inspectors-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/33-fire-inspectors-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/33/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4de42c2c6de7bb7817650a2eba5f65ced2d6911e/act/public/1870/33-fire-inspectors-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/372afbbc9d5c0b9ce9772d3c250c801e65686a1d/act/public/1870/33-fire-inspectors-act-1870.md) | first version |  |

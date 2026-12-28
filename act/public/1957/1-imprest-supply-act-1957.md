@@ -1,6 +1,6 @@
 # Imprest Supply Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c49193fd5314e3bb09328656e3e115587eb7b154/1-imprest-supply-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/1-imprest-supply-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/916ca833a7ac2eb22013d05ad7f06489ded14c1b/1-imprest-supply-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/1-imprest-supply-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/1/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a7a5556d0baadf236de7c322cba74b78cda48da/act/public/1957/1-imprest-supply-act-1957.md) | first version |  |
+| 28 June 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e27513e5071a833c4fc38ba1819f1a727bfbf49a/act/public/1957/1-imprest-supply-act-1957.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b31a17abe33a5f1492b8705907bcaf8d8f35b210/secondary-legislation/pco-drafted/2016/127-environmental-reporting-topics-for-environmental-reports-regulations-2016.md) | first version |  |
+| 7 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42bc8ac5c06e38729313c976dd983e8001b15819/secondary-legislation/pco-drafted/2016/127-environmental-reporting-topics-for-environmental-reports-regulations-2016.md) | first version |  |

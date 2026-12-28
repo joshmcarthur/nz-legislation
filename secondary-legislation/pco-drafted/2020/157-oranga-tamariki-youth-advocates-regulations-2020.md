@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb50ccf89682286ef7caf95d0fc3d3a6fbc70af6/secondary-legislation/pco-drafted/2020/157-oranga-tamariki-youth-advocates-regulations-2020.md) | first version |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35ea5d548fcea1599386f1e4a1a5f34f1532fbc3/secondary-legislation/pco-drafted/2020/157-oranga-tamariki-youth-advocates-regulations-2020.md) | first version |  |

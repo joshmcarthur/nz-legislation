@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a37e1f9ebdc780174daa9a42ea24a7dc847851/secondary-legislation/pco-drafted/2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8152a638fe6438fc07ade2144af2068522deecf/secondary-legislation/pco-drafted/2024/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Real Estate Agents (Complaints and Discipline) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3faee81616e6ada6cc6892a138a57736ed0d426b))
+- 1 July 2024: [Real Estate Agents (Complaints and Discipline) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/280-real-estate-agents-complaints-and-discipline-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02fcfe49c400b68d7719b253c6e0f3217337da70))

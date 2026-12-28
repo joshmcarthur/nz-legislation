@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1207dcdf61b10ce54c4ebdf5c726e344a49d3b43/secondary-legislation/pco-drafted/1994/160-diplomatic-immunities-cook-islands-order-1994.md) | first version |  |
+| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ced0e958bd8c7ff1176a5dfaf4e9b2c9294f94f2/secondary-legislation/pco-drafted/1994/160-diplomatic-immunities-cook-islands-order-1994.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a657a46d309b0c782d97e8b21cf56276c46e4a5/secondary-legislation/pco-drafted/1994/192-motor-vehicle-dealers-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d390c83dcd909f3349ed47faa6eab01c709a7e/secondary-legislation/pco-drafted/1994/192-motor-vehicle-dealers-amendment-act-commencement-order-1994.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Fisheries Amendment Act 2001](../../../act/public/2001/65-fisheries-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/63732ab7d02515e1cad6680871366b4732955af0/act/public/1999/101-fisheries-act-1996-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63732ab7d02515e1cad6680871366b4732955af0) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d79902119b33f64b1608075eb02fd75e045f5017/act/public/1999/101-fisheries-act-1996-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94d39caed7317c51f4a44574a565cd56e1e0a3ed..ac4ecb3dcc01ac6735ccaa265d91adf5152955f0) |
+| 3 September 2007 | [Fisheries Amendment Act 2001](../../../act/public/2001/65-fisheries-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dcda178739d54f918b4df1ae96c373d3ed6cb2c/act/public/1999/101-fisheries-act-1996-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4dcda178739d54f918b4df1ae96c373d3ed6cb2c) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94bbf6b1631b033e022c7914a5a5dc19cbcb29bd/act/public/1999/101-fisheries-act-1996-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06e2187bdf4ff9f0d22e59beab6c390f5c5d23e0..3e92b448230e2fb22568fb4056bbeb46a7a1e22c) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eea4cfcb7128a687fee18c9c2a3f80303a3f5ec4))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a386cef82082a955343db86512666faefa71f4))

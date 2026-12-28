@@ -1,6 +1,6 @@
 # Fisheries (Appointment Of Commercial Fisheries Services Limited as Place for Receipt of Returns) Notice 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a57bd303c7378a941b6ed3383f228506d7daba36/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/edd3d130933b1b20796536dfb0b76c539bbf8920/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/130/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/130** · Ended on 24 August 2007. Not on `main` · Ministry of Fisheries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a57bd303c7378a941b6ed3383f228506d7daba36/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) | first version |  |
+| 24 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edd3d130933b1b20796536dfb0b76c539bbf8920/130-fisheries-appointment-of-commercial-fisheries-services-limited-as-place-for.md) | first version |  |

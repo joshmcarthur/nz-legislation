@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6a360c8104500ec928557931d933088a15e2691/secondary-legislation/pco-drafted/2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md) | first version |  |
+| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea1d1fbaedfb03b15f507e9320bf4b4b06e52118/secondary-legislation/pco-drafted/2024/129-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 July 2024: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d683731fa075f0a3a3f108b24a5b46bc0273cf13))
-- 5 July 2024: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a45a5d9a91ee5d1a7b853ad97233a737f59c887))
-- 5 July 2024: [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b30bdf2a07df0e3ad1264b24cd9d1128b97f29e))
+- 5 July 2024: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bed0b6761ba4efa630ce97285be0769eca023f4))
+- 5 July 2024: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0534090f3ee35beccf147645643f96cc6f899beb))
+- 5 July 2024: [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38827e16be9f7fdcf9f9327444d89afef4c20bc0))

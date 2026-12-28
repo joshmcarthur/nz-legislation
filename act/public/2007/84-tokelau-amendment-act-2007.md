@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b13203636c940c4010f5fd56a470712364bc2c8/act/public/2007/84-tokelau-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce5bf44acd43db41d0b394bd471ca8df39cc5f8/act/public/2007/84-tokelau-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (3)
 
-- 20 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d515a684d0537efe05800e9ad7d249e66f0d20c))
-- 20 September 2007: [Tokelau Crimes Regulations 1975](../../../secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e668c541d11d103f9df471e074c1d09f2f5ef97e))
-- 20 September 2007: [Tokelau Administration Regulations 1993](../../../secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20cd1b13dc75b3152ee909863a6e2f3f88157426))
+- 20 September 2007: [Tokelau Act 1948](../../../act/public/1948/24-tokelau-islands-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fb309e8efb75438970bee5a878e710cfa4ab2dc))
+- 20 September 2007: [Tokelau Crimes Regulations 1975](../../../secondary-legislation/pco-drafted/1975/279-tokelau-islands-crimes-regulations-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57b3aa5fffc1492c828898236c65b48b31a5a611))
+- 20 September 2007: [Tokelau Administration Regulations 1993](../../../secondary-legislation/pco-drafted/1993/257-tokelau-administration-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/400d3c34c763e62eb3092e46720bbf091d2a0a63))

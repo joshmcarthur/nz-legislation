@@ -1,6 +1,6 @@
 # King George the Fifth Memorial Children's Health Camps Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53ae68906dd22780528a3328c7b709b5c9e15328/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a603feb6bb40867863332cf55669927e7d5a6523/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/19/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/250fea1922bf41817b35dc148c7f7d4fbb0e8baa/act/public/1960/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) | first version |  |
+| 7 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb979aed98850be62b4fcf1e0a60e3ba3be1ea5f/act/public/1960/19-king-george-the-fifth-memorial-childrens-health-camps-amendment-act-1960.md) | first version |  |

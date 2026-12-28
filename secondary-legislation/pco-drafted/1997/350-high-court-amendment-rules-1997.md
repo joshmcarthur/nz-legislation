@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9378189edd92a6274d5572448c84cc5c43c7f723/secondary-legislation/pco-drafted/1997/350-high-court-amendment-rules-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e7bdec7a2a3023969673c9a954f8876aea918e9/secondary-legislation/pco-drafted/1997/350-high-court-amendment-rules-1997.md) | first version |  |

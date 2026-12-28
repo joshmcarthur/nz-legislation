@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0450733bde9c34ca1d9f7d5d1a4f6b2a4dff511e/secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab6d3211215e4ab33d64058c858cbf6fb94c852/secondary-legislation/pco-drafted/2000/206-animal-products-act-commencement-order-2000.md) | first version |  |

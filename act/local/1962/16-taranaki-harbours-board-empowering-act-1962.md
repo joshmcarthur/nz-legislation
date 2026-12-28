@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d56d1b2869a35ee78c9823d50a644ca9fdfe0e8/act/local/1962/16-taranaki-harbours-board-empowering-act-1962.md) | first version |  |
+| 1 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7eca967fa3840ab6253d17e8fe40e0dd58ee8876/act/local/1962/16-taranaki-harbours-board-empowering-act-1962.md) | first version |  |

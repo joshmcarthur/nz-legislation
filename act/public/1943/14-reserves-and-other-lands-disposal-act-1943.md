@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/848c6e2c05f4053701093009f9d06764a88823c1/act/public/1943/14-reserves-and-other-lands-disposal-act-1943.md) | first version |  |
+| 3 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80f54d41b8b67a15e7eeb911b574b54c08e79bfc/act/public/1943/14-reserves-and-other-lands-disposal-act-1943.md) | first version |  |

@@ -1,6 +1,6 @@
 # Inspection of Machinery Amendment Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/161257e586e3e40219e92c58feb25e9efc0aa355/224-inspection-of-machinery-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/224-inspection-of-machinery-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/224/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46afab80b9b7cfc6239f8f040ec9fb886ee28387/224-inspection-of-machinery-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/224-inspection-of-machinery-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/224/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 224** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0c7ad5dfa93a8ebc948affc4d4399d8cd5b5b37/act/public/1908/224-inspection-of-machinery-amendment-act-1908.md) | first version |  |
+| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dfea2f3e01cda258e980bc2526f90512470b85f/act/public/1908/224-inspection-of-machinery-amendment-act-1908.md) | first version |  |

@@ -1,6 +1,6 @@
 # Mercantile Law Amendment Act 1860
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e5a541aae6ee9ac3d2242a96fb89b3efc3f20aa/8-mercantile-law-amendment-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/8-mercantile-law-amendment-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbae31337b39a546614a2195b06e1efc6cbea0d3/8-mercantile-law-amendment-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/8-mercantile-law-amendment-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/8/en/latest/) · [All legislation](../../../README.md)
 
 **1860 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/103b467ad31049b00091ffc1200edfeca0438e58/act/public/1860/8-mercantile-law-amendment-act-1860.md) | first version |  |
+| 28 September 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c3cef5aff783dc3d128eab88e0f957310e48f9e/act/public/1860/8-mercantile-law-amendment-act-1860.md) | first version |  |

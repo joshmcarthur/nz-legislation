@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b072571f40faf6842b24b557e20dc4d9efef4f88/act/public/2008/95-resource-management-amendment-act-2008.md) | first version |  |
+| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e064e64605c6b8db0cf058ed22e5a555b2ee34f/act/public/2008/95-resource-management-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2008: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70f40a9b8403fb9469cf1179300fc0e42a20917d))
+- 28 September 2008: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04509f54ae5d472e478e674e0cf22dde7152ffa4))

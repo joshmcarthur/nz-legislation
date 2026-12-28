@@ -1,6 +1,6 @@
 # Steam Navigation Act Amendment Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/63dc1f90ad0423ebc2285c0cbbe5baaa4b329b93/33-steam-navigation-act-amendment-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/33-steam-navigation-act-amendment-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80a884319504a1ddaca794dffaa9d448e13f1ce5/33-steam-navigation-act-amendment-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/33-steam-navigation-act-amendment-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/33/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b78181b6420bb8a0cbbbf1586f2c1f2d49b1f2ea/act/public/1867/33-steam-navigation-act-amendment-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9b71a52adccf00a982e258b2be461d654261cef/act/public/1867/33-steam-navigation-act-amendment-act-1867.md) | first version |  |

@@ -1,6 +1,6 @@
 # Imprest Supply Act 1908 (No 3)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9ca19ef0ecf7d2e264a0ca8f0906e3f720af9691/210-imprest-supply-act-1908-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/210-imprest-supply-act-1908-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/210/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cee30e9e3c9ade19668d64c708d70ae82c8c4af4/210-imprest-supply-act-1908-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/210-imprest-supply-act-1908-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/210/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 210** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6620fc58d2b3a79f6426a0cf267ed08a7a491c75/act/public/1908/210-imprest-supply-act-1908-no-3.md) | first version |  |
+| 26 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99cb36c60853cc446acf64d319437a3fb561e62b/act/public/1908/210-imprest-supply-act-1908-no-3.md) | first version |  |

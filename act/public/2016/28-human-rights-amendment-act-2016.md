@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f5a41031ef8db6bd5fa680f47e4b649422bc79/act/public/2016/28-human-rights-amendment-act-2016.md) | first version |  |
+| 14 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9959693b9a5eda52a3ece7cee0758f2fbd87fa/act/public/2016/28-human-rights-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 June 2016: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2bc24fbc84a3cf5ed3b1cd472ea6efd9f5808d4))
+- 15 June 2016: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36c697dbfc6b6414185b1914e0d9d3affba36071))

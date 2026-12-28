@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/043f8bb8137a2e96830d803ba16ed6e541e8a825/secondary-legislation/pco-drafted/2005/73-defence-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb9ede66c6d7129d3f1a13d487492df2e5e4d4b8/secondary-legislation/pco-drafted/2005/73-defence-amendment-regulations-2005.md) | first version |  |

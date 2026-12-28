@@ -1,6 +1,6 @@
 # Companies Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5efb3525a1e2755e76fadb5f0af784e121250d52/53-companies-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/53-companies-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/268589a46c2f8fe47c3a17a96c6e0c336775416d/53-companies-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/53-companies-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/53/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ea186766ee64c5719f2d5339e04a5673a617335/act/public/1903/53-companies-act-1903.md) | first version |  |
+| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffe9bc850504b57f47646645287583ba1be5c797/act/public/1903/53-companies-act-1903.md) | first version |  |

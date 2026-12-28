@@ -1,6 +1,6 @@
 # Animal Remedies Amendment Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e0525adf3f10c8dbd31cc369e9b3ab61b451852/51-animal-remedies-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/51-animal-remedies-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/73b364eb359a610a48e3543c29978ca92c492764/51-animal-remedies-amendment-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/51-animal-remedies-amendment-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/51/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1c67750783ed8b58cec88f52355da2a41a9a039/act/public/1969/51-animal-remedies-amendment-act-1969.md) | first version |  |
+| 2 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209fcc8f6544b87199353ad152ec8453480145b9/act/public/1969/51-animal-remedies-amendment-act-1969.md) | first version |  |

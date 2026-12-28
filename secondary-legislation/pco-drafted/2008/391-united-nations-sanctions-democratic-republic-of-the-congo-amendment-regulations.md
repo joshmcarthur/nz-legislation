@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7968dd8dbc4aab9b2399e42f5946db53608a940/secondary-legislation/pco-drafted/2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12439354d62b3d34912a8b2e48dd5b4659473771/secondary-legislation/pco-drafted/2008/391-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2008: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c6b6c2989c7d4e6449ab54715636548d291e87b))
+- 20 November 2008: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27fd729fcc5ff86976eb85d2a9478367e4d19d0f))

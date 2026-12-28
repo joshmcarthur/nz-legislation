@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d644cbfd8910d455d9f767275766ee50fb8a3b/secondary-legislation/pco-drafted/2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/27d644cbfd8910d455d9f767275766ee50fb8a3b) |  |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b6baf07ac3fb2bac465e596beb6c2e968c85cfe/secondary-legislation/pco-drafted/2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42635cb198a2285bb8a7820c8cf3fdfaaea87536..23202f6355df88baa174955aeb5afa0ef2d3edcb) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f6fb2b5b54ae61d5d1dc5d7222e6981c151deed/secondary-legislation/pco-drafted/2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f6fb2b5b54ae61d5d1dc5d7222e6981c151deed) |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18f8bc226b0fbdb080c1400e139f5bae24108a0d/secondary-legislation/pco-drafted/2026/185-road-user-charges-rates-fuel-response-amendment-regulations-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e387f6a042ffe71dfbc60c3d081655a71f0debb8..2599d54cb722f4dad38630646a481d0fd5596bae) |
 
 ## What this law changed (1)
 
-- 6 August 2026: [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a8e62b337a0245f69c913fa0a27e1f422e2580b))
+- 6 August 2026: [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a2166243172535303ca608ff6e7bb495b076e65))

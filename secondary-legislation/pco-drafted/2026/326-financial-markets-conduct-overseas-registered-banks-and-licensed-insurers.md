@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1904f0ef583e1a2cc1fd700b6ed56862c85ebac/secondary-legislation/pco-drafted/2026/326-financial-markets-conduct-overseas-registered-banks-and-licensed-insurers.md) | first version |  |
+| 7 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea47db86b19712e60c3ab881e4a6bc0086205312/secondary-legislation/pco-drafted/2026/326-financial-markets-conduct-overseas-registered-banks-and-licensed-insurers.md) | first version |  |

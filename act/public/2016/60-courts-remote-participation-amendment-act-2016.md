@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27e2616db229f1042365daecbe6e2441488fb079/act/public/2016/60-courts-remote-participation-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f95e7d90e31ce2b1366a9f41478b6c2a6ac0863/act/public/2016/60-courts-remote-participation-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7304c5eb144479e6d26d9d5949c65b91160266e0))
+- 1 March 2017: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db8d4c859cedd7ef1d9724ccdcd37171e10563c0))

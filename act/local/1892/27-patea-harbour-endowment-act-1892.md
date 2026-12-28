@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be7e0211938bbea22fb1e405f5513894cca5536d/act/local/1892/27-patea-harbour-endowment-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be7e0211938bbea22fb1e405f5513894cca5536d) |  |
-| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6545df9d07edfde4f65ee50f21dcba7d7caa07c8/act/local/1892/27-patea-harbour-endowment-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b18c6733a6832e6610a76119377b7b18f351c37..b987a776c8a064e0af9c42e1b0af8883d90c88ef) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e238d3ad5adb3e4929306a01f9877ffe4e7b22b/act/local/1892/27-patea-harbour-endowment-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e238d3ad5adb3e4929306a01f9877ffe4e7b22b) |  |
+| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a59a2db533aabc7e7c16df05565e859f286e3c74/act/local/1892/27-patea-harbour-endowment-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/347fd78d3b5ba8ff6abc6adf091e46a24d3306de..b45abeb00a5f18fb19ed1f0d730914f5d085934f) |

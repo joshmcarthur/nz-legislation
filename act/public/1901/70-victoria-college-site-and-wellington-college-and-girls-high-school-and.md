@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Victoria College Act 1905](../../../act/public/1905/35-victoria-college-act-1905.md)<br>[Queen’s Scholarships Act 1903](../../../act/public/1903/29-queens-scholarships-act-1903.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e007d3e70891c2a06bcb981df8bc7c73f36d0284/act/public/1901/70-victoria-college-site-and-wellington-college-and-girls-high-school-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e007d3e70891c2a06bcb981df8bc7c73f36d0284) |  |
-| 8 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c997fe5bff82c1b50fe2a6e5866d2b8ca4124067/act/public/1901/70-victoria-college-site-and-wellington-college-and-girls-high-school-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f2a6eb030477dd7e4afca2a81d2d5f36ebd7bff..3e2600fae2e338800e8dcdc769dde8ac47ed01de) |
+| 3 September 2007 | [Victoria College Act 1905](../../../act/public/1905/35-victoria-college-act-1905.md)<br>[Queen’s Scholarships Act 1903](../../../act/public/1903/29-queens-scholarships-act-1903.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/884637c361357c11c9bfcd9a2ae45e0362584dbe/act/public/1901/70-victoria-college-site-and-wellington-college-and-girls-high-school-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/884637c361357c11c9bfcd9a2ae45e0362584dbe) |  |
+| 8 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cad01c5bb8055be2b3a1ed41001e8ce7f29cce31/act/public/1901/70-victoria-college-site-and-wellington-college-and-girls-high-school-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/32688b4d945d20aa6fc0ff5262a20f1869cbc511..4950f77f7dfa712faa33a51901ea07abef8f9f02) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wellington College and Girls' High School Act 1887](../../../act/local/1887/17-wellington-college-and-girls-high-school-act-1887.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8f4c3d87382c4b12c2f01334c5fed34f88de5b9))
+- 3 September 2007: [Wellington College and Girls' High School Act 1887](../../../act/local/1887/17-wellington-college-and-girls-high-school-act-1887.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afc7074dda54b5ba7755ded90b7305e14c3114ac))

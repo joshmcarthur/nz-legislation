@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72c7db8f115ce6438ff3210915053f1b16f047bd/act/public/2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md) | first version |  |
+| 31 August 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/376a34f34e19a5508168b57079bb5c3a7a146080/act/public/2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 September 2015: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba7f67d7e70446bc3856d40e7dc8b39fd7ba091d))
-- 2 November 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc359572df7579fa775a5f0d4c30e722cfad99ef))
+- 1 September 2015: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9769d42c0f38a03e28ecf6d8782e74d0e108114))
+- 2 November 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a3d6a1c99ea1dc8e23b8b3d3595cd23894c484d))

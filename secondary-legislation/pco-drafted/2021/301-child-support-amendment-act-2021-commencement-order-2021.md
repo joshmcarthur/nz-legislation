@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9013f67c4dc2c4a421eb2134164b6e428e8b0e41/secondary-legislation/pco-drafted/2021/301-child-support-amendment-act-2021-commencement-order-2021.md) | first version |  |
+| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/861ca50c951d1aa85af7107ebb9212d1e71986f0/secondary-legislation/pco-drafted/2021/301-child-support-amendment-act-2021-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 October 2021: [Child Support Amendment Act 2021](../../../act/public/2021/6-child-support-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95fa92e697268722bf1ef505de348527f39dc8ec))
-- 1 November 2021: [Child Support Amendment Act 2021](../../../act/public/2021/6-child-support-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59d6924b86b43bb62cb0805e0d6c4ac65c31a205))
+- 26 October 2021: [Child Support Amendment Act 2021](../../../act/public/2021/6-child-support-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdbb9a036a7ba3d55e0438d62f76ef05092256a1))
+- 1 November 2021: [Child Support Amendment Act 2021](../../../act/public/2021/6-child-support-amendment-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/833c12161312c8707fa00b84af41745758ef2b1f))

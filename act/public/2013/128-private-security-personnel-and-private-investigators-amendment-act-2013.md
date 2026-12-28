@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7700851480939662bc035a42dc68b1f9131116ad/act/public/2013/128-private-security-personnel-and-private-investigators-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ff0309066384a5729cd219a3e4a5c6aa24bc3bd/act/public/2013/128-private-security-personnel-and-private-investigators-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56598d88eec9fa6c285bbca756d3768fd6ead85d))
+- 5 December 2013: [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4212565b257ad917ba0abaae8d4778bc650ff944))

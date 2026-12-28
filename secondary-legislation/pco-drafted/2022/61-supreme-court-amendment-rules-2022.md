@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07f58397fe47ac293945709e970f54b649e43ad4/secondary-legislation/pco-drafted/2022/61-supreme-court-amendment-rules-2022.md) | first version |  |
+| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de6f93f0f821b10e75cde98479fd7e1c0072f2e/secondary-legislation/pco-drafted/2022/61-supreme-court-amendment-rules-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 April 2022: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e03c2ffe254ce1b81c390cfcbe9353feb0d1d365))
+- 7 April 2022: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5767205d9e22c953323434def1fdf0162702cb9))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Wills Amendment Act 2005](../../../act/public/2005/25-wills-amendment-act-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d466ad1d9dc5c07038615821878b0d34838a8b34/act/public/1977/55-wills-amendment-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d466ad1d9dc5c07038615821878b0d34838a8b34) |  |
-| 21 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1637dd21acdab5c49dfc76ca0407e3532af0b857/act/public/1977/55-wills-amendment-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a5aa4167fb3cab8ddc34b4a10a3fa6dc04d079d..a83fe94abd6f81a080168be3b5e603602b94cc3d) |
+| 3 September 2007 | [Wills Amendment Act 2005](../../../act/public/2005/25-wills-amendment-act-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bd736e8beb5551a58fc9c28fae9ce98f291c5fb/act/public/1977/55-wills-amendment-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bd736e8beb5551a58fc9c28fae9ce98f291c5fb) |  |
+| 21 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc50e3301b28dca1586ca867179558c287879fb4/act/public/1977/55-wills-amendment-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a98238e205e1e6bee6aaf36f1852fffc9c688de..3a8c528c8e4e9e35c6f8bd9a31b49bccf91cba13) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wills Amendment Act 1955](../../../act/public/1955/94-wills-amendment-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a123b6f84c81fefa1bd4fe912cd7dc14b55a719c))
+- 3 September 2007: [Wills Amendment Act 1955](../../../act/public/1955/94-wills-amendment-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb4394b9f29dc025e1358602cc44ea382da7a0e6))

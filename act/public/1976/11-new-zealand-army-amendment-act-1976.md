@@ -1,6 +1,6 @@
 # New Zealand Army Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a50319713bce4195459b4926d7d4e1efc0f6497/11-new-zealand-army-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/11-new-zealand-army-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9e422a11ee6f31430eb8f1cd8ecfcdd5960fd49/11-new-zealand-army-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/11-new-zealand-army-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/11/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3364c1127df96a3cd2a12113ac7601f7ec0bba63/act/public/1976/11-new-zealand-army-amendment-act-1976.md) | first version |  |
+| 27 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18555bbca7cfa2ec1ad8cbaab3b225ae1fa97643/act/public/1976/11-new-zealand-army-amendment-act-1976.md) | first version |  |

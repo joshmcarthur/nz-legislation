@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e2c86ae2c071db45a082da3f4baa0f2fc3db439/secondary-legislation/pco-drafted/1993/42-tuhua-mayor-island-marine-reserve-notice-1993.md) | first version |  |
+| 19 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96a164152bf1d7a030a26fff4c8ea6298b8c6070/secondary-legislation/pco-drafted/1993/42-tuhua-mayor-island-marine-reserve-notice-1993.md) | first version |  |

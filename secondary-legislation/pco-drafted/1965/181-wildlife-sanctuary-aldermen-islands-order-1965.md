@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d50701cd56df8ccde9a007f4cd7d5ddd5ebf3ba/secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5914eda419a3227e80ae05abfc7c198456fd6d5c/secondary-legislation/pco-drafted/1965/181-wildlife-sanctuary-aldermen-islands-order-1965.md) | first version |  |

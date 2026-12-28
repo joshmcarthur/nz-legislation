@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab712d06088f7959962b62ddd891d55e650b9a47/secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md) | first version |  |
+| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fdfe330e722797ce0f8dcae1432201ea49abf3b/secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 April 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db705c2df8c7964871508e2376cb7841951f4491))
+- 18 April 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/349c6b00699ce7f03ca249c2918b0df37481aa71))

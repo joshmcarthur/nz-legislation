@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4394bd95d504c1a22044c8ab5aeff0471ec16938/secondary-legislation/pco-drafted/2014/5-care-of-children-parenting-information-programme-regulations-2014.md) | first version |  |
+| 21 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b512b5f2ce97273d2655aba9fe66b50189a4fc5/secondary-legislation/pco-drafted/2014/5-care-of-children-parenting-information-programme-regulations-2014.md) | first version |  |

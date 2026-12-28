@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd58514047fea84d1716b10a419d24f4f1cd05c/act/public/2016/62-employment-relations-amendment-act-no-2-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a35a703496543355bae48f83be5bb53c9d9588/act/public/2016/62-employment-relations-amendment-act-no-2-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ff1f93469e854bea4b9af7839ee96eeb89fb306))
+- 1 March 2017: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4764750de20271d973982dd3b18fe869f76e65b2))

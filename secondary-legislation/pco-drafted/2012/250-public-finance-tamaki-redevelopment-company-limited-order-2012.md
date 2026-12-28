@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2acbf224c8462c632d39e9e1acbd087aed23cfdf/secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md) | first version |  |
+| 31 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7aec3447d6d4a007995acd1bc96be80ae1aa47b/secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9237419eea713a52129992b07bccd05af27b4fed))
+- 31 August 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/676b523999caa5a21c5772261c5418a6d875b7dc))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a69d31b6c3c921cfdfc8cf7b5b0e43a49be1cf7/secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65a9cc64c18ad4ddb72279093edaf1671fdbd6c3/secondary-legislation/pco-drafted/2021/79-ombudsmen-ministry-for-ethnic-communities-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13e692a679d2745a22461247716d750d695ecd99))
+- 1 July 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc86f2fe79ebeddd5d7b19cd6f9c8b36a0769664))

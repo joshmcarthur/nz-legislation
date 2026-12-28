@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1049c36ef15e40f2d96a139bbd890a05890ef5e/act/public/2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a1049c36ef15e40f2d96a139bbd890a05890ef5e) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3865a27c58e4df64a67687792f6291eebf00e056/act/public/2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/051e8259f59aa6408eada6b81070e070638344a1..0a3021b1de3f5162ad835b8e64dc243975903331) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d791a4b6fc88f678c7d7440637fcf8ae47a95c5/act/public/2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d791a4b6fc88f678c7d7440637fcf8ae47a95c5) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/187163b78ba870d8120b3724db0fed6b58b653bd/act/public/2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2625099bb85a9b4de91eb54f817ec7f977239396..823214a073a2cc7584838a5c10f1c041292d095c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/848b4473b365089dd447310719916aac8f594962))
+- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2af1fd66ab4673c92ef390b3efaf2a99a533f5cc))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 February 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/724284e1c18182a91b96346c9fe3428bc5fe0755/secondary-legislation/pco-drafted/1983/4-double-taxation-relief-italy-order-1983.md) | first version |  |
+| 4 February 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2979eeeb85f42741cf57df10ebc43b23a80b487a/secondary-legislation/pco-drafted/1983/4-double-taxation-relief-italy-order-1983.md) | first version |  |

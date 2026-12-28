@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6bd51991c182ef35d9932202cfc54e7568cd4b9/act/public/1934/33-local-legislation-act-1934.md) | first version |  |
+| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30c11219ee532a88923965eadb7751e1cfee290f/act/public/1934/33-local-legislation-act-1934.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Wellington City Reclamation and Empowering Act 1906](../../../act/local/1906/28-wellington-city-reclamation-and-empowering-act-1906.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a88f491efe4eaadf498b104823c8bec232b50f8d))
-- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af047c791ecad6e82d49a7e5db9c81581c51a1f))
+- 3 September 2007: [Wellington City Reclamation and Empowering Act 1906](../../../act/local/1906/28-wellington-city-reclamation-and-empowering-act-1906.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3207545014451b12501b017bc790f1df8ecbc8e2))
+- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/202d3ef279a6b5a382fc549687e978dbb068f47a))

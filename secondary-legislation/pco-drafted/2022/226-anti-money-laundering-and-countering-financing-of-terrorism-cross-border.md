@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a61827537285eafbe94fa6c7c66ea6cfb337303/secondary-legislation/pco-drafted/2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035b7b3721ed79a909e75decbf9231d0b1f4a276/secondary-legislation/pco-drafted/2022/226-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 August 2022: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63ab2cf6d33f9f914fec400d302c2884c5d98e98))
+- 8 August 2022: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98e854d0587f1756d49382a6fcbd7ee4e54761a6))

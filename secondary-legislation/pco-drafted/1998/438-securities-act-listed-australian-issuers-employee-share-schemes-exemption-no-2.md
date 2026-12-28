@@ -1,6 +1,6 @@
 # Securities Act (Listed Australian Issuers Employee Share Schemes) Exemption (No 2) Amendment Notice 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a9c908451e0df2a3e6e532aa87aeb444fe922da/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/438/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e9223db0da5e772f09c0f6b53a0d7be908eea10/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/438/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/438** · Ended on 1 April 2003. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a9c908451e0df2a3e6e532aa87aeb444fe922da/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e9223db0da5e772f09c0f6b53a0d7be908eea10/438-securities-act-listed-australian-issuers-employee-share-schemes-exemption-no-2.md) | first version |  |

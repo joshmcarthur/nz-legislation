@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d67fbe1f4bddd1bcef2f80f5deb1abad2947f6ad/secondary-legislation/pco-drafted/1996/309-waikato-raupatu-claims-settlement-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f5249d61860aadd09b92ea64046faeb6c1412b4/secondary-legislation/pco-drafted/1996/309-waikato-raupatu-claims-settlement-act-commencement-order-1996.md) | first version |  |

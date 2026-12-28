@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/439174e90dfe5fc46ea5a87ffc36e490c25056ef/secondary-legislation/pco-drafted/1957/236-cook-islands-sterling-area-currency-and-securities-exemption-notice-1957.md) | first version |  |
+| 1 November 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a0b9c4b67a929b3507d7dba9383989249695f4/secondary-legislation/pco-drafted/1957/236-cook-islands-sterling-area-currency-and-securities-exemption-notice-1957.md) | first version |  |

@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be5805c9ccf0fd78b54637f669c3810dbbc985f/act/public/2024/52-residential-tenancies-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6be5805c9ccf0fd78b54637f669c3810dbbc985f) |  |
-| 17 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17030f9e8551709bf5e0c710be2ee30c78c32882/act/public/2024/52-residential-tenancies-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d88e2b28329e00f205a4eb2f665ba409b55923e..5255a0d8e4272a7573adaa2198ea613a572e7872) |
+| 17 December 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9af0a3c71894dbd5287354ab7d1312da720f171a/act/public/2024/52-residential-tenancies-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9af0a3c71894dbd5287354ab7d1312da720f171a) |  |
+| 17 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b605c152b97f70a31add69a3a2a3af22f7ae4da/act/public/2024/52-residential-tenancies-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce72f0dd3eb2d025db8bec6207d00b5bdb4872da..4c4315aeb7d6b82a5930276b8951fd4994cac4e4) |
 
 ## What this law changed (4)
 
-- 18 December 2024: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1e498554e5d7a8ecd0d172041ee37b7a0b871b))
-- 30 January 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a59f7f5d74ca16be8d9759fbd2914b7d0f608a93))
-- 20 March 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b25635dc6582dfac75a804ac2ceabdb374250b6b))
-- 1 December 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63634ff15a4d78095f6e101cfd0cd4680e012da5))
+- 18 December 2024: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d9f3f769f222a28671963053211478e28658d07))
+- 30 January 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99ba8f3d03c9ebd4752aa58762d55a1c9ff5345d))
+- 20 March 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcbbf308ffd3958ff16538533555d158681b42db))
+- 1 December 2025: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dafeca2ae2e44ff3e2a0b16ab486dcdb483fcdf9))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d51255b6d504b5ae32b88b224c4820a5729b3e9/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | first version |  |
+| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2339c8b9038c1f34f3f56e021032a549a815683b/act/local/1933/13-whakatane-harbour-board-vesting-act-1933.md) | first version |  |

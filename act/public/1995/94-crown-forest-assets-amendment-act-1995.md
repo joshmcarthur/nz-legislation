@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d19bd655d5333c09222f74b056c5745913653013/act/public/1995/94-crown-forest-assets-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d19bd655d5333c09222f74b056c5745913653013) |  |
-| 19 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/485a598afbea48e2bcfad6ff04d564661bfd75c4/act/public/1995/94-crown-forest-assets-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55a09238d79275eeaef5c025593a6e4dfe4f89f9..0b8502b4e9b3276eea409174053b3877412c2dd3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90fcd4c6dd692426c8ff93b2d08b4349c774ec9f/act/public/1995/94-crown-forest-assets-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90fcd4c6dd692426c8ff93b2d08b4349c774ec9f) |  |
+| 19 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46e8759581ba5f5c8cb2129cc5bead2e2b2880ca/act/public/1995/94-crown-forest-assets-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25818252aa777d29ed52e2ecd31893555b57cff4..2eb77e7d30ced76ac3dd80726e18e9a2801144ab) |
 
 ## What this law changed (1)
 
-- 1 October 1998: [Crown Forest Assets Act 1989](../../../act/public/1989/99-crown-forest-assets-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a437b02c6e428579f2d70312a610bb7f45fe524))
+- 1 October 1998: [Crown Forest Assets Act 1989](../../../act/public/1989/99-crown-forest-assets-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c4ceeeb1abfc4dbb8b5cabb9ad0a776d3b232a8))

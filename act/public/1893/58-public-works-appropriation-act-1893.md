@@ -1,6 +1,6 @@
 # Public Works Appropriation Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1ed33bd310ae01e1788259c368ae1aa288f63ff/58-public-works-appropriation-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/58-public-works-appropriation-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/712ff9a6fae34995328164eda6dfcf442e517135/58-public-works-appropriation-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/58-public-works-appropriation-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/58/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 58** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba967769f2f8e4e95748977aad4dbe081f2dce54/act/public/1893/58-public-works-appropriation-act-1893.md) | first version |  |
+| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9d1ae6b9b38a538f85d09fb1b4f78d09bb3ddc3/act/public/1893/58-public-works-appropriation-act-1893.md) | first version |  |

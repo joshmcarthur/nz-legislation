@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97cb2107a4588ed0b69cbe3d96f54626ac830976/act/public/1936/56-maori-purposes-act-1936.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15065d53e46a3e55a7020769055c2a38903fc25b/act/public/1936/56-maori-purposes-act-1936.md) | first version |  |

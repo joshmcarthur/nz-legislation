@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 April 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a61693dbeb8218f04a8a9de0cb72d1b26f6611b3/secondary-legislation/pco-drafted/1984/101-misuse-of-drugs-order-1984.md) | first version |  |
+| 12 April 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b600e0ef88a81a43f9b1ca463f4e4d63bad1c5b8/secondary-legislation/pco-drafted/1984/101-misuse-of-drugs-order-1984.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92adfc0a959ce3558ebfbc84afb070abc0d31043))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/251760fdfd037af35bf1f639f4585cc4dde3c3a7))

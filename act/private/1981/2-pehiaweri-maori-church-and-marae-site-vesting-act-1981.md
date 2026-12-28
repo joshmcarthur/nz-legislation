@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f139f40e82acb929aa9cd4e71b0319d713b8abcb/act/private/1981/2-pehiaweri-maori-church-and-marae-site-vesting-act-1981.md) | first version |  |
+| 7 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d8457ed89487423a5954a24077c049e7a5e84bc/act/private/1981/2-pehiaweri-maori-church-and-marae-site-vesting-act-1981.md) | first version |  |

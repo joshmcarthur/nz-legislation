@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d70eef925550617d3372163d58c6e5cf4ff77c7b/secondary-legislation/pco-drafted/2012/255-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1229d34b0da3e23d187e1803a0b6a8af73a2d874/secondary-legislation/pco-drafted/2012/255-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/218-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4652ba3835c596414f58e7b2f1caa257b8cc2000))
+- 1 October 2012: [Hazardous Substances and New Organisms (New Organisms Forms and Information Requirements) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/218-hazardous-substances-and-new-organisms-new-organisms-forms-and-information.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8086f1d3ca7c694f12d26f0a6a264c212a0e9a4d))

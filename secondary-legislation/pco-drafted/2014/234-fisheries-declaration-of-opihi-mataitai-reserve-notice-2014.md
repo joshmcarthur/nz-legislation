@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f446711611216ba3528fd4cbcd2bc242e9e79852/secondary-legislation/pco-drafted/2014/234-fisheries-declaration-of-opihi-mataitai-reserve-notice-2014.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e684998c093dcd4fcbfed663ee8ecfbc283660ae/secondary-legislation/pco-drafted/2014/234-fisheries-declaration-of-opihi-mataitai-reserve-notice-2014.md) | first version |  |

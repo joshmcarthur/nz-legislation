@@ -1,6 +1,6 @@
 # New Zealand Grown Fruit and Vegetables Regulations 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/95381a7a4da10d38cf6f5fe87f25415c49690f37/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e3b62eccd247c8b38aebf990c55232bb317be07/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1975/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1975/57/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1975/57** · Ended on 6 November 2008. Not on `main` · Ministry of Agriculture and Fisheries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95381a7a4da10d38cf6f5fe87f25415c49690f37/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3b62eccd247c8b38aebf990c55232bb317be07/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) | first version |  |

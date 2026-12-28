@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b75f4903f9a0f99d8cfbc4eded5acabed5803d03/secondary-legislation/pco-drafted/2005/300-aquaculture-reform-repeals-and-transitional-provisions-golden-bay-and-tasman.md) | first version |  |
+| 25 November 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfc28a2dacac0d07ad9f896eb1da4daaa08744bd/secondary-legislation/pco-drafted/2005/300-aquaculture-reform-repeals-and-transitional-provisions-golden-bay-and-tasman.md) | first version |  |

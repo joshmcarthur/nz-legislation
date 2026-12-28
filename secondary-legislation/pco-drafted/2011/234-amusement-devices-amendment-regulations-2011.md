@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cda8da2488a7ccab1d496b0168ea4720c2a386dc/secondary-legislation/pco-drafted/2011/234-amusement-devices-amendment-regulations-2011.md) | first version |  |
+| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b237f26c7384a85f9ce8b8c44e86c914ffac334b/secondary-legislation/pco-drafted/2011/234-amusement-devices-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 July 2011: [Amusement Devices Regulations 1978](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/357791d50c472b0a273a89898d636830da72ddae))
+- 28 July 2011: [Amusement Devices Regulations 1978](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55e11359239f39d17949699aad98a02f3da4023a))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6de603e768dd47fe74a0b6db2d809eded0d55bd3/act/public/1985/70-reserves-and-other-lands-disposal-act-1985.md) | first version |  |
+| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bb069d5d9b254ffdefcc79d3600eb3713d87b6e/act/public/1985/70-reserves-and-other-lands-disposal-act-1985.md) | first version |  |

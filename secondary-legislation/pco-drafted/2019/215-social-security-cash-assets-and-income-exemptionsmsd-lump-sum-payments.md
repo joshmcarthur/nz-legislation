@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/300aad889e0f0b38aa4426f5e66763f91f2b72aa/secondary-legislation/pco-drafted/2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md) | first version |  |
+| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db4e65105b6e8afa4ed71b9c97b928be43085bf8/secondary-legislation/pco-drafted/2019/215-social-security-cash-assets-and-income-exemptionsmsd-lump-sum-payments.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 October 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33495a626162b2a9aae2400c2cba25c5a8e8179e))
+- 17 October 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35d640b89c933267d14cfe35051dfcf1fd21b0c0))

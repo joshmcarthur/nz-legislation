@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7979d5fa771f598c6fc03c6574470e14e1aca705/secondary-legislation/pco-drafted/2024/143-senior-courts-access-to-court-documents-amendment-rules-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/504b00ed4d39c729305d6f60e397f49ae2d5c77f/secondary-legislation/pco-drafted/2024/143-senior-courts-access-to-court-documents-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [Senior Courts (Access to Court Documents) Rules 2017](../../../secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d81da8ea4b666b21f2712692cb0973aa839450be))
+- 1 September 2024: [Senior Courts (Access to Court Documents) Rules 2017](../../../secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd1e666b20bd0d5222f2e7b8b566b4e7efc77755))

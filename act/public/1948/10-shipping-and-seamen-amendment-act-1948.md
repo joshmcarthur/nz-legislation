@@ -1,6 +1,6 @@
 # Shipping and Seamen Amendment Act 1948
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbacb571c1ce7d752ee778732dbe6f97ac3532bd/10-shipping-and-seamen-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/10-shipping-and-seamen-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6fbb7515882bd0735a82a11398470ca0e3a267e7/10-shipping-and-seamen-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/10-shipping-and-seamen-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/10/en/latest/) · [All legislation](../../../README.md)
 
 **1948 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e996338d7b2382a82a17385322080f19defab773/act/public/1948/10-shipping-and-seamen-amendment-act-1948.md) | first version |  |
+| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2da7a012412dc1e7456474b470575264202e3c2/act/public/1948/10-shipping-and-seamen-amendment-act-1948.md) | first version |  |

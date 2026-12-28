@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1e1159e59a330e5d315f380e7fa7411987869b9/secondary-legislation/pco-drafted/2014/43-exclusive-economic-zone-and-continental-shelf-environmental-effectsnon-notified.md) | first version |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/220b5608381054821ace1ee2c2f2b07d21aea14a/secondary-legislation/pco-drafted/2014/43-exclusive-economic-zone-and-continental-shelf-environmental-effectsnon-notified.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 | [Criminal Proceeds (Recovery) Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/128-criminal-proceeds-recovery-amendment-act-2011-commencement-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/58b489af6883d64fee40981a8f8081ad941084a1/act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58b489af6883d64fee40981a8f8081ad941084a1) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89b5cd3cb974aed48e8489d31f8bfa41363c36d6/act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82516ed5ab558c2a75a67e3450656a5dfd7b077e..88d2e8b23cbe312990ccb37938cc2af954e62e0e) |
+| 1 August 2012 | [Criminal Proceeds (Recovery) Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/128-criminal-proceeds-recovery-amendment-act-2011-commencement-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6b96abf40b37fdb75b2036066ccbd0f80eba475/act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6b96abf40b37fdb75b2036066ccbd0f80eba475) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e1c059939b9e6f3945ee8e48838268e8447f92c/act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a56687a9a7d8206b4b7bf898fc7705659991b85..acd63b785a2ef6767adfa3d84bec8194e9aecea1) |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac49ca0624de6baf598c9c5e06cc072932853678))
+- 1 August 2012: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dde9c12a3adbd6fd4df37020397276e0feab0ef))

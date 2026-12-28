@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81690665c1e9192af992c4ce93a4c04c2b46a31b/secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e502ef75445f4222c7a17750805285ce1922df/secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md) | first version |  |

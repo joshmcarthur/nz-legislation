@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9afa8504ce9e71dacd70cab08a0146c73f96d1a1/act/public/2013/116-extradition-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/935a21ac7b2d60b1b62acf9d4ab80489afbcfb59/act/public/2013/116-extradition-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b16123c869cf419a427984476dd95cd2cfa0098))
+- 5 December 2013: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/695de792e9d17c8433db3625d1d0ba1f9815b232))

@@ -1,6 +1,6 @@
 # Cinematograph Films Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c3e97da033c2419d01c7983cd7ea31419a3d3e1/133-cinematograph-films-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/133-cinematograph-films-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/133/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c87a7b90d7290ebe6448c10a532d9d92bb980df4/133-cinematograph-films-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/133-cinematograph-films-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/133/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 133** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c236670721991e12328baab88223b5463c14323e/act/public/1967/133-cinematograph-films-amendment-act-1967.md) | first version |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4347ac3e59415ac7c389b680557f5df7cfb409e/act/public/1967/133-cinematograph-films-amendment-act-1967.md) | first version |  |

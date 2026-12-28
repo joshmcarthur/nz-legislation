@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277382e9cbbfaf124f46303e65b81a74aeeca606/secondary-legislation/pco-drafted/1997/112-local-authorities-members-interests-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a3304d93e1e8fac7cd1740124885ea976dad216/secondary-legislation/pco-drafted/1997/112-local-authorities-members-interests-order-1997.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45a94ac38a5c165df62d637c9eb42970c730427))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6661d6b14c9338954b8e44c191ae9ec1861fcc49))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cbadf08831fa9025cdf64bfcb7d68f6c081ae5e/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cbadf08831fa9025cdf64bfcb7d68f6c081ae5e) |  |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de095a1545179d741e4e4d8c62e434d0bf775bd1/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4574cff80ab59d668f9373781be723503911eeb4..e486f80161019fc84fc54b5d3236597fd2b9a292) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb5df886fdcfebbafe94328b74402993ec79e800/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb5df886fdcfebbafe94328b74402993ec79e800) |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a0cfa8c20e3ec8a29648890b3e77796a10c9349/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3debb6321d0def01d4b3da171350c78f163b2a74..86386b47109ef0033165142f46d780b17662aa56) |

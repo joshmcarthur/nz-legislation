@@ -1,6 +1,6 @@
 # Trustee Companies Management Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/835db3f6f19d143f42832ef58bb2f8f0c9e48d2c/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/962ca4eba6d0bff81da9f94b87b68429ee9f257a/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 25** · Ended on 2 November 2026. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/835db3f6f19d143f42832ef58bb2f8f0c9e48d2c/25-trustee-companies-management-act-1975.md) | first version |  |
+| 2 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/962ca4eba6d0bff81da9f94b87b68429ee9f257a/25-trustee-companies-management-act-1975.md) | first version |  |

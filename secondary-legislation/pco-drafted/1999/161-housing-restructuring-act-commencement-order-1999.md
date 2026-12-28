@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac1be7a6e019d418cbc69d29405be236830aeae7/secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acb55d7afc6e8f4280422a2f99ca222817fb82ef/secondary-legislation/pco-drafted/1999/161-housing-restructuring-act-commencement-order-1999.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dbb7e8229527138d45035757d5c7f6d04562dc5/act/local/1951/20-oamaru-borough-council-and-oamaru-harbour-board-empowering-act-1951.md) | first version |  |
+| 2 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4dea22456619592658cc82c0118ea0a89b358d1/act/local/1951/20-oamaru-borough-council-and-oamaru-harbour-board-empowering-act-1951.md) | first version |  |

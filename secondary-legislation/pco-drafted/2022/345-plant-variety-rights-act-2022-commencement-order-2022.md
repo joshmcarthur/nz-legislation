@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eef13e1b8ea6902a4964435affa10ae7d4a5592/secondary-legislation/pco-drafted/2022/345-plant-variety-rights-act-2022-commencement-order-2022.md) | first version |  |
+| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ea69ec4d3ba7d9f1925c8907d96de5468e47080/secondary-legislation/pco-drafted/2022/345-plant-variety-rights-act-2022-commencement-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 January 2023: [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbbf2dc61f1afe3e3c976194c134679f04474ae5))
+- 24 January 2023: [Plant Variety Rights Act 2022](../../../act/public/2022/61-plant-variety-rights-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb073de956faf4a1012dea411dac1b38ddaba8a2))

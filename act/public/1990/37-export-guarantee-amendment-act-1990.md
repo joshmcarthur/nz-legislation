@@ -1,6 +1,6 @@
 # Export Guarantee Amendment Act 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/02dcabec88b70b60114dc696c82b6174ea594e81/37-export-guarantee-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/37-export-guarantee-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/37/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a8b6dd0d663e81c319e3426100b7ade808127662/37-export-guarantee-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/37-export-guarantee-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/37/en/latest/) · [All legislation](../../../README.md)
 
 **1990 No 37** · Ended on 31 August 2012. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02dcabec88b70b60114dc696c82b6174ea594e81/37-export-guarantee-amendment-act-1990.md) | first version |  |
+| 31 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8b6dd0d663e81c319e3426100b7ade808127662/37-export-guarantee-amendment-act-1990.md) | first version |  |

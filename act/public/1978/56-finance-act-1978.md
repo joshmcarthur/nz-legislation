@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c4e2aeee37dbc7459e43a758367eec2d73e85ab/act/public/1978/56-finance-act-1978.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baf6e9f6e6cfc1d2025b42283fec440f2bc91a28/act/public/1978/56-finance-act-1978.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d19bd677a1514a85167feff9a4218f9beef3496a))
-- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70f0d5ceca7a1904f2de9a513eb1ea14b3acec8a))
+- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d27b4200a6598fa8097312093a5b3c488c6295ef))
+- 3 September 2007: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/266f06dd47d7c3f2f1a9d11bbde1030204d15843))

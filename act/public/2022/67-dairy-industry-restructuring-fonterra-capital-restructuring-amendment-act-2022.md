@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4968e2b68ac10b083258a031bbb2dd7bbd60299e/act/public/2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77e0f419b42b9f6d3b4cf21335f4b5c290beacaa/act/public/2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e80cb68388c871514aaf5bd4a46cc190247b2d31))
-- 1 June 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/843eb8de9fcaffcbda3c9aeed3e58a780d10856e))
+- 1 January 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c62f2b7ecf47efa959de6bdb7ff12c2cc9adcb39))
+- 1 June 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a14b41118264e7ea4c3621da9dfa71595dd1fe03))

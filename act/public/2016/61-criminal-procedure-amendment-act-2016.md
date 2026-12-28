@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b9183641358c340d9c9e49037951eb6893e4b7e/act/public/2016/61-criminal-procedure-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77198f596b9c77f25af8f35ca2b218c9752f5502/act/public/2016/61-criminal-procedure-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b657f15dbfd08e70deed58b5725b9df90de2f7f))
+- 1 March 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f73f6c8485b81f535df5acb3727c3a7dec80c284))

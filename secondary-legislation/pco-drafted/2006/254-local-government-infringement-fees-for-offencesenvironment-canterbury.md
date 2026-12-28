@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fe16e16e348ba84b9893971e05091ac71ac7aa8/secondary-legislation/pco-drafted/2006/254-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | first version |  |
+| 4 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49d42e0a642501e59f8055665f3da5bbefe2877a/secondary-legislation/pco-drafted/2006/254-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | first version |  |

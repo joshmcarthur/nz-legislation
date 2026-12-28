@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3df4ba7eb78f538048317ddfd6f477adae12b6ad/act/local/1946/2-tahunanui-town-board-empowering-act-1946.md) | first version |  |
+| 31 August 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b40c9e9798155412013346a2e9cfa8012b2f8f20/act/local/1946/2-tahunanui-town-board-empowering-act-1946.md) | first version |  |

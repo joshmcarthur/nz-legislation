@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae6739df8e4b2e08fffeaf2c7396febec0203e7/secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | first version |  |
+| 20 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67800dd7fa2b8252fc3495d15d720418d2ca6a4c/secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | first version |  |

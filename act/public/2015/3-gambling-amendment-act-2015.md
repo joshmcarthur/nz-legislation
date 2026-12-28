@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6786f7d5c340e5714e42b58231b992abc8fd396/act/public/2015/3-gambling-amendment-act-2015.md) | first version |  |
+| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54b2b9a311663a4a621b9ff609a846a3472552fd/act/public/2015/3-gambling-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (4)
 
-- 3 March 2015: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ee7e16645410d9729c731afbcfa849c1a05245b))
-- 3 March 2015: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1900a05a9ad89f05ff6548e96ab7029deae30924))
-- 3 March 2015: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c864aaccea9437169c3f619f75cc5e0252e0fda))
-- 3 March 2015: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00f069d4a0acfa271b3f6a2a09443968f5645277))
+- 3 March 2015: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f53958fc844c9bd383845952e6dae0891bf101a))
+- 3 March 2015: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b244a0c2e8d3ff075ccb6ed263aaf150a7f2005))
+- 3 March 2015: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c835a1ab9f6a4f2db7e1473099ee96b7ea7c8d1))
+- 3 March 2015: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66288d49553d1aa1ee173ff91308a5abb84a42a5))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fec2381a09c68672c07618760b41e47d41ab975/act/public/1997/43-fair-trading-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9fec2381a09c68672c07618760b41e47d41ab975) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1811f132d9174eaca64d81f6c0f8c7d165d0ce1c/act/public/1997/43-fair-trading-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/413e124307e86a801af5716385640d9c9c195dc4..1d9caa36cd179229c7bf72d1f3d884ffe8ad10db) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2812ff67889e8084edd00b8ac0f96e2602b59097/act/public/1997/43-fair-trading-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2812ff67889e8084edd00b8ac0f96e2602b59097) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/947339c92db0bce0ef80f6a68364ce0d440d388c/act/public/1997/43-fair-trading-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f78b6e7bd4e5313ad45ea7e3e87b927cd8d5394e..ab0f380a68c2871dc0b2178c0f3a8145036e6ec5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3f7e534752a4a84697d904e46a8b4918fffea8e))
+- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad3c006dc4171ce51f26d4193e0dce34f2ae2ad2))

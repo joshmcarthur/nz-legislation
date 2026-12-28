@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e2db918d45845f0591bed3be96bb3250b731f25/secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a6649f4016bf315d0740ecac46b11ec52b7039/secondary-legislation/pco-drafted/2022/25-public-service-executive-board-for-the-elimination-of-family-violence-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 March 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/242941ea20296b1cd39ee219aef8c9f5573f0614))
+- 24 March 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69cb22998ba85b1fe4826682af6124da422f286e))

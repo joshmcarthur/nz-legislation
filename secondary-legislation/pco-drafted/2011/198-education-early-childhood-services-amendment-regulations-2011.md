@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f216f599c17da615f69973cb62f0443484412f6a/secondary-legislation/pco-drafted/2011/198-education-early-childhood-services-amendment-regulations-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3628ab51255c49337a06f5e6479196ca5808c049/secondary-legislation/pco-drafted/2011/198-education-early-childhood-services-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca1e5bbf3576d1c2decd4ef2c3eee0011b883884))
+- 1 July 2011: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe494bb7b1c4e0bb58623233f37254cd252a1e32))

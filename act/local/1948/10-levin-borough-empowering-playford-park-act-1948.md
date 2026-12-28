@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e856be9e489d664faed208808265d662d76ec527/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | first version |  |
+| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb56d4e490c9c821184aaffb341fa807c09fe5e7/act/local/1948/10-levin-borough-empowering-playford-park-act-1948.md) | first version |  |

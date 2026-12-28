@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d2362790fcc2ed4153b928a852479d34419d8fc/act/public/2004/116-state-owned-enterprises-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1d2362790fcc2ed4153b928a852479d34419d8fc) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c942550caa81cc69dc0982abab00284b8ecad0c/act/public/2004/116-state-owned-enterprises-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1dfcb3b76297cc00475766295751becc11cdc81..adf30d424be274ccd63371c88d86941eef35c965) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f9ddb3d965cca9f2de6a1a7cd593a2bd37afe8d/act/public/2004/116-state-owned-enterprises-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f9ddb3d965cca9f2de6a1a7cd593a2bd37afe8d) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de0658bac5144c3a59b5a22767ca86d606a5b321/act/public/2004/116-state-owned-enterprises-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc2945bcc5aa93cdc8c3260a53129d560f945c97..59c249771e1601ded63bbe9462472acb0e01de5c) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f68003791f3a295ca7c3f07cfc722799d19a95e4))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))

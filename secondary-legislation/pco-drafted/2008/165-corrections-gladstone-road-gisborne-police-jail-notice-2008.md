@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec13c6ec51e12c5149f367845011c9dd3dfb3d17/secondary-legislation/pco-drafted/2008/165-corrections-gladstone-road-gisborne-police-jail-notice-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86fc2f46172c428e5d508abf5294ada3cedfb44f/secondary-legislation/pco-drafted/2008/165-corrections-gladstone-road-gisborne-police-jail-notice-2008.md) | first version |  |

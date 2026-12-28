@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c141b822d5cd654c85389725aa28a9675328d030/secondary-legislation/pco-drafted/2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/968cad9f61871c47fb158036e52c9da938c719ce/secondary-legislation/pco-drafted/2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md) | first version |  |

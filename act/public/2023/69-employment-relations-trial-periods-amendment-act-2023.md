@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ff1eb98aaa040d108e251b8eb56e3dbad003b82/act/public/2023/69-employment-relations-trial-periods-amendment-act-2023.md) | first version |  |
+| 22 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0621735fd67dbba82cadbb1d5722114ba106eb8c/act/public/2023/69-employment-relations-trial-periods-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 December 2023: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b35598715ed9b8a431524e6c2b5059412ac93734))
+- 23 December 2023: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b466afbbd596efb7520a36afc091683e6020a32))

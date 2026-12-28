@@ -1,6 +1,6 @@
 # Licensing Trusts Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2808183a3359067e5fdaffbdbbaa0bc41b8586f7/167-licensing-trusts-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/167-licensing-trusts-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/167/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb333306f31e7dbafb6de58abbffaf2aa5f59a5f/167-licensing-trusts-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/167-licensing-trusts-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/167/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 167** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5de0c6c1fc0715fa461514670bb2f8ce27d8d772/act/public/1976/167-licensing-trusts-amendment-act-1976.md) | first version |  |
+| 14 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6e3eb3eb9fd8d48cdd858c92abd165ae7896e0e/act/public/1976/167-licensing-trusts-amendment-act-1976.md) | first version |  |

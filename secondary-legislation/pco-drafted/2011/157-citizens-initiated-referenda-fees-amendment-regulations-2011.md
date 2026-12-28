@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c52cba9b22a2666e9c7d3b9ce911708f104a110b/secondary-legislation/pco-drafted/2011/157-citizens-initiated-referenda-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e245c94817d980a585c33b37b9acf41a79fbb75a/secondary-legislation/pco-drafted/2011/157-citizens-initiated-referenda-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Citizens Initiated Referenda (Fees) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1169a9721dd41c27d878370658291d4fec165650))
+- 1 July 2011: [Citizens Initiated Referenda (Fees) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/391-citizens-initiated-referenda-fees-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3490508edaba451918851cf4c349ae087e1b6b49))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb389209892f233d04458d6274f2f756986a7e9b/secondary-legislation/pco-drafted/2024/109-immigration-and-protection-tribunal-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e23f26195fb5bbe68b43f2bb2c2f75b3c36dd43b/secondary-legislation/pco-drafted/2024/109-immigration-and-protection-tribunal-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/136575ab9ae3371ba03c8d6f0b4c5f3bc8d3b31f))
+- 1 July 2024: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d67cbf730cb081bdd72a40106469fdad6442d2f))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8addfe3646979a430ee29e0ec82c9d5344a2ee83/secondary-legislation/pco-drafted/2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63e8ed8d88c8321faad8dcc6c0c0439cc414068a/secondary-legislation/pco-drafted/2010/393-court-of-appeal-list-election-petitions-amendment-rules-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 December 2010: [Court of Appeal (List Election Petitions) Rules 1998](../../../secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b504f81a6a949008ba35513ce243a4314e3c4e5))
+- 2 December 2010: [Court of Appeal (List Election Petitions) Rules 1998](../../../secondary-legislation/pco-drafted/1998/326-court-of-appeal-list-election-petitions-rules-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/349ec35ebdad28a4b0e3ae2a5e6921ae45255d90))

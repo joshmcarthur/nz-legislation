@@ -1,6 +1,6 @@
 # Northcote Borough Empowering Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f4849781ddf3d63809afa7311f18e4a0595f5866/10-northcote-borough-empowering-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1956/10-northcote-borough-empowering-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/local/1956/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e4b64d935e65ba9d5b7fcb1441b8811530fe1aa/10-northcote-borough-empowering-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1956/10-northcote-borough-empowering-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/local/1956/10/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71e6c761281c2a8a97254cf7eae9f2629867b515/act/local/1956/10-northcote-borough-empowering-act-1956.md) | first version |  |
+| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceacfb271bfabf7a0a83c626b248d301fbe6dd93/act/local/1956/10-northcote-borough-empowering-act-1956.md) | first version |  |

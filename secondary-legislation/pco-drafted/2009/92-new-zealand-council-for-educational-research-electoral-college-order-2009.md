@@ -1,6 +1,6 @@
 # New Zealand Council for Educational Research (Electoral College) Order 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f792c162232ca39a1cc5a6f7fe3d991f1cb32e2a/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e25d8cfee2a6a0f649edacdf1e8c9ec5a924a13/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/92/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/92** · Ended on 29 October 2016. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f792c162232ca39a1cc5a6f7fe3d991f1cb32e2a/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) | first version |  |
+| 29 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e25d8cfee2a6a0f649edacdf1e8c9ec5a924a13/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) | first version |  |

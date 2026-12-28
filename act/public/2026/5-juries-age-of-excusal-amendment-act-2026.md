@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be99d6bd4cb42f10ed79243b382d8ce3b7f457cb/act/public/2026/5-juries-age-of-excusal-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be99d6bd4cb42f10ed79243b382d8ce3b7f457cb) |  |
-| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7851d08aea03c0701244570348003b9ecac45878/act/public/2026/5-juries-age-of-excusal-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96371d05742693a55c77275ba2128d681ec275f5..121f0c81504a946564403c742525940f6734c708) |
+| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b0d81f928c057790db20e5388c1b3b8e0ff5116/act/public/2026/5-juries-age-of-excusal-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b0d81f928c057790db20e5388c1b3b8e0ff5116) |  |
+| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/177df780ceedc354fb7c5641eb60c3b198f708fb/act/public/2026/5-juries-age-of-excusal-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ea95ed6657da28c5fe2d3c19c5a6eb55a03bac1..49394b2e8abf76ecf286eef16dfea0997aba8974) |
 
 ## What this law changed (1)
 
-- 21 February 2026: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7d89afd075624da1e757ccea69d860229f6e979))
+- 21 February 2026: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4852ba55cbff213c17717af0be22be4b9f57011d))

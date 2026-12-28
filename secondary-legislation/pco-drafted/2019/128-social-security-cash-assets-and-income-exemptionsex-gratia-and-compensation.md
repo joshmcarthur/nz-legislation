@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4362113a1b7f8c7ffa582ba6e6a954ec0b8530d/secondary-legislation/pco-drafted/2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md) | first version |  |
+| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/152ec5015a4c151306d309d64606582e2650a710/secondary-legislation/pco-drafted/2019/128-social-security-cash-assets-and-income-exemptionsex-gratia-and-compensation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 June 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0bc671e710bfffda5397016cf6875e907c7f039))
+- 21 June 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfc2bd2b65e4a708290248ddcd141b1bcc44f2d8))

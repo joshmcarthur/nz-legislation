@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e388fb5e72a632257b3929a25bb94f612402e280/secondary-legislation/pco-drafted/2014/96-property-relationships-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fef90d5c4299c2fbca0f7e7c11d0546b68403880/secondary-legislation/pco-drafted/2014/96-property-relationships-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |

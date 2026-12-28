@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/961e67755bdddc2b0b1ce97dab15e5ca5ad6f9cb/secondary-legislation/pco-drafted/2010/332-fisheries-schedules-5-5a-and-6-amendment-order-2010.md) | first version |  |
+| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a108edbcacf0acaad83918e6b95351eb5165ce8/secondary-legislation/pco-drafted/2010/332-fisheries-schedules-5-5a-and-6-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2010: [Fisheries (Schedules 5, 5A, and 6) Order 2010](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a184872ac595b836c54ad93558e24a92ddc6be0))
+- 30 September 2010: [Fisheries (Schedules 5, 5A, and 6) Order 2010](../../../secondary-legislation/pco-drafted/2010/297-fisheries-schedules-5-5a-and-6-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a3cbe79355b83ea8f9c56f72f155e37b677e3a2))

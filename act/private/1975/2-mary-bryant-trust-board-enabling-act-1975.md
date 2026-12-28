@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a5755240ac501ddc190855510c5d5916c991e5b/act/private/1975/2-mary-bryant-trust-board-enabling-act-1975.md) | first version |  |
+| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c88236a15ee0e608843319690ae5f1ec7e94173/act/private/1975/2-mary-bryant-trust-board-enabling-act-1975.md) | first version |  |

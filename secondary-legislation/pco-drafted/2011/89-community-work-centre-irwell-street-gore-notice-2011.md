@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3135ec99a4cb2cdaeed32e5d0b307f80fd54958f/secondary-legislation/pco-drafted/2011/89-community-work-centre-irwell-street-gore-notice-2011.md) | first version |  |
+| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/781f03656f1248c5493433754b3c25c7111ec9e2/secondary-legislation/pco-drafted/2011/89-community-work-centre-irwell-street-gore-notice-2011.md) | first version |  |

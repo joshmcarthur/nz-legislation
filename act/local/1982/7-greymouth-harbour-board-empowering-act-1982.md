@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3299a3e9c2ee9a538a35925a9491f12d8119c81a/act/local/1982/7-greymouth-harbour-board-empowering-act-1982.md) | first version |  |
+| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c9d1f102f1043f13bbf7930f3421ddafe532f5b/act/local/1982/7-greymouth-harbour-board-empowering-act-1982.md) | first version |  |

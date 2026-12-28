@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76ea9c9b3151fadfbd94274ab0f22881af40dac4/secondary-legislation/pco-drafted/1954/8-the-efficiency-medal.md) | first version |  |
+| 15 January 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63e4484b53256f775c1f098f2d47c4bf5e9778a1/secondary-legislation/pco-drafted/1954/8-the-efficiency-medal.md) | first version |  |

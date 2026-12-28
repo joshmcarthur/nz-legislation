@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d960d3ba21bbd1efb173a00a42c0a87ec5f4ffb4/act/public/2007/75-radiocommunications-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60ccc06af7d235850947bec8b2e66aac08421b30/act/public/2007/75-radiocommunications-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/944e581e7f02e72e8ae0cf7466c1097bc41ba5a9))
+- 20 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c2f05800e9ecdfc0de86dbb4745daf4669a286))

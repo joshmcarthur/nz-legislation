@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbb569f849cc3dfbe63f2f6a4cfcd9791e15c7c9/act/public/1976/91-health-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fbb569f849cc3dfbe63f2f6a4cfcd9791e15c7c9) |  |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/343f27a2f3dfcc2bc6ca64f3900fc22e35b1a39c/act/public/1976/91-health-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5b364e1c7e58eb6983e5f2cb43fe63ec656b1b5..cea382969661d132a8777ce65c0453c339e1e607) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8931054f20a9e5c2043216c6e873b20e8d85b766/act/public/1976/91-health-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8931054f20a9e5c2043216c6e873b20e8d85b766) |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a3a2fd8b4a7df3f8a4d618141d21c9083f488a/act/public/1976/91-health-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5efb870b91c0fbb56cb0cb538a4ae9ca430c2722..2850803e3b01df9c4e7b9303446d71a57110718d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75c575918a2c06ccb7c3bb7b87d42527d60e1a78))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))

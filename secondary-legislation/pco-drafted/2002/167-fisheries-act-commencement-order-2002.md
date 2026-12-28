@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4760bc56369eb46a669ffee48ef1feabc22a9db0/secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a2061ec1976cb8b12866c9543da205690d06895/secondary-legislation/pco-drafted/2002/167-fisheries-act-commencement-order-2002.md) | first version |  |

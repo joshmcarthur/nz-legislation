@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e21d1857be1ddd770f823a2ad9889fcfc465fde0/secondary-legislation/pco-drafted/2025/110-resource-management-forms-fees-and-procedure-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24ad0a9d1218edf636e53dd2474903f15373ff04/secondary-legislation/pco-drafted/2025/110-resource-management-forms-fees-and-procedure-amendment-regulations-2025.md) | first version |  |

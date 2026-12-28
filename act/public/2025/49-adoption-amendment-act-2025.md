@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/369237b6e27610fb20c00a15d6c98131029ec5b4/act/public/2025/49-adoption-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/369237b6e27610fb20c00a15d6c98131029ec5b4) |  |
-| 17 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8da8cc6bb3903df275741b65dfe1e6a7578f8471/act/public/2025/49-adoption-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03c09b586a7163874328512d97e8a78145c1245b..16de4feddafc2676ac4d9749fe80ab7f1cc75c22) |
+| 17 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/990d397d4bf6ee1322abee13b8d1640cc9f729b1/act/public/2025/49-adoption-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/990d397d4bf6ee1322abee13b8d1640cc9f729b1) |  |
+| 17 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dc2407aa4c69d5924fdad898d1f6a4c4a1a6c19/act/public/2025/49-adoption-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75e58e85d6cb8e0350c2ec3ca1fd8efed4527b3e..fb4a9ea6f3ebe4a2f7c1baf967c18bd4f90ff7a5) |
 
 ## What this law changed (4)
 
-- 18 September 2025: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf1986b0208bc48c504ca53a91672e13e3a510f9))
-- 18 September 2025: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b635e0703139f5662cf218df098de444d8056669))
-- 18 September 2025: [Adoption Regulations 1959](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f41e343d3859d773ce02257b5ed3ce8afb5af408))
-- 18 September 2025: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30eeba8d310a2da42696d63e9cf065c176d4e147))
+- 18 September 2025: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abc78034f6e7cfb4bd49d68032cefd12d6bebcef))
+- 18 September 2025: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7c42cdc146d2d21f7a86676e0de4f73a57822fb))
+- 18 September 2025: [Adoption Regulations 1959](../../../secondary-legislation/pco-drafted/1959/109-adoption-regulations-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7010b2b7d58bc832f6c3a94b8f74363b3f6bfa72))
+- 18 September 2025: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d56781affe1bed7047bade3d017e73520617d0f))

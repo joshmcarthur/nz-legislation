@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/374a6f8493bfb41502d2f4ee57d7c3bd7c8f8611/secondary-legislation/pco-drafted/2000/235-copyright-application-to-other-countries-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bddfa511e9d4363acf3f477d6c369583385cf8d/secondary-legislation/pco-drafted/2000/235-copyright-application-to-other-countries-amendment-order-2000.md) | first version |  |

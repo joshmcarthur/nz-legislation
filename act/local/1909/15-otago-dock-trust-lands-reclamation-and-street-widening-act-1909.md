@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16d911603886d203f94de4d937bbb7b3ed468a12/act/local/1909/15-otago-dock-trust-lands-reclamation-and-street-widening-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16d911603886d203f94de4d937bbb7b3ed468a12) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5ba2202684e8da09d7d1d7570b88d822d7b7c4/act/local/1909/15-otago-dock-trust-lands-reclamation-and-street-widening-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ecfc2625fd483868ddc699cc3631b81c4a5cee1..c94d922015b13101ade9a07150fa4846c2752145) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e627a9e98b3ff3f3ef42f3742a43d1886e13b02a/act/local/1909/15-otago-dock-trust-lands-reclamation-and-street-widening-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e627a9e98b3ff3f3ef42f3742a43d1886e13b02a) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/523db6885ebda5b54a9f870813818b01e0b7d30c/act/local/1909/15-otago-dock-trust-lands-reclamation-and-street-widening-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43ff9576618183ffa6da832e2a76abdae0d61393..a5428b359d4047dcd256df01c944a81f2dfec553) |

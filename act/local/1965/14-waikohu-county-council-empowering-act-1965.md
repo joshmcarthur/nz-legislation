@@ -1,6 +1,6 @@
 # Waikohu County Council Empowering Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb12c08bd50eb2966e7b713d3729ca4a9e1d4d6a/14-waikohu-county-council-empowering-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/14-waikohu-county-council-empowering-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/49bab5966c48c6f36770b03a562189cbeb97c18a/14-waikohu-county-council-empowering-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/14-waikohu-county-council-empowering-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/14/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/444d5acc0609afdff2d72a6d2dcb1d9386574e66/act/local/1965/14-waikohu-county-council-empowering-act-1965.md) | first version |  |
+| 24 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00558a9dee1b430c825a87aad0edc1d5c6ee0d0b/act/local/1965/14-waikohu-county-council-empowering-act-1965.md) | first version |  |

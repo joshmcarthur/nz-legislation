@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03277b127af92e3a2766b943fb2b5c2034f41bfe/secondary-legislation/pco-drafted/2022/29-residential-care-and-disability-support-services-amendment-regulations-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d112bcafde8702eaca88b16063ce3304c2d1ec1/secondary-legislation/pco-drafted/2022/29-residential-care-and-disability-support-services-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2eff99541e7815c5cf84b48ad282f7d3270acb97))
+- 1 April 2022: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b057c598468349f9fe1f325debf2c174e8a12398))

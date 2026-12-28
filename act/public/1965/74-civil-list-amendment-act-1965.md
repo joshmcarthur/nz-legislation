@@ -1,6 +1,6 @@
 # Civil List Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f1246752501febe0372adcbfab6081884c840b0/74-civil-list-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/74-civil-list-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a39d8cd6dce378d5823f5fcf01a25edbe7426ad7/74-civil-list-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/74-civil-list-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/74/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56417d6d12f687a5daf3cb890f3373fe08d3163a/act/public/1965/74-civil-list-amendment-act-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7230d9472a1db4e3931ec14df76f3896abbb1ac/act/public/1965/74-civil-list-amendment-act-1965.md) | first version |  |

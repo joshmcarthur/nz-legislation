@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70c9074cda11683a10d1e150c771c3dc0fe73cd6/secondary-legislation/pco-drafted/2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a0b98587855cee8e84d56e6a7bcbf0c315cac7/secondary-legislation/pco-drafted/2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md) | first version |  |

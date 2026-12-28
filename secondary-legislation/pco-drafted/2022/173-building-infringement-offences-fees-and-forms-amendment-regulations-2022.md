@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57b62bb11c06d82cae27eb8c507026b5dece76b6/secondary-legislation/pco-drafted/2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md) | first version |  |
+| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2fad3080073aecd53a7623ec9f4574a6abe28d4/secondary-legislation/pco-drafted/2022/173-building-infringement-offences-fees-and-forms-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 11 December 2023: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73abc9635600a08223dec345351d293038d34625))
-- 26 November 2024: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c900ba5b143ba0b7b6b706cf223845b5fe3ecb95))
+- 11 December 2023: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68ebc9479ee2af0f1aae8d65c858e4e5d9856c56))
+- 26 November 2024: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da7a6dc43f55e77469579f1bd5f48dbdfbd236e7))

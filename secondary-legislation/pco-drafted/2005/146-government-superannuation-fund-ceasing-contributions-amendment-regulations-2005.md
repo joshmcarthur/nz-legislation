@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00344849638bfa7d4bba0e2d7fd944414ac3f5ac/secondary-legislation/pco-drafted/2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9437708fc8441cbb4e0214722356646e6a203249/secondary-legislation/pco-drafted/2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md) | first version |  |

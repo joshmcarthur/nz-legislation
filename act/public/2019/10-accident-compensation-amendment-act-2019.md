@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a490aede1299fb1ede1452d6f15371302d0b7c1/act/public/2019/10-accident-compensation-amendment-act-2019.md) | first version |  |
+| 11 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a68363359a6c275b996c33aa792f17ba5711776c/act/public/2019/10-accident-compensation-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (4)
 
-- 12 April 2019: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60bee048c27a44653126998cce8710fa4346e583))
-- 1 July 2019: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6cc31441e4d00e151b978454fce30906cb6daa1))
-- 1 July 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52d71859f546293bd6368018a9a19652fe35c8ea))
-- 1 July 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/284c200c91be55f773ddf433b828a70ebed5b9eb))
+- 12 April 2019: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b955087aae5384c80896a40fe267bcd445b5b58f))
+- 1 July 2019: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b83f93e05b7b41fefdc9724c78abf8a64576dfa0))
+- 1 July 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83e14852c97554257a9cbcacbf9a941fb6810456))
+- 1 July 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a52377a7d5a4d132e55ef0f365f7ccd12d0b10c0))

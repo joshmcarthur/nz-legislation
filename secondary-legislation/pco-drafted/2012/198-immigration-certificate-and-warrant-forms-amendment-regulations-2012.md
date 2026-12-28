@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f22f835eb94839655f2fbec4f5b766573b06c326/secondary-legislation/pco-drafted/2012/198-immigration-certificate-and-warrant-forms-amendment-regulations-2012.md) | first version |  |
+| 30 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/451079b4a3fb4dc6794b05440cfb5727a71dc567/secondary-legislation/pco-drafted/2012/198-immigration-certificate-and-warrant-forms-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2012: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8547ac1b1e9ddd70b8717c73a070a98023a49afd))
+- 3 September 2012: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b857c7bd6e7786eaeba22c0b2cca29b779fec82c))

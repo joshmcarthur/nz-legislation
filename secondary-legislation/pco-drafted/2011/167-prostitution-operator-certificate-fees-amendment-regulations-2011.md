@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3b5268ffe29438572c758f1633ca33d70d06564/secondary-legislation/pco-drafted/2011/167-prostitution-operator-certificate-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78230a06891f0ca0ef1bdc0b6a89f91d7c46137f/secondary-legislation/pco-drafted/2011/167-prostitution-operator-certificate-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea63f792ff8b0bfba3cf5c4fa7dd823968f39396))
+- 1 July 2011: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6ec661a6705eed2c88d7af83116cc525db57bed))

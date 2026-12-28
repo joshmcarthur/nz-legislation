@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fa1db4b62167a403ab67d56fd0fed652c03755d/act/public/2010/20-reserves-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/424eace76cc8b86130719ad58cb999fe407ceac8/act/public/2010/20-reserves-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 April 2010: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0fea767fff8471845285330b7e501c1519b6e92))
+- 20 April 2010: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca3f75cbbd5c512fb7cf301ecd20e03d91a1aa05))

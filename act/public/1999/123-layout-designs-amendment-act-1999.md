@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d616398d543015ac33ccc8f92b0af35a90d4ff20/act/public/1999/123-layout-designs-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d616398d543015ac33ccc8f92b0af35a90d4ff20) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd731e4f601bd5e5f561e310c0a986745111fb26/act/public/1999/123-layout-designs-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0bfb13ae8d76e703d8c0953fd804a77386eeb319..ec671edaecc09f0be8ab0ed96421eccb40fa1aa6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f877019a95936ef7e8b126b2c08c287b5aa7b2d8/act/public/1999/123-layout-designs-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f877019a95936ef7e8b126b2c08c287b5aa7b2d8) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb6db461b4121e089e7963ea3e4e408c032bb6b/act/public/1999/123-layout-designs-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/005a9b1347dd25b57ed8170556f258ade3ef62a1..a0c6a28e031185c4c8fdc1aac1f620b766aa5dd7) |
 
 ## What this law changed (1)
 
-- 1 December 2002: [Layout Designs Act 1994](../../../act/public/1994/116-layout-designs-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9ced66109a12f6b2fd49d80c0089c9f4c20e88))
+- 1 December 2002: [Layout Designs Act 1994](../../../act/public/1994/116-layout-designs-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07d7ff32d4fa0c3a24eff64675c8c2d38a6b4016))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc292252ddcf5894ecc0929c8d2fd83b6c0a688b/secondary-legislation/pco-drafted/2006/390-veterinarians-elections-regulations-2006.md) | first version |  |
+| 22 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba26ad6977104b7d37d2371a061b694fe460ad95/secondary-legislation/pco-drafted/2006/390-veterinarians-elections-regulations-2006.md) | first version |  |

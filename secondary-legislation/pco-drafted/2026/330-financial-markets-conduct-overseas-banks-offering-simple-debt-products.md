@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4a2516a8fcf5f90a74f0ca8cdb237ec486d2b92/secondary-legislation/pco-drafted/2026/330-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) | first version |  |
+| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4de2091502e3359ec5d4a790330302121f052913/secondary-legislation/pco-drafted/2026/330-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) | first version |  |

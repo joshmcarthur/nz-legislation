@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c435ec948a1458a2c36841afa23c0dc6faf8d7b/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c435ec948a1458a2c36841afa23c0dc6faf8d7b) |  |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3be46e2fa66b637629bf95569fd7ac06fc6ca66/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b0bbc463aa81a74b5fc33d65f94e222cfe27521..ca806a886f4e9ed64f1d7c3cc851d3210e6dcdb3) |
+| 6 August 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28ac69dc7152f37249c73afce469b54b2d3c0f4/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f28ac69dc7152f37249c73afce469b54b2d3c0f4) |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ce0a845b63a8b571abb309f68ea6f4119d75e4e/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/496d7ae55155870acd2c68e3d2001bee47a064e1..43495f5df7390decf41e734b05d912de8d2c5b71) |
 
 ## What this law changed (2)
 
-- 10 August 2020: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/207bc7bdd78e6408a46aef1bf87b4da53c9f99cb))
-- 1 August 2021: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/026f4b64e694c4039be082d454c9ec411942de68))
+- 10 August 2020: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6233f6f2e69d32031c50b7fc951bb0c40a261647))
+- 1 August 2021: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4c758a6e97f1ae6377863ba44cc811c292c87e5))

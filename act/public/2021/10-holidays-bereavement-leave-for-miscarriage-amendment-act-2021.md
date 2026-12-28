@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26cde240b3257830130ce86bcc8eb1aee1756ecb/act/public/2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md) | first version |  |
+| 30 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09dab5c5c48f666faca521139df7042b798b2fa5/act/public/2021/10-holidays-bereavement-leave-for-miscarriage-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2021: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92f2821ac7a60311f0372df05ebaea9bba9b269b))
+- 31 March 2021: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/631e7ba4771a45f73f857215d1fedd644776dc79))

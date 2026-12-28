@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1802f7a3e975ebbd60c8b5b2e79afc2f253b7189/act/public/2000/80-reserves-and-other-lands-disposal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1802f7a3e975ebbd60c8b5b2e79afc2f253b7189) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/253326bbf096413e10d0bd1f89681330f87d3a11/act/public/2000/80-reserves-and-other-lands-disposal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f77ede1df81a0548f5c46f257ef8f85e2125eda0..e1d02ad555f8c2b2a98b9c1e5336706caf6edc21) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6cbc9e685e45962e60bf931281f8012415301a8/act/public/2000/80-reserves-and-other-lands-disposal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6cbc9e685e45962e60bf931281f8012415301a8) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3888d201655e1fe7d7ce2ce02ac084e385d32ae4/act/public/2000/80-reserves-and-other-lands-disposal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9986d62923bb5058330fbdf4519a8feab7089ed..b571dce54fce636f22744a29ffd82ae239becfd0) |
 
 ## What this law changed (1)
 
-- 15 November 2000: [Reserves and Other Lands Disposal Act 1973](../../../act/public/1973/121-reserves-and-other-lands-disposal-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fb3f1f076ce4467f2ac527d0a2bb68b58ba4947))
+- 15 November 2000: [Reserves and Other Lands Disposal Act 1973](../../../act/public/1973/121-reserves-and-other-lands-disposal-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e84fb6648fd229a3bad124a560df51b6c1595d15))

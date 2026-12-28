@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3e6003a0e03206bb22cae11eb0442850a69714d/secondary-legislation/pco-drafted/2010/208-misuse-of-drugs-classification-of-ketamine-order-commencement-order-2010.md) | first version |  |
+| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69fa9ea0b14e330ef687a7b033595a21d96c8f64/secondary-legislation/pco-drafted/2010/208-misuse-of-drugs-classification-of-ketamine-order-commencement-order-2010.md) | first version |  |

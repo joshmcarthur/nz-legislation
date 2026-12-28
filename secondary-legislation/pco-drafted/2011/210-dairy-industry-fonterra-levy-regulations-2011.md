@@ -1,6 +1,6 @@
 # Dairy Industry (Fonterra Levy) Regulations 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aa3b79bd85e1682ed9c8b6b27795b7d92c830f2b/210-dairy-industry-fonterra-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/210-dairy-industry-fonterra-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/210/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f6309fa4354ba277364684c06f2797dd0708faf/210-dairy-industry-fonterra-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/210-dairy-industry-fonterra-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/210/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/210** · Ended on 13 June 2013. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa3b79bd85e1682ed9c8b6b27795b7d92c830f2b/210-dairy-industry-fonterra-levy-regulations-2011.md) | first version |  |
+| 13 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f6309fa4354ba277364684c06f2797dd0708faf/210-dairy-industry-fonterra-levy-regulations-2011.md) | first version |  |

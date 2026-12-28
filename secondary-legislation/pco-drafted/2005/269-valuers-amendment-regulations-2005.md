@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d152cd7a205926977a98972bc6fb2042598ac87e/secondary-legislation/pco-drafted/2005/269-valuers-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d327e527c99457dc901bfd02d703a27d02f639db/secondary-legislation/pco-drafted/2005/269-valuers-amendment-regulations-2005.md) | first version |  |

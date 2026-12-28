@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 July 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bac7155049f943eaf053a981cf3ef15ca41c33b0/secondary-legislation/pco-drafted/1981/379-maori-land-court-district-order-1981.md) | first version |  |
+| 13 July 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49d85020c40c68fa5da61225de707543270690e4/secondary-legislation/pco-drafted/1981/379-maori-land-court-district-order-1981.md) | first version |  |

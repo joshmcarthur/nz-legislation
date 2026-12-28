@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9832197df6a3acb9e766bfc302faa80b615bc2f/act/public/2012/3-antarctica-environmental-protection-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dbe48e2a7f578b4ab7ac4bb1c60ed7d84513554/act/public/2012/3-antarctica-environmental-protection-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11a88732ec56ffcc6f5baf113fdf08c11dce6623))
+- 25 February 2012: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52d9a3c30e209211b0c7d7f049d6ace820449687))

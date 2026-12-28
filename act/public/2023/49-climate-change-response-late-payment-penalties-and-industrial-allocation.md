@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb4ebe84ee32936a2b6810af4f4565879b3c2a0e/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb4ebe84ee32936a2b6810af4f4565879b3c2a0e) |  |
-| 24 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/395e0e313e2901eb23c8214b1f48cdefd8568d52/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb8bb85b58fcac2ed15cacd04276a872e14ae287..2ce1f8fdec2af3156e849be041372236ecb701c7) |
+| 24 August 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf854d0b583e893fa2a5c3a6e6a328e49b3d86e5/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf854d0b583e893fa2a5c3a6e6a328e49b3d86e5) |  |
+| 24 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6e5633509687097cdc873d5668efde091674ff/act/public/2023/49-climate-change-response-late-payment-penalties-and-industrial-allocation.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8373964477cd5e43494336f1bfe25e1753ee114..9aa76a53e8e058c518d3dbf6446606e59c59f241) |
 
 ## What this law changed (3)
 
-- 25 August 2023: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c78358209ad25c8d2fe90de63b907338cea43034))
-- 1 January 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46f3f2a1f154ebf46daa4da825318355f20762d1))
-- 1 January 2024: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f25343cd97890e579aa61edf77c967017f37059))
+- 25 August 2023: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51c5d493187d18b83b6b9f120f023d6f2d20ffc7))
+- 1 January 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7330d3f67931440386f15f9c0bb5430747f7381f))
+- 1 January 2024: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/135f15e445bc49cdb9851880e6c39d60b3cd7954))

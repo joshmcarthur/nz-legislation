@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ade861e61339c529ef1d97b51e4121206db43f/secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md) | first version |  |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00177ba0420525439c5818c4cdff3266e5ec3778/secondary-legislation/pco-drafted/2009/400-public-finance-crown-fibre-holdings-limited-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 January 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46572ee80134ecac816ca0762ab82ad7308060de))
+- 14 January 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0f91b4b3d08b465301544980051116207c61498))

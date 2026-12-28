@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29d6702cc20acbe8fc435cd83d3c500c136cae07/secondary-legislation/pco-drafted/2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md) | first version |  |
+| 23 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28668083e3fd92c364b13c933d9411948fa24b2f/secondary-legislation/pco-drafted/2012/77-customs-and-excise-rules-of-origin-for-australian-goodsanzcerta-article-3.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 April 2012: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06b13395f77949317634c8ee8152a28925aa2819))
+- 30 April 2012: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ad8de57837f57bf50d8ae2d309320da03aa095c))

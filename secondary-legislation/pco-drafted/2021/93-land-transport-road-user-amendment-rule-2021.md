@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3e825ac708225c588836b7eb37feaed747c0cef/secondary-legislation/pco-drafted/2021/93-land-transport-road-user-amendment-rule-2021.md) | first version |  |
+| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d7d3d74d97084b666cbd9313c8f96dffb33dc87/secondary-legislation/pco-drafted/2021/93-land-transport-road-user-amendment-rule-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2021: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82436b26445997c79fe8e491041f0fcc06d23cd7))
+- 1 May 2021: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fd989178e654855a0d1a37e0602b9116f677655))

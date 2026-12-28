@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60b05bf29227f2c3d34fb8aa4233bc2fc5aa3510/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | first version |  |
+| 5 May 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cda072d0c39b1d75ee553edb8a01a8dddd080a79/act/private/1987/1-waikato-anglican-boys-college-trust-act-1987.md) | first version |  |

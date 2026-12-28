@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3577e2b2a993050f1ef6e963c23b47fca4e202c3/secondary-legislation/pco-drafted/1993/85-energy-companies-top-energy-limited-vesting-order-1993.md) | first version |  |
+| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff4e07de3df9c3f3c4bd3f70cdbcd0d3230248a6/secondary-legislation/pco-drafted/1993/85-energy-companies-top-energy-limited-vesting-order-1993.md) | first version |  |

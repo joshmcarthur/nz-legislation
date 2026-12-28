@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d750d84dafe85b711314882a5b464ef82cb090c/secondary-legislation/pco-drafted/2022/190-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-amendment.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df2f392eafde2e7ee23dd670171e4d3c783b4d1b/secondary-legislation/pco-drafted/2022/190-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2022: [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/328-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db45c8853dc906fcfe78c98202559df284d13696))
+- 1 August 2022: [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/328-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/934905bbea4e284c2a1fd9a69437b07c72492c62))

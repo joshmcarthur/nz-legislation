@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/169eecb3c5f97245f8938d2fa3d04df56ae60f40/act/public/2010/102-children-young-persons-and-their-families-amendment-act-2010.md) | first version |  |
+| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9939f2ea9e54e99a041f08322cc0ea9a641abb5/act/public/2010/102-children-young-persons-and-their-families-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (2)
 
-- 24 August 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36ab5e3cd65a5e259835d50601397cae20e5351e))
-- 27 September 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e17414077160dfc1324575d98564467143d2c921))
+- 24 August 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b3613d4904cde00e5e03871c85b528d5b3d48dc))
+- 27 September 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae4ef57a9d71949b380842d1504e12604b511a68))

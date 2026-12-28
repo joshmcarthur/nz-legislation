@@ -1,6 +1,6 @@
 # Fisheries (Pukerua Bay Temporary Closure) Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e441463ae54ee076725b4cc3a180d309faf54df/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/149/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b478966f22906988578424ebbb2e07ab7c6ed689/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/149/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/149** · Ended on 8 June 2009. Not on `main` · Ministry of Fisheries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e441463ae54ee076725b4cc3a180d309faf54df/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) | first version |  |
+| 8 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b478966f22906988578424ebbb2e07ab7c6ed689/149-fisheries-pukerua-bay-temporary-closure-notice-2007.md) | first version |  |

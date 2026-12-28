@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa8fd41b7257dda5fc118a5eeb3a6a4d068835cc/secondary-legislation/pco-drafted/1999/351-marine-reserve-te-tapuwae-o-rongokako-order-1999.md) | first version |  |
+| 15 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b8591684acfe5551f3224b959c1156c5c558f6/secondary-legislation/pco-drafted/1999/351-marine-reserve-te-tapuwae-o-rongokako-order-1999.md) | first version |  |

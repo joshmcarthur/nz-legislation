@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d5541bdf02146de5253bdf35a3f91bd9bf651a4/secondary-legislation/pco-drafted/2008/58-injury-prevention-rehabilitation-and-compensation-accredited-employers.md) | first version |  |
+| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2db3dea315be99ff5b30df5df23755499ba30042/secondary-legislation/pco-drafted/2008/58-injury-prevention-rehabilitation-and-compensation-accredited-employers.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Framework for the Accredited Employers Programme](../../../secondary-legislation/pco-drafted/2000/111-framework-for-the-accredited-employers-programme-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b84c3f4b0192ffe019a8b0f97ae39aaf5c4f08b))
+- 1 April 2008: [Framework for the Accredited Employers Programme](../../../secondary-legislation/pco-drafted/2000/111-framework-for-the-accredited-employers-programme-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f695ab9f88214ee7ff3cd5b413594dd26c19b1e3))

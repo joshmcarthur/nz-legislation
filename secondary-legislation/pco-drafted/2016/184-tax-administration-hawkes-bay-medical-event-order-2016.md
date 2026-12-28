@@ -1,6 +1,6 @@
 # Tax Administration (Hawke’s Bay Medical Event) Order 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4cf9d2f676d62f378e71ec6c86807ebd2884200/184-tax-administration-hawkes-bay-medical-event-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/184-tax-administration-hawkes-bay-medical-event-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/184/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/616994808355a0917053b0125ae50cbb1f5a3e3e/184-tax-administration-hawkes-bay-medical-event-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/184-tax-administration-hawkes-bay-medical-event-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/184/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/184** · Ended on 1 October 2016. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4cf9d2f676d62f378e71ec6c86807ebd2884200/184-tax-administration-hawkes-bay-medical-event-order-2016.md) | first version |  |
+| 1 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/616994808355a0917053b0125ae50cbb1f5a3e3e/184-tax-administration-hawkes-bay-medical-event-order-2016.md) | first version |  |

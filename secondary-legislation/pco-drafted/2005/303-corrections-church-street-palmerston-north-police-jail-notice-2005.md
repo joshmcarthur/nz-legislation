@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc2e028d4315d78608c9f3ed8a74921ebc261496/secondary-legislation/pco-drafted/2005/303-corrections-church-street-palmerston-north-police-jail-notice-2005.md) | first version |  |
+| 2 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eed14cc8db23da92b5823e0ac0441b414b1a7d52/secondary-legislation/pco-drafted/2005/303-corrections-church-street-palmerston-north-police-jail-notice-2005.md) | first version |  |

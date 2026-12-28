@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbeb2829c822dc1c01038603646f363d6d2db41b/act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md) | first version |  |
+| 24 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c678fb7349d0cacf04947ef424daafbe12dbe4fd/act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md) | first version |  |

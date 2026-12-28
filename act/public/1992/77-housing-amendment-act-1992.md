@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88ed9c1ccab44ee5d7dab255f110a67ad99e1133/act/public/1992/77-housing-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88ed9c1ccab44ee5d7dab255f110a67ad99e1133) |  |
-| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2d7516926324c9301b45faad56bb98ae5073b1e/act/public/1992/77-housing-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d707c34744c492059fb884a71f31ea93859d574b..259069d9ed48dc8d1aee64d931d3e4397c366544) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92645a8c4a571a748edfe3c1f05c69fe0a31e14b/act/public/1992/77-housing-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/92645a8c4a571a748edfe3c1f05c69fe0a31e14b) |  |
+| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cf3e7526c1f384197fa15773971c7176de5daa4/act/public/1992/77-housing-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20b60e5aeaba0712221a01e2c82f70ad9e07557d..58492e3267f900ae184b7a7905c25024cc8a695b) |
 
 ## What this law changed (1)
 
-- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74c63f5aab3a9a7cc8a8c698064d3de84956f035))
+- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afbaa033e8784bb310b3f13d6f0c9cef0a957450))

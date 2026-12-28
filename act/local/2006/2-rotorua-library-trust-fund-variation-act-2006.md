@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90401248df0a6ec3913840e3c75b0bc6ff80c075/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/90401248df0a6ec3913840e3c75b0bc6ff80c075) |  |
-| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f758340b1e678f39e2ca94fb87ea8d12dd0c1896/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5827e6ab60f2d8bf0fe68b5f6824ce5e540952a6..6705e65945af6f39e1337e06564786678eeeadb7) |
+| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f5b5451846b545588dd6cd3f57babfce58f13f9/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f5b5451846b545588dd6cd3f57babfce58f13f9) |  |
+| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0fd2d74922b7cf8f92c90c5b6eb8c9a3e3329c2/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/653d1eca24fad088c6029bba6b045708a1144306..7393ee0a151f8164a8cdf4fab2861ed7435b07d6) |

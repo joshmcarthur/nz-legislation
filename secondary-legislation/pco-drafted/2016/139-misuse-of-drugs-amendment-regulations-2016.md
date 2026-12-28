@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2016 | [Misuse of Drugs Amendment Regulations (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/265ea22ecc9ba373b865df7e394cca9ca2945c33/secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/265ea22ecc9ba373b865df7e394cca9ca2945c33) |  |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7123e3079a7ab75a97984ed4c2d82dfc5255cfbc/secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a59e1c2e5b840a6b3a36f03076c6e2fa7c600680..1c7b3826113a4afbaf6e72c4758de8fbd6cd92e9) |
+| 19 September 2016 | [Misuse of Drugs Amendment Regulations (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91ebf43a47f8a0562942440ff37e9b2e400e3150/secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91ebf43a47f8a0562942440ff37e9b2e400e3150) |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08ffff60e436f097ec0917e92d6b6602dcdf4fd8/secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/639e6735e4c01bdb79e241be5429a84fa4434fed..3c117a1cc7f4e73d5b01d74d22114e849e1a0c9c) |
 
 ## What this law changed (1)
 
-- 20 September 2016: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65e0512d5e085561f162f7a6eb9b7b3594942e0b))
+- 20 September 2016: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cac69f422ceb97212d951e4bda983dbf08ef24b))

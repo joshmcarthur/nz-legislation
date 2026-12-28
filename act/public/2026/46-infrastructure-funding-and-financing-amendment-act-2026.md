@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b46f8ba45c89abc1aa0486b841cbaa7e1544cc9c/act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b46f8ba45c89abc1aa0486b841cbaa7e1544cc9c) |  |
-| 4 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/105d7d2e4e24fe4fb4c4e182dd34ad59d8181745/act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c54a415eef3693eaf72032f54e6510cd7810659..95b8e5edc7de6c42e254917c45f0aa459073435a) |
+| 4 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05aa1c31f52da2ad5fa482e6c51d4f1cfdfb2320/act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05aa1c31f52da2ad5fa482e6c51d4f1cfdfb2320) |  |
+| 4 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86d01d326912435e824a44787011d0e0b00626bb/act/public/2026/46-infrastructure-funding-and-financing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea95ea2043bf71ec9cbfb5ffbb9a029cb4875830..bd3ad6818d15915cb97af2e27266f2ec003263c6) |
 
 ## What this law changed (6)
 
-- 5 August 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45b9ae45cb05c3d4bf2970935bb81e6fb8374124))
-- 5 August 2026: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f693aad70b27d4b9386492077f6f446a1e87964))
-- 5 August 2026: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f88f7dd215eeaae2a3da82c33ba78f4a022cca18))
-- 5 August 2026: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21e7a744e4e5ce54b910260d1e6c234037191cd0))
-- 5 August 2026: [Local Government (Water Services) Act 2025](../../../act/public/2025/42-local-government-water-services-act-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcbc159b532ff2274d1aae64176b967e5a884114))
-- 5 August 2026: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07588fcabe528f7bc789dbdff1a4c65ee61aef47))
+- 5 August 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f90fa65634930ab83803d4a0eb00436e8c2e601))
+- 5 August 2026: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfbee5ba3aac2fe9a4b9e97fd313355b34c833e6))
+- 5 August 2026: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30f936f121650e3d304ce8e3012ad90278a1725f))
+- 5 August 2026: [Infrastructure Funding and Financing Act 2020](../../../act/public/2020/47-infrastructure-funding-and-financing-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc376818e9ff6332d76dd494f80940eb89a5e0a5))
+- 5 August 2026: [Local Government (Water Services) Act 2025](../../../act/public/2025/42-local-government-water-services-act-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f1da0f279cf50c22d7fa06cfe83d3b31783fb5))
+- 5 August 2026: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9590ebd0efa99670d18cfa1cfba743526c140f3c))

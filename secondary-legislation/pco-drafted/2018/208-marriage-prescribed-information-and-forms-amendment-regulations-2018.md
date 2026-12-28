@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72182cdc311c63d91f6058be3e62633b25cc2f1e/secondary-legislation/pco-drafted/2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md) | first version |  |
+| 23 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5e6c6df9c6952d6effc1baa54dafc886112a8e6/secondary-legislation/pco-drafted/2018/208-marriage-prescribed-information-and-forms-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 October 2018: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a380db463bd022084242233b520a571cd60f06b2))
+- 26 October 2018: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb97b6c1c436fdf39b9f97be584253964f158292))

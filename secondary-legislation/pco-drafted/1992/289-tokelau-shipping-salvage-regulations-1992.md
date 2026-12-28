@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ac2fe5d2630f980cc62b375373d1f3f8d035325/secondary-legislation/pco-drafted/1992/289-tokelau-shipping-salvage-regulations-1992.md) | first version |  |
+| 16 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6e3fc0039b5bbd25baaa0ff573b916268a17d9a/secondary-legislation/pco-drafted/1992/289-tokelau-shipping-salvage-regulations-1992.md) | first version |  |

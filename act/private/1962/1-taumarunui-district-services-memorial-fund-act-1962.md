@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccaa5aed6e7727188b2e34fa8fdd109c5a7cf1bc/act/private/1962/1-taumarunui-district-services-memorial-fund-act-1962.md) | first version |  |
+| 3 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a342ba04faa890446f7476467daf776bba26d39/act/private/1962/1-taumarunui-district-services-memorial-fund-act-1962.md) | first version |  |

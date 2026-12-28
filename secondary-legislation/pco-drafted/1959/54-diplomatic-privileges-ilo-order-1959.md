@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a976e7f2c3af86aaf5491e21ab2326703e336168/secondary-legislation/pco-drafted/1959/54-diplomatic-privileges-ilo-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54be5cad31ef98ca08c0d1276bbad9bd39a9eb36/secondary-legislation/pco-drafted/1959/54-diplomatic-privileges-ilo-order-1959.md) | first version |  |

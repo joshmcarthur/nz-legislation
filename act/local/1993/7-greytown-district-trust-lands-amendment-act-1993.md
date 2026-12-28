@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Electoral Amendment Act 2002](../../../act/public/2002/85-local-electoral-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0fec3474e733663ce959b304fd2865424036a58/act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0fec3474e733663ce959b304fd2865424036a58) |  |
-| 26 August 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32af42dc77bd2e0617e9b930016365b213ce918/act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b225fcf327ff95f6a68f6a31a07b5b4b26ad095..be6291198eae8cefead01fc00c260d084c7d4386) |
+| 3 September 2007 | [Local Electoral Amendment Act 2002](../../../act/public/2002/85-local-electoral-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20d4c8191391e89c57e65e7d6a6aa24d8ddee1c4/act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20d4c8191391e89c57e65e7d6a6aa24d8ddee1c4) |  |
+| 26 August 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07f0a8602eea683a9c2475d19992cc5eece5fc59/act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af52fedb47ce1592aeb890d5e274646fb938cb31..084e3aba054870f8aa105a305ed66064c84508c8) |
 
 ## What this law changed (3)
 
-- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7b24dbb2e7f84cbec185486df50c1b0141c1341))
-- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7b24dbb2e7f84cbec185486df50c1b0141c1341))
-- 3 September 2007: [Local Government Amendment Act 1991](../../../act/public/1991/49-local-government-amendment-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf58df4f8bf2da1033b6732092e6e63adf4990be))
+- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb47f20abb3f687de691336a483ca22cec20ed6))
+- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb47f20abb3f687de691336a483ca22cec20ed6))
+- 3 September 2007: [Local Government Amendment Act 1991](../../../act/public/1991/49-local-government-amendment-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/214205c0b8498c3aefadd93e393e94763d99a364))

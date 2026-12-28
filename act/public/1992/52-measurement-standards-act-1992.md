@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b1ca6b425d011a2ea21991ecf9b5090006c2a88/act/public/1992/52-measurement-standards-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b1ca6b425d011a2ea21991ecf9b5090006c2a88) |  |
-| 16 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d349262df9ba63b82cae2d49dcf498474064b34a/act/public/1992/52-measurement-standards-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d349262df9ba63b82cae2d49dcf498474064b34a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06e098d9ad8dbaea293229d1b762aa37751d82cf..dbf22b0c70ca84531e2123de0fc891085d874a27) |
-| 15 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e1185b0ac2fe7dd238c19ac8ac6c72b60c2e4fc/act/public/1992/52-measurement-standards-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6cc8675999ad1b538b37238e23c27e53b2513680..dbf22b0c70ca84531e2123de0fc891085d874a27) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fa65382e95d7117b1578c039a22284bde92ca52/act/public/1992/52-measurement-standards-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fa65382e95d7117b1578c039a22284bde92ca52) |  |
+| 16 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b348e404a0114d2e587287f5692ce22ba428ef4/act/public/1992/52-measurement-standards-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b348e404a0114d2e587287f5692ce22ba428ef4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e37eb3e5ec8b03c57cf1187b1549430a0e713f1..49bf5f4fcb5fddac24b9aea4a8e223158ffc5447) |
+| 15 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1236c5fbfb1ee3953265dee40f2902691b95c6ad/act/public/1992/52-measurement-standards-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d9ea9bd2a3f07a749ea239d296baab8e43eb32a..49bf5f4fcb5fddac24b9aea4a8e223158ffc5447) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e76e2254aa3a51a9010bdfe31bba0db0651d71f6))
+- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9999ed96727cb5690026933ceccc092f89fed93))

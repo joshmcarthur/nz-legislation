@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/239c1085ba4fa8ba900e1684fe4f93134e0fb41a/act/public/1945/31-reserves-and-other-lands-disposal-act-1945.md) | first version |  |
+| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1215230c1a238fa5746f166fff03098fd5448d9e/act/public/1945/31-reserves-and-other-lands-disposal-act-1945.md) | first version |  |

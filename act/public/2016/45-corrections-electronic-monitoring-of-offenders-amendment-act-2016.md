@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f91c6ce0ab3ca5b01767fda829a118d514782a1/act/public/2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31410bee22a8451085d0b99bd1f15c2ceb9718ea/act/public/2016/45-corrections-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2016: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c54925b8a903f0b3091696d71732e2886a49c67))
+- 22 December 2016: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28f6afeb3f0bfaf68acad500c65e91d8fbf1eb3d))

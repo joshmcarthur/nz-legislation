@@ -1,6 +1,6 @@
 # Community Work Centre (Aorangi Street (Feilding)) Notice 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3bf9662aef88c5d741d32f7671f98cd3bd2b4de2/369-community-work-centre-aorangi-street-feilding-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/369-community-work-centre-aorangi-street-feilding-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/369/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d958e6214456b785201baf95f8329a5bcb3ac20/369-community-work-centre-aorangi-street-feilding-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/369-community-work-centre-aorangi-street-feilding-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/369/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/369** · Ended on 17 December 2010. Not on `main` · Department of Corrections
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bf9662aef88c5d741d32f7671f98cd3bd2b4de2/369-community-work-centre-aorangi-street-feilding-notice-1998.md) | first version |  |
+| 17 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d958e6214456b785201baf95f8329a5bcb3ac20/369-community-work-centre-aorangi-street-feilding-notice-1998.md) | first version |  |

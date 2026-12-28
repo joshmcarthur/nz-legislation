@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16e45ee575a0a959c87ecf4158337ee818e6bf53/act/public/1995/36-finance-act-1995.md) | first version |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fbc32e3b9f26e17d6b2b51a988bfa8504dc4a9a/act/public/1995/36-finance-act-1995.md) | first version |  |

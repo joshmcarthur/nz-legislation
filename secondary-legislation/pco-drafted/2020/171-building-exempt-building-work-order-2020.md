@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3398d289caceb4731827f68dff945e3b6e54a8b/secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md) | first version |  |
+| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41fb24e33a4ab11ac8dd9298d21d2a0e13f0d9c3/secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2020: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70b4d1296fc7c6ff9246b9a179579731f3ec7670))
+- 31 August 2020: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/537de265819d807a1c906281d23cbb283b8f53d0))

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Summary Proceedings Amendment Act (No 2) 1998](../../../act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0c5a8b4ba327bd1672cb15994f24fe696d4f536/act/public/1987/165-summary-proceedings-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0c5a8b4ba327bd1672cb15994f24fe696d4f536) |  |
-| 17 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bf00c959efb45d28d1f95fda7eb2512bd845264/act/public/1987/165-summary-proceedings-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0432d6556ff04de57a03de23a81785c1dd0ab27d..fd5e78da6f5327296c906891a7383e48683874f7) |
+| 3 September 2007 | [Summary Proceedings Amendment Act (No 2) 1998](../../../act/public/1998/77-summary-proceedings-amendment-act-no-2-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3e0bfbaa829a9b634d4c711b254e9c497beca9e/act/public/1987/165-summary-proceedings-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c3e0bfbaa829a9b634d4c711b254e9c497beca9e) |  |
+| 17 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a5cfed55248cdb4c1b0397035ba5b2bb1bddd13/act/public/1987/165-summary-proceedings-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d46cc719ece16dda2d829cc108a73b5b4d58625e..48034b9aee021b07db7f61e2c3bbbc9d695d0326) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6adc67cf36ad3ae52db861a799f70cc5588d123e))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9c69febd9db6365ae56919637ea6a5cde3d071))

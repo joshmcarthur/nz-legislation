@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f841885dc06c1f4a55e9f6a492a8bb9e43be0b00/secondary-legislation/pco-drafted/2025/287-education-and-training-energy-and-infrastructure-industry-skills-board-order.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0016cf522283a295c6aa5d1cf5f0ecc1567d28d9/secondary-legislation/pco-drafted/2025/287-education-and-training-energy-and-infrastructure-industry-skills-board-order.md) | first version |  |

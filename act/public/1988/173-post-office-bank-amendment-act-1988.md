@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04ff2ff60f0b8bbab8088330aea13b74eefe51c0/act/public/1988/173-post-office-bank-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04ff2ff60f0b8bbab8088330aea13b74eefe51c0) |  |
-| 13 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f52b7abf776252eacd9f8e29e960a56663f9f9c/act/public/1988/173-post-office-bank-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee5a317e9f180f9b54c569b642b7ddecff376064..8e6eb6e1cf54d46df6851bad35da527df123f193) |
+| 3 September 2007 | [Income Tax Act 1994](../../../act/public/1994/164-income-tax-act-1994.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b27e45c15708961bb6a501da572b4d4b1ac5c29/act/public/1988/173-post-office-bank-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b27e45c15708961bb6a501da572b4d4b1ac5c29) |  |
+| 13 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfdb4c9ab78c3efb8b6fbc79562d14538445f955/act/public/1988/173-post-office-bank-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0348580120c084ad2ea788c7d3231c5cd16f7e99..0d6f1a93954220f3883a5ed9679e8019dfe5a0af) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fa33931ad9d17faf96580d515022135f60de44e))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f68003791f3a295ca7c3f07cfc722799d19a95e4))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348cd8c638be5910269a627e3aaaf28100fe82cd))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))

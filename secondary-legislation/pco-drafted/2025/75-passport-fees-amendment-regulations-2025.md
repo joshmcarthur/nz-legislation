@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1c47ccedd207e73f3945060db3a5b88a5598ed9/secondary-legislation/pco-drafted/2025/75-passport-fees-amendment-regulations-2025.md) | first version |  |
+| 28 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc81824d38e72b6a85c24d52cf794870870c8d64/secondary-legislation/pco-drafted/2025/75-passport-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 May 2025: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ec6c768e4762ddee497e8380b158af41bc5000d))
+- 2 May 2025: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e72869ec020461188946fe09bee35d022cba95b0))

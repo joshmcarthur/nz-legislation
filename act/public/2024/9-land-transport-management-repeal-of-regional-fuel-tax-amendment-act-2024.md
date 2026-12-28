@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a771732557d4669955c1d6cb7f64da89e3b00a1f/act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md) | first version |  |
+| 7 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8a4e6539241f895ed8557604a00af19d67a4c60/act/public/2024/9-land-transport-management-repeal-of-regional-fuel-tax-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (6)
 
-- 1 July 2024: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0a70801499866bd732d1b708005d38d8604c124))
-- 1 July 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70351b1d61982f3649b73eec15b343083160a7c0))
-- 1 July 2024: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bc8dd710044de8027729d8903564e12a801badc))
-- 1 July 2024: [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../../../act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9642c8c5d32a6073b5a3e10843d9a32b59765c2b))
-- 1 July 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2f1917e657db408029405def549f607e1fbf47))
-- 1 July 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e492d3adec6ef929543f96a62b8322d2b555dd8))
+- 1 July 2024: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5730d84cc65b27304656a57ded03fd4ea082681e))
+- 1 July 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddc3411ad8fd1133caaca9951a98391c860b4352))
+- 1 July 2024: [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7f9277088006eb604a3fd64f5f44284d21bb496))
+- 1 July 2024: [Taxation (Annual Rates for 2022–23, Platform Economy, and Remedial Matters) Act 2023](../../../act/public/2023/5-taxation-annual-rates-for-202223-platform-economy-and-remedial-matters-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50220f5872edb099011bc18701ec905fe41fe3f7))
+- 1 July 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84f11f63f1b70a73f6590be53c4a5a2c58187567))
+- 1 July 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f846750c0ca931d24a7418e50bb27589e9a29961))

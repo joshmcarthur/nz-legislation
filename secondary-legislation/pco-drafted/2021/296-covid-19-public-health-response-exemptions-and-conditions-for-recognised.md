@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Exemptions and Conditions for Recognised Seasonal Employer Flights) Notice 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e84ff958512a1e0ed4fa4a6bf0f20024fe310d8f/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/160415e0b1a00173e305a0c3ac395c2d9e263863/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/296/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/296** · Ended on 7 November 2021. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e84ff958512a1e0ed4fa4a6bf0f20024fe310d8f/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) | first version |  |
+| 7 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/160415e0b1a00173e305a0c3ac395c2d9e263863/296-covid-19-public-health-response-exemptions-and-conditions-for-recognised.md) | first version |  |

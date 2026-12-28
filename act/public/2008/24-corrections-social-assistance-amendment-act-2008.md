@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0782aae28037d74117f2110af34a2a07e969657/act/public/2008/24-corrections-social-assistance-amendment-act-2008.md) | first version |  |
+| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81a20d4c9bde15b74accf7e5ebb90e93426efc42/act/public/2008/24-corrections-social-assistance-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2008: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfe66ffac817b8ff9409b1ed1fa15a09963a497b))
+- 9 April 2008: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/232fea4e0af206aa861ad827d1ef5fd6a21f6dbc))

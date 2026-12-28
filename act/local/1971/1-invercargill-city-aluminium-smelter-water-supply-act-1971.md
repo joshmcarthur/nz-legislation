@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b00056249199cf065a7f582aecccb5b506803168/act/local/1971/1-invercargill-city-aluminium-smelter-water-supply-act-1971.md) | first version |  |
+| 17 July 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e5603a2db8c56f11e821d9fba430b2188cd704b/act/local/1971/1-invercargill-city-aluminium-smelter-water-supply-act-1971.md) | first version |  |

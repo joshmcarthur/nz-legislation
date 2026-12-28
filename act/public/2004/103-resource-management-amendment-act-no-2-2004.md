@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e75ae26b0c4b0c1e401aa5aa05d4d31c6d8869/act/public/2004/103-resource-management-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40e75ae26b0c4b0c1e401aa5aa05d4d31c6d8869) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008c8260945f1d32a85b02f9108130c4e6c50a2a/act/public/2004/103-resource-management-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ccdc089c3f06e435fa0522fa701ee2c48cffd3f..520fabde5c65d76b3382d47aec8560197a619054) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b328b97678666578973e6b76818a139cfbcf8ee/act/public/2004/103-resource-management-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b328b97678666578973e6b76818a139cfbcf8ee) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/197466aeb08faacaf4767be4665714eb243944fd/act/public/2004/103-resource-management-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/89aa2bc639aadc17b0d9b0fb6b001645dc8a2f6d..0c76bdd3e975c6c2481e1747f17fea732d12a8f0) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa732cb582633868ff5a8b25e271cd25d27648d))
-- 3 September 2007: [Resource Management Amendment Act 1997](../../../act/public/1997/104-resource-management-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66171a132387371910d841315952401bc111d609))
-- 3 September 2007: [Resource Management (Aquaculture Moratorium) Amendment Act 2002](../../../act/public/2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61ff676cc3196c476efe6eac1d4917e0be641a30))
-- 3 September 2007: [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9a664cfee4cc073300e51257fa5492be156da52))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))
+- 3 September 2007: [Resource Management Amendment Act 1997](../../../act/public/1997/104-resource-management-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43414aaca4d04a4ec0a6d09276270d386ac28700))
+- 3 September 2007: [Resource Management (Aquaculture Moratorium) Amendment Act 2002](../../../act/public/2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8b7598190cbcd7d690cc9142ddd1e1c3fc9fb57))
+- 3 September 2007: [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ced2d795913145b81c6915c1ac19a49ea322f4c4))

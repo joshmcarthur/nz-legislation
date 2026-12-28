@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7d0d6afb39021f16e7ae9b6827b52db6a6a1ef2/act/public/1979/10-industrial-and-provident-societies-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7d0d6afb39021f16e7ae9b6827b52db6a6a1ef2) |  |
-| 5 July 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4f40cf6c6621d93ee4ea15886aadac0563c25b3/act/public/1979/10-industrial-and-provident-societies-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/831fc63ebf3a1a905bc5046fdf2fedac230c6cb0..79c6d914ed1273dfb8ef38472f8dec3460a28825) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0fbf2cce1de05fc04cfc74c50f8641538b5713c/act/public/1979/10-industrial-and-provident-societies-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fbf2cce1de05fc04cfc74c50f8641538b5713c) |  |
+| 5 July 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2559503990f9f27b97f6fcfd520fd8a48ed7bee9/act/public/1979/10-industrial-and-provident-societies-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb56b0bb909987cfa42fde9230b416c49a65691d..bb268833f97452343bda0a760c718dd6ee53489c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af5a6d173e8be94bd904dabf3411495e71841a19))
+- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/073fba51a84715f9de48b73f1b2a32f65e272ed5))

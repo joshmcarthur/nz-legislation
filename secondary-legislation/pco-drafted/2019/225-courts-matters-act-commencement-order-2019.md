@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7b6896bb87cbc39d9ef6b29d2bfd52bf85eded0/secondary-legislation/pco-drafted/2019/225-courts-matters-act-commencement-order-2019.md) | first version |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dc0a1d04fe7b4df897ed4a95d27f8e26453bcd6/secondary-legislation/pco-drafted/2019/225-courts-matters-act-commencement-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 October 2019: [Courts Matters Act 2018](../../../act/public/2018/50-courts-matters-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c986a23bbd0cef37d31fcdd02851f0c3fb9f3081))
+- 29 October 2019: [Courts Matters Act 2018](../../../act/public/2018/50-courts-matters-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8e7cfb79ab76104b7ec7f154accd9891b64417e))

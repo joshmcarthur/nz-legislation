@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bda08fc83ce421fd621e2784b5dc16c9a6ff59ba/act/public/2010/56-coroners-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/877bd89727bb58d9c7bec59d51cc71de394fad8c/act/public/2010/56-coroners-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/961359a4d8f16bc5989255f7df685f59d1621562))
+- 7 July 2010: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a7ddc0eaa7e1b9f8b346371f7d8aa088b3d4917))

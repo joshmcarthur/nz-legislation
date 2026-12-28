@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ef7ddd31f3e75d788d2fda205d20baa812ca10e/secondary-legislation/pco-drafted/2017/279-financial-markets-conduct-extension-of-term-and-revocation-of-exemptions-notice.md) | first version |  |
+| 18 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d9d44026e9995e32b15f86f1f33afd7b0570410/secondary-legislation/pco-drafted/2017/279-financial-markets-conduct-extension-of-term-and-revocation-of-exemptions-notice.md) | first version |  |

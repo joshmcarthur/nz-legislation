@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2656a6f82ea9f24a1f819d43b35382a84462c11a/act/local/1936/5-nelson-waterworks-extension-amendment-act-1936.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2656a6f82ea9f24a1f819d43b35382a84462c11a) |  |
-| 1 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6053040ea6d74b599bae2e138f0965a339da267/act/local/1936/5-nelson-waterworks-extension-amendment-act-1936.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a8fe0643b22fa77059580ac926eb6bdc95736fa..ab710ef13821d3bba0b7f56950b71c56a4a6b8a1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1ee95ef09f708c146cd7838771b1ff2a366bb7e/act/local/1936/5-nelson-waterworks-extension-amendment-act-1936.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b1ee95ef09f708c146cd7838771b1ff2a366bb7e) |  |
+| 1 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c420de3a70f8c98483e622f2921fc6776a87301/act/local/1936/5-nelson-waterworks-extension-amendment-act-1936.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6beaebe5b36b7a6bbe292283c3c514c02dd1f999..096c0b37fbaba6e5ad0c281fc1c0ae94857267ad) |

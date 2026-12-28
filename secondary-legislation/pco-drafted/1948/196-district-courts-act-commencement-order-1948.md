@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/411800ffbc8bb4dcde065c4b9b9b8111d4eb22f4/secondary-legislation/pco-drafted/1948/196-district-courts-act-commencement-order-1948.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af4093b908bf6df655398b20de0d6165d4dbd349/secondary-legislation/pco-drafted/1948/196-district-courts-act-commencement-order-1948.md) | first version |  |

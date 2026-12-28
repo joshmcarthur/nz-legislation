@@ -1,6 +1,6 @@
 # Sale of Liquor Restriction Act 1917
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/894be3b51467d95aec1900b207fae12e7d2f331f/19-sale-of-liquor-restriction-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1917/19-sale-of-liquor-restriction-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/public/1917/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/314e163b486eee955adc9fce64bbc5d804073e41/19-sale-of-liquor-restriction-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1917/19-sale-of-liquor-restriction-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/public/1917/19/en/latest/) · [All legislation](../../../README.md)
 
 **1917 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18e872e7be208aca70e2e161cf5be243dcf35679/act/public/1917/19-sale-of-liquor-restriction-act-1917.md) | first version |  |
+| 27 October 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3f9d0c2b4db9f132ac3d4f5462131f606bf0482/act/public/1917/19-sale-of-liquor-restriction-act-1917.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d3476e7a36fbcfdb80357e3b8c33a38d5bbe4da/secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bac6a8675385664097a2e3b12aebb8991c0eec20/secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md) | first version |  |

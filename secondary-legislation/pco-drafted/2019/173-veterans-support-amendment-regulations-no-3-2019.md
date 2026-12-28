@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5ccfb9cc88e1dea63dcb6868b38ebb11b1a34b/secondary-legislation/pco-drafted/2019/173-veterans-support-amendment-regulations-no-3-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67f394e30f10cc936728bfa521d7a9fb6f3ce64e/secondary-legislation/pco-drafted/2019/173-veterans-support-amendment-regulations-no-3-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 August 2019: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d13bf08cfe9b69a5a4cc590f05b264a14b580dd))
+- 29 August 2019: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b4555b8f97517dd264f2973bde885ac012f44d5))

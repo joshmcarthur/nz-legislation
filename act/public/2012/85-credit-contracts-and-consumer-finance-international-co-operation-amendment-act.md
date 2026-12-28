@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88ae890642427a1f703c47040cf43c5f89153262/act/public/2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afc3a8ea9a405f357de0d9ef2cddd09cad82f517/act/public/2012/85-credit-contracts-and-consumer-finance-international-co-operation-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c6c304cdc7975ae182b5bb53245e233789c678c))
+- 24 October 2012: [Credit Contracts and Consumer Finance Act 2003](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f3c056690c11f2209d571963d99913685901ae9))

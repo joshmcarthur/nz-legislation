@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50fda34531a3f07de7b71a4d156b7f55e1098eec/secondary-legislation/pco-drafted/2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md) | first version |  |
+| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a79641fa4aa0a127bb874ec644a0315e806a3960/secondary-legislation/pco-drafted/2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md) | first version |  |

@@ -51,7 +51,7 @@
 | [Queen's Counsel Regulations 1987](../secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) | SR 1987/332 | 1 | 2008-08-01 |  |
 | [Queen's Fire Service Medal 1974](../secondary-legislation/pco-drafted/1974/247-queens-fire-service-medal-1974.md) | SR 1974/247 | 1 | 1974-10-18 | yes |
 | [Queen's Fire Service Medal Regulations 1955](../secondary-legislation/pco-drafted/1955/22-queens-fire-service-medal-regulations-1955.md) | SR 1955/22 | 1 | 1955-03-04 | yes |
-| [Queen's Gallantry Medal 1978](../secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | SR 1978/42 | 1 | 2007-09-03 | yes |
+| [Queen's Gallantry Medal 1978](../secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | SR 1978/42 | 2 | 2007-09-03 | yes |
 | [Queen's Medal for Champion Shots of the New Zealand Naval Forces Regulations 1958](../secondary-legislation/pco-drafted/1959/14-queens-medal-for-champion-shots-of-the-new-zealand-naval-forces-regulations-1958.md) | SR 1959/14 | 1 | 1959-02-20 | yes |
 | [Queen's Police Medal](../secondary-legislation/pco-drafted/1974/249-queens-police-medal.md) | SR 1974/249 | 1 | 1974-10-18 | yes |
 | [Queen's Police Medal Regulations 1959](../secondary-legislation/pco-drafted/1959/191-queens-police-medal-regulations-1959.md) | SR 1959/191 | 1 | 1959-11-27 | yes |

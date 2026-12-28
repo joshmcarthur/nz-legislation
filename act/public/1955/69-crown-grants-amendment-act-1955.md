@@ -1,6 +1,6 @@
 # Crown Grants Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7eb239d17fb14d01c00b81f3d8345fdbaa44dfd/69-crown-grants-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/69-crown-grants-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b3a48d3da41ad49406dd274daabd674e93bad94/69-crown-grants-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/69-crown-grants-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/69/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 69** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bb3b2dabdc49f59b43ceada2b71f33980a781ed/act/public/1955/69-crown-grants-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90d7c44ac8b53f2a27e2695cb2f640cbe5eda085/act/public/1955/69-crown-grants-amendment-act-1955.md) | first version |  |

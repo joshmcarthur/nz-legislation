@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b58cc748b8529b3698352aa07d2950beb8be8f6/secondary-legislation/pco-drafted/2025/232-road-user-charges-exemption-period-for-heavy-electric-ruc-vehicles-order-2025.md) | first version |  |
+| 20 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4931148d7037abfd0e6a3827f45e82f0c4b26a05/secondary-legislation/pco-drafted/2025/232-road-user-charges-exemption-period-for-heavy-electric-ruc-vehicles-order-2025.md) | first version |  |

@@ -1,6 +1,6 @@
 # Defence and other Purposes Loan Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/76888c066b12a6aa62d2e9fdc3ed8ba908f02ccf/81-defence-and-other-purposes-loan-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/81-defence-and-other-purposes-loan-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8429b13c42ca712d576b3506d71b80f280f5ba13/81-defence-and-other-purposes-loan-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/81-defence-and-other-purposes-loan-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/81/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 81** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84bbbfc6ecd0b9b6e4fbe7ee3fa1d56e266b4fc9/act/public/1870/81-defence-and-other-purposes-loan-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c5c00ef7c365238e6f4a9a2abd63b0fa0e5e722/act/public/1870/81-defence-and-other-purposes-loan-act-1870.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb1dd40f54a3ee15a52f4924d97e7741598c3285/act/public/2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1dd40f54a3ee15a52f4924d97e7741598c3285) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac5608636906fab5ffe3b1b4fcffbca1270202f3/act/public/2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca14dfc59fae191babae0b9c7ab5dae000fa8b8a..2b5c86c2504ba30b62e4339090c8317e6beca8f5) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40454a2b42d3b363b42ac0da91e2ec5d6c6e1ee2/act/public/2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40454a2b42d3b363b42ac0da91e2ec5d6c6e1ee2) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2ab8deec7bcecee4ef1296e321d29bca685211d/act/public/2008/82-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2fea1ffc3e0d135802b4da3e86b2e2ab1b4ef1e..61f586a8ae1beaadea1c96fbcae327126b931845) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b6accf437e20f875f58eb7293d887b623bd7480))
+- 18 May 2009: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a403a2e53464095d7ad422a6d75d7992982edd9))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7251e10585822cd1e9af9512813b2f266306cdf1/secondary-legislation/pco-drafted/1996/239-copyright-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b1e5bbc84ef088a9aa1e7df080ed53c9e44ddd3/secondary-legislation/pco-drafted/1996/239-copyright-amendment-act-commencement-order-1996.md) | first version |  |

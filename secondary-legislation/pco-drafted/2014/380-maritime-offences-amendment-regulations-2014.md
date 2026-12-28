@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/affb498dd8c21856d5c93773b5324a71f34f542d/secondary-legislation/pco-drafted/2014/380-maritime-offences-amendment-regulations-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee97f04227d0df8f269af4b61e864657eb75a074/secondary-legislation/pco-drafted/2014/380-maritime-offences-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 December 2014: [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/930f8d323996170c6a9cb306d3226bd32b7545aa))
+- 19 December 2014: [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fe2b3a092e8bcd1c44600e49d6baf906c3401e7))

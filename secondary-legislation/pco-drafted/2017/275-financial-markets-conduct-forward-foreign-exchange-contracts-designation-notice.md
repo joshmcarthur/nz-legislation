@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91253b8fdf640d500141ad509a05cf6d8f297ddb/secondary-legislation/pco-drafted/2017/275-financial-markets-conduct-forward-foreign-exchange-contracts-designation-notice.md) | first version |  |
+| 25 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d23d9bf22fac68e82f7f58c91ba16210a43ace2/secondary-legislation/pco-drafted/2017/275-financial-markets-conduct-forward-foreign-exchange-contracts-designation-notice.md) | first version |  |

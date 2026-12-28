@@ -1,6 +1,6 @@
 # Customs Export Prohibition (Toothfish) Order 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0a0cb1e9d0a384906862ffcba01dc3d963ada20d/58-customs-export-prohibition-toothfish-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/58-customs-export-prohibition-toothfish-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/58/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b457fe8bd0e6ab67845fff801d9b0c43204d54fc/58-customs-export-prohibition-toothfish-order-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/58-customs-export-prohibition-toothfish-order-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/58/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/58** · Ended on 1 October 2019. Not on `main` · New Zealand Customs Service
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a0cb1e9d0a384906862ffcba01dc3d963ada20d/58-customs-export-prohibition-toothfish-order-2018.md) | first version |  |
+| 1 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b457fe8bd0e6ab67845fff801d9b0c43204d54fc/58-customs-export-prohibition-toothfish-order-2018.md) | first version |  |

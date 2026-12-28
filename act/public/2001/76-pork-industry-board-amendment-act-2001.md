@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b2566235f082a63d3d8d7fe45cda0ea9b9e0d4c/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b2566235f082a63d3d8d7fe45cda0ea9b9e0d4c) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3fb1131a008c1ab21f584dd15e17982d1ca1d3d/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0c8070931107c5a3ecd9b4d9c830d6024369beb..5e7d47a882567d3541d9c7e5da4553ff5de51f6f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbfa9b437b5016899c168df348765f208df7811f/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fbfa9b437b5016899c168df348765f208df7811f) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39c22ccad1483cd7058ace5e52d03a9d3679f22/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/726b148e39162598a0c59b2b7ff350b7dd2c4925..094457ae72c4ab67e23b13d9a3ac752c16b16a15) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ba972a6166d8c840a0b19fb900e88f3e59fff35))
+- 3 September 2007: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d4361dc1475bbaa347553f544420d71f12f70d2))

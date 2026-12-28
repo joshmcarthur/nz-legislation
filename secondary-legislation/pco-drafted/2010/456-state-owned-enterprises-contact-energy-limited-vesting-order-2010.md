@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3736d87643ea2afe5102288fa49bba827861fb12/secondary-legislation/pco-drafted/2010/456-state-owned-enterprises-contact-energy-limited-vesting-order-2010.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c21880aa1f8919066f630fd07cb995af8c647be/secondary-legislation/pco-drafted/2010/456-state-owned-enterprises-contact-energy-limited-vesting-order-2010.md) | first version |  |

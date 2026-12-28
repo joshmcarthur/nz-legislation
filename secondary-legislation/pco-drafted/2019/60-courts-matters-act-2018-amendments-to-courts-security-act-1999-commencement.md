@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2292e09352b840678bde58d673a2008be87eaa8a/secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md) | first version |  |
+| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d55c3fb5eab83fbb888b01653fee7e4ac8453e45/secondary-legislation/pco-drafted/2019/60-courts-matters-act-2018-amendments-to-courts-security-act-1999-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 April 2019: [Courts Matters Act 2018](../../../act/public/2018/50-courts-matters-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ff944711c15e76d46d3863828226e52be243b0f))
+- 8 April 2019: [Courts Matters Act 2018](../../../act/public/2018/50-courts-matters-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a794a7c10e16f3323a99ab5e3a81b96e5ccd82e))

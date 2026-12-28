@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d0ee9f74caae4f678ec7c4f11ef1d1a15ed998/secondary-legislation/pco-drafted/2026/238-citizenship-fees-amendment-regulations-2026.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbd6054afd944da33f6e845f72fb9ae0a49dc127/secondary-legislation/pco-drafted/2026/238-citizenship-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2026: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfae64307f0a8d047c438bbc48779db67026b8e3))
+- 28 August 2026: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b783e4cba865dfafd3d0bc357bf873cabda50d1d))

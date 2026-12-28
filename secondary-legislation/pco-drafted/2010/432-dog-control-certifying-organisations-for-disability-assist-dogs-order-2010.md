@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b0d32a47b87f5171d420de435dc4ca854641b55/secondary-legislation/pco-drafted/2010/432-dog-control-certifying-organisations-for-disability-assist-dogs-order-2010.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c187852391c041c1971b221f908f1d6951d0c21/secondary-legislation/pco-drafted/2010/432-dog-control-certifying-organisations-for-disability-assist-dogs-order-2010.md) | first version |  |

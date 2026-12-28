@@ -1,6 +1,6 @@
 # Education Amendment Act 1952
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecbbb8bb7b1753ff3cb309369945ffb5300e5d71/39-education-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/39-education-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1166cae43b52c843271b2b1bc60729623b9ebde2/39-education-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/39-education-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/39/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f90e94ef6c855601002dc63ffc64a6935f4ea173/act/public/1952/39-education-amendment-act-1952.md) | first version |  |
+| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25827ba86f8e311cb9bea025b5e1642e7cd64bba/act/public/1952/39-education-amendment-act-1952.md) | first version |  |

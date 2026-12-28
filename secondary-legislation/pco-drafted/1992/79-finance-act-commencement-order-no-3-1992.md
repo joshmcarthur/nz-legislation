@@ -1,6 +1,6 @@
 # Finance Act Commencement Order (No 3) 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/95c3f8d406b1928aa38d4b433b48d4222c925805/79-finance-act-commencement-order-no-3-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c5f93b8a24126a985482126ff1ca9c6553a33d5/79-finance-act-commencement-order-no-3-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/79/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1992/79** · Ended on 3 June 2017. Not on `main` · The Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95c3f8d406b1928aa38d4b433b48d4222c925805/79-finance-act-commencement-order-no-3-1992.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c5f93b8a24126a985482126ff1ca9c6553a33d5/79-finance-act-commencement-order-no-3-1992.md) | first version |  |

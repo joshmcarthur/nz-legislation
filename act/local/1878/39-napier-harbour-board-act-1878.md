@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40563989f91177bb89475e8c4cd7a7812445a40e/act/local/1878/39-napier-harbour-board-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40563989f91177bb89475e8c4cd7a7812445a40e) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77d7762e227a7247d4a461a4dc0cf0a31847fb5d/act/local/1878/39-napier-harbour-board-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f1a749260f6cf1beb9c8078b46b3013735b9a8fa..03622b8f879e165f322b01d4a7b4c4e375e55a03) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3aaee9dc6be34ee76161211ad1d9f0624552587/act/local/1878/39-napier-harbour-board-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3aaee9dc6be34ee76161211ad1d9f0624552587) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64e0468d637df43bcae6012ee3bb2ec38ef8e190/act/local/1878/39-napier-harbour-board-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc29ba4c272e3a35b41ec8602c0ea20dd2cbd925..ca37a40514cb3db12198b5950a7b71575279ade0) |

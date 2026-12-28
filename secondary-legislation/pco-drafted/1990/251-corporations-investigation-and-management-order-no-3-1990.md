@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/103325d71a49c615f30f53f57eb54d4426e9dd30/secondary-legislation/pco-drafted/1990/251-corporations-investigation-and-management-order-no-3-1990.md) | first version |  |
+| 19 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edf97dcbffbd9277183af1bfeb9631e4f07957d8/secondary-legislation/pco-drafted/1990/251-corporations-investigation-and-management-order-no-3-1990.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c014c8a75161a487e8a77dc989b97d2b21badcf2/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c014c8a75161a487e8a77dc989b97d2b21badcf2) |  |
-| 18 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e8f1075c17745e1d9070e6a0379abc0e86fa1d0/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc3c8fa3588ff86b5b245b002209d363d396ac47..30276a1996fb31338eefff91fed1f307629a2263) |
+| 18 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf9847a11603ce9be035af63503fae90e034015e/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf9847a11603ce9be035af63503fae90e034015e) |  |
+| 18 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53033523e049198a6f1642664c49819faa0b9cee/act/public/2026/63-india-export-quotas-apples-kiwifruit-and-manuka-honey-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb3f2d583415fb4bbb442f5be3c2311e44061588..d8b6b1e5554ea5451c335d28be42e84a675a88e5) |
 
 ## What this law changed (2)
 
-- 22 October 2026: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a090db971d3bf2ca16c17bc52d2dbddee89bb39))
-- 22 October 2026: [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fb3d83892b4b246a9c4e7bcf899bb881d726220))
+- 22 October 2026: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d12c1d2b6f1e604cba34e5f45e82bf9549eb2af))
+- 22 October 2026: [Kiwifruit Export Regulations 1999](../../../secondary-legislation/pco-drafted/1999/310-kiwifruit-export-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0a7751fee429b351aeebd62553a7eca0e81c07c))

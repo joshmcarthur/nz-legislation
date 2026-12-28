@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5617dfa8c8c6c6709c36ea79af01d9896077222e/secondary-legislation/pco-drafted/2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bb72d2180d95ac15e9d267b593c0e5c5769c69e/secondary-legislation/pco-drafted/2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6a5c4396e7fa8877daf5959142310d92265bbfb/act/public/2004/18-radio-new-zealand-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6a5c4396e7fa8877daf5959142310d92265bbfb) |  |
-| 5 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c84a6dedd2234f6778763b584e4fdb0d376efde/act/public/2004/18-radio-new-zealand-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/582b0bf9f2e09135dc89fe3f2e96e225b46392e1..1a67b3550c7d0bdce667f0c94f261139c192c475) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08b177118a3e960fcd9f60cadffbce145a5396eb/act/public/2004/18-radio-new-zealand-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/08b177118a3e960fcd9f60cadffbce145a5396eb) |  |
+| 5 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cce71ba245e5d2cf5b40c4de8f41fce5adba971/act/public/2004/18-radio-new-zealand-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/069dd8cf6b2693c680e44dddcb67cf05d7629de9..3e159cc7728a547f9378a19199d62638d0f84892) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Radio New Zealand Act 1995](../../../act/public/1995/52-radio-new-zealand-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d7ccba424902331ddf050bb26997e8377eb0c69))
+- 25 January 2005: [Radio New Zealand Act 1995](../../../act/public/1995/52-radio-new-zealand-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a246c5b2a83094226f4b81b98afab9e375c82ac))

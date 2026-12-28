@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5776b39576769c301a4349b5af0282328667c58a/act/public/2004/60-chatham-islands-council-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5776b39576769c301a4349b5af0282328667c58a) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/985f28256380d01f038a281a0de40a0f599b8429/act/public/2004/60-chatham-islands-council-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26487282febb545c8596d0afec6e48602e646346..2ad0fc449e125dd652fc86f4c5374f102217becc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dcdfba1a1e64becd69d982feb3089ef974b6130/act/public/2004/60-chatham-islands-council-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8dcdfba1a1e64becd69d982feb3089ef974b6130) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0945ef2ec02043b3225e8fedf8ced7db208e98aa/act/public/2004/60-chatham-islands-council-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d68037cfafb98fc272ec3ac5906a81b154047f1..034495f618aa6a6814037369bb4c4defae7f254f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Chatham Islands Council Act 1995](../../../act/public/1995/41-chatham-islands-council-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6453ab81dc1345daf8cac85a35d7fcbe56c70508))
+- 3 September 2007: [Chatham Islands Council Act 1995](../../../act/public/1995/41-chatham-islands-council-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cc486a29c822e96682bb75b9a41ed9e905f4940))

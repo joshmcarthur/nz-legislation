@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4053a536f6e8e56e87131a53fd493b5b58619c38/act/public/2003/82-local-government-official-information-and-meetings-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4053a536f6e8e56e87131a53fd493b5b58619c38) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44779032355a7f4b182e4b5af1019fd66957fd12/act/public/2003/82-local-government-official-information-and-meetings-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/605585688b8acfdd8a5a08993a6f7d709c0a6b37..d9f80c97bbf67a2414bdc9bcc693faa9a50f2cc9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e6a2a12b9ec79fe3ba4d0bff9468ea3cfe589a9/act/public/2003/82-local-government-official-information-and-meetings-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e6a2a12b9ec79fe3ba4d0bff9468ea3cfe589a9) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64fc0e5b44e62873d829ff82853868b1af3f8bbc/act/public/2003/82-local-government-official-information-and-meetings-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0cc8fb0f8e8fba4b8f0e2719a9dbe3710423642..d23d7cfafd74bcdebad70b3217727e03a101ed57) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae327cef322ce9995e13d912b0f53262a96c2043))
+- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39c17f62be95ac4c0e1567a2858d3e83e682789f))

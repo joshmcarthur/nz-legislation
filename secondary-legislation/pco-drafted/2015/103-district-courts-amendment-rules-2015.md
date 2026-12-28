@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c8d530f7d27f3a4d9933737340ed23ca92917ec/secondary-legislation/pco-drafted/2015/103-district-courts-amendment-rules-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/224d7d9c05830606f09e69e107aa673804a842f2/secondary-legislation/pco-drafted/2015/103-district-courts-amendment-rules-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2015: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1281908dbfc1dc0b58fec4896df2fc4ce6dc978d))
+- 1 July 2015: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0698534f7a00148605a9b5d7378da138e85f4236))

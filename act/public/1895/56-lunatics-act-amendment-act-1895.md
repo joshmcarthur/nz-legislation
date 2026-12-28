@@ -1,6 +1,6 @@
 # Lunatics Act Amendment Act 1895
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2ff9f1c6288cecac6261f25b38658acdba77ed54/56-lunatics-act-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/56-lunatics-act-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c9d984ecdf7b0d705a3efd9e9d31804688a85d0/56-lunatics-act-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/56-lunatics-act-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/56/en/latest/) · [All legislation](../../../README.md)
 
 **1895 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee7d732566455edae6c74b02eca5c9ffd2234d37/act/public/1895/56-lunatics-act-amendment-act-1895.md) | first version |  |
+| 31 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84b735bc1dd10bf9c265a7267c9c021d7f895a35/act/public/1895/56-lunatics-act-amendment-act-1895.md) | first version |  |

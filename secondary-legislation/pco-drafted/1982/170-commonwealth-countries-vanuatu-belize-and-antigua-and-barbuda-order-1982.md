@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34761268a172a5e726f11e9dacc2cc61394e574c/secondary-legislation/pco-drafted/1982/170-commonwealth-countries-vanuatu-belize-and-antigua-and-barbuda-order-1982.md) | first version |  |
+| 15 July 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56f3d5a974a8124a21fbe127644abf2eb08d8b4e/secondary-legislation/pco-drafted/1982/170-commonwealth-countries-vanuatu-belize-and-antigua-and-barbuda-order-1982.md) | first version |  |

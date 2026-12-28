@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bc0067a25d90f3700172743f91b6afc6a39abbd/act/public/2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6bc0067a25d90f3700172743f91b6afc6a39abbd) |  |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34d1d42c0733766c97b95c9f3c20cbdbf6adfa50/act/public/2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4063fdc2048c8f17998669be90b9a9c98a4e637..9b36327ae16e598323de1f09609cd8e5c468982a) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/13c7117dd8d64a71326b04f3e18e2d6dd3d10991/act/public/2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13c7117dd8d64a71326b04f3e18e2d6dd3d10991) |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c619d4fa730532249dd8f5415687944184eb378/act/public/2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a870ccd4e6e7a1c88710823d78730fd6d92e494d..88548f421b7e0a1bd32df8308c52f80298ba873d) |
 
 ## What this law changed (1)
 
-- 20 April 2010: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27e4221d1143603acb8180c57392a35d5b1df18e))
+- 20 April 2010: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c51906a792053511ef57013d3f32d56a6d65d09f))

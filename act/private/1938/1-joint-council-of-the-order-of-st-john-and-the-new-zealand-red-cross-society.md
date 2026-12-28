@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca7254f6e88e40a30f5241afe1f06f3622c28e5f/act/private/1938/1-joint-council-of-the-order-of-st-john-and-the-new-zealand-red-cross-society.md) | first version |  |
+| 1 December 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a44ba2f895ce2c2d983fcb64de9ca938e378fb4/act/private/1938/1-joint-council-of-the-order-of-st-john-and-the-new-zealand-red-cross-society.md) | first version |  |

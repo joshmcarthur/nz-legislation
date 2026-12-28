@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5af861631dfc494d0a7803a5ef539083f1d7f0c/secondary-legislation/pco-drafted/2009/81-family-courts-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/728bd9998b662227a932d55798a0a19987171c53/secondary-legislation/pco-drafted/2009/81-family-courts-amendment-act-2008-commencement-order-2009.md) | first version |  |

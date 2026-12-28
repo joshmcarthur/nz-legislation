@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b4141d660d06aba3aa542905121b8e74a2b2be0/act/public/1998/79-crimes-amendment-act-no-2-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b4141d660d06aba3aa542905121b8e74a2b2be0) |  |
-| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb93313bc556acdee04b9c5947bbed96a31a91f5/act/public/1998/79-crimes-amendment-act-no-2-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a18ddb026c618cd97fa5bc9cd6f2ca327949fba..db5e207987570065faf70db849be619819613592) |
+| 3 September 2007 | [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/28e864c690093b45c120c4996186b5a228d9a9f8/act/public/1998/79-crimes-amendment-act-no-2-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28e864c690093b45c120c4996186b5a228d9a9f8) |  |
+| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9f3fbad57d97f9abb31206813b071f6490d2688/act/public/1998/79-crimes-amendment-act-no-2-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26d7a4be9422b24ace292b431cf73f941f617241..cd3e2e59ea2e0b89d76ca4099a2c44a274c3c0d2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8a6c2c92c33144e773ed2dff6ee7d255a5ffef))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))

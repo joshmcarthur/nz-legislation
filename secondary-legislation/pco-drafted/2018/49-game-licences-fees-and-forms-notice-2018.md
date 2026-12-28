@@ -1,6 +1,6 @@
 # Game Licences, Fees, and Forms Notice 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72e63551a7592fc09b0082527a4dd87af642d5a0/49-game-licences-fees-and-forms-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5a1d7fb10398af9fbb158999fb49532d85ab5d2e/49-game-licences-fees-and-forms-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/49/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/49** · Ended on 4 May 2019. Not on `main` · Department of Conservation
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e63551a7592fc09b0082527a4dd87af642d5a0/49-game-licences-fees-and-forms-notice-2018.md) | first version |  |
+| 4 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a1d7fb10398af9fbb158999fb49532d85ab5d2e/49-game-licences-fees-and-forms-notice-2018.md) | first version |  |

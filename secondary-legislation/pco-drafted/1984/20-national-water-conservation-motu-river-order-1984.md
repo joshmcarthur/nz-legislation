@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 February 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d59a11e3fe06cfbc9e0d97e836ba544f3dd17c81/secondary-legislation/pco-drafted/1984/20-national-water-conservation-motu-river-order-1984.md) | first version |  |
+| 10 February 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dad3ab0773b472b40660062f214f99a751315d0d/secondary-legislation/pco-drafted/1984/20-national-water-conservation-motu-river-order-1984.md) | first version |  |

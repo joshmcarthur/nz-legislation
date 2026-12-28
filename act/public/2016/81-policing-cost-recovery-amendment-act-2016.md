@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ef7009c6770d47708d58092359da4f26b9e9647/act/public/2016/81-policing-cost-recovery-amendment-act-2016.md) | first version |  |
+| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5ceb2daca27e8fbfaf400c95d1c52528981027d/act/public/2016/81-policing-cost-recovery-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 November 2016: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33a14f268a67e42dfb399195ee222ba19ff909d4))
+- 8 November 2016: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c20233c78a570643ba5911389a45de3f4f976266))

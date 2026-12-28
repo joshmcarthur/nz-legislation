@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62f23f56c8fd49a539e0b34776db4e119b03a4f7/secondary-legislation/pco-drafted/2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1136d5aeaa43e07536e5dacfee751338fdd784e3/secondary-legislation/pco-drafted/2026/312-residential-care-and-disability-support-services-exempt-assets-and-incomelake.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 December 2026: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7815f3bebd949f1f596db9047166ebe2f303c440))
+- 7 December 2026: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dbdc988f9918d94fe00922c7d538fbbd9d55e16))

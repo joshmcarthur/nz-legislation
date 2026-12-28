@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9699a572f87bea94c5c074ce6a706bae16b67a73/secondary-legislation/pco-drafted/2014/253-electricity-safety-amendment-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c9fdc5a358973914ad69d6bedd57bb8e22a9e02/secondary-legislation/pco-drafted/2014/253-electricity-safety-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f25095a0e646e5d3bc9a2c6bfd2cd7b1bdeaad5))
+- 1 August 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/178ad888fab6d621ef46bb883b73c3a6ce6696b5))

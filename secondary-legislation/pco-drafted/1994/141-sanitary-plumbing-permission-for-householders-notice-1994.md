@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cc35467fd716f4efc37bfc6f6d5173d53162802/secondary-legislation/pco-drafted/1994/141-sanitary-plumbing-permission-for-householders-notice-1994.md) | first version |  |
+| 8 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aa17817edeb3251137c13fd9285767f0cdac580/secondary-legislation/pco-drafted/1994/141-sanitary-plumbing-permission-for-householders-notice-1994.md) | first version |  |

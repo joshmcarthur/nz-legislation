@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e16b6f94afa7385906421a229b5b3ec46d14a52/secondary-legislation/pco-drafted/2025/66-medicines-designated-prescriberpodiatrists-regulations-2025.md) | first version |  |
+| 14 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3128c8c025dbf7066ede6f0fce2d35be50370b3/secondary-legislation/pco-drafted/2025/66-medicines-designated-prescriberpodiatrists-regulations-2025.md) | first version |  |

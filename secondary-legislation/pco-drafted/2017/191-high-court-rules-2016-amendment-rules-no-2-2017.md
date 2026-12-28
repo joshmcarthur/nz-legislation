@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c981513adcc325de15e938c30f99c02e37be82b/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c981513adcc325de15e938c30f99c02e37be82b) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7a634b466d9ab6bf8cd5509186cdc2b6bccc223/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9845b5cdcf50375a8115c0e367214c6707d7055f..c242f9b1a7a130289414cbaabb28dab819120b7d) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31647ba84a83193f80cc9a74b2804c5de9adfd3f/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31647ba84a83193f80cc9a74b2804c5de9adfd3f) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01eff20294a1848f6853f3efa6ef23117e558a4b/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f90b635b9a772ce114c7a8baed64e785f0eecf4..c63b3544058d00c822d229da0692725fb33a85b1) |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6083e4717cf457b65f0ba726450aa66632555aa3))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce6115fa8325f3cf24bee41c0dec741dd4d54302))

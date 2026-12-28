@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4ef4315acfb71a6b7db5b6a87d7b4ded8b395db/secondary-legislation/pco-drafted/1988/71-auckland-airport-vesting-order-1988.md) | first version |  |
+| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b03cbb5d0e4df5cc399190bdb9837ba7f3b2217/secondary-legislation/pco-drafted/1988/71-auckland-airport-vesting-order-1988.md) | first version |  |

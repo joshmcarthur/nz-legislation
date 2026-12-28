@@ -1598,7 +1598,7 @@
 | [Fisheries (Recordkeeping) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/285-fisheries-recordkeeping-amendment-regulations-2004.md) | SR 2004/285 | 1 | 2007-09-04 | yes |
 | [Fisheries (Recordkeeping) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/320-fisheries-recordkeeping-amendment-regulations-2005.md) | SR 2005/320 | 1 | 2007-09-04 | yes |
 | [Fisheries (Recordkeeping) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/37-fisheries-recordkeeping-amendment-regulations-2025.md) | SL 2025/37 | 1 | 2025-03-10 | yes |
-| [Fisheries (Recordkeeping) Regulations 1990](../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) | SR 1990/219 | 8 | 2025-04-10 | yes |
+| [Fisheries (Recordkeeping) Regulations 1990](../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) | SR 1990/219 | 9 | 2025-04-10 | yes |
 | [Fisheries (Registers) Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/319-fisheries-registers-amendment-regulations-no-2-2005.md) | SR 2005/319 | 1 | 2007-09-04 | yes |
 | [Fisheries (Registers) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/273-fisheries-registers-amendment-regulations-2002.md) | SR 2002/273 | 1 | 2007-09-03 | yes |
 | [Fisheries (Registers) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/356-fisheries-registers-amendment-regulations-2004.md) | SR 2004/356 | 1 | 2007-09-04 | yes |

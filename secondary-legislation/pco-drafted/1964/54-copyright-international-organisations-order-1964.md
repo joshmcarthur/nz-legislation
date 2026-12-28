@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79eddf6ba77e8a805ae0bd7505dc3a4b4d526010/secondary-legislation/pco-drafted/1964/54-copyright-international-organisations-order-1964.md) | first version |  |
+| 1 January 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db1fb6c5e423a0c9971b43dbff93db131795cb02/secondary-legislation/pco-drafted/1964/54-copyright-international-organisations-order-1964.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a33635645f1982ebd7fd98f949dde8df471c1128/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a33635645f1982ebd7fd98f949dde8df471c1128) |  |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a4129eae38eebd400be6f1e6c74615c5792524c/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d18f459b60edc9edb4504d7d9a2abf96768abf4..52ec2d57b9c6aa0a7bccc0ecc7bc40206148bf06) |
+| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ac54c521e6f532834ce071c442b02b16ce55ac6/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ac54c521e6f532834ce071c442b02b16ce55ac6) |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d00834fce43b2d4abb34ee45346c0166e47c7b2/secondary-legislation/pco-drafted/2024/180-land-transport-towage-fees-notice-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccb37aafcc7c214a8c416c9a41dd03700ae034ee..300c6e0611998d7fee6a99205cb1460827a5778f) |

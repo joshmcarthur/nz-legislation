@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/281b73cb08c4dc7e08cb6983814b61642fc473df/secondary-legislation/pco-drafted/2006/130-local-government-canterbury-museum-trust-board-exemption-order-2006.md) | first version |  |
+| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3574491be9c205992c356ce8f45361b190e802c7/secondary-legislation/pco-drafted/2006/130-local-government-canterbury-museum-trust-board-exemption-order-2006.md) | first version |  |

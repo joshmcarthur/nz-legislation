@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0191c8e07f634d6bb7f9d51addf30b53b6ce6fbc/secondary-legislation/pco-drafted/2012/352-fisheries-infringement-offences-amendment-regulations-2012.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/519b9cd84fb4d38912574a28c1929a5085a44a2f/secondary-legislation/pco-drafted/2012/352-fisheries-infringement-offences-amendment-regulations-2012.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/feabe287bf912dbf6f7090da4183376f3727b984/secondary-legislation/pco-drafted/2015/318-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | first version |  |
+| 10 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/add4c670d117e27d55edec24d1e06b51cd66a620/secondary-legislation/pco-drafted/2015/318-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | first version |  |

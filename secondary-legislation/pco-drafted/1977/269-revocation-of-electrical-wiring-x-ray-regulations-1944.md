@@ -1,6 +1,6 @@
 # Revocation of Electrical Wiring (X-Ray) Regulations 1944
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d61ffa7a4f4b22ff71486e1ef7455d9904308fc/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/269/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7fd9d8c39717aa62596d0fc0bb0917b5789a05ac/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/269/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1977/269** · Ended on 6 November 2008. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d61ffa7a4f4b22ff71486e1ef7455d9904308fc/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fd9d8c39717aa62596d0fc0bb0917b5789a05ac/269-revocation-of-electrical-wiring-x-ray-regulations-1944.md) | first version |  |

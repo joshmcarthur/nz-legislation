@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87301c585d46cbcfefb394cf55768b7c8de4e025/secondary-legislation/pco-drafted/2008/362-notice-of-scopes-of-practice-and-related-qualifications-amendment-notice-2008.md) | first version |  |
+| 26 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de42771177801f3c7340dc146d23455ab8fe5364/secondary-legislation/pco-drafted/2008/362-notice-of-scopes-of-practice-and-related-qualifications-amendment-notice-2008.md) | first version |  |

@@ -1,6 +1,6 @@
 # West Coast Settlement Reserves Amendment Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11f2e85e5caff6e992d8a51ed362c34d9f95055c/33-west-coast-settlement-reserves-amendment-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/33-west-coast-settlement-reserves-amendment-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4d2bb0b8efc748ac7ba824ec76ed7629db3aee6e/33-west-coast-settlement-reserves-amendment-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/33-west-coast-settlement-reserves-amendment-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/33/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f45634a17c3746b61ce154fac2c70b9f5cd2b272/act/public/1923/33-west-coast-settlement-reserves-amendment-act-1923.md) | first version |  |
+| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dbe99a61cfcba3e751b35766267f082ed1d5318/act/public/1923/33-west-coast-settlement-reserves-amendment-act-1923.md) | first version |  |

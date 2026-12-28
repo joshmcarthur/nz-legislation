@@ -1,6 +1,6 @@
 # Christchurch District Drainage Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65ebdb631ca45ae0659ca52690b8b5362128515e/14-christchurch-district-drainage-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/14-christchurch-district-drainage-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c10df4cae653f0a14d9c25686308f4025fc5e71/14-christchurch-district-drainage-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/14-christchurch-district-drainage-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/14/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7755cbc0fb78c662e3590f462d6722b0e69a8e72/act/local/1967/14-christchurch-district-drainage-amendment-act-1967.md) | first version |  |
+| 6 October 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f97149352a6dd2a1ecf2d3bc4e0ac3c8e7fc499/act/local/1967/14-christchurch-district-drainage-amendment-act-1967.md) | first version |  |

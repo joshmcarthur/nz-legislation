@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1e3857d20e74e9e983667d3d019a9c2e0182181/secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03f34d59f7d56e26645ed848b83730c41f1c4458/secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f03a739213f634fe0f51cb378739f8ce863ae850))
+- 1 January 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/add9b9edcbcf351debbd4b4ab31979cb468ff13a))

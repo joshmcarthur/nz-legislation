@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8c2dbeb7fd3d8b27d0f2e6b266fc303d4cbccc8/secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md) | first version |  |
+| 14 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8556e4ef217350ccc60a5236d537d38247fe2721/secondary-legislation/pco-drafted/2011/413-criminal-procedure-act-commencement-order-2011.md) | first version |  |

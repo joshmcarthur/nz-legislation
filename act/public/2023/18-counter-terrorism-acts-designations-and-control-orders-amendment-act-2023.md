@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b83ac735c52f54c120e3f0816c023b5ffab0994/act/public/2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md) | first version |  |
+| 9 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db80b750edb9e4e8e1d762f96503ca71dd02b01a/act/public/2023/18-counter-terrorism-acts-designations-and-control-orders-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (4)
 
-- 10 May 2023: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ab7f245a6898d61c4d25ae959e55f4e9c53de38))
-- 10 May 2023: [Terrorism Suppression (Control Orders) Act 2019](../../../act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58c755132c6ea0ef45bfb7d1d248a2ca99176217))
-- 10 May 2023: [Security Information in Proceedings Act 2022](../../../act/public/2022/71-security-information-in-proceedings-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/013a46368c2e954e17431e095e6c089af0df7088))
-- 10 May 2023: [Security Information in Proceedings (Repeals and Amendments) Act 2022](../../../act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f387cb55368d3bc74c1a97414d0f403a2a0cca5))
+- 10 May 2023: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a4c3435df33533280b62aa563b0d1a1a21c4d84))
+- 10 May 2023: [Terrorism Suppression (Control Orders) Act 2019](../../../act/public/2019/79-terrorism-suppression-control-orders-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/629dcb95a840799f35ec5d02dcc5774a7a803bd8))
+- 10 May 2023: [Security Information in Proceedings Act 2022](../../../act/public/2022/71-security-information-in-proceedings-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c3844a38c19c6dcd6297241e752188db7905033))
+- 10 May 2023: [Security Information in Proceedings (Repeals and Amendments) Act 2022](../../../act/public/2022/72-security-information-in-proceedings-repeals-and-amendments-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0a84fb4ebccffc23a93f197f839794c33af5a64))

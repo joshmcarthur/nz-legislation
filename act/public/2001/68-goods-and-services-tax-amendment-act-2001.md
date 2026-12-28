@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b732941dda047ce23290221bf4df8ddef101cc31/act/public/2001/68-goods-and-services-tax-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b732941dda047ce23290221bf4df8ddef101cc31) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9d6c1d431fa898ff304e8c6548c09afa70ff440/act/public/2001/68-goods-and-services-tax-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6946558435ace592d3ec8006822697814fd9b236..7af8486cfe1ab5f804bdfe99f673c40597adad24) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d91639acb27f2d1b892d6eda949e79314874e97c/act/public/2001/68-goods-and-services-tax-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d91639acb27f2d1b892d6eda949e79314874e97c) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acb3b7d46b43b64a72505a3d6a02d88ddd3292aa/act/public/2001/68-goods-and-services-tax-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f21a5c7aaf186abc3c60c2699256988f787dbe99..b3b68bee06b51479b34e1784cface47d2d695950) |

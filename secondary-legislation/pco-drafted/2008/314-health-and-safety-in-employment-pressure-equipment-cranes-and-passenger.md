@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbc83d4aa0d2fa8fa9c0a9e672942d53278c65cb/secondary-legislation/pco-drafted/2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) | first version |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abcc33ba1abeb54b77b79d72e7fda950731f2f6f/secondary-legislation/pco-drafted/2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2008: [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa7b854eb7a785fa8d1d3f8c6579f805ec83bd71))
+- 16 October 2008: [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05b514151b5ebe88755a7ce5a30b0ab54347a3a4))

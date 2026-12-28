@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1325b0472c45cb927aad1ad4a02a03c80041a514/secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md) | first version |  |
+| 29 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fe15203201263d87ff7d341de4ecd98fdab1818/secondary-legislation/pco-drafted/1970/208-wildlife-order-no-2-1970.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/221e65f9eb7063db577144d8c72b9a3104711502))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a94c2830f7725bf1c37d42e03880eec4d5f2e295))

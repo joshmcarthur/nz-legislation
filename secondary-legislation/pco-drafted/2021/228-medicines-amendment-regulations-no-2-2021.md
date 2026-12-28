@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/037ffddb779b5e2d02cb3d73e42373268d99749c/secondary-legislation/pco-drafted/2021/228-medicines-amendment-regulations-no-2-2021.md) | first version |  |
+| 30 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5a378068dee688d007e853262eb10e5670bd776/secondary-legislation/pco-drafted/2021/228-medicines-amendment-regulations-no-2-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b7e098c8e03f8eb21582d81c0ae2baf7fcb93da))
+- 1 September 2021: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5762d8680abd677c2e0f8b2c3b2d5e1b9347a47e))

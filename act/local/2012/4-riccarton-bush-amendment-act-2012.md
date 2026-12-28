@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47b2e0822f3fbe62fe5e4ca67d16a417a974be3e/act/local/2012/4-riccarton-bush-amendment-act-2012.md) | first version |  |
+| 13 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f31a29a31a6fa54c6c58fdefed7cb33d3b6f38da/act/local/2012/4-riccarton-bush-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 November 2012: [Riccarton Bush Act 1914](../../../act/local/1914/15-riccarton-bush-act-1914.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46c72a3c62484d9427a980406673886150942290))
+- 14 November 2012: [Riccarton Bush Act 1914](../../../act/local/1914/15-riccarton-bush-act-1914.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137f5e2ab96cfe8b7790716cad23180248a4a5a1))

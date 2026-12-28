@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39b5f390057218f63c0d0b70b22f935484d3354/act/local/1935/10-napier-foreshore-extension-act-1935.md) | first version |  |
+| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08a7053f6b6fc08eb9b1eb9707a181f289da1fb0/act/local/1935/10-napier-foreshore-extension-act-1935.md) | first version |  |

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be83a3c461f6bf29263bb895a87f7f9dc1d5ec12/act/public/2026/69-policing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be83a3c461f6bf29263bb895a87f7f9dc1d5ec12) |  |
-| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/940ad23ee8be7e5c6e8b3b2633c9b8f595a6a66a/act/public/2026/69-policing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffe55e522c4f2df2f59c17da0a5ef83d892d11b1..cc58f3f2b43e370b2f7fba5d6a83edf012adef39) |
+| 25 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e12117ed4bce4d4ca9518b15397f52366f04b422/act/public/2026/69-policing-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e12117ed4bce4d4ca9518b15397f52366f04b422) |  |
+| 25 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/068692da6f25b1fa0bf23037e16228dfb18c002f/act/public/2026/69-policing-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0144c15e31d4150600d4c7a718a82de5e6efe0ac..d66a9d5979fc8d1aae76fd534e087deb543ccf9f) |

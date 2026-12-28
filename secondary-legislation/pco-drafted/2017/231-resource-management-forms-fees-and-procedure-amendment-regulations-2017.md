@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3132db3385bfaad179d4824782a8fb5575230b9/secondary-legislation/pco-drafted/2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1dc92bb42971598d822caf982cdda3faa72e733/secondary-legislation/pco-drafted/2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (2)
 
-- 14 September 2017: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab0e081065d52ff95b4c05334a60da14cadbcdff))
-- 18 October 2017: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a778676228bc3d470d7a78b3f05002fb622d73bc))
+- 14 September 2017: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e389a1ad5b91630fdcae59e6fcd9125a2111090))
+- 18 October 2017: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2fc0bd353fc5b0814229a0713b4d4e02d53eb0d))

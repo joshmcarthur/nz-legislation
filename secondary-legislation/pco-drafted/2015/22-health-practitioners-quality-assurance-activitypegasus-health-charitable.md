@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity—Pegasus Health (Charitable) Limited) Notice 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b830d02d58f8dbdefb56afb420a55b13d54a6272/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/828d1c885bc99893b73afd5a0d1d27cb5f845c21/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/22/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/22** · Ended on 3 February 2020. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b830d02d58f8dbdefb56afb420a55b13d54a6272/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) | first version |  |
+| 3 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/828d1c885bc99893b73afd5a0d1d27cb5f845c21/22-health-practitioners-quality-assurance-activitypegasus-health-charitable.md) | first version |  |

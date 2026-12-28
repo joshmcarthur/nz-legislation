@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f0de35ce6cca28aa0d8252456c581e53e66c3aa/secondary-legislation/pco-drafted/2026/52-infrastructure-funding-and-financing-te-awa-lakes-project-levy-order-2026.md) | first version |  |
+| 23 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d7004c1be3cb069fa7fa9085c6f6055fde9137b/secondary-legislation/pco-drafted/2026/52-infrastructure-funding-and-financing-te-awa-lakes-project-levy-order-2026.md) | first version |  |

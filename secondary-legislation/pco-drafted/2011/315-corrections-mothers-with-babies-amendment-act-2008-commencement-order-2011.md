@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d81ba7b09ec6d02533e4dc66394f9625daca6ba/secondary-legislation/pco-drafted/2011/315-corrections-mothers-with-babies-amendment-act-2008-commencement-order-2011.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d98c8def152f28e97136e6bfa4404923c01ff6f/secondary-legislation/pco-drafted/2011/315-corrections-mothers-with-babies-amendment-act-2008-commencement-order-2011.md) | first version |  |

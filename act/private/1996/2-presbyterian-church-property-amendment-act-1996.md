@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca3e43685337a54503cf44adc4994a462d18c3c9/act/private/1996/2-presbyterian-church-property-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca3e43685337a54503cf44adc4994a462d18c3c9) |  |
-| 24 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/703cbe329689f0214fbb6db7a0ca5beb90d0345b/act/private/1996/2-presbyterian-church-property-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a722d613939239d2692e198ae03f756b99ba252f..d953aff89b72a2631f5c2308ab7a27f2dfc2c135) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d74e724cb7f8bc8a70e6fa798f8e566492de3a19/act/private/1996/2-presbyterian-church-property-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d74e724cb7f8bc8a70e6fa798f8e566492de3a19) |  |
+| 24 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f72244601b91954508dcbe09e4fc3ec1cb54ed7/act/private/1996/2-presbyterian-church-property-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f91b137c6012d08ed32653834ee7ac96b3e6072..d4feff72d9c33e79911aa10e922efb89a6be5c34) |
 
 ## What this law changed (2)
 
-- 24 April 1996: [Presbyterian Church Property Act 1885](../../../act/public/1885/33-presbyterian-church-property-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/394528b1de6862fde1913f449d1d9759b308f0db))
-- 24 April 1996: [Presbyterian Church Property Act 1885](../../../act/public/1885/33-presbyterian-church-property-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/394528b1de6862fde1913f449d1d9759b308f0db))
+- 24 April 1996: [Presbyterian Church Property Act 1885](../../../act/public/1885/33-presbyterian-church-property-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a26e2d8a4683b21b18885f88a1e5a2b175b49f66))
+- 24 April 1996: [Presbyterian Church Property Act 1885](../../../act/public/1885/33-presbyterian-church-property-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a26e2d8a4683b21b18885f88a1e5a2b175b49f66))

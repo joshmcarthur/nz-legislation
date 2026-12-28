@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f740ae589a4d0f7d552d2aac5d5682745ef868c0/secondary-legislation/pco-drafted/2000/188-telecommunications-network-operators-order-2000.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93f829eb500341246faf82df84692af3d8f2fddf/secondary-legislation/pco-drafted/2000/188-telecommunications-network-operators-order-2000.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eedb6652cd2ca1415b8d1e28a0aceb8dfd350b86/act/public/2008/53-electricity-amendment-act-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/762ce0349b3a058d514d77010c335c4ac3fd4ee2/act/public/2008/53-electricity-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 July 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/033c28beda4718c5db94a075a8fcea5230529d93))
+- 29 July 2008: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8141fdd59222363e062813369de49f656c6d8af6))

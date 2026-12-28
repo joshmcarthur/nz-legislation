@@ -1,6 +1,6 @@
 # Auckland Mechanics Institute Site Sale Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/727116f023372291f1725dbf7f1786e7058e7d24/60-auckland-mechanics-institute-site-sale-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/60-auckland-mechanics-institute-site-sale-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/60/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fcd303604758a13dd3b0422027da914bf3620f29/60-auckland-mechanics-institute-site-sale-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/60-auckland-mechanics-institute-site-sale-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/60/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 60** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76f9220c2bf7cff04f7c0ba011d8fe03c15dab43/act/public/1872/60-auckland-mechanics-institute-site-sale-act-1872.md) | first version |  |
+| 21 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d4ed30177f442845f0b0ee7ca9d53fbd6a2fdd/act/public/1872/60-auckland-mechanics-institute-site-sale-act-1872.md) | first version |  |

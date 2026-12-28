@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58a8e9d0a8849f978f25f0f63e09d44db2f3b6d3/act/public/2023/38-fuel-industry-amendment-act-2023.md) | first version |  |
+| 26 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0d246d9d81dd66caf37907346cca6f102569885/act/public/2023/38-fuel-industry-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 July 2023: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a929b935fc339b85418f5a48f995dac6e056ff19))
+- 27 July 2023: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7130bceb8e0b348f739035c2dfe4530a6564f978))

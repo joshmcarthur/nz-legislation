@@ -1,6 +1,6 @@
 # Securities Act (Foodstuffs South Island Limited) Exemption Notice 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c4de790691725907bd0b66d93fcede82a5cad42/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/304/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b46ec5812de8b60eff34737e52048764bc04b53/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/304/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/304** · Ended on 1 October 2012. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c4de790691725907bd0b66d93fcede82a5cad42/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) | first version |  |
+| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b46ec5812de8b60eff34737e52048764bc04b53/304-securities-act-foodstuffs-south-island-limited-exemption-notice-2002.md) | first version |  |

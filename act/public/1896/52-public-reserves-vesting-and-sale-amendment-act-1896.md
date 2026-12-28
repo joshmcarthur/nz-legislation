@@ -1,6 +1,6 @@
 # Public Reserves Vesting and Sale Amendment Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81e5681be7cc98f550f6ed2d125ed21ae4622b4f/52-public-reserves-vesting-and-sale-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/52-public-reserves-vesting-and-sale-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3449e2b796cbe11fb0f5e7cb4d452673d0e53d77/52-public-reserves-vesting-and-sale-amendment-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/52-public-reserves-vesting-and-sale-amendment-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/52/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/decfa322d33a7505760fea7741d7b1840250ee40/act/public/1896/52-public-reserves-vesting-and-sale-amendment-act-1896.md) | first version |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c997e1d39e2911c0327a01cc61dad01686bae092/act/public/1896/52-public-reserves-vesting-and-sale-amendment-act-1896.md) | first version |  |

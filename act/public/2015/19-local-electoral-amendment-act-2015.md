@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f26f338bd8ae849128f7974ce1f5f223917f8a53/act/public/2015/19-local-electoral-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df027111472addeca966d9e392113c20f6084440/act/public/2015/19-local-electoral-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4c68b5b8f8e1158d8201b9a90771cfd66e1e992))
+- 26 March 2015: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b92bed39096a48ddd0d2ac9c0cffbf36c6c4a7d))

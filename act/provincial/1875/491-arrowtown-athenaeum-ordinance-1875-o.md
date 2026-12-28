@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/598c341bc70156c2925916f3c1b521b293f59b5c/act/provincial/1875/491-arrowtown-athenaeum-ordinance-1875-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3abbf25a5154ee2346b437b76278b7f0e7111fdb/act/provincial/1875/491-arrowtown-athenaeum-ordinance-1875-o.md) | first version |  |

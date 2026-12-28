@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00d2635c39dcc35421fc567ba01954320c17d40f/act/public/2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md) | first version |  |
+| 18 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5593a6542a9b67fe461f65baa2e4f7848316f715/act/public/2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md) | first version |  |
 
 ## What this law changed (3)
 
-- 18 February 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb41fbb23e8377ea4bce3b2315356e34bdf44aca))
-- 18 February 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05f4f7f480917cab87bf0775bf877c4f6a72fe66))
-- 1 April 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44074975ad0f972a70fbc99396ef84dfe98d7305))
+- 18 February 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cfb0f7455aa8ed9220a34d3d51c270289149fbe))
+- 18 February 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d92827ece10f5ec5cb916607bef169c2eecf2804))
+- 1 April 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/950b249d0f4166ffd1a1a716e9d7b64a3837546b))

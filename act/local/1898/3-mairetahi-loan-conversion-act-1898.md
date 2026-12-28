@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/842e9938ec7afaf4943b5c5448ee2d786d1fc07e/act/local/1898/3-mairetahi-loan-conversion-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/842e9938ec7afaf4943b5c5448ee2d786d1fc07e) |  |
-| 31 August 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7288ce7c0ef2b324254250240cc0a2c6d12be897/act/local/1898/3-mairetahi-loan-conversion-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d76233bd53f2f65dd8298a6bfa50122b3fed29cc..004ec9246bf5017f614097ac36eb2f351843c694) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbd86afcb2798cf63be287292886b79b479897de/act/local/1898/3-mairetahi-loan-conversion-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dbd86afcb2798cf63be287292886b79b479897de) |  |
+| 31 August 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d362861383be760e56e1e63cefe17abc4fa8f1b/act/local/1898/3-mairetahi-loan-conversion-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8fd1cfaa3d6337a31fe53fefa590261a915ed75d..617107e96bad1a3ffb78cda9671489cee1ab15a8) |

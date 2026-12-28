@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/140bbd16f3c582d18322add2c3fdd4b68225d971/act/private/1988/2-general-finance-limited-act-1988.md) | first version |  |
+| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55a2671731a38be763af97c0faaa1ab6e52f1d6a/act/private/1988/2-general-finance-limited-act-1988.md) | first version |  |

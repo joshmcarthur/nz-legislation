@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d853854defa7eefdf63a08f79906f6114c6f0a/secondary-legislation/pco-drafted/2026/149-accident-compensation-interest-rates-for-payment-of-levies-amendment.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ad349bde588fe0c49d7b361c2dda9474a657cc9/secondary-legislation/pco-drafted/2026/149-accident-compensation-interest-rates-for-payment-of-levies-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Accident Compensation (Interest Rates for Payment of Levies) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa64516198bb7e6c39bec87e29db37b1b7528311))
+- 1 July 2026: [Accident Compensation (Interest Rates for Payment of Levies) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/40-injury-prevention-rehabilitation-and-compensation-interest-rate-for-late.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee0c7daac491eb5834d4fd148994e0998beaceb4))

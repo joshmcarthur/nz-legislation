@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b14b3794d712971c33f5234e3b9b4fe826eb0ad1/act/public/1998/73-oaths-and-declarations-validation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b14b3794d712971c33f5234e3b9b4fe826eb0ad1) |  |
-| 26 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98bd03b85c7e381dac039677758899d8d47623bb/act/public/1998/73-oaths-and-declarations-validation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cae070dc4278d83bf5ac2fa0065ebf46e9264f9e..e7958e2dab08bc671ea2efa1c1ac1b2bf8691066) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fe96c8f15b966a8380a048842356b77b72b83fc/act/public/1998/73-oaths-and-declarations-validation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fe96c8f15b966a8380a048842356b77b72b83fc) |  |
+| 26 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e77b8df4308cc851f08b09881508633e08cf6060/act/public/1998/73-oaths-and-declarations-validation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a86da0b36e9fc7e318ef162c1704e6891c924fcc..a351f8dab757e7a16918a1b57c591090f0549f00) |

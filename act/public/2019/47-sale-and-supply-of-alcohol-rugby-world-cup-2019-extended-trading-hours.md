@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f662e31604b2282dc83d58de8b5319a8c3549040/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f662e31604b2282dc83d58de8b5319a8c3549040) |  |
-| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44065d7cdff925b3e1c177a091fb30625d59d2f1/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4be1bef8fc442660e31a68513750dc81ed019c1a..d85dd3432fb4ed40b1d5209fe49a74dbff5eb747) |
+| 30 August 2019 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dba6d7527732a90801eac33a816cddc8985a26f/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3dba6d7527732a90801eac33a816cddc8985a26f) |  |
+| 30 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84bbdeb5bb58e3ac1b931b94ca429eec78e9702c/act/public/2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b84c744d06ab8b34f13969abf43cd2b56e85c67e..f67f2a68b305045dd4dbe061bd190f5c6c7a9a3f) |
 
 ## What this law changed (1)
 
-- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a06c7ebaf979d393395e40fdc9b924919c1ec83))
+- 31 August 2019: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71c86e6def8dbc3a8771cfda68ac91067d90b768))

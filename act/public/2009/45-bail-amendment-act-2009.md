@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88deca2497c83e8fdd1e2d367bcc72dfdc7a26d6/act/public/2009/45-bail-amendment-act-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cb55d56f663eb7a50dced3002936887b2057750/act/public/2009/45-bail-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2009: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea90abadbc6d4ea200a53bd9e3b945ae06e22504))
+- 28 October 2009: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc5df53df4f93667e88b78b7f84b50877e68ebd9))

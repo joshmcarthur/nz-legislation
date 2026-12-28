@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00bee8195f9f10959d82d0307d20006a775cabea/secondary-legislation/pco-drafted/2000/231-horticultural-prescribed-products-boysenberries-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d27a98324225a7c1ead12cba793152f8af56cdb/secondary-legislation/pco-drafted/2000/231-horticultural-prescribed-products-boysenberries-amendment-order-2000.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f34e17de4787fdfc2cca54c6307f9e0103881cf5/secondary-legislation/pco-drafted/2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md) | first version |  |
+| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/186c37c72dd2155724d75ecdb3ad5c6724ce6771/secondary-legislation/pco-drafted/2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54ae20a59e37751938de1ef5df8743acbbf7bb8d))
+- 13 December 2020: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/907da9a09be68dec7427e194d9bb2dbfbeca6994))

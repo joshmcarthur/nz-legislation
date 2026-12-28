@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/057b843e9e8f955407d520711c4d06b6860484c6/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/057b843e9e8f955407d520711c4d06b6860484c6) |  |
-| 27 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/362081bbb951bd0ca5e2fda6ad8ecf39bd1185bd/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/295a1f0ed08cc5bd1ba6cbbffcb8f923c7ecc009..5baaabef278eb8238d0abd8bd4247636c95b736d) |
+| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/23e8cc9a0704e3505a935a463f23609f679d9fca/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23e8cc9a0704e3505a935a463f23609f679d9fca) |  |
+| 27 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d1993dca505aa0253277eb7fa115772efc65cb8/act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcb1656d8736bde0ad587d8c74dbfa8a2863001f..982b260d1b29b3c101103754e865413418e21737) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15ff6cce78e34722aace20f766fac8c05d1f6cbf))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1b575f8e7316bcdbcf561efe1aa3bdb7a61385c))

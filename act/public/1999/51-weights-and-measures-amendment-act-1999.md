@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01d6a77ffd058a068c78ea0784662a73d82e4850/act/public/1999/51-weights-and-measures-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/01d6a77ffd058a068c78ea0784662a73d82e4850) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dadcde050a6d5b6d8795d7a32e4a37a59eb0a830/act/public/1999/51-weights-and-measures-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3df789a49117b3a03424693e892f4e37a4468027..bc7fb177db90180bdd41b7cd9450694fb31114f8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aa03d984abe9b7f91b8294f4288469648e51fff/act/public/1999/51-weights-and-measures-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7aa03d984abe9b7f91b8294f4288469648e51fff) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9825a9ad7d8eff0acbde8de8cbfbead7494689a/act/public/1999/51-weights-and-measures-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/baff5a8e5964ad1b9bdb98faff5f22454417e55c..22249aa596f91e915eb90547f9bf88639b4520e8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e76e2254aa3a51a9010bdfe31bba0db0651d71f6))
+- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9999ed96727cb5690026933ceccc092f89fed93))

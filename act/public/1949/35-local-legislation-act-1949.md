@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00523cc3e18d63d045b213fa47adff506bfc1d7b/act/public/1949/35-local-legislation-act-1949.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70134830ec69fc061cec14ad563c6a3115bd8d82/act/public/1949/35-local-legislation-act-1949.md) | first version |  |

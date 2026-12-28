@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892fb4466f8315c8b558f0c84cdb62a4bfe4dbd7/secondary-legislation/pco-drafted/2016/193-major-events-management-new-zealand-lions-series-2017-order-2016.md) | first version |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e80278d291b637b65990773b3ae485b1eca448/secondary-legislation/pco-drafted/2016/193-major-events-management-new-zealand-lions-series-2017-order-2016.md) | first version |  |

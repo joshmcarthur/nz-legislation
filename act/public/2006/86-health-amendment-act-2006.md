@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6850ae683ecedaccfac597bb03e25b751f271563/act/public/2006/86-health-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6850ae683ecedaccfac597bb03e25b751f271563) |  |
-| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1039287c972e72e8258a61be519d0c9c4bbebf86/act/public/2006/86-health-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6c460736d5388c11c2ce7da8e3ce382088e2eef..c7ed8eae3de04338b0ba8a8a00e3c7c433a1c04f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/461baa85d09a7ee4b85438acd5a741b8189cc5bf/act/public/2006/86-health-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/461baa85d09a7ee4b85438acd5a741b8189cc5bf) |  |
+| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a56e798061820a50f43fc54b86c07b0700e7bf8d/act/public/2006/86-health-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8dd90035db7b5b185d5b0f658e78ed472750524b..8b25cada77f1ff3a1e9206e8d4bd3ab43866e0ef) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75c575918a2c06ccb7c3bb7b87d42527d60e1a78))
-- 18 December 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6395740535642f8fc952b2358389eb5d4fff747))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))
+- 18 December 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0eced5a21853eaaf2e9e9873edbfb4b9405c86cf))

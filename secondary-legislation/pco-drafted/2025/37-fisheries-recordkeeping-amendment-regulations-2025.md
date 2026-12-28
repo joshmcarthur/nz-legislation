@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218cbec64420566ff83785d43898c097de53ef28/secondary-legislation/pco-drafted/2025/37-fisheries-recordkeeping-amendment-regulations-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/214c6eea25f348497a687d689d2a8d512ac05858/secondary-legislation/pco-drafted/2025/37-fisheries-recordkeeping-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2025: [Fisheries (Recordkeeping) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dec09c0f9e1ac166b2fdedc4e1cf056c144cc9c1))
+- 10 April 2025: [Fisheries (Recordkeeping) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a0f601479f316bebbb606fa99ae25a99c40d879))

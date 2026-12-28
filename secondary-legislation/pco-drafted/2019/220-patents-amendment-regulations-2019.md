@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cebc6eb8287a0930bbadd7c28ea064a2b690b4c4/secondary-legislation/pco-drafted/2019/220-patents-amendment-regulations-2019.md) | first version |  |
+| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d849e469a73f6b361faf7c99cac28d465e6e331f/secondary-legislation/pco-drafted/2019/220-patents-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 13 February 2020: [Patents Regulations 1954](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3da58f64d051d6312adcb3aa42eb40430057fb4b))
-- 13 February 2020: [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17c3d6a73c55351cea2f8dcc07ae397f117d63c5))
+- 13 February 2020: [Patents Regulations 1954](../../../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc4be322f044f45cbf8a11fd76ec0e8cf4715321))
+- 13 February 2020: [Patents Regulations 2014](../../../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/102c5e9fc18e3ab963165f7ea13fc277d0071f71))

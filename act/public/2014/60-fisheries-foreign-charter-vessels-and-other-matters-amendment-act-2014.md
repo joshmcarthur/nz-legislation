@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c1c3da142054291d25b7554b20d98cb33b4c3ea/act/public/2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md) | first version |  |
+| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b07e58dd60af8326d5f79826d917a10afa0e35c1/act/public/2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 August 2014: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37da78a030307b4e3d658bee36da1899ac423275))
-- 1 May 2016: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2445deff7186b297ad071df2e710b1243799baf0))
+- 8 August 2014: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a61c772f95268e1d12795c00007ee156b200bc0f))
+- 1 May 2016: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9d690694c365970a7fc10477c172c690f41706f))

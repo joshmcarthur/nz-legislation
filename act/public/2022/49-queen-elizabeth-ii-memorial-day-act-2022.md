@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6d7ccbabaff92b28743ffebefa6bc3e19f6a53f/act/public/2022/49-queen-elizabeth-ii-memorial-day-act-2022.md) | first version |  |
+| 21 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9015d47f76bd76741dff9e4aebd2e3805392ed7c/act/public/2022/49-queen-elizabeth-ii-memorial-day-act-2022.md) | first version |  |

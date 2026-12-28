@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/173f566cf9617b7bcab12b81d7698de6cab0a0dc/secondary-legislation/pco-drafted/2020/7-state-sector-social-wellbeing-agency-order-2020.md) | first version |  |
+| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/656e7588b5fca47e71b0f14f61a43da34dc7538a/secondary-legislation/pco-drafted/2020/7-state-sector-social-wellbeing-agency-order-2020.md) | first version |  |

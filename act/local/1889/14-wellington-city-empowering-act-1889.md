@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/78adefc6a595e1eaf87d4c349d44d2cc5866a37b/act/local/1889/14-wellington-city-empowering-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78adefc6a595e1eaf87d4c349d44d2cc5866a37b) |  |
-| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c03c1bb09f7f8f5411b893184801103397e642f/act/local/1889/14-wellington-city-empowering-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87e6683cfcad7b59c547ce5456cfd956820f186b..ad72d31551cfa4fbd27f2b3d10a5769c76f6e86c) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be9faca19d7948c702462959eeb1964d0b5b671f/act/local/1889/14-wellington-city-empowering-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be9faca19d7948c702462959eeb1964d0b5b671f) |  |
+| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/142936f245c4cb2f046dd082e449b434bfa6f170/act/local/1889/14-wellington-city-empowering-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a4f2a336af189f8bb916f43bf3ce2e4f753d4cd..fb2c50424b3fe44597a9b4b8ef8f71799f7b4179) |

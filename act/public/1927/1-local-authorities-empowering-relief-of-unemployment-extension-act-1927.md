@@ -1,6 +1,6 @@
 # Local Authorities Empowering (Relief of Unemployment) Extension Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b4736ec8a23ace38b80dc7adeef737e4629c24d/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4cdd1fb741360e42830d3f69b4e4993f5ca54f8/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/1/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/078e9c44108764847b5d5ce103be64b6f5a31ad2/act/public/1927/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) | first version |  |
+| 29 June 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c45c9394def04b10465b775d7982854e601fdd8/act/public/1927/1-local-authorities-empowering-relief-of-unemployment-extension-act-1927.md) | first version |  |

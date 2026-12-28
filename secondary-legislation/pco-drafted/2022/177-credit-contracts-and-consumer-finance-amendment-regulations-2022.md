@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7604704e312329c11047eb5af49ad56fdccbcfb/secondary-legislation/pco-drafted/2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md) | first version |  |
+| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/781a805254a061b36413373f1784febc225456f0/secondary-legislation/pco-drafted/2022/177-credit-contracts-and-consumer-finance-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2022: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee691ec16ef2343608ff3a0f0fedf498d8525cc6))
+- 7 July 2022: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b607328dbecf93a5adb4d5449555fb47bb12390))

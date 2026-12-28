@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4991757f2babaf860224889b877a276a05b03631/act/public/2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md) | first version |  |
+| 6 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3956294c7b0a1fb1afd9f55e6162b2e640844a3/act/public/2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 October 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd2b53d69992fceef286988b0e6c68cc437846d9))
-- 1 October 2010: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d4ca699b8b9b634e37d4a047a09c951dacf4464))
-- 1 October 2010: [Summary Proceedings Amendment Act (No 2) 2008](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b8ea53867603148cbcbf416791aaddc97de389c))
+- 1 October 2010: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/402685cdb222bab3994f8396f85a720bcc8e715f))
+- 1 October 2010: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23d34fcdccc45e9446bd81ea93014bf5cda72d0e))
+- 1 October 2010: [Summary Proceedings Amendment Act (No 2) 2008](../../../act/public/2008/41-summary-proceedings-amendment-act-no-2-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fc08c3a8b58fb8eb2d3856fd838690369773a12))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4068f84f346ae713be741183d75371d8132ac350/secondary-legislation/pco-drafted/2016/74-biosecurity-process-for-assignment-of-responsibility-for-decision-on-harmful.md) | first version |  |
+| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19d9f030ce8cf5eaf9d3f766b29cb0d3a42a7fcf/secondary-legislation/pco-drafted/2016/74-biosecurity-process-for-assignment-of-responsibility-for-decision-on-harmful.md) | first version |  |

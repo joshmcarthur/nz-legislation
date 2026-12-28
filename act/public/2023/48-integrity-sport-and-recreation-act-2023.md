@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cddca3dcd80662117baec387089652177132a76/act/public/2023/48-integrity-sport-and-recreation-act-2023.md) | first version |  |
+| 23 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/379312e494d9162be74daf1fd4d24bfb4e9d046d/act/public/2023/48-integrity-sport-and-recreation-act-2023.md) | first version |  |
 
 ## What this law changed (8)
 
-- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b9f2b6583f1617e59d2a194301818e0d57d2b27))
-- 1 July 2024: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a1ad0499b1e1f8e5ba16675c9fd2eeb32150e0e))
-- 1 July 2024: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a2c35ed203db6c52f96d94ebb705076938fbe16))
-- 1 July 2024: [Sport and Recreation New Zealand Act 2002](../../../act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b108ad15c5804fa7cd9ad0d8ebe51d817b07f047))
-- 1 July 2024: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0422fe19641a550f9bfc2b411c93d8c463193806))
-- 1 July 2024: [Sports Tribunal Act 2006](../../../act/public/2006/58-sports-anti-doping-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3675b43974951572ef6bf1ed789ad8450e56e0ca))
-- 1 July 2024: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/815f97a59ec2ab5ffc68f05b0ccf9806ba34fe13))
-- 1 July 2024: [Protected Disclosures (Protection of Whistleblowers) Act 2022](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef420ac3097433c12163697c244c39a33baf3d51))
+- 1 July 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bc685cfe70ab486df897b4710173f713673ddcc))
+- 1 July 2024: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79be0e183fc0b5ee2b5606e16a3ad2f312567962))
+- 1 July 2024: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96eaafa2fd9908555ae0087b64791e8c01ca250e))
+- 1 July 2024: [Sport and Recreation New Zealand Act 2002](../../../act/public/2002/38-sport-and-recreation-new-zealand-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/013ee94ea2997c80f2b20f295787ef33caf6acb5))
+- 1 July 2024: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31c7e1edcb5fb55c4bd61e2829956967c6a60371))
+- 1 July 2024: [Sports Tribunal Act 2006](../../../act/public/2006/58-sports-anti-doping-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9ccf28705bf71a7f1f41cdafba715bac517f7a3))
+- 1 July 2024: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22c1b3e85611632913e612b577c36fe243abab9f))
+- 1 July 2024: [Protected Disclosures (Protection of Whistleblowers) Act 2022](../../../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce4a5239b0c6ecd6f337d0435357739a30d8a1a5))

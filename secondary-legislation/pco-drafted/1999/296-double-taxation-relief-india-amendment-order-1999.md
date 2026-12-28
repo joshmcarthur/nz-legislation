@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb3e0fc5c9f8db05cd5044c29e7b215c93e8cd7e/secondary-legislation/pco-drafted/1999/296-double-taxation-relief-india-amendment-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9631297058c1507d5f430dbe30fca12de8ba442b/secondary-legislation/pco-drafted/1999/296-double-taxation-relief-india-amendment-order-1999.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40378ea4d7eea9c28d640b98b788ac24860b6094/act/local/1981/3-clutha-county-council-port-molyneux-reserve-empowering-act-1981.md) | first version |  |
+| 27 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c2a3d09bbed8a6cb853f08af4e7278e71e5a955/act/local/1981/3-clutha-county-council-port-molyneux-reserve-empowering-act-1981.md) | first version |  |

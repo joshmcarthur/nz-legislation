@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32cbf25805c2f2dec2a98a26deb88bdcfc70a636/secondary-legislation/pco-drafted/2003/91-resource-management-transitional-fees-rents-and-royalties-amendment-regulations.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b73cc981c91948dd77acb192682fdfe401554d6/secondary-legislation/pco-drafted/2003/91-resource-management-transitional-fees-rents-and-royalties-amendment-regulations.md) | first version |  |

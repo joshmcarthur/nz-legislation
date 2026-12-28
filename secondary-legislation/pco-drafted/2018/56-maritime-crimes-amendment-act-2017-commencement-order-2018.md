@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15bbc9c6a5ab6d660bf2c687b403e6ab0c4839ff/secondary-legislation/pco-drafted/2018/56-maritime-crimes-amendment-act-2017-commencement-order-2018.md) | first version |  |
+| 9 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f0bc63dd021ef627facaef5f19d56dabe4d6cdc/secondary-legislation/pco-drafted/2018/56-maritime-crimes-amendment-act-2017-commencement-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 May 2018: [Maritime Crimes Amendment Act 2017](../../../act/public/2017/49-maritime-crimes-amendment-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e1f94241479f08b8b9951b312cf426f8b287549))
+- 27 May 2018: [Maritime Crimes Amendment Act 2017](../../../act/public/2017/49-maritime-crimes-amendment-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb2035aee6953a421827184dcccefb84d713f817))

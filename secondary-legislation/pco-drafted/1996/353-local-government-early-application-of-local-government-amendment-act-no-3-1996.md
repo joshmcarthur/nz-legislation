@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7079bdb122eb855de4f06908a6b6d307c47df29b/secondary-legislation/pco-drafted/1996/353-local-government-early-application-of-local-government-amendment-act-no-3-1996.md) | first version |  |
+| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/197bfa58c723ce606b463e0f91d33d6442c41786/secondary-legislation/pco-drafted/1996/353-local-government-early-application-of-local-government-amendment-act-no-3-1996.md) | first version |  |

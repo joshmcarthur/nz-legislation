@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8a98ac04928bf06f3cab529b873036eb750a9d5/secondary-legislation/pco-drafted/1994/315-general-agreement-on-tariffs-and-trade-act-repeal-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f8b986ec2b9d50fddb539d03d12b27ec3733a8a/secondary-legislation/pco-drafted/1994/315-general-agreement-on-tariffs-and-trade-act-repeal-act-commencement-order-1994.md) | first version |  |

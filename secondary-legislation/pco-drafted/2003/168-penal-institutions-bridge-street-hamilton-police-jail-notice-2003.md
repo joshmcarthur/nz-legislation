@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00b5952303e95d0af13cfb1cffcfbf267ff4585d/secondary-legislation/pco-drafted/2003/168-penal-institutions-bridge-street-hamilton-police-jail-notice-2003.md) | first version |  |
+| 11 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a345676af9407a1d38bfbfaa4b71127a5dcca40f/secondary-legislation/pco-drafted/2003/168-penal-institutions-bridge-street-hamilton-police-jail-notice-2003.md) | first version |  |

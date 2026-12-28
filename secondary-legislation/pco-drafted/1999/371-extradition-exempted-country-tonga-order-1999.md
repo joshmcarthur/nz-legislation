@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cbe48caccfbd8cbc78b7fd294e48cd555359ddf/secondary-legislation/pco-drafted/1999/371-extradition-exempted-country-tonga-order-1999.md) | first version |  |
+| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbee2e2871e6cf2de94d728ea4709993ab415a60/secondary-legislation/pco-drafted/1999/371-extradition-exempted-country-tonga-order-1999.md) | first version |  |

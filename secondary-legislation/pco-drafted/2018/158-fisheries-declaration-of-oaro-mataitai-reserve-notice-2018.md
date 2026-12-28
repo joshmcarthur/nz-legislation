@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1254f06e32a554b7b0e64fce69d91a4a6b26d68c/secondary-legislation/pco-drafted/2018/158-fisheries-declaration-of-oaro-mataitai-reserve-notice-2018.md) | first version |  |
+| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32de6d622f7e0be093afc75969282ce3d25f1b72/secondary-legislation/pco-drafted/2018/158-fisheries-declaration-of-oaro-mataitai-reserve-notice-2018.md) | first version |  |

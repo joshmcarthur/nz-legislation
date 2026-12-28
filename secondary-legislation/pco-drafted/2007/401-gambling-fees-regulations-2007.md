@@ -1,6 +1,6 @@
 # Gambling (Fees) Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee9e92ed31e3bd342637b608c5f3c7476e096e50/401-gambling-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/401/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a1448b24971e1084dd988c3cb0c2a3daacef25f/401-gambling-fees-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/401/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/401** · Ended on 1 February 2016. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee9e92ed31e3bd342637b608c5f3c7476e096e50/401-gambling-fees-regulations-2007.md) | first version |  |
+| 1 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a1448b24971e1084dd988c3cb0c2a3daacef25f/401-gambling-fees-regulations-2007.md) | first version |  |

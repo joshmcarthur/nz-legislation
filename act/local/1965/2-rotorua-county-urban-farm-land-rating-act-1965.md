@@ -1,6 +1,6 @@
 # Rotorua County Urban Farm Land Rating Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c92cdb002380de6dfa2a9badd656fc646e7d7455/2-rotorua-county-urban-farm-land-rating-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/2-rotorua-county-urban-farm-land-rating-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44f86415239e473ec788ec86261dcd002f65d89b/2-rotorua-county-urban-farm-land-rating-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/2-rotorua-county-urban-farm-land-rating-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/2/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245df95b25642e4900b0ecb9185e2cef63992dd4/act/local/1965/2-rotorua-county-urban-farm-land-rating-act-1965.md) | first version |  |
+| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/554d92004d4ba3be78ccfa0ee610c4057b5a44d4/act/local/1965/2-rotorua-county-urban-farm-land-rating-act-1965.md) | first version |  |

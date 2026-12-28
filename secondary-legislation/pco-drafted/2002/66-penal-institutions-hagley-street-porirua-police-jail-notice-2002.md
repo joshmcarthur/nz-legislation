@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7631ba78edd3fd7ec13e250a8a9cab9bd48518/secondary-legislation/pco-drafted/2002/66-penal-institutions-hagley-street-porirua-police-jail-notice-2002.md) | first version |  |
+| 15 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bcc7909fbf417ea781fefd1429e5b6707647bf4/secondary-legislation/pco-drafted/2002/66-penal-institutions-hagley-street-porirua-police-jail-notice-2002.md) | first version |  |

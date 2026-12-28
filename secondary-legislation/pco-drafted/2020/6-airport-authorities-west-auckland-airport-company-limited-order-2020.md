@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e6fa2c225d442b58dc9858fb02bb9276ef06e5/secondary-legislation/pco-drafted/2020/6-airport-authorities-west-auckland-airport-company-limited-order-2020.md) | first version |  |
+| 17 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed81e3e4a3f8dde5df86eca0f2ee75f8406ec621/secondary-legislation/pco-drafted/2020/6-airport-authorities-west-auckland-airport-company-limited-order-2020.md) | first version |  |

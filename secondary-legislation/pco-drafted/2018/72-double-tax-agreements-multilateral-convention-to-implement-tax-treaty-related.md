@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0faff6dd183c56dbd6afc0f13a1c7e6894fd4596/secondary-legislation/pco-drafted/2018/72-double-tax-agreements-multilateral-convention-to-implement-tax-treaty-related.md) | first version |  |
+| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b05fd97e99c783b799572014e18cbda2cc6aeddb/secondary-legislation/pco-drafted/2018/72-double-tax-agreements-multilateral-convention-to-implement-tax-treaty-related.md) | first version |  |

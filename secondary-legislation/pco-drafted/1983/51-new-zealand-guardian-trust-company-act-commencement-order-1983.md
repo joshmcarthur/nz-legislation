@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/666ce24d897814ef255dbba2c9fef5f0f5dc0fdd/secondary-legislation/pco-drafted/1983/51-new-zealand-guardian-trust-company-act-commencement-order-1983.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85a1c171d21f3f51ca18e3bc52238a05cefa1f1f/secondary-legislation/pco-drafted/1983/51-new-zealand-guardian-trust-company-act-commencement-order-1983.md) | first version |  |

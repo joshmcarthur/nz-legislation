@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d730edd4d8212fce8a5300221f535f5ca27400f/act/public/1999/49-tokelau-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d730edd4d8212fce8a5300221f535f5ca27400f) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e56c46db4ffc51a38ee7acb839a298818091e13/act/public/1999/49-tokelau-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afefe0eff5a650cddf329930472d7bcc1d561ddf..5548de15011fcce948e6144c4eeca7a7127b4a12) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1848aa4e5513d2bc7e68db91b88a41ba39e555f/act/public/1999/49-tokelau-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1848aa4e5513d2bc7e68db91b88a41ba39e555f) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c69d43599059fdc03cd5ea9e38f6d0668b7c0d/act/public/1999/49-tokelau-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f7aab0df102b7b3eed13ff21f5f6b0ca0eb4935..d90adf113b10e8be4c5d0bde4dd02f2b5b88ac2c) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9effd69db15d20ea1052913a5f6c856fb3fa322))
-- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9343b734766d91fbb96805b0693d753dcbd6e05d))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))
+- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0527ecbd9578428c84149bd5028d16405def317b))

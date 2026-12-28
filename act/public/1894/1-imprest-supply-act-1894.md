@@ -1,6 +1,6 @@
 # Imprest Supply Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e98ce74b3a9b33d9aa1bb6182789f3c6ee37d7fc/1-imprest-supply-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/1-imprest-supply-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad25bafe89215baa649f8462d486abcd02f9a23d/1-imprest-supply-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/1-imprest-supply-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/1/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fee7185d658869b7b1c83449e5a833947611f6c/act/public/1894/1-imprest-supply-act-1894.md) | first version |  |
+| 29 June 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bd8cae8e77900f0eebf864162c5bf997143200d/act/public/1894/1-imprest-supply-act-1894.md) | first version |  |

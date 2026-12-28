@@ -1,6 +1,6 @@
 # Fencing Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4d69aafd54ccdfacf469a278bc7256eac898dfe3/33-fencing-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/33-fencing-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/860bc8033b8d9a23593a33523ff708a76598f0df/33-fencing-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/33-fencing-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/33/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53f217cf2d49dc715db808652eae53bb9b86cab7/act/public/1922/33-fencing-amendment-act-1922.md) | first version |  |
+| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/626e0b049665affab1e2e697bf75dfc8f53ae4f8/act/public/1922/33-fencing-amendment-act-1922.md) | first version |  |

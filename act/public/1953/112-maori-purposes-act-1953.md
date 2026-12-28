@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ffc5fb256c68aad8af0c11f13d9303985ddfbd/act/public/1953/112-maori-purposes-act-1953.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d6194ccdabfd4e6ebeb232b940d29cf7466a0de/act/public/1953/112-maori-purposes-act-1953.md) | first version |  |

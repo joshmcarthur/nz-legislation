@@ -1,6 +1,6 @@
 # Housing Corporation Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d1b36b43821221e9ed2af0fe5b80eb505ac5543b/68-housing-corporation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/68-housing-corporation-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/32653945c673c8ecbbc762f8c1264b00a965b664/68-housing-corporation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/68-housing-corporation-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/68/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 68** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f6bace00055e51435b03dc4a37f2b792ffced69/act/public/1987/68-housing-corporation-amendment.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab70f4fd95edaed142025017054c6f51669a581/act/public/1987/68-housing-corporation-amendment.md) | first version |  |

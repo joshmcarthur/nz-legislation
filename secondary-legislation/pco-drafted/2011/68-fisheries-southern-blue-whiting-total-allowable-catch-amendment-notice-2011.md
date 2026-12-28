@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ce81c81a5688e6f5cb3d7b664e5752a717cbfd3/secondary-legislation/pco-drafted/2011/68-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2011.md) | first version |  |
+| 24 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/704720cc79a40c70c358b1303602b9c8d3fc3209/secondary-legislation/pco-drafted/2011/68-fisheries-southern-blue-whiting-total-allowable-catch-amendment-notice-2011.md) | first version |  |

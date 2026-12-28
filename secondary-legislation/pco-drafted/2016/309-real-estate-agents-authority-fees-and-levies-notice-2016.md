@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fefffdab8653252d052600da036603201203ddb7/secondary-legislation/pco-drafted/2016/309-real-estate-agents-authority-fees-and-levies-notice-2016.md) | first version |  |
+| 16 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5830b8024e228eec9dc49d67710abed46560093/secondary-legislation/pco-drafted/2016/309-real-estate-agents-authority-fees-and-levies-notice-2016.md) | first version |  |

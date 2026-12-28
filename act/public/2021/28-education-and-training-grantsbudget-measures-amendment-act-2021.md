@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b46469c338611ddf75c20ea572938e700ffcd2/act/public/2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md) | first version |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69dc2ae54265e4cf66bee98b09deed6d5dc5d6be/act/public/2021/28-education-and-training-grantsbudget-measures-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9f6a56ef3451b6c33ebf9e4804f69ecca9b808f))
+- 13 July 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c2ab39a5b793ffcf2fd7a59659536941d60fa1f))

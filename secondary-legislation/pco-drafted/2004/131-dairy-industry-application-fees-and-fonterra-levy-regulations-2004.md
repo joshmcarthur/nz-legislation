@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03e7e878d87aaeb910e177e3e1e96a2f3774fb90/secondary-legislation/pco-drafted/2004/131-dairy-industry-application-fees-and-fonterra-levy-regulations-2004.md) | first version |  |
+| 28 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f20c9f960ae17ebb562dee7342533e77b4737b2a/secondary-legislation/pco-drafted/2004/131-dairy-industry-application-fees-and-fonterra-levy-regulations-2004.md) | first version |  |

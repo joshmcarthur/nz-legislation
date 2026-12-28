@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a644aefeece3d9777a2fd406b01e16400214a2b/act/local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md) | first version |  |
+| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/236e7f4d49ed3cccd3e4253ef3acd7c2ce55974d/act/local/1967/15-wellington-harbour-board-loan-and-empowering-act-1967.md) | first version |  |

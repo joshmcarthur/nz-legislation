@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdb8a40d5def6f14976a848f7a089d14bd9ff1cb/act/public/2004/82-commerce-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bdb8a40d5def6f14976a848f7a089d14bd9ff1cb) |  |
-| 17 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2538b5d46d30407a001d0d69fae835e29527253/act/public/2004/82-commerce-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b83bfbbdacafa127f90e6aa62a4c9442079d91ec..9ed095a77933c3cfc7d87e2f863f8bf30a23ab8d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cc85738c1a42b545c1be1138e7e2a738dcfef43/act/public/2004/82-commerce-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc85738c1a42b545c1be1138e7e2a738dcfef43) |  |
+| 17 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d0e27ccee4ff8f8554ad14e492f7e26d823dd27/act/public/2004/82-commerce-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ea4055a12e22e1ec011e29b113834c2340c250e..a9990c4c8c6920da9db6ae23b308c7ade9fbbc4d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e52288bbd555bdb56e7907482c853def569ccffb))
-- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bab43a1b7347bf75ee7d45f83ca74465a7deb836))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1da6aa5041a6c806fbb1d24cfc1aecc71ddafdd))
+- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3176185bb2012541aa3134e0660e2ba8aebd2f8c))

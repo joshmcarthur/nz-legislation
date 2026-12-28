@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b481334c8eaea29ff17546aaf13760ebd19639bb/secondary-legislation/pco-drafted/2006/4-new-zealand-special-service-medal-asian-tsunami-regulations-2005.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6381ac4d3a1ad1c0247bff59c39a61cb1745950/secondary-legislation/pco-drafted/2006/4-new-zealand-special-service-medal-asian-tsunami-regulations-2005.md) | first version |  |

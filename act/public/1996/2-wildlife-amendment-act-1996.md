@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Wildlife (Penalties and Related Matters) Amendment Act 2000](../../../act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0caa01ef9976f91df6cb8f3039632778dbf91ad1/act/public/1996/2-wildlife-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0caa01ef9976f91df6cb8f3039632778dbf91ad1) |  |
-| 13 March 1996 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60da92f19d71747c8e0807644ffcf05d6cd12620/act/public/1996/2-wildlife-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/871c3b8daeaed2486375cebbdafbfadfb3cc7c48..94fe01bc35a4f8c8e91e91d2bec6b7ca493707da) |
+| 3 September 2007 | [Wildlife (Penalties and Related Matters) Amendment Act 2000](../../../act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d25c94c9f15c8b6644f26ff7ec2e1e448206507/act/public/1996/2-wildlife-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d25c94c9f15c8b6644f26ff7ec2e1e448206507) |  |
+| 13 March 1996 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19c0ab6d322fad706e3f1b17e35d3588a2d30d6b/act/public/1996/2-wildlife-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98299607d31ff4b4e6d5c4f2b6ca4bc1ca24b578..e47870ce9a7aa5b6c45704d6fc8ad576032c4419) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/221e65f9eb7063db577144d8c72b9a3104711502))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea5cea62d997da0e1b232a9635a4cfd22c52e03))
-- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc5275109333213b21fa5ad05e13fa9b22384f17))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a94c2830f7725bf1c37d42e03880eec4d5f2e295))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88038883b7fbad421ead4a8bb65c9dc80a864bb8))
+- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ef8f23393389b5446f86d4da85c42e9ca65eb1c))

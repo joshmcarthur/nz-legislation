@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c73cd008cfc92914f274b5afa865f70ea9f2b6a/secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md) | first version |  |
+| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7406579230a294b9053de11a8f20e5fcc85ba328/secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/950548327dc66a318195db078eead665870b93dc))
+- 1 July 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37720fb17590b6128ceff4ffe4dcc2498f8a3d30))

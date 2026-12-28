@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e0436015573001fca177ee5834cbbac9b6dea3b/secondary-legislation/pco-drafted/2007/119-health-practitioners-competence-assurance-designation-of-psychotherapy-services.md) | first version |  |
+| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4c7f6868bbe3bfd4327c2bc98fb5895e1893ec3/secondary-legislation/pco-drafted/2007/119-health-practitioners-competence-assurance-designation-of-psychotherapy-services.md) | first version |  |

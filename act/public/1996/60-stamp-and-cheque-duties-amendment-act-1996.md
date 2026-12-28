@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fb53707cac1659f239b5974d4ba208b65aecd19/act/public/1996/60-stamp-and-cheque-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3fb53707cac1659f239b5974d4ba208b65aecd19) |  |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71acff7834cb4248819504b4c0644fa0dd041266/act/public/1996/60-stamp-and-cheque-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06c3f60dfa7513eea10a81532112a78a11d41575..28ce2f03824db5c34feab2fe8851d0a51af13db4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af9e3e8f75bf9ae4c655df417bfcc79db496a605/act/public/1996/60-stamp-and-cheque-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af9e3e8f75bf9ae4c655df417bfcc79db496a605) |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bff2ac2edd4ebeef0f38c0c0802c6b3d0d96b26b/act/public/1996/60-stamp-and-cheque-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63534c90780fae5fdd41b1b8f54527f28008f387..285b48e197cc623912e7a2259767b585a63c12a3) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43d588f6f30fcd27b1f07be19e5b4cf124d203a5))
-- 3 September 2007: [Stamp and Cheque Duties Amendment Act 1977](../../../act/public/1977/97-stamp-and-cheque-duties-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edcb833c48bdc81b866b3c2cca602c3a369d7ae2))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))
+- 3 September 2007: [Stamp and Cheque Duties Amendment Act 1977](../../../act/public/1977/97-stamp-and-cheque-duties-amendment-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbc9b3c6a9c59b79277e780e8d0f60d6dc42a1fb))

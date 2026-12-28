@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cf29448937e8cb8afaa1a4f313345d5c6285f94/secondary-legislation/pco-drafted/2009/362-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97e30bfa1007acda94f05f56e04c8c6f6e792e2f/secondary-legislation/pco-drafted/2009/362-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version |  |

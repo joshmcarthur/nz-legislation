@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9548036871949256f4a9f8bc29b74f1aa047452/secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7857069f71454e29ff651f85f26e2c14082abc8d/secondary-legislation/pco-drafted/1966/131-wildlife-sanctuary-white-rocks-duffers-reef-and-sentinel-rock-order-1966.md) | first version |  |

@@ -1,6 +1,6 @@
 # Census Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4309376f32454a9fd1a3dc3c8ca5b339ec42f20b/20-census-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/20-census-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05cdf94628aa1ff52cda3b7788fe9b3557a50574/20-census-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/20-census-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/20/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a19c1388e3a2db217f1acb638a204068de53e4cc/act/public/1858/20-census-act-1858.md) | first version |  |
+| 3 July 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c86c753853ea3dd84a95a54f0565b6025610729/act/public/1858/20-census-act-1858.md) | first version |  |

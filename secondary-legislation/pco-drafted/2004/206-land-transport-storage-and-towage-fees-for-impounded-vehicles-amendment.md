@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7365104eeb5637b8db14da3985d439ea5ad87e1/secondary-legislation/pco-drafted/2004/206-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ede89517c4e6b028b16343d839632f6335dafd5/secondary-legislation/pco-drafted/2004/206-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version |  |

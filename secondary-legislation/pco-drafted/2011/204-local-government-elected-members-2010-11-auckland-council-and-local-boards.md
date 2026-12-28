@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38aa7f7389399f59cbe58e6faf6d37623a4b6615/secondary-legislation/pco-drafted/2011/204-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) | first version |  |
+| 31 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff569b2759a89d729b05fff02c380807c0935242/secondary-legislation/pco-drafted/2011/204-local-government-elected-members-2010-11-auckland-council-and-local-boards.md) | first version |  |

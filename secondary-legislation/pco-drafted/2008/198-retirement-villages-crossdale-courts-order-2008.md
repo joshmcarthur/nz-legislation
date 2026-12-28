@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afca07658b639a5ac58966d1d23572290b5e1e8b/secondary-legislation/pco-drafted/2008/198-retirement-villages-crossdale-courts-order-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6df61e7f540b03895b103af9d7f9df86e56fa258/secondary-legislation/pco-drafted/2008/198-retirement-villages-crossdale-courts-order-2008.md) | first version |  |

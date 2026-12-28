@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf8b9867ef5e5dd5f76d24b901aeac5fa774bd96/secondary-legislation/pco-drafted/2021/124-tax-administration-direct-credit-of-problem-gambling-levy-refunds-order-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7eb3cdc00759106494f213f23f79344cdf4a76ef/secondary-legislation/pco-drafted/2021/124-tax-administration-direct-credit-of-problem-gambling-levy-refunds-order-2021.md) | first version |  |

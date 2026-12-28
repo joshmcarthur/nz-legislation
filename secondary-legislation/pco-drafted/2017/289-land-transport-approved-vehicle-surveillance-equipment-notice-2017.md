@@ -1,6 +1,6 @@
 # Land Transport (Approved Vehicle Surveillance Equipment) Notice 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d7da7e0cbc5674fe561251059d28ecf0683a362b/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/289/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c65806d6b52adae2229e413a2cdcdf2537c00185/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/289/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/289** · Ended on 1 February 2026. Not on `main` · New Zealand Police
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7da7e0cbc5674fe561251059d28ecf0683a362b/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) | first version |  |
+| 1 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c65806d6b52adae2229e413a2cdcdf2537c00185/289-land-transport-approved-vehicle-surveillance-equipment-notice-2017.md) | first version |  |

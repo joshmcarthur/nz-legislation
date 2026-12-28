@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a5cc67c4f4fc1dd5b2fc3fe0c12065bae4a67d8/secondary-legislation/pco-drafted/2022/142-privacy-act-schedule-2-order-2022.md) | first version |  |
+| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dcbb4ec82f4257aca18794617ecb403b8fac55d/secondary-legislation/pco-drafted/2022/142-privacy-act-schedule-2-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 June 2022: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55a09c60e6040dc1aca06aa08df3745a284c919a))
+- 17 June 2022: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa3acc97c44863fcb8ab81ce3704ff4bb44773e4))

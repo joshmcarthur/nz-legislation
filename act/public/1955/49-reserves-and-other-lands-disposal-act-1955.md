@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ac0ad512cf2a5fe0a6aba1b9c341b251a21bfdd/act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) | first version |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00117d1bdf3b5bd69d07286efba49ab35e155fc8/act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917](../../../act/public/1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/564065e3e8440698b05c9a771a043bcdd5e55a1b))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917](../../../act/public/1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e41778d0cbc161c57dee5fd880f1803d0a7945fe))

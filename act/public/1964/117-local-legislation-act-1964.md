@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3639520db8fc69d8e80c0d400d35a60f56e43ca8/act/public/1964/117-local-legislation-act-1964.md) | first version |  |
+| 28 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2785a6cbba3bba6f7dfd090360e825052a02ad49/act/public/1964/117-local-legislation-act-1964.md) | first version |  |

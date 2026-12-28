@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/215ea5fc4903973aa6b9e9a5c3063f3b1fefddf9/act/public/2015/27-national-parks-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d8187b5211ba6762130619cd60b1757f906fc2/act/public/2015/27-national-parks-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f75fdd79fdb4c1d5c52e820fd2e736194732ea12))
+- 26 March 2015: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/508dee4a1e31bb33fc28a46b565abf5e44128a3f))

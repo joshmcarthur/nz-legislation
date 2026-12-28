@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26998118597499787bdbf9e3a4275b257f0324ec/secondary-legislation/pco-drafted/2013/8-electronic-identity-verification-act-commencement-order-2013.md) | first version |  |
+| 18 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e13da55a0c609ac73687c03993f4d52eedca39a/secondary-legislation/pco-drafted/2013/8-electronic-identity-verification-act-commencement-order-2013.md) | first version |  |

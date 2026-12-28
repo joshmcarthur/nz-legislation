@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35c28cf21d67414332c3e67ce79a4127fcdf60b0/secondary-legislation/pco-drafted/1995/135-high-court-amendment-rules-no-2-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e63710df6843b19ba1e3d61f86bfe98c8ae8ebb/secondary-legislation/pco-drafted/1995/135-high-court-amendment-rules-no-2-1995.md) | first version |  |

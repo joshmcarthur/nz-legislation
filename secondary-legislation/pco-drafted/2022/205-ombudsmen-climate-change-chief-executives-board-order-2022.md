@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b96b31e74e4a1524c51098b86f2f27b975cfa7cf/secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md) | first version |  |
+| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ba5a623322728ed67b8dea5a650fef9bcb36be8/secondary-legislation/pco-drafted/2022/205-ombudsmen-climate-change-chief-executives-board-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16f2cb27f1a91fb30d3e2a9dddbbc70e37d21f6a))
+- 29 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e514996ee972048d95db6591876f1b0022baf28e))

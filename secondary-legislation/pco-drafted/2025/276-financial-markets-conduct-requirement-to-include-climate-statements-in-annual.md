@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/635199c7080aada734e48a8df38a537b7a30a45d/secondary-legislation/pco-drafted/2025/276-financial-markets-conduct-requirement-to-include-climate-statements-in-annual.md) | first version |  |
+| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1805f39cc9286914f614322586fed2e489ffa32/secondary-legislation/pco-drafted/2025/276-financial-markets-conduct-requirement-to-include-climate-statements-in-annual.md) | first version |  |

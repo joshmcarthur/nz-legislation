@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be17fab25ebc9a9cef4f798ee5381ee73965089/act/imperial/1275/1-statutes-of-westminster-the-first-1275.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e21a4cb11f26e8b9f9e32578687bc6034a3ecc1/act/imperial/1275/1-statutes-of-westminster-the-first-1275.md) | first version |  |

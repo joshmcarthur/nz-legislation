@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/653b5f4b11e2fd9b91070b038acb98f8439079ae/act/public/2005/96-continental-shelf-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/653b5f4b11e2fd9b91070b038acb98f8439079ae) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5c424ffb3c1397ac34078d9f2e9798a83c85592/act/public/2005/96-continental-shelf-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/397cebae246fb9a0e1e60458ef009c7147cad1c5..59ace3bf274d22e1adf019cc1a74924341f928be) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a151ed028e0ee43e23368f6720623d0bde23ad7d/act/public/2005/96-continental-shelf-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a151ed028e0ee43e23368f6720623d0bde23ad7d) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9fa460c772e9fbf260739af111013ffe3af2f35/act/public/2005/96-continental-shelf-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f26b2bd50ba1fe513f43bbf8fff17450452fe83..d11faaf4c502f0b29930f190f16df97cf2d6048e) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca56a6a9347abc3f523920785b79a8ada4f786bb))
+- 15 December 2005: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84b0980283d8158f9ed6d4393a09a9fec73415e6))

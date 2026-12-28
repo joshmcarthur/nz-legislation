@@ -1,6 +1,6 @@
 # Social Security Amendment Act (No 2) 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ddad347a8f0ca4dd81ede0b57df05ea9df3294b2/78-social-security-amendment-act-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/78-social-security-amendment-act-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d91c20e9f935005f42ebc309e1eee3ceda012239/78-social-security-amendment-act-no-2-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/78-social-security-amendment-act-no-2-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/78/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 78** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddad347a8f0ca4dd81ede0b57df05ea9df3294b2/78-social-security-amendment-act-no-2-1991.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d91c20e9f935005f42ebc309e1eee3ceda012239/78-social-security-amendment-act-no-2-1991.md) | first version |  |

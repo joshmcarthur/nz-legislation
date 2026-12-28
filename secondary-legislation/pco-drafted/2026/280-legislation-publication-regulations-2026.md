@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d64a2c629306844f0d2978d5e30d63b07ad75970/secondary-legislation/pco-drafted/2026/280-legislation-publication-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cfbc23e2a84d07226850fca986b1558130385f0/secondary-legislation/pco-drafted/2026/280-legislation-publication-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 November 2026: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/670d4cca96b5f231540a15c87164fb0f952bf983))
+- 2 November 2026: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f193003298c23097d1117c6e0e4929d7526498c9))

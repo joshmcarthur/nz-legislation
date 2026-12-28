@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac4feac3923a8a3d75a69b660342d6152d14e956/act/private/1865/1-ducks-nest-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac4feac3923a8a3d75a69b660342d6152d14e956) |  |
-| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30db5091b43f3890049641229cb70936be50341a/act/private/1865/1-ducks-nest-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c863ca770e6290459e7c30b7d6063cc19d81653..2745e5097ab5cc4a6c0ff2e7601a7be3e10ca51c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d8ca784418f0aef5497dde7181eeca15be54cbd/act/private/1865/1-ducks-nest-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d8ca784418f0aef5497dde7181eeca15be54cbd) |  |
+| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/896e483c9a3ad3f3c871f26ac2189d81acbcacf8/act/private/1865/1-ducks-nest-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6cdfcf7f5078af8a0e8243a0e8a0fea125ffd3e6..506980b09222049ccdd37a4100361665f9ded590) |

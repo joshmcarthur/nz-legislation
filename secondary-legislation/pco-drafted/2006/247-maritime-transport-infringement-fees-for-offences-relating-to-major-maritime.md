@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d1c8f7ed0226af4bb5d5fa1016ade7da5585b65/secondary-legislation/pco-drafted/2006/247-maritime-transport-infringement-fees-for-offences-relating-to-major-maritime.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85ca8e3878c5856885f33853acb43f5dfeb78aaf/secondary-legislation/pco-drafted/2006/247-maritime-transport-infringement-fees-for-offences-relating-to-major-maritime.md) | first version |  |

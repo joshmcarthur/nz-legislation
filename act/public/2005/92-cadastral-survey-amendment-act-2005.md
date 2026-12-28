@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff7759cb3554712b71ddc464be2a0a5337582643/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff7759cb3554712b71ddc464be2a0a5337582643) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33725d588ccc0e0c037a4140e81e727d7527e4ff/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5fa853311154cd5e696a9e33ae7daf5ef703ef6..f78166724f97cb811dd5eb66e8531f806565c71b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa05ba3c0754d9bafcf857a57e5a2f4db44e7eb2/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa05ba3c0754d9bafcf857a57e5a2f4db44e7eb2) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7f2053579a4247e5fb962c360fed5e0808f55a5/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c28382458a780e48e60e28e04d3de87071110e88..610ff3bb89020b9f9e4997a400f9fecd238afd48) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5e4d9959a5875fb50c8c56297f9830082a0641d))
+- 3 September 2007: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fccf9d6c31c98ee390fba61d228752b7263e98a))

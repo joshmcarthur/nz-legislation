@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4da45c3f9602271972f33e19ef0aa6ba8ac086c9/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4da45c3f9602271972f33e19ef0aa6ba8ac086c9) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b52ce2e399ec95c6bafdf3219cfaeb81096709d2/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e690eee461604322834addcb912d7cce2a2e76d7..54771bbf77aad5a06ce5b7dc04171fac52e5a383) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/844f22712d1cc6c667a6d648924edd8a256f6d03/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/844f22712d1cc6c667a6d648924edd8a256f6d03) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/415030bdd9c90b6fb16314c01c9043abef5a34ce/act/public/1998/58-protection-of-personal-and-property-rights-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba406dc10fba32c815c5dd5b0458ae7ed0754fa2..f8f58249c0c1618d29a3f1c8d299ec25b861b240) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15ff6cce78e34722aace20f766fac8c05d1f6cbf))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1b575f8e7316bcdbcf561efe1aa3bdb7a61385c))

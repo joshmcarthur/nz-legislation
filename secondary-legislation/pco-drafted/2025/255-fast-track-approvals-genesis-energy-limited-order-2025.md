@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99768230c9440bf1a66f27d4fa581a4c136e04d0/secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f21f4179ddc625e18e873ccf1ad97df97902bbab/secondary-legislation/pco-drafted/2025/255-fast-track-approvals-genesis-energy-limited-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2025: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9bfec5ed1b2600e7a179de37fe4867b297117bb))
+- 21 November 2025: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d0d572d1571d425f903e02334be99bdc76aeab3))

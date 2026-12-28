@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c7c15fa06df6cf19622d6310b7c2dd46bff269d/secondary-legislation/pco-drafted/2006/294-crown-entities-financial-powers-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61678692f4aab073540556968636a999842f780e/secondary-legislation/pco-drafted/2006/294-crown-entities-financial-powers-amendment-regulations-2006.md) | first version |  |

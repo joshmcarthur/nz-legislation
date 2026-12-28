@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/809e2bc805a13c8dfedfa36d1080c2e19fcf6f1a/secondary-legislation/pco-drafted/2025/172-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-amendment.md) | first version |  |
+| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edf1b1dbdcf70608566c68cfb3df880e1cba8816/secondary-legislation/pco-drafted/2025/172-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 August 2025: [Severe Weather Emergency Recovery (Hawke's Bay Flood Protection Works) Order 2024](../../../secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/daf6485f3f90c0ae7b083bcdcd4bf3108423d28b))
+- 22 August 2025: [Severe Weather Emergency Recovery (Hawke's Bay Flood Protection Works) Order 2024](../../../secondary-legislation/pco-drafted/2024/83-severe-weather-emergency-recovery-hawkes-bay-flood-protection-works-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4a1a973531c9a11a9110d57991fd50717f51465))

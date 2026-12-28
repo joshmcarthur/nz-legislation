@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffb09d43951916080c9370b23c5d99bd505787ae/secondary-legislation/pco-drafted/2014/66-community-work-centre-russell-street-westport-notice-2014.md) | first version |  |
+| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f846af90d5a17b063f56f7d893e4430ef946db7/secondary-legislation/pco-drafted/2014/66-community-work-centre-russell-street-westport-notice-2014.md) | first version |  |

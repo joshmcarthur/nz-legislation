@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7e8f42531f3a8a1139273cd7d081637ef293d19/act/local/1904/17-south-canterbury-hospital-and-charitable-aid-board-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7e8f42531f3a8a1139273cd7d081637ef293d19) |  |
-| 5 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2ba824df573b6ea6890fe355b9e9a2ccb538ca0/act/local/1904/17-south-canterbury-hospital-and-charitable-aid-board-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81b8a17cc1f9a775195fc29768d3cf05f70e6aad..16d46c912f4d7cd584e3311bd5a9610a1e3c8fdc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d70ac2cf1474af1c089f8003b66b1ecbe5d29299/act/local/1904/17-south-canterbury-hospital-and-charitable-aid-board-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d70ac2cf1474af1c089f8003b66b1ecbe5d29299) |  |
+| 5 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15c76506145c28de2a5d30a69d69f78b9efbfcac/act/local/1904/17-south-canterbury-hospital-and-charitable-aid-board-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd5f7ff8fe8ce2a2ebb9e92436ad234cdcb6091e..0ade1c2e6b53f341046e8d13be6d80d50df51f6a) |

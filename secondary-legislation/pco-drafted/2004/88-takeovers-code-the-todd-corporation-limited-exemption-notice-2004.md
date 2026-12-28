@@ -1,6 +1,6 @@
 # Takeovers Code (The Todd Corporation Limited) Exemption Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a50a86414fec24460684e1147fcbbe1a55744e5b/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/88/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2eac11feff92934e111532b9dde54af10a54f1f2/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/88/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/88** · Ended on 6 November 2008. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a50a86414fec24460684e1147fcbbe1a55744e5b/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eac11feff92934e111532b9dde54af10a54f1f2/88-takeovers-code-the-todd-corporation-limited-exemption-notice-2004.md) | first version |  |

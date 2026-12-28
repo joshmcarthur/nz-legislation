@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a7f52102cedb832fd82d5fc1d3b5fe28e519d2f/act/public/1951/69-local-legislation-act-1951.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0637c998076ebffaeae73c6cff95ff82c28027c2/act/public/1951/69-local-legislation-act-1951.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98072011cce76e6c682c972b4e26219cfe5b82c7))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1919](../../../act/public/1919/54-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c70098e10885c27ff633b667675727b398dc92b))

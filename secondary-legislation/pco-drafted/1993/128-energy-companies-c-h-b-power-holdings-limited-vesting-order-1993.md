@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bab694946f4d131a69df2f10c5a4fe382d5341c/secondary-legislation/pco-drafted/1993/128-energy-companies-c-h-b-power-holdings-limited-vesting-order-1993.md) | first version |  |
+| 14 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/595111ab7985f731ed879bdcfe7d86315fa42f74/secondary-legislation/pco-drafted/1993/128-energy-companies-c-h-b-power-holdings-limited-vesting-order-1993.md) | first version |  |

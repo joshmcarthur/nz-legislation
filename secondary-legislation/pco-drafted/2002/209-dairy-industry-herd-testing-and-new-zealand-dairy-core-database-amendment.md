@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61e3a4d5d0caed1c20c9f7832324e397da9bda2f/secondary-legislation/pco-drafted/2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82898c66826568475a17cdf0730b073cf880f870/secondary-legislation/pco-drafted/2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | first version |  |

@@ -1,6 +1,6 @@
 # Customs Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f2d706d66bf45b3eabb7be79d9215365b28da3e/14-customs-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/14-customs-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9bc106fa6238e0b0b655a77002ec2ea4f1c9ad13/14-customs-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/14-customs-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/14/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a8bfba3de85039541f6b244dff53a6d04b41ac4/act/public/1922/14-customs-amendment-act-1922.md) | first version |  |
+| 28 September 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42aab375977ad9c4992eeff80a27c5f7b9c55919/act/public/1922/14-customs-amendment-act-1922.md) | first version |  |

@@ -1,6 +1,6 @@
 # Road User Charges Amendment Regulations 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad801e9bf7ca69638312c1d46f9745f215f6e904/237-road-user-charges-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/237/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7411d5a07b9264c9ce41ca64490430d43dce86dc/237-road-user-charges-amendment-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/237-road-user-charges-amendment-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/237/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/237** · Ended on 1 August 2012. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad801e9bf7ca69638312c1d46f9745f215f6e904/237-road-user-charges-amendment-regulations-2009.md) | first version |  |
+| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7411d5a07b9264c9ce41ca64490430d43dce86dc/237-road-user-charges-amendment-regulations-2009.md) | first version |  |

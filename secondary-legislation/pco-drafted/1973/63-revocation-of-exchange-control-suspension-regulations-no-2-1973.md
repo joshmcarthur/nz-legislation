@@ -1,6 +1,6 @@
 # Revocation of Exchange Control Suspension Regulations (No 2) 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7ca1d6364f5d3b39264c5a027958c54e63019b53/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ccfaaa5b9ba3b1c98de84fb42170632bd0a26f9/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/63/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1973/63** · Ended on 6 November 2008. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca1d6364f5d3b39264c5a027958c54e63019b53/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ccfaaa5b9ba3b1c98de84fb42170632bd0a26f9/63-revocation-of-exchange-control-suspension-regulations-no-2-1973.md) | first version |  |

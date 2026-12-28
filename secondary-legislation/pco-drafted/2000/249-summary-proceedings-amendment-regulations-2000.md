@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e244fb0ee74f45b8b34f3e3ee50ee5fe9ee7297b/secondary-legislation/pco-drafted/2000/249-summary-proceedings-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d48725877811edba7727feb3050c80459394d89b/secondary-legislation/pco-drafted/2000/249-summary-proceedings-amendment-regulations-2000.md) | first version |  |

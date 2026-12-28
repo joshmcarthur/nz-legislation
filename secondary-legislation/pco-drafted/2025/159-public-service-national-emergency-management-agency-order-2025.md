@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc59b044d12d11cb787d1b0c4d6415f8a7bb3d5d/secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md) | first version |  |
+| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd7034372c3b6940ee9f3256db8ce8364b8a578d/secondary-legislation/pco-drafted/2025/159-public-service-national-emergency-management-agency-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2587b7e5fea4d7534ba19e8f3223f71164da3c9))
+- 25 September 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/310688c15ab7df8415964ab269470b8671be7761))

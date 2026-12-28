@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f64f6f4fa563feef01a9c722ba9a68107f310022/secondary-legislation/pco-drafted/2010/439-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | first version |  |
+| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53feca9d6175ae9d2de25ea61879492bf6dc21c6/secondary-legislation/pco-drafted/2010/439-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | first version |  |

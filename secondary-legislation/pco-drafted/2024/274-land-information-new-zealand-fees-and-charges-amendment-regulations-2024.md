@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/501afe2fdf651a50450bfdefd729cf84a319aa48/secondary-legislation/pco-drafted/2024/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2024.md) | first version |  |
+| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95498037e6ddb75ddc60f0e1113ab90428efb611/secondary-legislation/pco-drafted/2024/274-land-information-new-zealand-fees-and-charges-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2025: [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bb4a42b2333b3f5e7940b4591b54707133b7cee))
+- 3 February 2025: [Land Information New Zealand (Fees and Charges) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d04ef145cf5e4bc333d4f2b77ec2d515d28712b3))

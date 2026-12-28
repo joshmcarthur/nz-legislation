@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dabcf5cf7bf1e8a57c4908487de1238ffe931bb0/act/public/1945/42-maori-purposes-act-1945.md) | first version |  |
+| 1 January 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc29cc56f2340f906b44e6b35f8ef589c383b738/act/public/1945/42-maori-purposes-act-1945.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb3849b10756206231465d002e58451b8156ea22))
+- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f6c79a07937177b96898e74996ba06eecfe4577))

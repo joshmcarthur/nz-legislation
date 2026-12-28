@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20708bc29da16244bfed059acb97372fa2c0607/act/public/2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f9a88cfd88b41bfb6f57ba86a3051a800d1e8f6/act/public/2010/46-agricultural-compounds-and-veterinary-medicines-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2ddd3d00deeb6df2542e650dbf2a15c25f5d2e3))
+- 7 July 2010: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19fd411bbfcc897ace5067b64476861221ff51fe))

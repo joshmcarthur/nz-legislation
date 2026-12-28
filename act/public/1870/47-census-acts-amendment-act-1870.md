@@ -1,6 +1,6 @@
 # Census Acts Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ef9aba5e2e7b9118f972c74bc714a52aa47d881/47-census-acts-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/47-census-acts-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/494a7a0da1c8bb16e05c176f36d124c7a92a5e2b/47-census-acts-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/47-census-acts-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/47/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/483f0de615244e7e4491bbc86c43c36a2ae14afe/act/public/1870/47-census-acts-amendment-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f10e8cc6e6acaca272477f2da4471441a983590/act/public/1870/47-census-acts-amendment-act-1870.md) | first version |  |

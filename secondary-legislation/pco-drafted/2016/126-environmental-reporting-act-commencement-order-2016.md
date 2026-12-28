@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0216d92ad589d1e288f53ea9c116b0dcfc3e25e/secondary-legislation/pco-drafted/2016/126-environmental-reporting-act-commencement-order-2016.md) | first version |  |
+| 7 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1f27c690371471d58901c9c4fe19a10be6d381c/secondary-legislation/pco-drafted/2016/126-environmental-reporting-act-commencement-order-2016.md) | first version |  |

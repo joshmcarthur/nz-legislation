@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31c4c4fbdd9423ba9d5e73199062262b1e298b50/act/local/1958/9-south-canterbury-catchment-board-act-1958.md) | first version |  |
+| 13 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a87df30453133b9f22cec9ae5e52eff4cc0ccee/act/local/1958/9-south-canterbury-catchment-board-act-1958.md) | first version |  |

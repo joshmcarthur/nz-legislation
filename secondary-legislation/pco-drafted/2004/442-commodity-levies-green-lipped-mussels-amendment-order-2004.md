@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef82d4afdb568afe4ae948204a978bcf6d353a24/secondary-legislation/pco-drafted/2004/442-commodity-levies-green-lipped-mussels-amendment-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec4a3c90d31fcb8cc6f54382ab32970355c525a/secondary-legislation/pco-drafted/2004/442-commodity-levies-green-lipped-mussels-amendment-order-2004.md) | first version |  |

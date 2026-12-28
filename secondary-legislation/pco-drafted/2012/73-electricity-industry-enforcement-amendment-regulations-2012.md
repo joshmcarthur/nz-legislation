@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/162c73f0651db8ff42ac01e631f39bbadcbb334b/secondary-legislation/pco-drafted/2012/73-electricity-industry-enforcement-amendment-regulations-2012.md) | first version |  |
+| 23 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d2afcac0bc061e335f09c58af142bacaf7b6392/secondary-legislation/pco-drafted/2012/73-electricity-industry-enforcement-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2012: [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/094380ae68cb181860fac6c41509d71b66fcc06f))
+- 1 June 2012: [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3add2f6fe52fe2c42adf299faed50ed50d80f382))

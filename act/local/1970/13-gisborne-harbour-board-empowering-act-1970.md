@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b25d9d32b6c1d10784dec9bfc591761e42098d68/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | first version |  |
+| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03cd66048ff33e06df58d8a44e2837b8dcf17293/act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | first version |  |

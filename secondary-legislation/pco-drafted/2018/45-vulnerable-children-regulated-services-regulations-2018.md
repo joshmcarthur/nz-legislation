@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38eebd673de28fb411b3e5a6df6cd3e0aa27069d/secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md) | first version |  |
+| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47d981e66171560d1a8c9901b0d31fba63a5a905/secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2018: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df441147033633ac82a6977818695165c6c638ff))
+- 1 May 2018: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/956e9163e23a005ba2ad15e86db8ef1f3be808c2))

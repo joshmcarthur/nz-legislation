@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b34fbad13c585c6c7a187fdde67254ed3b67da5/act/public/2004/68-sentencing-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b34fbad13c585c6c7a187fdde67254ed3b67da5) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cef58d091027ca44fd596bd98da6c0787a56f82/act/public/2004/68-sentencing-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c144a9e9c9bb1941d0be66b2a140d9ce3f87b7d..68a3db5f123eaac7b7899c015e3edb52577e496f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e699cb567e0c0f4ab36849f17aabd317489fd26/act/public/2004/68-sentencing-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e699cb567e0c0f4ab36849f17aabd317489fd26) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efed0672ecd00f820c39bc4622f64eedce1127eb/act/public/2004/68-sentencing-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69e58fd4174e49718632ddab1ebb8f70fc2b304e..a91c956827aaa8d353301e503194105bf20e0349) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92adfc0a959ce3558ebfbc84afb070abc0d31043))
-- 3 September 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b0546e9fe8f966d8f54cd74de0339c94fe976d0))
-- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6f5c6126c265778c477d1963af7ab5311c7e4fe))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/251760fdfd037af35bf1f639f4585cc4dde3c3a7))
+- 3 September 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28f05f939722e9485873c5774e5f5f97c6dbcde1))
+- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1960088398f6b86a366f92b357aa42d65ad8acea))

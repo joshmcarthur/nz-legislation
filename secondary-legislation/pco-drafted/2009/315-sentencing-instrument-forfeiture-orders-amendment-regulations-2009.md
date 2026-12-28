@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d55686aad2b2ba5ebffb92c5dde2ccbbb5d80f8/secondary-legislation/pco-drafted/2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md) | first version |  |
+| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/306e2ba805bfccdc28d8e6019d7d7709258a73e2/secondary-legislation/pco-drafted/2009/315-sentencing-instrument-forfeiture-orders-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7181248d657a8a5b1330992d84f87db970d249cd))
+- 1 December 2009: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aea249ef5aaad80358131672be4ba528ca121eb1))

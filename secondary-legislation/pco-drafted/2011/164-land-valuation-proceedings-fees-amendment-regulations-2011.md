@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a5de266c132cdb462513ef1d027ba4344cb9ee/secondary-legislation/pco-drafted/2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd8aca43c1db22b53fe69f211dec84d0484c3dcf/secondary-legislation/pco-drafted/2011/164-land-valuation-proceedings-fees-amendment-regulations-2011.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f09a0f8b040663aac6af5ec1b0321668e995fc/act/public/2022/53-animal-welfare-amendment-act-2022.md) | first version |  |
+| 30 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6fcc9e0fb698844fa6ac93bdb80da84a7896968/act/public/2022/53-animal-welfare-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2022: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0221db182c03617ffd9a85bbfc1327f9befd8c62))
-- 30 April 2023: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48b6e273cbd3e624aca27befcead9343ab1b2d92))
+- 1 October 2022: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a83871048ec4b47b1653c396848b73b5de1a148))
+- 30 April 2023: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f25f3da6e642aff1654e7355e20a3398c3e8626))

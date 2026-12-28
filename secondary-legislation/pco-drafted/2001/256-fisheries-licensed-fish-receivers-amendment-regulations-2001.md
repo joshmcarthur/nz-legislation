@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b96bd87c4dde88bf106f20561144058e1579298/secondary-legislation/pco-drafted/2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f566031eea6948a51656a8cc308c300e970753b/secondary-legislation/pco-drafted/2001/256-fisheries-licensed-fish-receivers-amendment-regulations-2001.md) | first version |  |

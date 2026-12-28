@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f34ede0bb5e29adea0378604128eaad1d930629/act/local/1941/2-christchurch-city-empowering-and-special-rates-consolidation-act-1941.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/749ece995a2804c4eda6f4e5058f16ae9892d432/act/local/1941/2-christchurch-city-empowering-and-special-rates-consolidation-act-1941.md) | first version |  |

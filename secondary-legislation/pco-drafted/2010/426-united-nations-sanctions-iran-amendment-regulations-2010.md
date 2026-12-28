@@ -1,6 +1,6 @@
 # United Nations Sanctions (Iran) Amendment Regulations 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e21900196b530e07154f16f081c72c96442f6212/426-united-nations-sanctions-iran-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/426/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/da0fe0d7d07ecf8b9b1b0ec3ca8f0691785a4169/426-united-nations-sanctions-iran-amendment-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/426-united-nations-sanctions-iran-amendment-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/426/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/426** · Ended on 19 February 2016. Not on `main` · Ministry of Foreign Affairs and Trade
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e21900196b530e07154f16f081c72c96442f6212/426-united-nations-sanctions-iran-amendment-regulations-2010.md) | first version |  |
+| 19 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da0fe0d7d07ecf8b9b1b0ec3ca8f0691785a4169/426-united-nations-sanctions-iran-amendment-regulations-2010.md) | first version |  |

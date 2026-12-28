@@ -1,6 +1,6 @@
 # Estate and Gift Duties Amendment Act 1964
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11ae43bc4d58bf9444d67be6ac6d55141f41da98/74-estate-and-gift-duties-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/74-estate-and-gift-duties-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bab0007927e9a1ff99f3d4d7043fa353b4ebf8ee/74-estate-and-gift-duties-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/74-estate-and-gift-duties-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/74/en/latest/) · [All legislation](../../../README.md)
 
 **1964 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2f8ce542dbeaa843916fdaf1f178445eeb32c25/act/public/1964/74-estate-and-gift-duties-amendment-act-1964.md) | first version |  |
+| 18 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/302193fa872c59d278edae19d3b2fdb33ad06585/act/public/1964/74-estate-and-gift-duties-amendment-act-1964.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0229596ed25692ca0eddb30b77c7fc7effadde66/secondary-legislation/pco-drafted/1959/60-diplomatic-privileges-wmo-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2778d8351279034825d3d20fa77d5b69663bdafe/secondary-legislation/pco-drafted/1959/60-diplomatic-privileges-wmo-order-1959.md) | first version |  |

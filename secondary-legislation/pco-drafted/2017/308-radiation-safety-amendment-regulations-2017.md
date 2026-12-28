@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e78b8cb1b5010e64ae55ddc46d9f4185f15675d/secondary-legislation/pco-drafted/2017/308-radiation-safety-amendment-regulations-2017.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ffbdedc951631a946df0bbad7d773d5a8a96a6f/secondary-legislation/pco-drafted/2017/308-radiation-safety-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 January 2018: [Radiation Safety Regulations 2016](../../../secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c582fbbe86462fe17cbba5e1ee04108a58ff559b))
+- 18 January 2018: [Radiation Safety Regulations 2016](../../../secondary-legislation/pco-drafted/2016/303-radiation-safety-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/606180b95975487fe92bdbd15c654c31b99340fb))

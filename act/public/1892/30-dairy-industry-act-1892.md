@@ -1,6 +1,6 @@
 # Dairy Industry Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bffdc797d21d8f3f0828430a0cc9c3f6a8ade92/30-dairy-industry-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/30-dairy-industry-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e54f08f9f3d20671da2f17f61a9448ece7558980/30-dairy-industry-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/30-dairy-industry-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/30/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab170be14f0b28b93ece73f59ce0299e0f7f29a/act/public/1892/30-dairy-industry-act-1892.md) | first version |  |
+| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2488a4661374976e22342f10d0ecd2e5bb8a0a4d/act/public/1892/30-dairy-industry-act-1892.md) | first version |  |

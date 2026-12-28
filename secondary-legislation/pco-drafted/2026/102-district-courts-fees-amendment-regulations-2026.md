@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3dacd99977a6765f0eaa47efffd3797eac2f340/secondary-legislation/pco-drafted/2026/102-district-courts-fees-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aebd6a9604653b52bc3a666f949b0817ddd26c26/secondary-legislation/pco-drafted/2026/102-district-courts-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba48fd2919237def2912730c6b48ee5807dc7f1f))
+- 1 July 2026: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe5867f956963f4427f74ac4718d567ce2ea3fd1))

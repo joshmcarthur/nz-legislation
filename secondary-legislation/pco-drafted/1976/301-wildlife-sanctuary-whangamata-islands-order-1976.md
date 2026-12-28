@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3919eee6642705a3d24ed51eaca1654f220a998d/secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md) | first version |  |
+| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc00e708c7c71393e89cb7cdbe61e5baaf830be2/secondary-legislation/pco-drafted/1976/301-wildlife-sanctuary-whangamata-islands-order-1976.md) | first version |  |

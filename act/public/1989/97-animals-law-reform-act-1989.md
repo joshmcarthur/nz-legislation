@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b03a0c654df25ce0dc9ad4fea17cf1249b0cbb3f/act/public/1989/97-animals-law-reform-act-1989.md) | first version |  |
+| 1 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9db32515d704269859788998fcb8330a14e457d5/act/public/1989/97-animals-law-reform-act-1989.md) | first version |  |

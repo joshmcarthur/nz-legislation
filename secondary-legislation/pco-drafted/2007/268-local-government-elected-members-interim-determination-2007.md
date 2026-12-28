@@ -1,6 +1,6 @@
 # Local Government Elected Members (Interim) Determination 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b91f2da6b43bb86b0c19e0a5dbb6fd7910186de9/268-local-government-elected-members-interim-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/268/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5c04e9cc7fec309923ca333d5c566eb2a20efa1/268-local-government-elected-members-interim-determination-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/268-local-government-elected-members-interim-determination-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/268/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/268** · Ended on 1 December 2007. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b91f2da6b43bb86b0c19e0a5dbb6fd7910186de9/268-local-government-elected-members-interim-determination-2007.md) | first version |  |
+| 1 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5c04e9cc7fec309923ca333d5c566eb2a20efa1/268-local-government-elected-members-interim-determination-2007.md) | first version |  |

@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity—Bay of Plenty DHB) Notice 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/907bfbbdb44f5baac27e1568ee07edf0e38bfdc6/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/337/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/883ea3108d2680463da0694bae666dc7b04dfa4b/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/337/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/337** · Ended on 22 September 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/907bfbbdb44f5baac27e1568ee07edf0e38bfdc6/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) | first version |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/883ea3108d2680463da0694bae666dc7b04dfa4b/337-health-practitioners-quality-assurance-activitybay-of-plenty-dhb-notice-2011.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72385626016281e15f60ad5d7f508fb6e8857502/secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40fc0530e194c3365c9437516f52de8bdccbd2a5/secondary-legislation/pco-drafted/1970/87-wildlife-sanctuary-the-brothers-islands-order-1970.md) | first version |  |

@@ -1,6 +1,6 @@
 # Wine Amendment Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/722f56125a2f80019313ab779ae9dc10ef1ceba1/133-wine-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/133/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/adf0acffe2c62bdaee162df345018e6ece079f0c/133-wine-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/133-wine-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/133/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/133** · Ended on 1 July 2022. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/722f56125a2f80019313ab779ae9dc10ef1ceba1/133-wine-amendment-regulations-2007.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adf0acffe2c62bdaee162df345018e6ece079f0c/133-wine-amendment-regulations-2007.md) | first version |  |

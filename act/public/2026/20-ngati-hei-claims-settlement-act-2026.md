@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d102bba25bb78f86bf989bf80bd61b7ede124fc/act/public/2026/20-ngati-hei-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d102bba25bb78f86bf989bf80bd61b7ede124fc) |  |
-| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbaa30ed3eb69f5126a7f3524227053fe080a2b4/act/public/2026/20-ngati-hei-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f25047ead6c444a9136087db6d29e82045fa58b8..cf6275e1340dca6d25ab3d44431631ad55fd7d1d) |
+| 18 May 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19cb1ea3ce79e2f8ed43684af46b067290dcff50/act/public/2026/20-ngati-hei-claims-settlement-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/19cb1ea3ce79e2f8ed43684af46b067290dcff50) |  |
+| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a6dfca68a56231e490fed7f893f654f132d858e/act/public/2026/20-ngati-hei-claims-settlement-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4ce043849a915406b48570fca714fbf1606859e..60d29e705365772eab7b9d501644efd9c46d013b) |
 
 ## What this law changed (4)
 
-- 19 May 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd32372795dc674abcdd365ad6386d340963b02))
-- 19 May 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46ed63c9d52c0214114797cb94938fb59beb1584))
-- 19 May 2026: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14607038180e0e2b2d3b6bc595ddb9f67e8c4a18))
-- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/269e2249efef3c98069ebd3010707407998ac42c))
+- 19 May 2026: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e568142e0dc4f4a4002307b72fd1ea055003dfaf))
+- 19 May 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f330e7070ea7387b8160d0a3e6f15fcb703493db))
+- 19 May 2026: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d519099013b8c90fa1035e8f12b0355047e4c776))
+- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1252b9ba65bd510966a212c7e0108ce1b77eb700))

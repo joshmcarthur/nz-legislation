@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/543df06ae323b7dca3bb742e996b2e4d2df2a544/secondary-legislation/pco-drafted/2023/202-crown-pastoral-land-regulations-2023.md) | first version |  |
+| 21 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14d6a859fcf4eef1be9a1d95a0c9dcbec43473b8/secondary-legislation/pco-drafted/2023/202-crown-pastoral-land-regulations-2023.md) | first version |  |

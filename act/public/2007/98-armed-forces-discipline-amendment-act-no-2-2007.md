@@ -8,17 +8,17 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e77805e64b9ce0a541d5ee72fc5e41a55cb0513f/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e77805e64b9ce0a541d5ee72fc5e41a55cb0513f) |  |
-| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba157956c738dbe40524a41a9056b87b3f6e9dac/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d43a3be63c0275013d87a12b17e847b09eeb487f..85bc354441bbbc83e97d1259cd6f668909c11f90) |
+| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f241e75c825a8945c574eb4a6433fc93abfe5247/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f241e75c825a8945c574eb4a6433fc93abfe5247) |  |
+| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d0b5e6273c2cc7e554f7e59fdabf8be697edc56/act/public/2007/98-armed-forces-discipline-amendment-act-no-2-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60d94ecf1e7e7cad642c3a6c0f682057aab7f3d7..3566e16fe3a497223af4491adc9260df3124ab9d) |
 
 ## What this law changed (9)
 
-- 1 July 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c7fc869f6ae5baadb889f69e8824dcfaa703ad0))
-- 1 July 2009: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c0a6d91f29964452f5c9df75b1d49225f64bb5f))
-- 1 July 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e3a23eb36814ec982c8ac2523ebaec07d746827))
-- 1 July 2009: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/609716dd98cd82d6f97a48e73dabe146d4c4bb53))
-- 1 July 2009: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3aac6eeb7636a0bc18ac50cb3fa840a5e9375fdd))
-- 1 July 2009: [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/511d9dfe26b28b7b02bd36798f417f8c0a7a5e82))
-- 1 July 2009: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e363ad68c5380e2e3958b8baad4124530daecff))
-- 1 July 2009: [Visiting Forces Act 2004](../../../act/public/2004/59-visiting-forces-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c69d1a6199d4a6aa4ab08eab5557f72fbc523461))
-- 1 July 2009: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c3daac794bf8d07421cf9ae58f9954e5c002064))
+- 1 July 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acce5e3a660dd6103e5aed999067eb0b8864dd3a))
+- 1 July 2009: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f40020174786f5c7655aae7e7426f598b652db61))
+- 1 July 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e06dad6702a57b927d10dcb592de04290f56a9c))
+- 1 July 2009: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aad0f74a81a3d05b405b8972d0f613c767f8852))
+- 1 July 2009: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef0a5d96d2310cc5ca200707192a4c38335e1df3))
+- 1 July 2009: [Criminal Records (Clean Slate) Act 2004](../../../act/public/2004/36-criminal-records-clean-slate-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27e11ad4f3cdeee9b8c1dc0c1d1b917b3cd93d6f))
+- 1 July 2009: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1241f3a3b09567eb3cc589e0e5a1acfb477cb870))
+- 1 July 2009: [Visiting Forces Act 2004](../../../act/public/2004/59-visiting-forces-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40c1f1aedf45b8bd55b5b0ab8734457e62a031a0))
+- 1 July 2009: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6b658400fc5e967d7cbf1451702207ad5a10439))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcf5ef93c1f2f44092ac789240c26dccb9c8ab05/secondary-legislation/pco-drafted/1980/215-double-taxation-relief-republic-of-the-philippines-order-1980.md) | first version |  |
+| 22 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7d292bb6f1ba519a90b4cd806dba776ed90ad4/secondary-legislation/pco-drafted/1980/215-double-taxation-relief-republic-of-the-philippines-order-1980.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3466d9de32e7dc1eec31d8e4fcad934bce4ba6c/secondary-legislation/pco-drafted/2001/300-status-of-children-fees-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d614b6f5046bdecff541c300efb69e7dbb27a1af/secondary-legislation/pco-drafted/2001/300-status-of-children-fees-amendment-regulations-2001.md) | first version |  |

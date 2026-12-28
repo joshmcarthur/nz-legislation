@@ -1,6 +1,6 @@
 # Tariff and Development Board Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/420071812cf8b5b4a064dae6fa2e8b27315e4efd/52-tariff-and-development-board-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/52-tariff-and-development-board-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9638427ebfc79db18f768a46fc8085dff0ad944/52-tariff-and-development-board-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/52-tariff-and-development-board-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/52/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc5a35329c27dd4a440174db02295f1bb7eb8454/act/public/1967/52-tariff-and-development-board-amendment-act-1967.md) | first version |  |
+| 22 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6424eba4d467f53886bf3cd26b78dc38f5eb3a7/act/public/1967/52-tariff-and-development-board-amendment-act-1967.md) | first version |  |

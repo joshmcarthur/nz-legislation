@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4b1a7894ae30cc3e18219953847cbdb6dfe38c9/secondary-legislation/pco-drafted/2006/101-tariff-concession-amendment-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2652d5c596a4b429e8fabdfa27c5e5ae6bf841b/secondary-legislation/pco-drafted/2006/101-tariff-concession-amendment-order-2006.md) | first version |  |

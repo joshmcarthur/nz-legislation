@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bec44982c09fb72e58a669347b209ba7d36b86ca/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | first version |  |
+| 12 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17e8cfa889f52a7733075faf03bf8dfb9ddeef6a/act/private/1963/1-liddle-adoption-discharge-act-1963.md) | first version |  |

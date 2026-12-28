@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Wills Amendment Act 2005](../../../act/public/2005/25-wills-amendment-act-2005.md)<br>[Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c328a89d6fb6c4e00b78b55fc30fbbbfa958a95c/act/public/1969/40-wills-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c328a89d6fb6c4e00b78b55fc30fbbbfa958a95c) |  |
-| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/985d045ec4ca83a34a2e2744ac6d35b173462d64/act/public/1969/40-wills-amendment-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d938488c8e689239c25d556853a535af9a1bc98..249dcfa95378ddc5ba64fe7c446d5dd8a006efa7) |
+| 3 September 2007 | [Wills Amendment Act 2005](../../../act/public/2005/25-wills-amendment-act-2005.md)<br>[Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7354ff37534a73458af31d970c7a54d2b9b0b1f9/act/public/1969/40-wills-amendment-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7354ff37534a73458af31d970c7a54d2b9b0b1f9) |  |
+| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b98a2b6484b59a9b2d0f032794ebd79f9de82ef/act/public/1969/40-wills-amendment-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6bf846951f1701f1040bd7387c3777c61f0c871c..7047df4fbe8978dc18f4f28124a6a768be6254fd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wills Amendment Act 1955](../../../act/public/1955/94-wills-amendment-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a123b6f84c81fefa1bd4fe912cd7dc14b55a719c))
+- 3 September 2007: [Wills Amendment Act 1955](../../../act/public/1955/94-wills-amendment-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb4394b9f29dc025e1358602cc44ea382da7a0e6))

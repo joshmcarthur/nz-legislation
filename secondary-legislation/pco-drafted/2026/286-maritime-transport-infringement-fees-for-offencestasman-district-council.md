@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70f2f778e8bf7398482a670f1d314660f97015f9/secondary-legislation/pco-drafted/2026/286-maritime-transport-infringement-fees-for-offencestasman-district-council.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d99c564defd1bc4e87d900ccf741671a08748e0e/secondary-legislation/pco-drafted/2026/286-maritime-transport-infringement-fees-for-offencestasman-district-council.md) | first version |  |

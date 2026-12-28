@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad963a36cd1ddafc2b278da205a9a6b5cf02693c/secondary-legislation/pco-drafted/2007/66-corrections-prison-otago-corrections-facility-notice-2007.md) | first version |  |
+| 15 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94b60660b2902595187c4b72c7e015449a433245/secondary-legislation/pco-drafted/2007/66-corrections-prison-otago-corrections-facility-notice-2007.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c47b06b5a01a1bfae3bde257c3cf68bf03e467c/secondary-legislation/pco-drafted/1968/93-new-zealand-white-ensign-regulations-1968.md) | first version |  |
+| 14 June 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efc0c3159fa800468e01bb40bb32f5dd92261fee/secondary-legislation/pco-drafted/1968/93-new-zealand-white-ensign-regulations-1968.md) | first version |  |

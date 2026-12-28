@@ -1,6 +1,6 @@
 # Opticians Act 1928
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/231ee83a4d8e7f05f6361dff87746314caeebf8b/40-opticians-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/40-opticians-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0914e049d19aafbfa4fc69e3b92be24b73e3deef/40-opticians-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1928/40-opticians-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/public/1928/40/en/latest/) · [All legislation](../../../README.md)
 
 **1928 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6610d4b6d39d246bfa0948fba804c39847061560/act/public/1928/40-opticians-act-1928.md) | first version |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/483a2f41356f436138c8f025e8e4fe20f033aa09/act/public/1928/40-opticians-act-1928.md) | first version |  |

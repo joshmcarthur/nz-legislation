@@ -1,6 +1,6 @@
 # Securities Act (New Zealand Racing Board) Exemption Notice 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/555b4c036931d9995f1c5e80719b2a57d3d14a61/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/114/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c2d1b892a7f4f4941d94790933bb21dbb6b62f8f/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/114/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/114** · Ended on 30 April 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/555b4c036931d9995f1c5e80719b2a57d3d14a61/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) | first version |  |
+| 30 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d1b892a7f4f4941d94790933bb21dbb6b62f8f/114-securities-act-new-zealand-racing-board-exemption-notice-2011.md) | first version |  |

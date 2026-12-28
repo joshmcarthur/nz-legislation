@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/989c5d2262aa068bcb6d598fcc2a84c2b2bc4e5a/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/989c5d2262aa068bcb6d598fcc2a84c2b2bc4e5a) |  |
-| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9161257a5412bddca6ee02caadb4290dbd8bdcf/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f5f43077135440433318c9d030cd808402f3d37..40ba6223c42b411d4fb1d94bea55285be1c764ba) |
+| 26 August 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3434f96322a9bdca0b077ec7a98e1bb6eb33d918/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3434f96322a9bdca0b077ec7a98e1bb6eb33d918) |  |
+| 26 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8315d2c03559a7534807207c2ebece781619a52d/act/public/2025/44-evidence-giving-family-violence-evidence-in-family-court-proceedings-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ed9b164697962cb8897df3c507454f6ddb83cde7..6a313e857064616e18727a3776ff385069dae5c9) |
 
 ## What this law changed (2)
 
-- 26 February 2026: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23dd8377d4a2303ac1737113c438f7427fb36007))
-- 26 February 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b34ff2800e4e7c8bf27cad86c357f87da3ea4cb1))
+- 26 February 2026: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31c75badbe6ef1eeabb8959b94f160204cfb90f5))
+- 26 February 2026: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd45ab113adb0b7c7a18b4eebc5f639b76227065))

@@ -1,6 +1,6 @@
 # Engineers Registration Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e589386e39d1056727a781012ab107be9d2ac96b/61-engineers-registration-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/61-engineers-registration-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/407a5260fad7825eeb3d000a4334695d9a93eee3/61-engineers-registration-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/61-engineers-registration-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/61/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0688f4b87b4b13b9f76108db70e8723a65789003/act/public/1988/61-engineers-registration-amendment-act-1988.md) | first version |  |
+| 31 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cfffaaf6a114c56bfc92eca0e9b768e59212fbf/act/public/1988/61-engineers-registration-amendment-act-1988.md) | first version |  |

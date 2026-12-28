@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea9e16751d83dd4415db9a36e325defb126b9920/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | first version |  |
+| 4 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a79eb417f96572ae4c1ddf6ca1843e94711ffe03/act/private/1992/2-otago-foundation-trust-board-act-1992.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12b7445d2947a5955ca9759649672cef1d8ee57b/secondary-legislation/pco-drafted/2014/316-play-3-rules-2014.md) | first version |  |
+| 24 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/252cbed14e93adc4c73ba8bb32b71e0b5eb1e9f8/secondary-legislation/pco-drafted/2014/316-play-3-rules-2014.md) | first version |  |

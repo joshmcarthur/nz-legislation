@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4ed8607159e563b46649e692ee322aae66bad6/act/public/1990/92-land-tax-abolition-act-1990.md) | first version |  |
+| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2fbae70cf7af072494a1d02ca692f8d7f671145/act/public/1990/92-land-tax-abolition-act-1990.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Waitangi National Trust Board Act 1932](../../../act/public/1932/28-waitangi-national-trust-board-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e6e33896eea08f1f99440b44b762cfee96b0bef))
-- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6e19953efcad8c5ee969de7fdb04ee98aa05520))
+- 3 September 2007: [Waitangi National Trust Board Act 1932](../../../act/public/1932/28-waitangi-national-trust-board-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/567915b2e1be1e724dce4514394980085f67880b))
+- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b55fac9f4af3d18cd93606b00f4de260d9f284fd))

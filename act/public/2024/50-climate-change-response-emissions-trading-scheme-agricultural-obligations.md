@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/045b122db1e9ab42e9ec38381cd6a0589f0806e5/act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aede8793e3089afa568deb786169174462f035b2/act/public/2024/50-climate-change-response-emissions-trading-scheme-agricultural-obligations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 November 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ca6606a042b8088e6f78338b99412144395ab04))
-- 26 November 2024: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f52eb3ea76165bf4c4e6af2ea7b3311bdab20983))
+- 26 November 2024: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8efb3945daf370d44d174e8354566cad6b7752fd))
+- 26 November 2024: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86902135b2927149a20fa74f63f162f7eb22c724))

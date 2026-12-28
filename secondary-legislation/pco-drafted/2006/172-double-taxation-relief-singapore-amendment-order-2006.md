@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ac8d8430f476ea508f0712f04deb71c871851ef/secondary-legislation/pco-drafted/2006/172-double-taxation-relief-singapore-amendment-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79788897ea2197feeacd5eeda8df5f3817839969/secondary-legislation/pco-drafted/2006/172-double-taxation-relief-singapore-amendment-order-2006.md) | first version |  |

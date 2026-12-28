@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b3500130f0bdf1aa2d26c57df639a675b74f02/secondary-legislation/pco-drafted/2022/60-court-of-appeal-civil-amendment-rules-2022.md) | first version |  |
+| 7 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16c65047b16453190a3f6d4b7b883b373ae03487/secondary-legislation/pco-drafted/2022/60-court-of-appeal-civil-amendment-rules-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 April 2022: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/265d5fc1c1e6305526ee135da44e10d013fa8c8c))
+- 7 April 2022: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50082d487c75e20d48b517dc9711e0a2907ac413))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e252287ad9bfbb7244ef623bb4fc4c34f6c91f57/secondary-legislation/pco-drafted/2011/143-legal-services-act-2011-commencement-order-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52cf4287fd562a3a1d14ed526c0da34871efe86c/secondary-legislation/pco-drafted/2011/143-legal-services-act-2011-commencement-order-2011.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f47d934b2ae4e33297c0286bbf44cf8e3dda2d2a/act/provincial/1868/278-harbour-reclaimed-lands-sale-and-leasing-ordinance-1868-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8796d5166143197424201f7ff93084fea80115f5/act/provincial/1868/278-harbour-reclaimed-lands-sale-and-leasing-ordinance-1868-o.md) | first version |  |

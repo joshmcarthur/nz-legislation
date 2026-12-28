@@ -1,6 +1,6 @@
 # Dunedin City and Suburban Tramways and Water-power Act 1903 Amendment Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0cbea97adce9725b64327ae57f251940322f34f/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef03cebc99733d700559dbff659b27d19ea24f26/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/25/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee5667cabf10517ddb9c87c335f60fcaebeeced/act/local/1905/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) | first version |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18732b9e1ddf7240198167fbf38b6d060533450f/act/local/1905/25-dunedin-city-and-suburban-tramways-and-water-power-act-1903-amendment-act-1905.md) | first version |  |

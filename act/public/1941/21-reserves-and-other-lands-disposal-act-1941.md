@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c2239c3613e76169a19562232c047a66fc23e98/act/public/1941/21-reserves-and-other-lands-disposal-act-1941.md) | first version |  |
+| 1 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a58939185cc344d1a9ac84aa97688fd1a00a484/act/public/1941/21-reserves-and-other-lands-disposal-act-1941.md) | first version |  |

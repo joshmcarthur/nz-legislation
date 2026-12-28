@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7ce0b6c7dccb1357afb0d17273e54e77e9a4cc9/act/public/2022/81-oranga-tamariki-amendment-act-2022.md) | first version |  |
+| 16 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c013421e733107133f1b2242804fe36c820b55c/act/public/2022/81-oranga-tamariki-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 December 2022: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5534993a0f131cc7b93d4d691dba84143f36dfb8))
+- 17 December 2022: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b4a5733da47666115a9307a4af3780e0aed0e75))

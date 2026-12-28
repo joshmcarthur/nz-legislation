@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e7faa59018bdfd3fcfc3cb20775599792fe66f7/secondary-legislation/pco-drafted/2026/287-healthy-futures-pae-ora-eligibility-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67a2fdb624a36228cdcddd966f9efd7fdf47a18e/secondary-legislation/pco-drafted/2026/287-healthy-futures-pae-ora-eligibility-regulations-2026.md) | first version |  |

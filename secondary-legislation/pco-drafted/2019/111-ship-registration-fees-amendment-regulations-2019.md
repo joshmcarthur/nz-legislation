@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d73b9aa566d797e69d560b652ae132d2f00e02a/secondary-legislation/pco-drafted/2019/111-ship-registration-fees-amendment-regulations-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc0dd074f77db8b2ccd0e3638c7142a407b94164/secondary-legislation/pco-drafted/2019/111-ship-registration-fees-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Ship Registration (Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73f5d2d1a8ee6f01aea0eb0d3d6ae613409d0d62))
+- 1 July 2019: [Ship Registration (Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/156-ship-registration-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5cdc3360ec4ec15185a13e0bda4ed25dcc9a495))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f71c3e17672548cdd188d0f69f099e301d1a759/act/private/1980/1-otago-southland-flood-relief-committee-empowering-act-1980.md) | first version |  |
+| 18 November 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/339eaa09a535cff01bc4c5529a2713cf76c1f84c/act/private/1980/1-otago-southland-flood-relief-committee-empowering-act-1980.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb9b446dcba1268d7ec1078bb585e9323d6a9834/secondary-legislation/pco-drafted/2021/433-resource-management-amendment-act-2020-commencement-order-2021.md) | first version |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d48207d17f9bf3ece8b30950bd1223248ff61dd/secondary-legislation/pco-drafted/2021/433-resource-management-amendment-act-2020-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 November 2022: [Resource Management Amendment Act 2020](../../../act/public/2020/30-resource-management-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4de821e3fdd0d951d1fbb8954d113ec085e7ffc3))
+- 30 November 2022: [Resource Management Amendment Act 2020](../../../act/public/2020/30-resource-management-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f4ceee1bb1aef9e07738152aeed297fc794ea8))

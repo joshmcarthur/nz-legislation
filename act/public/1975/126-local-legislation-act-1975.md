@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a9f12510d49abec9699db962ac110b7218fed3a/act/public/1975/126-local-legislation-act-1975.md) | first version |  |
+| 10 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47f558e21f4f5075b7d4e071fd27649f2d675557/act/public/1975/126-local-legislation-act-1975.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e08f05767d04126f39e60a71bd8cf3943c93167/secondary-legislation/pco-drafted/2001/180-tariff-miscellaneous-amendment-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14283ac6a00e12366a57463ccf5d865c0421e0a6/secondary-legislation/pco-drafted/2001/180-tariff-miscellaneous-amendment-order-2001.md) | first version |  |

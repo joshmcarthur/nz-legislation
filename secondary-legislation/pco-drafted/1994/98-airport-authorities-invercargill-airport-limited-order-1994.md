@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c83ad9095d3eb86c7c52a1a2c80e87fc2f060f3/secondary-legislation/pco-drafted/1994/98-airport-authorities-invercargill-airport-limited-order-1994.md) | first version |  |
+| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4631de66abbe110f7535472237a21451cf025e66/secondary-legislation/pco-drafted/1994/98-airport-authorities-invercargill-airport-limited-order-1994.md) | first version |  |

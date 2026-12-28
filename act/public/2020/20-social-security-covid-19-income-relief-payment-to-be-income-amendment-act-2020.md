@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54733436decb8b6653791975a11b44b451f16960/act/public/2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4344cfc3ed55ef0bb53ddf40d3b0564268bb771c/act/public/2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2020: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9903bc03c589a9596a004db2d3dd98991547d438))
+- 8 June 2020: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a25363a5dc570b0d8ce38240bc8700c2faf73fe9))

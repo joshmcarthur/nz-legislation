@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f48fec5cb823e80f41b27f995586ecc8e50b7e9/secondary-legislation/pco-drafted/2013/413-disputes-tribunals-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ef3c47d688dd29b39e00fe11c2692dcf9fe6eb4/secondary-legislation/pco-drafted/2013/413-disputes-tribunals-amendment-act-2011-commencement-order-2013.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/113dbde542d668fdc6cb10357a33f4b66cd7800e/secondary-legislation/pco-drafted/2007/122-takeovers-code-approval-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cad5853757c4daf962053d90bcad55f4e36b29f/secondary-legislation/pco-drafted/2007/122-takeovers-code-approval-amendment-regulations-2007.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb0007cfa3b795797b7d19c8501a22ec720b6322/secondary-legislation/pco-drafted/1999/360-summary-proceedings-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fbdd6ca947033afd36358ec19120c1a8ad19555/secondary-legislation/pco-drafted/1999/360-summary-proceedings-amendment-regulations-1999.md) | first version |  |

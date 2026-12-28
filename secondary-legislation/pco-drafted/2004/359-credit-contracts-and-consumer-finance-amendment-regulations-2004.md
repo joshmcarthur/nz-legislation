@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21b12eb45595b6c3839be6094d24f6b973dd3894/secondary-legislation/pco-drafted/2004/359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3eb6473931d09c168cbedb7f8389da00392fefb/secondary-legislation/pco-drafted/2004/359-credit-contracts-and-consumer-finance-amendment-regulations-2004.md) | first version |  |

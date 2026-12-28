@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b5431dbecf455d357c2789e8565f7fe88e36ca/secondary-legislation/pco-drafted/2002/252-adoption-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbc92305805199e75be355643c75b4aaa6b84085/secondary-legislation/pco-drafted/2002/252-adoption-amendment-regulations-2002.md) | first version |  |

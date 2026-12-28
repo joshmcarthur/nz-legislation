@@ -1,6 +1,6 @@
 # Reserves and Domains Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/438ed78f1edf8fc09231cc405325ac941c22748e/108-reserves-and-domains-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/108-reserves-and-domains-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/108/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/657b50db20d0da73c9d6613c0397296527b6cb60/108-reserves-and-domains-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/108-reserves-and-domains-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/108/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 108** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77497fd0e66ee183f24dede7851506a4ff65f4ad/act/public/1965/108-reserves-and-domains-amendment-act-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d291cd576192e2a1575eb32bce01e4f6ab7f4e6a/act/public/1965/108-reserves-and-domains-amendment-act-1965.md) | first version |  |

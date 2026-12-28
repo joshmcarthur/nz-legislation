@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16084e089654ba0d39f37f456601e1fe5bb4f93/act/public/1982/124-maori-purposes-act-1982.md) | first version |  |
+| 4 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e9e3401f272439e3f5379d1ebab243aa21cfaf1/act/public/1982/124-maori-purposes-act-1982.md) | first version |  |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/047e1140df4d1935c488030b0202d567154bc10f))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02b5ea4c4b0f2efa487187b1a82f16368d54b610))

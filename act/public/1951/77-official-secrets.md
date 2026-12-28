@@ -1,6 +1,6 @@
 # Official Secrets
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/07725e059298329852de7449b1a738f909233516/77-official-secrets.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/77-official-secrets.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ca3019a9108b54ef346db80e7c1e39194dca2f0b/77-official-secrets.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/77-official-secrets.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/77/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf96d8dddb84a091ae6386dab408c6e52a1d077/act/public/1951/77-official-secrets.md) | first version |  |
+| 6 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/287c05af6f2a9777e00c1e0f844cbf74679f568b/act/public/1951/77-official-secrets.md) | first version |  |

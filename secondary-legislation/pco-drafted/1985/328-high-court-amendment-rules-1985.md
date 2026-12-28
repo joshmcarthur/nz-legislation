@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/574874fa5f18dc9f34f25f1fd2ac8ea2242eb6b3/secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md) | first version |  |
+| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d09b4e596889c698b749ec760d66bb3474a10ca4/secondary-legislation/pco-drafted/1985/328-high-court-amendment-rules-1985.md) | first version |  |

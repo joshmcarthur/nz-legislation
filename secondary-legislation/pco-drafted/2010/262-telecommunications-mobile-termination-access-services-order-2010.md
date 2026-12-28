@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b84a40d884c024ead729652725d8aec0728e5553/secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe8c05b74d8efa985735179f3f7fde951ae5b5bb/secondary-legislation/pco-drafted/2010/262-telecommunications-mobile-termination-access-services-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 September 2010: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70b213a956cfb55307a535cf59c41235c4468f63))
+- 23 September 2010: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19bea05778c729b77f27798d3a14fd96eac21c42))

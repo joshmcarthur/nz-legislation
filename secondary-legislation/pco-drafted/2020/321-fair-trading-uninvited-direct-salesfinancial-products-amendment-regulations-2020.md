@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed42e4ec2758cb8cc020b86abc32164fe53f5d83/secondary-legislation/pco-drafted/2020/321-fair-trading-uninvited-direct-salesfinancial-products-amendment-regulations-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5e836cb4962f0bbc5aee0a6bd8e11c45ddb5f69/secondary-legislation/pco-drafted/2020/321-fair-trading-uninvited-direct-salesfinancial-products-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Fair Trading (Uninvited Direct Sales—Financial Products) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/189-fair-trading-uninvited-direct-salesfinancial-products-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72ef7abf1e3d2928945b944e72005409e24591cb))
+- 15 March 2021: [Fair Trading (Uninvited Direct Sales—Financial Products) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/189-fair-trading-uninvited-direct-salesfinancial-products-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87d9793fc077f1cd11e78e563704378dfe90ff0e))

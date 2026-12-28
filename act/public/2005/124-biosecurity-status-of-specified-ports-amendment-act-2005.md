@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b1f4555f9899c6bdf7d2094bd78999062ae07ab/act/public/2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b1f4555f9899c6bdf7d2094bd78999062ae07ab) |  |
-| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/241ce568d91f08df4be040b8e54394646a20d707/act/public/2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ba149cf1d57a95c07cb3a2b141246cd4c9f8a32..ec772cb9362d445b2d4566624363f1bc7ef87d27) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7adb96e89a8bcd6917eec3b4555b5d42607773bd/act/public/2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7adb96e89a8bcd6917eec3b4555b5d42607773bd) |  |
+| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8a63a29209d13e605d03d472286da10bdb83b26/act/public/2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/73110d3de512e059c3113e0b0459d0ae8d1c61e2..6a888390b2831062d9b9ad92f8e044c5c5c87bbd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52ab75b425bb9a485259464a21c755a68cbcf789))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))

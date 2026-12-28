@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/971509dbafa744f442b01af8aea2c3b2fc944b36/secondary-legislation/pco-drafted/2003/331-community-work-centre-pages-road-christchurch-notice-2003.md) | first version |  |
+| 21 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fc6fc6226169ce57d8b2c46a841a66f4dfd65d0/secondary-legislation/pco-drafted/2003/331-community-work-centre-pages-road-christchurch-notice-2003.md) | first version |  |

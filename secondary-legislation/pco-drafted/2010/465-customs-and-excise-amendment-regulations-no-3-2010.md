@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cd24ba2c303f7024ef64626cbb56089fd835adc/secondary-legislation/pco-drafted/2010/465-customs-and-excise-amendment-regulations-no-3-2010.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2af59014a987f6de5e7f13b8ed3d3c74ded27f15/secondary-legislation/pco-drafted/2010/465-customs-and-excise-amendment-regulations-no-3-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 January 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b69295b9708421f4480e6e6128f583297722f82))
+- 13 January 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d72f5cf07d92b751bbde1e9146123c2c76c0f2e4))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62f523869e3e3f7a8c9ae6278405805c5d1f443c/act/public/2013/63-resource-management-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7724a4251ec722e273e6bcb5ed29bec9e47c135/act/public/2013/63-resource-management-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (3)
 
-- 4 September 2013: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8022377be5e57d310590abc5e9b35e66d481265d))
-- 4 September 2013: [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../../../act/public/2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/297179acab6a8bccbac1ed27c44b6b7d6288257d))
-- 3 March 2015: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3106d2da25b81e886afb300da27232b65e2eef1))
+- 4 September 2013: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6310ef713c23b518738f1da2f07cce6ec903c797))
+- 4 September 2013: [Resource Management (Simplifying and Streamlining) Amendment Act 2009](../../../act/public/2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/112a12d606ad9819d7a8994e7c91fc48bf79bb70))
+- 3 March 2015: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3a5c956c73f5a82e2bd51c9c6342dd158a847fd))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c11eaf2f2afb464febbce4f35f1daa24cec714c9/act/public/2009/52-insolvency-amendment-act-2009.md) | first version |  |
+| 16 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68bded28370489ebc0ab3b7ab78fb2f51a726ea9/act/public/2009/52-insolvency-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 November 2009: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d15e86d59bab7cd6d538c6e01f0f068789175a4))
+- 17 November 2009: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2492763fabfbc50578bc5c5ec956eeb022c2fe61))

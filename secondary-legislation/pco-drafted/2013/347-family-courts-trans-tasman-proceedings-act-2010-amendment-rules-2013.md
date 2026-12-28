@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e6872baa5ecb2e46f64a73b30fc5471af11f498/secondary-legislation/pco-drafted/2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33846311148f72c851c9a52d91e309f56c6e9c1c/secondary-legislation/pco-drafted/2013/347-family-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 October 2013: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4337f704dd2b7b77ec6fdf7bb212a3241c17141))
+- 11 October 2013: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a21694d1bb423041044714a42a734ce5b25eaf5))

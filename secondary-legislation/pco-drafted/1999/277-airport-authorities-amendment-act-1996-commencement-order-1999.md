@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2026585865a50f79ebc8677c6b4dda61b139bb0b/secondary-legislation/pco-drafted/1999/277-airport-authorities-amendment-act-1996-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61fc2b81d9b8749accabe4f12d8c197342b457cb/secondary-legislation/pco-drafted/1999/277-airport-authorities-amendment-act-1996-commencement-order-1999.md) | first version |  |

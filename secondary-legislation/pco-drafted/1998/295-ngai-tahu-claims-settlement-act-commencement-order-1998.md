@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2078f4725cda9728b6fc948e478d4f0fe001677/secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bb7e713e452831adfa138fc443ca4969b4174ef/secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md) | first version |  |

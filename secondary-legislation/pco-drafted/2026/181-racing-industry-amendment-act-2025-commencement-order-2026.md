@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2657b871337e736ab1738e9fb451aa18d78a461/secondary-legislation/pco-drafted/2026/181-racing-industry-amendment-act-2025-commencement-order-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c0c3d1524089e6abddc3c99617e8289e39fbbbf/secondary-legislation/pco-drafted/2026/181-racing-industry-amendment-act-2025-commencement-order-2026.md) | first version |  |

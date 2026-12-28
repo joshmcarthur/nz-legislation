@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7115d86797e6b877a5d1a5fde459e9af7706a9/act/public/2005/93-child-support-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f7115d86797e6b877a5d1a5fde459e9af7706a9) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4e963be068cca8d3ef51df927017271adf2c486/act/public/2005/93-child-support-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0f1ef728cdf0ff80c8055a59a64df6f41cf0fe4..344d440d7414284380e3125a3503ef8d96ad83c1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b56180a11f0bd539117e244fcda209c82cd249cf/act/public/2005/93-child-support-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b56180a11f0bd539117e244fcda209c82cd249cf) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a1a6fb48c9e2dac636eb954ce7e2afffe5d4f15/act/public/2005/93-child-support-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de81220528d2095a20ae61dc7a7fb2dfbcd80ac3..41ea172f8418b1bc1739949e6f5f0ef52cfd660e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2eb04b3fbb7c93cc6df5a54c5a6f0040e219466a))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))

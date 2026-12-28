@@ -1,6 +1,6 @@
 # Rehabilitation Amendment Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e41a9351edf73c662ed1fb4a62a175dafe192dc4/49-rehabilitation-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/49-rehabilitation-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82c0c14e310e30d7fcc3b97eea80ee255797046c/49-rehabilitation-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/49-rehabilitation-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/49/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da6f87750d2079dd606c66129c6af54db165a5d3/act/public/1947/49-rehabilitation-amendment-act-1947.md) | first version |  |
+| 25 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaab8fcab7436d4a66c5d4bc5508b798ebe84673/act/public/1947/49-rehabilitation-amendment-act-1947.md) | first version |  |

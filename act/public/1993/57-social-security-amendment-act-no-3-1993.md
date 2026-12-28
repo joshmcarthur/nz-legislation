@@ -1,6 +1,6 @@
 # Social Security Amendment Act (No 3) 1993
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ca05fd7cd089b10eb9aa61dc831b5dc832271d5/57-social-security-amendment-act-no-3-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/57-social-security-amendment-act-no-3-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5f0ade7eac14368a0bfb6f7560bb8d02006da8c5/57-social-security-amendment-act-no-3-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/57-social-security-amendment-act-no-3-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/57/en/latest/) · [All legislation](../../../README.md)
 
 **1993 No 57** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ca05fd7cd089b10eb9aa61dc831b5dc832271d5/57-social-security-amendment-act-no-3-1993.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f0ade7eac14368a0bfb6f7560bb8d02006da8c5/57-social-security-amendment-act-no-3-1993.md) | first version |  |

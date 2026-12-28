@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccd31ac90abcb7c7bcb187cbafa4e079b70a1452/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | first version |  |
+| 14 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b697223126328d07fcbda44f7c314e93c4a8063d/act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Taranaki Harbours Board Empowering Act 1908](../../../act/local/1908/9-new-plymouth-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e8c99215fcd991ec8c7b9c2c45dbb826421c550))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be79c17b8994417ed1308c837c14bb44ce252a9d))
+- 3 September 2007: [Taranaki Harbours Board Empowering Act 1908](../../../act/local/1908/9-new-plymouth-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec6c7390de28300f1988dbc6fe690ee34652de13))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d89fe7f3a8d5cf987ab4abd69994792abf2bc27f))

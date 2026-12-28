@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dbf8e8fd8ec85fb00c323a70144f086a447fd67/secondary-legislation/pco-drafted/2013/450-water-conservation-kawarau-amendment-order-2013.md) | first version |  |
+| 14 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/090745d10743516ee925fd79096448b4a257bc7e/secondary-legislation/pco-drafted/2013/450-water-conservation-kawarau-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2013: [Water Conservation (Kawarau) Order 1997](../../../secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/162fd83e2f8c047f3a580b9b03a24e43dc2e32a3))
+- 12 December 2013: [Water Conservation (Kawarau) Order 1997](../../../secondary-legislation/pco-drafted/1997/38-water-conservation-kawarau-order-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9bf5ffe66b5538877b6fd6fedb63130d8371956))

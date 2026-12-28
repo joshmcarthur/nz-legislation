@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eb05e0db777b4a37387c3391807e213f21577d5/secondary-legislation/pco-drafted/2017/89-riccarton-racecourse-development-enabling-order-2017.md) | first version |  |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fb8841620d4c5d36f949554bbe1f0e6b05023ee/secondary-legislation/pco-drafted/2017/89-riccarton-racecourse-development-enabling-order-2017.md) | first version |  |

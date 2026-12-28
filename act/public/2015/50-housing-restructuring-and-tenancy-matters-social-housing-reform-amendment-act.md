@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1961c925b7cec58f1442288b281781fbd58db09/act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8f9f10d9edf504415b84e9b6bfe1410c1d76c7/act/public/2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 May 2015: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d92d712c6433b29a211426c37d744022ca5c7cf))
-- 28 May 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa9a5abfe19304a870d54a2cdc38833eea28535))
+- 28 May 2015: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31117c2dcb7631922c6f12de9e9a85766351935d))
+- 28 May 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d38c469b07277c0dc14a6a22f2cecd76382b31e))

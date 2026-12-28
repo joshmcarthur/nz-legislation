@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8984bd698c4b293676d59a8646ced5d4ffeb7d41/secondary-legislation/pco-drafted/2026/37-social-security-amendment-regulations-2026.md) | first version |  |
+| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eec93372c84ca246e3169c30d95b395384135663/secondary-legislation/pco-drafted/2026/37-social-security-amendment-regulations-2026.md) | first version |  |

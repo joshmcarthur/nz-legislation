@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88e8dd62284190ddbea6e70b160fb580118b2fb1/act/public/2010/77-protection-of-personal-and-property-rights-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a201c5cfc255b6c5f18d6602cc9c8a2097fbf1ac/act/public/2010/77-protection-of-personal-and-property-rights-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31a98fb52d4ff4865a3f4c3f3fcf0fefdf4bdaef))
+- 7 July 2010: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fc28c6dd7f7d07caafc316d07d5352d912edc44))

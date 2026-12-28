@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3fad2b60015e7158cc99ab49b5c2e1103c75dc1/secondary-legislation/pco-drafted/2009/38-community-work-centre-railside-avenue-henderson-notice-2009.md) | first version |  |
+| 9 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23bf2b76876f144e1a4f0d21a81d439121a696bc/secondary-legislation/pco-drafted/2009/38-community-work-centre-railside-avenue-henderson-notice-2009.md) | first version |  |

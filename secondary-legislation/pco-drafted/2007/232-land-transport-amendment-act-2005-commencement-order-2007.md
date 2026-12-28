@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9438284d3ce8b99b81ee91d7cd55989ab609099e/secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cfb23364ebe1c253455cce83cdf7e929b903f35/secondary-legislation/pco-drafted/2007/232-land-transport-amendment-act-2005-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f98affb699ee578ebe917c8b03b76c0dcc7924c))
-- 1 October 2007: [Land Transport Amendment Act 2005](../../../act/public/2005/77-land-transport-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db2d9235f283f3f7ada0ab0fb171b3f1f365a01f))
+- 1 October 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb8cf5c136ebadbb93d0e51afea1a08d644216cb))
+- 1 October 2007: [Land Transport Amendment Act 2005](../../../act/public/2005/77-land-transport-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c1ace80e26803078dda5e454d743411af27e212))

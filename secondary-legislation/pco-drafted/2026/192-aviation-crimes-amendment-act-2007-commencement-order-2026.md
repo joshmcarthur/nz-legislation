@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/412674f5dda968143396603b8f1d396acdb7a490/secondary-legislation/pco-drafted/2026/192-aviation-crimes-amendment-act-2007-commencement-order-2026.md) | first version |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1113b073dd9647e808bf2ebc2321f9070fb83b3c/secondary-legislation/pco-drafted/2026/192-aviation-crimes-amendment-act-2007-commencement-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95735a79f35f7d653596fdc1b3804b100f3f2a7e))
+- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6d0575b0416a810f213f394d58237c1e3d49f03))

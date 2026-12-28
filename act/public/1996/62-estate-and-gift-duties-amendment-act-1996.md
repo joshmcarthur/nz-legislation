@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ab9ff89ed298e2444455b09a434edb76cf680b3/act/public/1996/62-estate-and-gift-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ab9ff89ed298e2444455b09a434edb76cf680b3) |  |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baf0bcd69ff5890716bda50977557a2bb3ebc580/act/public/1996/62-estate-and-gift-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8a6e3064bf66cce24e6b7e1a42c43c755770d48..3a97885410aeb33dfd468bd5a52826190c4a9cb3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2b12c56032dcf57bd5570a1d3faed37e49ae5f8/act/public/1996/62-estate-and-gift-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2b12c56032dcf57bd5570a1d3faed37e49ae5f8) |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/679ccbb398b3aa39eaabfcfc0080105fd477fd76/act/public/1996/62-estate-and-gift-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6cc792969c111a0666fc2737560f7c2b9852170f..ce341a3e0300d01ae564726fb50c92044454a236) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70aa993ddc6dcde32c91a0a618c4655082fd4357))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94223710b25a35a23294f176496b337525dadfd8))

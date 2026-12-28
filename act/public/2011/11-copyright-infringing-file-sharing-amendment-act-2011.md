@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209785cc1b3102ecda3380350f80d1b1eaa9e570/act/public/2011/11-copyright-infringing-file-sharing-amendment-act-2011.md) | first version |  |
+| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bb03432b9e1d945bbacf84228b8cfcbaafaaffd/act/public/2011/11-copyright-infringing-file-sharing-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/223ca4e1c977dabf3c73b17b5d130e71250a98fb))
+- 1 September 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fc7a55dc4762df872ad1272509fb7c7aa0b8509))

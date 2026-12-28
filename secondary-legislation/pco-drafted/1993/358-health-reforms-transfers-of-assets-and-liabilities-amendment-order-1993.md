@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e2d0347c8a656b22a201f54d9e6d1f69364e977/secondary-legislation/pco-drafted/1993/358-health-reforms-transfers-of-assets-and-liabilities-amendment-order-1993.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faa9f2a7c60375abf7f95d5c5c60b24d19c17ef4/secondary-legislation/pco-drafted/1993/358-health-reforms-transfers-of-assets-and-liabilities-amendment-order-1993.md) | first version |  |

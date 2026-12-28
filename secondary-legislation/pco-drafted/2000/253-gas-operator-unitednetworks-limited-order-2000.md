@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5309d9ce0cc117a2941775318f4534f0e57603e8/secondary-legislation/pco-drafted/2000/253-gas-operator-unitednetworks-limited-order-2000.md) | first version |  |
+| 1 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0c04c5f01eafca6a65f7c6b952442fdbe1eff64/secondary-legislation/pco-drafted/2000/253-gas-operator-unitednetworks-limited-order-2000.md) | first version |  |

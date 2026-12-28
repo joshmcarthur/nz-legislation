@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f18eb12a2f9ace2934aa135cd8fe2c7d3a322ca6/secondary-legislation/pco-drafted/2006/183-high-court-amendment-rules-no-2-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a39a56cfec36b5567b10d072cb6399af161ea9d5/secondary-legislation/pco-drafted/2006/183-high-court-amendment-rules-no-2-2006.md) | first version |  |

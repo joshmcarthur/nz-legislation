@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2e89bbc1b063ffaaa543b1ca61f9b11c605780f/act/local/1886/10-city-of-dunedin-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2e89bbc1b063ffaaa543b1ca61f9b11c605780f) |  |
-| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4555331f1b6a5f8a1e01173a865d5005b3eb8a4/act/local/1886/10-city-of-dunedin-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ed30b01e70331df6367bae856c2b0be1c97ee9f0..d295181a72a279e1f16ea40c70f59fa1645acd75) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c665086de488e2bd0e971bbc9b0a84b688eadca7/act/local/1886/10-city-of-dunedin-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c665086de488e2bd0e971bbc9b0a84b688eadca7) |  |
+| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a15ac3cf82730093b064c4c3dcf4333004dae035/act/local/1886/10-city-of-dunedin-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0348cefd21d11c0b9a0d1d88a2d96aaa95c64a2a..5a3b25c014fb7817bd12b8f74cfaa34805d1af1d) |

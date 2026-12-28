@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/497cdca49d372c007ccd407643aa0e82bf1df3ff/act/public/1990/88-tariff-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/497cdca49d372c007ccd407643aa0e82bf1df3ff) |  |
-| 8 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aee1bcc66a0c741471bff256397023a0d0dff7b/act/public/1990/88-tariff-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1040ac44ff9c3f312fccfc88a0692c4b6a97bf83..9a021c58b7c215acdf53cf8483c2e68d29371e3e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b12433c28f52e8b64ffc37c38061835cad8f765b/act/public/1990/88-tariff-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b12433c28f52e8b64ffc37c38061835cad8f765b) |  |
+| 8 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d7bcbc2d28662391b17a5c60ea15e57b5e6e3e7/act/public/1990/88-tariff-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe7e1e0718a070eac7a7a3e19e486ad3c3112603..ec190925db554fa42a7e5fd861c537ae12d317fa) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3586d4b1a36df2faa78d57b020ac8de17148a014))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7665de7078a3c5147d497c9a1baab0e0257d83a7))

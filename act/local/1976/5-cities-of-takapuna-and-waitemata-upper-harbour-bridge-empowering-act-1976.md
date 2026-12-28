@@ -1,6 +1,6 @@
 # Cities of Takapuna and Waitemata (Upper Harbour Bridge) Empowering Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/532568f4e7824340d820963a9d2d1411d9fa3b76/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1976/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/local/1976/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b925a7269413d4ae3ce1f56ecb2adec181fa360/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1976/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/local/1976/5/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 5** · Ended on 1 November 2010. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/532568f4e7824340d820963a9d2d1411d9fa3b76/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b925a7269413d4ae3ce1f56ecb2adec181fa360/5-cities-of-takapuna-and-waitemata-upper-harbour-bridge-empowering-act-1976.md) | first version |  |

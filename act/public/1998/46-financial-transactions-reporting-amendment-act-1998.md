@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/694bdacaaf91adef427ee4c171fbcd847cddf0c7/act/public/1998/46-financial-transactions-reporting-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/694bdacaaf91adef427ee4c171fbcd847cddf0c7) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5508a16f689f7da19a22c482654740ef93274a3f/act/public/1998/46-financial-transactions-reporting-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/006c3554abe46e8b4c9f05135631c98c4689f429..26abefe3b6f7b7eb6e93b8f0888f02127e36b5d0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e4115e208d3f227fc2c95010b1f924296cf7c87/act/public/1998/46-financial-transactions-reporting-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e4115e208d3f227fc2c95010b1f924296cf7c87) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37189fcb91a083727a0a9f7e41bcc110a660ed0b/act/public/1998/46-financial-transactions-reporting-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b04bdaf790b434e6d230c1955972682ee315182..09cf697a7526d7be9a839ea34f9d9e7a65644ea9) |

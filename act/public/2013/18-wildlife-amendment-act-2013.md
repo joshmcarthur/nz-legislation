@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9e2fffafe6be001f87ad25b210d6f2be3dea114/act/public/2013/18-wildlife-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9e2fffafe6be001f87ad25b210d6f2be3dea114) |  |
-| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/643767235ab6bb3713e553d1b89c3f256e2b88f4/act/public/2013/18-wildlife-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1833a9de84d302c58e18b3c7ea21148dd6bcc325..ed43bb922af6657742e111601e4249133cd0dd03) |
+| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c315679d296816a9a03de42117d49e1bca59a21/act/public/2013/18-wildlife-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c315679d296816a9a03de42117d49e1bca59a21) |  |
+| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9109fd987fe952238560d01b3a33524959ba833a/act/public/2013/18-wildlife-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9669b0421b3b7d1b79e24c93278a930f68ac5ca5..c1849d9e8d18640a6b312215757d6740dad8d72c) |
 
 ## What this law changed (1)
 
-- 24 May 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b6fb3f94e069039c17b186a3b47f36fe0e9fd4b))
+- 24 May 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a78ada16f129c74711edaeadf3cec457c83e4433))

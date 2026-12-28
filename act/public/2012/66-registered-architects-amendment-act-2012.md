@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96dbf4e3cdb89d2bc405cde6104d203b4be2cb7d/act/public/2012/66-registered-architects-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9939114fcd3690e769ee6073ccabbb0e730368fc/act/public/2012/66-registered-architects-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2013: [Registered Architects Act 2005](../../../act/public/2005/38-registered-architects-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/720eb27ba81d34d80d2afc33ef56aaebb29432b6))
+- 30 August 2013: [Registered Architects Act 2005](../../../act/public/2005/38-registered-architects-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/827e8ebff9a052ef0dce81413470700356214ed4))

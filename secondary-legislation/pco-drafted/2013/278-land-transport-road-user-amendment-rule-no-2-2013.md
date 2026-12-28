@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c6bf10c24595b55dec7e7e5691b6c6e51b16818/secondary-legislation/pco-drafted/2013/278-land-transport-road-user-amendment-rule-no-2-2013.md) | first version |  |
+| 16 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c3763ed90ca7f2356b4159cfbb75c6894beaeb3/secondary-legislation/pco-drafted/2013/278-land-transport-road-user-amendment-rule-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2013: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/953c4444aa3911b7518fc2b80f9d3fd8dd7ee192))
+- 1 November 2013: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fa940160c8d89c72e43c94a0e2b43e05a3b9fcd))

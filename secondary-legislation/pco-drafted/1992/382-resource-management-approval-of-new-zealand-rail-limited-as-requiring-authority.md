@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/970f8db87c46d1ad8febab5d7ace376263e4cc66/secondary-legislation/pco-drafted/1992/382-resource-management-approval-of-new-zealand-rail-limited-as-requiring-authority.md) | first version |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7649935c9b3a135bb9c02e4ddf72abf9ccbacaa3/secondary-legislation/pco-drafted/1992/382-resource-management-approval-of-new-zealand-rail-limited-as-requiring-authority.md) | first version |  |

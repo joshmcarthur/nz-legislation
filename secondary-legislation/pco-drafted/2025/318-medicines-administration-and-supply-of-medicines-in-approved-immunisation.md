@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8e5fdcb8eb641322b16ed29f16245a0a349978b/secondary-legislation/pco-drafted/2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f82a7d35104d951854f7f2ec00b4f9cb4098e3a/secondary-legislation/pco-drafted/2025/318-medicines-administration-and-supply-of-medicines-in-approved-immunisation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 December 2025: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc24d96935a9e59eac522c3670725da5d10dc4bb))
+- 19 December 2025: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd9cfadfa4e6178a0b37d88aff0241b6e796ffe3))

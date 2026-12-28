@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea2d7dd787936688e1e01620b14b5b127b74b68a/secondary-legislation/pco-drafted/2024/153-double-taxation-relief-austria-amendment-order-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68abd076c8aa106ad38b5f72657a5ea5eeb2a8e1/secondary-legislation/pco-drafted/2024/153-double-taxation-relief-austria-amendment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 August 2024: [Double Taxation Relief (Austria) Order 2007](../../../secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f424da2a33434f3eeda3eb8801f21b5a046a155b))
+- 29 August 2024: [Double Taxation Relief (Austria) Order 2007](../../../secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6955d4461632fd8d921350c819241fcb2e974547))

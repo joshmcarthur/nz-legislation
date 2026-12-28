@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac4fcc49ca01adf856b84448af5aa0001b8c1340/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac4fcc49ca01adf856b84448af5aa0001b8c1340) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bef68c82a64c486450509d909b36fd4ced7fb935/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ed19319674e1d2d55ee2923c3aa01c7058a77db..68beec9b248c1764c8e2e0ef4d4ce318b492c3bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/582e4b3c86171b199cb3248664f3a5b07a31abd1/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/582e4b3c86171b199cb3248664f3a5b07a31abd1) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/295b82e8da213b0d85c2825c86fa6b6a49401070/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3a55215b93335e36598e57b3746d5145368f31d..be0db06142b7088a2e090bf1493db38695b96d3b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb499ebd63592829656d66219cb1cd33ee6b7b14))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a61c2852589edc8cf39f110063a8c7ac720137b7))

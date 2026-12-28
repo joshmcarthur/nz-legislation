@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a53e04f5a199410627f7255deb5ecf22cbcac066/secondary-legislation/pco-drafted/2014/171-southland-district-council-stewart-island-rakiura-visitor-levyinfringement-fee.md) | first version |  |
+| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae1daa8a8664769e84a9e8f1afa57555ac8eaed2/secondary-legislation/pco-drafted/2014/171-southland-district-council-stewart-island-rakiura-visitor-levyinfringement-fee.md) | first version |  |

@@ -1,6 +1,6 @@
 # Industrial Conciliation and Arbitration Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d842e18035b547f03c6b5ce5c555d5b85a648e97/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/125/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62c54f6171388a8b51e4a14ce8feac2439e5d329/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/125/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 125** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3384a317ea597fefe7d39587acc58ea6810eaed0/act/public/1961/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae6bb50590fbbd50923f2f103dd7e4574ccfcc66/act/public/1961/125-industrial-conciliation-and-arbitration-amendment-act-1961.md) | first version |  |

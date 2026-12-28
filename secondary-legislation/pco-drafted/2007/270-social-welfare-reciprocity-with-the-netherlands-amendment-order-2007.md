@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cf9e70655398442230d38de4a5d19dddb1a78a8/secondary-legislation/pco-drafted/2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ec48d34843b684a273fb9ce4950a4be6de60043/secondary-legislation/pco-drafted/2007/270-social-welfare-reciprocity-with-the-netherlands-amendment-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2007: [Social Welfare (Reciprocity with the Netherlands) Order 2003](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab37c6330f64c32e3230593503fbddb9755dd43b))
+- 1 November 2007: [Social Welfare (Reciprocity with the Netherlands) Order 2003](../../../secondary-legislation/pco-drafted/2003/216-social-welfare-reciprocity-with-the-netherlands-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8512b3da7c2ae53851b2961384e237cee213957))

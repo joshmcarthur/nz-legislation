@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bc62d5e21a4576ecaebd1e12613389ed3ac7f68/act/public/2025/25-social-security-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4bc62d5e21a4576ecaebd1e12613389ed3ac7f68) |  |
-| 21 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0971641d39c5dfa4dc2b508f7069c91d8d9aa92/act/public/2025/25-social-security-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c8698608ad84473a1a57607bfbfb39555f4d6b1..b90b9668d0e89ab2e69965ed8b88d66afe91fe17) |
+| 21 May 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88e82f3472e0f37cf30ea4e7c2c5d31b3e7db0d4/act/public/2025/25-social-security-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88e82f3472e0f37cf30ea4e7c2c5d31b3e7db0d4) |  |
+| 21 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/909c5f80fcdba79c4e067d3b16a51a7c9b8250e8/act/public/2025/25-social-security-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1d63a24eb19eb57f98ecb94990e33113c7dd3e0..6d97501adedde987e90ac7ba9747009d76e0ee5e) |
 
 ## What this law changed (6)
 
-- 26 May 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e36d519756dcc5c4953cc9702ea27f86e0e53f3f))
-- 26 May 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a6f89c061418e461fbf15bb21607c2b51e6c86f))
-- 1 July 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e988189c6204066e75505e8ff5ceb7594866a4ae))
-- 1 July 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2800dc29851a5e8d8617f60ccaf711a5ed877ee))
-- 20 October 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45b82bad2b0c2444b29da62c94298b7209b6bc82))
-- 20 October 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a99ecf8635e58bb8698aa99671142d8cfdda9fe0))
+- 26 May 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bd2e34f17e5baf6476f1ecc7d3fbaee1e389188))
+- 26 May 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2533c180e313980a085ba300eecbecb5f28f2798))
+- 1 July 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29cf7d5032b0d6f4c44ecef057eb197677c5fe57))
+- 1 July 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14ddf589e67611f882069e35bd842c3da1c6e4de))
+- 20 October 2025: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76089a2778ae7fc718430b47f2af4b423dedf46e))
+- 20 October 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51bd4081af2c24e73dd0e2bd39c0f99f2ae08773))

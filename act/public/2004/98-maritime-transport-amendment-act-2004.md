@@ -10,16 +10,16 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b2e6b78353938eb24e1b409e15fb34069937fe9/act/public/2004/98-maritime-transport-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b2e6b78353938eb24e1b409e15fb34069937fe9) |  |
-| 30 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30dd9c2e95a80684bb4c226b52cd08e7531a7ddf/act/public/2004/98-maritime-transport-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2739a9d52fb8c41977fa07e7ba7467157d4bc7f..acebd4c927534ace352351aa34b4a4f332e83388) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/142b162fc033592e6e4f4d2d45ebd02f73f08fff/act/public/2004/98-maritime-transport-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/142b162fc033592e6e4f4d2d45ebd02f73f08fff) |  |
+| 30 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6764bb4bb7eaac0e52967dd04ad0a60a1d073e/act/public/2004/98-maritime-transport-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3602bf51d3e04323a62def9d36da9c53232db2c..818f7b53bf8aa20979f1316b67aa6f247e9f99e4) |
 
 ## What this law changed (8)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea5cea62d997da0e1b232a9635a4cfd22c52e03))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac716dcd6dcde5d14a7863f0501578d32b705b4f))
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9d9fa4afea6a6e93b6895a21e0d4167e30e8620))
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa732cb582633868ff5a8b25e271cd25d27648d))
-- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/001f99da24fd87a5ac4c663b1618fce41b336709))
-- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12bbf3cb843c31c4740270d5b77678b7d1788782))
-- 3 September 2007: [Submarine Cables and Pipelines Protection Act 1996](../../../act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb683f9c02dd1ed9666878c76e16eccd417e081d))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88038883b7fbad421ead4a8bb65c9dc80a864bb8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69aef52889c991e53f174c36378ca036776296b3))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))
+- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b07f95fca9c4658c71b9dc40a453ed9f1feb39c1))
+- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5072302ae39a291307f73cb16eb56412b6e4fb82))
+- 3 September 2007: [Submarine Cables and Pipelines Protection Act 1996](../../../act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee42c8f65204b66480597db59b73b1bd60f77f43))

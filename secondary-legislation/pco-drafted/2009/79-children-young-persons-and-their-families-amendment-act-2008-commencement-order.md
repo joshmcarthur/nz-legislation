@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56b2c6f884cb9cf3d6d726fa614af02545ab63fc/secondary-legislation/pco-drafted/2009/79-children-young-persons-and-their-families-amendment-act-2008-commencement-order.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/194f30e4f3e6d5438790d6ddbc5a40d753f4da9f/secondary-legislation/pco-drafted/2009/79-children-young-persons-and-their-families-amendment-act-2008-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Children, Young Persons, and Their Families Amendment Act 2008](../../../act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/957bdc107cd2aa68459932064d6d4f463dfa9e88))
+- 18 May 2009: [Children, Young Persons, and Their Families Amendment Act 2008](../../../act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cb09d9c365c05c6ec302e1841e3ec5472d7e36b))

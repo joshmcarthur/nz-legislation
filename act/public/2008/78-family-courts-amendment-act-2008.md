@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f115ef1af25cfdaef1c11c3b97eb0b3630dd860d/act/public/2008/78-family-courts-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f115ef1af25cfdaef1c11c3b97eb0b3630dd860d) |  |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/643c1de1d43c2d21fcd4a63ba288b1f6f6b8a1f8/act/public/2008/78-family-courts-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/643c1de1d43c2d21fcd4a63ba288b1f6f6b8a1f8) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe895bb1f7630cb0a2c95280a65ce178c6523e05..ebcabdc129ea024af71056c71ab22d4b5456acba) |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ceac50f7a010ced931c2ad15aa44e1ca8c42624/act/public/2008/78-family-courts-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa310ae35da04cf94399bdd3a746437d76b5bec2..ebcabdc129ea024af71056c71ab22d4b5456acba) |
+| 31 March 2014 | [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f81ef0e0b105ee49985d2919d677dfc88028f4bc/act/public/2008/78-family-courts-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f81ef0e0b105ee49985d2919d677dfc88028f4bc) |  |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12b59b18c9d53d34bef143fd3f6ca565a6b54634/act/public/2008/78-family-courts-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12b59b18c9d53d34bef143fd3f6ca565a6b54634) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e4ea38a86b58c2587087797b5c97964a61a3e6ad..5cd1eee5aa214ae48d76f0d6559244a4301775fa) |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b01d205e21921e976ddb277e4a52cd8cb6e594c3/act/public/2008/78-family-courts-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74768586ea3d097805a1f9c8c75a52d9ff44bccb..5cd1eee5aa214ae48d76f0d6559244a4301775fa) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45d4e9acb4367335b1e250f81ab0be67bd3db027))
+- 18 May 2009: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b0fdd255affcf19f5a77fdb2cf7c9246142b96f))

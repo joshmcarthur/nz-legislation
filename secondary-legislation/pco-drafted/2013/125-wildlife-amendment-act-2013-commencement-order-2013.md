@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/006dc1a245b7a2cd800d42fb326ed1307b6d87e7/secondary-legislation/pco-drafted/2013/125-wildlife-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e44737ba3b28a07013642ccb2a4d90f83e813608/secondary-legislation/pco-drafted/2013/125-wildlife-amendment-act-2013-commencement-order-2013.md) | first version |  |

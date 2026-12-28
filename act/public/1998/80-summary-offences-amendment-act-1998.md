@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9271f865d589fcb83658ffddf8de810dbf2cb48/act/public/1998/80-summary-offences-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9271f865d589fcb83658ffddf8de810dbf2cb48) |  |
-| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf69083fc84bfe4b72780950579d42a39032577/act/public/1998/80-summary-offences-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d493b1627c9cd7128eeafea4c5ee5a697953a5cd..7a72db44e2149864a4782c405aa983e196e9d93b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb8c02b07f0c64e983a6dc1ec18233eca30cf52c/act/public/1998/80-summary-offences-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb8c02b07f0c64e983a6dc1ec18233eca30cf52c) |  |
+| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04513285efe88a17d0d2cb096307f571989e6d15/act/public/1998/80-summary-offences-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a0e52c5d4c8efb8c79ffbe3738a1cc049ffa823..b492291734722e03c6cb994d24d10122b877aa8a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b24e9183316ea7a5562a21e3df5f3ba16dce6140))
+- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffa29b706399d374e95acb017d42284a99bfecc5))

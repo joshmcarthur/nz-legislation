@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fea8597313eecc39aaa42f0817e9c119cf0a9d0/act/public/2026/52-climate-change-response-tort-liability-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3fea8597313eecc39aaa42f0817e9c119cf0a9d0) |  |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cdcaaf6d9253e34a09012f27d642db7e5c29c15/act/public/2026/52-climate-change-response-tort-liability-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34ae82940506a167149ca88975c5a1a09bf22e62..81c80b01c9af7500aa68e005fed5a608506bfcab) |
+| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16d2b56cd3765c707c0f368dd1e52f663c8251e5/act/public/2026/52-climate-change-response-tort-liability-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16d2b56cd3765c707c0f368dd1e52f663c8251e5) |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ce181c7cedc8299d28046c7d17e5206e709e269/act/public/2026/52-climate-change-response-tort-liability-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/68fe5681808c6d834b6adabf0fe67f78b0bf7b89..1305ce4b972187766271a5bf74e7f8050a3334b6) |
 
 ## What this law changed (2)
 
-- 25 August 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/382497d5feb43a32a4e95eea04e095913baa06ed))
-- 25 August 2026: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/992e0dcd75c4769e0bf65bc1b3f4567c546fdea7))
+- 25 August 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/543a8d190e17fc57eb5933dad04946c730e0f590))
+- 25 August 2026: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50ce8ddbc6a54fa803a7ad88c58f39c661619c9b))

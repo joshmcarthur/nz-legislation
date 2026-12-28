@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e724b52c789630012c01a1cdc9f77aa3c093dcc/act/private/2024/1-mclean-institute-trust-variation-act-2024.md) | first version |  |
+| 1 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e2984f8a5ae5b0b81ae23b546f7ab9765196bf/act/private/2024/1-mclean-institute-trust-variation-act-2024.md) | first version |  |

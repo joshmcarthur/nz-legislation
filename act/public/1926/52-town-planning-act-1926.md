@@ -1,6 +1,6 @@
 # Town-planning Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44a3db83ecf83ffe235a302f3c8e7bb2513805e1/52-town-planning-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/52-town-planning-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/447dfc15d657531ccdb51852de258f9049356864/52-town-planning-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/52-town-planning-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/52/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4384f4786855a6ce12c81a489e42bf29617e842/act/public/1926/52-town-planning-act-1926.md) | first version |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cbb48e57edbcd360589fe4146906bc0d9808f64/act/public/1926/52-town-planning-act-1926.md) | first version |  |

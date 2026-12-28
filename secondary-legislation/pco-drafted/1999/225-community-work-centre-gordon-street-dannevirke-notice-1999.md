@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/612a69c30abf72361076a2a1cba68d5c17f01576/secondary-legislation/pco-drafted/1999/225-community-work-centre-gordon-street-dannevirke-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a172e671c26968768490e89d0a3935226069f7e5/secondary-legislation/pco-drafted/1999/225-community-work-centre-gordon-street-dannevirke-notice-1999.md) | first version |  |

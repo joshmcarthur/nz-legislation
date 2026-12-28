@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7523c728982e7348a8db97ba5524e95d8fb7062/act/local/1976/8-taranaki-harbours-board-empowering-act-1976.md) | first version |  |
+| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12fe3998952d7067cae5845beeb95231c6e4edf3/act/local/1976/8-taranaki-harbours-board-empowering-act-1976.md) | first version |  |

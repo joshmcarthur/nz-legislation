@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20aede554e100639bf3dc8cf98cb2e0cc1a78a03/act/public/1994/24-biosecurity-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20aede554e100639bf3dc8cf98cb2e0cc1a78a03) |  |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c51bd386b5ce29309ac87d67772870b660d30375/act/public/1994/24-biosecurity-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a0c8f7e3598f83b2ab707c9ce817b1556f5e3ae..2e97efee19471530079748a9cf4b4e7bfd440560) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb2e155fda24b2722a3386d4459b148e89392313/act/public/1994/24-biosecurity-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb2e155fda24b2722a3386d4459b148e89392313) |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31319b1496954914761566bde9641d82713902bd/act/public/1994/24-biosecurity-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f977410f2aa347359290ccf4a67d5034c9eaad7c..3c335ab5d97f445a4d2ac0807b2f49232ed93a82) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52ab75b425bb9a485259464a21c755a68cbcf789))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))

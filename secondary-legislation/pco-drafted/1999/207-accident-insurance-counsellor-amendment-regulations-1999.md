@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d7d34fa59b64aaa9a5d1fe88caf411435a8eaec/secondary-legislation/pco-drafted/1999/207-accident-insurance-counsellor-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8a26f2306eeafcc4a1d7a178664b377642e084c/secondary-legislation/pco-drafted/1999/207-accident-insurance-counsellor-amendment-regulations-1999.md) | first version |  |

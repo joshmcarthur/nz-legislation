@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0106e316f26ba33a7f2eb33eca1f4fc518827b5/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0106e316f26ba33a7f2eb33eca1f4fc518827b5) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/113a00e7c2ba5b3a4a1297b8548de8cbecf6584b/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb174b0ce0b73a35d6d2c5a36d1aa8412af6d7fb..bba687d639b540c23a5208f78376d1dd7171a736) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df3ac135e3ebaaccb708b673453c0b61ba884634/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df3ac135e3ebaaccb708b673453c0b61ba884634) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/028cd847975450d66af797b0844959112503f70c/act/public/2002/70-new-zealand-horticulture-export-authority-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e96e02f9f28e1ac5e1663087ff4971e2dc74708d..43bf9ce4b3d23547db11106d31eb4afc695c5286) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6abea888c49b51bd5220f8fa4636e52a62fcd206))
+- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56f836aac376ef112f697a92d03f52f953b93177))

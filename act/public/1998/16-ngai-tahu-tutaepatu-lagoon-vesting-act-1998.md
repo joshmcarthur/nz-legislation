@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/448f9ed0a24b7198f0a395debe97cf5e1adde8ab/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/448f9ed0a24b7198f0a395debe97cf5e1adde8ab) |  |
-| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebc7c392d93bbe0a6aa3b0fde56565259f321139/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebc7c392d93bbe0a6aa3b0fde56565259f321139) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d4741e99f212f5ab90f2539d4b0692b0728a35c..28536e55bd9ba85ed33a404b66e9c4a1ee0c34c4) |
-| 14 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5417667c7f8ab3748bf8d3f7f6b1e956174e88d5/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ab4a620fe15d429d5ff4775e1b7fb72730c17a7..28536e55bd9ba85ed33a404b66e9c4a1ee0c34c4) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef93e147254755ed8f185220642f22862e19f2b5/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef93e147254755ed8f185220642f22862e19f2b5) |  |
+| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17dda06e14bdd9a4e4269d9ab86c33ba67405baf/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17dda06e14bdd9a4e4269d9ab86c33ba67405baf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/265d39994480ce2d69657ae96b355175723a2268..012cfa55a5805302acc5f8a54e5b0665526f503b) |
+| 14 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6acafb04d0117fe52c2cbb0365b3662e2307fec8/act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc76daf2c1ba01613c30b933262548c364317f03..012cfa55a5805302acc5f8a54e5b0665526f503b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30387b2949523d95ff477733d76484638c486a08))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cf32fcdc0f15a6c4b06f3cf0c7418754b1ed6))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89be2df3994843db7c4392d0aed727d405ae1259/secondary-legislation/pco-drafted/2012/178-community-work-centre-queen-street-thames-revocation-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f457296fde9090e794e2ea7d9eb580f0e15e0077/secondary-legislation/pco-drafted/2012/178-community-work-centre-queen-street-thames-revocation-notice-2012.md) | first version |  |

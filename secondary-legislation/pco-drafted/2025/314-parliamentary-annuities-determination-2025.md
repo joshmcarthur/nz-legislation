@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd0bb570b88f0ab56e1e471fa61eaf6093ee690c/secondary-legislation/pco-drafted/2025/314-parliamentary-annuities-determination-2025.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3de8af22a21bd76492a1509df30e4aeebc0f5d40/secondary-legislation/pco-drafted/2025/314-parliamentary-annuities-determination-2025.md) | first version |  |

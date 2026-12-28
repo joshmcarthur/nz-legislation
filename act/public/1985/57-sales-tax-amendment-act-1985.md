@@ -1,6 +1,6 @@
 # Sales Tax Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f00fd008c5771ce398683f83a7802682108c7c05/57-sales-tax-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/57-sales-tax-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/08089f3165f6054b110c972f72fa61ae932e15fd/57-sales-tax-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/57-sales-tax-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/57/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17ec3ce2e3fc54556d16c787338966f9d3558854/act/public/1985/57-sales-tax-amendment-act-1985.md) | first version |  |
+| 16 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/483fcbc4d90dfe2bc6b72cfd93740713bc726ace/act/public/1985/57-sales-tax-amendment-act-1985.md) | first version |  |

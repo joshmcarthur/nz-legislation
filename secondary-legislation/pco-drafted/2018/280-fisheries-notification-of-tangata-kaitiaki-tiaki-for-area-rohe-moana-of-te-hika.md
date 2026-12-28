@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2f411000b49eedc84c05e780ebc7f9bbb555a72/secondary-legislation/pco-drafted/2018/280-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-te-hika.md) | first version |  |
+| 13 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a531b4eba5eda0ff28a8df90679b8be80cb72083/secondary-legislation/pco-drafted/2018/280-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-te-hika.md) | first version |  |

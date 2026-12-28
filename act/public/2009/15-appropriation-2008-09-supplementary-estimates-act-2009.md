@@ -1,6 +1,6 @@
 # Appropriation (2008/09 Supplementary Estimates) Act 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ac8fe2b3e88d04c5f193d4eaf80ed89abebadf1/15-appropriation-2008-09-supplementary-estimates-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/15-appropriation-2008-09-supplementary-estimates-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b72f84e3dbe0f6966044a045b3d8562b3cdfea03/15-appropriation-2008-09-supplementary-estimates-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/15-appropriation-2008-09-supplementary-estimates-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/15/en/latest/) · [All legislation](../../../README.md)
 
 **2009 No 15** · Ended on 2 September 2009. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ac8fe2b3e88d04c5f193d4eaf80ed89abebadf1/15-appropriation-2008-09-supplementary-estimates-act-2009.md) | first version |  |
+| 2 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b72f84e3dbe0f6966044a045b3d8562b3cdfea03/15-appropriation-2008-09-supplementary-estimates-act-2009.md) | first version |  |

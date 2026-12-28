@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95bfda7d1066c8807ee5f690f61304fbf1443e23/act/local/1912/11-wellington-harbour-board-empowering-act-1912.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95bfda7d1066c8807ee5f690f61304fbf1443e23) |  |
-| 26 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9c641ba0a5f500b854abde171d2472213da47dd/act/local/1912/11-wellington-harbour-board-empowering-act-1912.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ef3abd18ead5632de9f6de55eec4c048048aeab..98c21bf0278dbf9d4c27c106bf1383bd2652c46b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc60eb2c1db0e84349436bc8049a62ca494f410b/act/local/1912/11-wellington-harbour-board-empowering-act-1912.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc60eb2c1db0e84349436bc8049a62ca494f410b) |  |
+| 26 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64a38473cd95cae12c0de88a996b43e899d4b9fb/act/local/1912/11-wellington-harbour-board-empowering-act-1912.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c70bb508166e509c87cb1958014f90b9c4d31d3..f87e7bffce1bcb24590b4fe22f5ffa1b44af7c99) |

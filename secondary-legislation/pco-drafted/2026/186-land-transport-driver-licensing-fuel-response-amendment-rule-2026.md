@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c093d67e08f56b39b01be3289b4f75270d73236/secondary-legislation/pco-drafted/2026/186-land-transport-driver-licensing-fuel-response-amendment-rule-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d496e4d61bf7f36caef86c0516738c86d044553/secondary-legislation/pco-drafted/2026/186-land-transport-driver-licensing-fuel-response-amendment-rule-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 August 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f241dac1ac0b7a2ddfd900aea63921e8164fd6ae))
+- 6 August 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90b7b08055f9a74ca0f7822973094b25210cf70f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa40ac0556ac608084436979a3803a5ac592e9b5/secondary-legislation/pco-drafted/2008/281-airport-authorities-hokitika-airport-limited-order-2008.md) | first version |  |
+| 25 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bad9a037555c6d2290e7266cc471015c020283be/secondary-legislation/pco-drafted/2008/281-airport-authorities-hokitika-airport-limited-order-2008.md) | first version |  |

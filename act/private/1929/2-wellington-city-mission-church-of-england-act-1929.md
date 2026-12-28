@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da7d221892f32dec500f670809d9bfee1e26e6e9/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | first version |  |
+| 19 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf9837808d0eeaedc79755a7252410cd513ca9c8/act/private/1929/2-wellington-city-mission-church-of-england-act-1929.md) | first version |  |

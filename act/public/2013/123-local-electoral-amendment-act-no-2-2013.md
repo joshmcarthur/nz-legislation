@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/138ec875e987d005d2de40beda75d980f6a891ca/act/public/2013/123-local-electoral-amendment-act-no-2-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80eddf08bbf31295f9a6550850bd09e4d52e63f5/act/public/2013/123-local-electoral-amendment-act-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/202665c898ffcabbdd0a62a2e4bedc80c6699364))
+- 5 December 2013: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f74a639fb784a7785e1b5cff1b3c5274c1c6738))

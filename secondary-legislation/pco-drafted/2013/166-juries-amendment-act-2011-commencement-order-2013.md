@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/745e762bb005c37e33bb7197f446e8d69b7622a2/secondary-legislation/pco-drafted/2013/166-juries-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96796ccaadc77f2836c883b8d35fd4c578bd7336/secondary-legislation/pco-drafted/2013/166-juries-amendment-act-2011-commencement-order-2013.md) | first version |  |

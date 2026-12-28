@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2741db863639831a60e413755b74031dff4d9e50/secondary-legislation/pco-drafted/1998/50-postal-services-fees-regulations-1998.md) | first version |  |
+| 27 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c35c6d074c6dc79c953cf29a8c177d2882249871/secondary-legislation/pco-drafted/1998/50-postal-services-fees-regulations-1998.md) | first version |  |

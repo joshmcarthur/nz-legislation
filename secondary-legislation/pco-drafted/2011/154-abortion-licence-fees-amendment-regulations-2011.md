@@ -1,6 +1,6 @@
 # Abortion (Licence Fees) Amendment Regulations 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1e43c54a71174a3fa824f5036fa330fb7fde9cf/154-abortion-licence-fees-amendment-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/154-abortion-licence-fees-amendment-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/154/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f482ee5ea523c82ba1c5731c4b19fafe810e97a5/154-abortion-licence-fees-amendment-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/154-abortion-licence-fees-amendment-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/154/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/154** · Ended on 24 March 2020. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1e43c54a71174a3fa824f5036fa330fb7fde9cf/154-abortion-licence-fees-amendment-regulations-2011.md) | first version |  |
+| 24 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f482ee5ea523c82ba1c5731c4b19fafe810e97a5/154-abortion-licence-fees-amendment-regulations-2011.md) | first version |  |

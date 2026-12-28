@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/61bc4562987b63f719a0c16973a526f17fe255cc/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/61bc4562987b63f719a0c16973a526f17fe255cc) |  |
-| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b96db3823e91712804714c9503513f2deb2a82f/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/851354c6f3575f82fd82b4951a309c85b2b3af5d..b53e5acc408f5093a33e2c1734579cdf2dd768cd) |
+| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6bb281d9a68fae98fff82ab3c864e2f6b1ffa7c/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6bb281d9a68fae98fff82ab3c864e2f6b1ffa7c) |  |
+| 26 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aff25f576e71e819c60b423481c29d617871b331/secondary-legislation/pco-drafted/2021/339-civil-aviation-safety-and-security-levies-amendment-order-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df260d20e89bb7db6081b619e628c08b502c19fd..4e3f19f1d8f7290f832dc90cb8f5d59a54fd12f6) |
 
 ## What this law changed (1)
 
-- 1 November 2021: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5012e2e34af6e7c28e767a2dbec4313fdd19e807))
+- 1 November 2021: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5f796422fdcd3f500f4401e7235e19881d85db2))

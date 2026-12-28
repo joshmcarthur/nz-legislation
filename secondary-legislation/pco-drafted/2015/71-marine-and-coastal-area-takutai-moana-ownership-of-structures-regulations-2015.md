@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/989cb8656cc0d3babef4ae6242ea0c677f94b77e/secondary-legislation/pco-drafted/2015/71-marine-and-coastal-area-takutai-moana-ownership-of-structures-regulations-2015.md) | first version |  |
+| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a422b745dc1a9e20aeb569ecbd176cbbb759057a/secondary-legislation/pco-drafted/2015/71-marine-and-coastal-area-takutai-moana-ownership-of-structures-regulations-2015.md) | first version |  |

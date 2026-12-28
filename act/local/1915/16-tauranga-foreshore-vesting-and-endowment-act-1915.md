@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Bay of Plenty Harbour Board Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb3a9481aab6f8cab12904e324be9a362746b9ef/act/local/1915/16-tauranga-foreshore-vesting-and-endowment-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb3a9481aab6f8cab12904e324be9a362746b9ef) |  |
-| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f0d5270b16990978ab245a756d07d4419ca9e4f/act/local/1915/16-tauranga-foreshore-vesting-and-endowment-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/578b6bfb127be3a2f334a262902c18fe7a5a65cd..e9cb5474088c4a2c52c634ab6236b5d434c19389) |
+| 3 September 2007 | Bay of Plenty Harbour Board Act 1970 | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ac1f4f5e580b555ac1c2add664b5a7255665c48/act/local/1915/16-tauranga-foreshore-vesting-and-endowment-act-1915.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ac1f4f5e580b555ac1c2add664b5a7255665c48) |  |
+| 12 October 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3df713e5880a4603a9e576926799196d8bdf99d/act/local/1915/16-tauranga-foreshore-vesting-and-endowment-act-1915.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/094dc3cf62ec25fb936d9c84579a21a701dd03ac..3fb748d2722eb540b9df9981e28f4bd6ff0f4152) |

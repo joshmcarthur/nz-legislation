@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a329a2cf759b19cca06dab9e032d7763cf97d033/secondary-legislation/pco-drafted/2023/23-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |
+| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14d4fd59f343d97a4f2ad2a7ad51c5f92a5a93cf/secondary-legislation/pco-drafted/2023/23-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2023: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de59adf1f848f7f2ee525c8f2ac3ed67652b8e03))
+- 1 April 2023: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfa1c423e25822ed91ad2e6e362e6b4ba95c3bba))

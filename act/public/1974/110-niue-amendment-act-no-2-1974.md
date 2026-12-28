@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8214d200e88f7b6ab241b65fef76f74f665171e4/act/public/1974/110-niue-amendment-act-no-2-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8214d200e88f7b6ab241b65fef76f74f665171e4) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7450c05a4a2edb3e623dc9d272e875c378dd1edb/act/public/1974/110-niue-amendment-act-no-2-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3205eefc66ed8275287c71d8abdeccb40434b3a..03ed52cbd4682b862a34a48295053f4b7bda57d5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b090e84e71379b4275ff01a126a8fee6d1449237/act/public/1974/110-niue-amendment-act-no-2-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b090e84e71379b4275ff01a126a8fee6d1449237) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e06db3be725e9644ab6e56f8258938e8789c39fb/act/public/1974/110-niue-amendment-act-no-2-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d90eed789915498b09021b02d9190393407635b4..7ad34ae9c7dffa4a0637bd86acd7a16e10bb46d7) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e661c5f8fde30d9efa4d2869f557c961a80f42b6))
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e661c5f8fde30d9efa4d2869f557c961a80f42b6))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf731c6377ed59641fcdbf5985be05ddd4b0a09c))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf731c6377ed59641fcdbf5985be05ddd4b0a09c))

@@ -1,6 +1,6 @@
 # Fisheries (Challenger Area Amateur Fishing) Amendment Regulations 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9f01069140dbffdd045ee9c4ea0f46c076ad491/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/270/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd8503912eaec4b09aa65969a2b4ed1a18ad1bce/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/270/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/270** · Ended on 1 February 2014. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9f01069140dbffdd045ee9c4ea0f46c076ad491/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) | first version |  |
+| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd8503912eaec4b09aa65969a2b4ed1a18ad1bce/270-fisheries-challenger-area-amateur-fishing-amendment-regulations-2008.md) | first version |  |

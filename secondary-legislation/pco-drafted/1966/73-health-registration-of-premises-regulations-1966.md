@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a24a2aa5773a09b24c6395a09440847b877c89d8/secondary-legislation/pco-drafted/1966/73-health-registration-of-premises-regulations-1966.md) | first version |  |
+| 1 July 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc97a799a2a17bc59c6bc79b6cfae6e1be182f0/secondary-legislation/pco-drafted/1966/73-health-registration-of-premises-regulations-1966.md) | first version |  |

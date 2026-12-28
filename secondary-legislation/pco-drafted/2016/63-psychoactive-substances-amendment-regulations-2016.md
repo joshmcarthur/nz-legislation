@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bd10b4d27f3c1605572a1a04fe47779936c568c/secondary-legislation/pco-drafted/2016/63-psychoactive-substances-amendment-regulations-2016.md) | first version |  |
+| 21 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39fe3e857533cd8f376f926aa9a8e0dd34d8ca57/secondary-legislation/pco-drafted/2016/63-psychoactive-substances-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 April 2016: [Psychoactive Substances Regulations 2014](../../../secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5abc9f0adc906bb60f9210fb3eedd4af3c3b7ae8))
+- 21 April 2016: [Psychoactive Substances Regulations 2014](../../../secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5005e32585e0b58a643cd370e5a7e5930b0c0211))

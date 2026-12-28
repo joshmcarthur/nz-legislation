@@ -1,6 +1,6 @@
 # Public Revenues Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9894b83afbd2c41b4cd962ae28fb27678643a78/102-public-revenues-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/102-public-revenues-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ccde67099b1d1a6d35f070e211e292a3c5700258/102-public-revenues-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/102-public-revenues-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/102/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0098b6142ac6a3c241734b8e135baf2d3c93f90e/act/public/1968/102-public-revenues-amendment-act-1968.md) | first version |  |
+| 13 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fc8c5bf60b62d22d2b5583ca6565ffaaa2bfdb8/act/public/1968/102-public-revenues-amendment-act-1968.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49dfbea71409e6759ae0f2d574413b22405859b7/secondary-legislation/pco-drafted/2026/344-oranga-tamariki-forms-amendment-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9239d9c380c531c8cb0c09c97b6fc9977ee7c12/secondary-legislation/pco-drafted/2026/344-oranga-tamariki-forms-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 October 2026: [Oranga Tamariki (Forms) Regulations 1989](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e47ea5ef39df8d008b960ec0c3bf2e92c574c97b))
+- 30 October 2026: [Oranga Tamariki (Forms) Regulations 1989](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a021617902c57c7508d1dabe7721a09255a5aef))

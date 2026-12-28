@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fb48ad28f43dd94d1a9c5c3fdcd4bcd158f8d26/secondary-legislation/pco-drafted/2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
+| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5563492b841608bd36b18ca77e276856f39d6b8/secondary-legislation/pco-drafted/2026/69-united-nations-sanctions-democratic-republic-of-the-congo-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d1957dc4c872d03311365465147555406a267c))
+- 7 May 2026: [United Nations Sanctions (Democratic Republic of the Congo) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/465-united-nations-sanctions-democratic-republic-of-the-congo-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e2327300643c2ff4d32be8f8e17b58a5652b2e8))

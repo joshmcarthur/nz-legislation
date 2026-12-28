@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4db26ee0a051855accae267b440559bd471fc2/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd4db26ee0a051855accae267b440559bd471fc2) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff2fdffcea0d9f08727ba2326aae739afb38819f/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f1236983702160bdb016885c1ec73223f66685e..46c183c084dd35447294def58369f19311633577) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09f5b378d072c20efd7730eaf1f1f7b253cfb107/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09f5b378d072c20efd7730eaf1f1f7b253cfb107) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/147adde80c056cab1699cc720b8fcca22a02fd30/act/public/2003/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b4a0b7073bf047e10582c8a8298300f5b7a18e7..0e24f67c8f9f609cfae35d6ff5bd3cb0f49b7e39) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0723360318dad4085ef505ba7093572e319f3010))
+- 3 September 2007: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/463ef43d925ce30a19b33cd072c5e9f1ed59ff45))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Residential Tenancies Amendment Act 1996](../../../act/public/1996/7-residential-tenancies-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e75e0668a752fe7a40a97d151447c27f36d750d/act/public/1992/79-residential-tenancies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e75e0668a752fe7a40a97d151447c27f36d750d) |  |
-| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43a3a75d640aa0cc1681bd300917344acb3a150c/act/public/1992/79-residential-tenancies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d59e40b59c638e494c5893b8d628996df39b6ec..aec3823bb7bb44fb146d30c3894dc1884ab210a8) |
+| 3 September 2007 | [Residential Tenancies Amendment Act 1996](../../../act/public/1996/7-residential-tenancies-amendment-act-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8408e7acce743d21976607bc35b19da5bf0f22/act/public/1992/79-residential-tenancies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8408e7acce743d21976607bc35b19da5bf0f22) |  |
+| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96877d3ee6beb777b56c4ca116a14b3c00ccd103/act/public/1992/79-residential-tenancies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d62753f4b3eb39ef13953033462a48cf8175f857..273b5028d4e9807de8afc5d15685389ca404089a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc603ce8a7b22a3a2f820c0f147284f2044864b7))
+- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37b18258011d14b557250138b0c5b9b415cb2ba9))

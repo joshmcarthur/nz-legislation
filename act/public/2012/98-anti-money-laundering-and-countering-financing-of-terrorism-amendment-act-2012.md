@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f3ddae31b57a746e67e586a2fc9fc149838a868/act/public/2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/434cafad86a1350767098c1012c5d3acd88888d3/act/public/2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f98a38102ea315e7c7243f6ce0dc313a221adb73))
+- 12 December 2012: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/028bcf31fe4720aacda7729d13019b272be1f000))

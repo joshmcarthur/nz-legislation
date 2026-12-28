@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29097cc4aafa70ad2e1f66cb3ec83115b0f8085e/secondary-legislation/pco-drafted/2021/251-legislation-repeals-and-amendments-act-commencement-order-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55fd46dacc1e00c550d9b71a20ae64bc36549cf4/secondary-legislation/pco-drafted/2021/251-legislation-repeals-and-amendments-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2021: [Legislation (Repeals and Amendments) Act 2019](../../../act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfdd10a64ab5192f577c38a06102e9d861782485))
+- 28 October 2021: [Legislation (Repeals and Amendments) Act 2019](../../../act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06d6c607576a1c3a8d7c2f1ed32cc0d09f1df025))

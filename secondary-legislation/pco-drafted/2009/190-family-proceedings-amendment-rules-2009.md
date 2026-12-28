@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a773f7a5a3d945ca8e06e5e67df095c20a689108/secondary-legislation/pco-drafted/2009/190-family-proceedings-amendment-rules-2009.md) | first version |  |
+| 29 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa0ad274eb40506386dd5188a1ae0361450e8a32/secondary-legislation/pco-drafted/2009/190-family-proceedings-amendment-rules-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 August 2009: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91c6a7204c610e8b817c1c13dd14f9d41618e8d8))
+- 3 August 2009: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84c5fa18c85e179a89f5e41c04eb140bda815873))

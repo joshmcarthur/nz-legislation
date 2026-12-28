@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d86652a44ce3a5292356ee8c9c3a47177840e52/act/public/2001/62-defence-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d86652a44ce3a5292356ee8c9c3a47177840e52) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0a42e04f311e70ce0725208a4dbbb0c7d77a5ff/act/public/2001/62-defence-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/868d46e6ca8f5daf8d0edf396047ef6c7f65c552..e36b2c71be8e33ea31f43bbf18b3213ebf6a752c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e701c0fc4ba3c7986521a3fa99f4ee77ea6b9964/act/public/2001/62-defence-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e701c0fc4ba3c7986521a3fa99f4ee77ea6b9964) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ab53b0691b3b6558d14460e22218ac21faf04e9/act/public/2001/62-defence-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/914b976a4c4e8946f47de9ec28cec858a8b29e00..7a94e6d754a6534afb09de1bfbacec8812773288) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d9583ff13eb06a51699563951ac83a748b1b763))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0cbceb3a7b31d8014ebb88742d7055703d188e8))

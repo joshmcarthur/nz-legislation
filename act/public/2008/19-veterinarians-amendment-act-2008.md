@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bbe78a6f66a8825d7c90b59d28aa38bee8d8042/act/public/2008/19-veterinarians-amendment-act-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dc7c3783d79148aeb52dce4ed71b29f48ed16ee/act/public/2008/19-veterinarians-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 March 2008: [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2340a4195c246a59452515537d2c6cb974d522))
+- 27 March 2008: [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66f07a4c4630604a7a111e1ce5308c15e2cefaa6))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9df5ea59699c5b4a0fb83f1898db5f5599542b4/secondary-legislation/pco-drafted/1978/249-misuse-of-drugs-order-no-2-1978.md) | first version |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1046f487e3b8a46e50e3f5e8d9f7f8520938ddba/secondary-legislation/pco-drafted/1978/249-misuse-of-drugs-order-no-2-1978.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00cb5744b1c58d47fb23e10b739a99e8b52b8a04/secondary-legislation/pco-drafted/2012/349-railway-operator-amendment-order-no-2-2012.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14f85b3f906b2b01c2b9a2d84eb104abbf0a38aa/secondary-legislation/pco-drafted/2012/349-railway-operator-amendment-order-no-2-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 January 2013: [Railway Operator Order 1990](../../../secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/526dea7a39faa50a568df410c42502c94b871ff3))
+- 3 January 2013: [Railway Operator Order 1990](../../../secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db1b1ed7795658abcd98714a4719c747ac6df1d1))

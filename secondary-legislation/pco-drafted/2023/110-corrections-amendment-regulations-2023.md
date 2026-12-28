@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c336236a67347b1a6a302c5f9174ee87bfd877c/secondary-legislation/pco-drafted/2023/110-corrections-amendment-regulations-2023.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad98b0b30268b1ab721e11277ced2e7252f9cbf2/secondary-legislation/pco-drafted/2023/110-corrections-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 July 2023: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85c91066f2b17d51b06dec3d85c37cf1bd1d6cdc))
+- 6 July 2023: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e26be0349209d15d7d9648afede544a7ac2a9feb))

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Taxation (Remedial Provisions) Act 1997](../../../act/public/1997/74-taxation-remedial-provisions-act-1997.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f066a821e86f054cdc4a6a1c6873d5485a5f16e/act/public/1996/56-tax-administration-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f066a821e86f054cdc4a6a1c6873d5485a5f16e) |  |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/731eb9015351ddf0b70f68254334c76e38efc491/act/public/1996/56-tax-administration-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7734de7898c6015c1a9a103a41be67e96c05cef2..be585d3f70ff4f112d886315523f584f98ae58b3) |
+| 3 September 2007 | [Taxation (Remedial Provisions) Act 1997](../../../act/public/1997/74-taxation-remedial-provisions-act-1997.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5575398a786f9219e1dd5d2229803dbc8b2f98e/act/public/1996/56-tax-administration-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5575398a786f9219e1dd5d2229803dbc8b2f98e) |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48c16b84efbb3f7d8e313ee3983cddfcf37edc66/act/public/1996/56-tax-administration-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9b49c1f00bb4ba0f9526c49aee0fbfe4681035d..3a23075e3edc2c3e24f0dc4f6a71521e37563ce0) |
 
 ## What this law changed (3)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c830a62b761ec3426ed1e15c0c107497c605092d))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c830a62b761ec3426ed1e15c0c107497c605092d))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e64437717534e631cc3da981f13aab86bbfbbb3))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a558a8db03117df1b78cd39f60235880c6d28a59))

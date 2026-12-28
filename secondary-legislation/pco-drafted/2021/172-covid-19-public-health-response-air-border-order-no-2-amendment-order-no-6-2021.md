@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 6) 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5ed1b3cdcd887486cb79181607e42f5a7c9c4c4/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/172/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/892604de33ec9981221b189acb0db28fcb469d86/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/172/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/172** · Ended on 27 February 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5ed1b3cdcd887486cb79181607e42f5a7c9c4c4/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) | first version |  |
+| 27 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892604de33ec9981221b189acb0db28fcb469d86/172-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-6-2021.md) | first version |  |

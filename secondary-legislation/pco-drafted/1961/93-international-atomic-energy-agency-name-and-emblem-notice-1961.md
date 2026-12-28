@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33bf4d7d6a9aa6589a9460aa027cc3e9841d3d5d/secondary-legislation/pco-drafted/1961/93-international-atomic-energy-agency-name-and-emblem-notice-1961.md) | first version |  |
+| 18 August 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9b816a983e84c8d2b936b9fdfd1090aa5779bfa/secondary-legislation/pco-drafted/1961/93-international-atomic-energy-agency-name-and-emblem-notice-1961.md) | first version |  |

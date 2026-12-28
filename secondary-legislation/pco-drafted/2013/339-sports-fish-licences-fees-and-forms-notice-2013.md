@@ -1,6 +1,6 @@
 # Sports Fish Licences, Fees, and Forms Notice 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f562fe340c5d06279d0040bea15a9fd2fe388532/339-sports-fish-licences-fees-and-forms-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/339-sports-fish-licences-fees-and-forms-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/339/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/baab6e48428175b10f4c19b27dc090cfc3f53ee5/339-sports-fish-licences-fees-and-forms-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/339-sports-fish-licences-fees-and-forms-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/339/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/339** · Ended on 1 October 2014. Not on `main` · Department of Conservation
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f562fe340c5d06279d0040bea15a9fd2fe388532/339-sports-fish-licences-fees-and-forms-notice-2013.md) | first version |  |
+| 1 October 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baab6e48428175b10f4c19b27dc090cfc3f53ee5/339-sports-fish-licences-fees-and-forms-notice-2013.md) | first version |  |

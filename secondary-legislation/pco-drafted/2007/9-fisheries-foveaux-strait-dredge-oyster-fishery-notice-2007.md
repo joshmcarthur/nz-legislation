@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 January 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/667f353c6816334aa34277aadde38feb8d9a75eb/secondary-legislation/pco-drafted/2007/9-fisheries-foveaux-strait-dredge-oyster-fishery-notice-2007.md) | first version |  |
+| 26 January 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92921374aedfae7a6bf36d7ebedc7d3b55aa8d62/secondary-legislation/pco-drafted/2007/9-fisheries-foveaux-strait-dredge-oyster-fishery-notice-2007.md) | first version |  |

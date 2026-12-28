@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fb777c0842fb6a27c79e00143bc9f4f12b7839d/secondary-legislation/pco-drafted/2001/340-penal-institutions-railway-road-hastings-police-jail-notice-2001.md) | first version |  |
+| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6696f49151749d7a597879127286c9fc76be4005/secondary-legislation/pco-drafted/2001/340-penal-institutions-railway-road-hastings-police-jail-notice-2001.md) | first version |  |

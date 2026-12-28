@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f21ce54584aebab4a7215963074e81497aad435b/secondary-legislation/pco-drafted/1938/176-reciprocal-enforcement-of-judgments-france-rules-1938.md) | first version |  |
+| 22 December 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b4918bfcff11a58c1d4f194bb448c61dc69a16f/secondary-legislation/pco-drafted/1938/176-reciprocal-enforcement-of-judgments-france-rules-1938.md) | first version |  |

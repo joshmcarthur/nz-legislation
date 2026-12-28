@@ -1,6 +1,6 @@
 # Pharmacy Act Amendment Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e318fa69409af392834c04495017c527ce29fc2/48-pharmacy-act-amendment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/48-pharmacy-act-amendment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/48/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4842cf01a71e0b44ba032b0f5b87e6bb503b8625/48-pharmacy-act-amendment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/48-pharmacy-act-amendment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/48/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 48** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c627531cbf6c332d7ec49cc9c9c1908c1e02acc/act/public/1902/48-pharmacy-act-amendment-act-1902.md) | first version |  |
+| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2c587027c61e4e0608fa9275f9c513a4715af5a/act/public/1902/48-pharmacy-act-amendment-act-1902.md) | first version |  |

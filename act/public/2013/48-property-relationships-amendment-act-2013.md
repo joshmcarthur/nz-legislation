@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4357ea07bbfb1645f97f8523a6c1adee416fa56/act/public/2013/48-property-relationships-amendment-act-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9048cfc8a91ce2c4fa1f3ae6f6bee77da7c152e/act/public/2013/48-property-relationships-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 July 2014: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09f58a64d2305446cdf9899fded174aec739db7d))
+- 15 July 2014: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab0efb043f93cc522a747d62b1e7c9722e65ecb1))

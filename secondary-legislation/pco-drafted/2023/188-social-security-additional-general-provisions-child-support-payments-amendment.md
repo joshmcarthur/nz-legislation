@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2aab7cd58efae334bf1bd624bd7d4e29fbe04b9/secondary-legislation/pco-drafted/2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md) | first version |  |
+| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f868e1fe41b1cc5da2d86b74aa1300dd8bb9596/secondary-legislation/pco-drafted/2023/188-social-security-additional-general-provisions-child-support-payments-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 August 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91227f20d02d31b23bca27ec83f8b4c897cbd430))
+- 22 August 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f6d848ddc5b467571392b371e1e2ff59494918b))

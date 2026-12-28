@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db49f1d01110985c5f77cc097862792aed10f256/secondary-legislation/pco-drafted/2025/264-civil-aviation-offences-amendment-regulations-2025.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd3866f373518b0b27784a54b9ab2d0e45075131/secondary-legislation/pco-drafted/2025/264-civil-aviation-offences-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2025: [Civil Aviation (Offences) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bb0c54ad9302dd35f03e97a7afa6b5cffbc03c4))
+- 22 December 2025: [Civil Aviation (Offences) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/25-civil-aviation-offences-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fce0b10d98a97f9a20d470246310bbafcfa8c17))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c6bcad481b41231a64910d176d722a19ddf4cdc/act/private/1946/2-dilworth-trust-board-act-1946.md) | first version |  |
+| 10 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a890e14dfaf7a06b6843193164d60b8e87339916/act/private/1946/2-dilworth-trust-board-act-1946.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Dilworth Trustees Act 1902](../../../act/local/1902/14-dilworth-trustees-act-1902.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1c77d9ab2139d8420aebbc1294ca8948f1ad4f5))
+- 3 September 2007: [Dilworth Trustees Act 1902](../../../act/local/1902/14-dilworth-trustees-act-1902.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c54895ed455579a41316da70bffef96694bada9f))

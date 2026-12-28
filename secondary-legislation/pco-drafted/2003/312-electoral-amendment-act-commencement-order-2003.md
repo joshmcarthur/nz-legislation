@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9362f291519af7ae410b87ca533342dd08aff812/secondary-legislation/pco-drafted/2003/312-electoral-amendment-act-commencement-order-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae4ddb9ba025650d91338da335da9fadf70c0923/secondary-legislation/pco-drafted/2003/312-electoral-amendment-act-commencement-order-2003.md) | first version |  |

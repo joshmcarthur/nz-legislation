@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b345ea95f1c55da13e3bfd642895122284c5f6a2/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b345ea95f1c55da13e3bfd642895122284c5f6a2) |  |
-| 12 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/324f38095edc10c431718e8c91ab7e8a014c984f/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2de6ce0419b0982b9e7c3b4c4c1d42e8c6620567..9cc4124597f41268db4f278b028ef70587221fb2) |
+| 12 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d1d10e76759304f6f0dfe7733143541c93adf0f/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d1d10e76759304f6f0dfe7733143541c93adf0f) |  |
+| 12 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22753473adf39d5d7df4dea6bbc580811aec6bbf/act/public/2025/61-ngati-paoa-claims-settlement-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78eaf27ccc9214ebe050029f31dc01b3db30d3b4..b67293d26d7b3090a94bc2ccd10e7a04129ab76c) |
 
 ## What this law changed (6)
 
-- 13 November 2025: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/584ed0e16843ba8343d2a138fc6f7ea79e55c74b))
-- 13 November 2025: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8c39f754b6468d8544b31e6754262c804152de8))
-- 13 November 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6cf2c9206e88b39df66ef1dd5d68af50588f540))
-- 13 November 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1079faba07658126f70695c7bc51606c60170809))
-- 13 November 2025: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80b73909c6dbd3f38cbeababb0591fb2f2f4537e))
-- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/269e2249efef3c98069ebd3010707407998ac42c))
+- 13 November 2025: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d9524106f5c7a7539895a72c6efcc3198930d45))
+- 13 November 2025: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eae3c7839cd5a3442903880c5a1f6f195e41fae8))
+- 13 November 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44feb5db82262b9971000d02d4b0d218d909fe43))
+- 13 November 2025: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/353699b96d4592b5798457ad870dc649fad08a40))
+- 13 November 2025: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47cabb934348388172f28e39ad9ac8000a7cb891))
+- 19 May 2026: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1252b9ba65bd510966a212c7e0108ce1b77eb700))

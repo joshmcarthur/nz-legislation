@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/324923ba44ec89d5f3a56ce38e4c73a85e51bda4/secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aa93a00bba9c30aa92fbfeabfd90a6a0b27c002/secondary-legislation/pco-drafted/2025/81-public-service-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 June 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ae6b65f99c83a0961a6011a66f03a93197e39af))
+- 12 June 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfcbc1e99087e4ddd2627f2e6bd352739344805b))

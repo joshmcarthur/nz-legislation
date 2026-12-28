@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Land Amendment Act 1981](../../../act/public/1981/44-land-amendment-act-1981.md)<br>[Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c16a07b80faf5abc6ab5385449acec0782b4e537/act/public/1977/51-land-amendment-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c16a07b80faf5abc6ab5385449acec0782b4e537) |  |
-| 21 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/081d36acf3f8f3c6a1c5a2816c23a1e54c55332d/act/public/1977/51-land-amendment-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa47e8b8ae89b01c8e45bb4de609d2a077bb06c9..557d52176beae270623266ce7047f6c5a87da56c) |
+| 3 September 2007 | [Land Amendment Act 1981](../../../act/public/1981/44-land-amendment-act-1981.md)<br>[Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e70f984f608e3388c1fe935ac9ea1affcca8eeb/act/public/1977/51-land-amendment-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e70f984f608e3388c1fe935ac9ea1affcca8eeb) |  |
+| 21 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3f417629105f679cbb9d250b5268e6135c1972e/act/public/1977/51-land-amendment-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c9b4f040b51468defd16142045430bab7073beb..5853230bc1099a11ecfb2bda77b98c9f16bb4ead) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf43436c0c7c0e45bcf344a7337dc0a7ff414938))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb520bed9d5b8b468538223caff0f2cbb6cd9586))

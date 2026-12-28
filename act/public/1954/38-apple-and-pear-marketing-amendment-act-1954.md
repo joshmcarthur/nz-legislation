@@ -1,6 +1,6 @@
 # Apple and Pear Marketing Amendment Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5a35e40873ff7af802d19386c0e28c7dc23a68ee/38-apple-and-pear-marketing-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/38-apple-and-pear-marketing-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/38/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c30ea30658db1a357b769adc721cd6fc45f0b125/38-apple-and-pear-marketing-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/38-apple-and-pear-marketing-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/38/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 38** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7243040e7c4636c26161a911c8f26f0c5ef28001/act/public/1954/38-apple-and-pear-marketing-amendment-act-1954.md) | first version |  |
+| 28 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3818fd5541255815b97ea2d5aa9ad7448e0bf7c3/act/public/1954/38-apple-and-pear-marketing-amendment-act-1954.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c4761cd070c4fc1736a995012264dca07887fc1/secondary-legislation/pco-drafted/2011/388-misuse-of-drugs-amendment-act-1978-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e190d75e933f4c855439a0e6b6bb92b4659dab48/secondary-legislation/pco-drafted/2011/388-misuse-of-drugs-amendment-act-1978-amendment-act-2011-commencement-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 February 2012: [Misuse of Drugs Amendment Act 1978 Amendment Act 2011](../../../act/public/2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db2c5ba410b7f29c28182a366579c1d904c9c2ec))
+- 13 February 2012: [Misuse of Drugs Amendment Act 1978 Amendment Act 2011](../../../act/public/2011/41-misuse-of-drugs-amendment-act-1978-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fec8251203eac04007615d9647356e37b03e0f90))

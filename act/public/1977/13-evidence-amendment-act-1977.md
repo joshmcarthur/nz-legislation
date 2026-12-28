@@ -1,6 +1,6 @@
 # Evidence Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15deefb56e25147718d30f5acf581719f3e1ca73/13-evidence-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/13-evidence-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/543d98152d1711b7f4d7b7850f8d749058bccee4/13-evidence-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/13-evidence-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/13/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277916c60196ea3dd2179a0a11a58b61e706fd88/act/public/1977/13-evidence-amendment-act-1977.md) | first version |  |
+| 29 July 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25ac3618689274ed99e3cafae1f686e520d50b3d/act/public/1977/13-evidence-amendment-act-1977.md) | first version |  |

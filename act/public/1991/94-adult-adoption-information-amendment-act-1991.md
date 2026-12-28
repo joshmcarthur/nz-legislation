@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13b1925aa325cf7d2df4951859f5edcf7dab3725/act/public/1991/94-adult-adoption-information-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13b1925aa325cf7d2df4951859f5edcf7dab3725) |  |
-| 8 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209f206000232c6fbfeed64dd334708482d23f78/act/public/1991/94-adult-adoption-information-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec8381cbaa3cfbec2fac092cfe712d472b676346..65ae09a87d547831ee8e68259a86875790093a91) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96113050ae470fa32deefea47b54b9348d71790a/act/public/1991/94-adult-adoption-information-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/96113050ae470fa32deefea47b54b9348d71790a) |  |
+| 8 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/522217c87d491bd3f12b9c6baa9ec2c0ce482ab6/act/public/1991/94-adult-adoption-information-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fad6dc2f909de444585581ff93bc5269337d05f..0e031bdb822436009d6f9a93dded9fdf8d2d3d82) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Adult Adoption Information Act 1985](../../../act/public/1985/127-adult-adoption-information-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d0eb8d8b6c830e6a850ebd4389a0d194a3eeeef))
+- 3 September 2007: [Adult Adoption Information Act 1985](../../../act/public/1985/127-adult-adoption-information-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ac136753a9c8c9e17120bbb2c1af85e769598e))

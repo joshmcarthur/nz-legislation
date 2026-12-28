@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ced322e564367a2754ce872c5d5645ab4f79ae63/secondary-legislation/pco-drafted/1999/258-mutual-assistance-in-criminal-matters-prescribed-foreign-country-fiji.md) | first version |  |
+| 13 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e5212aac9ac3225b6ded02af30b6a7c8fecd25e/secondary-legislation/pco-drafted/1999/258-mutual-assistance-in-criminal-matters-prescribed-foreign-country-fiji.md) | first version |  |

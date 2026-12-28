@@ -1,6 +1,6 @@
 # Securities Act (Short Form Prospectus) Exemption Amendment Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a9665f661d7f73145e74681d4708832747d8e06e/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/382/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/968c014a363849c52d6f714b2543829b917f28ae/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/382/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/382** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9665f661d7f73145e74681d4708832747d8e06e/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/968c014a363849c52d6f714b2543829b917f28ae/382-securities-act-short-form-prospectus-exemption-amendment-notice-2009.md) | first version |  |

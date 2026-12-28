@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d6b6b1dc1245c6ca12fa293315ab2dd3763c0e4/secondary-legislation/pco-drafted/2026/92-resource-management-national-environmental-standards-for-commercial-forestry.md) | first version |  |
+| 4 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5205d097d3e13fd723be09f8e82785e871c9a75a/secondary-legislation/pco-drafted/2026/92-resource-management-national-environmental-standards-for-commercial-forestry.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 June 2026: [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3705417237b62053ddcd273486e03118532a3b23))
+- 4 June 2026: [Resource Management (National Environmental Standards for Commercial Forestry) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b63070a5861678f21ffebd8b8e3d021a682fa13c))

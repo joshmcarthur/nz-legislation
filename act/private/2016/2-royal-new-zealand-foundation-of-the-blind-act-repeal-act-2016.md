@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a1cd8d4ac408613cee3cfd764bc377f445a38a6/act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md) | first version |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/115d9cca9238a66b5a5fe6858465fa3b24dee7a9/act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2016: [Copyright (General Matters) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8b9c218b12c532001286f1cbd52d152852e7dd5))
+- 30 August 2016: [Copyright (General Matters) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a81d021630037b7de2b2b211d0b95e4e2b70758))

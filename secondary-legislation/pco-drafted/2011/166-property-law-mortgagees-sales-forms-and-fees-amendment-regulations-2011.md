@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e22811155b4940a12bf4a385be13a37476dc8095/secondary-legislation/pco-drafted/2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48eb6be1ae4c5bb8eb162f0368410d901e1d68b1/secondary-legislation/pco-drafted/2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Property Law (Mortgagees' Sales Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f07e6380a1ef8d43ac56b94b0e5c7e77568d000))
+- 1 July 2011: [Property Law (Mortgagees' Sales Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/225eda9ea9d41c32bd6c4a893050567071aed20c))

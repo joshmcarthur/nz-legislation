@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bec5640f537fb064643941f016a714103f4e43a/act/local/1950/12-balclutha-borough-vesting-and-empowering-act-1950.md) | first version |  |
+| 18 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8a1209f20aaf1b1b954a4fa295ff3a993798683/act/local/1950/12-balclutha-borough-vesting-and-empowering-act-1950.md) | first version |  |

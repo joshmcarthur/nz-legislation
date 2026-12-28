@@ -1,6 +1,6 @@
 # West Coast Settlement Reserves Act Amendment Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d005ec996826e18e7ec498f9aca2e8c10ced893/30-west-coast-settlement-reserves-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/30-west-coast-settlement-reserves-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec5345cc74376a12ad80542482bc2ae4c3f37be6/30-west-coast-settlement-reserves-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/30-west-coast-settlement-reserves-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/30/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16aa746631f63935c729e5df23a3d0bee8a3050/act/public/1900/30-west-coast-settlement-reserves-act-amendment-act-1900.md) | first version |  |
+| 9 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238074484785d994f670293e468e2f5cdefc0606/act/public/1900/30-west-coast-settlement-reserves-act-amendment-act-1900.md) | first version |  |

@@ -1,6 +1,6 @@
 # Primary Products Marketing Regulations Confirmation Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e8ce20e7f7eb84cbd39f8864b6cb37a8a7c479b/76-primary-products-marketing-regulations-confirmation-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/76-primary-products-marketing-regulations-confirmation-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d85d28375c09236ebf22eb93bb2edbfb4d964d8/76-primary-products-marketing-regulations-confirmation-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/76-primary-products-marketing-regulations-confirmation-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/76/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 76** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80efa3a0e404086b7baa7bb7570b5d7cad4109fa/act/public/1978/76-primary-products-marketing-regulations-confirmation-act-1978.md) | first version |  |
+| 18 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d750002ea53d3f16af201ddff9e3d8363470b3d6/act/public/1978/76-primary-products-marketing-regulations-confirmation-act-1978.md) | first version |  |

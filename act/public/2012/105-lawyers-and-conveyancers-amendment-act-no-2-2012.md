@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a717aed80a3aa0d97d969e28c4920fa12ab82528/act/public/2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee5e013a68c5f655c775d4893a3d008d83dd45a4/act/public/2012/105-lawyers-and-conveyancers-amendment-act-no-2-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61f8cdf3e14a59442da688b14d66352329b2731f))
+- 12 December 2012: [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfd4f8b63bf1c5eae1cc2e003c265147fe2df1fd))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2013 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34ddb29b793406839d558a9a562065052f4b36f6/secondary-legislation/pco-drafted/2013/468-local-government-financial-reporting-amendment-regulations-2013.md) | first version |  |
+| 25 November 2013 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d1b2dc1c808bee6ddeddf6d5f06a4dae49a5207/secondary-legislation/pco-drafted/2013/468-local-government-financial-reporting-amendment-regulations-2013.md) | first version |  |

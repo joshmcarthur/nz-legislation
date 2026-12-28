@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de0294179b7fb4c2e58241792adc18be4947cc47/act/local/1908/32-napier-public-baths-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de0294179b7fb4c2e58241792adc18be4947cc47) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f595ca92ebd4a7255c46f3ed46d6ea61abfeec9c/act/local/1908/32-napier-public-baths-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df7bb9cf3272bd6d4a646d4010b2f1ce66a8b3cc..335c1185a393f44e9f5a51258d6c29a86cad897f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93f43ca929146631e326e1e78b6a6506b4bb303e/act/local/1908/32-napier-public-baths-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93f43ca929146631e326e1e78b6a6506b4bb303e) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4926a8f04db4b61b61e729abd1a7e40d43b425f4/act/local/1908/32-napier-public-baths-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da60e91e942824c6eae2d62bc14989c36845423c..f2560df81f1e72823f0dc60059d874fdafba9927) |

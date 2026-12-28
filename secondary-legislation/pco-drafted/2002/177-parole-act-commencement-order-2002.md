@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11c130dc7cffdd1f667f9084ab01d5841282924b/secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b66a74d980255e1cc96e6627731940dadd5108b/secondary-legislation/pco-drafted/2002/177-parole-act-commencement-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a02b3dd8e0b0905b26911de822253c52716a93ef))
+- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dc851449a64f0ba319067902ce39d771858c4a4))

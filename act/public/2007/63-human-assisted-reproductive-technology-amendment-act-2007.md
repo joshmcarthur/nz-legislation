@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81fd7782d484bd82b5e95e4cd5a69b963d25306e/act/public/2007/63-human-assisted-reproductive-technology-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94d1123cdf2e422dc4d6bcfae0e8904410dfe5d1/act/public/2007/63-human-assisted-reproductive-technology-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Human Assisted Reproductive Technology Act 2004](../../../act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebb9ddf7404b35e2be46b13a6aa0b353d114be8a))
+- 20 September 2007: [Human Assisted Reproductive Technology Act 2004](../../../act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2bdfcb86209a0ebdf78b213d8214da8221c0856))

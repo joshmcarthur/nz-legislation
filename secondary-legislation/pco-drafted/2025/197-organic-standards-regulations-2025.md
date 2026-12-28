@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/215debdc02e52f0efa59abd5b37d9b7d88efc9fa/secondary-legislation/pco-drafted/2025/197-organic-standards-regulations-2025.md) | first version |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/597d691bed9320b15466ab8454f97424f108a5dc/secondary-legislation/pco-drafted/2025/197-organic-standards-regulations-2025.md) | first version |  |

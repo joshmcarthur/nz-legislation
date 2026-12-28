@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9c72e2bc937d7df6acd42f030adc839fc64261b/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9c72e2bc937d7df6acd42f030adc839fc64261b) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b63b6ad1a4ff429c976d712635c356132d22bfe/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/133e8c9ecf6fc0919880e04e920eab571753e2e7..144c16eac101efa2014f56b171fcab184127c5e3) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/59681f22f8a2aaf641a87148282d267239fcdda6/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/59681f22f8a2aaf641a87148282d267239fcdda6) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d191dfd5e45d4fb8a5c69613384f02fc74579515/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/248b468dff3536be6d7fdf0fc276ee9cc5b149f5..fb379c3e0a875db2a31b844be3aa4aa1ae25f02b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fc70ff7f061899d879dc89025b63f2c79a54787))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d12df4498bea358429f844cc62ce671b6f0d6d63))

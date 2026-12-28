@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/feddd424b75a09eaea497d3a73ee9f9ccde4d6bf/act/public/1973/21-payroll-tax-repeal-act-1973.md) | first version |  |
+| 1 April 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2720e9813683d760b5b76028685449c7aa11f8e8/act/public/1973/21-payroll-tax-repeal-act-1973.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 April 2005: [Pacific Education Foundation Act 1972](../../../act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ddcc0cd78015a57f3585ae2a84eb3fa5eb654ee))
+- 26 April 2005: [Pacific Education Foundation Act 1972](../../../act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a399acc53db700b321e79bc50db8e63dd80764a2))

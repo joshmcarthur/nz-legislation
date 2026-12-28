@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e79096a5968373a150181a3344a73123e8e33a08/secondary-legislation/pco-drafted/1999/250-community-work-centre-boston-road-mount-eden-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4d20e17e5236411c2148f62c1b120a3223c3b4c/secondary-legislation/pco-drafted/1999/250-community-work-centre-boston-road-mount-eden-notice-1999.md) | first version |  |

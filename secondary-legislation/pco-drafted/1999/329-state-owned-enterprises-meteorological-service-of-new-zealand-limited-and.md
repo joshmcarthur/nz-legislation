@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2ff6b523f4027367c992691a9615612b294ce3a/secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a482a7f60699e131ffeed29804d07ede7ed8192f/secondary-legislation/pco-drafted/1999/329-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | first version |  |

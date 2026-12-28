@@ -1,6 +1,6 @@
 # Fisheries (Amateur Fishing) Amendment Regulations 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91d1637c5721c26f4e8b0f9d3a9221795e6d51b2/148-fisheries-amateur-fishing-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/148-fisheries-amateur-fishing-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/148/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f9b7714f5331198e8e1db0cf7936e57210c29de/148-fisheries-amateur-fishing-amendment-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/148-fisheries-amateur-fishing-amendment-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/148/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/148** · Ended on 1 February 2014. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91d1637c5721c26f4e8b0f9d3a9221795e6d51b2/148-fisheries-amateur-fishing-amendment-regulations-2001.md) | first version |  |
+| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f9b7714f5331198e8e1db0cf7936e57210c29de/148-fisheries-amateur-fishing-amendment-regulations-2001.md) | first version |  |

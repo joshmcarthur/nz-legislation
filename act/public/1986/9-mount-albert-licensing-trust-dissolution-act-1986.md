@@ -1,6 +1,6 @@
 # Mount Albert Licensing Trust Dissolution Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/067dbe2d1a34a1a38b9038fc74a34e3591c72a81/9-mount-albert-licensing-trust-dissolution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/9-mount-albert-licensing-trust-dissolution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5eac0a0aa0ada646e1c77489ac9f4cc419f16011/9-mount-albert-licensing-trust-dissolution-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/9-mount-albert-licensing-trust-dissolution-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/9/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 9** · Ended on 3 June 2017. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/067dbe2d1a34a1a38b9038fc74a34e3591c72a81/9-mount-albert-licensing-trust-dissolution-act-1986.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eac0a0aa0ada646e1c77489ac9f4cc419f16011/9-mount-albert-licensing-trust-dissolution-act-1986.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24bd6d60b4b32abed3bd1da4400b4cb3ffbe2523/act/public/1988/105-treaty-of-waitangi-state-enterprises-act-1988.md) | first version |  |
+| 1 February 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b721290e7f0816ebe24d9945b63e7f0d7761c4a1/act/public/1988/105-treaty-of-waitangi-state-enterprises-act-1988.md) | first version |  |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a7c3777f58ab84d0be507dd20eacd62e03d8ffc))
-- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a7c3777f58ab84d0be507dd20eacd62e03d8ffc))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f68003791f3a295ca7c3f07cfc722799d19a95e4))
+- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bd4c012c1bc6c8720f219ed6cb3d51a590df11d))
+- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bd4c012c1bc6c8720f219ed6cb3d51a590df11d))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))

@@ -1,6 +1,6 @@
 # Harbours Amendment Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b400c9e711967f254fb58851bb071891fd23e7d/227-harbours-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/227-harbours-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/227/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef320845524b88287939f7c878a9d668f89948ac/227-harbours-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/227-harbours-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/227/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 227** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2cf0a2efaefd87610d63843ce53790b79212a82/act/public/1908/227-harbours-amendment-act-1908.md) | first version |  |
+| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee36ba87c0355d278deb77cd57952925c74d23dd/act/public/1908/227-harbours-amendment-act-1908.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a12328100547960b0bf4dfd2d8d616a85ff9c0ad/secondary-legislation/pco-drafted/2014/122-electoral-amendment-regulations-2014.md) | first version |  |
+| 14 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78cb0fa880a3e41528ccaef07c467534c1414020/secondary-legislation/pco-drafted/2014/122-electoral-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2014: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b100aac057c93f4b6222eda02af1fd18420106c))
+- 1 June 2014: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aab17faffa9d6257ee2b34cf473cacb48df19b8b))

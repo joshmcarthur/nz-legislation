@@ -1,6 +1,6 @@
 # Stock-remedies Amendment Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec61ae766fd024860e6594c92fdb165bf3dee88e/19-stock-remedies-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/19-stock-remedies-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/002097987f3e62a7953f2861b95fe9b7f3e5e7f2/19-stock-remedies-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/19-stock-remedies-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/19/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/432714edfe8c857f82792761860d3b721ae6da06/act/public/1947/19-stock-remedies-amendment-act-1947.md) | first version |  |
+| 26 September 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46e245008375fe7608a9e1fa87b2e94692808bd1/act/public/1947/19-stock-remedies-amendment-act-1947.md) | first version |  |

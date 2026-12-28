@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e3ffc536af0a15dd4edb5992b3b86f29a4159cb/secondary-legislation/pco-drafted/2004/180-double-taxation-relief-republic-of-the-philippines-amendment-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beda8b1bea29c4667f885d5a2b0106e54a28368c/secondary-legislation/pco-drafted/2004/180-double-taxation-relief-republic-of-the-philippines-amendment-order-2004.md) | first version |  |

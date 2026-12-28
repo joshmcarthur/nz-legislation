@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6091e57360f1ba90eb39b553ee318338bf877e0e/secondary-legislation/pco-drafted/2012/395-national-animal-identification-and-tracing-information-system-access-panel.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/110336148bb3f0c2f59fd204a54a7ae978232695/secondary-legislation/pco-drafted/2012/395-national-animal-identification-and-tracing-information-system-access-panel.md) | first version |  |

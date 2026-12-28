@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83a3bfb58d00a3671a79bba70cc424d92b67e62b/act/public/2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md) | first version |  |
+| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02f165038cc8a7a2ca17e22e1a6aa81a17bfd35d/act/public/2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2008: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9712e1edd72b06a5ae49bcb2be2d5ee40228bdf2))
+- 9 April 2008: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61a79e225d292f9ae3426dbed32a8822bc14867f))

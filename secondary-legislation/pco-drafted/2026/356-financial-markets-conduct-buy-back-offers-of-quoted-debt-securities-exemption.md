@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f7f4b09297f1e412eb00a2cc8d0b4f2c43f2c9a/secondary-legislation/pco-drafted/2026/356-financial-markets-conduct-buy-back-offers-of-quoted-debt-securities-exemption.md) | first version |  |
+| 15 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a30b2c6961a9fad91fc3afc749a63eb5a778f8d/secondary-legislation/pco-drafted/2026/356-financial-markets-conduct-buy-back-offers-of-quoted-debt-securities-exemption.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31cd30655fa191ad7bae2cf2327ebab98de98bb9/secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md) | first version |  |
+| 6 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a92b6e5d23a58035f7d898d8f946a7cf4ab4b67b/secondary-legislation/pco-drafted/2026/209-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 July 2026: [Major Events Management Act 2007](../../../act/public/2007/35-major-events-management-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb4bde2f65cbd479142c8ef50b05ddf1f05f4267))
+- 8 July 2026: [Major Events Management Act 2007](../../../act/public/2007/35-major-events-management-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7149eb5ec55582f32109350c5a90b392a9ee717))

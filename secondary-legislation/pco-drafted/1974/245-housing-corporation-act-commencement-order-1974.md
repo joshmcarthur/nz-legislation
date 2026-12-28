@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88d3197a883d442502e8b0ec6af29e9336cb03d0/secondary-legislation/pco-drafted/1974/245-housing-corporation-act-commencement-order-1974.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/125868fb5e17242cd36310dc1298823b3502eab4/secondary-legislation/pco-drafted/1974/245-housing-corporation-act-commencement-order-1974.md) | first version |  |

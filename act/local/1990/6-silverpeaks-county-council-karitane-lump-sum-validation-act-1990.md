@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c39848e77c53c9ee7b20291220636aa2f56e4d9/act/local/1990/6-silverpeaks-county-council-karitane-lump-sum-validation-act-1990.md) | first version |  |
+| 29 June 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dfaeb5461fb88fa02bd530538ef45ccfa5ee477/act/local/1990/6-silverpeaks-county-council-karitane-lump-sum-validation-act-1990.md) | first version |  |

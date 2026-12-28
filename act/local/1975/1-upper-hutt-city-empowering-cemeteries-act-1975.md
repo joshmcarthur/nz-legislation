@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b1043956327054a107164ba2d6ad4731b9ccd2f/act/local/1975/1-upper-hutt-city-empowering-cemeteries-act-1975.md) | first version |  |
+| 4 May 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4519a6554865280025293fe51eaf475197cd1f1a/act/local/1975/1-upper-hutt-city-empowering-cemeteries-act-1975.md) | first version |  |

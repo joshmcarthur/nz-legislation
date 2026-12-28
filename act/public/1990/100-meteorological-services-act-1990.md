@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb9e1f6119eba291278fc0e8c0791f5be012989e/act/public/1990/100-meteorological-services-act-1990.md) | first version |  |
+| 1 July 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e22a872428494b9ca6e1d94cc192a9a076193fa3/act/public/1990/100-meteorological-services-act-1990.md) | first version |  |

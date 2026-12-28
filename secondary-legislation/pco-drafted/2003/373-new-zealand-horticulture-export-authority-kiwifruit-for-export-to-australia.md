@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f688f3124f87de6861ce833b3efd0215bb4196e/secondary-legislation/pco-drafted/2003/373-new-zealand-horticulture-export-authority-kiwifruit-for-export-to-australia.md) | first version |  |
+| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf83214dbadef269296e6bcd214ff059fbd9bf48/secondary-legislation/pco-drafted/2003/373-new-zealand-horticulture-export-authority-kiwifruit-for-export-to-australia.md) | first version |  |

@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a2edad5c20906ec857fb728fad4172300c7dc3c/act/public/2011/75-maori-trust-boards-amendment-act-2011.md) | first version |  |
+| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2a84449aafc295f49a1c50ee21027626a30e1de/act/public/2011/75-maori-trust-boards-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (4)
 
-- 16 September 2011: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/248402cd5759a28e19609e68b84d7c3604ae9a9b))
-- 16 September 2011: [Hauraki Maori Trust Board Act 1988](../../../act/public/1988/228-hauraki-maori-trust-board-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec0ef7931d586d3d60dab5e8a428e240e5f8dadc))
-- 16 September 2011: [Te Runanga o Ngati Whatua Act 1988](../../../act/public/1988/231-te-runanga-o-ngati-whatua-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4a1bffa5cf95813d5fe4d531f7cfb94f3ad8a3f))
-- 16 September 2011: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a4f4ea3cd81f258d437e2a450c2e21d8a4c4575))
+- 16 September 2011: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5172169e747647b1c9b118ad30e4587f9b46a7ef))
+- 16 September 2011: [Hauraki Maori Trust Board Act 1988](../../../act/public/1988/228-hauraki-maori-trust-board-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af6d3516153a9bc645942d49d0a4307740b789f6))
+- 16 September 2011: [Te Runanga o Ngati Whatua Act 1988](../../../act/public/1988/231-te-runanga-o-ngati-whatua-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a62dc90addaec104b3b7d367bfc21eb2e209cc74))
+- 16 September 2011: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dde65ada2621ef4547d262dee50a408d5ac97c8))

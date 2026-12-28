@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35a3e5d0b2cb0279772c424c16270724d9dd01a6/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | first version |  |
+| 27 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62947a397ad0d049ab46edb3126553dec14e9cca/act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | first version |  |

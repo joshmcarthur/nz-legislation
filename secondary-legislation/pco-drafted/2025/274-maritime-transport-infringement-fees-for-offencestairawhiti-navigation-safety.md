@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99cc4c9d939243d2d932848e3c0ff7d57ded677d/secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf24a5f6b7010c1937661d34002c06af5e5fdf87/secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | first version |  |

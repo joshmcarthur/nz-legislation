@@ -1,6 +1,6 @@
 # Mining Act Amendment Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e002f513973bf4cf33d040da32f6587ef90cea1/81-mining-act-amendment-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/81-mining-act-amendment-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1026aa38162945cd909d867efb8f9bc8e0e4479e/81-mining-act-amendment-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/81-mining-act-amendment-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/81/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 81** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/654474196710925c6466d9403110df0469e3ea47/act/public/1903/81-mining-act-amendment-act-1903.md) | first version |  |
+| 23 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ac392369ef3921a3f0e022e4c24abe07477ebc2/act/public/1903/81-mining-act-amendment-act-1903.md) | first version |  |

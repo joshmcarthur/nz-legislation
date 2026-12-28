@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0ae5a2ae7081bdd6cfa4da0f6bb5e6291cb7480/act/provincial/1868/6-municipal-corporation-reserves-ordinance-1868-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97c1d4eaf57e0c2a8a0169eaad1e2a9693b38505/act/provincial/1868/6-municipal-corporation-reserves-ordinance-1868-c.md) | first version |  |

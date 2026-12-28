@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b954e906060f928a69b4b0a78047da92d826865b/secondary-legislation/pco-drafted/2024/53-education-when-state-schools-must-be-open-and-closed-regulations-2024.md) | first version |  |
+| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad71b31c03ccb93a617bab2dc6a2fac77bc38129/secondary-legislation/pco-drafted/2024/53-education-when-state-schools-must-be-open-and-closed-regulations-2024.md) | first version |  |

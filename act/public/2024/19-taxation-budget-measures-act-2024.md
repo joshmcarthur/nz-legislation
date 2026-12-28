@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2b54c00edd5002fa6e8719d0fcfb3aa2bf7ef23/act/public/2024/19-taxation-budget-measures-act-2024.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09d7f2708dc048c497a528d10844459f094f9251/act/public/2024/19-taxation-budget-measures-act-2024.md) | first version |  |
 
 ## What this law changed (8)
 
-- 4 June 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf19e2b1ffabdb3830cf88eeaa5ba9cf35d9ac3f))
-- 4 June 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce3aaedd306f6356b3849ba4808e5da5afa13c27))
-- 1 July 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/443668b1547494d4e1a8367eaa61b658c2f80ff4))
-- 1 July 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a1458d3a211f0675102effb2c5596493389a1b1))
-- 31 July 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78755631bef380ca081c89b3a95a0641de6a5096))
-- 31 July 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca2517bc407491188ae7761b631c597876d4d63c))
-- 1 April 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be2eb01ca18eb1521572272fdc0d85bed5e982a2))
-- 1 April 2025: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eca3b4ff0b3a6e43a1cbf9718d3d8aec596b3460))
+- 4 June 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35c65eba8d6bbbd1f67154d9eb4eb7a45c82e0b5))
+- 4 June 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5db3bedd859a66e08469721cdd56d0446407bf4))
+- 1 July 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec551dfdb38c7a5ac95860566a3c40b186b95c01))
+- 1 July 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f5c3c3b10f0ec2986577052faa2b9b42bccaad))
+- 31 July 2024: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ff6c707c10350de16aa50e9916d40bf5ccab7b6))
+- 31 July 2024: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0812bb678865a3a7926918aaec3ad156038d9575))
+- 1 April 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17fa6f2422f6dd458aa7559949d11f7206e59459))
+- 1 April 2025: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6745aaff7aac432c94fbf20a07fc778d97862960))

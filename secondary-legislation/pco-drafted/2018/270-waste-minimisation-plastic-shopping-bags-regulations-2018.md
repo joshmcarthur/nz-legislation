@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e07c395d867b016373ce661910ccb4bc719bce9/secondary-legislation/pco-drafted/2018/270-waste-minimisation-plastic-shopping-bags-regulations-2018.md) | first version |  |
+| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2df49c568ff44981222b792de636832db91f760f/secondary-legislation/pco-drafted/2018/270-waste-minimisation-plastic-shopping-bags-regulations-2018.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/775d84d42cfc55c52b84388cb2484515328deb61/secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/822eb35c0ce72ba86f2756318ae68993d2fe358b/secondary-legislation/pco-drafted/1999/97-land-transport-commencement-of-repeals-order-no-2-1999.md) | first version |  |

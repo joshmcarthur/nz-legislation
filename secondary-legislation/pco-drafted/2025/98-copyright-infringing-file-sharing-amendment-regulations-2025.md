@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/967ab6f3cdf54b3252f848d4c67eca09c9983f2a/secondary-legislation/pco-drafted/2025/98-copyright-infringing-file-sharing-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28be671c3eaea5475489982e9de4086aab579b85/secondary-legislation/pco-drafted/2025/98-copyright-infringing-file-sharing-amendment-regulations-2025.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/712b9a40c2f6852804cb37a9e5e96b5543a8cf2c/act/public/2005/68-reserves-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/712b9a40c2f6852804cb37a9e5e96b5543a8cf2c) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5f380429497b90594146c1825cce3e9fb30e903/act/public/2005/68-reserves-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5af79e7b4bc5c1f4bd86005b571ca09ae74102fd..caabdbd96b32d5af5f7f41458db28b473f62af01) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0293019754e6a414246543bc0f051e73262034/act/public/2005/68-reserves-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d0293019754e6a414246543bc0f051e73262034) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31f4b20f020ab4ebfc8234bc691449d3765268ad/act/public/2005/68-reserves-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/874dc5f9517f700215c9347066da5865d73d6f66..4f5f0ccfcdcccfba8b7a92cba8ac237e43b77e4d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62e5154a78d08faa6e7fa289d32c24e1c395178e))
+- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73fbd2799647c4dc1ffa42766ae71bde5da9b96e))

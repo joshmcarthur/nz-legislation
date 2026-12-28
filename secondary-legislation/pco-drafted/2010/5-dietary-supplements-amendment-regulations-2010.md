@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dc9afb6d37f23349065091265ab3ac172ca17c1/secondary-legislation/pco-drafted/2010/5-dietary-supplements-amendment-regulations-2010.md) | first version |  |
+| 1 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28455837e9e860dfb191d30d40979aff6bf7e74b/secondary-legislation/pco-drafted/2010/5-dietary-supplements-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2010: [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc68daf15e2bdc1078d544839dd09d407c05e71e))
+- 31 March 2010: [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/338adf9406dc2e9b4eb4c6267ff1877781740960))

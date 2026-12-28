@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0d56397b880018b640ed7e0d85aaf353e31fc4c/act/public/2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0d56397b880018b640ed7e0d85aaf353e31fc4c) |  |
-| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6bb09403973bdc530213d50fd4a3e6da70f1afd/act/public/2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a25cbe797b336b5091b564284885af5bd88628ce..891e26e82310e6216665f657a9b853298e6cf31b) |
+| 5 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e37eb3431bb4f75b348f2e5d64ac3081a65f291f/act/public/2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e37eb3431bb4f75b348f2e5d64ac3081a65f291f) |  |
+| 5 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b1e5e39922a2f6801d72c9e82ed3bce2ba59cc7/act/public/2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/32734a93fb7c2d5f7e5d321d1601770a7bc0644d..7dcdca492fccd100df8ded9e7df8ebce285a8321) |
 
 ## What this law changed (1)
 
-- 6 June 2026: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b5827473356ea96a72c3637149aff25d01cfb95))
+- 6 June 2026: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a46b4e1b37b1110e08ccdc26f593535331190cb))

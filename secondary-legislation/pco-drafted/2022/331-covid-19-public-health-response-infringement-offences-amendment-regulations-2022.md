@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d5bdc9af918cea910384900387398636804d79f/secondary-legislation/pco-drafted/2022/331-covid-19-public-health-response-infringement-offences-amendment-regulations-2022.md) | first version |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b432ccaf0af5ee600567ed1d38e85b50ee848998/secondary-legislation/pco-drafted/2022/331-covid-19-public-health-response-infringement-offences-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2022: [COVID-19 Public Health Response (Infringement Offences) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b32b6224b602f6ca9ba6dc7e93c6946695d640a))
+- 15 December 2022: [COVID-19 Public Health Response (Infringement Offences) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/393-covid-19-public-health-response-infringement-offences-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0db6c7d06c01ef162605a1e75e65e4e39d07532))

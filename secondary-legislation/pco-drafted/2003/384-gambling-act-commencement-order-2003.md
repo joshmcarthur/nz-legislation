@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e68fec8f532a35b0704f3950238dd434c5f8b5/secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67b8205679c6f557a0795a03242efa4aadc58e0b/secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md) | first version |  |

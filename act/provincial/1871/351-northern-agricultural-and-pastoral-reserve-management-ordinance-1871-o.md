@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36a93ce63b65b4c5a4a79c2968fccc683569a860/act/provincial/1871/351-northern-agricultural-and-pastoral-reserve-management-ordinance-1871-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/405e6d9856be663aa5cb2d7f3004ff7cdde807bd/act/provincial/1871/351-northern-agricultural-and-pastoral-reserve-management-ordinance-1871-o.md) | first version |  |

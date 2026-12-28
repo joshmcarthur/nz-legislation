@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0fb56e6c0e7a92050665653e41f8f6468514bfa/secondary-legislation/pco-drafted/2013/323-medicines-related-products-exempted-foods-amendment-regulations-2013.md) | first version |  |
+| 26 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b1646687385b8f44cca17b407af3007d6f8e070/secondary-legislation/pco-drafted/2013/323-medicines-related-products-exempted-foods-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2013: [Medicines (Related Products (Exempted Foods)) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/371-medicines-related-products-exempted-foods-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4622e226cea05902e0e744b04b2ae055a1ff382))
+- 30 August 2013: [Medicines (Related Products (Exempted Foods)) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/371-medicines-related-products-exempted-foods-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a36078dc33f2f0249cc4294fd08e6fba20b706b3))

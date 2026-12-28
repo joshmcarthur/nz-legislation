@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8c28ddd964bc571dedd39c7fef7cc96ff06fb41/secondary-legislation/pco-drafted/2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md) | first version |  |
+| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b13b2abcee5f7e7c260a01368c17817f10b4a8f5/secondary-legislation/pco-drafted/2012/220-lawyers-and-conveyancers-act-lawyers-practice-rules-practice-on-own-account.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/366ec9d0b11a338e9cfd8a825c423a23cfe7b899))
+- 1 October 2012: [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc386a9ea0311da60482ff915c77b726e67fa4cf))

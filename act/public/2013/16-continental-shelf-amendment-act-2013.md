@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d184e4785d5d04f9009c7ab4e81e75a626ce065/act/public/2013/16-continental-shelf-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d184e4785d5d04f9009c7ab4e81e75a626ce065) |  |
-| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a776b8c72b6b07138577f2f1d8aa5c288ed1fe2d/act/public/2013/16-continental-shelf-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd6904e33832987e082ad22a783cf097c016a306..4cc6a6ef46005a6764c0735e0913cb8dec01aa92) |
+| 24 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a7d1030f4d7903cc56f3775ba759833c90ca948/act/public/2013/16-continental-shelf-amendment-act-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a7d1030f4d7903cc56f3775ba759833c90ca948) |  |
+| 19 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb8c71ec00c0bff052ab952e8029694e8e365c6/act/public/2013/16-continental-shelf-amendment-act-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3af5717e640659e16c1941360d250784df440b6f..7babd7ca9e6cec6c757463d97f63f229168a1876) |
 
 ## What this law changed (1)
 
-- 24 May 2013: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d63a8cd7b5ad9d4c6586a2c58b03ed3d55b0b6f4))
+- 24 May 2013: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7d2391f5d35dbaa6fcb650569efc691bceb7f3a))

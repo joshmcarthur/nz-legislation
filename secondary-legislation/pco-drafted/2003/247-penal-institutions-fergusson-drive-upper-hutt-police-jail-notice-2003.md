@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2003 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6079f0519d4688b4e70694c84f3394cc1fdb6724/secondary-legislation/pco-drafted/2003/247-penal-institutions-fergusson-drive-upper-hutt-police-jail-notice-2003.md) | first version |  |
+| 12 September 2003 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f80e5513490db62fb7111ab9564642356151f1d5/secondary-legislation/pco-drafted/2003/247-penal-institutions-fergusson-drive-upper-hutt-police-jail-notice-2003.md) | first version |  |

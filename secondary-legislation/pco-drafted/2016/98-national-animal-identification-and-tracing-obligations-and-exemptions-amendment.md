@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74f20a81cf4cb15a39351185f1b95689679c516e/secondary-legislation/pco-drafted/2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md) | first version |  |
+| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7bf8f28ec885080e2acec2f8da00c55ce215e40/secondary-legislation/pco-drafted/2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2016: [National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d326a34445815f1018cce9209b0aee48dd8a1162))
+- 1 July 2016: [National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9584b856c33d0d1dcd70c756903d2c482ebbc68))

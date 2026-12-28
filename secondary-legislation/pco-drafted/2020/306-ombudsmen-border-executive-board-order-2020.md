@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb464e32b06b6119cbea410dd9b93e69ae62660/secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20698447401398562f00a74146d7683a1d9bdb9e/secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 January 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ca33f7121ae690d87c32ecd20e94d779e9a3193))
+- 11 January 2021: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b208aa05b240ed8875896769ede40fe6c69c07ce))

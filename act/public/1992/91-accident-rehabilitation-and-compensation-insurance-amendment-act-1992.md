@@ -1,6 +1,6 @@
 # Accident Rehabilitation and Compensation Insurance Amendment Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b1916eda76bb4293809e54d4338756d19a5e36b/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/91/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/934b6b062a13020833f92b5b16649531eeb38e50/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/91/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 91** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c0d42bd7c7ccc7be2e6b8c64699a284314a0c0b/act/public/1992/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) | first version |  |
+| 12 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efe4b8b3e2094a8d254953077df08e5730359503/act/public/1992/91-accident-rehabilitation-and-compensation-insurance-amendment-act-1992.md) | first version |  |

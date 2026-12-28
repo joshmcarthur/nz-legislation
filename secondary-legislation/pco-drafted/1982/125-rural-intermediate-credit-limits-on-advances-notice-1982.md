@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53ee93ff75fee847ee408354ca0508499f77c730/secondary-legislation/pco-drafted/1982/125-rural-intermediate-credit-limits-on-advances-notice-1982.md) | first version |  |
+| 4 June 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22895728e3e722b476e0f336a9dcae2c5f34f402/secondary-legislation/pco-drafted/1982/125-rural-intermediate-credit-limits-on-advances-notice-1982.md) | first version |  |

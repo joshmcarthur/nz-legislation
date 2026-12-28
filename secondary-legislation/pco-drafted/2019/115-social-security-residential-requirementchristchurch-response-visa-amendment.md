@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/522de4e5a086d380d836ac035e6e0076eb637bc5/secondary-legislation/pco-drafted/2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d392ba297792f7cd1eb617fc09467685cfac81b1/secondary-legislation/pco-drafted/2019/115-social-security-residential-requirementchristchurch-response-visa-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 June 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d8a39a32649943452d6a0a058ad7ae3fd08f693))
+- 3 June 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b4b3b6708726e8edfd239a84d7c97e4e5dd481b))

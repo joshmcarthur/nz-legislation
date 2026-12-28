@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb09af64173ba7daf79db811b61c197396e6153b/secondary-legislation/pco-drafted/2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md) | first version |  |
+| 25 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6a1905737080149eaf84d9cc16bc27bff44e6b3/secondary-legislation/pco-drafted/2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 November 2016: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e677ce3580df089efa575ed2d7311370de668670))
+- 24 November 2016: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8868de5eec27d449a42384dc9509713ee5735237))

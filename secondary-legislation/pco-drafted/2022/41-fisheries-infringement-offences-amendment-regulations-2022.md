@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/848e47421534378a492b99f671fe139ed5805217/secondary-legislation/pco-drafted/2022/41-fisheries-infringement-offences-amendment-regulations-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35c4eaffd4b5cefed2aa87e96045a8ef560e367c/secondary-legislation/pco-drafted/2022/41-fisheries-infringement-offences-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 March 2022: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b0e16387dfd8416c16454e353c205afa59847e7))
+- 25 March 2022: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cfbe282a0f1418fc69c03937bc8804c4cc29d01))

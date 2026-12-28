@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85f8c4938839f03461da5d31cf878a07fa288935/secondary-legislation/pco-drafted/1991/117-tokelau-immigration-regulations-1991.md) | first version |  |
+| 5 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da40e39d2a8673b092274fa5641c51e332304ce3/secondary-legislation/pco-drafted/1991/117-tokelau-immigration-regulations-1991.md) | first version |  |

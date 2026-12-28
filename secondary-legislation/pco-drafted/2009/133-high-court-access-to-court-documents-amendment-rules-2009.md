@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/072aedb1bf2fb62a7aeb6b930016a8611956c081/secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d0aff63873467d70b177caf3bb90b1ab855e6e7/secondary-legislation/pco-drafted/2009/133-high-court-access-to-court-documents-amendment-rules-2009.md) | first version |  |

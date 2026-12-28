@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcc1ead411c49ab5f0f2bc714ab440a24fddd219/secondary-legislation/pco-drafted/2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md) | first version |  |
+| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1fba84754bb9f84c2cc6e59901399dbf01e9b7e/secondary-legislation/pco-drafted/2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 July 2015: [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/557400bfe8ad93d77c4da40cbb900efde09caad4))
+- 3 July 2015: [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20e5ca640cbed98c19b7187c01ef9da3cb8655ac))

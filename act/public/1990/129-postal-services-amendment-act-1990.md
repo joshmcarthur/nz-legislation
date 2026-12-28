@@ -1,6 +1,6 @@
 # Postal Services Amendment Act 1990
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c2ba6dc43ffc232584a16864f5f0440df2027b4/129-postal-services-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/129-postal-services-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/129/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b2ac3f9142d77f82c1ae18d902bff248aa4ce745/129-postal-services-amendment-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/129-postal-services-amendment-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/129/en/latest/) · [All legislation](../../../README.md)
 
 **1990 No 129** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39d9aad14481c56e6a2f5d60e784bb09760f432/act/public/1990/129-postal-services-amendment-act-1990.md) | first version |  |
+| 7 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e9a2d0e070cf1e55270bee6bb0b2a7f526bea55/act/public/1990/129-postal-services-amendment-act-1990.md) | first version |  |

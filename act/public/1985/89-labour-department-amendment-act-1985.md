@@ -1,6 +1,6 @@
 # Labour Department Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e84376af70aef76b5a5f238a30c61ad19f5de8b/89-labour-department-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/89-labour-department-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f19ecc2d5e5322d1f1e216bdc122917bf98a9453/89-labour-department-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/89-labour-department-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/89/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69d29c262014384cc64934b8f815955896fdb1a5/act/public/1985/89-labour-department-amendment-act-1985.md) | first version |  |
+| 11 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3424fe0c23cff4099f37d6f2609be37599697bb5/act/public/1985/89-labour-department-amendment-act-1985.md) | first version |  |

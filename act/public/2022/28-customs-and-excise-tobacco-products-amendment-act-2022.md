@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9444817c583f7b16e81a11152ba101390ceb43/act/public/2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md) | first version |  |
+| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4415bd157851ccb732bcdff80476ec496f4f0c/act/public/2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 May 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13c6d859d0cb85f1a52fdebe7be72cacc017d32c))
+- 25 May 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f4098c1e2bdf408faefbba8ce7b03df18446b3e))

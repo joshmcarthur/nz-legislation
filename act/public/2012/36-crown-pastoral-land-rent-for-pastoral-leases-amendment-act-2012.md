@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14553880d33dc29a7cf3d029d272349eb832955e/act/public/2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14553880d33dc29a7cf3d029d272349eb832955e) |  |
-| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cb16db3dfda9c821b4c3fa4fe4d12589222789c/act/public/2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec76d37dc406ad7b0d635d24ccd5f33e2ec8a03e..a520821e5d4f73a329ca2c66c0157f3c326006b4) |
+| 6 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf2230d7b1181284ac7a5d212369e5316b2dacc/act/public/2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddf2230d7b1181284ac7a5d212369e5316b2dacc) |  |
+| 7 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcdabc033bc3e5d02f43477b0f4cc2f66051c501/act/public/2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98fdf25b1dc4b8a2bcf3b694cf668d6434d2bb49..099a63e773f5ad02ea5e7293d905e12472836b94) |
 
 ## What this law changed (1)
 
-- 6 July 2012: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af1a58d1a6a4c36380c2dca8bee16cdea270332b))
+- 6 July 2012: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c958a85b3b11fb90dd226d4bc4e5297d677f870))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0891a7719b9b466c6b9e9b241dc773d768d373fb/act/public/1902/49-methodist-church-of-australasia-in-new-zealand-act-1902.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0891a7719b9b466c6b9e9b241dc773d768d373fb) |  |
-| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e2a4000c7b9141d46f6bee248c3932a182ffe41/act/public/1902/49-methodist-church-of-australasia-in-new-zealand-act-1902.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05c30e401d2d328663ad2e124d18e0591dc11edd..58c9344f665f75887e5c973bf506bbaba11beda8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/762506692a365a2d2c6e85784635555ca4c6d35b/act/public/1902/49-methodist-church-of-australasia-in-new-zealand-act-1902.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/762506692a365a2d2c6e85784635555ca4c6d35b) |  |
+| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6230ee81b637e9ad420cb2f5cf346842544ed1/act/public/1902/49-methodist-church-of-australasia-in-new-zealand-act-1902.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3bad6fb783a54ecf2a6ffbba86f1ce3ff5c90b9..63fbc88f064016a74530209d67c1732f3251589d) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42697787ddd969e3b9e4f9c23c2b82eb0071f7dc/secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/818a75d760257621fbc87b57f2b2cea76d01ed88/secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md) | first version |  |

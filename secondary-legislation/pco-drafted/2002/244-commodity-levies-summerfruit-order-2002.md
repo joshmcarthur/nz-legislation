@@ -1,6 +1,6 @@
 # Commodity Levies (Summerfruit) Order 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4fd4d80837b019a498b64803e26f0c1ce0811d1/244-commodity-levies-summerfruit-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/244-commodity-levies-summerfruit-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/244/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed1de8476a4f324897f88b4eb56635e2039e44dd/244-commodity-levies-summerfruit-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/244-commodity-levies-summerfruit-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/244/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/244** · Ended on 2 October 2008. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4fd4d80837b019a498b64803e26f0c1ce0811d1/244-commodity-levies-summerfruit-order-2002.md) | first version |  |
+| 2 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed1de8476a4f324897f88b4eb56635e2039e44dd/244-commodity-levies-summerfruit-order-2002.md) | first version |  |

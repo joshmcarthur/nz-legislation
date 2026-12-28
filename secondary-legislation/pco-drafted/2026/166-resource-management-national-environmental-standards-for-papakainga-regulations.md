@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97105c0fa4b836e6e1fc997cc816e4651bfff92d/secondary-legislation/pco-drafted/2026/166-resource-management-national-environmental-standards-for-papakainga-regulations.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e628a57cf02c0851945c484e50dff09fc445387/secondary-legislation/pco-drafted/2026/166-resource-management-national-environmental-standards-for-papakainga-regulations.md) | first version |  |

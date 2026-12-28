@@ -1,6 +1,6 @@
 # Shorthand Reporters Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20c9b4f823fc062af2fe24c3a3011fe880ba5ed0/180-shorthand-reporters-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/180-shorthand-reporters-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/180/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/580ef807ad9a554345524a5801b9c4a648fd4a7d/180-shorthand-reporters-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/180-shorthand-reporters-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/180/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 180** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3e23493226164e196caf5aafd129099e25cc322/act/public/1908/180-shorthand-reporters-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01bbe3480ef98d1e45d331a9d4f6b204468565f6/act/public/1908/180-shorthand-reporters-act-1908.md) | first version |  |

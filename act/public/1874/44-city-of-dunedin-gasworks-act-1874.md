@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8821281778d6e917e6c72eec4f1849a0be62cbbf/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8821281778d6e917e6c72eec4f1849a0be62cbbf) |  |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/413d3b141a2d3d39f282748d160e5da9e1a5c4da/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4605f8de91df3b107c26a908c29eedb499e51aae..0643ea7de94a4a6b12c2595659a52cd501db8b40) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/51c7817ad635a5488ccdd58e81250e5a6e38b789/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51c7817ad635a5488ccdd58e81250e5a6e38b789) |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/123a0f4b94dd58d0560116fc69d4d3337fddfbe5/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a659c04e3f2dc89ef9643674e84eae8d2a64df1..a1f50728bcc4d63d55defb269e3362273c1e8246) |

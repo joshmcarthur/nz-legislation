@@ -1,6 +1,6 @@
 # Halswell River Drainage District Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d7d53cd17c4fb5757d4f74203ba3403415a59b7/24-halswell-river-drainage-district-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/24-halswell-river-drainage-district-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15d39766d9c009d488c042c907d45565933b31ea/24-halswell-river-drainage-district-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/24-halswell-river-drainage-district-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/24/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9e5bf54d95b375d521b3cd4bb1361641bbb2f94/act/local/1893/24-halswell-river-drainage-district-act-1893.md) | first version |  |
+| 6 October 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d187d9e0542489192e540fc651a81d33df6a11a/act/local/1893/24-halswell-river-drainage-district-act-1893.md) | first version |  |

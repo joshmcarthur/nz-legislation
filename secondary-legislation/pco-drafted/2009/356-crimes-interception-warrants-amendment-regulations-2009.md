@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12574ed63698a560ad8b3a1a7d2a18ead725884b/secondary-legislation/pco-drafted/2009/356-crimes-interception-warrants-amendment-regulations-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f26d052916f2c4e891256b11b6e2ebf0158caa2/secondary-legislation/pco-drafted/2009/356-crimes-interception-warrants-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Crimes (Interception Warrants) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/255-crimes-interception-warrants-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49b598eb360bdbf7dc9594666280222c29867099))
+- 1 December 2009: [Crimes (Interception Warrants) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/255-crimes-interception-warrants-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea1d5904cbab18ce97684f5e49d5c9c034236089))

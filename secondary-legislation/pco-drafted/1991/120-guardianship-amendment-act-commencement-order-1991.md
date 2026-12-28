@@ -1,6 +1,6 @@
 # Guardianship Amendment Act Commencement Order 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cde53238e94bc973cd9ffee8bb0967ebc1c29fe2/120-guardianship-amendment-act-commencement-order-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/120-guardianship-amendment-act-commencement-order-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cda34dcd77ad4264eab3d1a949eea5c7a4ea512e/120-guardianship-amendment-act-commencement-order-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1991/120-guardianship-amendment-act-commencement-order-1991.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1991/120/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1991/120** · Ended on 12 May 2011. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cde53238e94bc973cd9ffee8bb0967ebc1c29fe2/120-guardianship-amendment-act-commencement-order-1991.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cda34dcd77ad4264eab3d1a949eea5c7a4ea512e/120-guardianship-amendment-act-commencement-order-1991.md) | first version |  |

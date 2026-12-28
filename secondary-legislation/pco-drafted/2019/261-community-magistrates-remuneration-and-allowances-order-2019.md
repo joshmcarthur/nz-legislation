@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7736413caffbbf5f6d11edba2394fb4bb0eba887/secondary-legislation/pco-drafted/2019/261-community-magistrates-remuneration-and-allowances-order-2019.md) | first version |  |
+| 4 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/810fa5a725760739cb132fbf248c62db9c32be0f/secondary-legislation/pco-drafted/2019/261-community-magistrates-remuneration-and-allowances-order-2019.md) | first version |  |

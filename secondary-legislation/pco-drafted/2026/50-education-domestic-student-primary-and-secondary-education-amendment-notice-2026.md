@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7009445aa794b57a003772005a00b313cac89c52/secondary-legislation/pco-drafted/2026/50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md) | first version |  |
+| 18 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16cc39c379ec03631c34cfe4d12c21bb4e03cee/secondary-legislation/pco-drafted/2026/50-education-domestic-student-primary-and-secondary-education-amendment-notice-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 March 2026: [Education (Domestic Student: Primary and Secondary Education) Notice 2026](../../../secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/241a87610c9876c24fb3ca2b79a89ccac1321750))
+- 25 March 2026: [Education (Domestic Student: Primary and Secondary Education) Notice 2026](../../../secondary-legislation/pco-drafted/2026/5-education-domestic-student-primary-and-secondary-education-notice-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7544c6ff9ec7e7721884f84b79af696b3ec24881))

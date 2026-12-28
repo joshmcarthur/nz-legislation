@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89763d089bbc7f411328b62005dabd2fb934a005/secondary-legislation/pco-drafted/2023/48-tax-administration-extension-of-due-dates-order-2023.md) | first version |  |
+| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c6137b6b02590827309a5a09c38d57ceb124d3/secondary-legislation/pco-drafted/2023/48-tax-administration-extension-of-due-dates-order-2023.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b06b1b790c05090cccbd4130abf446fc8acbfe6e/act/public/2012/61-conservation-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d23d0e208b4c1a6f8992f30185a9ca2ef492e5e4/act/public/2012/61-conservation-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea6b86d9b5b81b434a191529274dec4430d863c9))
+- 31 August 2012: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b394982ec320e6ce45151ec0479527acc8c76bd8))

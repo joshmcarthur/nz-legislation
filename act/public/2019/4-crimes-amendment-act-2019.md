@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f7f6d50675d34e84b22a3a630f85cfb987e6b58/act/public/2019/4-crimes-amendment-act-2019.md) | first version |  |
+| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a5d48572bc269db076a6d373970f78705ea0ce4/act/public/2019/4-crimes-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 March 2019: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75a4187d39a7000ad6de0d657c4a75d68fa2b1b5))
+- 12 March 2019: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dd7d192849a59f7d301320e0619edc13110ec81))

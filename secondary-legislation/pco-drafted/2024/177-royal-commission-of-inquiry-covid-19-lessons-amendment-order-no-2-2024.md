@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dfcc893f7de14acaecfc6410fa1d7de06034a21/secondary-legislation/pco-drafted/2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcd6c4a2b7851fd0ccbeb4354233c72004ead8d3/secondary-legislation/pco-drafted/2024/177-royal-commission-of-inquiry-covid-19-lessons-amendment-order-no-2-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 September 2024: [Royal Commission of Inquiry (COVID-19 Lessons) Order 2022](../../../secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57d2eeb9f1f27977273a7e365eb73b82509a0e15))
+- 26 September 2024: [Royal Commission of Inquiry (COVID-19 Lessons) Order 2022](../../../secondary-legislation/pco-drafted/2022/323-royal-commission-of-inquiry-covid-19-lessons-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/533681606de72b1744bf9104e3999b88b03bdda3))

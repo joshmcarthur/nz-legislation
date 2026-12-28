@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/652e81653806d687d6bef1bf43d93317ac97c0a2/act/public/2015/24-marine-mammals-protection-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ca91b36a22c0a8b270ab882195420f0718eecd5/act/public/2015/24-marine-mammals-protection-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7215acdb6fdfa7c9651fff4d87b0b9f9703fcd4))
+- 26 March 2015: [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e5ba95b9bd76cbed35b967a3cc61c2921a1b94))

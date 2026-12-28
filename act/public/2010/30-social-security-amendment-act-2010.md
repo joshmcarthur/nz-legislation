@@ -1,6 +1,6 @@
 # Social Security Amendment Act 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e639e12565926aad86f6eaef4b3a35bb4e044720/30-social-security-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/30-social-security-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a117cd259def170d45b47533423f94b094a207ca/30-social-security-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/30-social-security-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/30/en/latest/) · [All legislation](../../../README.md)
 
 **2010 No 30** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e639e12565926aad86f6eaef4b3a35bb4e044720/30-social-security-amendment-act-2010.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a117cd259def170d45b47533423f94b094a207ca/30-social-security-amendment-act-2010.md) | first version |  |

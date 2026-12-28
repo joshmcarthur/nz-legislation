@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c451b594b44f8caaad74960db76e88f221de3dc1/secondary-legislation/pco-drafted/2000/189-housing-restructuring-income-related-rents-amendment-act-commencement-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a318321e6f4bb1e6ca8359a5d1dbcbf81119c044/secondary-legislation/pco-drafted/2000/189-housing-restructuring-income-related-rents-amendment-act-commencement-order-2000.md) | first version |  |

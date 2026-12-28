@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc0fb668bf81a02e4d85bee9b8d03d7f0432b88b/secondary-legislation/pco-drafted/1977/28-double-taxation-relief-fiji-order-1977.md) | first version |  |
+| 23 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fc6ff3b34948d4f823e934748174fb828874e1e/secondary-legislation/pco-drafted/1977/28-double-taxation-relief-fiji-order-1977.md) | first version |  |

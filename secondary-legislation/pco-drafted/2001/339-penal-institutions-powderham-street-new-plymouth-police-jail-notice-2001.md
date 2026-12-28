@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7ad7b68c47d40a6e9c8324e52faa76c8cb0ec40/secondary-legislation/pco-drafted/2001/339-penal-institutions-powderham-street-new-plymouth-police-jail-notice-2001.md) | first version |  |
+| 9 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3503c4a797b47656b3d140d73549e8aee6f99236/secondary-legislation/pco-drafted/2001/339-penal-institutions-powderham-street-new-plymouth-police-jail-notice-2001.md) | first version |  |

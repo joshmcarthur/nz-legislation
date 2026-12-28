@@ -1,6 +1,6 @@
 # Land for Settlements Amendment Act 1895
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/296023726badc32f80881a1a3156d36c5ce7ffb3/41-land-for-settlements-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/41-land-for-settlements-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ba657f3cd2c4081187fd7d22c865f82d1092d76a/41-land-for-settlements-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/41-land-for-settlements-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/41/en/latest/) · [All legislation](../../../README.md)
 
 **1895 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7b00fd4f94b68fd398d48d0d00e98e0cbe5d60b/act/public/1895/41-land-for-settlements-amendment-act-1895.md) | first version |  |
+| 31 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2622c321a86800869be2f9b391eb1168ae26a92/act/public/1895/41-land-for-settlements-amendment-act-1895.md) | first version |  |

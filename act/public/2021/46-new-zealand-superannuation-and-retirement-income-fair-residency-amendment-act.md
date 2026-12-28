@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0074234108b0c2a0b162fcdd96080a10b320b0f5/act/public/2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md) | first version |  |
+| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31d81b0c400138023a8528d772580cde3eea38bc/act/public/2021/46-new-zealand-superannuation-and-retirement-income-fair-residency-amendment-act.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 November 2021: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5520eeb906c072b8f91f800d1a696d3ac99f60b))
-- 16 November 2021: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0dd97185e801e2ec9b6f3692c30732cc6a58115))
+- 16 November 2021: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a14862b2e37b1d4e67704dc05c9e018f8b8ec20f))
+- 16 November 2021: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dafbcae64ae090839de7638c20bd7029c2bf6a3))

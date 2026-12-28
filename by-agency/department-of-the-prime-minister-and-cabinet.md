@@ -48,7 +48,7 @@
 | [National Civil Defence Emergency Management Plan Amendment Order 2019](../secondary-legislation/pco-drafted/2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md) | LI 2019/277 | 1 | 2019-11-18 | yes |
 | [Official Appointments and Documents Act 1919](../act/public/1919/18-official-appointments-and-documents-act-1919.md) | 1919 No 18 | 4 | 2008-01-01 | yes |
 | [Queen's Fire Service Medal 1974](../secondary-legislation/pco-drafted/1974/247-queens-fire-service-medal-1974.md) | SR 1974/247 | 1 | 1974-10-18 | yes |
-| [Queen's Gallantry Medal 1978](../secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | SR 1978/42 | 1 | 2007-09-03 | yes |
+| [Queen's Gallantry Medal 1978](../secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | SR 1978/42 | 2 | 2007-09-03 | yes |
 | [Queen's Police Medal](../secondary-legislation/pco-drafted/1974/249-queens-police-medal.md) | SR 1974/249 | 1 | 1974-10-18 | yes |
 | [Royal Titles Act 1974](../act/public/1974/1-royal-titles-act-1974.md) | 1974 No 1 | 1 | 2026-11-02 |  |
 | [Royal Warrant and Regulations as to the Polar Medal](../secondary-legislation/pco-drafted/1970/84-royal-warrant-and-regulations-as-to-the-polar-medal.md) | SR 1970/84 | 1 | 1970-02-05 | yes |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb38d139c7a2c5f781a491eba946bbc0cfcc423c/secondary-legislation/pco-drafted/2025/320-lawyers-and-conveyancers-act-repeal-of-provisions-relating-to-solicitors.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0acdfb4885500c6b4e8ba15b1c3eb1875999d4a2/secondary-legislation/pco-drafted/2025/320-lawyers-and-conveyancers-act-repeal-of-provisions-relating-to-solicitors.md) | first version |  |

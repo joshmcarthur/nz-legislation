@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f645ee04bc1047a9939b1dd70b25d5b1bae94b4/act/public/2014/29-cheque-duty-repeal-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f645ee04bc1047a9939b1dd70b25d5b1bae94b4) |  |
-| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a680eca5202402cf922271a53b461bb6525f441e/act/public/2014/29-cheque-duty-repeal-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7d11e02e2633cafe84fd9d7fe40246d015d38bf9..0ab6e8289bf12ebe9be1d7b652b55db63acee450) |
+| 22 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c2eda4e4b3fbbae5ea8d61b61b77d9065bf794/act/public/2014/29-cheque-duty-repeal-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93c2eda4e4b3fbbae5ea8d61b61b77d9065bf794) |  |
+| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbda18e3a5ff4a260dfbe6dc1fed92adbe37fe40/act/public/2014/29-cheque-duty-repeal-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d643e0bc661e65ee9b12100f9dfebcd28ac6c23..9084a0a0b99de69a4d4399d2181aaeb559accaa7) |
 
 ## What this law changed (4)
 
-- 1 July 2014: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bea2c838a6835ad74f5125dea72ea1a2e002cdcf))
-- 1 July 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9b385408effd4c7ceed32ca52a2a4cb3ba07559))
-- 22 July 2014: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/714a5da6b69f31df59f3166e2a3a606924a7bce9))
-- 22 July 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b780293ae4d9b50f75cc70c0d688e496bb9ce914))
+- 1 July 2014: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed2493b6ee3a9487e23a5ec466c9eeb3844a90e0))
+- 1 July 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/704249f7cca45d3861d9830ca43954393104e65b))
+- 22 July 2014: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d60b38998735a0875886132ab5d41963fabdc970))
+- 22 July 2014: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b15c3cee3997937256f4c60403a85ef76ea413a0))

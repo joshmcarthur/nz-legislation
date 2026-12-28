@@ -1,6 +1,6 @@
 # Crimes Amendment Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c959df9f3d27d9f32bf10325f1c3804ac385c28/29-crimes-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/29-crimes-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8365bfcea32d404880184a9938e20cfd13e0397/29-crimes-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/29-crimes-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/29/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 29** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dbb953df472243a3ff0c847f91ed1214a387693/act/public/1954/29-crimes-amendment-act-1954.md) | first version |  |
+| 23 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad617bbd0d58261fa50b4d51c0587741c50ee156/act/public/1954/29-crimes-amendment-act-1954.md) | first version |  |

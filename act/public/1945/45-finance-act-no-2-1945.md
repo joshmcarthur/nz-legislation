@@ -1,6 +1,6 @@
 # Finance Act (No 2) 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/66d2a1057ad34a8867efd8f2ad7f6f55fc831a33/45-finance-act-no-2-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/45-finance-act-no-2-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/739932b0a58dc687f26732931e824a12fa46e3c1/45-finance-act-no-2-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/45-finance-act-no-2-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/45/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 45** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66d2a1057ad34a8867efd8f2ad7f6f55fc831a33/45-finance-act-no-2-1945.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/739932b0a58dc687f26732931e824a12fa46e3c1/45-finance-act-no-2-1945.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d207a5629efd219ed2d2b903839b7072c617b15e/secondary-legislation/pco-drafted/2012/182-community-work-centre-tironui-road-papakura-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/585a47af66e194ce70cbb02a38fb1a735f95ef06/secondary-legislation/pco-drafted/2012/182-community-work-centre-tironui-road-papakura-notice-2012.md) | first version |  |

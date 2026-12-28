@@ -10,13 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md)<br>[Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/39e8a2b7e2afefa31def02e05943561ec713ce69/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39e8a2b7e2afefa31def02e05943561ec713ce69) |  |
-| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18b18eaba97e0bb0df33f4e53026d1e9742270c8/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e7dd60bb87d1bc3c20ba14cd16437e7a4835e83..cdc87fae63740ad91089d7d8b67793d483df104f) |
+| 3 September 2007 | [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md)<br>[Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e190ee126d846f194fba0df399d9dcb59329fd7e/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e190ee126d846f194fba0df399d9dcb59329fd7e) |  |
+| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4878dfda99cd931aaf5fc4478fe90e011679bd16/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67d5db61343be98ebd07824788bc5a88f3663013..8991540e8c8ddf34ee05289cdd4016a4752a9259) |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c70024abecdca9a73a02e5ec0560f3040d70bd9))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c70024abecdca9a73a02e5ec0560f3040d70bd9))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c70024abecdca9a73a02e5ec0560f3040d70bd9))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2eb04b3fbb7c93cc6df5a54c5a6f0040e219466a))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcc4b4d0b97f60625fb4cf28aa7483bbda5b4e18))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcc4b4d0b97f60625fb4cf28aa7483bbda5b4e18))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcc4b4d0b97f60625fb4cf28aa7483bbda5b4e18))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))

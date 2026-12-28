@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce8e12d6740042fd2fb7d723b952d3b5b9627be8/secondary-legislation/pco-drafted/2023/185-consumer-information-standards-unit-pricing-for-grocery-products-regulations.md) | first version |  |
+| 31 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91d7e78a9dcf3d5b8742429a204492c76b79cbb9/secondary-legislation/pco-drafted/2023/185-consumer-information-standards-unit-pricing-for-grocery-products-regulations.md) | first version |  |

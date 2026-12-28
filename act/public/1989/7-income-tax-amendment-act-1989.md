@@ -1,6 +1,6 @@
 # Income Tax Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84210174bb91ff7118efb9fc23d35633e8e7d3c8/7-income-tax-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/7-income-tax-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c7a3c6944605c2226f5908b7efa63bdc400d4391/7-income-tax-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/7-income-tax-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/7/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 7** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5aedad2ba97b1f759c05570732f81176ef409401/act/public/1989/7-income-tax-amendment-act-1989.md) | first version |  |
+| 22 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4066f00010ae5b20e0b3dc3d9da8b5a658ce23/act/public/1989/7-income-tax-amendment-act-1989.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9effd69db15d20ea1052913a5f6c856fb3fa322))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))

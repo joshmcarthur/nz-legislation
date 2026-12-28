@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b490026481814fb3a81f4d4d885a648b33a56aa7/secondary-legislation/pco-drafted/2017/194-burial-and-cremation-amendment-act-2016-commencement-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a844807e75fd911419a56438f73592367d0c8d3/secondary-legislation/pco-drafted/2017/194-burial-and-cremation-amendment-act-2016-commencement-order-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Burial and Cremation Amendment Act 2016](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb52e5466c7d58724fe2f113b4fdc225058ea29f))
+- 31 January 2018: [Burial and Cremation Amendment Act 2016](../../../act/public/2016/74-burial-and-cremation-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9b599f39d67706850af8b3d85ed67e0f084e519))

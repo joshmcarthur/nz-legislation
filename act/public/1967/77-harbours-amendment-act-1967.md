@@ -1,6 +1,6 @@
 # Harbours Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b3b29eceb45cc94b3d6adea751ccf420feb07494/77-harbours-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/77-harbours-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1c7a0a43269855e8b3c915e71b155cb5f34d09a/77-harbours-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/77-harbours-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/77/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5945416867f87f1cd9e7807215589041a8920f38/act/public/1967/77-harbours-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb3a357c4856611bf29e11d0d8544753b8227d3c/act/public/1967/77-harbours-amendment-act-1967.md) | first version |  |

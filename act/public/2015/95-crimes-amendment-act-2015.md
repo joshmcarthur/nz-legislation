@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b18da1715d16d61f6b333ab299e92ef4ee1ed30a/act/public/2015/95-crimes-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d52e10947b3c98ee2b3e87dd9bdf231623ccf80/act/public/2015/95-crimes-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04236dd23bab0c9e8f221332dfeae0189d77db0a))
+- 7 November 2015: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fbe065bb04516765d7c417e3a7d299c0469b6ef))

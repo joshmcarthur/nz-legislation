@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/980a29488dd0f6eb6c0807e3217f5e75a02f2ce3/secondary-legislation/pco-drafted/1999/332-auckland-university-of-technology-establishment-order-1999.md) | first version |  |
+| 8 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8b95c506d2d25efd2620b3a1445400f5a7d2e4e/secondary-legislation/pco-drafted/1999/332-auckland-university-of-technology-establishment-order-1999.md) | first version |  |

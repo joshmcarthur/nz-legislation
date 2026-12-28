@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3890739decafaa263d48cc78698609dbcf678818/secondary-legislation/pco-drafted/2009/195-human-assisted-reproductive-technology-amendment-order-2009.md) | first version |  |
+| 6 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df12c1f8d0216ab90c667a958e411f7eaa1e0af7/secondary-legislation/pco-drafted/2009/195-human-assisted-reproductive-technology-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 July 2009: [Human Assisted Reproductive Technology Order 2005](../../../secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78d6ca2586c58c3dfc680cace15f60454716fe9a))
+- 10 July 2009: [Human Assisted Reproductive Technology Order 2005](../../../secondary-legislation/pco-drafted/2005/181-human-assisted-reproductive-technology-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2ab549046bc2d0121795f954e3b240d1589dc2a))

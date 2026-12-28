@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e4c897ad0ce15e8fd5d3a2c69ca31254f023913/secondary-legislation/pco-drafted/2013/349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30fa30a14392a8ff70f7e55dc3180281f0c4069d/secondary-legislation/pco-drafted/2013/349-high-court-fees-trans-tasman-proceedings-act-2010australian-judgments-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 October 2013: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa288e4d2c9c9c734281b140cfb822e3f321a039))
+- 11 October 2013: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5999efe88cd7a703cca4874e75359f2f125e4c57))

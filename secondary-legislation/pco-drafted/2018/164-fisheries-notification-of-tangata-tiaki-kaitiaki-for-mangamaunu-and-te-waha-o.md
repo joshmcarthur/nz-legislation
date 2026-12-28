@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce3869cd9e102d2652a769b8523646834aa6ab4a/secondary-legislation/pco-drafted/2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md) | first version |  |
+| 7 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9b97359ffcf5249f61db69f9e8049a73b99bfdf/secondary-legislation/pco-drafted/2018/164-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-and-te-waha-o.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 October 2018: [Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014](../../../secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/777efd337c87d8641f98e5e58839be94de7f4266))
+- 10 October 2018: [Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mangamaunu and Te Waha o te Marangai Mātaitai) Notice 2014](../../../secondary-legislation/pco-drafted/2014/311-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mangamaunu-oaro-and-te.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98a82c17ae61f0a2e17f9998dc39b1f83e1155c7))

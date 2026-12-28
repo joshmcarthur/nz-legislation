@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac9fc3860ff7842445a5b13f09c365a3cc62af48/secondary-legislation/pco-drafted/2000/85-child-support-reciprocal-agreement-with-australia-order-2000.md) | first version |  |
+| 2 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d70a0d7bde1d79e1922c4d19a3a7418256024c2/secondary-legislation/pco-drafted/2000/85-child-support-reciprocal-agreement-with-australia-order-2000.md) | first version |  |

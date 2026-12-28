@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd16383f3f0866e9b360452484d3f6a60438c42/act/private/1936/3-william-george-david-brown-trust-act-1936.md) | first version |  |
+| 9 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69eff711b66de34f1dacdbf6fa42c731f305f1ff/act/private/1936/3-william-george-david-brown-trust-act-1936.md) | first version |  |

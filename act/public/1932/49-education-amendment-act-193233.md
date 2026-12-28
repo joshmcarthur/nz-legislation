@@ -1,6 +1,6 @@
 # Education Amendment Act 1932–33
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/715298f81b52d0e6415944540e4a6d1c98bd78c9/49-education-amendment-act-193233.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/49-education-amendment-act-193233.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/351f3effb2a034ed9b78945c9d76d94a1c956ad7/49-education-amendment-act-193233.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/49-education-amendment-act-193233.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/49/en/latest/) · [All legislation](../../../README.md)
 
 **1932 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c20fb716c6a8fe9fd76fdf064d61c6a99bbd92/act/public/1932/49-education-amendment-act-193233.md) | first version |  |
+| 10 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe633a6dae1d0b7ab9b1efd3317766aa302aa29c/act/public/1932/49-education-amendment-act-193233.md) | first version |  |

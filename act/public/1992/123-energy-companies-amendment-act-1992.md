@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf985589ceb1f750809c551bf5995e752ea8093/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1cf985589ceb1f750809c551bf5995e752ea8093) |  |
-| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b405cb7cd84ab30f669857049df7ef7918f9b5c/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ef42149168badbbb0b2b3f5d05f63af22283f2e..3cee5a2168f461b30bcb0f9b2e64b27a18210dd0) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/86e7e4774159a1088e7718c05f97218da649a922/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86e7e4774159a1088e7718c05f97218da649a922) |  |
+| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e15342ed805ed49a78650ae24c8a64205d0531b6/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0733c81e29bf6b9c4be3682c546ce6c308294a59..5e300b15444b29508f35e75aa87dfb4c7191fe4e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5fe6bfe7ab79893cbf7d35d62548714c42bd451))
+- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/864e0696166c51fac214ea7b523e1859342d30b9))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98863c1d7b0a2dfb42480e20c62ce9f8fdf403c7/act/public/2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md) | first version |  |
+| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be015d1bfc4f7af947a58b4f8f4554a3fadeeab4/act/public/2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2024: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2802d6100924f4b4f2b7ca72f26e1836abb522ad))
+- 1 November 2024: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/067475234cf35039782a858240b326ff58ff800c))

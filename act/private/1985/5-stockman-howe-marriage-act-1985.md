@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86ab450c96b059da4ff5cc3755e1ddd0f871b55c/act/private/1985/5-stockman-howe-marriage-act-1985.md) | first version |  |
+| 8 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3331f107356a23d480353132ab9cbbf86e4de37/act/private/1985/5-stockman-howe-marriage-act-1985.md) | first version |  |

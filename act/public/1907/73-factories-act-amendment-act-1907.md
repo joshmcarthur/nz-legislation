@@ -1,6 +1,6 @@
 # Factories Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/29024f2a6eef464767e3e6c9d362caf2c86dab19/73-factories-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/73-factories-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/73/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c11f2b79268051ea16cb5253bfcde9c380807ee8/73-factories-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/73-factories-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/73/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 73** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/525c1d3bb1b13f1b688c94311e92a45101c260c7/act/public/1907/73-factories-act-amendment-act-1907.md) | first version |  |
+| 25 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4b31d96e8c67363e0dfb1bc059260b12fdbd4ef/act/public/1907/73-factories-act-amendment-act-1907.md) | first version |  |

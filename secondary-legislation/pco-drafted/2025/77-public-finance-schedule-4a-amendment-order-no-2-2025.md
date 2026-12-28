@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1004b327bd36825638219cc5573dff599b5c5525/secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4420339e66b20cfb6c7d153699f5d87767503aaa/secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 May 2025: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29196727c2ab58f08aa38ed1ff4cee651128d676))
+- 16 May 2025: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e29c929ccf20445af7fc9db95862826d68788f35))

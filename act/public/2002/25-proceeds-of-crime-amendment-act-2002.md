@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef285d6606a2edff5338010e765cebec3c3fda8c/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef285d6606a2edff5338010e765cebec3c3fda8c) |  |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4371725a80d49c72a18661c54fa4f0a511a4110e/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/28cc9fa671b1e42733d0ed30cea6ec506079f24c..a6d26344c8d5e98bc31a37ba405be338f6e7d876) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62e1c791c51b1bcfaea8caf8dccb22ea97917714/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62e1c791c51b1bcfaea8caf8dccb22ea97917714) |  |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcf2354c5912b4b9025b865a6e2463eb88d6b370/act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cadae026df5f5a809b992107a5e7d6f1344aa09b..fb3059c893aa8c165408307c099c09135efcba15) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/732ded6a18f8d843d52c99f8c18d6626b7993d0e/secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md) | first version |  |
+| 28 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81e57f8f0b76588465bc54541fe605cc4ea26838/secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md) | first version |  |

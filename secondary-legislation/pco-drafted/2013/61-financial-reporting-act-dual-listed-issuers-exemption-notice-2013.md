@@ -1,6 +1,6 @@
 # Financial Reporting Act (Dual-listed Issuers) Exemption Notice 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62eb71a9a624c5bfd9c90bd73ae64803e1a084b4/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f117f887ff8458d7986bb47a4cd3cb74ffdffa8/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/61/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/61** · Ended on 1 April 2014. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62eb71a9a624c5bfd9c90bd73ae64803e1a084b4/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) | first version |  |
+| 1 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f117f887ff8458d7986bb47a4cd3cb74ffdffa8/61-financial-reporting-act-dual-listed-issuers-exemption-notice-2013.md) | first version |  |

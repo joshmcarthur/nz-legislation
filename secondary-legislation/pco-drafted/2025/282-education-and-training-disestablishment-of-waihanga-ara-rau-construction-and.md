@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b8e57da74a609efc0e09879bc9e63e9d27ea4d0/secondary-legislation/pco-drafted/2025/282-education-and-training-disestablishment-of-waihanga-ara-rau-construction-and.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1be1b1d64e65182aed97ad6de0c31e109a5de961/secondary-legislation/pco-drafted/2025/282-education-and-training-disestablishment-of-waihanga-ara-rau-construction-and.md) | first version |  |

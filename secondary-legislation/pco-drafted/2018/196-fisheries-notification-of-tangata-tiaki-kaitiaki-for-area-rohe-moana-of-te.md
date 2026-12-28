@@ -1,6 +1,6 @@
 # Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Area/Rohe Moana of Te Rūnanga o Awarua—Ashwell Whanau) Notice 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4ca2cd4b98d0aedcebc34361e6cee381419276e/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/196/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7297627fbd0eab1d645e87f2c6dcf4bf0ba80a65/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/196/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/196** · Ended on 10 May 2023. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4ca2cd4b98d0aedcebc34361e6cee381419276e/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) | first version |  |
+| 10 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7297627fbd0eab1d645e87f2c6dcf4bf0ba80a65/196-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te.md) | first version |  |

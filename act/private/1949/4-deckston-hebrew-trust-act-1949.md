@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a28c58092af72fadb1d11f43db04d0628a1464b7/act/private/1949/4-deckston-hebrew-trust-act-1949.md) | first version |  |
+| 1 January 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e495de191f8ebf6d7e128c8dbb2dcd22cdb23b/act/private/1949/4-deckston-hebrew-trust-act-1949.md) | first version |  |

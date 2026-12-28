@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a78ff90aeb948fe865ade0f7572c7a38ce4e651/secondary-legislation/pco-drafted/2021/354-water-services-act-commencement-order-2021.md) | first version |  |
+| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f57eec85199b5cda9eb0a1cfe316d35762b3b1f/secondary-legislation/pco-drafted/2021/354-water-services-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 November 2021: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94fea0b5d83f0af935366240acae989217ac77a8))
-- 1 March 2022: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ad91584a2d46aca4f9f678d23da10203bdd9de3))
+- 15 November 2021: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4c4633b29daf25aa0293fae07de688f7d1adbc6))
+- 1 March 2022: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93295e9c815e41182e49dde7495ccec6eafa3204))

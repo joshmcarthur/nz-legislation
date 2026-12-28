@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/795111f461ac5fd47024a8684270f2ee61537e64/act/public/1997/6-transit-new-zealand-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/795111f461ac5fd47024a8684270f2ee61537e64) |  |
-| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de03edcfb7be2e7a4c77c9a9e1b27e7a65e8e20c/act/public/1997/6-transit-new-zealand-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1aa254120ef088dcf0c2c2f6361f248eaf4b4fa6..8882e168a125dcb2877bc93639a2c76b89ef933b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/431ceaa5dae495a37ff417e7c848c2f837b40f3a/act/public/1997/6-transit-new-zealand-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/431ceaa5dae495a37ff417e7c848c2f837b40f3a) |  |
+| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb13eae4653260671e8094b04b7815218a7eee22/act/public/1997/6-transit-new-zealand-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/211dadacf56705c36858d23a833746cf8f73e719..6810bab622a54e59b3733f3e22619421df98f3b2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e14ca43c1e583a27ed52d62e23df7d4165433eac))
+- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4707541cfd6a69049729f46861e8584a34b21d4f))

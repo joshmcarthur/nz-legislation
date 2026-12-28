@@ -1,6 +1,6 @@
 # Construction Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b73b1f7d7291aa19f6ab83be2c33f1d65b42f3c7/90-construction-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/90-construction-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e509ba16200746efe03d5e8f5e8d4e54e8e0c81/90-construction-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/90-construction-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/90/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c56ebb3c956af9d338e8509d11f8edd569c81f6/act/public/1971/90-construction-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f9514968e5cb41d904da39c9f54eb97baae00d9/act/public/1971/90-construction-amendment-act-1971.md) | first version |  |

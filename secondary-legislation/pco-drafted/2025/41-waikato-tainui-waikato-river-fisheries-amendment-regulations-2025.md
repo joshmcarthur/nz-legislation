@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb0a0d713216d44a3a3b393419204119b8a93a5b/secondary-legislation/pco-drafted/2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33c4a4d9998a8fede1687c8e52f41ba5766bfb15/secondary-legislation/pco-drafted/2025/41-waikato-tainui-waikato-river-fisheries-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2025: [Waikato-Tainui (Waikato River Fisheries) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50775991685502123939c8e7869ceb7f4483fa60))
+- 10 April 2025: [Waikato-Tainui (Waikato River Fisheries) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/294-waikato-tainui-waikato-river-fisheries-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c147403eace05949c9d843f3ad201b7cbd82b296))

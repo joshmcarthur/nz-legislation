@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9271aa492db73da76ba5023a0d43446def39bed5/act/private/2009/3-methodist-church-of-new-zealand-trusts-act-2009.md) | first version |  |
+| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b537b24fd3458887a52722c8d35c9f7f73c74cc0/act/private/2009/3-methodist-church-of-new-zealand-trusts-act-2009.md) | first version |  |

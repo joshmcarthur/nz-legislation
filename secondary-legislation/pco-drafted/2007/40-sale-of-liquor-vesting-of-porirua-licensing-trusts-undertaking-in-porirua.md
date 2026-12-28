@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b14be0970a60ee8f9e3ed524c2bdd511557f6d53/secondary-legislation/pco-drafted/2007/40-sale-of-liquor-vesting-of-porirua-licensing-trusts-undertaking-in-porirua.md) | first version |  |
+| 2 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bc711248c359340a6211c4db91009ff465f619e/secondary-legislation/pco-drafted/2007/40-sale-of-liquor-vesting-of-porirua-licensing-trusts-undertaking-in-porirua.md) | first version |  |

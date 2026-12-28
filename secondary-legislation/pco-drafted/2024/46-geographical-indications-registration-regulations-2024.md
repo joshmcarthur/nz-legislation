@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfeea872c36575bc22e7f3cb533ee461ba907e2/secondary-legislation/pco-drafted/2024/46-geographical-indications-registration-regulations-2024.md) | first version |  |
+| 15 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3d7d0746bf4b002de018327f352ead74f3a1b1a/secondary-legislation/pco-drafted/2024/46-geographical-indications-registration-regulations-2024.md) | first version |  |

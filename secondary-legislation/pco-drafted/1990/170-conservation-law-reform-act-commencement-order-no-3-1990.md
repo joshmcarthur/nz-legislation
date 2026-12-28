@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a996694f527f81e1e63a602a3201515feff6885e/secondary-legislation/pco-drafted/1990/170-conservation-law-reform-act-commencement-order-no-3-1990.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05afc13a95080c0920787afe9b2451845f482fec/secondary-legislation/pco-drafted/1990/170-conservation-law-reform-act-commencement-order-no-3-1990.md) | first version |  |

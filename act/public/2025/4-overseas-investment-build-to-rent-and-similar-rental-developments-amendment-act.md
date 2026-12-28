@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b8ee20648b3e98bf71b3fc5d71936cf639ce74d/act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9b8ee20648b3e98bf71b3fc5d71936cf639ce74d) |  |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f265a35387131d3180007af4455250f9db25c842/act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7761dfc79d30b2c67d191b3193bae12e96d7073d..e61d08d3c4fe328e214a217ab4b83fd009f2ebd4) |
+| 24 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb6cedfea19e0f586feab8fbcaa6fddcdc9d85ff/act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb6cedfea19e0f586feab8fbcaa6fddcdc9d85ff) |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0d1b7aebbc6f1b3af5caea9d2f6b8af2a1affdb/act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bafc638f049e12859c031ac07640ca237c712a5..2b84d7c915a46dc7d37cbc3aa7974bef16bfbefc) |
 
 ## What this law changed (2)
 
-- 25 February 2025: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0d16b1e7c989c7c1396cc954e593dadf3f9ebea))
-- 25 February 2025: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1ab9bdbbd83d4dc8507a5b2d9d8ed80f3d3ab66))
+- 25 February 2025: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db3304e784629b27d7b24ce6988c9c1bde613914))
+- 25 February 2025: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3e84465ffaf4276bf640b4066c34a5743ec9bae))

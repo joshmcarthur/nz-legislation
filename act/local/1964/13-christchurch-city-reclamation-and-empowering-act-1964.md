@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b61dfd20c90222de839727f569eba1f13a26d1d0/act/local/1964/13-christchurch-city-reclamation-and-empowering-act-1964.md) | first version |  |
+| 4 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c7238cb6e053e6e14e3e458babaee4d2be3d06d/act/local/1964/13-christchurch-city-reclamation-and-empowering-act-1964.md) | first version |  |

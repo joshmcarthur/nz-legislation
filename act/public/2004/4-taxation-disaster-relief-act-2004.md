@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3513fec708a10a08e1c950eecc78a858d2f8d895/act/public/2004/4-taxation-disaster-relief-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3513fec708a10a08e1c950eecc78a858d2f8d895) |  |
-| 17 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac15bf02d5492f5ff6cd58bb0223a9291dbdb2da/act/public/2004/4-taxation-disaster-relief-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/880057f659c38d0b2b3daa07adf774f45a117ec2..f3b4170e6c5bb03b4ba982dc7cc1f501bdb5fc6f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8c057b9c579b3d2bc27ef486650f98d34d56d01/act/public/2004/4-taxation-disaster-relief-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8c057b9c579b3d2bc27ef486650f98d34d56d01) |  |
+| 17 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d03f9aa1e65c1be0c112e9fca0fb73bf4a7be0f6/act/public/2004/4-taxation-disaster-relief-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07cc59e48558d28f362e607ec7d03dc8785c8a11..11585c1cdfaded2038792c0488c86d1c4598c89a) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c830a62b761ec3426ed1e15c0c107497c605092d))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))

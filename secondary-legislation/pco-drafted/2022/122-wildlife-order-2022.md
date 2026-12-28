@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0076d3eed8bc8f7105e6d88496feb44c1047f3c7/secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md) | first version |  |
+| 19 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/166e5868d9726a18cd781717840d7364f720a648/secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 6 May 2022: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51d873b5d08774297be5e04617305219518e9ed6))
-- 6 May 2022: [Wildlife Order 2019](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5923ec2f937a2fe4c88f049dea4eddb517bd609))
+- 6 May 2022: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e356bf38f0255e84dfa2a7e4af68ba110415ed7))
+- 6 May 2022: [Wildlife Order 2019](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4c5c10bd566f25289957eee1df6a703446021b2))

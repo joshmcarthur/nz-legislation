@@ -1,6 +1,6 @@
 # Electric Linemen Amendment Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef1fe8511189460e275c7fd7b05d8dfedbb63d14/14-electric-linemen-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/14-electric-linemen-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d142dce53222153d3c3c903eec903f19f23eca8/14-electric-linemen-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/14-electric-linemen-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/14/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28d3ca012f86166c3bd261bea8c79615b75020ea/act/public/1975/14-electric-linemen-amendment-act-1975.md) | first version |  |
+| 4 July 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50d6b411cda5ed3b46b75880cd1d2a2dfbe51817/act/public/1975/14-electric-linemen-amendment-act-1975.md) | first version |  |

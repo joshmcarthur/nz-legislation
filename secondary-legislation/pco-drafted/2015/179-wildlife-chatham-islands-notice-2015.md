@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57cd4ae6850be210ea7fadc88344c52446c28f1b/secondary-legislation/pco-drafted/2015/179-wildlife-chatham-islands-notice-2015.md) | first version |  |
+| 30 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/380d1fa809f95a98f30a5ebb6dd9e44ffaf547b1/secondary-legislation/pco-drafted/2015/179-wildlife-chatham-islands-notice-2015.md) | first version |  |

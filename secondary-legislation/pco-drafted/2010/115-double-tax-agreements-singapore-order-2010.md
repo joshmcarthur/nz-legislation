@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ce1eea69f3ec385561c54c3457d8abb9a036d3/secondary-legislation/pco-drafted/2010/115-double-tax-agreements-singapore-order-2010.md) | first version |  |
+| 10 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/464e884c4d1fd3269addba702029e75eac23715a/secondary-legislation/pco-drafted/2010/115-double-tax-agreements-singapore-order-2010.md) | first version |  |

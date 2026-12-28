@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea680231b8f5e89230ac6bc2b313f9279cf2d308/act/private/1886/2-cathedral-site-parnell-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea680231b8f5e89230ac6bc2b313f9279cf2d308) |  |
-| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/361abb68fd6a6dc6ec072d934224b2bf972ebc96/act/private/1886/2-cathedral-site-parnell-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5921e9bc4d6b4d9749d7e543351ef0e426a68b8..b3bf391717c44c028afb6076f2e6957181e1bdb7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3a2b4b7f90a206064ad5b2b01c3ecaed9e15d3/act/private/1886/2-cathedral-site-parnell-leasing-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f3a2b4b7f90a206064ad5b2b01c3ecaed9e15d3) |  |
+| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cddd785f4408c1dbbeded278678e23875852817/act/private/1886/2-cathedral-site-parnell-leasing-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63f5f440d1fe22d8abea7408b5c082386f21273e..6425efc47c69c9aa4ca5f0d3a5deaed0eb4b207c) |

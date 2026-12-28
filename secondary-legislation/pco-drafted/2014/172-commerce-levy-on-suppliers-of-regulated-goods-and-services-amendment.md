@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9adf45462a65d389cba87f01e0cc69df80a17d22/secondary-legislation/pco-drafted/2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | first version |  |
+| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faa818606e7e8266d5a7a27733e061a2da538c63/secondary-legislation/pco-drafted/2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2014: [Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/972f539f96bbe477ee30558f5a8bbab6a9f66674))
+- 1 July 2014: [Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf5bd826bf38b2317fc3cb967549b69d50aeae0e))

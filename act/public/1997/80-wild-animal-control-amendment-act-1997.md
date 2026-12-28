@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6016d6a13c7cbca516da5f145adc3cfb59e7ed4b/act/public/1997/80-wild-animal-control-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6016d6a13c7cbca516da5f145adc3cfb59e7ed4b) |  |
-| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdbe9e3e242637f937e9e21aa04d8fa847f52f35/act/public/1997/80-wild-animal-control-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ff524261e93fbee238ad28118b26aebee862a23..a97676ee9a21144b7ddb5d4a6d800112687e5c40) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b8edfa98a7f796c0dad9e199e076a9aa7eb55cc/act/public/1997/80-wild-animal-control-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b8edfa98a7f796c0dad9e199e076a9aa7eb55cc) |  |
+| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee847fda6ec09298408883f21c9e4f93e4ed40d7/act/public/1997/80-wild-animal-control-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25b341a97fe41b7c156430618747de260fbae8f6..3b7de49200920ee1f41386e665eaf2724e2f56f7) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/299291b0e2eb0a835565f2381483ba321435e8dc))
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30387b2949523d95ff477733d76484638c486a08))
+- 3 September 2007: [Wild Animal Control Act 1977](../../../act/public/1977/111-wild-animal-control-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54a7b6f03aa6f4bfddcb9208e8b141b09cf3a915))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cf32fcdc0f15a6c4b06f3cf0c7418754b1ed6))

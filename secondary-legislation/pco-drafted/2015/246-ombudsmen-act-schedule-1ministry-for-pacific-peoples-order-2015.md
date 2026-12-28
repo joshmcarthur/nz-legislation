@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ad000f4567afcb9889f96b471a776ee75e0404b/secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md) | first version |  |
+| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7ade2413b36f78c49390ff0f64b6ab991aa0c2a/secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97e31abcbd72bc55b90776f1fc9bb31019465558))
+- 1 December 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/832f42edea12034aa90e9378424f8163fef52803))

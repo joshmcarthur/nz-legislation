@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82c0f331a805ad919a111ee89272e8fd7ffac977/act/public/2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md) | first version |  |
+| 25 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e227efc80732090e5404137539d5950d506a7c9/act/public/2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2015: [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d4f31980a1075bdfd5e414578bc8195f6fc2c35))
+- 26 June 2015: [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a9d8f3c22dedb0c31e62486ada7306fdfe8f163))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2017 | [Health Entitlement Cards Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/29-health-entitlement-cards-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6efe01bfc54a5660fb1411c93a3beb16971ae9f2/secondary-legislation/pco-drafted/2016/44-health-entitlement-cards-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6efe01bfc54a5660fb1411c93a3beb16971ae9f2) |  |
-| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c400ff5c6db7dbfbd18b2c4c674395bf0d322d16/secondary-legislation/pco-drafted/2016/44-health-entitlement-cards-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a77ad8f37628e30ee5ae016a7585247c4ee16f11..232ae25a9287b679dc1777c23821b892f9bd7888) |
+| 1 April 2017 | [Health Entitlement Cards Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/29-health-entitlement-cards-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3686bed0fc9c706b519b8506874ebf621a84b710/secondary-legislation/pco-drafted/2016/44-health-entitlement-cards-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3686bed0fc9c706b519b8506874ebf621a84b710) |  |
+| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c6f8932a147aeba6e3348eb9f409c579aa9ca6b/secondary-legislation/pco-drafted/2016/44-health-entitlement-cards-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e29ddb9f5159b12268d5aea0ec59183c6b1c5fc9..d0a4131e0afb79aa237e4f9703bf0294fe1c6d9e) |
 
 ## What this law changed (1)
 
-- 1 April 2016: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e322595dc002552f21d73679384993d8b41b9e7))
+- 1 April 2016: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17bd44bae50040dda3783be07b0316b9e9b16b74))

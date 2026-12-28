@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e015c919d856f476780fab941e3f1ce59ba6f364/secondary-legislation/pco-drafted/2001/344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6642b635e072b6aa2ab23931135d4c665baed30e/secondary-legislation/pco-drafted/2001/344-fisheries-reporting-offences-and-other-matters-amendment-regulations-no-2-2001.md) | first version |  |

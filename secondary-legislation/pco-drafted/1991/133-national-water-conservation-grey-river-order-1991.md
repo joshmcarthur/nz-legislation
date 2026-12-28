@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2e6926494ced1dbbc87fc73429aaf80a333fd0/secondary-legislation/pco-drafted/1991/133-national-water-conservation-grey-river-order-1991.md) | first version |  |
+| 26 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adb10467cedacc1686ffd56a109ae0d0f9911393/secondary-legislation/pco-drafted/1991/133-national-water-conservation-grey-river-order-1991.md) | first version |  |

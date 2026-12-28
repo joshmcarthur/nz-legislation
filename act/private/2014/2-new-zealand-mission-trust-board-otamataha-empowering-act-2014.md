@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6b85aadeace04139e5da62485c6a84b33dcc514/act/private/2014/2-new-zealand-mission-trust-board-otamataha-empowering-act-2014.md) | first version |  |
+| 6 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae5eb0d0c6c77c7d227722d0dc753745e7b739a7/act/private/2014/2-new-zealand-mission-trust-board-otamataha-empowering-act-2014.md) | first version |  |

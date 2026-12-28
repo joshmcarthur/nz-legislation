@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c66686703719037f6dd1fce7734a1a3b97f014fd/secondary-legislation/pco-drafted/2016/81-freshwater-fisheries-amendment-regulations-2016.md) | first version |  |
+| 18 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7bb11eafd7973da89c29ea669f5b9da08f20b16/secondary-legislation/pco-drafted/2016/81-freshwater-fisheries-amendment-regulations-2016.md) | first version |  |

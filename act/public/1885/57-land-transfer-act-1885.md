@@ -1,6 +1,6 @@
 # Land Transfer Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/06e2bd9d991bbcd4a30f281cd12977563122d267/57-land-transfer-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/57-land-transfer-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/767df6c9337de47487353d3b1ce0951c03ef3432/57-land-transfer-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/57-land-transfer-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/57/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc78a963be2c7f314bc852abb6e9d4dd53c7589b/act/public/1885/57-land-transfer-act-1885.md) | first version |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ef51d9d392c03ddc00e1bbed44c1045558ed378/act/public/1885/57-land-transfer-act-1885.md) | first version |  |

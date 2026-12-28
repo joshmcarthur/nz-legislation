@@ -1,6 +1,6 @@
 # Social Security (Long-term Residential Care) Amendment Act 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/077c36322d2d00e1ab5ddb265e5026a955bf6cfd/67-social-security-long-term-residential-care-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/896ac1e9affa314fb1fbef819daf0b4b061f8a10/67-social-security-long-term-residential-care-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/67/en/latest/) · [All legislation](../../../README.md)
 
 **2006 No 67** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/077c36322d2d00e1ab5ddb265e5026a955bf6cfd/67-social-security-long-term-residential-care-amendment-act-2006.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/896ac1e9affa314fb1fbef819daf0b4b061f8a10/67-social-security-long-term-residential-care-amendment-act-2006.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Racing Act 2003](../../../act/public/2003/3-racing-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c8e5be20cf9eac202974b007df9df027e918b14/act/public/1996/61-gaming-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c8e5be20cf9eac202974b007df9df027e918b14) |  |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ea5c8107064c7300bf63db62dc08e14b4d2534/act/public/1996/61-gaming-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af72d7fe7071a8cd15256849aa46b5437acee348..2f25585342cf53835bf38bfc72c78a6d38a105b2) |
+| 3 September 2007 | [Racing Act 2003](../../../act/public/2003/3-racing-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca663d848b9acb0d86af28f5f812ef38d9487e5d/act/public/1996/61-gaming-duties-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca663d848b9acb0d86af28f5f812ef38d9487e5d) |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1407d5a52b4169876c7b7ae93df01e7e18ddf5b/act/public/1996/61-gaming-duties-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3a30f8494945ca308b50199ba73f9ed0c86e58b..868f552333aac8dd311f9041461bbd1be8656696) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fca26dc81f7ac9a597990ce2f6973640d68e966b))
-- 3 September 2007: [Gaming Duties Amendment Act 1995](../../../act/public/1995/93-gaming-duties-amendment-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ac35a6f2d6b30670fd2fa18c38d07cb9183715))
+- 3 September 2007: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b430c95fb75f8213c6d84522ddcb40e8126de71))
+- 3 September 2007: [Gaming Duties Amendment Act 1995](../../../act/public/1995/93-gaming-duties-amendment-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f32b7df531421b3c5d8db07a29cc3552b4e6c260))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0a73f65642a3f57087891a38f41bd42501be6c0/secondary-legislation/pco-drafted/1992/384-resource-management-approval-of-transpower-new-zealand-limited-as-requiring.md) | first version |  |
+| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87968c40ce20e008baf2bdcbb1cd55cef4fbcb8d/secondary-legislation/pco-drafted/1992/384-resource-management-approval-of-transpower-new-zealand-limited-as-requiring.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c7d3a9ab471c38cd782bdd331bb809547f066c9/secondary-legislation/pco-drafted/2004/95-trans-tasman-mutual-recognition-special-exemptions-extension-order-2004.md) | first version |  |
+| 23 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88496ef360d4133653b3569847aa2fefb5345303/secondary-legislation/pco-drafted/2004/95-trans-tasman-mutual-recognition-special-exemptions-extension-order-2004.md) | first version |  |

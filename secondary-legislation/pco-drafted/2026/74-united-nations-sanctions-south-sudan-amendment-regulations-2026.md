@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0558a3971f663cdc9f581626eb266a2602c2be9/secondary-legislation/pco-drafted/2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4c5aca0805e562fc973a91182c4e9653ff945c2/secondary-legislation/pco-drafted/2026/74-united-nations-sanctions-south-sudan-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (South Sudan) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75f68ffdc040784c2d2bbc48763307c5bc166da0))
+- 7 May 2026: [United Nations Sanctions (South Sudan) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/139-united-nations-sanctions-south-sudan-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a163bd684af691a958887cdc4850e32e1fc80e6c))

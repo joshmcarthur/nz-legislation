@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ccdc6fadf3d2591e2a24174d1b3fc9d8b20b33/act/public/2014/28-taxation-parental-tax-credit-act-2014.md) | first version |  |
+| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8796d6bb32bc4ba4e482716cacb74557e47e0507/act/public/2014/28-taxation-parental-tax-credit-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18f49e2a53e1fdd837baa856481d8042980e4e8c))
+- 1 April 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db2eb895949f725d5ef06f21ea37926baa10f495))

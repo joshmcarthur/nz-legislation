@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7dd82fe6f94dd6779186578be6c533af2d98660/secondary-legislation/pco-drafted/1999/163-accident-insurance-insurer-returns-regulations-1999.md) | first version |  |
+| 1 April 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b8224a7ad10cda2bbee221b918057782e5399e7/secondary-legislation/pco-drafted/1999/163-accident-insurance-insurer-returns-regulations-1999.md) | first version |  |

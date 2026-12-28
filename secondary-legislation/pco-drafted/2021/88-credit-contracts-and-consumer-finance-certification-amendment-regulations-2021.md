@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1abb1367d056f08440c78d505c247ed840aee3a0/secondary-legislation/pco-drafted/2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d27ffe074c5b8582378467224ebb234553ea33f4/secondary-legislation/pco-drafted/2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3b0f02a2e54a2fc107ae5d85304dbe69573de5))
+- 1 June 2021: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dac1bdb108051f2ac8fe7e33d2ffb736b7fd8065))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a89a8cc99496c8cd223bb42c55114722f40df732/act/public/2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a89a8cc99496c8cd223bb42c55114722f40df732) |  |
-| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/321a744b2996cc7c6460a870993f324f2c9e88d2/act/public/2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e44052901a3e9a85307956dd74c8f7a0d10fea50..ce2920dfc74fcd8b7713bd9e5f659049d22553e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/108568505b33f952cdc40671f41d87cbe232a94b/act/public/2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/108568505b33f952cdc40671f41d87cbe232a94b) |  |
+| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2897df719195ca17217ad08b0ba310f539a8bf71/act/public/2006/65-friendly-societies-and-credit-unions-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/748ed674e13b04fcc3c62ae800b1454e8d7ed489..8ad21d91e17a9535c3967be5fc4661175eec10cb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6e19953efcad8c5ee969de7fdb04ee98aa05520))
+- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b55fac9f4af3d18cd93606b00f4de260d9f284fd))

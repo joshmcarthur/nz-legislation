@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaceedc717ae426e1f4ff59dd13e333ce370d643/secondary-legislation/pco-drafted/2002/156-fisheries-foreign-fishing-vessel-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a62750aeae551618a9b06cfa6d048d917b7857c3/secondary-legislation/pco-drafted/2002/156-fisheries-foreign-fishing-vessel-amendment-regulations-2002.md) | first version |  |

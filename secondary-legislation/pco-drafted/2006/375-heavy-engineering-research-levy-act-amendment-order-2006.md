@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6acadc6302026a9d1a7f21319cb19bcb05a0d27e/secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7449c5133da404f86f400e5691d1fa93590dc015/secondary-legislation/pco-drafted/2006/375-heavy-engineering-research-levy-act-amendment-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1add8ac0ace833949b445ad54a7050262ab4c43))
+- 3 September 2007: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82fe733056a18a1d88abbd0541eb4fdf1f8391c7))

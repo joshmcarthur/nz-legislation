@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae03564fc81cc483e2378a319f6b2dce1034a1d0/act/public/2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md) | first version |  |
+| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48e423eb2899b4effb8a9b4659c41f3398efe1d9/act/public/2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 May 2013: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8801ae8e531b395234b1af5e3036b1121f6de5a8))
-- 1 May 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca8ccf07c0e98a4d90af10be312cea809b161f32))
+- 1 May 2013: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bca3c466b4223724ca98b46dd270465104cb1eb0))
+- 1 May 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecba21f459b8ea5fcfedbb69dd5eefbc38c55f63))

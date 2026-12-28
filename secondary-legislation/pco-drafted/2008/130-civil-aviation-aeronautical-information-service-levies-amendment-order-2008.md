@@ -1,6 +1,6 @@
 # Civil Aviation (Aeronautical Information Service) Levies Amendment Order 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c792b2f0a4ba28f6924e01d74f840ed843399f1/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7846806492955a3eaed49829337557555529c6ad/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/130/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/130** · Ended on 1 November 2012. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c792b2f0a4ba28f6924e01d74f840ed843399f1/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) | first version |  |
+| 1 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7846806492955a3eaed49829337557555529c6ad/130-civil-aviation-aeronautical-information-service-levies-amendment-order-2008.md) | first version |  |

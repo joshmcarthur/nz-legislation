@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6df28e3e73451f5ae09ea05f83caf3453e0ed3b5/secondary-legislation/pco-drafted/2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aca5df856168116a1511cab64ac80f4410f0017e/secondary-legislation/pco-drafted/2011/396-criminal-proceedings-enforcement-of-fines-fee-regulations-revocation-order-2011.md) | first version |  |

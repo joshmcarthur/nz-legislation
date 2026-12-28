@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/884a25d04fa42bbc3760058afdf92f566cf7d03e/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/884a25d04fa42bbc3760058afdf92f566cf7d03e) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a709b6cb34e387999c69a09481e25e035db32e8f/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1e2a280ed0bded0c260074ddf3786537628ec024..120273602962ca1ffc5ca2df0769136b9e12610a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0619716337ba83b70411617d9e75f4d8c1bdec14/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0619716337ba83b70411617d9e75f4d8c1bdec14) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f348a6ae705323bd07356763e2d40677ae6e7b6/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c36ca1ec6506f022d90b88eb64209441bd675fb7..01bcbb6a8f5873aaaeea4dcdfa2d84b93604c732) |

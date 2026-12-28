@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26b2f537d7a56eaa11910736da30e6d6da0c82a5/secondary-legislation/pco-drafted/2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/365d66d71509bc813133415700a8fa427d763288/secondary-legislation/pco-drafted/2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 April 2025: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45944e6378bb29332b4c03f4aaa45cef8b18c997))
+- 21 April 2025: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acc77ff257e49c60bf3872c9ad6f93583a00eb58))

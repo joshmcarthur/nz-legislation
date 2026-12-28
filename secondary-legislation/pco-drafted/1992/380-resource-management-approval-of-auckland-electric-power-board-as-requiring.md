@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7686af775167e2e6875c2b5781fa0071436cf51/secondary-legislation/pco-drafted/1992/380-resource-management-approval-of-auckland-electric-power-board-as-requiring.md) | first version |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b44b0a4ceed18838297b8da79094981ad4e87006/secondary-legislation/pco-drafted/1992/380-resource-management-approval-of-auckland-electric-power-board-as-requiring.md) | first version |  |

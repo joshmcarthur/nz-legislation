@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b506ab90d4b44f2d96fffde624fcb9c457bdb5b/act/private/2023/1-hawkes-bay-agricultural-and-pastoral-society-empowering-act-2023.md) | first version |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/342c3bda932a22a6c2f5f654f7fd088fef3fdea7/act/private/2023/1-hawkes-bay-agricultural-and-pastoral-society-empowering-act-2023.md) | first version |  |

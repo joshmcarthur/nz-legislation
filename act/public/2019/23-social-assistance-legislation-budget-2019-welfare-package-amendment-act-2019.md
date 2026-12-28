@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e80e0be76fb38a222f8166f3034652c40cf7b50d/act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md) | first version |  |
+| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90e244bbb507916bdc108aa861654126ebdbc320/act/public/2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (6)
 
-- 6 June 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d96525ce1c3ed61c40066d39635567c6f1929d7f))
-- 6 June 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97ec4af08df16f786fd42518becfc8f074ba218e))
-- 1 April 2020: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e862924e73ed793ad399f830bf47b449e97fbab))
-- 1 April 2020: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10fbd70cc6c5f64a3241e45f998442cb7e6a9e8f))
-- 1 April 2020: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a067c1b1d22917f1ec9bbf0ab9930a84013ba840))
-- 1 April 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a81e6a4a763cafd2ad14dcd0db9376638f72585b))
+- 6 June 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d22420fd3ef45c5ba6c883fd5f928df867521de))
+- 6 June 2019: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ebd58c73a64c69395804cc86cdb2a4f3ab95ecc))
+- 1 April 2020: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b40d6b941413b641b958ba0e598ea47925ce3ae1))
+- 1 April 2020: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e01faff93614e135d12f08f3abf4fc485b7ce36a))
+- 1 April 2020: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4c7acfcf5fbbfac523869a023502a430843e461))
+- 1 April 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5fc7f96cc3a10313166c708e1d3ff3442c48912))

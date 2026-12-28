@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09992525fcb08ecda405761e7ec98317eae5ffb2/secondary-legislation/pco-drafted/2009/51-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-no-2.md) | first version |  |
+| 23 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3817a74184c9f4774a93a76f39f0018cef9972d9/secondary-legislation/pco-drafted/2009/51-copyright-new-technologies-amendment-act-2008-commencement-amendment-order-no-2.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6887ba8acd8847c5a93c445afaf08c77246cdd7a))
+- 7 July 2010: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f107cea9cd77cd9a8a60d445dd8b3de1f0b416ca))

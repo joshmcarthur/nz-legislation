@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Overseas Investment Amendment Act 1998 Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/402-overseas-investment-amendment-act-1998-commencement-order-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/055d8058b48bbb906d7a3b3c7f697a7f00ccb4a3/act/public/1994/67-forestry-rights-registration-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/055d8058b48bbb906d7a3b3c7f697a7f00ccb4a3) |  |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b67f22d4b7e9fc0ddcd5ab5338c57a1c24ae1b6/act/public/1994/67-forestry-rights-registration-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7a57af5cebde2923e50acdd43b3aab3ec95c755..dd73777145732f857096e26a68cc301172045b6d) |
+| 3 September 2007 | [Overseas Investment Amendment Act 1998 Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/402-overseas-investment-amendment-act-1998-commencement-order-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/30aced51b215e060105f8a0348c2cef8b2c6f526/act/public/1994/67-forestry-rights-registration-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/30aced51b215e060105f8a0348c2cef8b2c6f526) |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48c2df2d9a97f2e0384ced284b835b00b8bff869/act/public/1994/67-forestry-rights-registration-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51ba546c0dd102ac89e09809d3498691566a77cd..33ca05b250af9ee03f17dcb82e3c0afef7cd3c81) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3fb86277dc04244f2f258a1a704408e1d095bbc))
+- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6ae6f2ffb4c57f8fa6bcc6dcbccf50eba7bdfbd))

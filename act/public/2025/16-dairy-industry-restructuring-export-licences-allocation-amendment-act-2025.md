@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b170c5fd7a928dd4149a9ee16fd0544c721ea50/act/public/2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md) | first version |  |
+| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91efc539b3cbc5f888f4805ecf659f7487dc1d8e/act/public/2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2025: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95549cc900c26b7d16d0783a0f5ddedb850ed44f))
+- 1 May 2025: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6398addd8d49bcfc5c5946d704f74e14819a8396))

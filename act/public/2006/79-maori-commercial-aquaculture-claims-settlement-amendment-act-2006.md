@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17788b863c8994fc25942c236e185a01a712c5c7/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17788b863c8994fc25942c236e185a01a712c5c7) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56d88cd0ff50aa15303395cf303d1557cb76476b/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd230c2dcf07c22819b29222f7f06f56e8a9d429..d8509175e3ac69e5a17ac4aa1574adbdd9429f7c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd1df4f2e7f0843e6290057f10759f25e8292ef0/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd1df4f2e7f0843e6290057f10759f25e8292ef0) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50dbe2fdda5935c862f2efe5eb3d5eb69994c967/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bab8cdf764285e2d1c474d8e9d53563ffd3726df..b644bf656f474a6cfc63a60fd9566b5c0606d1b8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1c42368f9cac02785a96f0d3e7c05ac0dc27b43))
+- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/835fe8c1dca27cae483586c5009b5fbaf6ffa7fb))

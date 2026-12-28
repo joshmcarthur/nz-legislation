@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeef6c519795e7dbd974cbd4e173420d0a403ed4/secondary-legislation/pco-drafted/2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24c42d5a82e3842fdf7238e4eb3c197fcff1a052/secondary-legislation/pco-drafted/2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2023: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89332c0a9bffd129b431f4262daf5b48c18d63ce))
+- 1 October 2023: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e6c113ba76dc8f5a47323e8d80cc48acf670f11))

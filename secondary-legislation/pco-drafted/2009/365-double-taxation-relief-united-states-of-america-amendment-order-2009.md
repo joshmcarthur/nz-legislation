@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c069dd665f21cade9ab72d333c32e3f80c1c89cf/secondary-legislation/pco-drafted/2009/365-double-taxation-relief-united-states-of-america-amendment-order-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41e7a0a65953fa72944727a149f782eed3546f8a/secondary-legislation/pco-drafted/2009/365-double-taxation-relief-united-states-of-america-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 December 2009: [Double Taxation Relief (United States of America) Order 1983](../../../secondary-legislation/pco-drafted/1983/196-double-taxation-relief-united-states-of-america-order-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c34989c0495749f63186f349003062634456b1f))
+- 24 December 2009: [Double Taxation Relief (United States of America) Order 1983](../../../secondary-legislation/pco-drafted/1983/196-double-taxation-relief-united-states-of-america-order-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/191e7a52ec405d68234417088381a2366b02fed4))

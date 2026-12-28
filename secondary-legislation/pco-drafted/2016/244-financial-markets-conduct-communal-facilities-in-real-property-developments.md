@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13ca432a7f33fc055bd26a646558813b06cc488f/secondary-legislation/pco-drafted/2016/244-financial-markets-conduct-communal-facilities-in-real-property-developments.md) | first version |  |
+| 21 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02945f396a3fbf97188c158e73059e3a6a2a9e46/secondary-legislation/pco-drafted/2016/244-financial-markets-conduct-communal-facilities-in-real-property-developments.md) | first version |  |

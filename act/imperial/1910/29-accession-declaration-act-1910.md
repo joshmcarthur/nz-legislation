@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b3b4c3c1999c925bc54edab4efb628dc214ea89/act/imperial/1910/29-accession-declaration-act-1910.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ca64b8f4af29ec52d01e13de53fae007ca131a8/act/imperial/1910/29-accession-declaration-act-1910.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e85f96d3c80171370a5f18aa8f4b8be81d9f15ed/act/local/1933/8-napier-harbour-board-and-napier-borough-enabling-act-1933.md) | first version |  |
+| 21 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed8680580e803dd7e79ef6f56b679e415afe6386/act/local/1933/8-napier-harbour-board-and-napier-borough-enabling-act-1933.md) | first version |  |

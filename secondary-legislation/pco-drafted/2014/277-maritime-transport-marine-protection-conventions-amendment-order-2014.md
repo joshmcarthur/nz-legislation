@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c580fb1025c2fd2a15b45868a71c5d5cca90e91/secondary-legislation/pco-drafted/2014/277-maritime-transport-marine-protection-conventions-amendment-order-2014.md) | first version |  |
+| 18 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d34ed5a8f7b3b3f770535f26d5a9db74aab80037/secondary-legislation/pco-drafted/2014/277-maritime-transport-marine-protection-conventions-amendment-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 September 2014: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/358ae0f1fdf52312af17f59ef2c7dcff3b71f1eb))
+- 18 September 2014: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37576e8b780e7319527aaa1bb07defe554cfe2a7))

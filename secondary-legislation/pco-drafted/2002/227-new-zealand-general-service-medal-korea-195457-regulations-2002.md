@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f78b17081f306bbb96eeb9c422e6f5d82e86a89/secondary-legislation/pco-drafted/2002/227-new-zealand-general-service-medal-korea-195457-regulations-2002.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f705ef6733d89a26553227a2b35b4c240f36915a/secondary-legislation/pco-drafted/2002/227-new-zealand-general-service-medal-korea-195457-regulations-2002.md) | first version |  |

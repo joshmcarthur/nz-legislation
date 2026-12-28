@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3856ec0c33acf98dd185bd469b8f765d16e1f9a/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b3856ec0c33acf98dd185bd469b8f765d16e1f9a) |  |
-| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d2387fbd11c8a7673fdce73c2bfb2c5e4d5a848/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdf6d064bdb64450562e3a9442cc905b2f699803..599a788c9f6fdf43261d03fe14fce82c8026522d) |
+| 2 September 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7eb0368997d32190914060e8fca6e4a30de5f11b/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7eb0368997d32190914060e8fca6e4a30de5f11b) |  |
+| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9977bd08e387380777570bda1c721849355e2df/act/public/2024/34-firearms-prohibition-orders-legislation-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/206bfc541a886674bea24c396295a7c241682c2f..0c641de54a36da4b35a874ce4cdb19952673f50b) |
 
 ## What this law changed (2)
 
-- 2 March 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40dd68dd07b60cf91f2c637cbe098b84344e64c7))
-- 2 March 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f55095954ca35096f6ea45c0af85ddfdacb6332))
+- 2 March 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/974421135cb735e065bc7ebcd187b009c69b4536))
+- 2 March 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/985060dd30d2480fedf6ac950a6dea4f95357396))

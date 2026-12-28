@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2730ad441e90a4e7ec306b39ab8e0e7ce43ca9f/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) | first version |  |
+| 22 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c95dc2ec573a9f93843069a3b32b5a34ad6c1487/act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) | first version |  |

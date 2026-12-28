@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9b34cfd7204d337a301b3ad1b284ad6f55f76b9/act/public/2003/38-biosecurity-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9b34cfd7204d337a301b3ad1b284ad6f55f76b9) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e562b79d06379d13b183c91a792dd2d13bca34/act/public/2003/38-biosecurity-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/224419e589f8ee716020578d2cbda1df986003b1..bf86afc4cdd5de8233912107f65c545d20643f8e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/458e45ce9badfe542bafcf87b3c6f4833d964076/act/public/2003/38-biosecurity-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/458e45ce9badfe542bafcf87b3c6f4833d964076) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa15cf15064c78dbb9d47de1e2d08e13dccb00fc/act/public/2003/38-biosecurity-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8be8adb1f8e76c5e7b54ea92adba14a73107961..2aa4b4f4aa13051b7e5af76f82d5440f7d40b0f9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33392b2cd2e9ea4039a3214212c55fba9fac6fdf))
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52ab75b425bb9a485259464a21c755a68cbcf789))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8e3b8c86800e0e2f50c5ae480d1fc730a012dc))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))

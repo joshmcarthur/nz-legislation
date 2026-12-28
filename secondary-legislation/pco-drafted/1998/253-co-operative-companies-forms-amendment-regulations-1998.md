@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54dfbe2fe40282d75c89215dbd466afcb72df572/secondary-legislation/pco-drafted/1998/253-co-operative-companies-forms-amendment-regulations-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86d5184da05f5dd686a42f747225eec019c2e32a/secondary-legislation/pco-drafted/1998/253-co-operative-companies-forms-amendment-regulations-1998.md) | first version |  |

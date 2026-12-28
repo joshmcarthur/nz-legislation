@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d465c0d8382b77a6f93b78f63d71b569937bcb82/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) | first version |  |
+| 9 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7d431019728a70ba219e468a67abd8c4c0e53f/secondary-legislation/pco-drafted/2015/260-wine-non-grape-wine-levy-order-2015.md) | first version |  |

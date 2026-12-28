@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6051ea72cfb95d31179997dc4ff120d981e3d3ae/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6051ea72cfb95d31179997dc4ff120d981e3d3ae) |  |
-| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/578390293ef55ad13f6ee1dde568569624d0bfea/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d5b0d1e9ff172469119b4975cb396f23394a02f..75df86760fb768c3d09a695a9b2d9b10cc1dd265) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cefa25e1bba1ebbdf65b3457180bbcb87df4af48/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cefa25e1bba1ebbdf65b3457180bbcb87df4af48) |  |
+| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/154684db4b1405a2562386f1bf2c142ed3f6f632/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f60396a6384f05348e8d58dd9f3e2b08626f3fe..8c052fa04691983e418c2d9b784fb6118ae529cb) |

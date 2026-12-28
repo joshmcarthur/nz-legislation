@@ -1,6 +1,6 @@
 # Health Amendment Act 1972
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00b55060f9b5c89735a58bcf44f92895f59e0cdd/65-health-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/65-health-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/65/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/02133e6f9cccdff0ea99d7b4442742c84709fd9a/65-health-amendment-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/65-health-amendment-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/65/en/latest/) · [All legislation](../../../README.md)
 
 **1972 No 65** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01e33a899b362b52e2b01736bc7eca77ec5bc3a3/act/public/1972/65-health-amendment-act-1972.md) | first version |  |
+| 20 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53ebaadef64767395bb1ac43b29655c85b602228/act/public/1972/65-health-amendment-act-1972.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75c575918a2c06ccb7c3bb7b87d42527d60e1a78))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))

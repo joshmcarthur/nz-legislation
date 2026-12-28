@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe80e29967f752aabe9df0123bacc2bc521495f0/act/local/1928/2-ashburton-water-supply-lagmhor-creek-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe80e29967f752aabe9df0123bacc2bc521495f0) |  |
-| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e12cf66a441d7f52ca69f7aa3b21e20aeac904d4/act/local/1928/2-ashburton-water-supply-lagmhor-creek-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb960668e896072fbbb0868d31c618ad0b33a4e3..9cabc3bc6b4d5fefc91805f494fdc8e4847a8509) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81d5944768e56ef4705d0545aea194c15bcd60b4/act/local/1928/2-ashburton-water-supply-lagmhor-creek-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/81d5944768e56ef4705d0545aea194c15bcd60b4) |  |
+| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a690e1c2ebfcc21c86120bd97688d9fdfbd7f27/act/local/1928/2-ashburton-water-supply-lagmhor-creek-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5942be748c726650dbeb693b23c5c3052e5a5fea..e926f5e02de2d518eafe99279a09ed1caa1efe30) |

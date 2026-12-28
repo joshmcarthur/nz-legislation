@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4853591764484dd4daec5605a73e63993878b8e2/act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4853591764484dd4daec5605a73e63993878b8e2) |  |
-| 24 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8e4ba0c500fd8ea88aa59714984e99a3879a8f3/act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a2938949ba99f89bad77272d23a290b9155cfc9..f37106b215a908fa7f58a70a4cf22067a0441a57) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aba148e9452bd9e3f432dee9647d90be8854fc5/act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7aba148e9452bd9e3f432dee9647d90be8854fc5) |  |
+| 24 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/044aef1a5cd727ed47f75128e5fcc4849265c4db/act/public/2004/94-resource-management-foreshore-and-seabed-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c64e8b2f1e191f3882b36f8bdb15bdf0e200678..f30d49638ef20851d32aa0e6d619b20e01ccad9a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa732cb582633868ff5a8b25e271cd25d27648d))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))

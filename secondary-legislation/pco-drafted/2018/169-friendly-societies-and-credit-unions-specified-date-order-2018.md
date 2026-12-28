@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80ba3deb357f9bf0ee4103216a73fc7aca60ee19/secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md) | first version |  |
+| 17 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c93f6f6702bd43f749dac421d289d3b597841d9c/secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2019: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/475206ca3e1a6a74350efd1539c7564a18f7cab4))
+- 1 April 2019: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34450998844e7aeb99c2778db5d25a0871d2bb5a))

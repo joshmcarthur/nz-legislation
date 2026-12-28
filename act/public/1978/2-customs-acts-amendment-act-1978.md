@@ -1,6 +1,6 @@
 # Customs Acts Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c89a2160e8e06de2c2d6b6d8c8c158ae9078291d/2-customs-acts-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/2-customs-acts-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/edf9c91d901683399fdb98166918b3efc699afb1/2-customs-acts-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/2-customs-acts-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/2/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/484ebae9cc4d2ec01c53138fb5a2711231ba158c/act/public/1978/2-customs-acts-amendment-act-1978.md) | first version |  |
+| 2 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2916ec0c2510d4050acb7b605a9c58d40b85431e/act/public/1978/2-customs-acts-amendment-act-1978.md) | first version |  |

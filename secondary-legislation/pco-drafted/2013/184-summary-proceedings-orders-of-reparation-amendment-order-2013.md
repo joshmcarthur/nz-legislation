@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc444b81dfac4a52490dd1bf37d4bf54079225b/secondary-legislation/pco-drafted/2013/184-summary-proceedings-orders-of-reparation-amendment-order-2013.md) | first version |  |
+| 20 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b60abd8031d02ab7e27c56da2da4da052277d1bb/secondary-legislation/pco-drafted/2013/184-summary-proceedings-orders-of-reparation-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Summary Proceedings (Orders of Reparation) Order 2011](../../../secondary-legislation/pco-drafted/2011/401-summary-proceedings-orders-of-reparation-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6815fd678e7d16dbc76674fd898d0a8279ab117))
+- 1 July 2013: [Summary Proceedings (Orders of Reparation) Order 2011](../../../secondary-legislation/pco-drafted/2011/401-summary-proceedings-orders-of-reparation-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/369bbdfee1e3a9e3650daebb72abd976979dd053))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b84fb3b535d66728349322c5473d6a71194e084c/act/public/1999/33-flags-emblems-and-names-protection-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b84fb3b535d66728349322c5473d6a71194e084c) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/207f58bf6d2bf8e662d3c26e05740cf685e54c03/act/public/1999/33-flags-emblems-and-names-protection-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f4894474b3b3fa1946af5869860d7e53efef47f..fc1bad7f7254fa71fc3c1c218eb02932fe55f850) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cef9bf81b3c517d329aa01ab2f4bef3e253945b1/act/public/1999/33-flags-emblems-and-names-protection-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cef9bf81b3c517d329aa01ab2f4bef3e253945b1) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f96084ed4074b307ec402cc65555a2d38438df1/act/public/1999/33-flags-emblems-and-names-protection-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/287444b9ecce3e3d9956d493a0dab54fd0ea6251..3023fe5e71aede334273c1abdf5e63f2a126f9f6) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97a48328eebe827688256654c1c722b227f156c3/secondary-legislation/pco-drafted/2025/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0f34f1110461da8ffdc7141c6d1a0d7989a33d4/secondary-legislation/pco-drafted/2025/108-real-estate-agents-complaints-and-discipline-amendment-regulations-2025.md) | first version |  |

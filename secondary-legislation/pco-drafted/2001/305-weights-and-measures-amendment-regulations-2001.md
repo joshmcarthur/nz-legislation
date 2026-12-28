@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a53f68223338b374d89fed85c95c5ce53dd525a/secondary-legislation/pco-drafted/2001/305-weights-and-measures-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a9786cf01a98afd54614a3e4e297bebc573fbb/secondary-legislation/pco-drafted/2001/305-weights-and-measures-amendment-regulations-2001.md) | first version |  |

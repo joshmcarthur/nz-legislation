@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20994910107492df6ffa0f49827c178992082be8/secondary-legislation/pco-drafted/2018/230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13a9dc375941ed2b077d79d1427bd21666be7125/secondary-legislation/pco-drafted/2018/230-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2018: [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f170b5d9859f9da43f2e818e0eaa3b9bf158cb2))
+- 13 December 2018: [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96ba736f3947e925dc0e35cf46efce6cba7b36c6))

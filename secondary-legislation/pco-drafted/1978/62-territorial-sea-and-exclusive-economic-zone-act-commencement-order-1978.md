@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e568260dd635da440d7a0ca8cfa7f43a50171a32/secondary-legislation/pco-drafted/1978/62-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1978.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dee621b529a67384eda1f3dca7d81d41f57fe7e1/secondary-legislation/pco-drafted/1978/62-territorial-sea-and-exclusive-economic-zone-act-commencement-order-1978.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05eea815ef29706f318ffe3f74f80e13ccbc51b1))
+- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddeb8bda0a1e9910173ee3e54baf8515bc1a2792))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d41629d8effc1e4d76cc94d6a2c425c2306c95a/act/public/2011/70-resource-management-amendment-act-no-2-2011.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/535f81f94f6db94311ff3c0caeab322dc1d0393d/act/public/2011/70-resource-management-amendment-act-no-2-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 September 2014: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d674cf8298779718953b85d99c5e454e232d2f2))
+- 12 September 2014: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed3013f68286eb9c75baa6983057c6673205263d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cc04ee4f21df3601e7fc5845cd531c092c26a24/secondary-legislation/pco-drafted/2007/355-mutual-assistance-in-criminal-matters-prescribed-foreign-country-peoples.md) | first version |  |
+| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcbb48396ec2316be795cd8d169d6b447ede50a3/secondary-legislation/pco-drafted/2007/355-mutual-assistance-in-criminal-matters-prescribed-foreign-country-peoples.md) | first version |  |

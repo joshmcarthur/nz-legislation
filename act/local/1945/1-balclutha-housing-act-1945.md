@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fbe143cbd4ca8801412fab026a951c9ad4c327e/act/local/1945/1-balclutha-housing-act-1945.md) | first version |  |
+| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53440e8333c9d57a8b52e20668220470959ca8e7/act/local/1945/1-balclutha-housing-act-1945.md) | first version |  |

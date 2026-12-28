@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc5024c5c2b00f1bf0358fe0495c9f48c2df314e/secondary-legislation/pco-drafted/2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md) | first version |  |
+| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06eeba388cd757bf9b711b303acb5b3958f878bc/secondary-legislation/pco-drafted/2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2009: [Fisheries (Central Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1259d8b0de5c113d0e9c5a717acf79a80a2bfb7c))
+- 1 October 2009: [Fisheries (Central Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/103b48ff073d3f072563aefdb91ac86565372207))

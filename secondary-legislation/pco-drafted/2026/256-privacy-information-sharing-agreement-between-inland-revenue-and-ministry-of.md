@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0b037b370d4a313e59928ef0f54822ea0eafdad/secondary-legislation/pco-drafted/2026/256-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/923734952fc4ad6090e6df6e2f46bd0a5a50ff91/secondary-legislation/pco-drafted/2026/256-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44615c0f1a7387d1bf386b06d3e79121d5d863ed))
+- 1 October 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c75925bb4303aeae3654d2c5eccd136c3f66062))

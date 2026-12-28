@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84daf35a7fd8f37703f24f0a360342867fff0c56/act/local/2013/1-waitaki-district-council-reserves-and-other-land-empowering-act-2013.md) | first version |  |
+| 26 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a4fc8a4085445ffaad5bde890979ca88967442a/act/local/2013/1-waitaki-district-council-reserves-and-other-land-empowering-act-2013.md) | first version |  |

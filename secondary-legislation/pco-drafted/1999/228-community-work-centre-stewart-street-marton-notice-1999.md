@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b96785b41c59273daec6a815f14d47f3387ec8a3/secondary-legislation/pco-drafted/1999/228-community-work-centre-stewart-street-marton-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f491d3c2ccfc970bb130ed069dd424eb5db2188/secondary-legislation/pco-drafted/1999/228-community-work-centre-stewart-street-marton-notice-1999.md) | first version |  |

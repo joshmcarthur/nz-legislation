@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c919de32759be47006aa847c2ba45c9c8579337/act/local/1912/7-thomas-george-macarthy-trust-act-1912.md) | first version |  |
+| 27 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9346438029133a64c303991580690e8ca52d184/act/local/1912/7-thomas-george-macarthy-trust-act-1912.md) | first version |  |

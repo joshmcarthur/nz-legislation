@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b927f3640955ada82ecc27b28d230efa7d6a946c/secondary-legislation/pco-drafted/2026/20-district-court-amendment-rules-2026.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d6a19c3567e9707192ea186ca8e95bc9d5fa9b7/secondary-legislation/pco-drafted/2026/20-district-court-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2026: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8266ff364d20e714fe323f3bdb40b13a11fbc8e0))
+- 1 May 2026: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f650c2c12001a89cb3eae9e4098d6a9f058e3fad))

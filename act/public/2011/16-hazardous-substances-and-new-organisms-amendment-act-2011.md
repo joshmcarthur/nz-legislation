@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | Hazardous Substances and New Organisms Amendment Act 2011 Commencement Order 2011 (SR 2011/194) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cff382aba3f15f2dd07fd7d661a24be5bc8ed9a/act/public/2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cff382aba3f15f2dd07fd7d661a24be5bc8ed9a) |  |
-| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d683f07d71cabc2537dc9b5a634e8935eed7953e/act/public/2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ad0d5e06bc15c7019591b4bdf90c4638a9398ac..d5abacea1e86b222ac75410629abd47d9e5af1e3) |
+| 1 July 2011 | Hazardous Substances and New Organisms Amendment Act 2011 Commencement Order 2011 (SR 2011/194) | [text](https://github.com/joshmcarthur/nz-legislation/blob/069c5cfec493e600713d9608a383fa80f1d26510/act/public/2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/069c5cfec493e600713d9608a383fa80f1d26510) |  |
+| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0106b0d51a16291cd5f8a6cbc07124f54180dc2a/act/public/2011/16-hazardous-substances-and-new-organisms-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dba7cdeb1ea5b5ac3596bbf31b4a944a6408bc05..fec379eb23e3f958afb35f86822065374387fb46) |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/941ea4a73d7825a754891e6b65c2e9d68dc1f174))
+- 1 July 2011: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f8c23539690daa22ec460d86b2f127835b6a293))

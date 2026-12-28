@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfaf2ba0ffa7c78bc7870c3b50a95a307fd6081d/act/public/2015/32-reserves-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5859d0e246cca013ac731a9529c756b9be5d6b4/act/public/2015/32-reserves-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5856b68ca1bcc0fe24b11d525dc7f1812e521f28))
+- 26 March 2015: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64ac8ddbc173768b454fabdb60d9e1ecfde0bcca))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f771c0e5dee941068db73ab39819fb98285b09a5/secondary-legislation/pco-drafted/2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md) | first version |  |
+| 15 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428084d73aa6d62044ec2f42b44e1e4ab8001d37/secondary-legislation/pco-drafted/2019/76-social-security-cash-assets-and-income-exemptionsrefunds-of-specified-debt.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de2fc80ace5fa5c269f86c23a1e814f15ffb317e))
+- 16 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d52d42b5b7d895452a8817d1fd95a65f3119aa66))

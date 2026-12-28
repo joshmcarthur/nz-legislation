@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e1846fa00458bbb54c0fa49cd70117d3b4986a6/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | first version |  |
+| 2 April 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/818c4d07890f21c7430345b6d5e8e4de371b76c7/act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34ca1edaf7f737d9643b8b198db05939c4392020/secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md) | first version |  |
+| 4 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920ef0c101103a0874954a21cfcccce7909d4df3/secondary-legislation/pco-drafted/2026/94-education-free-kindergarten-associations-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 May 2026: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74e8242de37b77190ec3deef56a2c2cf7d748b5c))
+- 8 May 2026: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/598246e417ef434a5404b52831f124559639f0ef))

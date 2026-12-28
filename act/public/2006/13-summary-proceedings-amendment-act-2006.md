@@ -10,14 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1b27a784b3323af7a38ddc45af4f8202610253/act/public/2006/13-summary-proceedings-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c1b27a784b3323af7a38ddc45af4f8202610253) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b93e07c4d8b049e65ea9d7bb4d9c8fdcd9410e6e/act/public/2006/13-summary-proceedings-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/054cddf702e290eeb0920fd18aef64dfc4761b4f..17ffbbd7a5d1b514716da19e0160ee4814dd65e4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2131e0314ce4d14fe7629618dc47d4e657d4a843/act/public/2006/13-summary-proceedings-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2131e0314ce4d14fe7629618dc47d4e657d4a843) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3321249f15ae1e8ac1a95b29faf5fd60b70cfa81/act/public/2006/13-summary-proceedings-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3cfeb983eeb5f12d42713efa5fda22452fe5d6ce..f74ac963dce39cce149c03ca28ebfdeabb9d383f) |
 
 ## What this law changed (6)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa732cb582633868ff5a8b25e271cd25d27648d))
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52ab75b425bb9a485259464a21c755a68cbcf789))
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eea4cfcb7128a687fee18c9c2a3f80303a3f5ec4))
-- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f7d6431db67b24d14904fe85519c4373bf29e0d))
-- 3 September 2007: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e7e8cf2e020e5d86dada765c01d153be5bf4b43))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a386cef82082a955343db86512666faefa71f4))
+- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10793173dc10743490a9cf9e422c92a7146cb106))
+- 3 September 2007: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e729c2b64c99546457185d03c902d38f7ae45e3))

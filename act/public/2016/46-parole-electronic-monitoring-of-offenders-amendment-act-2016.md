@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed20105827ded4d9b89ff4004eb2c7ae8b53ea0f/act/public/2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25d19e59ad23f40ed730010c440ca532f28ceeb0/act/public/2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2016: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b220338c5d940824bd1fab452eb863076e4da5fa))
+- 22 December 2016: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b70515fa44537747e5f7f5146dfe9c1895bbcbde))

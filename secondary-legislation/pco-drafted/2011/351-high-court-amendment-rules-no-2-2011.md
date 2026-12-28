@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6669e8659cbe94dd64c2e472a9437d5b427a5e3a/secondary-legislation/pco-drafted/2011/351-high-court-amendment-rules-no-2-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9dab231513d70ff8b3e31bd5355d24b311ddc95/secondary-legislation/pco-drafted/2011/351-high-court-amendment-rules-no-2-2011.md) | first version |  |

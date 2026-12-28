@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae1529c038653e26af95dc742e852d5bcee3b475/secondary-legislation/pco-drafted/1962/69-international-criminal-police-organisation-name-notice-1962.md) | first version |  |
+| 25 May 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fda4a4d6821ffe155933be40066b041e461db22a/secondary-legislation/pco-drafted/1962/69-international-criminal-police-organisation-name-notice-1962.md) | first version |  |

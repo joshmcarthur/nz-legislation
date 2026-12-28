@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af05a973a742f93aa373887cd8ff1a7beae3d60d/act/public/1997/70-tax-administration-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af05a973a742f93aa373887cd8ff1a7beae3d60d) |  |
-| 16 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bc233ba2399f20f334593d498167c39bb281db1/act/public/1997/70-tax-administration-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0daad139c3eca0b142c745ab658e1376d8cea6d..4d33eebd9223457d8a6545f76ec63b079a3607a7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a242e1034f8b2a8f1e6e522786954a571bf241b8/act/public/1997/70-tax-administration-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a242e1034f8b2a8f1e6e522786954a571bf241b8) |  |
+| 16 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf041195bc06f0b175a55da35bd56a30ac4873de/act/public/1997/70-tax-administration-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d77f52d8f08c72a31ccf68c4291ce575e891e169..60f111837d4e8a86202ceda56011133a32769aa4) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c830a62b761ec3426ed1e15c0c107497c605092d))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))

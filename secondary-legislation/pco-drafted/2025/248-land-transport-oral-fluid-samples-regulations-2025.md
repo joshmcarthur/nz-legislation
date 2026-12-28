@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e6e25037cef7883d31fe1e4694e8d664175cc0b/secondary-legislation/pco-drafted/2025/248-land-transport-oral-fluid-samples-regulations-2025.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51b313350d06722ce7bbd54df6bdb08dd7ed2798/secondary-legislation/pco-drafted/2025/248-land-transport-oral-fluid-samples-regulations-2025.md) | first version |  |

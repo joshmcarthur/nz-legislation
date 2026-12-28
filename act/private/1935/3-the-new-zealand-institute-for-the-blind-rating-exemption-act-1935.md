@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a51a048808cce959a728af89691203010db7af55/act/private/1935/3-the-new-zealand-institute-for-the-blind-rating-exemption-act-1935.md) | first version |  |
+| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/134d0d1e5d766ed4dacf95a48df4134651f36f5c/act/private/1935/3-the-new-zealand-institute-for-the-blind-rating-exemption-act-1935.md) | first version |  |

@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d673aa13a3b0d0f85352b12ab7b14500f036ef4/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d673aa13a3b0d0f85352b12ab7b14500f036ef4) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bd7a381099acab72c46ad7efe6f5bb780bdc293/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71b13c0007aefe99ce6f36013debdc8ab241f658..f6b12fe56c553e2528fc6721d962b4d80f064e91) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55a64309fe164ed08542a10cb8b655493804a2ca/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55a64309fe164ed08542a10cb8b655493804a2ca) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39e8bae163db04facb74f919b0a5c13ab3dd8287/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee3a13b772c6c9b51e8b15bfaf3ff077cf92655d..2d7c1bd5ef33a0b86adede694679c89210b2401d) |
 
 ## What this law changed (4)
 
-- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74c63f5aab3a9a7cc8a8c698064d3de84956f035))
-- 1 July 2007: [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19296463f9db09782d278b6412a09f6fca051dc5))
-- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc603ce8a7b22a3a2f820c0f147284f2044864b7))
-- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07d27d35aefc9d9e4037e6933461c1b8eebb1d3d))
+- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afbaa033e8784bb310b3f13d6f0c9cef0a957450))
+- 1 July 2007: [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/518ce24b5ce51031e691bcc4995bdea637ac5d88))
+- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37b18258011d14b557250138b0c5b9b415cb2ba9))
+- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56eff710e3fd8dc8e95a309f75c9f50f4f9ab806))

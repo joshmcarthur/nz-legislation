@@ -1,6 +1,6 @@
 # Berryfruit Levy Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3bc7544345fb0ee1358ac6d6131c0d4e3d87c36/77-berryfruit-levy-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/77-berryfruit-levy-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c8c1635f7d4eaddea8b4bce9b5c7f159ea7498c/77-berryfruit-levy-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/77-berryfruit-levy-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/77/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b8f592b530279b79cd302be27a29202b709e61d/act/public/1974/77-berryfruit-levy-amendment-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e82ea3c6f207a71f39fd80d2516e05a153db8783/act/public/1974/77-berryfruit-levy-amendment-act-1974.md) | first version |  |

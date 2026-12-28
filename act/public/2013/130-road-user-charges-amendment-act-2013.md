@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d4fe5878d4699861c5ef4404efc90e8bbdfa85e/act/public/2013/130-road-user-charges-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74ee258c615db7724cbca57d5942e17e9cf30307/act/public/2013/130-road-user-charges-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1be4248ef72966a3fabbd2920a299e76fc96a90))
+- 5 December 2013: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c51e31c4bc2b25d4f47762179b78f68681e0dad5))

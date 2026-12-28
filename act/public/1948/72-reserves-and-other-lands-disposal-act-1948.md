@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92c0f36eea36f701a6ff8fa44cb336edfe4616f7/act/public/1948/72-reserves-and-other-lands-disposal-act-1948.md) | first version |  |
+| 19 November 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd58a3ee823c56885c2c3e335a94e049e38a6b93/act/public/1948/72-reserves-and-other-lands-disposal-act-1948.md) | first version |  |

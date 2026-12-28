@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc93835f455b613187f42452c8f39f2e9a3e73f5/secondary-legislation/pco-drafted/2002/142-traffic-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af33d166261d40bf5b0da7a7649864469247034a/secondary-legislation/pco-drafted/2002/142-traffic-amendment-regulations-2002.md) | first version |  |

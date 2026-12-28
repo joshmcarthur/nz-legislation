@@ -1,6 +1,6 @@
 # Newmarket Borough Council Vesting and Empowering Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c6200a076ef28e61e6174b44baf4c4f379d29f53/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/032a9ab6baf057727a045696e8d14996293e6860/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/20/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f09fbe9ee14499548fb31cf4cd366dd5f565a258/act/local/1927/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) | first version |  |
+| 24 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a73535eadc7adfca895cc623b2be2276f8952c4e/act/local/1927/20-newmarket-borough-council-vesting-and-empowering-act-1927.md) | first version |  |

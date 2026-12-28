@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7dfed91dbc93dd4c8f7557f75d81d6321218106/act/public/2006/53-telecommunications-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a7dfed91dbc93dd4c8f7557f75d81d6321218106) |  |
-| 30 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9c1c39bbd184283275bbe1a537e0b1cf127c13e/act/public/2006/53-telecommunications-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8a9d28d089646b23f7d1d0797d9a6095e6c5f99..9af24a6f6211dc682510f896b7cac548dbe2254e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6ad509cbcf54a1aa7d2e076ae3a171a5b557fd4/act/public/2006/53-telecommunications-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6ad509cbcf54a1aa7d2e076ae3a171a5b557fd4) |  |
+| 30 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/392675075e867b427713659cccd792f983107948/act/public/2006/53-telecommunications-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c7089f67827d14c96bfe67ca0534333ba6641d6..8518b58061bcea5636d96dfbd7b1d141597d77f1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea726d8fe3c4a023f51b2dd76a51e340fa7c7561))
+- 3 September 2007: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb11c5fc97a6a37d5dd7d4e4f9bcb1ff8b633c58))

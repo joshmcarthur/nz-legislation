@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Hazardous Substances and New Organisms Amendment Act 2003](../../../act/public/2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/efd5fc2d4e779d9a0f7d74dd213517b85f15baa1/act/public/2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/efd5fc2d4e779d9a0f7d74dd213517b85f15baa1) |  |
-| 27 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/050b103947aa2b46b4f8751e137e3f488a87b85c/act/public/2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4bb8d1bf3079f7b096ac5cd2b426140663310db6..1d2fddc339db2a40bfb4e1b66c182ed356a23173) |
+| 3 September 2007 | [Hazardous Substances and New Organisms Amendment Act 2003](../../../act/public/2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/79a864ac4a8882b43c0bfdda35d2d8f15613d56d/act/public/2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79a864ac4a8882b43c0bfdda35d2d8f15613d56d) |  |
+| 27 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9379cabc0e98619b34f528083dbbc165520a1553/act/public/2002/13-hazardous-substances-and-new-organisms-genetically-modified-organisms-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7061a2eddfacb74962995f37cc0b6da98b63eb3e..bb32b583565492a32048e65d37800814623c7dfd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/848b4473b365089dd447310719916aac8f594962))
+- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2af1fd66ab4673c92ef390b3efaf2a99a533f5cc))

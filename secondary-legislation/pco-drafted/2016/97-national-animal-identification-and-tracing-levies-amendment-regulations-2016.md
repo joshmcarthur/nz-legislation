@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2016 | [Subordinate Legislation Confirmation Act 2016](../../../act/public/2016/103-subordinate-legislation-confirmation-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e204762087eb18bdb467941b31601a523671a09/secondary-legislation/pco-drafted/2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e204762087eb18bdb467941b31601a523671a09) |  |
-| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a7467854beb18570713d66add4de1e4538eea52/secondary-legislation/pco-drafted/2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ece63e7fef33e6c09744fcb209b980f0cf9a5f1..28c8915170a061f245faa941d234e849154c2430) |
+| 17 December 2016 | [Subordinate Legislation Confirmation Act 2016](../../../act/public/2016/103-subordinate-legislation-confirmation-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e13f6ef280ff5ee48772cfdfb235af3d57e2e7/secondary-legislation/pco-drafted/2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55e13f6ef280ff5ee48772cfdfb235af3d57e2e7) |  |
+| 16 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/178f7c76bcf716e3c32fd0632dd74a622688137c/secondary-legislation/pco-drafted/2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c111c5c541af208fd2cd3c0770131822bfe1da85..942d252d218764d5a48dcf53242544f8ac5b16c2) |
 
 ## What this law changed (1)
 
-- 1 July 2016: [National Animal Identification and Tracing (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/983e2cd302c06487251e5ed08b715eef2e36db0d))
+- 1 July 2016: [National Animal Identification and Tracing (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a788432f3f2a7eb6c3c09f457b9fa256539e2dd5))

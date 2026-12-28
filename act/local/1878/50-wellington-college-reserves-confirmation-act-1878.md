@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b6f58910d8bf15d2e31ddf8bce23aafa958d884/act/local/1878/50-wellington-college-reserves-confirmation-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b6f58910d8bf15d2e31ddf8bce23aafa958d884) |  |
-| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/391ab1cbfb6ea4986ac2095d86087c6faddcdb81/act/local/1878/50-wellington-college-reserves-confirmation-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70fcc3daec365956f18ba04cb593f36f4ed23f39..7dffdc9bdaedf6db91dae3f1b6a60cf7379fb401) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29147c31075db1500a3e0ab8ab17d55c3fefa275/act/local/1878/50-wellington-college-reserves-confirmation-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29147c31075db1500a3e0ab8ab17d55c3fefa275) |  |
+| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20474613d0dd397a3fcee808b085e0d341586fac/act/local/1878/50-wellington-college-reserves-confirmation-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a31e79ff5204375130efed379f1d39dbfeaacca0..ffa6b4d1d9bafb9093d7b42056c6a831461bd4bb) |

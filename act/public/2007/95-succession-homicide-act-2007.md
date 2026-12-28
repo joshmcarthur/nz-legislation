@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1983d06371f146b4e95a06e97f636cda4e802f48/act/public/2007/95-succession-homicide-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1983d06371f146b4e95a06e97f636cda4e802f48) |  |
-| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bff1d22ae158e949eec5acff087247b1f33c39d2/act/public/2007/95-succession-homicide-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ae1083ea03271c2c94a0b066b5bd1105b54eaaf..1cb167c7d8d6191d60d837f3614e943225daa716) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b57b3758984bddb277ed3f6014239f8e5db1247/act/public/2007/95-succession-homicide-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b57b3758984bddb277ed3f6014239f8e5db1247) |  |
+| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89b69b5f366c320e04782f4964ed5239de4bfe00/act/public/2007/95-succession-homicide-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fe2f47f23e77e6a0fbfd1bf089ac9bc58dd17f4..ff9dfb1b0402d84a9c472d7dece20def987d0e12) |
 
 ## What this law changed (4)
 
-- 17 November 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5830b3dc56b9062e55f60286a26f39f65758d619))
-- 17 November 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5b70cf4678c61635717cd6eaac8f9f168c39e92))
-- 17 November 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cce0aafc4d95e22567e6b6f865cc4d627e44c845))
-- 17 November 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b44726fbce6617a878e8a678e1c262b0d51438df))
+- 17 November 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7eb10b73ec0436191f38eb38bad01330ad156cc5))
+- 17 November 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48368f7fcf3af65e42aa6d0fa43c04ad2fa8e1a5))
+- 17 November 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a762ff134823565255a9f2b52a0e62ba265575e))
+- 17 November 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/770e2ab6d2d19237f9fc3a797e9c7396f199942d))

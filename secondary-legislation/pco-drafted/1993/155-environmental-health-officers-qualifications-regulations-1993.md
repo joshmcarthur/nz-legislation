@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c98484aec79727d74bbc2afd5a3406b52d512f2/secondary-legislation/pco-drafted/1993/155-environmental-health-officers-qualifications-regulations-1993.md) | first version |  |
+| 11 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5518d5c2f5882b801c64c49e1b203902898fceee/secondary-legislation/pco-drafted/1993/155-environmental-health-officers-qualifications-regulations-1993.md) | first version |  |

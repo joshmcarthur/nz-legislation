@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a24c641796dd8b86de9a74e905acfc32b014e7f6/act/public/2016/5-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |
+| 24 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0a453c9d35c76079de44595ad67dbff4cca87e1/act/public/2016/5-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md) | first version |  |

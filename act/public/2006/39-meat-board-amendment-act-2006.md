@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64777d214ad335a6fddce98ca074c02546c905a9/act/public/2006/39-meat-board-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64777d214ad335a6fddce98ca074c02546c905a9) |  |
-| 6 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0ef295abe978644f349309e58c52ccf69db37ca/act/public/2006/39-meat-board-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e00ff57426cb13fa8f8591002697d41db0e733e6..b33ec12f1e6416b05083dcbd9ecb440b42919b26) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfb68aedb949b5bacc1874c757351c531d82c9a9/act/public/2006/39-meat-board-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bfb68aedb949b5bacc1874c757351c531d82c9a9) |  |
+| 6 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/347fe2cdec04c89d975b149d36700ae2acbf350e/act/public/2006/39-meat-board-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/263f1b1e6e31e35c0aaba3c0b20c9bdeaa5bf73c..1a58fb0b381c4b57b60a47c5b1577a21ec1e6895) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Meat Board Act 2004](../../../act/public/2004/58-meat-board-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb2b6030821e52f81244a79f6d7ad9748b3f00e2))
+- 3 September 2007: [Meat Board Act 2004](../../../act/public/2004/58-meat-board-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9189bbf7f8d8b27c494d9667e835011cbc1ba0a8))

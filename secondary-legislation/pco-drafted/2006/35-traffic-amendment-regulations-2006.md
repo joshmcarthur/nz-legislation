@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/071cfa53f6a8d0a8e08cc39bc04396c4dd83b3d8/secondary-legislation/pco-drafted/2006/35-traffic-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0395cd1d35169c1b1ba669899602837f2b02e715/secondary-legislation/pco-drafted/2006/35-traffic-amendment-regulations-2006.md) | first version |  |

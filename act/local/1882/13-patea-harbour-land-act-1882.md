@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a0a70d96e3cc4355ab4836c1b2a3ebf3275aa13/act/local/1882/13-patea-harbour-land-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a0a70d96e3cc4355ab4836c1b2a3ebf3275aa13) |  |
-| 13 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/091f7d8368261b58b2ec78d189e3e0127bb19c13/act/local/1882/13-patea-harbour-land-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a524e7f7efffda62569ed62ced8f3168db7fef12..2110ddb0c49b5f8aa77b8a174430f811e7dab74a) |
+| 3 September 2007 | [Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d8bc0f956b42d3c9e6d2a0c6694ec33706365c9/act/local/1882/13-patea-harbour-land-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d8bc0f956b42d3c9e6d2a0c6694ec33706365c9) |  |
+| 13 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/749d8aed6c6d92abc81869bcbf7425e4f16bcfb1/act/local/1882/13-patea-harbour-land-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/93241cd7655c2e843f2f99c4b8ccc6199255b2a0..2609de468849e4adc582204beea3e5c7f032ee15) |

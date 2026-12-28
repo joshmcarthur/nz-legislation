@@ -1,6 +1,6 @@
 # Municipal Corporations Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4819785a0d260604a04dee0b8d755222113d126d/81-municipal-corporations-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/81-municipal-corporations-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/72be311ef436d0a00998c4483d340b55bdc184e4/81-municipal-corporations-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/81-municipal-corporations-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/81/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 81** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcc16b18d349acf9ad6f7943c696fc2aa174fa77/act/public/1910/81-municipal-corporations-amendment-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fc08b7c91699fdc0304644d58164ba49528a527/act/public/1910/81-municipal-corporations-amendment-act-1910.md) | first version |  |

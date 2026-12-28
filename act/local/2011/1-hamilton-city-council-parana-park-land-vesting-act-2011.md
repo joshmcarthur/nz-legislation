@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dca8d5defc9650025b36ba95687849930e454bd/act/local/2011/1-hamilton-city-council-parana-park-land-vesting-act-2011.md) | first version |  |
+| 5 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d009fedea201ba172ea18bd038a5048e0d1f5f61/act/local/2011/1-hamilton-city-council-parana-park-land-vesting-act-2011.md) | first version |  |

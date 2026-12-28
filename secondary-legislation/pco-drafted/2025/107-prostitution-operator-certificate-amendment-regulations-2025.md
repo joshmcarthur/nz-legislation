@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9b04b1dfac7e2ef3fe9fcb47ee73bb0a0f60c8d/secondary-legislation/pco-drafted/2025/107-prostitution-operator-certificate-amendment-regulations-2025.md) | first version |  |
+| 22 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d5091161518d3803f78b624052be1fdece6d4c4/secondary-legislation/pco-drafted/2025/107-prostitution-operator-certificate-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc72b909bd16aafd9165fb5a57a854fa1bac118f))
+- 1 July 2025: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83d0d8f6ab45a2b513705c905dfd1d9db246cd64))

@@ -1,6 +1,6 @@
 # Civil Aviation Amendment Act 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b5957c7eeee9add9fb82c7ef72c8481883969e0/94-civil-aviation-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/94-civil-aviation-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e4c4898b472dd9a2b089a012630eed10a7b8676/94-civil-aviation-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/94-civil-aviation-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/94/en/latest/) · [All legislation](../../../README.md)
 
 **2005 No 94** · Ended on 5 April 2025. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b5957c7eeee9add9fb82c7ef72c8481883969e0/94-civil-aviation-amendment-act-2005.md) | first version |  |
+| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4c4898b472dd9a2b089a012630eed10a7b8676/94-civil-aviation-amendment-act-2005.md) | first version |  |

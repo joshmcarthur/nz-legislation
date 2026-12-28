@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b80c8aed164ec068cd5530fbf18a59292a60130/secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4df9029f0033036317abda6322084cbd7d52b56/secondary-legislation/pco-drafted/1996/79-health-and-disability-commissioner-act-commencement-order-1996.md) | first version |  |

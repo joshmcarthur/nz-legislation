@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5b36d1f9bc4eaac3c13d3ff7a963229eb36ea08/secondary-legislation/pco-drafted/2025/252-waste-minimisation-tyres-amendment-regulations-2025.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3b00988c38dbef174604b01bfc29f3c91d6aab9/secondary-legislation/pco-drafted/2025/252-waste-minimisation-tyres-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 December 2025: [Waste Minimisation (Tyres) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fbdb9e3bb2d0ce0b8470432746dc1e3a359de10))
+- 11 December 2025: [Waste Minimisation (Tyres) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/263-waste-minimisation-tyres-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26bba2a9bf8b6761e1d6606875de9680aeb6d1bb))

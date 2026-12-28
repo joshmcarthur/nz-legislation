@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86599ab074c3c298147acdecb41f399a2ee54ee3/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/86599ab074c3c298147acdecb41f399a2ee54ee3) |  |
-| 24 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7c8d70240571ddab4d58c1055ad29f4731349f3/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dc441cf4b294da20bbb69fd08ea87b47e7498433..cac7fa658c26b63243b5158a712b9aabd663ce37) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad0b7d04d01aa4c6602645b9ec2f0853546b2e6e/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0b7d04d01aa4c6602645b9ec2f0853546b2e6e) |  |
+| 24 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82aa78c86be3e4236e38daba984f9374ca25fa6b/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57865e93199fd54054431c5e8a8956958e1e9195..3cf81ea6a2bc250f2168c4d2c83d93288bcc2a71) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/696c8c6b7acba30ec4c118d78e25fae7d20cceab))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))

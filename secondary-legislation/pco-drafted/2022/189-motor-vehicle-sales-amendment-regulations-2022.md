@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c5199cc77680fd6e6b5cd5c786479b7e6304893/secondary-legislation/pco-drafted/2022/189-motor-vehicle-sales-amendment-regulations-2022.md) | first version |  |
+| 13 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ee889343bc4477991692091ed53a4b162042800/secondary-legislation/pco-drafted/2022/189-motor-vehicle-sales-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2022: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c20ed6e2743c123ff678652cc42ff298b9e2e6a0))
+- 1 August 2022: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d17581fd04b3a7ce7fc9e9566c9eaa35c608be39))

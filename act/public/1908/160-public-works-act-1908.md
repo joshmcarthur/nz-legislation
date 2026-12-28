@@ -1,6 +1,6 @@
 # Public Works Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2708a99168cb6b7ac36b97223c11e67bb89b36e2/160-public-works-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/160-public-works-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/160/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3eff9a7e5475e6d360fdc7db636694569180872e/160-public-works-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/160-public-works-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/160/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 160** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4508d3f1eb875458222aa9faa43d729b46e45b59/act/public/1908/160-public-works-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf4df331240feb80ecd394761680cac1b7bece6e/act/public/1908/160-public-works-act-1908.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917](../../../act/public/1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/564065e3e8440698b05c9a771a043bcdd5e55a1b))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1918](../../../act/public/1918/23-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1918.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33b210e479d9f9476034c07f2a4cc4645146b4ca))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1917](../../../act/public/1917/26-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e41778d0cbc161c57dee5fd880f1803d0a7945fe))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1918](../../../act/public/1918/23-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1918.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74bc8a1b00381df1f1aa9efed7654c130c358a55))

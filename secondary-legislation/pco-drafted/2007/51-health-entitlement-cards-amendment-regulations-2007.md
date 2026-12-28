@@ -1,6 +1,6 @@
 # Health Entitlement Cards Amendment Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d93532aaa6f7b9b6d2f2fc9bc1ed2dd032cf91be/51-health-entitlement-cards-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/81a4149a0d50a25ec5c6f038f6a54d4bbb383a5d/51-health-entitlement-cards-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/51-health-entitlement-cards-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/51/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/51** · Ended on 1 April 2008. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d93532aaa6f7b9b6d2f2fc9bc1ed2dd032cf91be/51-health-entitlement-cards-amendment-regulations-2007.md) | first version |  |
+| 1 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81a4149a0d50a25ec5c6f038f6a54d4bbb383a5d/51-health-entitlement-cards-amendment-regulations-2007.md) | first version |  |

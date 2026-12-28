@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1896b920ae1aa3e53d56fd0afd15f3e38889872a/secondary-legislation/pco-drafted/2024/142-supreme-court-amendment-rules-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4000ad2a8d563fdf6bb7f589e95f018723d39c9e/secondary-legislation/pco-drafted/2024/142-supreme-court-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec021a83f2db8c443c1c68ae22649a1c5551d083))
+- 1 September 2024: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8fa8ddf9ccd6118cb91a39df401ed6d7b49eba8))

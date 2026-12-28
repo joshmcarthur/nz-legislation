@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0fe04987bc0dab34dedaa743c39c4202c204aec/secondary-legislation/pco-drafted/1987/168-diplomatic-privileges-tuvalu-trust-fund-order-1987.md) | first version |  |
+| 24 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51bf9bbd86937ebc83285a9b83d037e2996925ba/secondary-legislation/pco-drafted/1987/168-diplomatic-privileges-tuvalu-trust-fund-order-1987.md) | first version |  |

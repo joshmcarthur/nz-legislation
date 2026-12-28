@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0a7a4e0957815d211637c6bb5d3707add18e7fa/secondary-legislation/pco-drafted/2004/377-criminal-records-clean-slate-act-commencement-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee6e771afc8dc601750ed75cecc0046cffe62b64/secondary-legislation/pco-drafted/2004/377-criminal-records-clean-slate-act-commencement-order-2004.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb0a280302a0445d54297b5814c71cce89b00afc/act/public/2023/11-civil-aviation-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb0a280302a0445d54297b5814c71cce89b00afc) |  |
-| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25759812a86009d78ca8b9032a021bcf8234576d/act/public/2023/11-civil-aviation-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e26f25077bd4325931d19e6bd9d9606f506c6df7..5f498cd53a31b5aa59cdd28ce6508c27147dee4d) |
+| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b9b4cb69c5f529dff1baca36520f584865ef928/act/public/2023/11-civil-aviation-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b9b4cb69c5f529dff1baca36520f584865ef928) |  |
+| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c0252b3356e4043553e5d41e4896d92caae8a13/act/public/2023/11-civil-aviation-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b41537c5be0ab7cd450380c68a52342d7c2b5104..7572c370fc29978dfb9fc91c8618f28872d800e2) |
 
 ## What this law changed (2)
 
-- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95735a79f35f7d653596fdc1b3804b100f3f2a7e))
-- 23 July 2026: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0eab6642c815eddbaaf9d484d8bc0008a8fefd5b))
+- 23 July 2026: [Aviation Crimes Amendment Act 2007](../../../act/public/2007/88-aviation-crimes-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6d0575b0416a810f213f394d58237c1e3d49f03))
+- 23 July 2026: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49b5a9224d45dbfce76cfdea8c6f003f43375092))

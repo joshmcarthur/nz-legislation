@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91a1f0053dcc932b5f3be524d23074393c31f8c4/secondary-legislation/pco-drafted/2022/68-resource-management-territorial-authorities-required-to-prepare-and-notify.md) | first version |  |
+| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de53bab1a9d0e7e704fbcf2bb733d3ad751a6c47/secondary-legislation/pco-drafted/2022/68-resource-management-territorial-authorities-required-to-prepare-and-notify.md) | first version |  |

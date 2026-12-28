@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceec14bfdd55391678847cbb3c4b282ab51e5c2f/secondary-legislation/pco-drafted/2024/140-court-of-appeal-civil-amendment-rules-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/465e6cdf9ae358c37de5c26685ebaa1d6fbc5d82/secondary-legislation/pco-drafted/2024/140-court-of-appeal-civil-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13265857f2b5d79d3b5db3cc4c13813015c25411))
+- 1 September 2024: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51cef778bbf9db2d8b940bd1bfe731090d32f50b))

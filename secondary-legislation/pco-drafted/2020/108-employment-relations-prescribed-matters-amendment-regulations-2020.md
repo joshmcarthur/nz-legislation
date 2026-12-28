@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7fe41fa598ac6a5ef3c6becbb3d6671b29e490d/secondary-legislation/pco-drafted/2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c548e919f972ea9505c42804f39641bfdb15686/secondary-legislation/pco-drafted/2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 June 2020: [Employment Relations (Prescribed Matters) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe1a13fe5917e0188b88a2cb1d5da21b01a6dfd9))
+- 28 June 2020: [Employment Relations (Prescribed Matters) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/185-employment-relations-prescribed-matters-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/473759aea998f796ef5bb4f42d4f76355e6dc8ab))

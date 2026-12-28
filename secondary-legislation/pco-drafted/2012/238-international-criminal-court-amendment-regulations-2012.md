@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ade4aed32f296f8ca479c06096e2e79b63517612/secondary-legislation/pco-drafted/2012/238-international-criminal-court-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db2ca3899ed218848041b92554426f7b6d38b870/secondary-legislation/pco-drafted/2012/238-international-criminal-court-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [International Criminal Court Regulations 2004](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e989ca6d7e490f4cbaf5fa3755f5bce156e44b3b))
+- 1 October 2012: [International Criminal Court Regulations 2004](../../../secondary-legislation/pco-drafted/2004/80-international-criminal-court-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/838a7fc18ec2246ceb93d17e856bfbf9b329f811))

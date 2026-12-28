@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2b4030e20388eee407d8444f95a5a92865c2d66/secondary-legislation/pco-drafted/2007/19-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dd8bd5b43f90382e8ce35bd5237fe1af71d6eec/secondary-legislation/pco-drafted/2007/19-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |

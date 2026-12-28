@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b650abe50d96fd6be5c9b5577a1a3360aa930fa/secondary-legislation/pco-drafted/2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47c4a1c216ce34d5766b2f15fd434b569f2e2523/secondary-legislation/pco-drafted/2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 January 2026: [Plumbers, Gasfitters, and Drainlayers Regulations 2010](../../../secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7eb8dcb9388e912391af8a2e655f089a190d5f8a))
+- 15 January 2026: [Plumbers, Gasfitters, and Drainlayers Regulations 2010](../../../secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/913ec5e12360d541b27c2426151449ca4518f9a4))

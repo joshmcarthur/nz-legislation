@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49a990db1030bd971fea69a43e51e70874a7dff0/secondary-legislation/pco-drafted/2005/55-building-fee-for-determinations-regulations-2005.md) | first version |  |
+| 11 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64e2ce942d89f56e6df805608bc14c24690ee960/secondary-legislation/pco-drafted/2005/55-building-fee-for-determinations-regulations-2005.md) | first version |  |

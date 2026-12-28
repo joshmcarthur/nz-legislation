@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53bd7f260cff8b3b7b6f60af7b30e971726c2854/act/provincial/1875/8-public-buildings-act-1875-a.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ace567a85881e1f3a0b851ee57cb506c379162d5/act/provincial/1875/8-public-buildings-act-1875-a.md) | first version |  |

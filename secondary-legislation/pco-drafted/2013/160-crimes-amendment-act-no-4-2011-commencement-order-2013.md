@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54e5628a03b6d33747c2804bd5079bed5aacfc68/secondary-legislation/pco-drafted/2013/160-crimes-amendment-act-no-4-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056b21e589452d6dc4e893d8dc3f17e887a084a0/secondary-legislation/pco-drafted/2013/160-crimes-amendment-act-no-4-2011-commencement-order-2013.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4b121f3f749c0a26ed79a58f5976cdf8c2e9b4b/act/public/2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md) | first version |  |
+| 23 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92cc1b807bff3b9bd089acc37a73b519acd8d0e7/act/public/2008/110-energy-fuels-levies-and-references-biofuel-obligation-repeal-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 December 2008: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86f131533a3669a0acd527acb069c430188a4e13))
+- 23 December 2008: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d641e411c0d3245a76d71c2ab1d8cfe72a431b54))

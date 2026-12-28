@@ -1,6 +1,6 @@
 # Emergency Regulations Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/34f6a0e0fd705346a418586c2e203991ad3ddc1c/8-emergency-regulations-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/8-emergency-regulations-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dfeb6000f348a64ff0f5da0398059acc912368b9/8-emergency-regulations-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/8-emergency-regulations-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/8/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64b9f179b15078147e3884dc3578dd496b24cd5f/act/public/1939/8-emergency-regulations-act-1939.md) | first version |  |
+| 14 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e59d060050d84a5c0b71e895f9647f4b3152c17/act/public/1939/8-emergency-regulations-act-1939.md) | first version |  |

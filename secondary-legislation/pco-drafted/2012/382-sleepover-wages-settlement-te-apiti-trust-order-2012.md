@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Te Apiti Trust) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b9f208fa83556e238220f89b0958b14bbb4b6f0/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/382/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a52c42425be50044379583a99a69b37d080c48aa/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/382/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/382** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b9f208fa83556e238220f89b0958b14bbb4b6f0/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a52c42425be50044379583a99a69b37d080c48aa/382-sleepover-wages-settlement-te-apiti-trust-order-2012.md) | first version |  |

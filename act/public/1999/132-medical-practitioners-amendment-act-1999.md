@@ -1,6 +1,6 @@
 # Medical Practitioners Amendment Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45d672e91bc15ff5bc512a7eb9262fd19a9163dd/132-medical-practitioners-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/132-medical-practitioners-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/132/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ad4f6b78ca48266a02f2f882b56b78636168b8e/132-medical-practitioners-amendment-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/132-medical-practitioners-amendment-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/132/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 132** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f9cdac1191c5ce9b2247ca1bba0dc3d2304716c/act/public/1999/132-medical-practitioners-amendment-act-1999.md) | first version |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/358c7942e5a06c7d1e5f0ac8c825feedb050808f/act/public/1999/132-medical-practitioners-amendment-act-1999.md) | first version |  |

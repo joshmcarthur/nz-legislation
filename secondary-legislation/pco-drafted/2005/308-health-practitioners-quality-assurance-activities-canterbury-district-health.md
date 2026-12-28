@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activities: Canterbury District Health Board) Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56dfa04a4f11572ba3770f77d862180f04d22722/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/308/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d407a562282d08ca48197fc59e0742738804714c/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/308/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/308** · Ended on 24 November 2010. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56dfa04a4f11572ba3770f77d862180f04d22722/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) | first version |  |
+| 24 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d407a562282d08ca48197fc59e0742738804714c/308-health-practitioners-quality-assurance-activities-canterbury-district-health.md) | first version |  |

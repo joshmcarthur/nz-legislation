@@ -1,6 +1,6 @@
 # Appropriation Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc5d8e511a067d1b68546a381f1ce7bd4f6fbca7/94-appropriation-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/94-appropriation-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7567de4a2e3a995340f744ca0a68a5db34fe5e01/94-appropriation-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/94-appropriation-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/94/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 94** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f8c16635debd9e7e4f003c90c812b591d7706ec/act/public/1903/94-appropriation-act-1903.md) | first version |  |
+| 24 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a00236bceb274369467e2c1690d7049439b4bf6/act/public/1903/94-appropriation-act-1903.md) | first version |  |

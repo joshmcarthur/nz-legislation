@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58c6992da685dd2ae52d71980f1134fbe25085bd/act/private/1928/3-church-of-england-empowering-act-1928.md) | first version |  |
+| 28 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e24808ac2ac0fe7515183d57ac816fe35e3fe66/act/private/1928/3-church-of-england-empowering-act-1928.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b3e26b51cea6e9975f945aa242e6e8c31bfadc4/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b3e26b51cea6e9975f945aa242e6e8c31bfadc4) |  |
-| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4b141f1378758be06311137e857d7bc31e5369/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a341ee86cad89b5f5c1fc8b0d038b050cc2b7608..ca4a9a4bafc7fa30b35a0eb64410375124c8f8ab) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/138d4cccc8a71f09447ac26a248e1bcd419e3474/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/138d4cccc8a71f09447ac26a248e1bcd419e3474) |  |
+| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ed20a317168c344741a3c3ca78b627bb753cf2d/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1e9574abec46f9cfbbabdca57cee836a8139e45e..414526a2582490f469c59176ccf9437ce4e5861c) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7942b682b142a71ffcf96ebf523ce49663d6616d))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fab1560a2faae669b538e4979d3445753e4599f))

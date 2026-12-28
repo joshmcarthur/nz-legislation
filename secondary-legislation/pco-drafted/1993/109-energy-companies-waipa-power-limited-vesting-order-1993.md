@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26d0e326809699ad8520dafe76938f9344cc1203/secondary-legislation/pco-drafted/1993/109-energy-companies-waipa-power-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56dadb374b0ede4c8b72cd6de97eac2fb3cdaa4f/secondary-legislation/pco-drafted/1993/109-energy-companies-waipa-power-limited-vesting-order-1993.md) | first version |  |

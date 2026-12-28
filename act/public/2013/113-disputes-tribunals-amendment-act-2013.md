@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8893ed79e6e59f0ccbd3641ac5f22e38c9fcdb87/act/public/2013/113-disputes-tribunals-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0552bdbf65a63a7cdc4c1d4f347a9402b645703d/act/public/2013/113-disputes-tribunals-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9164349863365df2b00926cc168d826edeb89b1))
+- 5 December 2013: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba9f81eb42bff6e22f437963e5f6543a60e0c152))

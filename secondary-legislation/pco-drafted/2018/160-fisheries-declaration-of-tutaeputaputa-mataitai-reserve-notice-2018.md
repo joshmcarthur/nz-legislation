@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5623126ea251bb67f4cb228d8a76e85a0a0dc4f4/secondary-legislation/pco-drafted/2018/160-fisheries-declaration-of-tutaeputaputa-mataitai-reserve-notice-2018.md) | first version |  |
+| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b78a2d91fe424e5bc265da10d8b218a9ea592891/secondary-legislation/pco-drafted/2018/160-fisheries-declaration-of-tutaeputaputa-mataitai-reserve-notice-2018.md) | first version |  |

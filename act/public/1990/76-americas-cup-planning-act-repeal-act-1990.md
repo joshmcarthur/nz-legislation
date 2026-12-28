@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c0c5433e207ebf90f5ab5422454088f4f234b9d/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | first version |  |
+| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad893610100873dacfaa7942814f58ac2d62b927/act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))

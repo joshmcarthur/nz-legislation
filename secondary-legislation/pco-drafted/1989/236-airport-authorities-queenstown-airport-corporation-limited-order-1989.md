@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f18970909f2be551d9fd88f9401cd4b2d7a6ca18/secondary-legislation/pco-drafted/1989/236-airport-authorities-queenstown-airport-corporation-limited-order-1989.md) | first version |  |
+| 4 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e89cf170ffc67f0d4658d502d7392ee7b319499c/secondary-legislation/pco-drafted/1989/236-airport-authorities-queenstown-airport-corporation-limited-order-1989.md) | first version |  |

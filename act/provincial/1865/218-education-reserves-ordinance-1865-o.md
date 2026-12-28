@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3f9d3f013e5d3fed35ae122eb0b229af7026948/act/provincial/1865/218-education-reserves-ordinance-1865-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a594e5a015d6cce75ed918c0205b78b76293615/act/provincial/1865/218-education-reserves-ordinance-1865-o.md) | first version |  |

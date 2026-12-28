@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b79d52c90c354fe20c405c4953b0cb2feba25c79/secondary-legislation/pco-drafted/2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md) | first version |  |
+| 29 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92257398c8f65dfbabf2708cb3b333d45426583b/secondary-legislation/pco-drafted/2025/130-financial-markets-conduct-revocation-of-exemptions-notice-2025.md) | first version |  |

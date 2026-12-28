@@ -1,6 +1,6 @@
 # Presbyterian Church of Otago Lands Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c500f138676a6dec9412559000d71dcf99dacb7/2-presbyterian-church-of-otago-lands-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1866/2-presbyterian-church-of-otago-lands-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/local/1866/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e7b1f0d08756c2125d7cc7f2f092689e933c08b0/2-presbyterian-church-of-otago-lands-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1866/2-presbyterian-church-of-otago-lands-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/local/1866/2/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a0ba54c209a0b5d05c0727d3c17e5be2f30b215/act/local/1866/2-presbyterian-church-of-otago-lands-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dae868f3f89af11eabcee8b82bf2f741d8495bfd/act/local/1866/2-presbyterian-church-of-otago-lands-act-1866.md) | first version |  |

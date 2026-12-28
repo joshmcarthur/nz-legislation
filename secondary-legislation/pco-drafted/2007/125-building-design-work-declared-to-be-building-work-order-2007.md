@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/357180d10fcb6548502a330c4c6297865f6ccbd9/secondary-legislation/pco-drafted/2007/125-building-design-work-declared-to-be-building-work-order-2007.md) | first version |  |
+| 24 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/576b266b0ad9844ae58eac9bc069f66e81d60b00/secondary-legislation/pco-drafted/2007/125-building-design-work-declared-to-be-building-work-order-2007.md) | first version |  |

@@ -1,6 +1,6 @@
 # Native Lands Laws Amendment Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0bbd2e92d1402a9e90983592e5c375debb1615c1/11-native-lands-laws-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/11-native-lands-laws-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ac156dfdee6a69047661487fdb44af356c186fa2/11-native-lands-laws-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/11-native-lands-laws-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/11/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a5639e6464dd4ef9bd68a4bdde7486a606adc2a/act/public/1898/11-native-lands-laws-amendment-act-1898.md) | first version |  |
+| 15 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db69cb66d4f69bf3a2ca7a0ab8827d7a375d46bf/act/public/1898/11-native-lands-laws-amendment-act-1898.md) | first version |  |

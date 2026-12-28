@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efad20d9e1277314b03a2a10fdf221229489974b/act/private/1879/6-wellington-city-council-te-aro-reclamation-act-1879.md) | first version |  |
+| 13 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d973b6455de1ea3f4ce84dbd1164545fc5272f4/act/private/1879/6-wellington-city-council-te-aro-reclamation-act-1879.md) | first version |  |

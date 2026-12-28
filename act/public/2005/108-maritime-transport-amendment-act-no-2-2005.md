@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4394a6110486d5a787c922efb197b2b1112ab889/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4394a6110486d5a787c922efb197b2b1112ab889) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc19cad449fdf6aa4f1273e691c9f2fedd762fdb/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12c8eea329ff7a3e9a009062e9d876b5cb2edf0b..d8ff677ca86a93764f650796dc817d46ac17b5c8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d5fe1d4b99ba027606141e5419c5fc77807be0/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4d5fe1d4b99ba027606141e5419c5fc77807be0) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a5cf2e8399f9c20e9659b3dca85cc6beb10c294/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/612bc6bd8e80d514b5c277e27748864ccad9c32c..b7a3dbb1af58d8e73e0b5c1bcfd4ccc0a21ea2b8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12bbf3cb843c31c4740270d5b77678b7d1788782))
+- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5072302ae39a291307f73cb16eb56412b6e4fb82))

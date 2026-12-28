@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/925a1707effecde2473b12a30b1c339e2cfebce1/act/public/2008/63-local-government-act-1974-amendment-act-2008.md) | first version |  |
+| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0108879b0c55a61ff013e1e059a98fa6767fc539/act/public/2008/63-local-government-act-1974-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b88e1f557d39279d8c5c87bdb50ebd6814ec5820))
+- 1 October 2008: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68fc0c05421ba3a157ac8f32979ceb59ff78a36b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3462fc60bf5961cd0e0271fd11fcf0427de75d9c/act/public/1953/106-local-legislation-act-1953.md) | first version |  |
+| 31 March 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd8febdb2408c4c9000a3c5187f0b183d7ed46bc/act/public/1953/106-local-legislation-act-1953.md) | first version |  |

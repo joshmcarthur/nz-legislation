@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f17b92c1b2739253170bc45831b18fed53a8bdc4/secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98a837ece4670a3b5345f5591cff5f5d7319c057/secondary-legislation/pco-drafted/2007/314-high-court-amendment-rules-no-3-2007.md) | first version |  |

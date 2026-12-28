@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17d25cae4fb3aa516747ff1de823c8c6af32e629/secondary-legislation/pco-drafted/1959/56-diplomatic-privileges-pacific-community-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6b9a2e1c0d2892a311d166a31ed6bfe2740aec5/secondary-legislation/pco-drafted/1959/56-diplomatic-privileges-pacific-community-order-1959.md) | first version |  |

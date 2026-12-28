@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd0299675b783dc13afb382a2ec9074e5f85e665/act/public/2023/39-sale-and-supply-of-alcohol-rugby-world-cup-2023-extended-trading-hours.md) | first version |  |
+| 26 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b64287da72106b3c3cccc4fef0be507e65ce7e13/act/public/2023/39-sale-and-supply-of-alcohol-rugby-world-cup-2023-extended-trading-hours.md) | first version |  |
 
 ## What this law changed (2)
 
-- 27 July 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1986b883e563d54d2a3ecc8b11bdeb6571e459c4))
-- 31 October 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/921a6997c0114f7fd0c43b34fabfab07865e28c5))
+- 27 July 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f352d274a340d5093d211a5ddfda2191b47e3b7e))
+- 31 October 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9e7ae9c955fd3f9e0e1649fb9c6c346f5f0d51e))

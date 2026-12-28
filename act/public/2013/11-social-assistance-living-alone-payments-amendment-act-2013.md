@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df8d4b1d7358441d525f06e132fc347d6ebb445b/act/public/2013/11-social-assistance-living-alone-payments-amendment-act-2013.md) | first version |  |
+| 5 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6b2016346f01ce52fd7b41e17a5f756bb45ec0f/act/public/2013/11-social-assistance-living-alone-payments-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (3)
 
-- 2 September 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0586de50203026f36dcd89aeaee6a4dcb0d25b6))
-- 2 September 2013: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c5dc204bfe1c34718acf6385e656ff96e814925))
-- 2 September 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91a8d2ba221659cc00eb67ed26fa8dbe86400e67))
+- 2 September 2013: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3fdf11bbd5bbda6b25aa04656d36b263c953d7fd))
+- 2 September 2013: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7d1042a3c3785c51d9c798bdbdd128198ac9a39))
+- 2 September 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/442f7bfbdb3407755ecd8554c569ccbc04d9e93e))

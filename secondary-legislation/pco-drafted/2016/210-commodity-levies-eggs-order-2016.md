@@ -1,6 +1,6 @@
 # Commodity Levies (Eggs) Order 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7664fcdb39f3373a6ab902301cc62940f98b7fbd/210-commodity-levies-eggs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/210/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/49a5b5b8ff479665b747a64aa85716dc0aa0fd4e/210-commodity-levies-eggs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/210/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/210** · Ended on 19 September 2022. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7664fcdb39f3373a6ab902301cc62940f98b7fbd/210-commodity-levies-eggs-order-2016.md) | first version |  |
+| 19 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49a5b5b8ff479665b747a64aa85716dc0aa0fd4e/210-commodity-levies-eggs-order-2016.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fddf69e1d6497e56baae8c4286acf6563d9c6c5/secondary-legislation/pco-drafted/2026/237-double-tax-agreements-republic-of-slovenia-order-2026.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf2c6d92272fe4e50848fab0776175fb1e935182/secondary-legislation/pco-drafted/2026/237-double-tax-agreements-republic-of-slovenia-order-2026.md) | first version |  |

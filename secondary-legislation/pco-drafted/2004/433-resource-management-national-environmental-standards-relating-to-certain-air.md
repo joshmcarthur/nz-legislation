@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cbf51c95f29933a810c574c5c8f83a86b03586d/secondary-legislation/pco-drafted/2004/433-resource-management-national-environmental-standards-relating-to-certain-air.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4804ddcacdb5c6b1e9245c189b60410b0515c3c/secondary-legislation/pco-drafted/2004/433-resource-management-national-environmental-standards-relating-to-certain-air.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2fb8b76ad3bd3a6e0f7d6f3ba49bc4ee3b54b59/secondary-legislation/pco-drafted/2026/160-health-practitioners-protected-quality-assurance-activityforensic-pathology-and.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1046d446e9dac1eb8d24923bcdc1c355efa8730d/secondary-legislation/pco-drafted/2026/160-health-practitioners-protected-quality-assurance-activityforensic-pathology-and.md) | first version |  |

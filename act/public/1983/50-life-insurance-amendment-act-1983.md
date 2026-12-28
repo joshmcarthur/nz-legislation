@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/047d359d6027756e5138fbd1336c832c3adc47c6/act/public/1983/50-life-insurance-amendment-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/047d359d6027756e5138fbd1336c832c3adc47c6) |  |
-| 6 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab33b487b99cce8ec37fdd5b0f49fd74ef998f21/act/public/1983/50-life-insurance-amendment-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83f5af995af1427eadcf5f5fd24c5dbbb22f820c..4fd7c6f6aafa04998b2f83958981fa9a80d24fea) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cd99073d472a54ea81585a7dcaa26d9456ce827/act/public/1983/50-life-insurance-amendment-act-1983.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd99073d472a54ea81585a7dcaa26d9456ce827) |  |
+| 6 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48e8cdca50c7ed9e610609cf4269ddfeabaf5dda/act/public/1983/50-life-insurance-amendment-act-1983.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0f97c8961b752b27326f467531e4e122b2ad112..5cf2f64a6a8c9bab9ed0bc903289afcfc56d3361) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47e0919ae90cc475fcd50b8db39bfb314915a7d1))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39aa0cb83252d53f93ca183b8d9539cb415811ff))

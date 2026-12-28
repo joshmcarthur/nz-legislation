@@ -10,15 +10,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Transit New Zealand Amendment Act 1995](../../../act/public/1995/42-transit-new-zealand-amendment-act-1995.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9b3d06de33ca1144ecd59f1a0e2e67220941222/act/public/1995/42-transit-new-zealand-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9b3d06de33ca1144ecd59f1a0e2e67220941222) |  |
-| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/474e41566714e8bc67979ea5b2e5a456c4cbc3dd/act/public/1995/42-transit-new-zealand-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/475dfa23fc8b3a6a3756ceffe5df0ef8b20611ee..677d953d1de9e79f4e9d072fdc629ac5a2ae6a23) |
+| 3 September 2007 | [Transit New Zealand Amendment Act 1995](../../../act/public/1995/42-transit-new-zealand-amendment-act-1995.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/db639280180145c59c8d6feaa6293477678735f9/act/public/1995/42-transit-new-zealand-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db639280180145c59c8d6feaa6293477678735f9) |  |
+| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecdf8de614d15d1ac1808e5fb262ccfb5536c0c1/act/public/1995/42-transit-new-zealand-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19f6992f55e5e89744ec601e3e8ff18b1c62d153..5d69fbba7d46c3eee6a0632bdf4390aebc8ad721) |
 
 ## What this law changed (7)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea5cea62d997da0e1b232a9635a4cfd22c52e03))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
-- 3 September 2007: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be6ac78647c9783ad543f3eb8d1e37c6d143a1b1))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/696c8c6b7acba30ec4c118d78e25fae7d20cceab))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac716dcd6dcde5d14a7863f0501578d32b705b4f))
-- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e14ca43c1e583a27ed52d62e23df7d4165433eac))
-- 3 September 2007: [Transit New Zealand Amendment Act 1995](../../../act/public/1995/42-transit-new-zealand-amendment-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9b3d06de33ca1144ecd59f1a0e2e67220941222))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88038883b7fbad421ead4a8bb65c9dc80a864bb8))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
+- 3 September 2007: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8133751ffb73b7dacda64f56629216d6683d64f4))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4707541cfd6a69049729f46861e8584a34b21d4f))
+- 3 September 2007: [Transit New Zealand Amendment Act 1995](../../../act/public/1995/42-transit-new-zealand-amendment-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db639280180145c59c8d6feaa6293477678735f9))

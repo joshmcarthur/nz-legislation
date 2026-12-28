@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca001ea15b9edc9906d5596250e294b24a654ff/secondary-legislation/pco-drafted/2012/69-ombudsmen-act-schedule-1southern-response-earthquake-services-limited-order-2012.md) | first version |  |
+| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b629719ae2dd1ff772f3815b733ba1d568ccc286/secondary-legislation/pco-drafted/2012/69-ombudsmen-act-schedule-1southern-response-earthquake-services-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 April 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a3d928abc73d4a9f8d8eb9af0a4e77cfeaa33a31))
+- 18 April 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cddf6f9a4e637f7bbe506037d5e39420b3deb297))

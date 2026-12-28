@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31fe9a49d6c15d32ba2b8b6e96aaddb37b9da1a2/secondary-legislation/pco-drafted/2025/215-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0548d925ec5fd4c95e562efaf4f2e7c2901a004/secondary-legislation/pco-drafted/2025/215-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 October 2025: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58adab73176d742c08d10054dd8621a782c6fd98))
+- 23 October 2025: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b60ec33292939107c5bdaee9281f70b725722b3d))

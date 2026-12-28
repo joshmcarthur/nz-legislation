@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a1c801dcbc91f3bea97a2d0eaef0830b61a4afd/act/public/1985/77-local-legislation-act-1985.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c8de00badc21a9989c5d019219971e5269a382/act/public/1985/77-local-legislation-act-1985.md) | first version |  |

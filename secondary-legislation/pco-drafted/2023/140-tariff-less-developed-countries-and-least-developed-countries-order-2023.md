@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57c8d95c69dbb12ebfe57a90926b42523ce3494b/secondary-legislation/pco-drafted/2023/140-tariff-less-developed-countries-and-least-developed-countries-order-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68eeb9acee494df2012244992bb4664cee8b8e85/secondary-legislation/pco-drafted/2023/140-tariff-less-developed-countries-and-least-developed-countries-order-2023.md) | first version |  |

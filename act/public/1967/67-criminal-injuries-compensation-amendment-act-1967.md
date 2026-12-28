@@ -1,6 +1,6 @@
 # Criminal Injuries Compensation Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70cd721b6c6af22733d5c8156d33e6f9833cac03/67-criminal-injuries-compensation-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/67-criminal-injuries-compensation-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d933bbfe0e3305f10db3f30b7bd7b5038aaa9b39/67-criminal-injuries-compensation-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/67-criminal-injuries-compensation-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/67/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 67** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c8812208eb6bc6c28f6fe4b51586599d3379d02/act/public/1967/67-criminal-injuries-compensation-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aad91c6a0bd2b39115cfaf8de40bcf23353775d/act/public/1967/67-criminal-injuries-compensation-amendment-act-1967.md) | first version |  |

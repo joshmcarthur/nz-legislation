@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/838f54773c9213823c7c0ce0bc6707995ed31016/secondary-legislation/pco-drafted/2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e5960041c1466ac7058acd4f4a4c7c48e1f1400/secondary-legislation/pco-drafted/2023/261-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ef9ace00b9c9d8956b408ad97a0232980c79c6a))
+- 1 July 2024: [Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33faec6fcda4a24b63e9798e08f29f264c5eece))

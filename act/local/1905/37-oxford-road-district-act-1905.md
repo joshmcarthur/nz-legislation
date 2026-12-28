@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/45a8dfc10b1d49a424c06689fb3d66f9f3002441/act/local/1905/37-oxford-road-district-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/45a8dfc10b1d49a424c06689fb3d66f9f3002441) |  |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17c2a7b894b5f403c374bb657e4f6d72416cccb3/act/local/1905/37-oxford-road-district-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aeb1f0591587f05f8c7bd80a4890ad94520cf56e..58e8e4d163b9e5e853454d9938c7e2881385fbe7) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ccbe3062dca569ca07647e6b1e2803f78d70918/act/local/1905/37-oxford-road-district-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ccbe3062dca569ca07647e6b1e2803f78d70918) |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22f3be4784ef19b57edda16bb925e96fa8d9f396/act/local/1905/37-oxford-road-district-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad934ebaca793e93b77e917fc671aeeeb07d9c82..a0bc8aad08d9f3f7d3b29132678ebec727d9502b) |

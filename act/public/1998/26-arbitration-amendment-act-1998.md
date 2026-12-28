@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9caf2b6113fa67b882e732a06b79333571cad9b/act/public/1998/26-arbitration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9caf2b6113fa67b882e732a06b79333571cad9b) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49197406a66c36740e53b33c40b88b71e3bd34f/act/public/1998/26-arbitration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23b00d80da9c35999d66ae23435b251aad4101e7..ea75d74d9bcc210381b5895b7e506c9f8b161cc5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be155b219702caffe6a564a81dbe1606523fb65d/act/public/1998/26-arbitration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be155b219702caffe6a564a81dbe1606523fb65d) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc94e267535f27127cac60c07d7f982080fed2e/act/public/1998/26-arbitration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/403db07a1db74b1104335f0c80a3db90c0d97971..a5f9406990e74e802f50885a23bc8f589b90ab0c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd43fe0af897c0663fcf4cb83ef57efe92a6e66e))
+- 3 September 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56e5eda632f094817894217fd0b4c9f494d48e0f))

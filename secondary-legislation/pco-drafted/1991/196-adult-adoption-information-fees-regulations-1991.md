@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02560b96648f23fe79a3b6997e1dfeb0c93f3813/secondary-legislation/pco-drafted/1991/196-adult-adoption-information-fees-regulations-1991.md) | first version |  |
+| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82e692fd4577cef7dc70b33df3fd51f2c0ac6bed/secondary-legislation/pco-drafted/1991/196-adult-adoption-information-fees-regulations-1991.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb24b9a85813144e186be38d376be0ae92dcf78b/secondary-legislation/pco-drafted/2025/95-customs-and-excise-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b29776077213e03aaae5043e507529e296629a9/secondary-legislation/pco-drafted/2025/95-customs-and-excise-amendment-regulations-2025.md) | first version |  |

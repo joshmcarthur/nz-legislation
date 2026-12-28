@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7290c05676a0bb2abbe1a6d170bbb4936dca972/secondary-legislation/pco-drafted/1993/102-energy-companies-central-electric-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b0160cee04bd38acebfb07dc74429d87d6846ee/secondary-legislation/pco-drafted/1993/102-energy-companies-central-electric-limited-vesting-order-1993.md) | first version |  |

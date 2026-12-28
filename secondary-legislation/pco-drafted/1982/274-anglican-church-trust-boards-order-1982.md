@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0db4e94bef7ba8332f780a1c989fadff0073ad06/secondary-legislation/pco-drafted/1982/274-anglican-church-trust-boards-order-1982.md) | first version |  |
+| 21 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92ac2d84448cb57f02275de2e4862ba6473858d3/secondary-legislation/pco-drafted/1982/274-anglican-church-trust-boards-order-1982.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Anglican Church Trusts Act 1981](../../../act/private/1981/5-anglican-church-trusts-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbf0ebe6b1cafe4a67453fbe4d4c206a783e1cca))
+- 3 September 2007: [Anglican Church Trusts Act 1981](../../../act/private/1981/5-anglican-church-trusts-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56234e60baca7988f1127d2e580f7d0fb73b2460))

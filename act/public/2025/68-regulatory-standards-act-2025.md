@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2026 | [Legislation Amendment Act 2026](../../../act/public/2026/7-legislation-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0685df61179f0fe5f43f80911d1bdc8886b84cf/act/public/2025/68-regulatory-standards-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0685df61179f0fe5f43f80911d1bdc8886b84cf) |  |
-| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/694843d9ef2f83a5e7f0587dab935654fa6e7023/act/public/2025/68-regulatory-standards-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d96ee424b14fa8a4cae2b289d145d7c93be23ea9..e5188404a79bae330bc2e8267d9ab2857bd21d2d) |
+| 2 November 2026 | [Legislation Amendment Act 2026](../../../act/public/2026/7-legislation-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c94c8c0459a3f9378c6232dd94d7f2c23227c3d/act/public/2025/68-regulatory-standards-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c94c8c0459a3f9378c6232dd94d7f2c23227c3d) |  |
+| 18 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82b2a1e5e6151dfba60d8cd8fc23a4afd0a4f935/act/public/2025/68-regulatory-standards-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edda0f8dd3ceb40e0d56bbf7be682231192c57c0..e2b929186e446f6ba6d98e579ca93d52950bd04c) |

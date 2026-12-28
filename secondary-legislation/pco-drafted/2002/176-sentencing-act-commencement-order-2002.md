@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60d97863b69fc263178e799f9b161382ba62e9fd/secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47075aa6f9e49bce06bf5d07279be16640b3ae77/secondary-legislation/pco-drafted/2002/176-sentencing-act-commencement-order-2002.md) | first version |  |

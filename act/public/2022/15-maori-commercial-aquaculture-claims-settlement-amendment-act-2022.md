@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18ef2dc3cacc71ec59034c4b7a41aaffa57c58c3/act/public/2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md) | first version |  |
+| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4d5ecffe19f18b137154fb85828f6a672c9bcf7/act/public/2022/15-maori-commercial-aquaculture-claims-settlement-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 April 2022: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1927611ecea0dafe13712f6b2824a06074ca11b5))
+- 12 April 2022: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/937fc084e923fe8bebdcf123c8b8f3aa88cb0cd8))

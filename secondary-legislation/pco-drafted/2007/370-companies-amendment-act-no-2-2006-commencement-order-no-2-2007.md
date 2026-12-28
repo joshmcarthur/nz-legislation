@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95b0571c5a24dc1c607a0e41994f950df085b525/secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/032fe8a72de250a1a4015e31e203513c4e077db9/secondary-legislation/pco-drafted/2007/370-companies-amendment-act-no-2-2006-commencement-order-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 February 2008: [Companies Amendment Act (No 2) 2006](../../../act/public/2006/62-companies-amendment-act-no-2-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/569363bbde74f91dd2f8af65ff8c9d8e5b8eccd7))
+- 29 February 2008: [Companies Amendment Act (No 2) 2006](../../../act/public/2006/62-companies-amendment-act-no-2-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22c72e3deb6727c761abf3f052aa13f4adcda780))

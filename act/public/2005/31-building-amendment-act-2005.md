@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53fec3a863452b8c9b40cc6e318e6ac51bb2fad1/act/public/2005/31-building-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53fec3a863452b8c9b40cc6e318e6ac51bb2fad1) |  |
-| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f03dc62723476877ad5a3d9882045cc2b26ca70/act/public/2005/31-building-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8293bacda25f33d405612cb5ef00ca3393d22f81..aa7417361669cceda9a6c61b94a2723203056132) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2706eb84b02a2c68fff9ccb17696ce039b39dcaa/act/public/2005/31-building-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2706eb84b02a2c68fff9ccb17696ce039b39dcaa) |  |
+| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac7b2022663d9a2343790f7d3de783bd69358d98/act/public/2005/31-building-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ada297195098c16f0a38b2a70d2026ce9c040d0..e4bcd16796e53da7919dc7fe944df55326038554) |
 
 ## What this law changed (2)
 
-- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f01e1b6daf3ecb58b49dadba052714530fb2221))
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa732cb582633868ff5a8b25e271cd25d27648d))
+- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9aad0d3b3d7ac4faf4c85382790f48cddb6cf80))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aead9edb38ed59c666d59d64128815cb9d59ad6b/act/public/2001/41-commerce-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aead9edb38ed59c666d59d64128815cb9d59ad6b) |  |
-| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bb52c8c7b3ba921223e9b0c773c25a647664f34/act/public/2001/41-commerce-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4bcacbc67939d2510ab96921c321c3e2d1462d2..dc508498d44a9af4cee90f5cdc566f15145a5ff4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7c39fafb05c147b1ea2effea5e43ae40321d0e1/act/public/2001/41-commerce-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d7c39fafb05c147b1ea2effea5e43ae40321d0e1) |  |
+| 7 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9924e7009341bcaf6c423b0a28bff16a4a697ce1/act/public/2001/41-commerce-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25a1d6f9f65daf89839465c86627fdd7c6d5feed..ec96659d6902ecb48fabe2470c9454499822a817) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e52288bbd555bdb56e7907482c853def569ccffb))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1da6aa5041a6c806fbb1d24cfc1aecc71ddafdd))

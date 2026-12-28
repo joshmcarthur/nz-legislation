@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f4aa5370addd683413eae3dbef812ea0ca772b9/secondary-legislation/pco-drafted/2011/400-summary-proceedings-electronic-transactions-rules-revocation-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b074ed73e6369a1d7c4dd7f015d7e56899cacad5/secondary-legislation/pco-drafted/2011/400-summary-proceedings-electronic-transactions-rules-revocation-order-2011.md) | first version |  |

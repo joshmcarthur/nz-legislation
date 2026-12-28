@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6786cd6b0f93990afb7436cf70e1bd94163f126a/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6786cd6b0f93990afb7436cf70e1bd94163f126a) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaa9a0513a036ff391e03f37418370b3c1e2a52d/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51684c1aa819b6f839084122cb385f3a1cf81bb6..c7871e063a7efe545dd7bc250a8d194e99596746) |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c963339c8c445d7e0cf7fd2b31f73722b2bfc59/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4c963339c8c445d7e0cf7fd2b31f73722b2bfc59) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b849aa156d74f36f991ea807c1208d28e23e70/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e1f62c55f4ba078fe173297245c44923538e3f7b..214a21ec200a92b00207329ffb6276a18695f5fb) |

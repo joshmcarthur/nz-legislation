@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f4b431d128231f99518603263559ee95861fada/secondary-legislation/pco-drafted/2011/161-electoral-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e9b0906ef5cb2721145a073dbbcd51ec5e7d9e6/secondary-legislation/pco-drafted/2011/161-electoral-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9a019fef0b2de494c50465b3c8666105b9a196))
+- 1 July 2011: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c230128f89fd7e2f429ba8ae7d4fbc31b5cff386))

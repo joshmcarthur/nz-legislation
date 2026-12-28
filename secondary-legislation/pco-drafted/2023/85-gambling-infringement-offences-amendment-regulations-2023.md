@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a74366fb7a5dda1cbc0bb73537b2f5c64f717c5/secondary-legislation/pco-drafted/2023/85-gambling-infringement-offences-amendment-regulations-2023.md) | first version |  |
+| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd2941d04ba8be2b06d46033f2c0516a9dcc12f2/secondary-legislation/pco-drafted/2023/85-gambling-infringement-offences-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2023: [Gambling (Infringement Offences) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/84-gambling-infringement-offences-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b99a6e450924dc7afb58dd4f355b2c98fa4f1f4))
+- 1 December 2023: [Gambling (Infringement Offences) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/84-gambling-infringement-offences-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/140007384006bb03ab39d9c0ed6b4910848d763e))

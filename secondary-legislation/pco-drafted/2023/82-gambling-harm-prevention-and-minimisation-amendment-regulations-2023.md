@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bda39a076ed1ce5d84510ed16c8ad549599183f/secondary-legislation/pco-drafted/2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md) | first version |  |
+| 18 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a260e54ab65ce630a24b20335faadc9ba70dfe7/secondary-legislation/pco-drafted/2023/82-gambling-harm-prevention-and-minimisation-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (3)
 
-- 15 June 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/879c15b81127505e2107872f5b25b0dcc8dc94db))
-- 1 September 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea270bc67e44743fdf5237c21d9fa3be02937d4))
-- 1 December 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e67f47293db443eb191967b5e07fca4346e31bc8))
+- 15 June 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42e81bd8bb6a6ebf29f01cd89bd640c95b729876))
+- 1 September 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aefff49284b59e0c546cef28e3ca7d6bfe2e0b7))
+- 1 December 2023: [Gambling (Harm Prevention and Minimisation) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/276-gambling-harm-prevention-and-minimisation-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e42a1f752817fdf9510d7d2856bcb7a4e459c8b))

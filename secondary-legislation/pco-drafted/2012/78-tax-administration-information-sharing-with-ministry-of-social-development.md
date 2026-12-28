@@ -1,6 +1,6 @@
 # Tax Administration (Information Sharing with Ministry of Social Development) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b44fa3f355a8e79d746a5017429ff6bede6062ac/78-tax-administration-information-sharing-with-ministry-of-social-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/78-tax-administration-information-sharing-with-ministry-of-social-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8bbcfb63d544212f9cba76a8a9df6fbcc216e767/78-tax-administration-information-sharing-with-ministry-of-social-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/78-tax-administration-information-sharing-with-ministry-of-social-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/78/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/78** · Ended on 31 August 2017. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b44fa3f355a8e79d746a5017429ff6bede6062ac/78-tax-administration-information-sharing-with-ministry-of-social-development.md) | first version |  |
+| 31 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bbcfb63d544212f9cba76a8a9df6fbcc216e767/78-tax-administration-information-sharing-with-ministry-of-social-development.md) | first version |  |

@@ -1,6 +1,6 @@
 # Electrical Wiremen's Registration Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e970114ee79083488eb022a436d0407b811116a/23-electrical-wiremens-registration-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/23-electrical-wiremens-registration-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e6d69a5da286d71141fb6ead3e3c2af06704ae9/23-electrical-wiremens-registration-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/23-electrical-wiremens-registration-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/23/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/279d8e68abc289efe79dee4fea3e0fd876de7be5/act/public/1925/23-electrical-wiremens-registration-act-1925.md) | first version |  |
+| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e966abeeb28c2dc054fcf891cf0609169047af/act/public/1925/23-electrical-wiremens-registration-act-1925.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7fb6bf0669c99c18ae5cb2dd756091db3856ee2/secondary-legislation/pco-drafted/2024/137-social-security-emergency-housing-amendment-regulations-2024.md) | first version |  |
+| 22 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c96521b3dc6ce1e1c6caf788de3849538ad7bcf/secondary-legislation/pco-drafted/2024/137-social-security-emergency-housing-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 August 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b43dc94a6083d80a71149f1653ff117e88bf47bd))
+- 26 August 2024: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e71759667531c9297a2e70d965864890a4c5e5))

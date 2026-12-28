@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a4a9603cd5c96c69443ae7c1933e5c56f9582bc/act/public/2006/75-crimes-intimate-covert-filming-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a4a9603cd5c96c69443ae7c1933e5c56f9582bc) |  |
-| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0af9d0014fca646b44aac1ba86dd79dfd42a1a4/act/public/2006/75-crimes-intimate-covert-filming-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e54dd6bf29ad57ac4ef424c075f8df89c071d99..cc3e5b294d5dae2f23b0bdee0d0f060947061d27) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b681434c4399e7fbfd4aa8e2f6d0eaaf7ce3048/act/public/2006/75-crimes-intimate-covert-filming-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b681434c4399e7fbfd4aa8e2f6d0eaaf7ce3048) |  |
+| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a63a78baa9c4f3a02a311057b228cfa9ea80177/act/public/2006/75-crimes-intimate-covert-filming-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8589b585fbc3d2f0ae636559056f033c4b3f627a..0d429452655ff393e69f910464f10d7b3d47aeed) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8a6c2c92c33144e773ed2dff6ee7d255a5ffef))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))

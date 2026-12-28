@@ -1,6 +1,6 @@
 # Community Work Centre (Princes Street (Hawera)) Notice 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fcfdb14ba8b139e083b9e8415599e38933781d5d/375-community-work-centre-princes-street-hawera-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/375-community-work-centre-princes-street-hawera-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/375/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4c22ff79121910fc234bf35f4ecf8f7bbd91001/375-community-work-centre-princes-street-hawera-notice-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/375-community-work-centre-princes-street-hawera-notice-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/375/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/375** · Ended on 16 February 2017. Not on `main` · Department of Corrections
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcfdb14ba8b139e083b9e8415599e38933781d5d/375-community-work-centre-princes-street-hawera-notice-1998.md) | first version |  |
+| 16 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4c22ff79121910fc234bf35f4ecf8f7bbd91001/375-community-work-centre-princes-street-hawera-notice-1998.md) | first version |  |

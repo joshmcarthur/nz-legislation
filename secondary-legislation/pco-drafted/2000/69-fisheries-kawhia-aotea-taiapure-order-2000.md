@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23a0dc588a34dfc3a477d95625f371803d415bdb/secondary-legislation/pco-drafted/2000/69-fisheries-kawhia-aotea-taiapure-order-2000.md) | first version |  |
+| 12 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cf13b30d596327e10cb47b0a95698106a173177/secondary-legislation/pco-drafted/2000/69-fisheries-kawhia-aotea-taiapure-order-2000.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6efbe122ded3e40715c0b59a4ae646e49eda1d57/secondary-legislation/pco-drafted/2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md) | first version |  |
+| 26 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3211e2ab778d14c7be2fcb41e50c4a84423edaba/secondary-legislation/pco-drafted/2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c008a73a1e9eaa9013a98048e3d3c605f334e29))
+- 5 November 2020: [Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008](../../../secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eded318583a61bcdbf74cab06e9c0b6f6ae241f9))

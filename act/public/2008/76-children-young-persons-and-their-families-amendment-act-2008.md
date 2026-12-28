@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 | [Children, Young Persons, and Their Families Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/79-children-young-persons-and-their-families-amendment-act-2008-commencement-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/957bdc107cd2aa68459932064d6d4f463dfa9e88/act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/957bdc107cd2aa68459932064d6d4f463dfa9e88) |  |
-| 16 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ccdf2f13b7ca8d6b3b4d5b354615d12acbf614/act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58e2ed789c9a839016fe8dd397de633a9e237eda..b39a93e5267b2df683fbb220d1fff408af765438) |
+| 18 May 2009 | [Children, Young Persons, and Their Families Amendment Act 2008 Commencement Order 2009](../../../secondary-legislation/pco-drafted/2009/79-children-young-persons-and-their-families-amendment-act-2008-commencement-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cb09d9c365c05c6ec302e1841e3ec5472d7e36b/act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cb09d9c365c05c6ec302e1841e3ec5472d7e36b) |  |
+| 16 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43946e1338285cfbf61601d8291bfaaab30bfecd/act/public/2008/76-children-young-persons-and-their-families-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/918f4933e0baf36af19aa7111ed36c3128b87f09..a4c975871b7ba0e4dbc06f7a8181e57819297d72) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/769349b60598580a60880b65374d9c191e6dcc70))
+- 18 May 2009: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16f993a936a9528d19e075d76a129e846aab7669))

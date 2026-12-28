@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/906a1e8715b5f9a51ce46ff5bfc2ea947b66bc34/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/906a1e8715b5f9a51ce46ff5bfc2ea947b66bc34) |  |
-| 6 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcb1dcb134db1bc2da0d2abb17fd6992df2c02b9/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce4dbe6a712e7899e448b96c25f9b1a45d363a76..f90d20046f4a207231357419539bf0ece1d67f2e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c4b67bf4210f30640f0b6e0c82612d7989ad964/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c4b67bf4210f30640f0b6e0c82612d7989ad964) |  |
+| 6 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/593153ac31c46ba5d4d5d082b59220b7017c71d9/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0b13d1a4870d824a29980b0751d5613831890e5..e3009c0697867a96816c8d6e88c5ba8b5643819a) |

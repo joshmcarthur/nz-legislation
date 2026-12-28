@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01bef60140e5220e69300591046a266937e06018/secondary-legislation/pco-drafted/2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83b89e86504cfaf51d64bbecf77f85394bf9d0fa/secondary-legislation/pco-drafted/2022/224-united-nations-sanctions-yemen-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d184958411723a4dab4012fac4a058b63c8e4e86))
+- 1 September 2022: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/662f386efd3c2dc5e9309f86e0bdfe1e18964101))

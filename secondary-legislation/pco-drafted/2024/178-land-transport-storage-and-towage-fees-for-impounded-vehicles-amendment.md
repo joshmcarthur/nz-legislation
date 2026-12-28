@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/107960036b5f5cbc51524f5f1b4ac863f578cdc7/secondary-legislation/pco-drafted/2024/178-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/107960036b5f5cbc51524f5f1b4ac863f578cdc7) |  |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec30d572e2c689be4977574e3ce6a9c045e43367/secondary-legislation/pco-drafted/2024/178-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99588f4cd7f6dbe6f4947038579565743181252e..8745e5bac72a4bab33592d5f2f23d73179e15db5) |
+| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a99a30054b4470d74b5c5489ef8235d9d8291c77/secondary-legislation/pco-drafted/2024/178-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a99a30054b4470d74b5c5489ef8235d9d8291c77) |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd60ecfa1b3b18839b6802aa119be8e8dcab2ec3/secondary-legislation/pco-drafted/2024/178-land-transport-storage-and-towage-fees-for-impounded-vehicles-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f608fe9b5ae43be590d5223917ac9088262cd0e..085005d34f1d513049f1eee6f0db5ddf1bbac567) |
 
 ## What this law changed (1)
 
-- 1 October 2024: [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ae2f651bef66c93defc7f05057fb49435026756))
+- 1 October 2024: [Land Transport (Storage and Towage Fees for Impounded Vehicles) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/85-land-transport-storage-and-towage-fees-for-impounded-vehicles-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b3ac3832cfae5d3c8b439404e6d5acb06e993d0))

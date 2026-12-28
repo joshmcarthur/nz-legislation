@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb7507257e8219d46a96b60b88a8ac47751a91c8/secondary-legislation/pco-drafted/2003/257-health-and-safety-in-employment-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cb3f1e62c0f7e8612e4f6d2df6f09b342014d2b/secondary-legislation/pco-drafted/2003/257-health-and-safety-in-employment-amendment-regulations-2003.md) | first version |  |

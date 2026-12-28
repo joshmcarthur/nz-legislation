@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dd79ea11b7d6104d53fe819eed0ceeacbc58bcb/secondary-legislation/pco-drafted/2007/159-takeovers-code-offers-unconditional-as-to-level-of-acceptance-exemption.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6439e6c5025dcbbc8d96ff41c82eecb09266c2f/secondary-legislation/pco-drafted/2007/159-takeovers-code-offers-unconditional-as-to-level-of-acceptance-exemption.md) | first version |  |

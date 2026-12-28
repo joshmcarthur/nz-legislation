@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/729a806016411e762b0fb2f3bc93ea9777007e9f/secondary-legislation/pco-drafted/2025/19-accident-compensation-experience-rating-regulations-2025.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77ba4cbba4fdb5e21a806084c007bddd5c569e44/secondary-legislation/pco-drafted/2025/19-accident-compensation-experience-rating-regulations-2025.md) | first version |  |

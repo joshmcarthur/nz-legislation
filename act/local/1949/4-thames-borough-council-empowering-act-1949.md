@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24684b28466c7f9692af4a90c53e215fca69250d/act/local/1949/4-thames-borough-council-empowering-act-1949.md) | first version |  |
+| 12 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb739613d12c710be3c3828a636870723b4f38d8/act/local/1949/4-thames-borough-council-empowering-act-1949.md) | first version |  |

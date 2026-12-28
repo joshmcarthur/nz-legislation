@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5ab8a0c8723eed08911a660935436b43a85d5af/secondary-legislation/pco-drafted/2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md) | first version |  |
+| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98b11f411dcf61396b15c840101b255e2e1535a3/secondary-legislation/pco-drafted/2022/286-customs-and-excise-rules-of-origin-for-rcep-goodsharmonised-system-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2023: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8dce563710bd45ae733dfd00ab23940c42ca65))
+- 1 January 2023: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efb0e5744f82893fd3ab48375e822e7966994e09))

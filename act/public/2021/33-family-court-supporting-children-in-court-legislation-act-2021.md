@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5161a661d8c2bcabcc5f46c9fc2769c2d04a6394/act/public/2021/33-family-court-supporting-children-in-court-legislation-act-2021.md) | first version |  |
+| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8161d96fae7ff6b22949f0623903d1bac95a00c/act/public/2021/33-family-court-supporting-children-in-court-legislation-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 August 2023: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5e670b203fb6f45816155494baa987befc9fedf))
-- 16 August 2023: [Family Dispute Resolution Act 2013](../../../act/public/2013/79-family-dispute-resolution-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d0bdc5886826cd2851e1b6f5c308c9f3a34b0d4))
+- 16 August 2023: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67cd9220e141dfad0073c0454a235cd0544a0337))
+- 16 August 2023: [Family Dispute Resolution Act 2013](../../../act/public/2013/79-family-dispute-resolution-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23cfc2d514540947eee293aabddaa677cb973dd8))

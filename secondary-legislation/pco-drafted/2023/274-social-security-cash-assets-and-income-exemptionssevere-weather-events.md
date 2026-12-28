@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/921b8c6bec3fcfb555d71bcc2b72c712e28ad3fd/secondary-legislation/pco-drafted/2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2404331f01d2008c1aa3488f7556ea0a905922d/secondary-legislation/pco-drafted/2023/274-social-security-cash-assets-and-income-exemptionssevere-weather-events.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 November 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/777528fcefa8856efa1022ff169b3f17864deb36))
+- 6 November 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67e858bbb26861f298c825874b0818393189f0eb))

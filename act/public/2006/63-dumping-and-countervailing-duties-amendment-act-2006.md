@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c3f19ffae2a8768487fa269f5bf1c6a9b6f4ca7/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c3f19ffae2a8768487fa269f5bf1c6a9b6f4ca7) |  |
-| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bd06ed83dc250e6b15a8a1cab5cc1b6db436007/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/733f771988c32b8c8da85b382ff4751eaf143c2c..98456f997df4e8c5c3bc2d1081499f4e13fe46c8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6df1aa055d2425645e989b140164a0dd08f92343/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6df1aa055d2425645e989b140164a0dd08f92343) |  |
+| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03dcdfeebea628edc745e2534eb51e68d17fa83d/act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35135bfbb8e251fae0aebb8058e41b2a5eb2ee24..4a2b21aaa7ac1af4873b58316ce584d374c2542c) |
 
 ## What this law changed (1)
 
-- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0633164d0920379edf7cea3b37e676386ba8bcd8))
+- 22 November 2006: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c00058f3480f6c0a6b71ccbb0d0ef747e93a13))

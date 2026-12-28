@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a54cfd400075cb46907b16c187e388f4cdf20a91/secondary-legislation/pco-drafted/2012/174-corrections-mount-eden-prison-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/057df3aa4b6cd5921002b0dff63e946fa29e16a1/secondary-legislation/pco-drafted/2012/174-corrections-mount-eden-prison-notice-2012.md) | first version |  |

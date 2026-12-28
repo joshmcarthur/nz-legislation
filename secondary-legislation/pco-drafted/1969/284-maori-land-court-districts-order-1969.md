@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4db428931f623eb28490967e6327421de4205669/secondary-legislation/pco-drafted/1969/284-maori-land-court-districts-order-1969.md) | first version |  |
+| 7 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d26e89219d95979a92127e1ab6cf72992f2b87b2/secondary-legislation/pco-drafted/1969/284-maori-land-court-districts-order-1969.md) | first version |  |

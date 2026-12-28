@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ed7d152e2a3531a842b728d5208295a3fec6671/secondary-legislation/pco-drafted/2009/330-diplomatic-privileges-ctbto-prepcom-amendment-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67b410c17d63d6fd87df7ac338f7c99d6a6567a4/secondary-legislation/pco-drafted/2009/330-diplomatic-privileges-ctbto-prepcom-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2009: [Diplomatic Privileges (CTBTO PrepCom) Order 2000](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bee4f1a862776118a2b88c52501ff264a4256785))
+- 26 November 2009: [Diplomatic Privileges (CTBTO PrepCom) Order 2000](../../../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e93c3cd5a2b027a6aa6a4f4fc10be5e5620908a))

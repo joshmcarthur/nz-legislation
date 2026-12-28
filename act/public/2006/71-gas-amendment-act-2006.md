@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e27acc38ef44a1b8f4f3e452c533fbe9cad59486/act/public/2006/71-gas-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e27acc38ef44a1b8f4f3e452c533fbe9cad59486) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a191cc0dbe0275fedcc7189dca25854f77836aa/act/public/2006/71-gas-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a191cc0dbe0275fedcc7189dca25854f77836aa) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2043591d49bc0cb63a8749bf6dafbb238f70010a..a69fc1a0903a0441d6116151e78647d5d46a0697) |
-| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f579e4b16e1257d478ab23a21406804f2360894b/act/public/2006/71-gas-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30c94b8bb072bd4fcc999e87c9c66ebf5096a7e6..a69fc1a0903a0441d6116151e78647d5d46a0697) |
+| 4 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcf1bce9ebe583193e73cce3fde966ccf4548656/act/public/2006/71-gas-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcf1bce9ebe583193e73cce3fde966ccf4548656) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/897de0f53b25dd1685823c0a5773c21da6f21ef1/act/public/2006/71-gas-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/897de0f53b25dd1685823c0a5773c21da6f21ef1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9ade44a06995e132f9c543c416c4be3d1aabc9c..0fea829c843aeaee97784f06985168db5dd520d2) |
+| 4 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12d3b06065524120531d87ff0300b2192fef23d8/act/public/2006/71-gas-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b19af5d193df40835a37bbdb63c91db00311e25..0fea829c843aeaee97784f06985168db5dd520d2) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09a13e9a1659db741a35f9585c93cdb0966d6626))
-- 4 May 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9523ff657af00124e90525e9ef5cc7c10e72a242))
-- 4 May 2010: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e41de6b3369c3edf5d0f62c59200bd83e0e40d74))
+- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98b64735bbca8e62d639f41c76a53d52929f3a4a))
+- 4 May 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ec4be89b47cdbc6bb75670f906e30340b9a538a))
+- 4 May 2010: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34b36670172233aabe450d491d26daeb3054225a))

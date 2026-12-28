@@ -1,6 +1,6 @@
 # Registration of Electors Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/308f41f878b0edc5268931afc61500ba41aea7d7/80-registration-of-electors-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/80-registration-of-electors-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f990e9f3db436796e23817c21369e141208781b9/80-registration-of-electors-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/80-registration-of-electors-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/80/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 80** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b22d5e02c7ba7e7dc22dd69ee253510001d2b6ec/act/public/1866/80-registration-of-electors-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a067c2a27e1d7d6d61b984638f04eb02efdb92c3/act/public/1866/80-registration-of-electors-act-1866.md) | first version |  |

@@ -1,6 +1,6 @@
 # Biosecurity (Notifiable Organisms) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8cae12f5c3ca33e008356a15f0ecc28c96274f52/320-biosecurity-notifiable-organisms-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/320-biosecurity-notifiable-organisms-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/320/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4d0a9f2631c562bfec0b78e693a4eefb26f4152/320-biosecurity-notifiable-organisms-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/320-biosecurity-notifiable-organisms-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/320/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/320** · Ended on 23 September 2010. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cae12f5c3ca33e008356a15f0ecc28c96274f52/320-biosecurity-notifiable-organisms-order-2006.md) | first version |  |
+| 23 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4d0a9f2631c562bfec0b78e693a4eefb26f4152/320-biosecurity-notifiable-organisms-order-2006.md) | first version |  |

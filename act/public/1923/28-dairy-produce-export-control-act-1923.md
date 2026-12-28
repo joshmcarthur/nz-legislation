@@ -1,6 +1,6 @@
 # Dairy-produce Export Control Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5e4e8331386a112282eca5e427e2331d50da108/28-dairy-produce-export-control-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/28-dairy-produce-export-control-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/98b409b77743d2666980fbbb8c9648c358bf1bcd/28-dairy-produce-export-control-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/28-dairy-produce-export-control-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/28/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13dc84fa1d25c977ec6d33bd76c0f74100999672/act/public/1923/28-dairy-produce-export-control-act-1923.md) | first version |  |
+| 28 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70f67ee39216750e0b41b0d7cfdef25d172d6e7e/act/public/1923/28-dairy-produce-export-control-act-1923.md) | first version |  |

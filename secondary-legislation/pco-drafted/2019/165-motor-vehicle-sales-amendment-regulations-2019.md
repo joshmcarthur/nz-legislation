@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d628a6861d163ae10b6a4404040aa63774e3a58/secondary-legislation/pco-drafted/2019/165-motor-vehicle-sales-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e22da4c97259ab8a39c8e7d526fc4b2e3e1069b/secondary-legislation/pco-drafted/2019/165-motor-vehicle-sales-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 September 2019: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac9862abdef52c34c6ced978834430e1462e776b))
+- 2 September 2019: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/894775b734e741e01c31d13ec1114b325854e211))

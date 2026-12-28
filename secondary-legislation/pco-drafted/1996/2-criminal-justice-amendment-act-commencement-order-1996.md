@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1acd56049c495ddba0953d26da2f3180140a740/secondary-legislation/pco-drafted/1996/2-criminal-justice-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce1fc330152afca126ff267a491697e5e7ecb560/secondary-legislation/pco-drafted/1996/2-criminal-justice-amendment-act-commencement-order-1996.md) | first version |  |

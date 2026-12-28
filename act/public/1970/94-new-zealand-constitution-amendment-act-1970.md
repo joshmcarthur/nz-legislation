@@ -1,6 +1,6 @@
 # New Zealand Constitution Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/feb436169246c3721ed1ad3bb855e17e2dab1151/94-new-zealand-constitution-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/94-new-zealand-constitution-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/641c87871dd7dbe033d5998d0555225968f0460f/94-new-zealand-constitution-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/94-new-zealand-constitution-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/94/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 94** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1407d77111abd0f6f74d29f440fcf94916f87084/act/public/1970/94-new-zealand-constitution-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af8e1210fbf98f23027ba6a386b96bed56bff74e/act/public/1970/94-new-zealand-constitution-amendment-act-1970.md) | first version |  |

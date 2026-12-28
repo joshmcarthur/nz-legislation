@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa8b438bde09eed9a6efae1d292055f086d0929/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa8b438bde09eed9a6efae1d292055f086d0929) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e0555b71cc5a6cb394624808298e03c5787d06a/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f3fce3ce3653d9d394d2a7335d091e44cb91545..6c1629764f3a72e37e67090d3b1e5bcadb741d79) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7725bafa3e4d3a8d635d11f3faa3e6d569a40252/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7725bafa3e4d3a8d635d11f3faa3e6d569a40252) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dc009ba7a82cf4850aaafccd56b28065f3bfea6/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a2fab4a64bdefa62e6c390d27f8a022bb6c6cc0..7a1a25b2963318e64adf4d254e4d3d1189189a77) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9effd69db15d20ea1052913a5f6c856fb3fa322))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))

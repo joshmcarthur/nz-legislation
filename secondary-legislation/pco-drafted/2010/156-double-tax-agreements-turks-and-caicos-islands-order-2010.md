@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a3ad32ec957a2671a7165be6cd7c35bc5b29f63/secondary-legislation/pco-drafted/2010/156-double-tax-agreements-turks-and-caicos-islands-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21b83de05105728eeb91813631b01691c4e33207/secondary-legislation/pco-drafted/2010/156-double-tax-agreements-turks-and-caicos-islands-order-2010.md) | first version |  |

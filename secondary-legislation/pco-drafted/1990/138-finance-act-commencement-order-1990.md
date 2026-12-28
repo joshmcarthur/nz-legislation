@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cbe0a4cd4c84fbc6c76d1f6b5b6406d26b7c667/secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6745dfa90e627c5c72649f1e4fc999ae8d180129/secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md) | first version |  |

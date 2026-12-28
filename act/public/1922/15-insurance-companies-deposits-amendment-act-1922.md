@@ -1,6 +1,6 @@
 # Insurance Companies’ Deposits Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d32246156aec6ec3c1a67bdf5486b28cebc073f/15-insurance-companies-deposits-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/15-insurance-companies-deposits-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aff54464ce28af653c332b905d98d994c18c5a34/15-insurance-companies-deposits-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/15-insurance-companies-deposits-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/15/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8f64bef92fef3b1e36e3ad159b4361671568c61/act/public/1922/15-insurance-companies-deposits-amendment-act-1922.md) | first version |  |
+| 28 September 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59f9f3498bdfe136abd4af4cae0a60621aa4a4a1/act/public/1922/15-insurance-companies-deposits-amendment-act-1922.md) | first version |  |

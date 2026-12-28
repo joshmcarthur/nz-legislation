@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97b7761cda0a42a54427c8449aed54e9b1d589e1/secondary-legislation/pco-drafted/1969/278-university-of-otago-school-of-anatomy-order-1969.md) | first version |  |
+| 19 December 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2505824cf5820cc545cb25693a561dae510a6421/secondary-legislation/pco-drafted/1969/278-university-of-otago-school-of-anatomy-order-1969.md) | first version |  |

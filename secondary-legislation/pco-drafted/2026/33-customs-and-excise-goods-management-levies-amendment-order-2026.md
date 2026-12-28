@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4351acb3f5f36c694e8f90ec083bb97c61e293fb/secondary-legislation/pco-drafted/2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f29bc1da12089470af34fbea4d5c296fb5cd6ff/secondary-legislation/pco-drafted/2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2026: [Customs and Excise (Goods Management Levies) Order 2025](../../../secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c38c906e9011409f937d6fb8cfd172d8c2db466))
+- 31 March 2026: [Customs and Excise (Goods Management Levies) Order 2025](../../../secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60f1552baea77c74131fcfe009abc97d16588bbe))

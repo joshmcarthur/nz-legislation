@@ -1,6 +1,6 @@
 # Juries Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bf95f8b257691a510ccfc5362006c804938178c/36-juries-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/36-juries-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05e79b2fba119366af23849ca9f33ed48d2299ea/36-juries-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/36-juries-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/36/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ed0b36a0854b89b8badf0a8ceae648cdb76918d/act/public/1966/36-juries-amendment-act-1966.md) | first version |  |
+| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc150896512b7e06993ba6bec228e056c41d8ab0/act/public/1966/36-juries-amendment-act-1966.md) | first version |  |

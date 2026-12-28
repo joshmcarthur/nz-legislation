@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1c21591b08cb6e70b6aa1364097b3d36b902e14/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) | first version |  |
+| 8 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbf98f00621d15f93fa72ae2e1aa70b04af7b5ce/secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) | first version |  |

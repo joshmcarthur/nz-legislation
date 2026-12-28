@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59a7f1de5bafddb34fa35ad98880092ae84e0c94/act/public/1932/24-reserves-and-other-lands-disposal-act-1932.md) | first version |  |
+| 1 April 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fca211d498429ae09e70605fd85f3e00fb9994b5/act/public/1932/24-reserves-and-other-lands-disposal-act-1932.md) | first version |  |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1912](../../../act/public/1912/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c647fcc29beb3a829787d20bc231e714a8f01c63))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be79c17b8994417ed1308c837c14bb44ce252a9d))
-- 3 September 2007: [Reserves and Other Lands Disposal Act 1926](../../../act/public/1926/62-reserves-and-other-lands-disposal-act-1926.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c891e16a511ae982377b4e1230a28057dc365b15))
+- 3 September 2007: [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1912](../../../act/public/1912/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/743f1e8ce117098805005f2d3c90626fd9fff99c))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d89fe7f3a8d5cf987ab4abd69994792abf2bc27f))
+- 3 September 2007: [Reserves and Other Lands Disposal Act 1926](../../../act/public/1926/62-reserves-and-other-lands-disposal-act-1926.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eebba0dd8440b1dd5d032f86b2cc8ef17159722))

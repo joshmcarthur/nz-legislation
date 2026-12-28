@@ -1,6 +1,6 @@
 # Health Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/37e149150ae8c54ba3f63d69f7de8112e07fe87e/68-health-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/68-health-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/461f63e9db8c4db9883fce48b62916ba111917f8/68-health-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/68-health-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/68/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 68** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/765bb1b2c42d0391fcfc5b91b38564e66a502f0c/act/public/1958/68-health-amendment-act-1958.md) | first version |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5750685b72738117e0232a4528db7faf2488a2c8/act/public/1958/68-health-amendment-act-1958.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75c575918a2c06ccb7c3bb7b87d42527d60e1a78))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))

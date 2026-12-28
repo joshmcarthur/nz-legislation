@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab568463536051252018530657e5f1b92102dbde/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab568463536051252018530657e5f1b92102dbde) |  |
-| 1 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c78f90613e585b84470e7701c51d0ee1d9ff1827/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdabb97810b266c1ba47aa4a8192085a90a4d2ef..458dc8bf1369af658654335f3ccbb48d9ab21b13) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b41bed0027f82dcef96a6c7a537d6f077613a8e/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b41bed0027f82dcef96a6c7a537d6f077613a8e) |  |
+| 1 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4c605f12706bb60233e44a0246e2ec1a96e40c/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbb50d850a02e7e512a1ff7be3e78b7c0cd78961..4ac0519fc61056a5a55a993f297579e6e1621c88) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8a6c2c92c33144e773ed2dff6ee7d255a5ffef))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7eda896b399f879fe42df8ef6b5f45969af0be1c/secondary-legislation/pco-drafted/2026/77-resource-management-national-environmental-standards-for-electricity.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecbbbf0f40129bf6067d44249ae42da4fa0c9b6e/secondary-legislation/pco-drafted/2026/77-resource-management-national-environmental-standards-for-electricity.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [Resource Management (National Environmental Standards for Electricity Network Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ffe484574a57c33af7ae094a2a078b16a7a493))
+- 7 May 2026: [Resource Management (National Environmental Standards for Electricity Network Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/397-resource-management-national-environmental-standards-for-electricity.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/155d5fa79552e4ddc01618b7fbb9f814878e16e2))

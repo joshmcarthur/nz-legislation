@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a6c55299c139e974974d56fc0e092bc1e0e03e2/secondary-legislation/pco-drafted/2026/190-search-and-surveillance-visual-trespass-surveillance-agency-approval-order-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcd5336e6906218c5ba69e95cadacfa6973a2a9e/secondary-legislation/pco-drafted/2026/190-search-and-surveillance-visual-trespass-surveillance-agency-approval-order-2026.md) | first version |  |

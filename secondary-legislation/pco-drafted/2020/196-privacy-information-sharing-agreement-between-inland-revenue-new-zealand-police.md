@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d420fefa5d90d1a040f6d19c68aef479e6d82a48/secondary-legislation/pco-drafted/2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5138d502ba59b678b40010508574104371458a02/secondary-legislation/pco-drafted/2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3193ba628153dd43af36fb7bdbbde08a621e603/secondary-legislation/pco-drafted/2025/245-financial-markets-conduct-financial-adviceuk-pension-transfers-exemption-notice.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/961d20e678afb5611411522d3468576947dd2580/secondary-legislation/pco-drafted/2025/245-financial-markets-conduct-financial-adviceuk-pension-transfers-exemption-notice.md) | first version |  |

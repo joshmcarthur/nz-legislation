@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4636a08b168be2201034c8b885c2b5c74fd8839f/secondary-legislation/pco-drafted/1994/270-mercantile-law-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b2709b1f502c7430b8cc32ffb3b2338994bfbb9/secondary-legislation/pco-drafted/1994/270-mercantile-law-amendment-act-commencement-order-1994.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82db308ebf30ea5ab33776e3362c1b98bca926fe/act/public/2013/137-unsolicited-electronic-messages-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2087a96f4590d80909626ae9fc8c5e0abcefc90d/act/public/2013/137-unsolicited-electronic-messages-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Unsolicited Electronic Messages Act 2007](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13b5d908a9f7a5de4aeb5fc1e11fc7b6923504b9))
+- 5 December 2013: [Unsolicited Electronic Messages Act 2007](../../../act/public/2007/7-unsolicited-electronic-messages-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3910592b4ddc909a6a7182519dbb97899875030b))

@@ -1,6 +1,6 @@
 # New River Harbour Reclamation Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/50270b55be88d6987ccf8f238682c7f30b100b50/16-new-river-harbour-reclamation-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/16-new-river-harbour-reclamation-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/16/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dff84474a726fbf895b660f91220aae1670fdd49/16-new-river-harbour-reclamation-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/16-new-river-harbour-reclamation-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/16/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 16** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f99839912060bbf5999e8bc05301e608448ff487/act/local/1902/16-new-river-harbour-reclamation-act-1902.md) | first version |  |
+| 26 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/506d87d8da139cfb5db757e416f4a5f3c8d3f453/act/local/1902/16-new-river-harbour-reclamation-act-1902.md) | first version |  |

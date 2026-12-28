@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67498090abb0c08d632bcb701b2cc517a3826062/secondary-legislation/pco-drafted/2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39c25ea808f734b879f8ae99ff77fec07a33e5d2/secondary-legislation/pco-drafted/2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bdd6ce01c390306fc09f75b59d3a7b801443ce4))
+- 1 July 2013: [Motor Vehicle Sales Regulations 2003](../../../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36f8c05724bfaf87764782af149cd79142df0346))

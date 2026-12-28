@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60350b2d52e11223fc21c2cb2a29c30c2ef4761a/secondary-legislation/pco-drafted/2017/64-health-and-safety-in-employment-amendment-regulations-2017.md) | first version |  |
+| 10 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8414ee22c1bf3f794b158f37ea70237162896273/secondary-legislation/pco-drafted/2017/64-health-and-safety-in-employment-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37abe52483eaf52200b2d2a296a4d3905b1a141f))
+- 15 May 2017: [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5b85bce7ddeb091a9b074a65453313307a9f43e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d489dff3151e7c7a891e8d83aee4308b3b9a9b65/secondary-legislation/pco-drafted/2026/129-marriage-fees-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40802537945fcd5fa045f43f34e87988e4259094/secondary-legislation/pco-drafted/2026/129-marriage-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 June 2026: [Marriage (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a699cf6369b7a1ae9874c87cdb1046a0b7d891c5))
+- 18 June 2026: [Marriage (Fees) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/186-marriage-fees-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56c80f8281ab4cad0d4fe798fb421ad18e96ee35))

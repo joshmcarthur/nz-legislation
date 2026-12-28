@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e580748a41705db9a9f61e6f3abb32db44d74e0/secondary-legislation/pco-drafted/2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |
+| 27 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18b0109813adda26945e2513dc34726089e937b2/secondary-legislation/pco-drafted/2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2009: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5df8de7e2e532dc8dd3bc03d41dda8f599c953e))
+- 31 March 2009: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1708a3343650dd838bfd0cc8fd31c4071a5cf87f))

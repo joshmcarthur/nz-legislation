@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7198b94649ef0685d0820eaa92f9528cb44089b5/secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md) | first version |  |
+| 18 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18c89e3c66c9fc348054cabec63693dbc964e977/secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md) | first version |  |

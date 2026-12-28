@@ -1,6 +1,6 @@
 # Canterbury College and Canterbury Agricultural College Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6fe6b571b1e4976a1178c2862ab3e094b0e78a70/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/726b81a913ff2ca94b16816ad275b152f339d061/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/8/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dfe77c0dff3b06c81e4903f0a8b846fba8a922a/act/local/1922/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) | first version |  |
+| 9 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b44e4bb2752833802ee7e2fc3a3d2d711361131/act/local/1922/8-canterbury-college-and-canterbury-agricultural-college-amendment-act-1922.md) | first version |  |

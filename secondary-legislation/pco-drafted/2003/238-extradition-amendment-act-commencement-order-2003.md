@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/503cc72c06cd052b95f824759260ab1a65094030/secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc58c049e9ed64a2ec182e3258a01228a2152840/secondary-legislation/pco-drafted/2003/238-extradition-amendment-act-commencement-order-2003.md) | first version |  |

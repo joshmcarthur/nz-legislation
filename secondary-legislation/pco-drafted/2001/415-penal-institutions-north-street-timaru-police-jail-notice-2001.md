@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/086c4e36db7ebef6e34fd1ceb9c7962f2a490ea3/secondary-legislation/pco-drafted/2001/415-penal-institutions-north-street-timaru-police-jail-notice-2001.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66f5bbd8de1189144769a94545b63e42b0654d85/secondary-legislation/pco-drafted/2001/415-penal-institutions-north-street-timaru-police-jail-notice-2001.md) | first version |  |

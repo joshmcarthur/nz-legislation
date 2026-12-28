@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5712adce2f74d46b0efdd11c5f2dc2ac2ab0409/act/provincial/1874/440-caledonian-society-of-otago-incorporation-ordinance-1874-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af83c0265588e6840d0f7be10a2d25df07095151/act/provincial/1874/440-caledonian-society-of-otago-incorporation-ordinance-1874-o.md) | first version |  |

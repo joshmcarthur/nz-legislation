@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ad3f0144d1416ff5b821f966d710d070b36b425/secondary-legislation/pco-drafted/2010/154-double-tax-agreements-st-christopher-and-nevis-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ae5824515ab6a0dc89e394b3893d8f8ceec0dc/secondary-legislation/pco-drafted/2010/154-double-tax-agreements-st-christopher-and-nevis-order-2010.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ef7cec828b653d2146df993cc806d5bc18bdc9/secondary-legislation/pco-drafted/2022/123-land-transport-road-user-amendment-rule-2022.md) | first version |  |
+| 13 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6046ba475e961ce186c80bc482e3e90176e23b8b/secondary-legislation/pco-drafted/2022/123-land-transport-road-user-amendment-rule-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 May 2022: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8539386cd23c999d3115dbec12cf155a7c91e7c5))
+- 19 May 2022: [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfa50de5f0f3b05073c315144956c15aadf470ea))

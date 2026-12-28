@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb641f883dbb3030d8e44f337aa939df180ab5cd/secondary-legislation/pco-drafted/1983/284-land-transfer-amendment-act-commencement-order-1983.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6700ead1c6ce5171be40a3f426f64b55688509d/secondary-legislation/pco-drafted/1983/284-land-transfer-amendment-act-commencement-order-1983.md) | first version |  |

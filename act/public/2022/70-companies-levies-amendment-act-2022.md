@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1dfd5ebdb8107dcb26c35049fd9cc9c1853b3c1/act/public/2022/70-companies-levies-amendment-act-2022.md) | first version |  |
+| 28 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/495310aaa30fc46ffa8f383d7b02ddc09c2f04a9/act/public/2022/70-companies-levies-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e553826de49205757ec2a67ca0fd256e890535f))
+- 29 November 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/366b24bb9c2f5f31e95eb44a7aca123b652bd09c))

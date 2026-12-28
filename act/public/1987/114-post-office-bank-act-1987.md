@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95a3c414b38989d6f59b4c987045b69a30b841d7/act/public/1987/114-post-office-bank-act-1987.md) | first version |  |
+| 22 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4ff429410cfca49b8138768a4d954842e4de689/act/public/1987/114-post-office-bank-act-1987.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f68003791f3a295ca7c3f07cfc722799d19a95e4))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))

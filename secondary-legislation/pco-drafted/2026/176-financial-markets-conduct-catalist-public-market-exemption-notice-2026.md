@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277a8ad26a12c18b3f964f6c30d507afad2bc7cd/secondary-legislation/pco-drafted/2026/176-financial-markets-conduct-catalist-public-market-exemption-notice-2026.md) | first version |  |
+| 15 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5feaabc382ff7f4b1ca13d2a550fc1665bf60691/secondary-legislation/pco-drafted/2026/176-financial-markets-conduct-catalist-public-market-exemption-notice-2026.md) | first version |  |

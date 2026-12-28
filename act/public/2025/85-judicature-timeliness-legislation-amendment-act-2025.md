@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bc3856a56617ccddb2daf93b6409f093610de3d/act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md) | first version |  |
+| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1695959e45faa61baac46c34b09a8f4f48f5796/act/public/2025/85-judicature-timeliness-legislation-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 February 2026: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9075d85ed76697538debce94347baeaa889d6db))
-- 1 February 2026: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecad615cc2cab14ce254f1402ced96ba8d0f1518))
-- 1 February 2026: [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34772338a1919631ee2453457f8403feca79b219))
-- 1 February 2026: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c5707c511218ab0164e8c0ac74674334520536e))
+- 1 February 2026: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6502dd9e9969e3769d15437dbdfae38be77193d2))
+- 1 February 2026: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e447eab4c0fd8093beb60d649a696942d5c33bbc))
+- 1 February 2026: [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45dd54d2124a264a82eb8a63195d30aede0951b6))
+- 1 February 2026: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38e0273d3ca52f5c5c1e761bce8a63227d435801))

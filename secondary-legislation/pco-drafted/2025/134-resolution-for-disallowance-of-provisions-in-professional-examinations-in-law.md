@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7b8e7483b9f036cdf2f876c9be8b8f88adc9440/secondary-legislation/pco-drafted/2025/134-resolution-for-disallowance-of-provisions-in-professional-examinations-in-law.md) | first version |  |
+| 21 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fefcffb0abdf2c991a9c69d9ddbb1d6b688a0c0/secondary-legislation/pco-drafted/2025/134-resolution-for-disallowance-of-provisions-in-professional-examinations-in-law.md) | first version |  |

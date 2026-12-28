@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Spectrum Care Trust Board) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b0f01895e301be7c7af6384fc970fb9905f0d06/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/266/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53bf258cb1316aacd0d715ad89ef2ef4aebb399c/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/266/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/266** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b0f01895e301be7c7af6384fc970fb9905f0d06/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53bf258cb1316aacd0d715ad89ef2ef4aebb399c/266-sleepover-wages-settlement-spectrum-care-trust-board-order-2012.md) | first version |  |

@@ -1,6 +1,6 @@
 # Stallions Act 1938
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8d9f6f1ef32e89047c53e6be0e597b9937b5552/16-stallions-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/16-stallions-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/16/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1b759f123d4d005b75c56ad57f87eac5ab2ad10c/16-stallions-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/16-stallions-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/16/en/latest/) · [All legislation](../../../README.md)
 
 **1938 No 16** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d971ad374e4a7de7ebc0d4f2b4f91c11e910ab9f/act/public/1938/16-stallions-act-1938.md) | first version |  |
+| 16 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6283c71b9bbeff15e063e11fcdba60ef11abb41/act/public/1938/16-stallions-act-1938.md) | first version |  |

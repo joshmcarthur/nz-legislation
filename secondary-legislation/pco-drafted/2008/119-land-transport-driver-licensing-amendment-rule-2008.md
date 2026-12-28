@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84d01ac249f188f6e45f8623104e99ac3261a54c/secondary-legislation/pco-drafted/2008/119-land-transport-driver-licensing-amendment-rule-2008.md) | first version |  |
+| 8 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32537e03f104a7fb1fc3dda7b94d90ad0a668dbc/secondary-legislation/pco-drafted/2008/119-land-transport-driver-licensing-amendment-rule-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 June 2008: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95a0096c1c39ec43eb096271e94ef05b9154e4ed))
-- 1 September 2008: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebec2ffa96d12f30f522e603af9840700d80aa6e))
+- 16 June 2008: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/661acf94496a0a24d04394ce3bdb15af0c0d1fba))
+- 1 September 2008: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33c09be36d00ab1ec426e86056d0441e34d9ca37))

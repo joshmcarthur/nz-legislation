@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2c5057a5c72764c3416b229e572892fb9cf1305/secondary-legislation/pco-drafted/2010/475-community-work-centre-park-terrace-blenheim-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d89a3bae938065ce730a7dcffa5a97bf378c2cd9/secondary-legislation/pco-drafted/2010/475-community-work-centre-park-terrace-blenheim-notice-2010.md) | first version |  |

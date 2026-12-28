@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06ee1f2d2bd9fb54a2b266594793fc64080047be/secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6b6521059b91cbf1afb0c661daf2973cb067892/secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md) | first version |  |

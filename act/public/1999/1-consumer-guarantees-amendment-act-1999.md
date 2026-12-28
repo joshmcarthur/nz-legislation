@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d95689bdf2b572d42f820dcc9ee82486c4cc5a5/act/public/1999/1-consumer-guarantees-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d95689bdf2b572d42f820dcc9ee82486c4cc5a5) |  |
-| 4 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eaf92a155a3b44f2529bfff741b638f061ba6e3/act/public/1999/1-consumer-guarantees-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a82712de96fe97c38f2f84d4c612e00b723fd19..dd8bfa53278451c3b850b3b007aafb06620d695a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53cdef0bcec5aa506408255b3caecf0a444f87ba/act/public/1999/1-consumer-guarantees-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53cdef0bcec5aa506408255b3caecf0a444f87ba) |  |
+| 4 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22e83f66091f9361df77401f1530327cfc19ae89/act/public/1999/1-consumer-guarantees-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53eefe2455232d43259121dda2b028705bd54311..93bd09905385bfec857e0ba4f41e38dead95f7bc) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Consumer Guarantees Act 1993](../../../act/public/1993/91-consumer-guarantees-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78012ae43f87caae033faf4490dbf8925d51b06f))
+- 3 September 2007: [Consumer Guarantees Act 1993](../../../act/public/1993/91-consumer-guarantees-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8c24c28457b30a3c9461a979a4de983d50ce85))

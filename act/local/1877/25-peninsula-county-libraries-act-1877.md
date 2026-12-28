@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fac18363900d21d240c069b19ac2fc8f306637f2/act/local/1877/25-peninsula-county-libraries-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fac18363900d21d240c069b19ac2fc8f306637f2) |  |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/555617fe650e1600d7b95bc38ea53bc252779e0e/act/local/1877/25-peninsula-county-libraries-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4721bf306fabc86ea5cf7d82c58e08a2dfa4cc08..bf80234a3a2bb9953490b21319fc94e857d290c5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbc50648eb52635bb471037a40de7849c6f4d3f4/act/local/1877/25-peninsula-county-libraries-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbc50648eb52635bb471037a40de7849c6f4d3f4) |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9660f3b0a542be40464ae2d515d14fff3629c4f/act/local/1877/25-peninsula-county-libraries-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63106f7edb8908bfa140082cc1f546e604b4febc..7925134ef974e7ab03e8a1ca182bdd5b893facd0) |

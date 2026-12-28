@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/298f859d38147307ab7c1bf9c6b19764947f477d/secondary-legislation/pco-drafted/2006/50-corporations-investigation-and-management-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/298f859d38147307ab7c1bf9c6b19764947f477d) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a34b92dca747fe8f735ffc7f125dc5b7876ffc/secondary-legislation/pco-drafted/2006/50-corporations-investigation-and-management-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/04505debfb54bcf6fd36af2700800f72e91694d2..7050f4fb759ee2c7897eb7a334edf7aa83e8875d) |
+| 9 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6000f1d1a32ddfb9e4e10a1a8cff44b0870d5a1/secondary-legislation/pco-drafted/2006/50-corporations-investigation-and-management-order-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6000f1d1a32ddfb9e4e10a1a8cff44b0870d5a1) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6ca4e5026cd3081df7e87815d2fe2e81e153cdd/secondary-legislation/pco-drafted/2006/50-corporations-investigation-and-management-order-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/920a77475e1b06a0860a6d6d9691ee2fb0d745e9..0816ea39cc18611e4bc981bccb9343a7c285156b) |

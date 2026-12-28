@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db385ca6a145501cd7b43744a82cb682bb92899e/act/public/2025/32-racing-industry-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db385ca6a145501cd7b43744a82cb682bb92899e) |  |
-| 27 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/962ecd22244b1feeefb1db8376193b0bb3f7b20d/act/public/2025/32-racing-industry-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/945cf48784a2b2d66b7d5071d9bb2b7e385187a6..499b043fccd081f89dbc48afb80c5141dfac8972) |
+| 27 June 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6c9ff55bbe729406d1106a322b5b99654525d2/act/public/2025/32-racing-industry-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f6c9ff55bbe729406d1106a322b5b99654525d2) |  |
+| 27 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aea52da8abe26ac57eda0b98ec2cc3ec9cd09c97/act/public/2025/32-racing-industry-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f69c32295cfb6bf3a975355011441cba950b52e1..26a89e7a758fbcf73229576f49edc677d94b5b48) |
 
 ## What this law changed (3)
 
-- 28 June 2025: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0b02bf574be772ea95c9b040e25627973e5af90))
-- 28 June 2025: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc185e8dedfabf018ec361c6a017df6867fdc4fd))
-- 30 June 2026: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b755dfa1006de3291a46422637dc5009c99a0f4))
+- 28 June 2025: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb571497961bdb57e6c21646ecf6a4b8211a9802))
+- 28 June 2025: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40fde2e8221da7bb3af0bf888650f87c5a1d7d89))
+- 30 June 2026: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26f3c530ea7a02940c6430981f80b83838910b91))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87895042028d7cedc6eb2c095c080f613d6001dc/secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95680a2184001de286c62e589300de4431cf29f9/secondary-legislation/pco-drafted/2005/219-overseas-investment-act-commencement-order-2005.md) | first version |  |

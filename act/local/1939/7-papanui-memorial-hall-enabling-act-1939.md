@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cb53c419e584d0512c774c9c588ed88ffe58940/act/local/1939/7-papanui-memorial-hall-enabling-act-1939.md) | first version |  |
+| 9 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9cde47c85c734de528c7d5858b5054ce17ec2c6/act/local/1939/7-papanui-memorial-hall-enabling-act-1939.md) | first version |  |

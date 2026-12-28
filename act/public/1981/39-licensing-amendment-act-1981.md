@@ -1,6 +1,6 @@
 # Licensing Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e7f08c19a449c2113388ea68b22462565fea74c/39-licensing-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/39-licensing-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/264f151ac2a783cdb3c89a7565f39aae339a2416/39-licensing-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/39-licensing-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/39/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1285526bac4fe1df5df5982a460afb4eab2e0eb1/act/public/1981/39-licensing-amendment-act-1981.md) | first version |  |
+| 14 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/671db9a0f1ba28d91194268a9fe7d29817a5498f/act/public/1981/39-licensing-amendment-act-1981.md) | first version |  |

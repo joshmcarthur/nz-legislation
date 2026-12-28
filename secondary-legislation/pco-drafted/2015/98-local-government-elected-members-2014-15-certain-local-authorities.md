@@ -1,6 +1,6 @@
 # Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c0ddba5207f1c911243307ce3c8e6324982ae75/98-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/98-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/98/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8056ddfe42f4bfba1a4c029f127480e6c7c20a06/98-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/98-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/98/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/98** · Ended on 10 July 2015. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c0ddba5207f1c911243307ce3c8e6324982ae75/98-local-government-elected-members-2014-15-certain-local-authorities.md) | first version |  |
+| 10 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8056ddfe42f4bfba1a4c029f127480e6c7c20a06/98-local-government-elected-members-2014-15-certain-local-authorities.md) | first version |  |

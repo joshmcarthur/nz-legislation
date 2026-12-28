@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/598ecb04161dd8c56a19327905fcda3d70a94177/secondary-legislation/pco-drafted/1995/245-new-zealand-general-service-medal-mozambique-regulations-1995.md) | first version |  |
+| 7 November 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/322d0d12f5210b485146683a6432ae20f4f45031/secondary-legislation/pco-drafted/1995/245-new-zealand-general-service-medal-mozambique-regulations-1995.md) | first version |  |

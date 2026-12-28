@@ -1,6 +1,6 @@
 # Maori Trustee Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ac7a60c4d98802e7c9e4f7d86dbbc978adeb9d71/116-maori-trustee-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/116-maori-trustee-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/116/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bca8c6ec2b76aa614c91f964ebe4fefd5426c445/116-maori-trustee-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/116-maori-trustee-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/116/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 116** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9338b3945471c894f5ed589bff4216a2b8ddf600/act/public/1985/116-maori-trustee-amendment-act-1985.md) | first version |  |
+| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f936b61396f49c32f99142a0a982e1a83469396/act/public/1985/116-maori-trustee-amendment-act-1985.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))

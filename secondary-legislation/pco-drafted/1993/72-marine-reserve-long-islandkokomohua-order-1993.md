@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/708d8d9cbbe45789e66d14b369b544d8f72688a3/secondary-legislation/pco-drafted/1993/72-marine-reserve-long-islandkokomohua-order-1993.md) | first version |  |
+| 1 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98a5fbb142588e412924625433311ef8fbc3b187/secondary-legislation/pco-drafted/1993/72-marine-reserve-long-islandkokomohua-order-1993.md) | first version |  |

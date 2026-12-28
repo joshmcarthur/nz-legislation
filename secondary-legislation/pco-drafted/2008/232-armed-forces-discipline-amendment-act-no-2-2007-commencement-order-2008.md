@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd362483b4038334a64a021bdcec38a6367855a0/secondary-legislation/pco-drafted/2008/232-armed-forces-discipline-amendment-act-no-2-2007-commencement-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1011e8a7046cce5667ea82f14ef722ce54cf341/secondary-legislation/pco-drafted/2008/232-armed-forces-discipline-amendment-act-no-2-2007-commencement-order-2008.md) | first version |  |

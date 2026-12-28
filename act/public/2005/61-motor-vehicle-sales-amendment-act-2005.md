@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fdbff40631ad401a705c7bceb07a567d120b604/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4fdbff40631ad401a705c7bceb07a567d120b604) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a869abce5d53b1ba5342c0b219801820ed03a63/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/72f991fdd4eca193a6bf706e22c39bad0787047a..61043d2b1e67d3e58412b47951ef420f4bc4acce) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bca03ce3d0b258810661d84c3764ced374db0d95/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bca03ce3d0b258810661d84c3764ced374db0d95) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4cbe4c1abd4992dad1b25975f8deddcf03e5f0d/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec1bb837bb56ea0ced59e7ad60af3a574e74bfd2..12b6f80a3b0e7bc5030ec018cad9fc90d766e14c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abb26f31693266c5c6ba941a2841446df76a9e13))
+- 3 September 2007: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f4c21ade2fcfeceebeb51578f5de0fc1875bf9a))

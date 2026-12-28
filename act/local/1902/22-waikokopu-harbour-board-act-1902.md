@@ -1,6 +1,6 @@
 # Waikokopu Harbour Board Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbbe2e8d19fa7c202ca52a370b115ef41c893310/22-waikokopu-harbour-board-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/22-waikokopu-harbour-board-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/da8f787cfbc0a3830223aa040854a04162b49788/22-waikokopu-harbour-board-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/22-waikokopu-harbour-board-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/22/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3ecc00e278713fa6ad59f9c362df5603d1daa29/act/local/1902/22-waikokopu-harbour-board-act-1902.md) | first version |  |
+| 2 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cefefc4bd7314f1ec492d17da1658bd0f95964a8/act/local/1902/22-waikokopu-harbour-board-act-1902.md) | first version |  |

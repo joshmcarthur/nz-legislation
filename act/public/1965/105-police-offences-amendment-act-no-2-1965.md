@@ -1,6 +1,6 @@
 # Police Offences Amendment Act (No 2) 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6672949fda048a08a65a4b5a36d130a60ad23592/105-police-offences-amendment-act-no-2-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/105-police-offences-amendment-act-no-2-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f35c6050c1e291b800842c82f2666e9a93aeb7a9/105-police-offences-amendment-act-no-2-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/105-police-offences-amendment-act-no-2-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/105/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cbecb1662b0a9a4e7b94b0980c6e82a1d2829ed/act/public/1965/105-police-offences-amendment-act-no-2-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6fed784c304ff129ecff1212b6eba75cffded44/act/public/1965/105-police-offences-amendment-act-no-2-1965.md) | first version |  |

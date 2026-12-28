@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf1e993d137920241d2ea6a774099d10d025550/secondary-legislation/pco-drafted/2014/252-limited-partnerships-amendment-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11b28a99fb19cd28b0e448464f5ff3540154a87a/secondary-legislation/pco-drafted/2014/252-limited-partnerships-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2014: [Limited Partnerships Regulations 2008](../../../secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13d63d75ff72f3421faa69362559efbcbdf8200b))
+- 1 September 2014: [Limited Partnerships Regulations 2008](../../../secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b5b40a6f64d1b1121ea152190379fd6cadf9af3))

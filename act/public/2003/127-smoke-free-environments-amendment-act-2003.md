@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb769b69397a1888277e4e95c2e1a44aec885c71/act/public/2003/127-smoke-free-environments-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb769b69397a1888277e4e95c2e1a44aec885c71) |  |
-| 10 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3c7de1f88e66fe9ce822e77813250003762a4c2/act/public/2003/127-smoke-free-environments-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eea7004bab0532fbe3fe7187594ce04ff0130b3a..7867ba247ef6bc9dc9c85d89d6dfcb96c5e29526) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df0c07259500351989ca5965f190fff6c6f7bf8f/act/public/2003/127-smoke-free-environments-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df0c07259500351989ca5965f190fff6c6f7bf8f) |  |
+| 10 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daff4b5ce7c2eabced2c77fbfae451b08880fb1e/act/public/2003/127-smoke-free-environments-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e86d0dc432c87b69b2c0a78891669114c3ffd217..91efc173dd5332a4ab0fbbe00551ef09ccc95471) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c22a69d66d435155fe7a75df5c6e9409bba63253))
+- 3 September 2007: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55c3f83a0ed7f6e2d65a5a71b10d1f2b39a39579))

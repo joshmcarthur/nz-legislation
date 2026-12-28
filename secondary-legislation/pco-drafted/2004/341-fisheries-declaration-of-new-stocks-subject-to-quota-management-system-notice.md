@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20153a8989c36595b6af7d519fb52def935c8f64/secondary-legislation/pco-drafted/2004/341-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd15f4fd0870d0ac75f3d71663abbca48b75131/secondary-legislation/pco-drafted/2004/341-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version |  |

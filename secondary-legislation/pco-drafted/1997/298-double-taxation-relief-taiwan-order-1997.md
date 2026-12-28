@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/817ea31ff472b50081452de1a40c38298ac457a1/secondary-legislation/pco-drafted/1997/298-double-taxation-relief-taiwan-order-1997.md) | first version |  |
+| 21 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1f64b6aa75bad7e001089458fac85191e8ecb22/secondary-legislation/pco-drafted/1997/298-double-taxation-relief-taiwan-order-1997.md) | first version |  |

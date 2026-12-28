@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d310cd9984b1c3f2764e25b469348ad634717633/secondary-legislation/pco-drafted/2021/84-court-of-appeal-civil-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2f1309ff8e08d4fa8d5aa467e124ed979eadc5f/secondary-legislation/pco-drafted/2021/84-court-of-appeal-civil-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b84fda56a57d34ff3ac523a23232fdf326eb63b))
+- 20 May 2021: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fca9aa0c372a022577804df5dbbc41ffc38fe835))

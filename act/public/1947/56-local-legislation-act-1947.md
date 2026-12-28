@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a090f1e448063f3b4cb4432804f4d8d441359a0/act/public/1947/56-local-legislation-act-1947.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da5e91de30d30d9f606ee13d490f2183c5bbe4e3/act/public/1947/56-local-legislation-act-1947.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1922](../../../act/public/1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a355485548141919bfea63a243291101254ab8e))
-- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af047c791ecad6e82d49a7e5db9c81581c51a1f))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1922](../../../act/public/1922/50-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db6f573812b974baf13b651b4b2ab997c3ed558c))
+- 3 September 2007: [Local Legislation Act 1928](../../../act/public/1928/48-local-legislation-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/202d3ef279a6b5a382fc549687e978dbb068f47a))

@@ -1,6 +1,6 @@
 # Greymouth Borough Relief of Unemployment Loan Validation Act 1933
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6f41af1a09a62cc8bd93910526e0c0e34415e6bb/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1933/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/local/1933/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6754d59d1afe016cb372ba08153155f9cfaaee78/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1933/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/local/1933/4/en/latest/) · [All legislation](../../../README.md)
 
 **1933 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a40aa7fa67e8ed9a3269b48c6ede4575d91ac86c/act/local/1933/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) | first version |  |
+| 15 December 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faa9efa9a779c72ae7e13c47bdc14faa1c0100bf/act/local/1933/4-greymouth-borough-relief-of-unemployment-loan-validation-act-1933.md) | first version |  |

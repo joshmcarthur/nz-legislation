@@ -1,6 +1,6 @@
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/efceda8744d52530912e7acaf1de64df52cb0ad3/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be31877fc4501b20be92a5b97499b6d6e8f9eda4/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/32/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/32** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efceda8744d52530912e7acaf1de64df52cb0ad3/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be31877fc4501b20be92a5b97499b6d6e8f9eda4/32-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) | first version |  |

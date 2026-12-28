@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2af8a152be5c75894daf1377a73faae6bf4b13b/secondary-legislation/pco-drafted/2021/4-residential-tenancies-infringement-notices-regulations-2021.md) | first version |  |
+| 2 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f93bbf246108934d4597416dde8f46aac5307690/secondary-legislation/pco-drafted/2021/4-residential-tenancies-infringement-notices-regulations-2021.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eea007af90ccaf39860ebec6bc0d5ff35a41f5c2/act/public/2016/54-bills-of-exchange-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d08feb5e98270e6062947e4abf4a378d7a465c2/act/public/2016/54-bills-of-exchange-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51ae7440d7625616c74c560f0b57241bdaa5f3cc))
+- 1 March 2017: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1884c367f8b3bc297822af38efb8b74f7e77e9))

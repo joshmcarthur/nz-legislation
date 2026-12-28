@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00f16b42ebc92061577ffd71cb802fa69e8d2576/secondary-legislation/pco-drafted/1994/271-resource-management-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09c9e1d44df57291471f4b7d168a46c3dd1d7fa8/secondary-legislation/pco-drafted/1994/271-resource-management-amendment-act-commencement-order-1994.md) | first version |  |

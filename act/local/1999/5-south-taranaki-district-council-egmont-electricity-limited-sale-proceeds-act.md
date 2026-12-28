@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b11376c711a038c97a39f20ac4e505f31161d8e2/act/local/1999/5-south-taranaki-district-council-egmont-electricity-limited-sale-proceeds-act.md) | first version |  |
+| 15 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8887a3f5ebb40dcb618469151b9e262b5a3317c1/act/local/1999/5-south-taranaki-district-council-egmont-electricity-limited-sale-proceeds-act.md) | first version |  |

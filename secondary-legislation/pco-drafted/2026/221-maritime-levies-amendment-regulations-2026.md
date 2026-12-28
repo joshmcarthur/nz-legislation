@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce164547b6d4b8677b56fdc7a371e1cd08f1e82/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) | first version |  |
+| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc0ce7c694e730ea027345a432b3fdbf555367a7/secondary-legislation/pco-drafted/2026/221-maritime-levies-amendment-regulations-2026.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428827491e6aed462cfd1428c8dada41c9ca6854/secondary-legislation/pco-drafted/2009/63-supreme-court-amendment-rules-2009.md) | first version |  |
+| 30 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a39f64cd0ca312c5a0ecc5e932ce308352e8615b/secondary-legislation/pco-drafted/2009/63-supreme-court-amendment-rules-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2009: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aadeef739ad9621ad0ac3fa1be60f4399b63d3c0))
+- 1 May 2009: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d045e877b17b44fb8e3d565285905cff94de5786))

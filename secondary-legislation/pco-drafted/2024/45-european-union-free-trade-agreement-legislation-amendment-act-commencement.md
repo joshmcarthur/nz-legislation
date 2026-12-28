@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94ef4cc5b7a5ecbac70edd73ba906ca53ce8b47/secondary-legislation/pco-drafted/2024/45-european-union-free-trade-agreement-legislation-amendment-act-commencement.md) | first version |  |
+| 15 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c26e36a99019e47da151ac90ba0485e02f6371b8/secondary-legislation/pco-drafted/2024/45-european-union-free-trade-agreement-legislation-amendment-act-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2024: [European Union Free Trade Agreement Legislation Amendment Act 2024](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f0d96ac574a013789658ddf34b162bd8ee21148))
+- 1 May 2024: [European Union Free Trade Agreement Legislation Amendment Act 2024](../../../act/public/2024/10-european-union-free-trade-agreement-legislation-amendment-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3ce47073b6a40b763c5b4dab223442afede4abb))

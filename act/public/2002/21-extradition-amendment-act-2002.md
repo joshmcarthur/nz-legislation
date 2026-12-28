@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad9a314e58ec2b0c2d16c92b3bd350c3f899f21d/act/public/2002/21-extradition-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad9a314e58ec2b0c2d16c92b3bd350c3f899f21d) |  |
-| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4adb0958d7d74ad664e3fa9eafad65c2fb293f4/act/public/2002/21-extradition-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d501a45afe3b6a3c9f9dc2a4cd165a548b55a71..dcae609245965d528ad8e9b04e1ec3e4f1e691f0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/781254a479679cbf6e4c30ec0706abe94b27ea41/act/public/2002/21-extradition-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/781254a479679cbf6e4c30ec0706abe94b27ea41) |  |
+| 17 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e1b428fbc5e6020740b4e8e48e48b34ac231a4d/act/public/2002/21-extradition-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78ec1cea45013865e2f2f013635ad12245ba7f40..7fd0d9c212afc0b35c15a9c9d856312090ebe682) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc323041d1b0c2e7ee2902cfe70a36f02cc79525))
-- 29 June 2009: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b14cdba732357e07f16028ef98f1ad5e773c5567))
+- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137e8dcb2baa94216a81b622fedf68f8a10526c0))
+- 29 June 2009: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca466ed7931f17fa8418e76508788064be09ac7a))

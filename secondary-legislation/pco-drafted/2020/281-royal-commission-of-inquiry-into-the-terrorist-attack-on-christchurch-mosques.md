@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/467a09ca275689383cda33838b2c0d3ac2bc5db5/secondary-legislation/pco-drafted/2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md) | first version |  |
+| 2 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da6571449578a8200b8563f098248a5e6a3ad3d3/secondary-legislation/pco-drafted/2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2020: [Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019](../../../secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/baf4de829ac1bbf9865ff804d6f8b0401341dfb1))
+- 5 November 2020: [Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019](../../../secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1410cf9ac17d0f5bafa420875de1f083bcf1d49))

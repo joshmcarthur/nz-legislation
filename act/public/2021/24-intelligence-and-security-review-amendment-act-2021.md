@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/321b5837445b68c338040736a25e9950c9d43db8/act/public/2021/24-intelligence-and-security-review-amendment-act-2021.md) | first version |  |
+| 28 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cdb4a4f73a5447e3626749165bfd4fbd7bc9b92/act/public/2021/24-intelligence-and-security-review-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 June 2021: [Intelligence and Security Act 2017](../../../act/public/2017/10-intelligence-and-security-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d1e94b37517535a4a5e8c7c7b34878af2bf11cc))
+- 29 June 2021: [Intelligence and Security Act 2017](../../../act/public/2017/10-intelligence-and-security-act-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4e7689646793705a4c57ad4bebc1b41a89aedd9))

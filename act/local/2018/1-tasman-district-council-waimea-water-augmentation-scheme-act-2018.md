@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ada01fb4ef5f3e76128e13b90844c4f9652dab2a/act/local/2018/1-tasman-district-council-waimea-water-augmentation-scheme-act-2018.md) | first version |  |
+| 18 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75d857a8d263df82860c63e92f578655a51456cf/act/local/2018/1-tasman-district-council-waimea-water-augmentation-scheme-act-2018.md) | first version |  |

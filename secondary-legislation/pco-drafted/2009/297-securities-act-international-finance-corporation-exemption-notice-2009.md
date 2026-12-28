@@ -1,6 +1,6 @@
 # Securities Act (International Finance Corporation) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7431ea78419310a6d410b2e9498afd51a7653d1/297-securities-act-international-finance-corporation-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/297-securities-act-international-finance-corporation-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/297/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c79c2589db6de92d71805d5814cf3d0652043d0/297-securities-act-international-finance-corporation-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/297-securities-act-international-finance-corporation-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/297/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/297** · Ended on 1 September 2014. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7431ea78419310a6d410b2e9498afd51a7653d1/297-securities-act-international-finance-corporation-exemption-notice-2009.md) | first version |  |
+| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c79c2589db6de92d71805d5814cf3d0652043d0/297-securities-act-international-finance-corporation-exemption-notice-2009.md) | first version |  |

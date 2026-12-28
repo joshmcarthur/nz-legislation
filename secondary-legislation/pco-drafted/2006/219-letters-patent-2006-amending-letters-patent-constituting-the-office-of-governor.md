@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b628fca62556a481f20118b01469506df881b800/secondary-legislation/pco-drafted/2006/219-letters-patent-2006-amending-letters-patent-constituting-the-office-of-governor.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ea2eb43078e7a104edd910ca10fd2da32c9dc10/secondary-legislation/pco-drafted/2006/219-letters-patent-2006-amending-letters-patent-constituting-the-office-of-governor.md) | first version |  |

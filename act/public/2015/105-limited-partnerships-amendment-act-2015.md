@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/992406a122da24fa3800adf1389c9df5f877467a/act/public/2015/105-limited-partnerships-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ef5e6f520d3731af77f1b6dfe285fb569ca93c1/act/public/2015/105-limited-partnerships-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/496cbc7c506b271d5e0a3df5cc0b19e4650b087e))
+- 7 November 2015: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c884274b4147e5ccf92a210a80003f284d99d04d))

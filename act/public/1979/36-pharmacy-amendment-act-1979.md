@@ -1,6 +1,6 @@
 # Pharmacy Amendment Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/263c0d63118934e8767e4767f13054abffa8270c/36-pharmacy-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/36-pharmacy-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0b20c8fa7ec36cdfaffeae3ecf3524a1c175c4ec/36-pharmacy-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/36-pharmacy-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/36/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27f49ba12bfcf743d6c1f3a79994267280504dda/act/public/1979/36-pharmacy-amendment-act-1979.md) | first version |  |
+| 2 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b8b0b350ff893145569077849fd3ff6b53d4e63/act/public/1979/36-pharmacy-amendment-act-1979.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/810bae2a6217a616d6a3a6c4ef07ca57dd6ad843/secondary-legislation/pco-drafted/2013/170-summary-proceedings-amendment-act-no-2-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61ed9175204b847e935d02021bed02f3c0b221fe/secondary-legislation/pco-drafted/2013/170-summary-proceedings-amendment-act-no-2-2011-commencement-order-2013.md) | first version |  |

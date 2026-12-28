@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a931dfbc9074a98c7cdee0da3ddf40bb1976e1c/secondary-legislation/pco-drafted/2007/4-goods-service-vehicle-constructional-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/162c6fc321e721cea233a5f02ceccc8b1a2be5fa/secondary-legislation/pco-drafted/2007/4-goods-service-vehicle-constructional-amendment-regulations-2007.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beebb5b172366a91d845b669cb7afc66697cf1ca/secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79dae70a68d0494598a2afd5f6b9887bbf755102/secondary-legislation/pco-drafted/2008/196-high-court-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | first version |  |

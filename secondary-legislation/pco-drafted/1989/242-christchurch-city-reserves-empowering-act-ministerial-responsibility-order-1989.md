@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1739c8fa8098a05a3652dd385d64ead2609b6bf6/secondary-legislation/pco-drafted/1989/242-christchurch-city-reserves-empowering-act-ministerial-responsibility-order-1989.md) | first version |  |
+| 24 August 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/958c90d29cbb7d034fb8366671c0555f373bb46d/secondary-legislation/pco-drafted/1989/242-christchurch-city-reserves-empowering-act-ministerial-responsibility-order-1989.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 September 1989: [Christchurch City (Reserves) Empowering Act 1971](../../../act/local/1971/8-christchurch-city-reserves-empowering-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b9d33ac8ddb4845270d1336514f907094c57c7d))
+- 21 September 1989: [Christchurch City (Reserves) Empowering Act 1971](../../../act/local/1971/8-christchurch-city-reserves-empowering-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdd2108365e9010963c76e500a76d3bba9af03a))

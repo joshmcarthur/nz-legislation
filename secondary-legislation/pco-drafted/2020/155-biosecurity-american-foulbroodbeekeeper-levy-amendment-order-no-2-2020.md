@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2021 | [Subordinate Legislation Confirmation Act 2021](../../../act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8315412451a952535eaccbad0f67f0770085698/secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f8315412451a952535eaccbad0f67f0770085698) |  |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5933d23dadb544351d0857eadd63220e1dfb48b3/secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5388063785c09f96091c073211b4cc7c558d9b0c..bec0ffe37372e3d3c93fed873312f9416c933977) |
+| 14 December 2021 | [Subordinate Legislation Confirmation Act 2021](../../../act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddaa4de0b8508b988c8644fdfdb4f375fcdcbe8c/secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddaa4de0b8508b988c8644fdfdb4f375fcdcbe8c) |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0b33a8a975aa6d4bd7bb909202ee1733650cf2e/secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1e933fc9052c1940c3eefbb739573a03fa6b80c6..0265b3e0cbcc88bad729a41f5bb3c8750e521ca7) |
 
 ## What this law changed (1)
 
-- 10 July 2020: [Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003](../../../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ced0fc66172de97f6f61c1307de2d0b2922af102))
+- 10 July 2020: [Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003](../../../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b7c7dabd7a51cb938d85a0a6097636f6bf2ffea))

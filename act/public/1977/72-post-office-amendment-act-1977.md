@@ -1,6 +1,6 @@
 # Post Office Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be8e7751465bcc19b361d75d1905d33506bdb38f/72-post-office-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/72-post-office-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2614141268c122fac1eb57835c211c1a1039ba90/72-post-office-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/72-post-office-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/72/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cecdc681c814520692b4590e76c52f8530d0d781/act/public/1977/72-post-office-amendment-act-1977.md) | first version |  |
+| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70302a4057fa1b9884b332eec8e5036139f8a94c/act/public/1977/72-post-office-amendment-act-1977.md) | first version |  |

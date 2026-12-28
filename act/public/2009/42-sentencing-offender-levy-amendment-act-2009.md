@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ee5b97bdc02a26126e515fb2a0bb3c93bbe73e7/act/public/2009/42-sentencing-offender-levy-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ee5b97bdc02a26126e515fb2a0bb3c93bbe73e7) |  |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79225155d89d8b599d311c2a3d2cc435a306cc64/act/public/2009/42-sentencing-offender-levy-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ef10b4d354f9237591950af5fd82a1126306928..596582e363781013d9feb2c7d63667030501e8bb) |
+| 1 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cc747b5ea7ed2a176c66cc9d172149835c3a2be/act/public/2009/42-sentencing-offender-levy-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6cc747b5ea7ed2a176c66cc9d172149835c3a2be) |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eb89955b81261330a647178da03892dab41e77f/act/public/2009/42-sentencing-offender-levy-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0bf30e33d4ec9d681fa09d6fdbc2184a5dd32a64..548b67bc6d77e64917ba7b6d1df893ba2a969183) |
 
 ## What this law changed (3)
 
-- 1 July 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/186027ac3140b44a3f241788dc0b2ed13dee12c0))
-- 1 July 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbd49a1992e6de20a52d6afe2febd365137133cc))
-- 1 July 2010: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/579aeff883cc56b0d7b042186c9bfabd7454eada))
+- 1 July 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b13ae74066065836b1a804d132ced79cec56f4b))
+- 1 July 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bfc7534cd46a4c69e00bea8023d3d569ed49f14))
+- 1 July 2010: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ec5789408af4723227e796b565c4dda8db8bb0f))

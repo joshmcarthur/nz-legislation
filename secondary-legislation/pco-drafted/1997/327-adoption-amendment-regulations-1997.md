@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f0feac208bd6c270e1aab81f7f4b2bf365e2b90/secondary-legislation/pco-drafted/1997/327-adoption-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/814720ae1de5fac737748829831ccf46f45aa49c/secondary-legislation/pco-drafted/1997/327-adoption-amendment-regulations-1997.md) | first version |  |

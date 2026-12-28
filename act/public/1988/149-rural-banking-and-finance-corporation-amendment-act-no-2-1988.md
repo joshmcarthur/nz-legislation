@@ -1,6 +1,6 @@
 # Rural Banking and Finance Corporation Amendment Act (No 2) 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c42875c8b1a89cf6d9ece96bfdee4c23ff0ee81/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/149/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/013eacf615af6800a64df7f4481b750747384167/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/149/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 149** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05739b620705c84872e0d9195edcbf3beab6f12d/act/public/1988/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) | first version |  |
+| 26 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a27a1169a732566c4fb58b7ed11098e6e6d982a1/act/public/1988/149-rural-banking-and-finance-corporation-amendment-act-no-2-1988.md) | first version |  |

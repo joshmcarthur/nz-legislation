@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84eee741f1edfda515a8b9dde32035c22ae511a2/secondary-legislation/pco-drafted/2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84eee741f1edfda515a8b9dde32035c22ae511a2) |  |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93b458dd3a585496c7d6fc5d6ba993aa8b6f664b/secondary-legislation/pco-drafted/2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23bc59ee1e165b3ea58262a55c75477c0a00c118..7eb4e323c4e024972d953d5357566b0f88023b9a) |
+| 26 August 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac1ea8124c43b846bd6bcda016f31af56983f846/secondary-legislation/pco-drafted/2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1ea8124c43b846bd6bcda016f31af56983f846) |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6689d5a2387a1b0c77bdffac6247cef2442c160/secondary-legislation/pco-drafted/2024/179-land-transport-offences-and-penalties-amendment-regulations-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e2aee2777da4f8c8bbc3c6972ba7b13ae80b27b..001afc08d5028f6850a717da5c39b358f80ffdb0) |
 
 ## What this law changed (1)
 
-- 1 October 2024: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d5528bbf96601f2bafddbb24304bcfe4da3c848))
+- 1 October 2024: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eabac1a703a844d5cce23244be2d363a9566a407))

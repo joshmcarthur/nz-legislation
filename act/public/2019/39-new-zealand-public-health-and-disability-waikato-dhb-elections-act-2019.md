@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0eba88da5afabc59f456c5c10b86071b9c5acf59/act/public/2019/39-new-zealand-public-health-and-disability-waikato-dhb-elections-act-2019.md) | first version |  |
+| 30 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a44c481509b116a78e6ef594356be38787df3f8/act/public/2019/39-new-zealand-public-health-and-disability-waikato-dhb-elections-act-2019.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd63cd99af198848909c5e5db15fa6c64453bf90/secondary-legislation/pco-drafted/2026/61-maori-land-court-amendment-rules-2026.md) | first version |  |
+| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db703b43d60d17287c45ccaf3c025d0013ab0a7b/secondary-legislation/pco-drafted/2026/61-maori-land-court-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 April 2026: [Māori Land Court Rules 2011](../../../secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92256ced56109c3808536691e34f390f5593f745))
+- 30 April 2026: [Māori Land Court Rules 2011](../../../secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aecc8f15362f20e69569a3b6ef010cb8d8048a7f))

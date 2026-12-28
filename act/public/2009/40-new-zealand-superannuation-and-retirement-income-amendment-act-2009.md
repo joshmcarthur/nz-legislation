@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68ec75f7b0f103795c18b37c01d90d40c3dbaf2c/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68ec75f7b0f103795c18b37c01d90d40c3dbaf2c) |  |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cf753c6ba7a525875a0f943821caaf37a7e2c27/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/046bbb39ba4f5c1645cb02ee0abbb8bb03acb4b3..684bda2db113902e38500830e5728d7a94f26626) |
+| 5 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bdc1b7a3acef429eaf712f07f91c5a45da1ea7b/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0bdc1b7a3acef429eaf712f07f91c5a45da1ea7b) |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7231a4a1d8fd8af25019efed38d0da62be36a913/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/984d7336de6dbebd1c29f7aa087c02f45b64683a..bf06b39b381a6c3926588489134877987ba8ddd3) |
 
 ## What this law changed (1)
 
-- 5 January 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ea70701827ecc723059e969182807ac1d9a01fa))
+- 5 January 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3603895b156b28d90359270d9b7ad80470c42754))

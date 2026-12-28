@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69d95153f04bdabe3785840982cc537f0bdcccd4/secondary-legislation/pco-drafted/2026/273-organic-products-and-production-fees-charges-and-levies-regulations-2026.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cfd8bdbac39d6c1cf59eef84c728ad95c0a23ff/secondary-legislation/pco-drafted/2026/273-organic-products-and-production-fees-charges-and-levies-regulations-2026.md) | first version |  |

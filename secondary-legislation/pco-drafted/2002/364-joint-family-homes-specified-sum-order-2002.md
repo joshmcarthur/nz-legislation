@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa7aeb385144e1487ebc76dee01fba7e7d9ae366/secondary-legislation/pco-drafted/2002/364-joint-family-homes-specified-sum-order-2002.md) | first version |  |
+| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b297067ddc4980ba398a1cf717809e6e631b64db/secondary-legislation/pco-drafted/2002/364-joint-family-homes-specified-sum-order-2002.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84a745b80274b4fa8452dc04c0a9a31ad12e66d4))
+- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb8040ff3d0a92781419d4b05c74f46aaf05bd8c))

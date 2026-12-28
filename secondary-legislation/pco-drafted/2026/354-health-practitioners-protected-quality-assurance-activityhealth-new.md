@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b303171642eed576f68f3b43684f5c3d3c7cc31/secondary-legislation/pco-drafted/2026/354-health-practitioners-protected-quality-assurance-activityhealth-new.md) | first version |  |
+| 9 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f0c440338b3aa4199ed45e57ee42a2371b06fcc/secondary-legislation/pco-drafted/2026/354-health-practitioners-protected-quality-assurance-activityhealth-new.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a05e3b295420ac649aa4c0284bd7df6374ee54b1/secondary-legislation/pco-drafted/2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/991d7b33166fb42b0edaff44a5076347897e8a0e/secondary-legislation/pco-drafted/2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md) | first version |  |

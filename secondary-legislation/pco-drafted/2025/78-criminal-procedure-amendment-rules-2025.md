@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/449a52a796894d900592735df055be914f9ffc06/secondary-legislation/pco-drafted/2025/78-criminal-procedure-amendment-rules-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/350d09c957c0f9d1cba562715ff3c22a70f19d08/secondary-legislation/pco-drafted/2025/78-criminal-procedure-amendment-rules-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 17 June 2025: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b7fffbbf709aac8a95f26fd853cb43e7e95cdfe))
-- 17 August 2025: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a98be2847ecb0ebbd6f4db812d1394d0d0b25595))
+- 17 June 2025: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d2d916c0fadd4afcde92730adb5d47d70bc8701))
+- 17 August 2025: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5929f07228ff046a0aa41f230f491fee71368358))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3fe82c34e8cb56772e60079199c780b1eabf185/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3fe82c34e8cb56772e60079199c780b1eabf185) |  |
-| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3162a717eed58e067e17d7e2ccef2d5fd49d0d16/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/277354649897ae16485e8b0180fb2ffee74b8246..aa20670e4b6d487d7106871946c830cd50d98f63) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5a52e2c751e853ee16dcb0c2c5410d4305bf196/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5a52e2c751e853ee16dcb0c2c5410d4305bf196) |  |
+| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f87bdbcc007b8fbe213f0348e1d2643b018f1cc/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4071f523883ad90ab50ec2de8e5ba9517f4ab1cf..3cda754bba8af599381dcb28d356510ee2c91b47) |

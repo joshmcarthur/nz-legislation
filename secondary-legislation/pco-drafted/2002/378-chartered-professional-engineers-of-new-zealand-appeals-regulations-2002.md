@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a387dbd0647d32b434fb55e315eeeb27803629b0/secondary-legislation/pco-drafted/2002/378-chartered-professional-engineers-of-new-zealand-appeals-regulations-2002.md) | first version |  |
+| 22 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36b5fb3821b3396420f56312810d32bd343736a5/secondary-legislation/pco-drafted/2002/378-chartered-professional-engineers-of-new-zealand-appeals-regulations-2002.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b34b5cea55bfa34ff85d63554dbc03f0d1e414c/secondary-legislation/pco-drafted/2013/494-electricity-safety-amendment-regulations-2013.md) | first version |  |
+| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cd66ffd9d141b0f955ecbdb4dab2ef93a7f1a63/secondary-legislation/pco-drafted/2013/494-electricity-safety-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 December 2013: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a367a576611a4fadf85903120660b0996e0a636))
-- 1 February 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7f45f24c8cd6243d362c77630a42d5a9de11a55))
+- 31 December 2013: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/879ae7d79f5be492883ca8b7c37872b9ad62e92f))
+- 1 February 2014: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70c6fa9db535427ef39cb10fe30fd5decece82f5))

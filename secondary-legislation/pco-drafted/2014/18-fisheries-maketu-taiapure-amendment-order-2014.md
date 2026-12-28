@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e85290f2ab6fc35f45ab223ad179c54893a29bf/secondary-legislation/pco-drafted/2014/18-fisheries-maketu-taiapure-amendment-order-2014.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4d74faa4b66239e60f4fcb8ce9a1fcd0517da9b/secondary-legislation/pco-drafted/2014/18-fisheries-maketu-taiapure-amendment-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 February 2014: [Fisheries (Maketu Taiapure) Order 1996](../../../secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f8dabb9247faf18a9317c86aef46ec77dff639a))
+- 21 February 2014: [Fisheries (Maketu Taiapure) Order 1996](../../../secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/378d60963be93b2163dd9be8849021ed39249424))

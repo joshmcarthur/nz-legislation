@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3020a33547ec3f71298d0d6ff3d807be40222050/secondary-legislation/pco-drafted/2017/132-health-and-safety-at-work-infringement-offences-and-fees-amendment-regulations.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7b51b3fe4ffb89cd36232820930d43319f07192/secondary-legislation/pco-drafted/2017/132-health-and-safety-at-work-infringement-offences-and-fees-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2017: [Health and Safety at Work (Infringement Offences and Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/30-health-and-safety-at-work-infringement-offences-and-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/745d7292b317befeca5ac90b1b047faf594d3c3e))
+- 1 December 2017: [Health and Safety at Work (Infringement Offences and Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/30-health-and-safety-at-work-infringement-offences-and-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2eb3c372a5e3d3606bc51d340f27cceb65863402))

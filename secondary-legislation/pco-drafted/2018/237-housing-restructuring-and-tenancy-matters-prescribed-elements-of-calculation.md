@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36c18dc3cd88d52ee8db5ce2c71ea77c1b3da06d/secondary-legislation/pco-drafted/2018/237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4946b7093181631ab4a825dd071d869808c4f461/secondary-legislation/pco-drafted/2018/237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 November 2018: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/978aa0f3e3fd313972095c9fbb35dd078b747a97))
+- 30 November 2018: [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdb40e4d4a8f73f9a73e40716b2a4025a9051112))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98a6c3398f13a3d8287af0152b0e7e2e30caf79d/secondary-legislation/pco-drafted/2018/154-overseas-investment-amendment-regulations-2018.md) | first version |  |
+| 3 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0edd1bef18f377bb6bb8e28778202bf5cde08447/secondary-legislation/pco-drafted/2018/154-overseas-investment-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 October 2018: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/301b8bba68d226cc3cc80dd9b980d310ceac678b))
+- 22 October 2018: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a066ad39359475e8a3bf4be4e471213493617bcc))

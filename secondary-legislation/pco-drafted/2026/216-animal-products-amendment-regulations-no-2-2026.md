@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec3516129d3ad8e830e167fc9d09c84aa1897fb1/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ec3516129d3ad8e830e167fc9d09c84aa1897fb1) |  |
-| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/addc5f03abc519836875d38a065fb9d944746dad/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b6335f57fe9062d2d101a64578046804c56647d..764ee50aab26e8dcd81fab380149c757f0fda8ff) |
+| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a0ce3a0e809d9d794908606d6c1c1aa8e8f264e/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a0ce3a0e809d9d794908606d6c1c1aa8e8f264e) |  |
+| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eebd780a8797ba18bc9b7258799b1b4ea24e62e1/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3367e8dce21bd865ecafb855433af39e08e82ac..4ea2ee78e9eac4b864c10c51d543ab799a6204d4) |
 
 ## What this law changed (1)
 
-- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2720b6b4e036d09472011b9026b524520c848c15))
+- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff1e399c2446959db17ddb4cfedd6b38bd948876))

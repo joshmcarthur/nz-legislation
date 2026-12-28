@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5825db8b8f26b85a793eebcb97741d594db58603/secondary-legislation/pco-drafted/1996/211-co-operative-companies-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5638206d1c16115506a8dbb1efea0d9d0e5cd34b/secondary-legislation/pco-drafted/1996/211-co-operative-companies-act-commencement-order-1996.md) | first version |  |

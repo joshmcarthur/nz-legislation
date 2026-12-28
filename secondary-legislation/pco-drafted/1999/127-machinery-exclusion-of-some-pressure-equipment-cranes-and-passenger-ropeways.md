@@ -1,6 +1,6 @@
 # Machinery (Exclusion of Some Pressure Equipment, Cranes, and Passenger Ropeways) Order 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7ed69f6c5366b7fd81b1f7bbd93616083eb89b6a/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/127/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15cd522c381d205fd99c30a9a72c2bf3113c6db4/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/127/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1999/127** · Ended on 4 April 2016. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ed69f6c5366b7fd81b1f7bbd93616083eb89b6a/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | first version |  |
+| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15cd522c381d205fd99c30a9a72c2bf3113c6db4/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | first version |  |

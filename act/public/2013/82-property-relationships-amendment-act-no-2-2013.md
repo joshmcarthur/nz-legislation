@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | Property (Relationships) Amendment Act (No 2) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e4240822dde60a485b5f349d5ac5c2631679322/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e4240822dde60a485b5f349d5ac5c2631679322) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df53b2fe641b0188b19b64eab86e5a0f025650b1/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6af582cba84054500a9d87ff63c81d0b0de3d6f5..b944c528bfb25fdb884d36c37ae9b5e68264e4e8) |
+| 31 March 2014 | Property (Relationships) Amendment Act (No 2) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/93e5e6f36b3d5a77bf43d781637d703e317698b7/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93e5e6f36b3d5a77bf43d781637d703e317698b7) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8116951261c9beee514837f5164cfca9afa31950/act/public/2013/82-property-relationships-amendment-act-no-2-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/519ac61eaf0f7d2438f1cac83ce8dabc34080560..142af8dcb9521159c3f4fa4ea65cd149100a1cb9) |
 
 ## What this law changed (1)
 
-- 31 March 2014: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/096a68e7de454441ee333be1aa19101626e3f6a0))
+- 31 March 2014: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d4406868c15d21a74463a4b8f135c04cc2afa8c))

@@ -1,6 +1,6 @@
 # Food Amendment Act (No 2) 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d918e8fa5aa7a82ea9a0ad7ebea2c9d20e77e6a/97-food-amendment-act-no-2-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/97-food-amendment-act-no-2-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/058354d9f9009346884cf806a3708d82b589c37c/97-food-amendment-act-no-2-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/97-food-amendment-act-no-2-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/97/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 97** · Ended on 1 March 2016. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d918e8fa5aa7a82ea9a0ad7ebea2c9d20e77e6a/97-food-amendment-act-no-2-1996.md) | first version |  |
+| 1 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/058354d9f9009346884cf806a3708d82b589c37c/97-food-amendment-act-no-2-1996.md) | first version |  |

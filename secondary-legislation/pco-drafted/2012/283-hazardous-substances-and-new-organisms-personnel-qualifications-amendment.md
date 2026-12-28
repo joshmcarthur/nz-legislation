@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8422dbd53c700a69845300ed3e594793bd2dc19c/secondary-legislation/pco-drafted/2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md) | first version |  |
+| 24 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b345737d1fc8edea0d0430b139a5ae3e9c2ae357/secondary-legislation/pco-drafted/2012/283-hazardous-substances-and-new-organisms-personnel-qualifications-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2012: [Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63caeb3606971d8425e157d8dab07a7c7097bb20))
+- 1 November 2012: [Hazardous Substances and New Organisms (Personnel Qualifications) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/122-hazardous-substances-and-new-organisms-personnel-qualifications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76a6413f088aabc464279f4c062badd20b98a939))

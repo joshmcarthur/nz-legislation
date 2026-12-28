@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dca63d722cc40a1c5969073f3ef6ca5f8b5be66e/secondary-legislation/pco-drafted/2023/121-births-deaths-marriages-and-relationships-registration-registering-nominated.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2bd68145d45a3ad3dfc8cb8c2ce749c9d9b6b8c/secondary-legislation/pco-drafted/2023/121-births-deaths-marriages-and-relationships-registration-registering-nominated.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b12f2b8471b0f8842bebfb28f21c48d7830177a2/secondary-legislation/pco-drafted/1999/12-mutual-assistance-in-criminal-matters-section-24-3-order-1999.md) | first version |  |
+| 29 January 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/323c81a8ddea890cb0b0b0c5735296b1cfa7ffac/secondary-legislation/pco-drafted/1999/12-mutual-assistance-in-criminal-matters-section-24-3-order-1999.md) | first version |  |

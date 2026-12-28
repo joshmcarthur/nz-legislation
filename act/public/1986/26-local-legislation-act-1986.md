@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2365b128a6e8514feaf5009b34b29b5faa6d9e3/act/public/1986/26-local-legislation-act-1986.md) | first version |  |
+| 29 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b502f903569702e2b0a43c23338e3bc0ae84fae/act/public/1986/26-local-legislation-act-1986.md) | first version |  |

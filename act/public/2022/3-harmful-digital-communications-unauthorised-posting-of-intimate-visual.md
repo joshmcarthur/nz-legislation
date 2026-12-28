@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d67b4914363ee2d5fd9fd8e08cf3626e4c866d2/act/public/2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md) | first version |  |
+| 8 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca47336d4827f0aaef5a700e2b1abf79e660d1d1/act/public/2022/3-harmful-digital-communications-unauthorised-posting-of-intimate-visual.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 March 2022: [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d34edebf0d00be4776f99059711fd81ea7df4787))
+- 9 March 2022: [Harmful Digital Communications Act 2015](../../../act/public/2015/63-harmful-digital-communications-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5ea56c8c45e17d90713ebc5de2f70e9257a484d))

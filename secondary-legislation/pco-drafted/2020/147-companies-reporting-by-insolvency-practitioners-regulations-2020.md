@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c102e32d8a500ce2c13b9757d04edd560e596fd/secondary-legislation/pco-drafted/2020/147-companies-reporting-by-insolvency-practitioners-regulations-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/669d776a07ab6a5248c6d44218588405e6e3e363/secondary-legislation/pco-drafted/2020/147-companies-reporting-by-insolvency-practitioners-regulations-2020.md) | first version |  |

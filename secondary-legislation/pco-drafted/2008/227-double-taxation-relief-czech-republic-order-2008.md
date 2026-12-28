@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef2ccadb702939a86822ba2be4d08d86ccf3a6d1/secondary-legislation/pco-drafted/2008/227-double-taxation-relief-czech-republic-order-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6c6ae4484ba4a43851f67546d105d2f280f2904/secondary-legislation/pco-drafted/2008/227-double-taxation-relief-czech-republic-order-2008.md) | first version |  |

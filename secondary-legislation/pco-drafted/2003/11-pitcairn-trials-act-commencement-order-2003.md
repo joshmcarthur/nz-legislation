@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/390d5ba5fa086d2ef161cbaaaa5b435a355d5fe8/secondary-legislation/pco-drafted/2003/11-pitcairn-trials-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be984e05b116b4983954d317b1b1d8b3311c2fe7/secondary-legislation/pco-drafted/2003/11-pitcairn-trials-act-commencement-order-2003.md) | first version |  |

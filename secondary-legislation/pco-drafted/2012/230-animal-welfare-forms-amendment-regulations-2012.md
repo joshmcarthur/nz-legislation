@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56040f99c8da8b953cc957c7a08492c2c86feeb6/secondary-legislation/pco-drafted/2012/230-animal-welfare-forms-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c96b1cad5d4a3914345567230d584492723d2f4/secondary-legislation/pco-drafted/2012/230-animal-welfare-forms-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Animal Welfare (Forms) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8264eaf27436e3799ab22690924576a4ba0476))
+- 1 October 2012: [Animal Welfare (Forms) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/391-animal-welfare-forms-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21ef4786aae1d86e1c3adea1edcfa94a63f3761d))

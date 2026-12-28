@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/887322c70d8aefe9ac8a4e6c74602b55b06cea26/secondary-legislation/pco-drafted/2021/188-child-support-reciprocal-agreement-with-hague-convention-countries-order-2021.md) | first version |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c259a08f965ddb06bba7778f3bade844d300767/secondary-legislation/pco-drafted/2021/188-child-support-reciprocal-agreement-with-hague-convention-countries-order-2021.md) | first version |  |

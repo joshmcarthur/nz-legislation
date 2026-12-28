@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e984a09fb719f9981df36b0f0c314777caf8744b/secondary-legislation/pco-drafted/2019/274-state-sector-national-emergency-management-agency-order-2019.md) | first version |  |
+| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72b5cbc799494115a999e9a5c09047a67c74600f/secondary-legislation/pco-drafted/2019/274-state-sector-national-emergency-management-agency-order-2019.md) | first version |  |

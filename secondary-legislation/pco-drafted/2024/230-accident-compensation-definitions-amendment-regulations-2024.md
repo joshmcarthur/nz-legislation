@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/856d98d1d30c5e2653ae0fcf1a513f876d4369fd/secondary-legislation/pco-drafted/2024/230-accident-compensation-definitions-amendment-regulations-2024.md) | first version |  |
+| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035891ccf0f933d3ff873727556ae803ad84d8a6/secondary-legislation/pco-drafted/2024/230-accident-compensation-definitions-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 December 2024: [Accident Compensation (Definitions) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9371540b32fb68e2e9e8977dce64503e96d0186))
+- 19 December 2024: [Accident Compensation (Definitions) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de7d898f73f631c9d16b5ed18b8e8d7f59d103eb))

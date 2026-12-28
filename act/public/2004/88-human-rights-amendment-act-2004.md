@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddc278052b516c8fd2f5a5635006b452de9a20e7/act/public/2004/88-human-rights-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddc278052b516c8fd2f5a5635006b452de9a20e7) |  |
-| 28 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f47fb1be4c17a0f4aad05667aabbf17dd6ab6c8/act/public/2004/88-human-rights-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c68d418281e807404411d4e34755def52608dd1..7bb1e73de65012e86923daeb077492c8dcec7827) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84e53163b135556312f0f81795272f1bacda949c/act/public/2004/88-human-rights-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84e53163b135556312f0f81795272f1bacda949c) |  |
+| 28 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f75da48453d271ab45fc2085de5407d61e9dcb1e/act/public/2004/88-human-rights-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0c0265b4ed7924458d3b4afac7bb58c299a9e04..4d656f3c5edd89866c4b6093bdc4f0e6e951540a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd9beccc452df662579244ba721dd619406fb17f))
+- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1a123ef67ddfe60daa68629d92f6be9df6f50d2))

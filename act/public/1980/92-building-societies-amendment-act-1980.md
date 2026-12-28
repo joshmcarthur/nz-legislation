@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c979c70b37d3362fe3c68a63e96aff70dcaaaf6/act/public/1980/92-building-societies-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c979c70b37d3362fe3c68a63e96aff70dcaaaf6) |  |
-| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ceadaced1837ac9dad2bdc36bbe2c30baa09f5e/act/public/1980/92-building-societies-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2955c3f062d595a58bfc27957976a55330984e8c..e22e0bdf3f45e16acb9b18a7349acdeb71af067f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69f6aed99f6d6b51a087cbe12b548cc964ddc5e8/act/public/1980/92-building-societies-amendment-act-1980.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69f6aed99f6d6b51a087cbe12b548cc964ddc5e8) |  |
+| 22 December 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9173c0feb08367df835e8efb30c921b345c07c/act/public/1980/92-building-societies-amendment-act-1980.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c983bda169f004534f2a0b65cb12ef84283f845..d15a0f3719f09630b01bb0fb1aa6c4bb5b5ce4d6) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/905a651bbb47c6d75dba4b15327368fe5a62e0e6))
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/905a651bbb47c6d75dba4b15327368fe5a62e0e6))
-- 1 May 2011: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c454f1c178c9df539583c2677e769c7c3ee213fe))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/342facdc50452c485412e31fab3556495f94a2ed))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/342facdc50452c485412e31fab3556495f94a2ed))
+- 1 May 2011: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f3cfe2eec8facd384ab5480f79acdd7ac94f969))

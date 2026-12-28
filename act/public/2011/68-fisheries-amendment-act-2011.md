@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/854677fa8ad08532e874d4e4a8a0e408a1301d3f/act/public/2011/68-fisheries-amendment-act-2011.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/053de1989be4628411a00ff91d5a83a6120c4664/act/public/2011/68-fisheries-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 October 2011: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2beed13c194dc4871009ebe9909493c1df3c05b9))
-- 1 October 2011: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03bc6334bde53b0284c160990c6b16d5045608b8))
-- 1 October 2011: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e342ed52fe2de36f97cb256fc2c68cb5ba28333))
+- 1 October 2011: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c27110ce38b61a66ca4fa9710eb968b69c0f5592))
+- 1 October 2011: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3924bfc93b80241f2028ffcc82c8f5c0be8902c0))
+- 1 October 2011: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/059854de748bd154ce804649b8a70ff49e8aafca))

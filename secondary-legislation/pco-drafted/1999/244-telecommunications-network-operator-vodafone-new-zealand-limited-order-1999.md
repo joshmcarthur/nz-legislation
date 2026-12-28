@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb60322393c348182ad43ae405198710027ea70/secondary-legislation/pco-drafted/1999/244-telecommunications-network-operator-vodafone-new-zealand-limited-order-1999.md) | first version |  |
+| 30 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb046aaaf4e353e9e7d2a9cbfb68c2d743e6e280/secondary-legislation/pco-drafted/1999/244-telecommunications-network-operator-vodafone-new-zealand-limited-order-1999.md) | first version |  |

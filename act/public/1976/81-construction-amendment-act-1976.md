@@ -1,6 +1,6 @@
 # Construction Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c35aedb2fa5352faf9982b69e59232d3c48df7e2/81-construction-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/81-construction-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f96e986b6594899656dd2584812f3982fc9e4a83/81-construction-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/81-construction-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/81/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 81** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1972ebc1377446fa9dc569c5e5ad2b87e5becb52/act/public/1976/81-construction-amendment-act-1976.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df03b9f4a5be72f69ecef7d0595474c8bacfa690/act/public/1976/81-construction-amendment-act-1976.md) | first version |  |

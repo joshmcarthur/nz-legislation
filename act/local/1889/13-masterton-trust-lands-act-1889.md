@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserve Bank of New Zealand Amendment Act 1950](../../../act/public/1950/5-reserve-bank-of-new-zealand-amendment-act-1950.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f044df4ec85e5643942dc2c7468e98da84fc368/act/local/1889/13-masterton-trust-lands-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f044df4ec85e5643942dc2c7468e98da84fc368) |  |
-| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/311b3d430b2fc28f75795a9c59456ad09e825349/act/local/1889/13-masterton-trust-lands-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52befe763f8c391b46e91aaa7967d6a3d84cdfb6..d29c400a7e5b87003dd205cc5271aac6eead16cc) |
+| 3 September 2007 | [Reserve Bank of New Zealand Amendment Act 1950](../../../act/public/1950/5-reserve-bank-of-new-zealand-amendment-act-1950.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/17b489e0540adbe81ebec7eb414fcddb07060363/act/local/1889/13-masterton-trust-lands-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17b489e0540adbe81ebec7eb414fcddb07060363) |  |
+| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/830aae25fbd7690e890b6992a69f230cbed5b39d/act/local/1889/13-masterton-trust-lands-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e3bc5f4067284f801a9e6eaac92ef41f0d21efd..2ac6fa80843b6d43666292fc6254bc611a401c7f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Special Powers and Contracts Act 1885](../../../act/local/1885/21-special-powers-and-contracts-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d7b3a59b8cdf157412e4775df40f3f6d9f20cb7))
+- 3 September 2007: [Special Powers and Contracts Act 1885](../../../act/local/1885/21-special-powers-and-contracts-act-1885.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7fd6ace74fd95b323de48e7cd719d572648e940))

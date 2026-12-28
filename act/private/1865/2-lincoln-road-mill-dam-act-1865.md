@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b15fa6c004ec7f77d214142013b13bec01c01d9b/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b15fa6c004ec7f77d214142013b13bec01c01d9b) |  |
-| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e36c1dc85f4681d8d98e12a6e60a89b5a8ea2888/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e70398948e251e7793f37342da57c282263b8353..39ec1d54cbb85d5a6c514a9b6117ed6eb448c5ab) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700c340d376d7c6cc8bd40f7551754dc130a6b29/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/700c340d376d7c6cc8bd40f7551754dc130a6b29) |  |
+| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd4b5683f83639989e7a20ef1ddd12396adcdde1/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dff75216f1a8680c16e16983a79c47c7074b2856..519b380a7f0913ce82870da81b67c260029a09f2) |

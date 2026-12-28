@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa78836d16f4c910f4eca891bca9ea16086c1744/secondary-legislation/pco-drafted/2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md) | first version |  |
+| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33920203aaedc3a9e53ef59cc93dcabf69f56332/secondary-legislation/pco-drafted/2021/218-overseas-investment-cptppperu-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 September 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4368dfa4680b40f70403690ae54a0d20ca1c1f27))
+- 19 September 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/424dd4db7cfe6e73c0078b89afe713eae7227832))

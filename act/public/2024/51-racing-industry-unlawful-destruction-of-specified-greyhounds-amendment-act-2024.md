@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/441db18390197f72348b3b53a5b8f60fe6fb7451/act/public/2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md) | first version |  |
+| 10 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/246fb5294915c0405396a4e18575319499047616/act/public/2024/51-racing-industry-unlawful-destruction-of-specified-greyhounds-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 December 2024: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e517e985b3071e8402d03201d99e0bf97c334ff))
+- 11 December 2024: [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3241d9e56ca6f98731e096f7a42cf640062738d3))

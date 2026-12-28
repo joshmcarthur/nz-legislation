@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0aa1390d84f921e154731cf24fd54bd0447b20c/secondary-legislation/pco-drafted/2024/244-education-the-network-for-learning-limited-authorised-to-use-national-student.md) | first version |  |
+| 25 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75dc549c6750b3bd1575ddc784c490978d545c07/secondary-legislation/pco-drafted/2024/244-education-the-network-for-learning-limited-authorised-to-use-national-student.md) | first version |  |

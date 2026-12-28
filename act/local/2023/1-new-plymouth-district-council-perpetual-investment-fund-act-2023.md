@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18c72940485e163526e6b4bcb1495056dff81556/act/local/2023/1-new-plymouth-district-council-perpetual-investment-fund-act-2023.md) | first version |  |
+| 5 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cde77672027c00f4b5766504773c0d9b1a94ea6/act/local/2023/1-new-plymouth-district-council-perpetual-investment-fund-act-2023.md) | first version |  |

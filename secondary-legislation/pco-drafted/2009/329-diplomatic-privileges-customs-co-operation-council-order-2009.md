@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e44768bd9a498b3991cb488dbf1f3f2fb588dca/secondary-legislation/pco-drafted/2009/329-diplomatic-privileges-customs-co-operation-council-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3e4865c04a7ad8281b12f358a159a06e4687e2e/secondary-legislation/pco-drafted/2009/329-diplomatic-privileges-customs-co-operation-council-order-2009.md) | first version |  |

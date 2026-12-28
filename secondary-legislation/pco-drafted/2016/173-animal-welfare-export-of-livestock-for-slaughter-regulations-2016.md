@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/378a7b78bc53e85fc7be3ee171bf02adf577cf60/secondary-legislation/pco-drafted/2016/173-animal-welfare-export-of-livestock-for-slaughter-regulations-2016.md) | first version |  |
+| 25 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dd2dca04753a3be10a21bda283212967cddfc33/secondary-legislation/pco-drafted/2016/173-animal-welfare-export-of-livestock-for-slaughter-regulations-2016.md) | first version |  |

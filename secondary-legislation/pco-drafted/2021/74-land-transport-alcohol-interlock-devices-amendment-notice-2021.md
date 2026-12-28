@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3f5bc6d867d9256022b0fbb43c4f51fc2035b7a/secondary-legislation/pco-drafted/2021/74-land-transport-alcohol-interlock-devices-amendment-notice-2021.md) | first version |  |
+| 11 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2f9cf53f8412b1bfe83dcd027ad76f61fb3ce5b/secondary-legislation/pco-drafted/2021/74-land-transport-alcohol-interlock-devices-amendment-notice-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [Land Transport (Alcohol Interlock Devices) Notice 2012](../../../secondary-legislation/pco-drafted/2012/215-land-transport-alcohol-interlock-devices-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e43267ef186c8b9923a7375507a5d00350f32904))
+- 20 May 2021: [Land Transport (Alcohol Interlock Devices) Notice 2012](../../../secondary-legislation/pco-drafted/2012/215-land-transport-alcohol-interlock-devices-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd800caa4f8449076c4eea926a83a26bcaeb01a7))

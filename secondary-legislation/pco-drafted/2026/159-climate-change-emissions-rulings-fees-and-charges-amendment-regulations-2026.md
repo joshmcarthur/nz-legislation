@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dd646b4a0e22a393db431ba30dedd154eab0d05/secondary-legislation/pco-drafted/2026/159-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2026.md) | first version |  |
+| 2 June 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8589d10aff847ebc8081fae0b41a6b4fc39d29af/secondary-legislation/pco-drafted/2026/159-climate-change-emissions-rulings-fees-and-charges-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3ec1ebeb84223e1d521a55c327cbeb3349971c4))
+- 1 July 2026: [Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f94e93c476c685e94abc2c29e0b2a3e81e650650))

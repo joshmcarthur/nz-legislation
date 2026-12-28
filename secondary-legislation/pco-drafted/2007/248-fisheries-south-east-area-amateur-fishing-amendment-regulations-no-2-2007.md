@@ -1,6 +1,6 @@
 # Fisheries (South-East Area Amateur Fishing) Amendment Regulations (No 2) 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/88339fb2037fb3a64ae0e83e0d136a57d1bc9b64/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/248/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/71fdc3dca265aa70ab05f8ce1c9b6c5b159954ad/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/248/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/248** · Ended on 1 February 2014. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88339fb2037fb3a64ae0e83e0d136a57d1bc9b64/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) | first version |  |
+| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71fdc3dca265aa70ab05f8ce1c9b6c5b159954ad/248-fisheries-south-east-area-amateur-fishing-amendment-regulations-no-2-2007.md) | first version |  |

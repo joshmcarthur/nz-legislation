@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a080daea5663f7bde2be4c02ecfae9419cab585/secondary-legislation/pco-drafted/2012/57-climate-change-eligible-industrial-activities-amendment-regulations-2012.md) | first version |  |
+| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1624280899de237a0786cb24723cffff32a60b55/secondary-legislation/pco-drafted/2012/57-climate-change-eligible-industrial-activities-amendment-regulations-2012.md) | first version |  |

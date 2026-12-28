@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65f264ba0517d911ef6ad8640eb39aa2cc4dd159/secondary-legislation/pco-drafted/2026/155-biosecurity-costs-amendment-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21e59a38b4ff246dc74c7703eefcdfa705c15f4b/secondary-legislation/pco-drafted/2026/155-biosecurity-costs-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6a3f9f27526203b314df613a3254226efb3071e))
+- 1 July 2026: [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d3ec0a677bbf0a3d9b4180ba471d8c9e2101aba))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9c71532d27c4e886620d2e19da826286950e09c/secondary-legislation/pco-drafted/2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d7756a476e80edcfa658ba25491a56dc0c12cd/secondary-legislation/pco-drafted/2026/282-land-transport-driver-licensing-amendment-rule-no-2-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 22 October 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ccd4bf4faf77e504ba247379a440c2cacb52d00))
-- 3 November 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab4023aa7454cf7eb05b4e8288a3943f7987e949))
+- 22 October 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7130a8005f57bd8c5aa00916efc347daca1794c))
+- 3 November 2026: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8470856651afa6bbc3bdd6c16ca3084503aeb0b6))

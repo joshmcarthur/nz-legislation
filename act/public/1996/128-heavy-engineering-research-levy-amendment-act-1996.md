@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0780870ae65c6859e1d0756c0f966861f91004de/act/public/1996/128-heavy-engineering-research-levy-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0780870ae65c6859e1d0756c0f966861f91004de) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c65756aee46ea9fee37820fa172f7e978e5575eb/act/public/1996/128-heavy-engineering-research-levy-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb6a5b4ae43b2afe85d81bb00521b8e2cd1428c3..515930f895e783e7dc151e6f39ceed06a0443a16) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d23ba09b455fd34f346e9cd44b807dc1b436a2c/act/public/1996/128-heavy-engineering-research-levy-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d23ba09b455fd34f346e9cd44b807dc1b436a2c) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a10b8f5de7cf38f1dbb479b01663cdf4081d748/act/public/1996/128-heavy-engineering-research-levy-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8075736d8167da72a4ac5f2b3858d57bf1188ae..753f3a51378ddf5f53a321074731d4bd348020b5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1add8ac0ace833949b445ad54a7050262ab4c43))
+- 3 September 2007: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82fe733056a18a1d88abbd0541eb4fdf1f8391c7))

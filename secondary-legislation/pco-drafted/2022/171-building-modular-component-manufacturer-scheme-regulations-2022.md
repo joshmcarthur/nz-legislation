@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8a158f61cc65d4a016bdfe22887d2d75ed9f2d2/secondary-legislation/pco-drafted/2022/171-building-modular-component-manufacturer-scheme-regulations-2022.md) | first version |  |
+| 7 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/176178be22bf068997a0627fdae490d5da2d4a64/secondary-legislation/pco-drafted/2022/171-building-modular-component-manufacturer-scheme-regulations-2022.md) | first version |  |

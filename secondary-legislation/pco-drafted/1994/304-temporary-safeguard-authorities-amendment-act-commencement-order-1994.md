@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80bc2fb192629a4b5d2cae01917beab1de5bc244/secondary-legislation/pco-drafted/1994/304-temporary-safeguard-authorities-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/940f288179cef26afebd81fbdaf39d6a5da4db22/secondary-legislation/pco-drafted/1994/304-temporary-safeguard-authorities-amendment-act-commencement-order-1994.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3586d4b1a36df2faa78d57b020ac8de17148a014))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7665de7078a3c5147d497c9a1baab0e0257d83a7))

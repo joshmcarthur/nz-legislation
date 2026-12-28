@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/684bcdb2da8a83464a30abc7c579f8966f2b4189/secondary-legislation/pco-drafted/2026/289-india-free-trade-agreement-legislation-amendment-act-2026-commencement-order.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbda5ac96050267b4aa80a3e83daeb760161fa24/secondary-legislation/pco-drafted/2026/289-india-free-trade-agreement-legislation-amendment-act-2026-commencement-order.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/003afba73a3d8896527d4de95b9eada8301d75e4/secondary-legislation/pco-drafted/1999/338-health-needles-and-syringes-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da8f654cca1be43f72e3108ddcaba18614a1ba67/secondary-legislation/pco-drafted/1999/338-health-needles-and-syringes-amendment-regulations-1999.md) | first version |  |

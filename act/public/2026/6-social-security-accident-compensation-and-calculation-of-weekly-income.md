@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/174a399d67f65bf31659a8bffb3e7cdbe5a7d61a/act/public/2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/174a399d67f65bf31659a8bffb3e7cdbe5a7d61a) |  |
-| 10 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f5856f3ad0e17867b0de4220dd8e5c96a5974f9/act/public/2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7439201fe2695017167afec48411f739d1c8717b..f0607da1f8831aef3643f407826228bdddcd3540) |
+| 10 March 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5cbbe7b0d42ce1c8474f792f9c884ef5a92873c/act/public/2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5cbbe7b0d42ce1c8474f792f9c884ef5a92873c) |  |
+| 10 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2496ca3a0f02b1a0a6cfef14aa7307f83ec4457a/act/public/2026/6-social-security-accident-compensation-and-calculation-of-weekly-income.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c24d688d00a400f19d223b43c763bc5015dace6..9303e362ec347d026f6bedf63b06ec8ba0fb8513) |
 
 ## What this law changed (1)
 
-- 11 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed5828eeee9ddf08bb10095b8f58d315e40151c3))
+- 11 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3410b882315e84907051f1e2405d35ca706adac4))

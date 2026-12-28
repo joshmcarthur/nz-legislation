@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/383ec94538a94031682dd13e1dcc10344ac7f9f7/act/public/2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md) | first version |  |
+| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6eb6da5f678f8d4da8cbbcc3a839528f56863b7/act/public/2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cc3982628e2eb6ee385b3569f99dd4e74b8d5c3))
+- 1 July 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/971737577cf654028169d66b9338761b18a32f7d))

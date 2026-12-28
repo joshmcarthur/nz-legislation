@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4ff1e5b5a8c1df95288963a32f3ad075a81c0b4/secondary-legislation/pco-drafted/1999/379-health-reforms-transferee-order-1999.md) | first version |  |
+| 1 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e3f7c77d06e776c13a64eeec3628d9ff4956263/secondary-legislation/pco-drafted/1999/379-health-reforms-transferee-order-1999.md) | first version |  |

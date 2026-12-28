@@ -1,6 +1,6 @@
 # Transport Amendment Act (No. 2) 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6886515bcc97257a5edf91f4038556d30272de77/10-transport-amendment-act-no-2-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/10-transport-amendment-act-no-2-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38ab167163c0cc0ea0332f30afaed746d351bb5a/10-transport-amendment-act-no-2-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/10-transport-amendment-act-no-2-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/10/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e601ebd0a08aaadddebab7ff3a7f7135239f22d/act/public/1982/10-transport-amendment-act-no-2-1982.md) | first version |  |
+| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d9b66c48d9de81eafa65da28696bb42601098fd/act/public/1982/10-transport-amendment-act-no-2-1982.md) | first version |  |

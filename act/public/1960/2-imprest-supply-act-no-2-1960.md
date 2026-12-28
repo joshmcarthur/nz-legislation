@@ -1,6 +1,6 @@
 # Imprest Supply Act (No 2) 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7a53e994a737f323fafee2ac77052c88d2c4e4b3/2-imprest-supply-act-no-2-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/2-imprest-supply-act-no-2-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/713ff1f443727721b40789b42d7e6db5b3d53e99/2-imprest-supply-act-no-2-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/2-imprest-supply-act-no-2-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/2/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 July 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd0b16db2660bb55c153d54912d8fc9613ad012c/act/public/1960/2-imprest-supply-act-no-2-1960.md) | first version |  |
+| 25 July 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f4369d9329c05cc780ff524004feefb91ab6fcf/act/public/1960/2-imprest-supply-act-no-2-1960.md) | first version |  |

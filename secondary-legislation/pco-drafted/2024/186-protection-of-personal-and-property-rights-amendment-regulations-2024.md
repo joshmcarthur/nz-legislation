@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9efe3aa873f56370716a03745ae1997f4b1354d7/secondary-legislation/pco-drafted/2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md) | first version |  |
+| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5404852242ff7ec0674d7013ef442446c8012e73/secondary-legislation/pco-drafted/2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 October 2024: [Protection of Personal and Property Rights Regulations 1988](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/542d62d1fe8e35c7b156bf7b1cdd5f32f65125f5))
+- 3 October 2024: [Protection of Personal and Property Rights Regulations 1988](../../../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f72781d451caff489b59e952d2f57ab63cb69143))

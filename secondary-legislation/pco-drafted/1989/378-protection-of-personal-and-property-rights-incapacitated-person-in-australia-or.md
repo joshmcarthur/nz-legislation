@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57261b841e54a30bcf73b88bde769f493c1a2723/secondary-legislation/pco-drafted/1989/378-protection-of-personal-and-property-rights-incapacitated-person-in-australia-or.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74dd276bd5221a07ff4b982925cf7ae3e24a088b/secondary-legislation/pco-drafted/1989/378-protection-of-personal-and-property-rights-incapacitated-person-in-australia-or.md) | first version |  |

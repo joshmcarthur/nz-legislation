@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/978dc60f238f2ec0e3842b3bb9728c03fc96213f/act/public/1998/112-reserves-and-other-lands-disposal-act-1998.md) | first version |  |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7e51bbabc44f2689e95f1f0ab752ac14d9d325f/act/public/1998/112-reserves-and-other-lands-disposal-act-1998.md) | first version |  |

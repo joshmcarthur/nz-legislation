@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d2d7bdf1325592e9bd91997426bd515736cdb0e/secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d195014ba9ab0495ad1db3cdb5bf30a1a10c9b1/secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d0dc666b9f4ac5ef892f2aeafd7859540219533))
+- 1 July 2026: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e073dfca42cba98d802dd53c10d48d8861eb52))

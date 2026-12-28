@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/689d8762ca609a584cb6bab7a7e84de460ea531f/act/public/2024/37-sentencing-amendment-act-2024.md) | first version |  |
+| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3bcd7924f876ed214f4097e1fee89c85e760ab7/act/public/2024/37-sentencing-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2024: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e7c6f2d8204e066060b4a85edf6105617297926))
+- 21 November 2024: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d642143570ca4b3148a5acca62e3aa24871eaa3b))

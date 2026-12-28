@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc1f56915b44737dafeac52211f84516305bc6ae/secondary-legislation/pco-drafted/1984/42-health-benefits-reciprocity-with-the-united-kingdom-act-commencement-order-1984.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6cf87c6ba620a6cd817109a64ab73824ef5b0a8/secondary-legislation/pco-drafted/1984/42-health-benefits-reciprocity-with-the-united-kingdom-act-commencement-order-1984.md) | first version |  |

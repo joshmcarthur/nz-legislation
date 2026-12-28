@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996de39cbb194b80f88a651534c771c3406f5fc3/secondary-legislation/pco-drafted/2015/47-non-bank-deposit-takers-revocations-and-amendments-of-exemptions-notice-2015.md) | first version |  |
+| 3 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/217805665d1f1dc3d17aa2d63ef87766c6db68b4/secondary-legislation/pco-drafted/2015/47-non-bank-deposit-takers-revocations-and-amendments-of-exemptions-notice-2015.md) | first version |  |

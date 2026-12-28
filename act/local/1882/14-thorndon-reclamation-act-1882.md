@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Thorndon Reclamation Act 1882 Amendment Act 1888 (1888 No 11(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fb313f378d984b21553777b1e2216192cb13986/act/local/1882/14-thorndon-reclamation-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fb313f378d984b21553777b1e2216192cb13986) |  |
-| 31 August 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5c299fb35ba875338b57919169d1381627a388d/act/local/1882/14-thorndon-reclamation-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f78341737bc3940bf651edab243832785fb428e..d2bfee9fb64cb15caf20a1e8561ebe556d81c15a) |
+| 3 September 2007 | Thorndon Reclamation Act 1882 Amendment Act 1888 (1888 No 11(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/416809e08cea743b92ad0fb813dc371c846c8ee6/act/local/1882/14-thorndon-reclamation-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/416809e08cea743b92ad0fb813dc371c846c8ee6) |  |
+| 31 August 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e3868aa295dbcd342b0ca19948c1b3fadf13c18/act/local/1882/14-thorndon-reclamation-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fbd6cef6d42ba5b3275653873f309714ee3619de..2fbcc0896ac175486f81cb59d3f24a97c9ced204) |

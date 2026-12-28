@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a1a99a69f08a03ec16152be7804d55f1c75f511/secondary-legislation/pco-drafted/2014/343-financial-markets-conduct-fmc-reporting-entities-with-higher-level-of-public.md) | first version |  |
+| 7 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6084fdf74b7feb50e46766b64f428f187384bc1/secondary-legislation/pco-drafted/2014/343-financial-markets-conduct-fmc-reporting-entities-with-higher-level-of-public.md) | first version |  |

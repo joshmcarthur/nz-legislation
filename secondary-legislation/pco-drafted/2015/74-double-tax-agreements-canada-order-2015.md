@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/674cbef4f7c79340a4b80e5efd4352460fbc5912/secondary-legislation/pco-drafted/2015/74-double-tax-agreements-canada-order-2015.md) | first version |  |
+| 13 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6612011229d8ca8f07d824345f602c12a6a32bb/secondary-legislation/pco-drafted/2015/74-double-tax-agreements-canada-order-2015.md) | first version |  |

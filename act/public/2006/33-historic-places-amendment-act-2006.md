@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f685c1433d74577ecbea5a4b9fc1ee7b3eca2411/act/public/2006/33-historic-places-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f685c1433d74577ecbea5a4b9fc1ee7b3eca2411) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afd62d11b0e1fc28827c4a50247f791ef371167c/act/public/2006/33-historic-places-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b90e31045ded22f36c7fbf7f8588ab2cdeb703f..06e438e2e01e714fcf7be73a6547f1904f482c3a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef6dac3c097a7bcd2969ded02d8abe01a278219/act/public/2006/33-historic-places-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ef6dac3c097a7bcd2969ded02d8abe01a278219) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee5abb4725b5317ce9b74ca85b30d8af84fec99e/act/public/2006/33-historic-places-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5f9d3551d295185177f107611b7941f2323f870..bd986b1f6747bcc908712dd0bf93d8b0b66baf8e) |

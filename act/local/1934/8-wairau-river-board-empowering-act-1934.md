@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fd960319fe74ad8653b10eaa08b948e5eb57abd/act/local/1934/8-wairau-river-board-empowering-act-1934.md) | first version |  |
+| 24 October 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fadebae89d1249fe797f3da0766034e760f81666/act/local/1934/8-wairau-river-board-empowering-act-1934.md) | first version |  |

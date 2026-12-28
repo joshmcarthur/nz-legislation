@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2011 | [Copyright Amendment Act 2011](../../../act/public/2011/72-copyright-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a27f0ed894fb342aa0d0223d51b5f64d2d0eeb9/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a27f0ed894fb342aa0d0223d51b5f64d2d0eeb9) |  |
-| 31 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e747d54d179f04fc5ce0d25e2bdefb1d9915f4b/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e747d54d179f04fc5ce0d25e2bdefb1d9915f4b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5b715191930cae4ef7c1a83537e7e0ccfa6113c..60e9f419332adf2282a3b21bde37a8c5ff39de7e) |
-| 11 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4fdb84a46082b263e9f6f7d0b9bed2e2ad77811/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61f478b4bdb84e9a413596bd73ae00f99b6d8f6d..60e9f419332adf2282a3b21bde37a8c5ff39de7e) |
+| 16 September 2011 | [Copyright Amendment Act 2011](../../../act/public/2011/72-copyright-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/019097fb3940d817c149d9b0069b937a34442ef8/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/019097fb3940d817c149d9b0069b937a34442ef8) |  |
+| 31 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d59d0323fbcb50be6bc9742aa471f6cd8db447ba/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d59d0323fbcb50be6bc9742aa471f6cd8db447ba) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2414850f6e8348d14950a9bcd505e411157e8020..1d20702e032e7fcd4c8797efc75513f702f35c65) |
+| 11 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07dceaeded8280d00411bf51079e9cd3ee6a5f09/act/public/2008/27-copyright-new-technologies-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff179e3728d55e3097e38894721c903c3445f253..1d20702e032e7fcd4c8797efc75513f702f35c65) |
 
 ## What this law changed (2)
 
-- 12 April 2008: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9d82d07152d918f27237c514271d00a48886e4e))
-- 31 October 2008: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3778661e0b1d0432ea610d0571918378c9ded8b))
+- 12 April 2008: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6572f501c1a78c68366602559d351ada6f43cd37))
+- 31 October 2008: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3fe36e4ec4279c514ee128421775004394351260))

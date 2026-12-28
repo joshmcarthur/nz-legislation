@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa1da593deb2ac44a3f4e4f763caad0cd29e2df5/act/public/1991/115-local-government-amendment-act-no-3-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa1da593deb2ac44a3f4e4f763caad0cd29e2df5) |  |
-| 28 November 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea268d6672789caaff57e1f4586ee1033cbbd8ea/act/public/1991/115-local-government-amendment-act-no-3-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75b135329cb85aea7f6a74d44373c4fdc8acdf38..169ad24d7a18ccae840920d01accdcf4a1df3f20) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c91502c6f295ee7e6ed03aeecfb4d362c99f82e/act/public/1991/115-local-government-amendment-act-no-3-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c91502c6f295ee7e6ed03aeecfb4d362c99f82e) |  |
+| 28 November 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5d9ce7fc54290fb4976500fcf7d7be2f082448a/act/public/1991/115-local-government-amendment-act-no-3-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2741780aa412be24856235d648de50c0df0dc0ad..dcad70845758f42ce4150271c27f0c12009aefd4) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea5cea62d997da0e1b232a9635a4cfd22c52e03))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88038883b7fbad421ead4a8bb65c9dc80a864bb8))

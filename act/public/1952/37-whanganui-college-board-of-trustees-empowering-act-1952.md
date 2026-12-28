@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e24207701f65adc381c4129d38b6d383affe49cd/act/public/1952/37-whanganui-college-board-of-trustees-empowering-act-1952.md) | first version |  |
+| 23 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/684fae538be31e80d5f347d2593fe03ba713a3da/act/public/1952/37-whanganui-college-board-of-trustees-empowering-act-1952.md) | first version |  |

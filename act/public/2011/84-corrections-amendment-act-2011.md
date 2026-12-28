@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97e083f351d255d9fe5578eca769032c30323cea/act/public/2011/84-corrections-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97e083f351d255d9fe5578eca769032c30323cea) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30c7b0c2276325cc0ea623a714154eec307e7710/act/public/2011/84-corrections-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b388962bbf401e41c00ddb8a796a9b5d46320176..8c1acdab94d81b98938d476a02ab3262b28bef50) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a5eca745af3fe034f47d24b5fae36213433c295/act/public/2011/84-corrections-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a5eca745af3fe034f47d24b5fae36213433c295) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f80d626602912d86b0a275249365f9349617142/act/public/2011/84-corrections-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/974e74bcc14b3dc2e9c97c35f1d80c47030a75a4..42217268baebc857842c06e17836beaed7e0d7de) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b3b8cb14e82f0067c320491821c615b2bf0e169))
+- 1 July 2013: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcd0778c936ba9cf89da4e0a3fd2d824dc674bab))

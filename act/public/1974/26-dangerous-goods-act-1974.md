@@ -1,6 +1,6 @@
 # Dangerous Goods Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8da7039a998a4074a44ebc32ede9cf82d483cf96/26-dangerous-goods-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/26-dangerous-goods-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/02ca38ef18ccdc80e960d97ad8e32d2229d0293f/26-dangerous-goods-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/26-dangerous-goods-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/26/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccdb522ac3a6a71ad4db637be5c027e50e2fd5f4/act/public/1974/26-dangerous-goods-act-1974.md) | first version |  |
+| 2 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0545cef97adaa9fd7b6920858568a098c7297ca/act/public/1974/26-dangerous-goods-act-1974.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a8616f31806544e5200f6a6e0bbc60150548088/secondary-legislation/pco-drafted/2012/68-insurance-prudential-supervision-act-southern-response-earthquake-services.md) | first version |  |
+| 16 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69f2e1ffc15b8927472118a386bae082e5504063/secondary-legislation/pco-drafted/2012/68-insurance-prudential-supervision-act-southern-response-earthquake-services.md) | first version |  |

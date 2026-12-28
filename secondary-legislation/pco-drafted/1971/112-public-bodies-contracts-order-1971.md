@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc7a5469d6c0c9b9de743d6e56c0cd34f6beb6af/secondary-legislation/pco-drafted/1971/112-public-bodies-contracts-order-1971.md) | first version |  |
+| 10 May 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc8a96b0ea91ce49c2d9a2414102a6d2e50f5441/secondary-legislation/pco-drafted/1971/112-public-bodies-contracts-order-1971.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad5261ad8f48c0fcf13d6c5713ff5089395d50ef))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/155aae9df9e78cc321014424ad1d8dcbe63292d2))

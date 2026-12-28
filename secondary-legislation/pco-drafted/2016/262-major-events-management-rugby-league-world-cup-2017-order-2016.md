@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7557a9a628bc3c79cbb9626f12c7d0d1889eba57/secondary-legislation/pco-drafted/2016/262-major-events-management-rugby-league-world-cup-2017-order-2016.md) | first version |  |
+| 14 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/291d4645a03a689e150c66d60e21594095bd653b/secondary-legislation/pco-drafted/2016/262-major-events-management-rugby-league-world-cup-2017-order-2016.md) | first version |  |

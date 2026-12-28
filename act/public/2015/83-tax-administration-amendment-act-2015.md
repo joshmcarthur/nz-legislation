@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d027f6dd6202dda4295f03732a4aa3ce48d7f1/act/public/2015/83-tax-administration-amendment-act-2015.md) | first version |  |
+| 22 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d7659fecab9cbcb7a74fa0e2627eb7faf36bbc6/act/public/2015/83-tax-administration-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2015: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06d91a8f3fe5d30816420aac6a26a37ff571e6ff))
+- 1 October 2015: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17dbaaf8626a4371e0322fdf5ee55e2d783d7a5f))

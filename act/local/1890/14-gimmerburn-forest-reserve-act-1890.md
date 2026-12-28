@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d72c35ee1b003fc588e05b6cda3d4e1ab41cc69f/act/local/1890/14-gimmerburn-forest-reserve-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d72c35ee1b003fc588e05b6cda3d4e1ab41cc69f) |  |
-| 10 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b489a4178284eda22dab2f67e1683bce6fa0849/act/local/1890/14-gimmerburn-forest-reserve-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a86080a215ea67ee128b6bafc01647086a700c66..d5130ce30a3bc165fdd29637fe2396fd816560ec) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/da22150b844bc322d89a6f5dc027871d87b989f3/act/local/1890/14-gimmerburn-forest-reserve-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da22150b844bc322d89a6f5dc027871d87b989f3) |  |
+| 10 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d313dec23732ced1166e78a392885882ee580c96/act/local/1890/14-gimmerburn-forest-reserve-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/caf85f13890a5cddb3edbf22cf77bde4602c7ca8..99763bbc4928761d14d394a33e5167f1bf07ff77) |

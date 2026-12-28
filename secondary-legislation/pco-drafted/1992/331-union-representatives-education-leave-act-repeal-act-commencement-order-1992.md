@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78335e8db88ce07e373d6887d2d2db55b1691c54/secondary-legislation/pco-drafted/1992/331-union-representatives-education-leave-act-repeal-act-commencement-order-1992.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/752ed5ac09de05ad156f220ee848c77805eea745/secondary-legislation/pco-drafted/1992/331-union-representatives-education-leave-act-repeal-act-commencement-order-1992.md) | first version |  |

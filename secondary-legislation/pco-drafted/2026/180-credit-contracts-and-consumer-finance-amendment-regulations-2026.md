@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7fd7b193f7392794175ef6c2d320ba0775ecdc7/secondary-legislation/pco-drafted/2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1a9d048462f0593e905c07cdf4ba4dedb0e6152/secondary-legislation/pco-drafted/2026/180-credit-contracts-and-consumer-finance-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2026: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b60012ea98c6347b2db5817ca8c04a293d7c44d5))
-- 5 December 2026: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18a42c5625b71155b69a441b8d44d944bb0d0268))
+- 1 July 2026: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c609cae5105ff33dcea76cc3cb9476335a9b0c95))
+- 5 December 2026: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24e75fa562977598b084c53ff42022ce9b98eb57))

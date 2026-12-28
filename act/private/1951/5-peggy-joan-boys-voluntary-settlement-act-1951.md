@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/346d0e6d0e8c0de75b99f3fa42f13156c5e760f1/act/private/1951/5-peggy-joan-boys-voluntary-settlement-act-1951.md) | first version |  |
+| 24 November 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddc349febb778640e4428d83f2ee3ef856fe8208/act/private/1951/5-peggy-joan-boys-voluntary-settlement-act-1951.md) | first version |  |

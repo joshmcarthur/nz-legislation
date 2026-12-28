@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2feaef31c3bd5c7fa220368adca0d77018af393c/secondary-legislation/pco-drafted/2022/73-tariff-specified-pacer-plus-partiestuvalu-amendment-order-2022.md) | first version |  |
+| 14 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7844e3d3e743d1792099ea55a505041e6020da8/secondary-legislation/pco-drafted/2022/73-tariff-specified-pacer-plus-partiestuvalu-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 April 2022: [Tariff (Specified PACER Plus Parties) Order 2020](../../../secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/875f9e78a6d6d094c85ff5ac0116e30cd641072a))
+- 3 April 2022: [Tariff (Specified PACER Plus Parties) Order 2020](../../../secondary-legislation/pco-drafted/2020/288-tariff-specified-pacer-plus-parties-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0b2658acb3cb3ec08493ce62da2bd7996849e2c))

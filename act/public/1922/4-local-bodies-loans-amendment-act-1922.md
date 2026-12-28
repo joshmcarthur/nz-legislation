@@ -1,6 +1,6 @@
 # Local Bodies’ Loans Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c22230cde60d216886c2a477804619cde25cbc5e/4-local-bodies-loans-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/4-local-bodies-loans-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a185c109b652f11695525b6b86bf74c74ed750f/4-local-bodies-loans-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/4-local-bodies-loans-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/4/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7980be1134daa0c6f5ef4541407dfd12c465acd/act/public/1922/4-local-bodies-loans-amendment-act-1922.md) | first version |  |
+| 23 August 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f0d842b26421ffb9415be9753d6e9c559198578/act/public/1922/4-local-bodies-loans-amendment-act-1922.md) | first version |  |

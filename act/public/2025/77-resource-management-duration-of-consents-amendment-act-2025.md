@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/864f6fb1429b591aa34f33c6f9589dd846075683/act/public/2025/77-resource-management-duration-of-consents-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/864f6fb1429b591aa34f33c6f9589dd846075683) |  |
-| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4442d4f591bea444d1f78c886dca9223d59eec2/act/public/2025/77-resource-management-duration-of-consents-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/177b83e78544453875028ebf5f65f081646ccb36..81063e088ccdbd8c74dbf09f7ab2cd927b22d9ea) |
+| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3760a501569256257cf7dfe0142ba1b5e6d3803/act/public/2025/77-resource-management-duration-of-consents-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3760a501569256257cf7dfe0142ba1b5e6d3803) |  |
+| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d35c078f3982815da1daadb7ba33f299e33fbe69/act/public/2025/77-resource-management-duration-of-consents-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/271684bef20655b099532f51fa4d4843430536dd..eed08e9361a0bd3075e80fdf055be090fbc73de6) |
 
 ## What this law changed (1)
 
-- 17 December 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee8adc5b6769048fc1fa033e64f7b5f52f3e1040))
+- 17 December 2025: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7839c8d617fbcd95cdb70eb75bd66df4d22694c0))

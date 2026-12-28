@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7615fc187e60252e946cd7d48849f80f2b62f533/secondary-legislation/pco-drafted/2018/51-animal-welfare-records-and-statistics-amendment-regulations-2018.md) | first version |  |
+| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f03e9d4f0149a64cfcdf248cb73e1b0838723505/secondary-legislation/pco-drafted/2018/51-animal-welfare-records-and-statistics-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2019: [Animal Welfare (Records and Statistics) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9065d93981410e3d0ff0378c5ec44c5177ee1271))
+- 1 January 2019: [Animal Welfare (Records and Statistics) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fcbbbb8231324b1dc1505f8df75a81bb0e0299))

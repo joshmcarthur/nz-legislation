@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6559a8e61cbc189c83f556dbdba08c9f9c794c5/act/public/2012/116-veterinarians-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/583ae118267660c4018b242f5cb412f75079b30a/act/public/2012/116-veterinarians-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b7b242c3f35bb47cd9e7177904242b9b79774c0))
+- 12 December 2012: [Veterinarians Act 2005](../../../act/public/2005/126-veterinarians-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9c89f1b3c6362b7c221af89f385a558d564c700))

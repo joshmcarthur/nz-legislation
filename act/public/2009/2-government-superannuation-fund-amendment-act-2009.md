@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/024683e160e9cdbed404c81c29d484d55391ed3a/act/public/2009/2-government-superannuation-fund-amendment-act-2009.md) | first version |  |
+| 24 February 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31a6a60866327b9405b01eb80a4ae0c0749c53e/act/public/2009/2-government-superannuation-fund-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (3)
 
-- 24 February 2009: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/788f41b3dbb85739237af649a86452fcaafb225f))
-- 1 April 2009: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d62603a93c360ab7fea743d2362f4d36faca31d7))
-- 1 April 2009: [Government Superannuation Fund Amendment Act 1979](../../../act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b723a7123708cabefc379f314b503885d71e8a7d))
+- 24 February 2009: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba2ab4baa07f41b9e6b58cf94f37ea9b160f526d))
+- 1 April 2009: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fbb5ae9362d951284ff408107c5e0780d4e5480))
+- 1 April 2009: [Government Superannuation Fund Amendment Act 1979](../../../act/public/1979/46-government-superannuation-fund-amendment-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dd2e43bcae704c6b18e31abbc3bca34fb63f880))

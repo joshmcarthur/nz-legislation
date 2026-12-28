@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e54097ec6690ba93c8b2267bcb386f9f7f62e728/act/public/2010/59-crimes-internationally-protected-persons-united-nations-and-associated.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1321651dff08ac0a58334af432a90502919bbe47/act/public/2010/59-crimes-internationally-protected-persons-united-nations-and-associated.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2822715a00b7802c2faf619a9e570dca488792e))
+- 7 July 2010: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88c2ccbfbc914f83ab18297c26c9efca8e1a88f5))

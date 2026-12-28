@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9551c1a9830216a8f76ff7e3ba999fa43b8883f/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9551c1a9830216a8f76ff7e3ba999fa43b8883f) |  |
-| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49a8a9cd731a58966ede05a14dae3fab52c9997/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f98b8088645ad3a22f860650d2e75acde1514ec6..1c1c508fddebc5cb99f380ea0d8275b4bb0961cc) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2cde6b396936f5b308fc56e88c8e0c85a9139af/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2cde6b396936f5b308fc56e88c8e0c85a9139af) |  |
+| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bf2d7c2af7415f21ff552821acbe988c059c577/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/870b985a4a00c6d13f3a607a8a4a9fcb1c4dacdc..a06b46952832a9396878147b0f34033c8bff0152) |

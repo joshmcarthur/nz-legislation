@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcae90e41560e589cbe076ee1a0c8dd1e1ee08d6/secondary-legislation/pco-drafted/2006/72-water-conservation-motueka-river-amendment-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9d5e487d4101f1a07640b1a7d7e1489f7764e03/secondary-legislation/pco-drafted/2006/72-water-conservation-motueka-river-amendment-order-2006.md) | first version |  |

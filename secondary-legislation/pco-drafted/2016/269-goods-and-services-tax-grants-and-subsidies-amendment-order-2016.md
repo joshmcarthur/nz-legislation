@@ -1,6 +1,6 @@
 # Goods and Services Tax (Grants and Subsidies) Amendment Order 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44ab661f39760adb4500bee475608dab3971c003/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/269/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/307a56cb5c81d20347f65e3d192234c275e92480/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/269/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/269** · Ended on 30 March 2025. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ab661f39760adb4500bee475608dab3971c003/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) | first version |  |
+| 30 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/307a56cb5c81d20347f65e3d192234c275e92480/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) | first version |  |

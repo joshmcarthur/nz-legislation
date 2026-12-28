@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/731e62513b3df94c4af02b3b7a18169e848d3ea3/secondary-legislation/pco-drafted/2026/41-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2026.md) | first version |  |
+| 2 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0ee83557a3c667e3220edaaeba1be58a7a05c13/secondary-legislation/pco-drafted/2026/41-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2026.md) | first version |  |

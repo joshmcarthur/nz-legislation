@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8848e60f4c8cbbdf5767c51e4df21a765bea777/secondary-legislation/pco-drafted/2026/236-double-tax-agreements-republic-of-croatia-order-2026.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d75e479001b7976083370a90b23f434a3687e0a6/secondary-legislation/pco-drafted/2026/236-double-tax-agreements-republic-of-croatia-order-2026.md) | first version |  |

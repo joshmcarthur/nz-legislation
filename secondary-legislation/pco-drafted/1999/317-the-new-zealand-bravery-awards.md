@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf1a51aa63b2c8504d86e38c3a2d3ba985a2397/secondary-legislation/pco-drafted/1999/317-the-new-zealand-bravery-awards.md) | first version |  |
+| 24 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b713e5f18c21112fa840a6540a8e73c17e45ec7c/secondary-legislation/pco-drafted/1999/317-the-new-zealand-bravery-awards.md) | first version |  |

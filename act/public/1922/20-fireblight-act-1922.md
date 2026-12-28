@@ -1,6 +1,6 @@
 # Fireblight Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1330f84309c2522e16978a55b5f9265318d9542e/20-fireblight-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/20-fireblight-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/212254f3d0489c1dd9fc73b691ad7caac9bb7178/20-fireblight-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/20-fireblight-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/20/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0d24e30c6d54f62b00abce5a78b61ecf82531c9/act/public/1922/20-fireblight-act-1922.md) | first version |  |
+| 16 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92804d2feb0c99605966e8e55ded2dc911ca5696/act/public/1922/20-fireblight-act-1922.md) | first version |  |

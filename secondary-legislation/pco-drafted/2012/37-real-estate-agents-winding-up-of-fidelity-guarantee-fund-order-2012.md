@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8f24eb4005ec5ceabc77987d90a86c7100ad5ac/secondary-legislation/pco-drafted/2012/37-real-estate-agents-winding-up-of-fidelity-guarantee-fund-order-2012.md) | first version |  |
+| 12 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d63fa4b81a50c2c0f3918fd168c90984cb0fdf/secondary-legislation/pco-drafted/2012/37-real-estate-agents-winding-up-of-fidelity-guarantee-fund-order-2012.md) | first version |  |

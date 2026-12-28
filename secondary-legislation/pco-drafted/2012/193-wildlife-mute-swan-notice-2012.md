@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47d0ea89d8f150c91e9a5914cad1882154a60bc4/secondary-legislation/pco-drafted/2012/193-wildlife-mute-swan-notice-2012.md) | first version |  |
+| 17 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9cc47c16226e1085bb16ff3fa05bb530d94617d/secondary-legislation/pco-drafted/2012/193-wildlife-mute-swan-notice-2012.md) | first version |  |

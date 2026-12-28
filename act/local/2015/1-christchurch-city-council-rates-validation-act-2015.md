@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c3799558e365914bcb3c22ff475e074ec221e3/act/local/2015/1-christchurch-city-council-rates-validation-act-2015.md) | first version |  |
+| 5 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/702ddd50ccddf66282c8b7a5c30550a28564082b/act/local/2015/1-christchurch-city-council-rates-validation-act-2015.md) | first version |  |

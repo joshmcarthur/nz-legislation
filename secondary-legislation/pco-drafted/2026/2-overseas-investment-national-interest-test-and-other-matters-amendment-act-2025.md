@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce9a5a0487a108d9e5acb508e758d5be8975dd58/secondary-legislation/pco-drafted/2026/2-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | first version |  |
+| 2 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c08941691eb595252129270939642806d63bb10e/secondary-legislation/pco-drafted/2026/2-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | first version |  |

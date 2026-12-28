@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/482065e2f14371b28b9fe5c3cac11932d451678d/secondary-legislation/pco-drafted/2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3ec5b537af8ab372f8a074a70beb777a9d9f010/secondary-legislation/pco-drafted/2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 28 November 2025: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a2837815b5bf3019347f608e73f5afa786655aa))
-- 1 April 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f675f4e89d56b6895c12b30d82a52afaa4f77b30))
+- 28 November 2025: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31e32176b6bee26b163f12d7bceb21fe0948c900))
+- 1 April 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/754a580772febc2c27e1264357d1b89836ced808))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/324ae4dae1aa99b69571a4f14a4b2c5d3f3733c9/secondary-legislation/pco-drafted/1994/48-countrywide-banking-corporation-limited-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/370d217aceace04f90771d4cff77e04fca1226c8/secondary-legislation/pco-drafted/1994/48-countrywide-banking-corporation-limited-act-commencement-order-1994.md) | first version |  |

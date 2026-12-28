@@ -1,6 +1,6 @@
 # Sale of Liquor Amendment Act (No 2) 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46d9c8761ba15de5eab837105d8d1df685a52e31/34-sale-of-liquor-amendment-act-no-2-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/34-sale-of-liquor-amendment-act-no-2-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/08783b9beed3d46d0b9374798b971146f2912c43/34-sale-of-liquor-amendment-act-no-2-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/34-sale-of-liquor-amendment-act-no-2-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/34/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 34** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b65e6cfd782b7e32a6934baa1e822aa7cb7ad6af/act/public/1967/34-sale-of-liquor-amendment-act-no-2-1967.md) | first version |  |
+| 6 October 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91a396c54d05fbdbc420608c306e4d0d9e2acae0/act/public/1967/34-sale-of-liquor-amendment-act-no-2-1967.md) | first version |  |

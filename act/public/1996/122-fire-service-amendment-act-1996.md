@@ -1,6 +1,6 @@
 # Fire Service Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f8e3ba7ebad78575fe8a9306941afb4bd6d9567/122-fire-service-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/122-fire-service-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/122/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3fdf50a47c2eae63fbef08c34f1804f4e87e570e/122-fire-service-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/122-fire-service-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/122/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 122** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1968ddad4347e165e232b1020d8f88ece29df3c8/act/public/1996/122-fire-service-amendment-act-1996.md) | first version |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/422c46bde992d5de532c75bb0213803ea542e5d8/act/public/1996/122-fire-service-amendment-act-1996.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aacc5c91805ee7e4069aa18414aa0aaf839bba0b/secondary-legislation/pco-drafted/1999/145-rating-valuations-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e35ac3e13b51f65f77fba749e157e87a303f3048/secondary-legislation/pco-drafted/1999/145-rating-valuations-amendment-regulations-1999.md) | first version |  |

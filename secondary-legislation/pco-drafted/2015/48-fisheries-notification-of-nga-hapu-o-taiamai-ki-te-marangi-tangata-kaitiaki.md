@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e54a889fad76a24f64b83ce59359230e3f27a28d/secondary-legislation/pco-drafted/2015/48-fisheries-notification-of-nga-hapu-o-taiamai-ki-te-marangi-tangata-kaitiaki.md) | first version |  |
+| 25 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f9698eecf5ae628872e8470be9db00cd6c6472e/secondary-legislation/pco-drafted/2015/48-fisheries-notification-of-nga-hapu-o-taiamai-ki-te-marangi-tangata-kaitiaki.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7687a52c0b39bfa2bbe473a3ffa359b6ffd59d5/act/public/2023/63-parole-amendment-act-2023.md) | first version |  |
+| 31 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7209b641ba293136434d1b7187e1f66e2dc13751/act/public/2023/63-parole-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2023: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff6cc89fd062a2b71a1b139f400f92d49ae67142))
+- 31 August 2023: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77ad73cce5ed7c4eb65b9de7fec806e5d3e71689))

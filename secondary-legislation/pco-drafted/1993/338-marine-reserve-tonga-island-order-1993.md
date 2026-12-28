@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f1eacee63ae3e157d3bbe90687e01f6c6667227/secondary-legislation/pco-drafted/1993/338-marine-reserve-tonga-island-order-1993.md) | first version |  |
+| 16 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22cbb571f13c1c13ceb0f4ca54c6afaaf5174042/secondary-legislation/pco-drafted/1993/338-marine-reserve-tonga-island-order-1993.md) | first version |  |

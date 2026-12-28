@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66b36a9446e2b775fd3c21d25b05e003b1736b16/secondary-legislation/pco-drafted/2021/432-fuel-industry-amendment-regulations-2021.md) | first version |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68dabde1d7fb0d5ae43fa10147f2d56bc102d2d1/secondary-legislation/pco-drafted/2021/432-fuel-industry-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 11 February 2022: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a86a114b6b870eaff12b85f504a6cef4b47836b))
-- 1 April 2022: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f3c83e5e5dbc539dbb57393f456646162b85719))
+- 11 February 2022: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71313e17b940b1eaa1eece49da624f7fd70b93fb))
+- 1 April 2022: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8ec3b8e85a98143b6d2d28ea991de659cfb68ce))

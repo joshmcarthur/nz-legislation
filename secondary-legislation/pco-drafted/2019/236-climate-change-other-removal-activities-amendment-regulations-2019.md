@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdafb828ba9d03e05b36defbdd4aa86e54efedce/secondary-legislation/pco-drafted/2019/236-climate-change-other-removal-activities-amendment-regulations-2019.md) | first version |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d3f96bb704b375623a5d4af10725f377b24ab42/secondary-legislation/pco-drafted/2019/236-climate-change-other-removal-activities-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Climate Change (Other Removal Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7e5d79c4ee84d6c3d7a060c565f7a18493c0720))
+- 1 January 2020: [Climate Change (Other Removal Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa58d77f06ea5f3cfa1fac84159ff1fa47840d67))

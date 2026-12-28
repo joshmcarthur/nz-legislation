@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c8d113f2d48e50109e7568cfca51c7da4a3cf2d/secondary-legislation/pco-drafted/2012/144-road-user-charges-ruc-collector-order-2012.md) | first version |  |
+| 11 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e65423fec9145ea724c20a31ba25421fc6f52348/secondary-legislation/pco-drafted/2012/144-road-user-charges-ruc-collector-order-2012.md) | first version |  |

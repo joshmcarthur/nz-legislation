@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2019 | [Social Assistance (Residency Qualification) Legislation Act Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1670eb8a7ce8e37b2863684107f475a1a5fce646/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1670eb8a7ce8e37b2863684107f475a1a5fce646) |  |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6ed1750dbeaaa7fe674e5a037de90201c2ce1f9/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/373edab3f0700b9295599264c42e529eed6cdb5f..da9eed92c8c664ca3db039d9c828651b67dcd895) |
+| 21 January 2019 | [Social Assistance (Residency Qualification) Legislation Act Commencement Order 2018](../../../secondary-legislation/pco-drafted/2018/254-social-assistance-residency-qualification-legislation-act-commencement-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a65898283f500c5c70f0697737401dbbd73740ba/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a65898283f500c5c70f0697737401dbbd73740ba) |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4934384a3f7b9be59c36a24cdd67fb5fe8fb8481/act/public/2018/45-social-assistance-residency-qualification-legislation-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/736e4686c1d3cfa147eebdddb74382ade1c6620b..5fad011cde26406e3fca5dda5f2aab36127c1e50) |
 
 ## What this law changed (2)
 
-- 21 January 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/653c78679e5b3bcd3cab6b6cf28e5cf611d96bb3))
-- 21 January 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bca65f19ec97a33cde799b7aafccd30a7848ab07))
+- 21 January 2019: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/561729f8aa319adb10e99279c093f558e6b47f14))
+- 21 January 2019: [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/377347baa5ea0f8dd41d070ebcb1d6c2096e4b98))

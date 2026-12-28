@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1e7dd4ea47ea2597e06565a5b42354826fad9f0/secondary-legislation/pco-drafted/2018/227-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-amendment.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/979b35f9726a45d8e59a16cd73fed03626bb49c9/secondary-legislation/pco-drafted/2018/227-comprehensive-and-progressive-agreement-for-trans-pacific-partnership-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2018: [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e203b8188a616a13269a57dc845fd96e71a615a))
+- 30 December 2018: [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04f95f8f7de5cef34ff333bb6e30dca7808580c3))

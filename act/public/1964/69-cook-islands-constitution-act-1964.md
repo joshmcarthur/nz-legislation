@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/671156917c9221cd1471d236395549fac3efe44d/act/public/1964/69-cook-islands-constitution-act-1964.md) | first version |  |
+| 4 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57d4557d3295fd9fa04ead495b6585c87b0c8bff/act/public/1964/69-cook-islands-constitution-act-1964.md) | first version |  |

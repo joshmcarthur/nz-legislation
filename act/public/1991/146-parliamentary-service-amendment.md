@@ -1,6 +1,6 @@
 # Parliamentary Service Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8e3092a2e484882601e0e017f801035363b1561/146-parliamentary-service-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/146-parliamentary-service-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/146/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0029c49d44f09c5501811a3ac9584f5c4a44ff9/146-parliamentary-service-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/146-parliamentary-service-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/146/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 146** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49b901c1ef11855d6f3ce63c44c7643802ff649a/act/public/1991/146-parliamentary-service-amendment.md) | first version |  |
+| 18 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1e4d3df45290ecc3c3314d49fed6131da6a0a3a/act/public/1991/146-parliamentary-service-amendment.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cdac97743ad0abb5478533ea3db19bfe5a7cbe6/act/public/2009/62-tariff-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/853674c2696a2b37474bae6a9d5edf41e677b881/act/public/2009/62-tariff-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (3)
 
-- 8 December 2009: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39bc12e40c554e668940d4d4603e47e71a0efa66))
-- 1 January 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d911e5afe25016bc638d1a6c84ab85d81d0886bf))
-- 1 January 2010: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2735cf08c22a42b301ce336dcce20576fdde85d3))
+- 8 December 2009: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81076dc0ea89d990af202f7889958a78b5fe2178))
+- 1 January 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab685ebf9756aa4884b569337fc4a65941e6765e))
+- 1 January 2010: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1be3b8997f0c2abf5c9d880722ea1da3c31a7448))

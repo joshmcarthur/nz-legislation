@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b399cad11dd96dd5f360084b4e8d79fccb82841b/secondary-legislation/pco-drafted/1972/143-niue-new-zealand-laws-regulations-1972.md) | first version |  |
+| 3 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a2d8bc5fd77a96445b2c3bb77517348919f1e22/secondary-legislation/pco-drafted/1972/143-niue-new-zealand-laws-regulations-1972.md) | first version |  |

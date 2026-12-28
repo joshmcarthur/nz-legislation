@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e325ae03a68cba1ccd0e262090e91114249c6a21/act/private/1942/2-homewood-trust-act-1942.md) | first version |  |
+| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f7921355794d40ec036d567e176115b6b0385b9/act/private/1942/2-homewood-trust-act-1942.md) | first version |  |

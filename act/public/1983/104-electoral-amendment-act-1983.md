@@ -1,6 +1,6 @@
 # Electoral Amendment Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a506510c1896fc7a4bec240ce372b962a2d7ef48/104-electoral-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/104-electoral-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/104/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16cb9f93443b151f19c3e805f64e02472a5a565b/104-electoral-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/104-electoral-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/104/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 104** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22e2bdeaa36e978d6483d56a9c89b294ef0aaa0a/act/public/1983/104-electoral-amendment-act-1983.md) | first version |  |
+| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1564076a28f81e2897a6d59aab7fddfe87b03461/act/public/1983/104-electoral-amendment-act-1983.md) | first version |  |

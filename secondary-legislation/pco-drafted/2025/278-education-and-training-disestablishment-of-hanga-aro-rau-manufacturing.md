@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36a959e4ff25aee371b6e9325162f139798f4043/secondary-legislation/pco-drafted/2025/278-education-and-training-disestablishment-of-hanga-aro-rau-manufacturing.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fed305142963d112166817f7700ad2e7d7ff0f7f/secondary-legislation/pco-drafted/2025/278-education-and-training-disestablishment-of-hanga-aro-rau-manufacturing.md) | first version |  |

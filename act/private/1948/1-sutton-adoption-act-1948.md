@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9b72f3b1bb07eb2f034664c9e1b2b0d55d0f5b4/act/private/1948/1-sutton-adoption-act-1948.md) | first version |  |
+| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1ec5c0e7e874ccc1f090970d4ba0aa6dd18c1bf/act/private/1948/1-sutton-adoption-act-1948.md) | first version |  |

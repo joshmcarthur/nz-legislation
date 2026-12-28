@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/882ea1a579190c4c83c0667cd2e47fedf1293dd7/act/public/1958/107-local-legislation-act-1958.md) | first version |  |
+| 3 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/291cf2eb6b5f2cd578d2ad71998dfa3b314642b6/act/public/1958/107-local-legislation-act-1958.md) | first version |  |

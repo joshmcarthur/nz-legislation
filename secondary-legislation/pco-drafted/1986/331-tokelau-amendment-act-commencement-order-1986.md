@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c82bb8347a3a433411aa7a5e29a0ae5c14e0fd94/secondary-legislation/pco-drafted/1986/331-tokelau-amendment-act-commencement-order-1986.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ed0936a11eca687eeffceb89f1b9c3d19b84409/secondary-legislation/pco-drafted/1986/331-tokelau-amendment-act-commencement-order-1986.md) | first version |  |

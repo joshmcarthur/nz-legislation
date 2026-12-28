@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a62daae4a2d3312b865adf672f9c165504c6e3/act/local/1883/15-wellington-harbour-board-land-and-reclamation-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a62daae4a2d3312b865adf672f9c165504c6e3) |  |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c7bc2ecef91eb6b27bd3cbbf99d6b6194c41a2/act/local/1883/15-wellington-harbour-board-land-and-reclamation-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95ff42fd0de851f16a1b15afd7fc95f3febbbdf4..c9f84094aabd894110dd668623764315203161d6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3401801d68134b2e4c524eefc4a978fbb4a37e08/act/local/1883/15-wellington-harbour-board-land-and-reclamation-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3401801d68134b2e4c524eefc4a978fbb4a37e08) |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dd1555feb4e2142cf39c881faec2f09a06283e6/act/local/1883/15-wellington-harbour-board-land-and-reclamation-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3457ceab5d825a3237396fd8be6c4ee32537f127..f9d019ccdd7532ae3d92168a5e94f94b69b52e3d) |

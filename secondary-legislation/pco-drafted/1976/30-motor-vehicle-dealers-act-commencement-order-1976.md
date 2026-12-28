@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c3963ee065f79c917c1e4e1e7a50f29fd8e151a/secondary-legislation/pco-drafted/1976/30-motor-vehicle-dealers-act-commencement-order-1976.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a76a5e3fee5bccf7dc60bc5feeb9caf4c69b46c/secondary-legislation/pco-drafted/1976/30-motor-vehicle-dealers-act-commencement-order-1976.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc6a16d51913fd885d98e12699a9a0bc35ecd3ab/secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md) | first version |  |
+| 27 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49fd8e3fda40ea5175ff78c5e686ba9137d757c/secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 February 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c7aa82c03982c87c8a898841ac41c5a115a0b07))
+- 29 February 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a71eb5603e760e63cb0575e79f8e84cde49c4c35))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34b00d761ef18ec84fdd7dd17b39bd65f25c9d6f/secondary-legislation/pco-drafted/2022/299-screen-industry-workers-registrar-functions-and-other-prescribed-matters.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ae5103c455c786b3b76516334befd632f17f30/secondary-legislation/pco-drafted/2022/299-screen-industry-workers-registrar-functions-and-other-prescribed-matters.md) | first version |  |

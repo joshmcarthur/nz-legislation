@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606331daf399f2637736ccee6d3c955a533fd48f/secondary-legislation/pco-drafted/2007/215-cadastral-survey-compulsory-lodgement-of-digital-cadastral-survey-datasets.md) | first version |  |
+| 2 August 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52a1e751391eebf08be35af0787ba0fdde85a3e2/secondary-legislation/pco-drafted/2007/215-cadastral-survey-compulsory-lodgement-of-digital-cadastral-survey-datasets.md) | first version |  |

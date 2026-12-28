@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ccc3153a7b96f78fa351580f6dec930af823617/act/public/1959/92-local-legislation-act-1959.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a27a5fdbbbc71d2281a1381a303f1b24b83edf/act/public/1959/92-local-legislation-act-1959.md) | first version |  |

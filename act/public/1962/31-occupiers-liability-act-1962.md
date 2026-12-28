@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/495000c94ed6995490637a6d2383c4d98815c548/act/public/1962/31-occupiers-liability-act-1962.md) | first version |  |
+| 29 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c653f9fe2b98ff7764501bfedfafd2ae1514e38/act/public/1962/31-occupiers-liability-act-1962.md) | first version |  |

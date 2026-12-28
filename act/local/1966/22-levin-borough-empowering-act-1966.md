@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec7e0f8e727080be9e36659eb6079c527ffe5758/act/local/1966/22-levin-borough-empowering-act-1966.md) | first version |  |
+| 1 April 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/164faa3a830f73ce4b6c75616129f17f93a9ac6b/act/local/1966/22-levin-borough-empowering-act-1966.md) | first version |  |

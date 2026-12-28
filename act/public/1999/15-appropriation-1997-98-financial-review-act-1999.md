@@ -1,6 +1,6 @@
 # Appropriation (1997/98 Financial Review) Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/264079751099d1c9121356bcb2cf08241a0fca0b/15-appropriation-1997-98-financial-review-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/15-appropriation-1997-98-financial-review-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f80ab773c0298dd85e573b6ba9045162ccce2a4/15-appropriation-1997-98-financial-review-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/15-appropriation-1997-98-financial-review-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/15/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c5782edfe86abdbad9ed9acaaa9ff01a20f86da/act/public/1999/15-appropriation-1997-98-financial-review-act-1999.md) | first version |  |
+| 1 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/defedac501d2cc8e9c2b1f2ef9d3eebf57497bef/act/public/1999/15-appropriation-1997-98-financial-review-act-1999.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7abd179e27361b8fdd4f52eab815e20392d68c2/secondary-legislation/pco-drafted/1994/172-energy-companies-bay-of-plenty-electricity-limited-vesting-order-1994.md) | first version |  |
+| 1 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41b7af5567bca41c8322280210ce29026fb9c369/secondary-legislation/pco-drafted/1994/172-energy-companies-bay-of-plenty-electricity-limited-vesting-order-1994.md) | first version |  |

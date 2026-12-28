@@ -1,6 +1,6 @@
 # Shipping and Seamen Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/587b5827e3ee467f64cd4e46d9f672ed3fcc035b/88-shipping-and-seamen-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/88-shipping-and-seamen-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/88/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/03df628b0a7ce0753dedebca509b74d71a79b26b/88-shipping-and-seamen-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/88-shipping-and-seamen-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/88/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 88** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3169eefa2e8fcb8c09d002d3b5eb4eeeb71dc9c8/act/public/1950/88-shipping-and-seamen-amendment-act-1950.md) | first version |  |
+| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1083e533367b3598af9338711c965c2997c29fb/act/public/1950/88-shipping-and-seamen-amendment-act-1950.md) | first version |  |

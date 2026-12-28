@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c899358d8fe7789ba0e54f5b59d0fe69e730760/secondary-legislation/pco-drafted/1996/85-telecommunications-network-operator-integrity-television-limited-order-1996.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c32973f7946b44877309de342b3c49f7acdd61f6/secondary-legislation/pco-drafted/1996/85-telecommunications-network-operator-integrity-television-limited-order-1996.md) | first version |  |

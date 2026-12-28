@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/357d59dd90a71e025a10c247e9be34442fc0a14c/act/public/1876/54-wellington-corporate-land-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/357d59dd90a71e025a10c247e9be34442fc0a14c) |  |
-| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/667259587e5dc662ccc4058c8ca647c7b67d3d30/act/public/1876/54-wellington-corporate-land-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ab117e923f2292eb006c9c7088a3d54dde8591b..3cd05ebd41507a78e1e69395205ee95481450ae9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7506b6544fbd8a5b36a6d2d606acef90489171a9/act/public/1876/54-wellington-corporate-land-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7506b6544fbd8a5b36a6d2d606acef90489171a9) |  |
+| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/557b6f7b4bae5062ec2094c50f85e462d62f7930/act/public/1876/54-wellington-corporate-land-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d72bcb5935dd8c597ac3fd11060f8edbd12fc6d4..921088247eb8a72df4e5488e2054ed0d04346f37) |

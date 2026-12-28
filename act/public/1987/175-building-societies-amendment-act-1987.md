@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Trustee Amendment Act 1988](../../../act/public/1988/119-trustee-amendment-act-1988.md)<br>[Land Tax Amendment Act 1989](../../../act/public/1989/50-land-tax-amendment-act-1989.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e79d3c63c3a3bbe1e4a95a88501ce8718110186a/act/public/1987/175-building-societies-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e79d3c63c3a3bbe1e4a95a88501ce8718110186a) |  |
-| 20 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c2bcaf5069ab56466a7094aaf8459f0d9d93c3/act/public/1987/175-building-societies-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ade6b63bafebf1ebe04c11610842b4bdb7bc998..9a155f32abb92eb4d6c619ae1c4e1d3cf8733e7d) |
+| 3 September 2007 | [Trustee Amendment Act 1988](../../../act/public/1988/119-trustee-amendment-act-1988.md)<br>[Land Tax Amendment Act 1989](../../../act/public/1989/50-land-tax-amendment-act-1989.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/09c3fed1e7d1097a42a811bcb8499586295fdbda/act/public/1987/175-building-societies-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09c3fed1e7d1097a42a811bcb8499586295fdbda) |  |
+| 20 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/455dd9c1700c2d04c0db8312a38fd696379310a5/act/public/1987/175-building-societies-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b84b39f12bee1da0682f05406b038e8ef7aeb43a..1b3aa4bc93fb94dbb1a32a3fbc04fe023bf79675) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/905a651bbb47c6d75dba4b15327368fe5a62e0e6))
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/905a651bbb47c6d75dba4b15327368fe5a62e0e6))
-- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/905a651bbb47c6d75dba4b15327368fe5a62e0e6))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/342facdc50452c485412e31fab3556495f94a2ed))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/342facdc50452c485412e31fab3556495f94a2ed))
+- 3 September 2007: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/342facdc50452c485412e31fab3556495f94a2ed))

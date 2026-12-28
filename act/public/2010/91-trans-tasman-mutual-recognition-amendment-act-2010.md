@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82241fade51049646fe05db5e44406232dfdacb5/act/public/2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/823c7ea5f79ba452db0b6f5a75f99f4df0fb0d4a/act/public/2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae401ef24116dba52a45a5052b5ad64cd7ce2128))
+- 7 July 2010: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/182beb29b5d2826b0402f26830aa967bc7334524))

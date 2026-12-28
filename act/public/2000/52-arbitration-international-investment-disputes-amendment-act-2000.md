@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e749e9dc399c93434b939d83eb16f9b9e8957d82/act/public/2000/52-arbitration-international-investment-disputes-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e749e9dc399c93434b939d83eb16f9b9e8957d82) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da42036e864a05a36c80ce0116846f061571c701/act/public/2000/52-arbitration-international-investment-disputes-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd6892af18285c6ace39da0bdd508bdf54126fbb..85e9a29dd1612506c2904ea2ae9d3b3c5c7d0906) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bef4db56d4487e27be44e1c7c6edfd85450f7e04/act/public/2000/52-arbitration-international-investment-disputes-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bef4db56d4487e27be44e1c7c6edfd85450f7e04) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec35b56b7ab973dcd507814d864f2f1c8585ac14/act/public/2000/52-arbitration-international-investment-disputes-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa4d2207578f88e5fd66232ebf5f676accdcc88b..d1149d25c610578c994560d5ccf72a050da34870) |

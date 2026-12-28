@@ -1,6 +1,6 @@
 # Land and Income tax (Annual) Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c35ee6e6322838a24eb75bac26650bd36d61e842/4-land-and-income-tax-annual-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/4-land-and-income-tax-annual-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04ca30990d973153ffb22da625f790114a1965bd/4-land-and-income-tax-annual-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/4-land-and-income-tax-annual-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/4/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8fde4e315feca41e4d6783b9a5d70db7ce78424/act/public/1939/4-land-and-income-tax-annual-act-1939.md) | first version |  |
+| 25 August 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/640d8535923c51c0d1fa309746751085848e3dde/act/public/1939/4-land-and-income-tax-annual-act-1939.md) | first version |  |

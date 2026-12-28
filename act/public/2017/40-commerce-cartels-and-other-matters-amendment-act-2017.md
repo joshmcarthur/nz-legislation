@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/545f2ebfcd6f63496293dfcb8db1aeaf8b6c5a32/act/public/2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72bf16539443d45d2ef38b4557215d787b66f4d8/act/public/2017/40-commerce-cartels-and-other-matters-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (3)
 
-- 15 August 2017: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42bf2713cb29efd6d07781266eba30c910a06c60))
-- 14 August 2019: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/049e93df451631523f887e66798514d370b19099))
-- 14 August 2019: [Shipping Act 1987](../../../act/public/1987/183-shipping-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2110267f88250a9993285f948413f723cc57036))
+- 15 August 2017: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd9e8c485e30b8d647108e89e13d8a098ab32da7))
+- 14 August 2019: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e76aafb562b0e832ca2ac94f4be2fe4a0edef0c2))
+- 14 August 2019: [Shipping Act 1987](../../../act/public/1987/183-shipping-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b1631d9ed1a07646965714bc57390acd247f0b8))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8d7270a1eb2c20e951907ec58fb28e73b6e4a15/act/local/1906/34-greytown-trustees-empowering-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8d7270a1eb2c20e951907ec58fb28e73b6e4a15) |  |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86e70b3a138166a324c9a3de3e76c5bfb1cbed8b/act/local/1906/34-greytown-trustees-empowering-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0383271a650835c1f83ddf02fa2cfb2bf3e504f3..d3f2c0627fc96744a81ec949c84f312b55d83227) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c308d86aff5e67d32e3af72ba551372200fa95c/act/local/1906/34-greytown-trustees-empowering-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c308d86aff5e67d32e3af72ba551372200fa95c) |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c152dd95887b891fe133bb918a3e4c8bd616528/act/local/1906/34-greytown-trustees-empowering-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4bf7c14986f0abaab41859dd3bae9ffb23880ee..bdbfe4397cf3579ccfeca2f0cc4fc2f92f6d7c9e) |

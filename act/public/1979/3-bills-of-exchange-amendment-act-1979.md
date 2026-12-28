@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d6ea2de390bba1ce8e9729a3ca2cfa4cd312c2f/act/public/1979/3-bills-of-exchange-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d6ea2de390bba1ce8e9729a3ca2cfa4cd312c2f) |  |
-| 6 August 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be11f998ef8153d9120d6e970a9f6f622f625c33/act/public/1979/3-bills-of-exchange-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5314401abf330bf4f5091799c48aa00e16b8ff2..c53a4624cc74bb66e8a5d5ace2d5c1961531c019) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fdc3ae82803c5e5978e15840b5881b0febf25f5/act/public/1979/3-bills-of-exchange-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdc3ae82803c5e5978e15840b5881b0febf25f5) |  |
+| 6 August 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cc62793543e28843bb942bf17d0e0ef5347f7c5/act/public/1979/3-bills-of-exchange-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/09a8015b65085dbcaa59bb86fc131817a22561de..2845484de263fa393dd69b2952427e787e040347) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd5a2e15d17b2836b1fb8b7e25858f02d0f09a03))
-- 3 September 2007: [Statutes Amendment Act 1946](../../../act/public/1946/40-statutes-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dad4ae4708eb61c2a4f20d3a068260795542b97))
+- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7c915da3c8a984d2b162bfa2a2545181681ec60))
+- 3 September 2007: [Statutes Amendment Act 1946](../../../act/public/1946/40-statutes-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70e242ea37d4340d6c15074d0970ad9436fd3064))

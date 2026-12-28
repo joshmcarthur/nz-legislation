@@ -1,6 +1,6 @@
 # Aliens Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a480c767e1f2383adf3780e25048922e037f46eb/40-aliens-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/40-aliens-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee5708d82f6390217bb24de59cf34f45ab1d30bb/40-aliens-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/40-aliens-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/40/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c796c0724ae0f161ffca2ef92179f9eecd37af8/act/public/1870/40-aliens-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa2b8e774c5db57ba559a70ff66959b64047e320/act/public/1870/40-aliens-act-1870.md) | first version |  |

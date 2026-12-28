@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adff0c6beb9f0ece829f472192002de1e4ff6b96/secondary-legislation/pco-drafted/2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md) | first version |  |
+| 30 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d458ff3ddc5b7b65d4b28b7e659e9942a10b722/secondary-legislation/pco-drafted/2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2021: [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348ac84d40075d5ae6041bc727a56292a1bbc5cf))
+- 1 January 2021: [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1f02135bf6ceaa91e5e5405c46cdc73af9540b))

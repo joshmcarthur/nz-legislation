@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9070d8e9daf5c22dab85f845fbb7e73fac392d12/act/public/2009/48-local-government-amendment-act-2009.md) | first version |  |
+| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21609f6da0bace21d276c5240e7b2bdc2edd6e79/act/public/2009/48-local-government-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0de73634a58943c0f1ffe9e66ceb74613953d39))
+- 1 December 2009: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bca909503a2120532626ac7e1d10ad667be5f17f))

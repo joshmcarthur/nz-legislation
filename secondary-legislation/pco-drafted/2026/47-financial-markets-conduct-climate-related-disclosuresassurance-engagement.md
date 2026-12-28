@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3dd7329556cb9efdf9cb2ad73dab069a022cfda/secondary-legislation/pco-drafted/2026/47-financial-markets-conduct-climate-related-disclosuresassurance-engagement.md) | first version |  |
+| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f95f33e827203235e3ccac15b652040405381763/secondary-legislation/pco-drafted/2026/47-financial-markets-conduct-climate-related-disclosuresassurance-engagement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2026: [Financial Markets Conduct (Climate-related Disclosures—Assurance Engagement) Exemption Notice 2025](../../../secondary-legislation/pco-drafted/2025/71-financial-markets-conduct-climate-related-disclosuresassurance-engagement.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a581ad8fa313ea5ca8dc74b0028bb35a3139cd3))
+- 31 March 2026: [Financial Markets Conduct (Climate-related Disclosures—Assurance Engagement) Exemption Notice 2025](../../../secondary-legislation/pco-drafted/2025/71-financial-markets-conduct-climate-related-disclosuresassurance-engagement.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcdceb3aff376a6f4a622056fb2bd9c477386941))

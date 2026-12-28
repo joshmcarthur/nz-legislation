@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3037abd9009eeb5a999fab9b0290c1a29efd8753/secondary-legislation/pco-drafted/2023/295-student-loan-scheme-repayment-threshold-for-202425-tax-year-and-subsequent-tax.md) | first version |  |
+| 18 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f23086577519f6415a499893cef085b8fb1b83c/secondary-legislation/pco-drafted/2023/295-student-loan-scheme-repayment-threshold-for-202425-tax-year-and-subsequent-tax.md) | first version |  |

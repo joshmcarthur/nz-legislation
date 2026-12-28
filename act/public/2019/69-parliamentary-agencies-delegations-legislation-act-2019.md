@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d06a736d804ca959e95b7b41550f04d9f39eedd/act/public/2019/69-parliamentary-agencies-delegations-legislation-act-2019.md) | first version |  |
+| 16 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65f6098f9da945ca42277b4e78a40cffd2100a1c/act/public/2019/69-parliamentary-agencies-delegations-legislation-act-2019.md) | first version |  |

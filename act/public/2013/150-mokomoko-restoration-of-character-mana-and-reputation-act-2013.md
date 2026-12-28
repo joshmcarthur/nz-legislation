@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fc668958d5a72e116d68eb270716445788ec3fe/act/public/2013/150-mokomoko-restoration-of-character-mana-and-reputation-act-2013.md) | first version |  |
+| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/032c836d4942c18f702aa53ea8efde856032a447/act/public/2013/150-mokomoko-restoration-of-character-mana-and-reputation-act-2013.md) | first version |  |

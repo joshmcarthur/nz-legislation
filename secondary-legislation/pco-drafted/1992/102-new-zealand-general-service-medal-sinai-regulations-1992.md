@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94c48178fe5bb3a37bec70b97aed1e2b863c0608/secondary-legislation/pco-drafted/1992/102-new-zealand-general-service-medal-sinai-regulations-1992.md) | first version |  |
+| 15 May 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b61586fc167d18e2a173bafbdb019b18cfccec80/secondary-legislation/pco-drafted/1992/102-new-zealand-general-service-medal-sinai-regulations-1992.md) | first version |  |

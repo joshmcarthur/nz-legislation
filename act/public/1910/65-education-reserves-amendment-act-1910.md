@@ -1,6 +1,6 @@
 # Education Reserves Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/27137d65d739b9f67b5edbd117d91dd83e9d6826/65-education-reserves-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/65-education-reserves-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/65/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/98d281636601c3b3006047364a6976a8b449b69c/65-education-reserves-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/65-education-reserves-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/65/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 65** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ffa058404eea4f97ac463ed2453db5e053d9459/act/public/1910/65-education-reserves-amendment-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0c360536c3debb1442bad59c063ce0ee5a78e3d/act/public/1910/65-education-reserves-amendment-act-1910.md) | first version |  |

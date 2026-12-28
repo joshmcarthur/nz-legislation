@@ -1,6 +1,6 @@
 # Orchard Levy Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e99f94aa55a1814407cbda8c4ee320281d8a7c0/3-orchard-levy-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/3-orchard-levy-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d1de3ce0f1d836c52294ec0a750ccab0cbba6cf3/3-orchard-levy-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/3-orchard-levy-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/3/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b02554814496f1154692c2a1054bc73f499cd240/act/public/1985/3-orchard-levy-amendment-act-1985.md) | first version |  |
+| 23 February 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d124eedd2da7cc755c79021b08d5027f7cdbb519/act/public/1985/3-orchard-levy-amendment-act-1985.md) | first version |  |

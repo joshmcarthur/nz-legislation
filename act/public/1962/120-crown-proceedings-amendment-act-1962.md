@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b3ca331f36de1670af3d922c10eb548ff9cc6a8/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b3ca331f36de1670af3d922c10eb548ff9cc6a8) |  |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/348e5cfff30e30d89b5ac936d6e732932ef09ad6/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f85a39726e0b30efc78189ce83f91e03ecfd79a9..4ae62543de86888a63d2afba5d68e7d3e1006feb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40412f7c09ce3ce643d08c6812726bd27e75e03/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e40412f7c09ce3ce643d08c6812726bd27e75e03) |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/786667f71b6a567ccbe22361be87081e877471f7/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49c7e6c6b0cb5b3ae18e0b7e35e014230800c7aa..87d60a6a82e9820ccfb144e4cb78122cd42b7d30) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3020cc4681a2d0671b2b7900e7f95e73f5bd175b))
+- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3717188fdfbfab3c7d69e3a3b8adf13aefe9b1f9))

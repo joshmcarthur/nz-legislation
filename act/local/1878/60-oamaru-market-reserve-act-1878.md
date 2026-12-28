@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bce34b92d565487f8561a25671478716b702e673/act/local/1878/60-oamaru-market-reserve-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bce34b92d565487f8561a25671478716b702e673) |  |
-| 2 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/069ee432fbf2ee0883aa03137815ee0ac402f683/act/local/1878/60-oamaru-market-reserve-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b61a01aa1099b46f96d2f5a8f09d8769c8faba16..d74030a10a066df23f4595c21885da4f4412cad8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f54759c7743a5b32fbdd7320d69f1511081eb55/act/local/1878/60-oamaru-market-reserve-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f54759c7743a5b32fbdd7320d69f1511081eb55) |  |
+| 2 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72070f1840d19a440de6c3335dab99a21e4dc3bf/act/local/1878/60-oamaru-market-reserve-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bdd616ffd0dc607890230c281e6534a9589a0a68..249fd14abb5268a961a3b199f2d53a9d22576db4) |

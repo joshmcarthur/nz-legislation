@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/521e0f63e449e0d207c5614b3a8b233ad872a566/act/public/2017/1-charities-amendment-act-2017.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b5cbcc9b2f71c1d8dc6d027023e1f88a6c41c58/act/public/2017/1-charities-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 February 2017: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f85232c8c633b6cfae484b013c246f295e8d298))
+- 14 February 2017: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/948426c8857578ee706fd768d42764b482ec653d))

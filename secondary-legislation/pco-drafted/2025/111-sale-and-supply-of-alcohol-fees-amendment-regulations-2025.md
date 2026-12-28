@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ba2e5b3c78870b057ed3d3e9a5337c4807bf2a0/secondary-legislation/pco-drafted/2025/111-sale-and-supply-of-alcohol-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39684fe833e76342067bf23c9178a08a93b3c037/secondary-legislation/pco-drafted/2025/111-sale-and-supply-of-alcohol-fees-amendment-regulations-2025.md) | first version |  |

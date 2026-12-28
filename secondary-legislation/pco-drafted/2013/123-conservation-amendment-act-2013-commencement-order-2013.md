@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a14f934fd344e2ea763c6793eabfac68a4ad5e07/secondary-legislation/pco-drafted/2013/123-conservation-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 22 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/685be54bee79bca3491834f6e44ed6a633775dd2/secondary-legislation/pco-drafted/2013/123-conservation-amendment-act-2013-commencement-order-2013.md) | first version |  |

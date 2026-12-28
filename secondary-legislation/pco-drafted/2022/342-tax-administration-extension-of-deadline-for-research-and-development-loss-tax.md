@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d293a16bb188962c9515ebbcbead1f29dc2a43f/secondary-legislation/pco-drafted/2022/342-tax-administration-extension-of-deadline-for-research-and-development-loss-tax.md) | first version |  |
+| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d7f44db0be262ded3dd17c5ea0584a0c98353d5/secondary-legislation/pco-drafted/2022/342-tax-administration-extension-of-deadline-for-research-and-development-loss-tax.md) | first version |  |

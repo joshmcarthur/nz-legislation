@@ -1,6 +1,6 @@
 # Takeovers Code (VTL Group Limited) Exemption Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f62694ad49c51e21f86fe874720d2b4cbf12afb/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/392/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a2436a1604958fbe22d36ef07cc4fd8fb03fe57/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/392/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/392** · Ended on 2 October 2007. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f62694ad49c51e21f86fe874720d2b4cbf12afb/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) | first version |  |
+| 2 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a2436a1604958fbe22d36ef07cc4fd8fb03fe57/392-takeovers-code-vtl-group-limited-exemption-notice-2004.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baaa0c7c5a38a04ad4bc4b88c213b69f004b0adb/secondary-legislation/pco-drafted/2026/324-legislation-publication-access-notice-2026.md) | first version |  |
+| 5 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d6852642a4d224a7eefc526906639b097e1f6da/secondary-legislation/pco-drafted/2026/324-legislation-publication-access-notice-2026.md) | first version |  |

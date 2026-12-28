@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9cf8d482158b625fc486afc7a3beb5dc82295bc/secondary-legislation/pco-drafted/2018/229-fire-and-emergency-new-zealand-offences-regulations-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6e645124cca22fee881a9485c98d23a9ab4f5e7/secondary-legislation/pco-drafted/2018/229-fire-and-emergency-new-zealand-offences-regulations-2018.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ccfbb6567c6f83c8f31281f76b03f03f18a3684/secondary-legislation/pco-drafted/1955/67-gates-and-cattlestops-order-1955.md) | first version |  |
+| 20 May 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b714daf7dd7b73d5d26bde7f0a24f28348c5a4b/secondary-legislation/pco-drafted/1955/67-gates-and-cattlestops-order-1955.md) | first version |  |

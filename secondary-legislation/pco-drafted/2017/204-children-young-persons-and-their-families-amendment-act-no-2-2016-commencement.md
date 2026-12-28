@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ceff46c50299302a318df4c8315a61b115e0888/secondary-legislation/pco-drafted/2017/204-children-young-persons-and-their-families-amendment-act-no-2-2016-commencement.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af1d13c7d72025cd9e72353b9349de30f43078d2/secondary-legislation/pco-drafted/2017/204-children-young-persons-and-their-families-amendment-act-no-2-2016-commencement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Children, Young Persons, and Their Families Amendment Act (No 2) 2016](../../../act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5725495acecd778726bdae1cf2bf255ca003dc6))
+- 31 January 2018: [Children, Young Persons, and Their Families Amendment Act (No 2) 2016](../../../act/public/2016/75-children-young-persons-and-their-families-amendment-act-no-2-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd8dc154d816cd6395531fbf5f637aa1d185a033))

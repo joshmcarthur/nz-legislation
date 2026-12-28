@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70f1cc0277b1a2768415e4652f932e5c5bc5cc0f/secondary-legislation/pco-drafted/2014/257-customs-and-excise-amendment-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/698c6f65da3ac9572b9a1c28b6dea0bcd1ff7bbb/secondary-legislation/pco-drafted/2014/257-customs-and-excise-amendment-regulations-2014.md) | first version |  |

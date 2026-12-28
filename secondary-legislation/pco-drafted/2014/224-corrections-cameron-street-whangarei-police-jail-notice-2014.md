@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93bdec15413b9d211ae8d5107ff0b9234d31e3f7/secondary-legislation/pco-drafted/2014/224-corrections-cameron-street-whangarei-police-jail-notice-2014.md) | first version |  |
+| 24 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d740156c05750304a34d075c48e9a8570f93638c/secondary-legislation/pco-drafted/2014/224-corrections-cameron-street-whangarei-police-jail-notice-2014.md) | first version |  |

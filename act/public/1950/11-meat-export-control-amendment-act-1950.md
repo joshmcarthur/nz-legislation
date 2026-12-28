@@ -1,6 +1,6 @@
 # Meat Export Control Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7f13a3cb1b8e40e72d47b8fe47fbf7dd0264d6f/11-meat-export-control-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/11-meat-export-control-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef48cfa7247a52846024d8d5f47f3032b86f7ba7/11-meat-export-control-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/11-meat-export-control-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/11/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb4b4dacb1b259f6238a1e244dbc444f2f67f827/act/public/1950/11-meat-export-control-amendment-act-1950.md) | first version |  |
+| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f926effe666e6645c985ff36c41be1fe8182884a/act/public/1950/11-meat-export-control-amendment-act-1950.md) | first version |  |

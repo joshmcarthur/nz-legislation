@@ -1,6 +1,6 @@
 # Social Security (Temporary Additional Support) Amendment Regulations 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c6812a184bfb43859a45a60bb3ecd573c39246e/23-social-security-temporary-additional-support-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4d83a2872115741b5a5f968f6000893bf57fcd4/23-social-security-temporary-additional-support-amendment-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/23-social-security-temporary-additional-support-amendment-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/23/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/23** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c6812a184bfb43859a45a60bb3ecd573c39246e/23-social-security-temporary-additional-support-amendment-regulations-2018.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d83a2872115741b5a5f968f6000893bf57fcd4/23-social-security-temporary-additional-support-amendment-regulations-2018.md) | first version |  |

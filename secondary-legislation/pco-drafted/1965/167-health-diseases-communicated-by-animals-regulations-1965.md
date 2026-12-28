@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/018939925458c4a80ef403a0a57f5ebe38ffc82a/secondary-legislation/pco-drafted/1965/167-health-diseases-communicated-by-animals-regulations-1965.md) | first version |  |
+| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d0d9e8d6f073cf48003760a1217c92f1e9fc7e1/secondary-legislation/pco-drafted/1965/167-health-diseases-communicated-by-animals-regulations-1965.md) | first version |  |

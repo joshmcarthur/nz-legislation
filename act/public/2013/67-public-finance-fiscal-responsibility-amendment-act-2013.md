@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80c6c9e7db104a1ed9d6c0487a39664149d6bdd0/act/public/2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c601be1453ee37f91be3aadce3a0b8265aa629/act/public/2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2013: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/508025e8cbe540e3603f50185a7352467c1be7fa))
+- 4 September 2013: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25166539f49a3f093a85fc714ee0707521410073))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36f4a1452ff899c434d200ca5110c02d3916e8bb/secondary-legislation/pco-drafted/2010/422-tariff-new-zealandhong-kong-china-closer-economic-partnership-agreement.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec9d16d8e6509d12adf4d51a52c51da506108a62/secondary-legislation/pco-drafted/2010/422-tariff-new-zealandhong-kong-china-closer-economic-partnership-agreement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2011: [Tariff (New Zealand–Hong Kong, China Closer Economic Partnership Agreement) Amendment Act 2010](../../../act/public/2010/107-tariff-new-zealandhong-kong-china-closer-economic-partnership-agreement.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3565c805c69734fe53a091c7cf5c336ce4430d8))
+- 1 January 2011: [Tariff (New Zealand–Hong Kong, China Closer Economic Partnership Agreement) Amendment Act 2010](../../../act/public/2010/107-tariff-new-zealandhong-kong-china-closer-economic-partnership-agreement.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/772a5c60c69a56e697763727ba673365e0640e85))

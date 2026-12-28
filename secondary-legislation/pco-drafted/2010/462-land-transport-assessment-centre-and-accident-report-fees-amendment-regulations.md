@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d323609f14edfa997213f8d922c528da40e3e3a/secondary-legislation/pco-drafted/2010/462-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md) | first version |  |
+| 13 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/639a14e1cb62c85ff2c1dab95a4e4928d614c205/secondary-legislation/pco-drafted/2010/462-land-transport-assessment-centre-and-accident-report-fees-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 January 2011: [Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e36bbfe4db96af38439c3ca84be5f081bccb8cb1))
+- 21 January 2011: [Land Transport (Assessment Centre and Accident Report Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/448-land-transport-assessment-centre-and-accident-report-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2bfd0ba668f27fdbcb5cbd3d6713f24f2f0c756))

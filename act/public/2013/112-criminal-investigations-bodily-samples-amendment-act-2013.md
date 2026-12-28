@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2a48ab342aa39f672299232c6b873cd49da6d00/act/public/2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fba73a1b86bb4ca6de089bf1d675514e691960de/act/public/2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9c66c1cd863fc02eab80cbeb0d85bc4c7de375a))
+- 5 December 2013: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9aea50e5e0cbb74c8ca8d4581d4c7fad6976e1))

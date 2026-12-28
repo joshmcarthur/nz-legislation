@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40cafd65f6be6c508c6cbaa169ae7d7db88d4e82/secondary-legislation/pco-drafted/1998/452-penal-institutions-arohata-prison-notice-no-2-1998.md) | first version |  |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7d18dd109d4efc9c39cf5a07838cef1ea3d4228/secondary-legislation/pco-drafted/1998/452-penal-institutions-arohata-prison-notice-no-2-1998.md) | first version |  |

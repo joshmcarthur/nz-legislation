@@ -1,6 +1,6 @@
 # Trustee Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b482491b0edee182687e2f910f0c8934dd245f78/37-trustee-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/37-trustee-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/37/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5072eeee6b39ed79c63e1d05758ecd3c42310853/37-trustee-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/37-trustee-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/37/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 37** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34800675f51fc807bfe98375e9ee6a0f52406f97/act/public/1957/37-trustee-amendment-act-1957.md) | first version |  |
+| 18 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1925c40662ffdd076426de1d65ab7835a75ae9cf/act/public/1957/37-trustee-amendment-act-1957.md) | first version |  |

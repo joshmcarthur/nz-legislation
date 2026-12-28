@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c486dedab8f289a9baf7d843edb5faacf046247/act/public/2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md) | first version |  |
+| 29 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/029422e7c040c161393478e35593c7f2a2e8bd73/act/public/2024/26-land-transport-clean-vehicle-standard-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c32aa266cd2bca0f22e766d39156206a8d3231d8))
-- 1 July 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2f1917e657db408029405def549f607e1fbf47))
+- 1 July 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6732f4eb0da13198c9297f24be27a9bd79cf8a8c))
+- 1 July 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84f11f63f1b70a73f6590be53c4a5a2c58187567))

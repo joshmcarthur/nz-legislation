@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4525d3cad26e37bdc20ff4712759bb220df86268/secondary-legislation/pco-drafted/2026/242-rating-valuations-amendment-regulations-2026.md) | first version |  |
+| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/174b3fc321f1a12da24a254aaab3873bd7971f48/secondary-legislation/pco-drafted/2026/242-rating-valuations-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Rating Valuations Regulations 1998](../../../secondary-legislation/pco-drafted/1998/177-rating-valuations-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8787617d3ed8e64acaefee2aae74d0124d0f93b9))
+- 1 October 2026: [Rating Valuations Regulations 1998](../../../secondary-legislation/pco-drafted/1998/177-rating-valuations-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cc52e44bb2966f3597c660039e4166d3075a092))

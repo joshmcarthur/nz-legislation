@@ -1,6 +1,6 @@
 # Arms Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad8ed3696a02633e1732de22acd9bf383daed346/5-arms-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/5-arms-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2b475d470913580b593dee52851616a2a21268f/5-arms-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/5-arms-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/5/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc95e98d76dcb944dbee330fd0b6266c4f870c70/act/public/1985/5-arms-amendment-act-1985.md) | first version |  |
+| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf9c85fb998d729596dc4e3a928d9c32c0b43ce5/act/public/1985/5-arms-amendment-act-1985.md) | first version |  |

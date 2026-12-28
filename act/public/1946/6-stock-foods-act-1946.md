@@ -1,6 +1,6 @@
 # Stock-foods Act 1946
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b80d292c12ecd90cc527f5d0dd4cf12f1775cd68/6-stock-foods-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/6-stock-foods-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7b201eb8409bf63f24d39abdf4a883f11585c60e/6-stock-foods-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/6-stock-foods-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/6/en/latest/) · [All legislation](../../../README.md)
 
 **1946 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0357315839845f664d40654980de8191bd89bebc/act/public/1946/6-stock-foods-act-1946.md) | first version |  |
+| 16 September 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245746b9804eafc8199db9cacec3e9b313a327e4/act/public/1946/6-stock-foods-act-1946.md) | first version |  |

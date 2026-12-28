@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43ad3a4aa82e3394b51bc4d5bd2740d311df2895/secondary-legislation/pco-drafted/1991/118-tokelau-commissions-of-inquiry-regulations-1991.md) | first version |  |
+| 5 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e36d3ba59633d4016617444b6db30c73d9671317/secondary-legislation/pco-drafted/1991/118-tokelau-commissions-of-inquiry-regulations-1991.md) | first version |  |

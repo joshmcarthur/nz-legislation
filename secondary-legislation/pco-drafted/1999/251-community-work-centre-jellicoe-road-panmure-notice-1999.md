@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d893f682fb99f0200273ccfb096a8bd46fb3a6f6/secondary-legislation/pco-drafted/1999/251-community-work-centre-jellicoe-road-panmure-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097759e0a4cbcced78b30ba04c7063179ca6c000/secondary-legislation/pco-drafted/1999/251-community-work-centre-jellicoe-road-panmure-notice-1999.md) | first version |  |

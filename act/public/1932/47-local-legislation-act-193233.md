@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9d17ddc95fcd4a858294b58590f86c9dbf1ed51/act/public/1932/47-local-legislation-act-193233.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adad9834436ae585e7844b8d2e41624dc3bb4f79/act/public/1932/47-local-legislation-act-193233.md) | first version |  |

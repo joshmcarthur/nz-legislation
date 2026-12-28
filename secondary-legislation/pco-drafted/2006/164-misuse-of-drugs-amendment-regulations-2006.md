@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52a3268180431136484f0d0e87ca008a451d0769/secondary-legislation/pco-drafted/2006/164-misuse-of-drugs-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/653bda9af1b203f270bc82b2d8984ecaa80548dd/secondary-legislation/pco-drafted/2006/164-misuse-of-drugs-amendment-regulations-2006.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e4eef9907b12523925a458b29e3cab8ea0946b6/secondary-legislation/pco-drafted/2021/23-taumata-arowaithe-water-services-regulator-act-commencement-order-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59f975cc76b01df204642516591dcffa00ea9059/secondary-legislation/pco-drafted/2021/23-taumata-arowaithe-water-services-regulator-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2021: [Water Services Authority—Taumata Arowai Act 2020](../../../act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57a567999fb2c9796da0e11bad0a34b63e16e92a))
+- 1 March 2021: [Water Services Authority—Taumata Arowai Act 2020](../../../act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa2e85a788caa3f5e4bd7dd68fb6809c4d5f2b59))

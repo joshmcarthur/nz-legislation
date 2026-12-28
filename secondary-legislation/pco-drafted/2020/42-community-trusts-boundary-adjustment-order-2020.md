@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892a2d16a1015fa8b3cfc12523b87f6de6d053d9/secondary-legislation/pco-drafted/2020/42-community-trusts-boundary-adjustment-order-2020.md) | first version |  |
+| 16 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d54854613a11a6b83f3c9fb06f289bd4e7b6621e/secondary-legislation/pco-drafted/2020/42-community-trusts-boundary-adjustment-order-2020.md) | first version |  |

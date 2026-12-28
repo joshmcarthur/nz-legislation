@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b6c3a9be02fc5d0cb2c6e7b0dfda6410da87de4/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/257/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69fdd14f55083c6d53cec17993a73caced9aa03e/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/257/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/257** · Ended on 14 February 2021. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b6c3a9be02fc5d0cb2c6e7b0dfda6410da87de4/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) | first version |  |
+| 14 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69fdd14f55083c6d53cec17993a73caced9aa03e/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) | first version |  |

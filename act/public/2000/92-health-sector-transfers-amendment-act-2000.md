@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee1d57baf7fe4ca9a2b7f4d19f82e14286c3d50b/act/public/2000/92-health-sector-transfers-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee1d57baf7fe4ca9a2b7f4d19f82e14286c3d50b) |  |
-| 14 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44b4f865d2f2cf37fc8555abb7ecd70f69c8fd88/act/public/2000/92-health-sector-transfers-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3da59acbb698ef68d556a85fa716bc1f51417e2..2f327edf99656c5ba531af1a4370a9bed498fe15) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7332083ad3c5cc8bfbc3e881b45760ae53a9ca54/act/public/2000/92-health-sector-transfers-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7332083ad3c5cc8bfbc3e881b45760ae53a9ca54) |  |
+| 14 December 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a7b1c8ff16136f8b17cfdb8748b2d88120e9cb0/act/public/2000/92-health-sector-transfers-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0502dae55dc4fe57df066e9a9c5ace68988c4530..9e017cbe030fc153acff5c6facc65353f8b2d5c0) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/050f1fe7021bfcfd4b30aa30ceda2a595f549b1a))
-- 3 September 2007: [Health Sector (Transfers) Amendment Act 1997](../../../act/public/1997/68-health-reforms-transitional-provisions-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/898c79796804c31f8a22f1171e5683ad83922c8b))
+- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d86870caeaf54aae666b82300bac2d8371ed9b97))
+- 3 September 2007: [Health Sector (Transfers) Amendment Act 1997](../../../act/public/1997/68-health-reforms-transitional-provisions-amendment-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1610c2ad421e381cb349afbb2efff8964ab2ad10))

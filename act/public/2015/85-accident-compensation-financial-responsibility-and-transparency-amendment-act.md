@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0e0c63ba1172fe593d87c2719360f86007225ce/act/public/2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md) | first version |  |
+| 23 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d44f596daffda9c8e29679feb0f89ea17d6104b/act/public/2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 September 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e6008092898aaac0230875e70c96eaf480e43e7))
+- 24 September 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4304bb3a730e459424e6aeaf280c49c136617828))

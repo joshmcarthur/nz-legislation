@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69b1c106dcb19a87bbfe247e24c96467a50a55f6/act/public/1977/103-maori-purposes-act-1977.md) | first version |  |
+| 21 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1aeabaef6f9574643ccae8aec754756f2b59824c/act/public/1977/103-maori-purposes-act-1977.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 June 2002: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e1a6c8d59a65527d7365a5788ecbf090749b949))
-- 3 September 2007: [Maori Housing Act 1935](../../../act/public/1935/34-native-housing-act-1935.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ccbd88210f57aa95bc3e9c3138db6ee2ec0b670))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e9dc383f0ad517d460a8bd3619696442cb2551))
-- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3fb428f3fd4653e19bf6a8c4eca75eca124d232))
+- 1 June 2002: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25f88fca3622de3dac0c027543ca5410a103b303))
+- 3 September 2007: [Maori Housing Act 1935](../../../act/public/1935/34-native-housing-act-1935.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4e88320a19632d0110ef7de7b2a576fe8d5969b))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
+- 3 September 2007: [Maori Trust Boards Act 1955](../../../act/public/1955/37-maori-trust-boards-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aba8bf0608a1838be67a6bee823a671f8ebfe625))

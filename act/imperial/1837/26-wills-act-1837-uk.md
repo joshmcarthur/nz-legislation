@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ead4249937e00cf4c742f82427de87bad40bdb53/act/imperial/1837/26-wills-act-1837-uk.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1e56d0a3dff52f814ecd1b8b6a62decb606876f/act/imperial/1837/26-wills-act-1837-uk.md) | first version |  |

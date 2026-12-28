@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1d1d7b0697442dd4a695bf00228fb74353e81be/secondary-legislation/pco-drafted/2001/282-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) | first version |  |
+| 25 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47ab17f95e74c3f683f16b67de6a16b024901cda/secondary-legislation/pco-drafted/2001/282-fisheries-transfer-of-functions-duties-and-powers-to-the-new-zealand-seafood.md) | first version |  |

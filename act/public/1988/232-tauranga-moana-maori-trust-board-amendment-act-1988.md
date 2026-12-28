@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16bb0961b2cf272e1782a44357173222dd029372/act/public/1988/232-tauranga-moana-maori-trust-board-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16bb0961b2cf272e1782a44357173222dd029372) |  |
-| 21 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0093dd03d5928730a9e90d1fdd6f5c1ee18eb4ec/act/public/1988/232-tauranga-moana-maori-trust-board-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b60f14e5ce090e9aeb54501a4c815193db021915..dff363dba970afc4d420d649726d616c79c6bd4f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5170f6460eca35c44f4497a93e0a2777d5e1fc62/act/public/1988/232-tauranga-moana-maori-trust-board-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5170f6460eca35c44f4497a93e0a2777d5e1fc62) |  |
+| 21 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/857346240c7f2c2aa40fde5934aa4f79c37d65fe/act/public/1988/232-tauranga-moana-maori-trust-board-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/39361d46fa6d961deb6ba3c75106d66272203b24..48944f4e88c04cab5a8a5aeb71ed484e41249a5b) |

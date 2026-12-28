@@ -1,6 +1,6 @@
 # Beet-root Sugar Act 1884
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3ccc4c3ea0fe9dbac61ea643587f59984328721/39-beet-root-sugar-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/39-beet-root-sugar-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bcc3f1700f61eed6c106fa987e815de5fea09024/39-beet-root-sugar-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/39-beet-root-sugar-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/39/en/latest/) · [All legislation](../../../README.md)
 
 **1884 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5186c0454cc0799b5d0fc3b669b10343da3954b4/act/public/1884/39-beet-root-sugar-act-1884.md) | first version |  |
+| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1412d0bd628efb4376c09669dcaa2fd7ed36f65f/act/public/1884/39-beet-root-sugar-act-1884.md) | first version |  |

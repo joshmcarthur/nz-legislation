@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1aa28abba10118c8d3c9c7f82909432d813d9c85/secondary-legislation/pco-drafted/2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdf8ba87a4add652cf55b447acb89b09c366b655/secondary-legislation/pco-drafted/2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8091bee7b35a4d2b67b2019ce4a890744e96b1))
+- 1 July 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec42769067301067e04ae5d17202942666d9d17))

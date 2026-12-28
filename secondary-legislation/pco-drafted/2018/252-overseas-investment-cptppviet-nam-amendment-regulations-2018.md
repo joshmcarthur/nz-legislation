@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/305b0ec6fb80272d9e3797a76fcbffb563f9f306/secondary-legislation/pco-drafted/2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18a5d06ab3643f25f0c62443330f8da732b4afc8/secondary-legislation/pco-drafted/2018/252-overseas-investment-cptppviet-nam-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 January 2019: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edd941b852e546af7805a1b538ed95d06197dd9c))
+- 14 January 2019: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c08eab99512caf0ba822855db41daf69ef1e916))

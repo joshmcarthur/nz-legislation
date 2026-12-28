@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d8fca94c6f13dfd89f7999c037db5b2ac076c76/secondary-legislation/pco-drafted/1958/119-cook-islands-amendment-act-commencement-order-1958.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63cea6fa95335e7176fc68f6f7463bc48c12a3c9/secondary-legislation/pco-drafted/1958/119-cook-islands-amendment-act-commencement-order-1958.md) | first version |  |

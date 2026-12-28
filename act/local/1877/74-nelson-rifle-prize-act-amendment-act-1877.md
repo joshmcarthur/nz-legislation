@@ -1,6 +1,6 @@
 # Nelson Rifle Prize Act Amendment Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10971ac0cdf20e907ff487decbf7110ceea19cac/74-nelson-rifle-prize-act-amendment-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/74-nelson-rifle-prize-act-amendment-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/803245591905b5d7590f6cc3d14643370a3f8cc8/74-nelson-rifle-prize-act-amendment-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/74-nelson-rifle-prize-act-amendment-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/74/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5c25210d320cdce96f716a17eb4cbef9cfdf334/act/local/1877/74-nelson-rifle-prize-act-amendment-act-1877.md) | first version |  |
+| 8 December 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56b408c7ea5d56f6d85516ecc19893bd5dbbd10/act/local/1877/74-nelson-rifle-prize-act-amendment-act-1877.md) | first version |  |

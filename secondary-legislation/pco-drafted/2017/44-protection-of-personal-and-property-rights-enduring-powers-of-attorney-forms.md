@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69996887c5a282e2dc9893b125924b628f2349c0/secondary-legislation/pco-drafted/2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | first version |  |
+| 13 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45e900e9325810f2624ebe4edfa8c239b41de66f/secondary-legislation/pco-drafted/2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 March 2017: [Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/024aef7f9be97171e678a6c80c6ee3ec94955e68))
+- 16 March 2017: [Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76016e29f38048ca6f3954ad798f11cb2d021837))

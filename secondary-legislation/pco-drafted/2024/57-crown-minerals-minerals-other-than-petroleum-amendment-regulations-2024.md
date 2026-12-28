@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed969ae140711ebe5852899a875fc9efaeb4b59c/secondary-legislation/pco-drafted/2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md) | first version |  |
+| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9f29aad83f18283db4ff5bfba51a471394c0572/secondary-legislation/pco-drafted/2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2024: [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7a825b3690859ad862d1b4dc19c6bf1193a5050))
+- 6 June 2024: [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14c74b0662616f0d7f595c828c8198e781fe636b))

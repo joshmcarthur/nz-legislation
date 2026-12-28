@@ -1,6 +1,6 @@
 # Bay of Islands Harbour Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6a2d6bcd9f3a056439fd8bfd21b3cd7f02551dc/20-bay-of-islands-harbour-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/20-bay-of-islands-harbour-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/139bf5a46fd184957f4dd49ab834ff854bf7709b/20-bay-of-islands-harbour-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1922/20-bay-of-islands-harbour-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/local/1922/20/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/626695fca9b3268843bdeb219244bb82accf68f1/act/local/1922/20-bay-of-islands-harbour-amendment-act-1922.md) | first version |  |
+| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7912db09612428de2941be364567100c3fb0f265/act/local/1922/20-bay-of-islands-harbour-amendment-act-1922.md) | first version |  |

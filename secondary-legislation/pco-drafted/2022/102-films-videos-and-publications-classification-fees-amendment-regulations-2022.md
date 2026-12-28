@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08e8af06918235d5d3f22e6b0c5e22b36f467469/secondary-legislation/pco-drafted/2022/102-films-videos-and-publications-classification-fees-amendment-regulations-2022.md) | first version |  |
+| 4 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16966729fceb3b7a2b1ab84d99c333c0c5a7d723/secondary-legislation/pco-drafted/2022/102-films-videos-and-publications-classification-fees-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 May 2022: [Films, Videos, and Publications Classification (Fees) Regulations 1994](../../../secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49b6307febe3c60fb9c59e2418d3f6c4f6832ad9))
+- 6 May 2022: [Films, Videos, and Publications Classification (Fees) Regulations 1994](../../../secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3bafeb1aea54846b1b501601a58b91b4add2ab8c))

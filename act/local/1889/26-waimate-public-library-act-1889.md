@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b384a4220d49479d71cac7f84e000176583700bf/act/local/1889/26-waimate-public-library-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b384a4220d49479d71cac7f84e000176583700bf) |  |
-| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/800ab5228ca7b99ab0033fbcb9a6b811a2ec78fa/act/local/1889/26-waimate-public-library-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f501d4dff3e95a30e4880883eb1cd5752229c64f..3039fd46a46c8f19385c437ed9189fcb87e6e0d3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0ff2aca0b3163a51473d9b523839fa0381133d4/act/local/1889/26-waimate-public-library-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0ff2aca0b3163a51473d9b523839fa0381133d4) |  |
+| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37c02fb1b5e51ef7518549abcb454d2298c7789c/act/local/1889/26-waimate-public-library-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3de7d767811f72410a4b6d6cd6125b49b604b079..3ea766bef6021039b7b6fe9d215fabb3971c5242) |

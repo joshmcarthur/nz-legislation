@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dcd637d8c73afd9f95d25c797c9d7727ac69c53/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5dcd637d8c73afd9f95d25c797c9d7727ac69c53) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b2494a5111ae1a3e289beb9245f343b9762de20/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b56d58bc54156025a75b05cc0dfd192e873218c5..e608af6cfd1f0b785c8b20a48430021df860a9b9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7371688c26908fbc9794233a6bf6692716d54d7f/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7371688c26908fbc9794233a6bf6692716d54d7f) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16ef211cf4b0ebe25ecfe7e7ee6b047e97d4b868/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e150d19bfaf66c58ffc55712296c39ae4f66b173..79a1b14f81fae8b2c7a51afa74a11ffa9488f587) |

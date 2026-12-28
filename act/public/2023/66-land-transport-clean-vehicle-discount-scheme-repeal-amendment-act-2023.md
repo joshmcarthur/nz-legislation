@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39fd7621d95e7a1c378feffae2c0def0c3efd9f8/act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md) | first version |  |
+| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b3139026edbfdaa6fdf51bd518be6060852cbde/act/public/2023/66-land-transport-clean-vehicle-discount-scheme-repeal-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 January 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3073655623dc57bb1aea0ff11b1cf434d97bbad3))
-- 1 January 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ade134ebe1c62c5e15f9b870e662ae9495c90dc))
-- 1 January 2024: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f7201389c39ed28c73c2f944ba5d888161d2b91))
+- 1 January 2024: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0bdb26f992816e87cbb3e5149e594862a30bfa5))
+- 1 January 2024: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b528b2408c80c8a924db1b986fb45a7729dd177c))
+- 1 January 2024: [Energy Efficiency (Vehicle Energy Economy Labelling) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/398-energy-efficiency-vehicle-fuel-economy-labelling-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13da6ceb087df7379047330e3f20a3fb61f5660c))

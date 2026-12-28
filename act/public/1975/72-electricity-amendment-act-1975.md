@@ -1,6 +1,6 @@
 # Electricity Amendment Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a28e0d4af0e5aec8e9f0ad86c43f4e39430245e/72-electricity-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/72-electricity-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b5de3e24af41a249e7feb67d829b1be007ddd0e3/72-electricity-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/72-electricity-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/72/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cab5bb6cbbc56f13a8356665d1d957cb589a9ab/act/public/1975/72-electricity-amendment-act-1975.md) | first version |  |
+| 9 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afa90b7d8753c9a6a086f68b994c20a0b0ac5099/act/public/1975/72-electricity-amendment-act-1975.md) | first version |  |

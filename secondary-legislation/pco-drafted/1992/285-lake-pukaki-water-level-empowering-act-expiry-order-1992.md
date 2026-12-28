@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a60c3467269aecc190750df7b39a2e8810655ab9/secondary-legislation/pco-drafted/1992/285-lake-pukaki-water-level-empowering-act-expiry-order-1992.md) | first version |  |
+| 8 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8953f9ca284f1fa28cbc160952d1d26cb219877f/secondary-legislation/pco-drafted/1992/285-lake-pukaki-water-level-empowering-act-expiry-order-1992.md) | first version |  |

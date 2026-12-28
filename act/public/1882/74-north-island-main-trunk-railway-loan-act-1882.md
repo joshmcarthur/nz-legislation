@@ -1,6 +1,6 @@
 # North Island Main Trunk Railway Loan Act 1882
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3197b7f7ee328bb1886beec488e90fa9367fd5c5/74-north-island-main-trunk-railway-loan-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1882/74-north-island-main-trunk-railway-loan-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/public/1882/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e89d3d3536eb66f435c2d3764a717760283593f0/74-north-island-main-trunk-railway-loan-act-1882.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1882/74-north-island-main-trunk-railway-loan-act-1882.md) · [Official version](https://www.legislation.govt.nz/act/public/1882/74/en/latest/) · [All legislation](../../../README.md)
 
 **1882 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a2e1dc9174240f7dfd1f0ae4f2d226babdfc119/act/public/1882/74-north-island-main-trunk-railway-loan-act-1882.md) | first version |  |
+| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff5cf3c5a1fa5e443c3312c89d853afa8aa5b5b9/act/public/1882/74-north-island-main-trunk-railway-loan-act-1882.md) | first version |  |

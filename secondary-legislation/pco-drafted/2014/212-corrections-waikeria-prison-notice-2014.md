@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4b79719021ff3fcde07888aca2a28cbf60e05c/secondary-legislation/pco-drafted/2014/212-corrections-waikeria-prison-notice-2014.md) | first version |  |
+| 19 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/070eb0994ce225571ca1b3b4267bde0ffc6e7db9/secondary-legislation/pco-drafted/2014/212-corrections-waikeria-prison-notice-2014.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9272dbb88071e087125f0f29de1785c4cf6444df/secondary-legislation/pco-drafted/2002/232-new-zealand-general-service-medal-rwanda-regulations-2002.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4dd5f2b1be4b9a07ba506bb735ab72fa7b4c369/secondary-legislation/pco-drafted/2002/232-new-zealand-general-service-medal-rwanda-regulations-2002.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06c3d231b2d2e47a1bf7866104c3214127d0454b/secondary-legislation/pco-drafted/2017/255-immigration-carriers-infringement-offences-fees-and-forms-amendment-regulations.md) | first version |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d98670172be621774e5f3760a0d37e1add4c9a7/secondary-legislation/pco-drafted/2017/255-immigration-carriers-infringement-offences-fees-and-forms-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2017: [Immigration (Infringement Offences, Fees, and Forms) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59b46ab2340610e7fa5e1dfb86aa7fa00c002a63))
+- 28 September 2017: [Immigration (Infringement Offences, Fees, and Forms) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb4ebcba9fe16a6524cd543e40754b23d61ec17a))

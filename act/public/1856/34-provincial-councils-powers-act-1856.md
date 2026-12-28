@@ -1,6 +1,6 @@
 # Provincial Councils Powers Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d399dfc50e2e3eb7a20d3fb7b80d9de87d1f209/34-provincial-councils-powers-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/34-provincial-councils-powers-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/34/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5525cf66e98e086f7b718f48064924baf72d8186/34-provincial-councils-powers-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/34-provincial-councils-powers-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/34/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 34** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a31bae8f382ed15b4dce82625947e6270fb1657/act/public/1856/34-provincial-councils-powers-act-1856.md) | first version |  |
+| 16 August 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/669fb70201e804c4c56e4a3d911fe15dd5909165/act/public/1856/34-provincial-councils-powers-act-1856.md) | first version |  |

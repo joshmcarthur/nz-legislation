@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53eacb0c0170c2d52db1fbd35138685ecd225dc7/secondary-legislation/pco-drafted/2003/242-product-safety-standards-pedal-bicycles-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2be0bbb338246abaf3faf68c87a46a7fff418d4/secondary-legislation/pco-drafted/2003/242-product-safety-standards-pedal-bicycles-amendment-regulations-2003.md) | first version |  |

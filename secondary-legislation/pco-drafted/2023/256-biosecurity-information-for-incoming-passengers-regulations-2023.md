@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee7d428fc16c64aab5ea1b0f4e115ecc1a403bab/secondary-legislation/pco-drafted/2023/256-biosecurity-information-for-incoming-passengers-regulations-2023.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c85d91cf1f95277553d9e73b9b8305e59ed076d3/secondary-legislation/pco-drafted/2023/256-biosecurity-information-for-incoming-passengers-regulations-2023.md) | first version |  |

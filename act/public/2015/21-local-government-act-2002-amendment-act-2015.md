@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf53a2682a52d58b20435edfb8a1cf62f35d4dc/act/public/2015/21-local-government-act-2002-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed97a399fd858955796c0da913c9ab6b77a1088c/act/public/2015/21-local-government-act-2002-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdb1f2e7733accca839c451b15b819de96d7a59f))
+- 26 March 2015: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f7a3516ecd2df802bcaa2bd48bd7091de8a1387))

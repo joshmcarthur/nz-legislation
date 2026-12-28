@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57b3795076a60238973e1bd116548d85bd3e44f0/act/public/2001/92-crimes-criminal-appeals-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57b3795076a60238973e1bd116548d85bd3e44f0) |  |
-| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aaf64bc3eb4198b4276e42e4fa708aae1822b49a/act/public/2001/92-crimes-criminal-appeals-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d5991ae1cfd034843e544d3a5b7f0735fd2e11a..1189d231fcf5a71ef90d9ecd06ad7bc9110b729c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e511066ddee6934491ce3c89b391c630a03694da/act/public/2001/92-crimes-criminal-appeals-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e511066ddee6934491ce3c89b391c630a03694da) |  |
+| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a41ebcf9be5d21b37e5af736c4a845c6814cd623/act/public/2001/92-crimes-criminal-appeals-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd4beb7892ea147314dee72536108364c89ed4a9..0d88f338cd6e8fc26d50903e0d31a361dab2997e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8a6c2c92c33144e773ed2dff6ee7d255a5ffef))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))

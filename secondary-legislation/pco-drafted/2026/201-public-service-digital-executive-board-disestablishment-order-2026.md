@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6fc47d6ebd5a57bb5f16723557580cdfe5eac67/secondary-legislation/pco-drafted/2026/201-public-service-digital-executive-board-disestablishment-order-2026.md) | first version |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f30c761bae73ea91aa4369f3140e1758ee5d2eae/secondary-legislation/pco-drafted/2026/201-public-service-digital-executive-board-disestablishment-order-2026.md) | first version |  |

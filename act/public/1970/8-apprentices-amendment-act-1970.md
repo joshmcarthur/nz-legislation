@@ -1,6 +1,6 @@
 # Apprentices Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d44f140ec6c2be9790934952f883348d196d76a0/8-apprentices-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/8-apprentices-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9733c8b3794b93e1ad9f088f258c889eb98b58c9/8-apprentices-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/8-apprentices-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/8/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/926cadc251e10fb61d134f8cd49bf59ece14889f/act/public/1970/8-apprentices-amendment-act-1970.md) | first version |  |
+| 17 July 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fc1389666032ca6bb3cf4fb97f273bb02f10edd/act/public/1970/8-apprentices-amendment-act-1970.md) | first version |  |

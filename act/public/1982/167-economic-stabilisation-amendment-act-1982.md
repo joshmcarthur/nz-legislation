@@ -1,6 +1,6 @@
 # Economic Stabilisation Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbc0a32aebccf5c76e5dae57a7572e5ae14fd8e3/167-economic-stabilisation-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/167-economic-stabilisation-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/167/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad2c125df44c45d1f4b8dc07fc0150cb5fd3e0f5/167-economic-stabilisation-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/167-economic-stabilisation-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/167/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 167** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d704a53d23d8a0a4fbda5dfc63e02a5e9ec7a6b/act/public/1982/167-economic-stabilisation-amendment-act-1982.md) | first version |  |
+| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1c81d37d28ea5f0e7ba7eb23f44302db3b22361/act/public/1982/167-economic-stabilisation-amendment-act-1982.md) | first version |  |

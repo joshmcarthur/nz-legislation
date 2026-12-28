@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2155ce15e03e9245ae8dd8082bf9285951c7884/secondary-legislation/pco-drafted/2025/73-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2025.md) | first version |  |
+| 19 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fd28dcd85c4e434ef91f00927420c89a54abf3a/secondary-legislation/pco-drafted/2025/73-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Lawyers and Conveyancers Act (Lawyers) Constitution 2008](../../../secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c9a14383b3cefa91d627c166445614db24dee4))
+- 1 July 2025: [Lawyers and Conveyancers Act (Lawyers) Constitution 2008](../../../secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1cb054b38dbcd146d21b82daf3873ea02f4e457))

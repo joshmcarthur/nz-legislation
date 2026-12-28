@@ -1,6 +1,6 @@
 # Primary Products Marketing Regulations Confirmation Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e2dbb3d0efdbdfee178521b7004f949ed315f98/142-primary-products-marketing-regulations-confirmation-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/142-primary-products-marketing-regulations-confirmation-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/142/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a80c8df7a0161efc53639fdef43049174d35783/142-primary-products-marketing-regulations-confirmation-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/142-primary-products-marketing-regulations-confirmation-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/142/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 142** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f619ef13715f899c5d3d504ccdd420084d80ead4/act/public/1983/142-primary-products-marketing-regulations-confirmation-act-1983.md) | first version |  |
+| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2fb6d6ce567845b6a04a1add6cbdaced4d6c449/act/public/1983/142-primary-products-marketing-regulations-confirmation-act-1983.md) | first version |  |

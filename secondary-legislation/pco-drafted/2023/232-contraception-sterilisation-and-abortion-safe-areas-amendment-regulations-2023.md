@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c672df8f56f0168a9f024ae849291f6c45e40a2d/secondary-legislation/pco-drafted/2023/232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c4c189264691462dc45ad9bdf287ee4a25a6b94/secondary-legislation/pco-drafted/2023/232-contraception-sterilisation-and-abortion-safe-areas-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 October 2023: [Contraception, Sterilisation, and Abortion (Safe Areas) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d439f470571139795cc5f18de3602034f0eb810e))
+- 5 October 2023: [Contraception, Sterilisation, and Abortion (Safe Areas) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/178-contraception-sterilisation-and-abortion-safe-areas-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a38095fe16b4e785cb45524320704fed254376a))

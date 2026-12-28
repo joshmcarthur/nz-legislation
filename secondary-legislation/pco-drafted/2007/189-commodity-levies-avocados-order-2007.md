@@ -1,6 +1,6 @@
 # Commodity Levies (Avocados) Order 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4813d138cc830cd9cfa48b2a005fee2d67f5f7f1/189-commodity-levies-avocados-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/189/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d32da3f36052bf11af20654e12e98dfa28d4bee1/189-commodity-levies-avocados-order-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/189-commodity-levies-avocados-order-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/189/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/189** · Ended on 9 July 2013. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4813d138cc830cd9cfa48b2a005fee2d67f5f7f1/189-commodity-levies-avocados-order-2007.md) | first version |  |
+| 9 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d32da3f36052bf11af20654e12e98dfa28d4bee1/189-commodity-levies-avocados-order-2007.md) | first version |  |

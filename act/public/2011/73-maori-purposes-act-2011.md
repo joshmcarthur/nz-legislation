@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5da6cfcae1b6bad63bae46f79465cf746af8fdd8/act/public/2011/73-maori-purposes-act-2011.md) | first version |  |
+| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3c89dccd3851dfdde30de02957e7cdc02e418b4/act/public/2011/73-maori-purposes-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 September 2011: [Maori Purposes Act 1943](../../../act/public/1943/24-native-purposes-act-1943.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/775c0e843cc89c7db9150ef24c7d0ed2707ebcf4))
+- 16 September 2011: [Maori Purposes Act 1943](../../../act/public/1943/24-native-purposes-act-1943.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/529953595aadf1bcbfc703a8caa3757feb9bfb59))

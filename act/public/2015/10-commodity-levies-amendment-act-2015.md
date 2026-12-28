@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6347f15976cd17595ee62c6a89a39952a0aae98/act/public/2015/10-commodity-levies-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a27aaba91c1a5ad8750690175569584de74654c/act/public/2015/10-commodity-levies-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0c0fcdadb8f9db97a5297d018dd1677911acd71))
+- 26 March 2015: [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f9f216a6f206c9404dcf251e646d760fd9abdd9))

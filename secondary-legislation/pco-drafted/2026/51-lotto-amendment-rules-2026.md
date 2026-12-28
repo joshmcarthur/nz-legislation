@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07a69913e62fc2d22712fee27015ed6e5fcd0128/secondary-legislation/pco-drafted/2026/51-lotto-amendment-rules-2026.md) | first version |  |
+| 5 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69d9621f5d3905c2e55421280812a514898c6dcf/secondary-legislation/pco-drafted/2026/51-lotto-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 September 2026: [Lotto Rules 2025](../../../secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58a73e60e9a362250e9bec395d53309e2fffc20a))
+- 13 September 2026: [Lotto Rules 2025](../../../secondary-legislation/pco-drafted/2025/174-lotto-rules-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c264e09d6c4222c34a4e2521da3fa1c4011e6c0))

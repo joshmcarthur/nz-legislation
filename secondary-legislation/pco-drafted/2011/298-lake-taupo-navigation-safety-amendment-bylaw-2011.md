@@ -1,6 +1,6 @@
 # Lake Taupo Navigation Safety Amendment Bylaw 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/621372581ff3e368e482c241ec1df6e0cce0c07a/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/298/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f74b3dc76437c0e7220772945eeddc9fd793166/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/298/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/298** · Ended on 13 April 2017. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/621372581ff3e368e482c241ec1df6e0cce0c07a/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) | first version |  |
+| 13 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f74b3dc76437c0e7220772945eeddc9fd793166/298-lake-taupo-navigation-safety-amendment-bylaw-2011.md) | first version |  |

@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 9) Amendment Order (No 2) 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1869871254bc572df445f81c28e483cefb316835/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/220/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/89c4c910f696450911fcca43d2cb4887ee6d2ded/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/220/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/220** · Ended on 31 August 2021. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1869871254bc572df445f81c28e483cefb316835/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) | first version |  |
+| 31 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89c4c910f696450911fcca43d2cb4887ee6d2ded/220-covid-19-public-health-response-alert-level-requirements-order-no-9-amendment.md) | first version |  |

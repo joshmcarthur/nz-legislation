@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/63492ee144942a8604e58855066b1902bf3392c4/117-judicature-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/117-judicature-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/117/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2e25904a7ce3cb3227641b727758fa6c9bf9411/117-judicature-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/117-judicature-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/117/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 117** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59318ada28575e25012ce7bc3df7b7079464610a/act/public/1988/117-judicature-amendment-act-1988.md) | first version |  |
+| 28 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72fdbc73daaaf5c20ed81b50894c55b5a7e14c9f/act/public/1988/117-judicature-amendment-act-1988.md) | first version |  |

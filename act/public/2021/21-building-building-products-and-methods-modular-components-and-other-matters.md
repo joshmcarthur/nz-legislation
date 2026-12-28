@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/146112ff83e6ddd0056f9e755acb57c88da9e1e1/act/public/2021/21-building-building-products-and-methods-modular-components-and-other-matters.md) | first version |  |
+| 7 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a02923f26ce30effcf6ff1257a71fd8cb1b1c125/act/public/2021/21-building-building-products-and-methods-modular-components-and-other-matters.md) | first version |  |
 
 ## What this law changed (4)
 
-- 8 June 2021: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5136d61beac7df8c4b1e7a639df7efed2ce958a5))
-- 7 September 2022: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2208182d4dc8ca9a287a5ed37c61e756c1e65857))
-- 7 September 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04ff10ea28693107a3d6e35bb5b07341d844c7b1))
-- 7 September 2022: [Building (Definition of Restricted Building Work) Order 2011](../../../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2af40c1b955b08d1f810be28de57d9abbc7a5c9a))
+- 8 June 2021: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a72cfaba59db5c4d0dd00da7925029e006653d3c))
+- 7 September 2022: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9491924f4aaaa29c135a114866be467f0af59c1))
+- 7 September 2022: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ceedd1fc8c49ca9ba21ecb2b8c17663a8d2881b))
+- 7 September 2022: [Building (Definition of Restricted Building Work) Order 2011](../../../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/556eb3371b10f83a3b86093419a06acdc103d3c4))

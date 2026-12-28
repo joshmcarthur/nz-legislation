@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6324180a95b526e72bc251dbf992dacf3a6d4f5e/secondary-legislation/pco-drafted/2018/126-coroners-pathologists-fees-amendment-regulations-2018.md) | first version |  |
+| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e80ad0ad1aae8bdddfd7c12009bd5b5c64d4bd60/secondary-legislation/pco-drafted/2018/126-coroners-pathologists-fees-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2018: [Coroners (Pathologists Fees) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/166-coroners-pathologists-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e3181340a24b2f22368401c7aa2e0b322018ad8))
+- 1 September 2018: [Coroners (Pathologists Fees) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/166-coroners-pathologists-fees-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d94e85792c4b544d8736517556d8dd18a6e5428))

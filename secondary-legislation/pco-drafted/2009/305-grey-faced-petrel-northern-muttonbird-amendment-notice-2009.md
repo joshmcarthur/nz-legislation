@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf3ab4bec1632a0d32cb4873e93e9dad858f5c7/secondary-legislation/pco-drafted/2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md) | first version |  |
+| 10 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab74c92890d1cefcfc7a80137e4636f22e8c6e32/secondary-legislation/pco-drafted/2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2009: [Grey-Faced Petrel (Northern Muttonbird) Notice 1979](../../../secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fba00348fe625ff3f55d6f5fb183e8c44ea3bd5))
+- 16 October 2009: [Grey-Faced Petrel (Northern Muttonbird) Notice 1979](../../../secondary-legislation/pco-drafted/1979/237-grey-faced-petrel-northern-muttonbird-notice-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f680dd131c43dbaf9926a62ced180c0d1b5dfd7f))

@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb9110b19c5dad999de644a81c33a4115e41c708/act/provincial/1863/1-nelson-waterworks-act-1863.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb9110b19c5dad999de644a81c33a4115e41c708) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9880c2ae0a8795ff5d45ffda649b41369f67445/act/provincial/1863/1-nelson-waterworks-act-1863.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8d6a42c6fbe04dc2f6aa0de483b65058509f31ce..52601358e3021a80cf40c5d8bef835b428f95f6a) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf4d0a07e0f26a6ee54ce27eb89268d2b6f4d908/act/provincial/1863/1-nelson-waterworks-act-1863.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf4d0a07e0f26a6ee54ce27eb89268d2b6f4d908) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a33367b25000a9891aa9591effb0075c440b20d3/act/provincial/1863/1-nelson-waterworks-act-1863.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad42521167ee7d84981a8f22b7af3564a2389194..2850bfb86024e03a70bd1dc2776abaa8310666dd) |

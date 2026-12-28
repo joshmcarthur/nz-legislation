@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19fe161aa3ba2200786cb77267d8ed7038931450/act/private/1983/1-dannevirke-and-district-soldiers-institute-dissolution-act-1983.md) | first version |  |
+| 23 September 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f0c6271ef29ba56ba3439666ff21b28d2aff99f/act/private/1983/1-dannevirke-and-district-soldiers-institute-dissolution-act-1983.md) | first version |  |

@@ -1,6 +1,6 @@
 # Beer Duty Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ea1161389d2e2c7f158be9e4e523975c9587e402/71-beer-duty-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/71-beer-duty-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d51b65fb753bf958dbcd74d5d803cd74268166f5/71-beer-duty-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/71-beer-duty-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/71/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d65fd0f5eee5f647c94a006fd9c590cc1a6b5f/act/public/1977/71-beer-duty-act-1977.md) | first version |  |
+| 25 November 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe1372b1b4993db2e0a04e3ffac838675f7081d8/act/public/1977/71-beer-duty-act-1977.md) | first version |  |

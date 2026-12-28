@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c049d3490dfe2a475f7508275f41c79ee74494c/secondary-legislation/pco-drafted/2014/77-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) | first version |  |
+| 17 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee2d236e01fc2ab486b25bc85a58aab20f9b2bbd/secondary-legislation/pco-drafted/2014/77-geneva-conventions-third-protocolred-crystal-emblem-amendment-act-2012.md) | first version |  |

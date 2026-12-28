@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f44ba177915fa9c938ece45bdeb8c1091f07e96/secondary-legislation/pco-drafted/1958/54-health-infirm-and-neglected-persons-regulations-1958.md) | first version |  |
+| 1 January 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c894130752e804ac77a1150bc425bdb76303176/secondary-legislation/pco-drafted/1958/54-health-infirm-and-neglected-persons-regulations-1958.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 January 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4871cdc52dce35c65a3736f649f30546764a92c/secondary-legislation/pco-drafted/2019/9-passport-fees-amendment-regulations-2019.md) | first version |  |
+| 29 January 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c71b1fe8156bb345c274b80876f6cf737199692/secondary-legislation/pco-drafted/2019/9-passport-fees-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2019: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28f43ce06d5e959a12103260997310fc21affe52))
+- 1 March 2019: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba3424f33e065259a672928e908568babf87a067))

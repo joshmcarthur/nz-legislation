@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dd40a95661d5dfe96a2c00fdc285e5f78be768c/act/public/2010/48-armed-forces-discipline-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f6362f470a309feb31598d1d3d057e59afd6480/act/public/2010/48-armed-forces-discipline-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2147189e7c942a67b1585cfe93c87bbe7a035e3f))
+- 7 July 2010: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c5fb557e894dc1e1fe327b3d372b52577d8c4e4))

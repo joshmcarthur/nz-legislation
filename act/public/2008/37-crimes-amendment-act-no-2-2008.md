@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6955f2e9cf6055581f587516609d0ee72f07a2d/act/public/2008/37-crimes-amendment-act-no-2-2008.md) | first version |  |
+| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61c69f03f6ffd9e3341d610a1ea67bd26f29a00a/act/public/2008/37-crimes-amendment-act-no-2-2008.md) | first version |  |
 
 ## What this law changed (3)
 
-- 26 June 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a19a1fc5289d2c676b3c0e104435540e5f66cf9e))
-- 26 June 2008: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52bbc7d4b6a3c0e3621b73bcb42e6e3a1820c855))
-- 25 December 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69f3c5566ab6b489c468707e57d2cdc9cc02961e))
+- 26 June 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9bff3dfd5cd6cd34bd816b8f0f039cd759f5493))
+- 26 June 2008: [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2964d0c5699444ac5d0ac4094716f2ee8685340))
+- 25 December 2008: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15418ee98d12cfcb71515d8478ae82a4ed5d5ceb))

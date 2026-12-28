@@ -1,6 +1,6 @@
 # War Pensions and Allowances (Mercantile Marine) Amendment Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cc548502fc59597156cb26018ea22c804b073e7a/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d821d783fb39ec7a53d2c973f83ae6faeb1379fd/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/27/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0046fdf51dfd9d7873385125dfe34ce33bfd2a4/act/public/1947/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) | first version |  |
+| 11 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/161c4e5c4d79f3fd2d839b96b1382a4bce94f062/act/public/1947/27-war-pensions-and-allowances-mercantile-marine-amendment-act-1947.md) | first version |  |

@@ -1,6 +1,6 @@
 # Housing Improvement Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/487025f57ec4f282e7f54302f48483aae480c36a/20-housing-improvement-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/20-housing-improvement-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8681302124516a3ea110be2219289c7e4f376286/20-housing-improvement-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/20-housing-improvement-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/20/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7992b83d411e8e84e45bc50e58ec34fec5bc4723/act/public/1955/20-housing-improvement-amendment-act-1955.md) | first version |  |
+| 7 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6699d054d3d88b84c41d099da1a160f9acc1c675/act/public/1955/20-housing-improvement-amendment-act-1955.md) | first version |  |

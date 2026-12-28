@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4f7944d7206fd599f28f820dd61f8bdd7b2a16/act/public/2016/59-copyright-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a762b65b800a8fc376457b2538fc0c9a2b948c32/act/public/2016/59-copyright-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2018: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a59860c3b06cc115faccb9aef58e66c5163d5a9))
+- 1 January 2018: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/353b7db4cfdd7218fdc98452727beba108f781d6))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/56a3f851534a469996f8cdf978baec02f20fd47d/act/local/1886/3-one-tree-hill-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56a3f851534a469996f8cdf978baec02f20fd47d) |  |
-| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0805e14f62a2a15fd8bc59e07ef22984dd45bb3d/act/local/1886/3-one-tree-hill-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61c1441316fa1a296d515725959659e934ce36ac..88989b4d67dc8c83d5c52c5120435a29c40709e0) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7506c79618b4a5368581f9d6f435781d7861ebff/act/local/1886/3-one-tree-hill-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7506c79618b4a5368581f9d6f435781d7861ebff) |  |
+| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e194583f05fb191c32f690d5650ef37c7089ed7d/act/local/1886/3-one-tree-hill-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/66c34871ccd6ca5ac2fbf7ffe084da6426974e22..726e122d1d6101809e64c3a4018a4faa548cba8a) |

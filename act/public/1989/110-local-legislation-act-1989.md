@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8dfe0057caf3542f3bbd9c135e4a811216e8b4f/act/public/1989/110-local-legislation-act-1989.md) | first version |  |
+| 21 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bedea1a76e250b131c7b7ad701b657693c30581e/act/public/1989/110-local-legislation-act-1989.md) | first version |  |

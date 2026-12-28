@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ae13d4c16eea561b836a3f88ae6b7d1d9edf0a2/secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md) | first version |  |
+| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b03343a877962bf05e943072069e4d6979816eed/secondary-legislation/pco-drafted/2021/58-employment-relations-extending-part-6a-protections-to-security-officers-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2021: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e658f72cc70616d01ecbc416ff91dd7651fdf900))
+- 1 July 2021: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa437bc564414f04306b250cd88159b4e3fb2221))

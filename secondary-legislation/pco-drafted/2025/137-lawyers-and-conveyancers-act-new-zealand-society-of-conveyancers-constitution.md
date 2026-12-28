@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab54a3a78c02e6fe4504c2055669077345210ecd/secondary-legislation/pco-drafted/2025/137-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) | first version |  |
+| 16 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a545665ca4a323c668c9b2d9044e6c6264fa18eb/secondary-legislation/pco-drafted/2025/137-lawyers-and-conveyancers-act-new-zealand-society-of-conveyancers-constitution.md) | first version |  |

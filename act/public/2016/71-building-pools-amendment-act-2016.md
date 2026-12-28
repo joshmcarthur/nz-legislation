@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be2d17e6ea1a9f68d6b5bc1a7205e6a93c20f55e/act/public/2016/71-building-pools-amendment-act-2016.md) | first version |  |
+| 28 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bccd7bb77f8a861e045f95c8fd3c07ba1e73cc9/act/public/2016/71-building-pools-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 January 2017: [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/864539701e010eb78915692f4b2d1de4d0c23b3f))
-- 1 January 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42718a839e993a0353af88bd74f6133d00d93f07))
-- 1 January 2017: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b850c9ddac93957d5f033f206cea42c2344384b))
-- 1 January 2017: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48d171744668ddd36b095d1da4ccd842e43818b9))
+- 1 January 2017: [Fencing Act 1978](../../../act/public/1978/50-fencing-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08726b08b7b52df7702d72b22c5d98fe45311195))
+- 1 January 2017: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3fa93d3830060057a9ad3197cbeec85261a5e12))
+- 1 January 2017: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86697c17b9719c3d9bd309c15e3c0cf0f243b6b4))
+- 1 January 2017: [Building (Infringement Offences, Fees, and Forms) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/403-building-infringement-offences-fees-and-forms-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d49d750cbadfcf7ec0e619cba2bbb25fc1c5b7e4))

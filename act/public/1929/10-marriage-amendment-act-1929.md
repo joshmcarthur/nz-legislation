@@ -1,6 +1,6 @@
 # Marriage Amendment Act 1929
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d45986b3d7ddeb1af857d96628c626750c284c1b/10-marriage-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/10-marriage-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/30ba1f5d3233218d8300cd9fb03af55f04a3050a/10-marriage-amendment-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1929/10-marriage-amendment-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/public/1929/10/en/latest/) · [All legislation](../../../README.md)
 
 **1929 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f64dd3e7344d7e82ae63de86a5f04f3c064a1d0b/act/public/1929/10-marriage-amendment-act-1929.md) | first version |  |
+| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/377b67c60d0cd68388ac48180a83381af8a3ecf2/act/public/1929/10-marriage-amendment-act-1929.md) | first version |  |

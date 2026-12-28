@@ -1381,7 +1381,7 @@
 | [Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003](../secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) | SR 2003/398 | 1 | 2014-05-12 |  |
 | [Misuse of Drugs (Pseudoephedrine) Amendment Act 2024](../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md) | 2024 No 13 | 1 | 2024-04-11 | yes |
 | [Misuse of Drugs (Restricted Substances) Regulations 2008](../secondary-legislation/pco-drafted/2008/373-misuse-of-drugs-restricted-substances-regulations-2008.md) | SR 2008/373 | 1 | 2013-07-18 |  |
-| [Misuse of Drugs Act 1975](../act/public/1975/116-misuse-of-drugs-act-1975.md) | 1975 No 116 | 38 | 2026-07-10 | yes |
+| [Misuse of Drugs Act 1975](../act/public/1975/116-misuse-of-drugs-act-1975.md) | 1975 No 116 | 39 | 2026-07-10 | yes |
 | [Misuse of Drugs Act Commencement Order 1977](../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md) | SR 1977/36 | 1 | 2007-09-03 | yes |
 | [Misuse of Drugs Amendment Act (No 2) 1987](../act/public/1987/193-misuse-of-drugs-amendment-act-no-2-1987.md) | 1987 No 193 | 1 | 1987-12-16 |  |
 | [Misuse of Drugs Amendment Act (No 2) 1997](../act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | 1997 No 96 | 2 | 2007-09-03 | yes |

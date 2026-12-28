@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9ba78e237131e7ab258132a072d76d75ef8c55b/secondary-legislation/pco-drafted/2014/188-major-events-management-fifa-u-20-world-cup-new-zealand-2015-order-2014.md) | first version |  |
+| 9 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7f373fb9236da1fb4d1d1514bb217782574c8ec/secondary-legislation/pco-drafted/2014/188-major-events-management-fifa-u-20-world-cup-new-zealand-2015-order-2014.md) | first version |  |

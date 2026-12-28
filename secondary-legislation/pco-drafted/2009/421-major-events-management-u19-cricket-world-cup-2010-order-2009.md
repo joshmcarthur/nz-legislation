@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/670afd95c589cce04d9b9d269dc8e24c8d297566/secondary-legislation/pco-drafted/2009/421-major-events-management-u19-cricket-world-cup-2010-order-2009.md) | first version |  |
+| 17 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7adf92e3d423dd8d5e72264bfc49b8274d6e650f/secondary-legislation/pco-drafted/2009/421-major-events-management-u19-cricket-world-cup-2010-order-2009.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bad154f7980ae62d8d57626e364123dddbffd50/act/public/2012/115-te-roroa-claims-settlement-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50f7a5492d5db0cdf05f5166d1b75cc7086d5132/act/public/2012/115-te-roroa-claims-settlement-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Te Roroa Claims Settlement Act 2008](../../../act/public/2008/100-te-roroa-claims-settlement-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f256270b014e898145187710930ba3999797454))
+- 12 December 2012: [Te Roroa Claims Settlement Act 2008](../../../act/public/2008/100-te-roroa-claims-settlement-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c24ab24b725226f4dbedb2f5dc36d80ae7b70b8a))

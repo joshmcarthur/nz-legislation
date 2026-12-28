@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4cb453f8ec244000c1afb6f9a55dddf26e9c418/act/public/2015/30-ombudsmen-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83f0bb253c4c4afc2dfb226498d549dd7b6e18e2/act/public/2015/30-ombudsmen-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0ff71c3691ce3b2fdf0dbbd67beccbff2fea136))
+- 26 March 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12a10ea150f540ea68e09555a3622b4c21c4b4e9))

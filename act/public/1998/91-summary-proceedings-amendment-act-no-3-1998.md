@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bf3ebb7cf2df5994be9f973b300e88a667e9db8/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9bf3ebb7cf2df5994be9f973b300e88a667e9db8) |  |
-| 10 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2397a47bb4dbb28987ab2fd79d1b31450f35a787/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae096e13f3e661cbd683ecda1bdce5e6cbc57d43..047c84e98a51f4ecb3fa7504d57d36c3b18471da) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc9c8a0baef1e023b38bbd585dbc1232552b5e8/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5dc9c8a0baef1e023b38bbd585dbc1232552b5e8) |  |
+| 10 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1269e8fdb97beb629cf5721342aca2c2a6634b47/act/public/1998/91-summary-proceedings-amendment-act-no-3-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c8c3f375544546f18fd7f6500f3c6f15243513e..eb63ed9f0ffb76b0d2fe6084858a070fae7b1e4d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7c2a03a77a444001de5b0a9847120f06a95a77))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c830a62b761ec3426ed1e15c0c107497c605092d))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))

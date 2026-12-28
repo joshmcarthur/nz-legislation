@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca5498ffb114337af201ad595bb019d61686f236/secondary-legislation/pco-drafted/2004/386-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ad3ea2509a81e6777e645e3004841171ca4a024/secondary-legislation/pco-drafted/2004/386-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act.md) | first version |  |

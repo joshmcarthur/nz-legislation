@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2023 | [Secondary Legislation Confirmation Act 2023](../../../act/public/2023/67-secondary-legislation-confirmation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2dca43855414e7011d53618a12fae7fa753d9df/secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2dca43855414e7011d53618a12fae7fa753d9df) |  |
-| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4596cc97e6813ade8e2f2e0d2e45bbe8d5a4b173/secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f9b4e237ee2e6e8eb2b1ed435858bb5763f19689..1cd204d7d2d21b567ebb227945b80bc5484313ad) |
+| 23 December 2023 | [Secondary Legislation Confirmation Act 2023](../../../act/public/2023/67-secondary-legislation-confirmation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/edb84b62b4c134e351e113c4febcfa6972f8f6a7/secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edb84b62b4c134e351e113c4febcfa6972f8f6a7) |  |
+| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f29ac65cdee48271358ddc8dbaa0842f86263957/secondary-legislation/pco-drafted/2022/305-commodity-levies-paua-amendment-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5633ba9125e8fc9d2b411778a80fdd8f3d66dd2b..97ae909b1decf6088747f8fdc772e9a0250f3034) |
 
 ## What this law changed (1)
 
-- 1 February 2023: [Commodity Levies (Paua) Order 2013](../../../secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12186ef3e889dd280eb0482517f61881064b2329))
+- 1 February 2023: [Commodity Levies (Paua) Order 2013](../../../secondary-legislation/pco-drafted/2013/26-commodity-levies-paua-order-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b19ef5a2d4d247abfe469de89072b397df1dca4b))

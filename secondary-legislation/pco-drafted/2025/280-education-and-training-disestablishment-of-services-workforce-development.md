@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33c961a43eafbe9e3c6803a95eea52be6e29b4cb/secondary-legislation/pco-drafted/2025/280-education-and-training-disestablishment-of-services-workforce-development.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e1eb27a3cbb50e14703891a7fd0b92113daddb/secondary-legislation/pco-drafted/2025/280-education-and-training-disestablishment-of-services-workforce-development.md) | first version |  |

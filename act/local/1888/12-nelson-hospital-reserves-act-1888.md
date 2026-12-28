@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/17dc8462a5f2d3a539abb158fc7e6d1843d79d7a/act/local/1888/12-nelson-hospital-reserves-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17dc8462a5f2d3a539abb158fc7e6d1843d79d7a) |  |
-| 30 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09f83b20460e5ea26ff9f4238155125936a520a4/act/local/1888/12-nelson-hospital-reserves-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/248397dc65a0adc6187092f93ca4da9aa6ec512f..5a5350638d41c95b015ab8c5bec86cef0b1475cb) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/097fc3839d8748d949d4529e58363b17b23672e3/act/local/1888/12-nelson-hospital-reserves-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/097fc3839d8748d949d4529e58363b17b23672e3) |  |
+| 30 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44f2de02015a02c510cac773d20c83f276971b0a/act/local/1888/12-nelson-hospital-reserves-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f4e7b48e49bd8c30c1690009be85ace984f3eee..9e2d7a80b5ffbe3a638a1da92a852aae761cb2dc) |

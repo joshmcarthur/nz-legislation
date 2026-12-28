@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6371a1c9301640f1fe69d3dd26a06a6a88c5e27a/secondary-legislation/pco-drafted/2003/294-community-work-centre-newsome-street-onehunga-notice-2003.md) | first version |  |
+| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cfa7149bff86b220ff42411da46a775b6f20947/secondary-legislation/pco-drafted/2003/294-community-work-centre-newsome-street-onehunga-notice-2003.md) | first version |  |

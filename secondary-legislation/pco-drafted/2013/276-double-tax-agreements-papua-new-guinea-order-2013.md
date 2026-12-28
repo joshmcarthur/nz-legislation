@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cc6967894572b4a02a6bdb82516ef6c834c89e6/secondary-legislation/pco-drafted/2013/276-double-tax-agreements-papua-new-guinea-order-2013.md) | first version |  |
+| 17 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc692320f80469b1b2d44fa2d1ff303f1af7f988/secondary-legislation/pco-drafted/2013/276-double-tax-agreements-papua-new-guinea-order-2013.md) | first version |  |

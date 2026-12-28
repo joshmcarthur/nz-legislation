@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e257ebe353941c6a8804fe1433da208c9e1e69cb/act/public/1998/49-historic-places-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e257ebe353941c6a8804fe1433da208c9e1e69cb) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb887c5b1b49b4c7f1e92995c9e0544332d8d717/act/public/1998/49-historic-places-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8f47e01022b416e4f3cb3b902407c3219f76660..11b39d8e42575beaea7aed69ae9ed66fb1fb9167) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0eac68c4ae094919378b4b03c7e34caaa19a6bb8/act/public/1998/49-historic-places-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0eac68c4ae094919378b4b03c7e34caaa19a6bb8) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb3c5f1f1b94be2c51171a9aafea86e82e38ec86/act/public/1998/49-historic-places-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c28d66aa6f4d8c2973294c0c6b961f2a7969cbc..26d4f7d2aa1dd7e1629644d0802b8530abce6b8b) |

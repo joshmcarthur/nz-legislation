@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80d44c8ec1e97b8f51a74e41e11de3a62131adf3/act/public/2022/31-medicines-amendment-act-2022.md) | first version |  |
+| 22 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6d676ec568b1b1e8b5c047df6d693199efa12f/act/public/2022/31-medicines-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 June 2022: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbdf5d753728aa669ff266ec73c543263fabcb64))
+- 23 June 2022: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc785763a28c27d017f7c2fc2270fdf46a69bc71))

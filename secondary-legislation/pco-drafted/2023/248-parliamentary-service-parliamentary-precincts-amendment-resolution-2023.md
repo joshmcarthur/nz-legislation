@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/961600094f58d52be508249116c7c5fcb0523aa6/secondary-legislation/pco-drafted/2023/248-parliamentary-service-parliamentary-precincts-amendment-resolution-2023.md) | first version |  |
+| 6 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3d84394ee139fef1dfbb79cb59245bde845cb4d/secondary-legislation/pco-drafted/2023/248-parliamentary-service-parliamentary-precincts-amendment-resolution-2023.md) | first version |  |

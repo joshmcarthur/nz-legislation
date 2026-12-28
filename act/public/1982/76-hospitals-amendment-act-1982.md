@@ -1,6 +1,6 @@
 # Hospitals Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/113d8a984af0d6bab08a5d05f31c3b9361d4dd66/76-hospitals-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/76-hospitals-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0bc53e99b67a03c71be65909589fa7060e9aa9a4/76-hospitals-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/76-hospitals-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/76/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 76** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bbbdd346a6be6a60f32b3b9eecc7cba403f843c/act/public/1982/76-hospitals-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5964de79d616c09a5c54a503807d15659fe989d8/act/public/1982/76-hospitals-amendment-act-1982.md) | first version |  |

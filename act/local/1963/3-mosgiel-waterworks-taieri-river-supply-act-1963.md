@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9789cb054889c3a5741feab8e71aaed415a1daf3/act/local/1963/3-mosgiel-waterworks-taieri-river-supply-act-1963.md) | first version |  |
+| 1 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac4a122efd539c16dad7ca92ce7457987a05300f/act/local/1963/3-mosgiel-waterworks-taieri-river-supply-act-1963.md) | first version |  |

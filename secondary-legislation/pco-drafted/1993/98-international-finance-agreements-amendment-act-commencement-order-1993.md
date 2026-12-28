@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9eb4f07a6edf0731179253222ce6e1b45e616503/secondary-legislation/pco-drafted/1993/98-international-finance-agreements-amendment-act-commencement-order-1993.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a419e592f59aaa845b66369a6330e840e04aaba6/secondary-legislation/pco-drafted/1993/98-international-finance-agreements-amendment-act-commencement-order-1993.md) | first version |  |

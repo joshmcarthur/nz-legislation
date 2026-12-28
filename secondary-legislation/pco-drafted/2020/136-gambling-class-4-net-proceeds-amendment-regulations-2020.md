@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab1725e50bd65bc39e760c7c0577b74f91941f65/secondary-legislation/pco-drafted/2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23d6298eb996f9d27a29b52d56f38bf7c8708ad9/secondary-legislation/pco-drafted/2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/037424bc2f633ff87135c01278119ce74b033263))
+- 1 July 2020: [Gambling (Class 4 Net Proceeds) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0fc1337d7bada5f28e588e0cbb996b16179542e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3c2a1bbc404a179072bd06d76044ed6d40bd800/act/public/2007/69-local-government-act-2002-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbfa1bc7d99f37944142128f4d9c3b6834621157/act/public/2007/69-local-government-act-2002-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/549fdbee6c99a3252d20a5c2e0c253205d3d18f5))
+- 20 September 2007: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87470bf32652e91f73c7842f92b8fe6f290810d0))

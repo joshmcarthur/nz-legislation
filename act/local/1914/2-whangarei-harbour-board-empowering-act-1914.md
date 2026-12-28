@@ -1,6 +1,6 @@
 # Whangarei Harbour Board Empowering Act 1914
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04c6fa9e878e80e375f364c24e31fe4eb49cffe1/2-whangarei-harbour-board-empowering-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/2-whangarei-harbour-board-empowering-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6b8cd6dd0347e8e385e1ab9b99ab2185dab33c2/2-whangarei-harbour-board-empowering-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1914/2-whangarei-harbour-board-empowering-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/local/1914/2/en/latest/) · [All legislation](../../../README.md)
 
 **1914 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81594a1aaa90d88a06f4736841c9481b74670002/act/local/1914/2-whangarei-harbour-board-empowering-act-1914.md) | first version |  |
+| 12 September 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2c4c53a3b51304406a5bbf00076965ccfad2d7e/act/local/1914/2-whangarei-harbour-board-empowering-act-1914.md) | first version |  |

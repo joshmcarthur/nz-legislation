@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a592b8ccc4725d066b9b50fd74e6b9ed198c0b22/secondary-legislation/pco-drafted/2007/16-protected-objects-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f337ef75a92da045f5509b03740ec440902b642/secondary-legislation/pco-drafted/2007/16-protected-objects-amendment-act-2006-commencement-order-2007.md) | first version |  |

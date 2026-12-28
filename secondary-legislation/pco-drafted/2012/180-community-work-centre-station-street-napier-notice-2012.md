@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dcecacae739e3538904d5d10a28cb77fbc25c8d/secondary-legislation/pco-drafted/2012/180-community-work-centre-station-street-napier-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f918b646f773f61d00367f134dd26079e26a0f28/secondary-legislation/pco-drafted/2012/180-community-work-centre-station-street-napier-notice-2012.md) | first version |  |

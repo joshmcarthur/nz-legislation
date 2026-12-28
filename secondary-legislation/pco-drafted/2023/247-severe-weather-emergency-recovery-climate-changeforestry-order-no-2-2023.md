@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b3bff24a134c3ddea164a0dbdb4fc51a590fb3c/secondary-legislation/pco-drafted/2023/247-severe-weather-emergency-recovery-climate-changeforestry-order-no-2-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb99f846a151f89e5e67cfaff013c25314c1d004/secondary-legislation/pco-drafted/2023/247-severe-weather-emergency-recovery-climate-changeforestry-order-no-2-2023.md) | first version |  |

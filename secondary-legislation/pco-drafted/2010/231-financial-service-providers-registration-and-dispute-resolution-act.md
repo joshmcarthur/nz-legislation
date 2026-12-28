@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77a773a4d2a812b6fffc20fda11d7bd63b6f463c/secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md) | first version |  |
+| 9 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f9f9deece7273e260eb21374f4cb2f4ee0eb1b3/secondary-legislation/pco-drafted/2010/231-financial-service-providers-registration-and-dispute-resolution-act.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 December 2010: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94d5a4a4d22c3e17730b42437756dfa5959a0e84))
-- 1 April 2011: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f834afaccfee9ba644232d8e5a72a6bb46966010))
+- 1 December 2010: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55d87682437c1d52790f84b51820452da730f24a))
+- 1 April 2011: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6da489e6c39dca534ae11ffbe56308dccd968286))

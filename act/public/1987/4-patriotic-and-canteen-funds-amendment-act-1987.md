@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cc42b841104b9c9d95c92c347f9d7ed0aeb2c2f/act/public/1987/4-patriotic-and-canteen-funds-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5cc42b841104b9c9d95c92c347f9d7ed0aeb2c2f) |  |
-| 12 February 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfd3b540cdb60ca3274b00faff5ee2575615cba1/act/public/1987/4-patriotic-and-canteen-funds-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f5d1b12805df452b5ebeba057c6135bdce6b91da..f46fa10672863c85ce1e4ffee04638863b27fa3c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1767b0713a9dc01ae789257054f66eafd4096702/act/public/1987/4-patriotic-and-canteen-funds-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1767b0713a9dc01ae789257054f66eafd4096702) |  |
+| 12 February 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/710dc8892baca561f16d9d0215b77c32017043e9/act/public/1987/4-patriotic-and-canteen-funds-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd3399cad2defa0c2c09c1cd98e87d9dd8c1115f..ec6a06db7e55c6807a05c07308e0fe4ca5cdf70b) |
 
 ## What this law changed (4)
 
-- 17 May 2005: [Patriotic and Canteen Funds Act 1947](../../../act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cd17adea8f82d9a6e44996bf288a78143077470))
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70aa993ddc6dcde32c91a0a618c4655082fd4357))
-- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d45a94ac38a5c165df62d637c9eb42970c730427))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26d785fd4e97cb33934fd30dd18b3e68b1cccf07))
+- 17 May 2005: [Patriotic and Canteen Funds Act 1947](../../../act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6ecbdff920da86680a87eae19cb0b8bd43d4763))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94223710b25a35a23294f176496b337525dadfd8))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6661d6b14c9338954b8e44c191ae9ec1861fcc49))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae1d21858a9693239229f82258300df5a6eaca6d/secondary-legislation/pco-drafted/2026/255-social-security-modernisation-amendment-regulations-2026.md) | first version |  |
+| 31 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e81eee053c287dfea220ce7a42d74ad3daac079/secondary-legislation/pco-drafted/2026/255-social-security-modernisation-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1679806becd8203cbe1cd40b4fa0870bff45fea))
+- 1 October 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83342c70fbc0c7939c838ce661d982d0f0c464ec))

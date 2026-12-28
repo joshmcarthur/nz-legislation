@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31fc64b9b7909ebdb8df1d8ef9c7ee7038244b80/secondary-legislation/pco-drafted/2007/385-summary-proceedings-amendment-regulations-no-2-2007.md) | first version |  |
+| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881fcb05395ab35a9786969842284753c654bd1a/secondary-legislation/pco-drafted/2007/385-summary-proceedings-amendment-regulations-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2008: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34f4c6fb741301fd2d9dba80bb65b978a5a19294))
+- 1 March 2008: [Summary Proceedings Regulations 1958](../../../secondary-legislation/pco-drafted/1958/38-summary-proceedings-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a79e85ec855a1215ec49e766e95fe62714238a72))

@@ -1,6 +1,6 @@
 # Imprest Supply Act 1933
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d9d145d12d92b025824e508b866cc442ca6af15c/6-imprest-supply-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/6-imprest-supply-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6069ca11b60ef5a1172867722282ceccf47c3db3/6-imprest-supply-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/6-imprest-supply-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/6/en/latest/) · [All legislation](../../../README.md)
 
 **1933 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a028c38e615b21161c01d913161bb428f34d112/act/public/1933/6-imprest-supply-act-1933.md) | first version |  |
+| 28 October 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b0420cd59f07805a74f9ff81a1e34cfce7aea7b/act/public/1933/6-imprest-supply-act-1933.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/944bcb81b2fda04470b9b0aa90fe75baa152efe4/secondary-legislation/pco-drafted/1994/108-the-new-zealand-traffic-service-medal.md) | first version |  |
+| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1dfd93c56b9bcf0d509fb880c5da3c67848e25c/secondary-legislation/pco-drafted/1994/108-the-new-zealand-traffic-service-medal.md) | first version |  |

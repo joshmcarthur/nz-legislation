@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/838adfac06f2f7eeeb1f44ade520ba44e63e2cf7/act/local/1999/3-napier-borough-endowments-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/838adfac06f2f7eeeb1f44ade520ba44e63e2cf7) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/078ecff7b9de5155b063692757503db6f87c99e8/act/local/1999/3-napier-borough-endowments-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/031036eb49cd2c1b2772627a6076321f0a522866..da82e0779cd5376b61231df56bd0c0c8c802eb5a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee381217264540f4b3aca834cfde5804918f0a30/act/local/1999/3-napier-borough-endowments-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee381217264540f4b3aca834cfde5804918f0a30) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4afc73b315b9309649542c51c7e84d7d4a00fdf7/act/local/1999/3-napier-borough-endowments-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/497c4faf5a0f309d9957f5149596f771a1b124c1..5295c0bb0f13a9f635d67109b42fdbebb2d49520) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Napier Borough Endowments Act 1876](../../../act/public/1876/79-napier-borough-endowments-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8f53042e2c9a73a42832d01ef791d766b82a1a))
+- 3 September 2007: [Napier Borough Endowments Act 1876](../../../act/public/1876/79-napier-borough-endowments-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87349d9ac19f242531a478e45a23692551be8a94))

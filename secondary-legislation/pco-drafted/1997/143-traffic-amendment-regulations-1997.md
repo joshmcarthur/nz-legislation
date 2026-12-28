@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2d87ec51bdb5c36ae66afbfe4e94cf241fdd5dd/secondary-legislation/pco-drafted/1997/143-traffic-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28a1cb5e283f3a30248e389630c52b3270615e6b/secondary-legislation/pco-drafted/1997/143-traffic-amendment-regulations-1997.md) | first version |  |

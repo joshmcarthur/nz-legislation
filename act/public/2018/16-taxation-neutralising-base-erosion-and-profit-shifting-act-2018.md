@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2019 | [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/85ecb48d3e143f23cdb4961fc69d0dac6aaab3bf/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85ecb48d3e143f23cdb4961fc69d0dac6aaab3bf) |  |
-| 27 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32c6ffd6927b831e9419a928633e8ba887ee0f58/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85b920338c2e65f6636f414e0452e44410245257..eb07fffdb3e74f1c953d8eabbc9822c019362f22) |
+| 18 March 2019 | [Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019](../../../act/public/2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd37342bf7493e1ce8eb3b787839ca483344b9ca/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd37342bf7493e1ce8eb3b787839ca483344b9ca) |  |
+| 27 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abf90228b95b5bd640780796d222f93443d09312/act/public/2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84f878e6e9c5ab40e1584c80c57f6316f30b5568..d4d2040822469fc1c4659b58329393b6f4ee5d7b) |
 
 ## What this law changed (4)
 
-- 27 June 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f6b0bbdda8744d481faa7a81f86a00782dd204))
-- 27 June 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94d1182d31eeac4d141e5d0237fa566512ca1e1e))
-- 1 July 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e105a353b7b47aa94f5cb117076bb77295056e4))
-- 1 July 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bb5b2aeeaf2c3244b3b1b9cf1a203153be482e9))
+- 27 June 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1528c39a196a058b3efb71a29dbe2dfa59395dd9))
+- 27 June 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f394b3104ade57207fcc1c87196fb0b07042f60))
+- 1 July 2018: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe45191273081002815126850c28954a87b64cc5))
+- 1 July 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e7853c79fb050a37ede9d0d59b591f2f269d172))
