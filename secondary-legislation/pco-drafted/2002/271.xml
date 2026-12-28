@@ -1,0 +1,1100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM155240" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2010-05-04" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2002-09-19" date.signed="2002-09-16" sr.no="271" stage="reprint" terminated="revoked" year="2002" date.terminated="2010-05-04" sr.type="regulation">
+<cover id="DLM155241">
+<reprint-date>2010-05-04</reprint-date>
+<title xml:lang="en-NZ">Gas Amendment Regulations 2002</title>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this eprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this eprint,
+together with other explanatory material about this eprint.</text>
+</para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Economic Development</ministry>.</admin-office>
+</cover.reprint-note>
+<notes><history>
+<history-note id="DLM2943902"><amended-provision>Gas Amendment Regulations
+2002</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>4 May 2010</amendment-date>, pursuant to <amending-provision href="DLM2359678">regulation 92</amending-provision> of the <amending-leg>Gas (Safety
+and Measurement) Regulations 2010</amending-leg> (SR 2010/76).</history-note>
+</history></notes>
+</cover>
+<front id="DLM155242" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">sections <extref href="DLM286529">54</extref> and <extref href="DLM286544">55</extref> of the <leg-title href="DLM285411">Gas Act 1992</leg-title></citation>, Her Excellency
+the Governor-General, acting on the advice and with the consent of
+the Executive Council and on the recommendation of the Minister of
+Energy after consultation in accordance with <citation jurisdiction="nz">section <extref href="DLM286529">54(6)</extref> of that Act</citation>, makes
+the following regulations.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM155243" prov-type="regulation" xml:lang="en-NZ">
+<prov id="DLM155244" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
+<heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These regulations
+are the Gas Amendment Regulations 2002.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In these regulations,
+the <citation jurisdiction="nz"><leg-title href="DLM171174">Gas Regulations 1993</leg-title></citation> <footnote id="DLM155245" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>SR 1993/76</text>
+</para></footnote> are called <quote.in>the principal regulations</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155246" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
+<heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These regulations
+(except <citation jurisdiction="nz">regulations <intref href="DLM155281">13</intref> and <intref href="DLM156306">24(3)</intref></citation>) come into force
+on the 28th day after the date of their notification in the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulations <intref href="DLM155281">13</intref> and <intref href="DLM156306">24(3)</intref></citation> come into force
+on 18 November 2002.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155247" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label>
+<heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by inserting, in their appropriate alphabetical order,
+the following definitions:</text>
+<amend>
+<def-para id="DLM155248" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155249" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz">Gas Act 1992</citation></text></para></def-para>
+<def-para id="DLM155250" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155251" xml:lang="en-NZ">all practicable steps</def-term>, in relation to achieving any result in any circumstances, means
+all steps to achieve the result that it is reasonably practicable
+to take in the circumstances, having regard to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the nature and severity of the harm or
+damage to property that may be suffered if the result is not achieved;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the current state of knowledge about
+the likelihood that harm or damage to property of that nature and
+severity will be suffered if the result is not achieved; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the current state of knowledge about
+harm or damage to property of that nature; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the current state of knowledge about
+the means available to achieve the result, and about the likely efficacy
+of each; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>the availability and cost of each of
+those means</text></para></label-para>
+</para></def-para>
+<def-para id="DLM155252" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155253" xml:lang="en-NZ">harm</def-term> means illness,
+injury, or both</text></para></def-para>
+<def-para id="DLM155254" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155255" xml:lang="en-NZ">hazard</def-term> means
+an activity, arrangement, circumstance, event, occurrence, phenomenon,
+process, situation, or substance that is an actual or potential cause
+or source of—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>harm; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>damage to property</text></para>
+</label-para>
+</para></def-para>
+<def-para id="DLM155256" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155257" xml:lang="en-NZ">NZS 5262</def-term> means
+the New Zealand Standard known as NZS 5262:1997 (Gas Appliance Safety)</text>
+</para></def-para>
+<def-para id="DLM155258" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155259" xml:lang="en-NZ">safe</def-term>,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in relation to a person, means not exposed
+to any hazards; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in every other case, means free from
+hazards</text></para></label-para>
+</para></def-para>
+<def-para id="DLM155260" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155261" xml:lang="en-NZ">supply</def-term> includes
+supply (or resupply) by way of gift, sale, exchange, lease, hire,
+or hire purchase</text></para></def-para>
+<def-para id="DLM155262" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155263" xml:lang="en-NZ">website</def-term> means
+the Internet website maintained by, or on behalf of, the Secretary
+for the purpose of publishing supplier declarations (whether or not
+the website is also maintained for other purposes).</text></para>
+</def-para>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by revoking the definition of <emphasis style="bold">CNG</emphasis>, and substituting the following definition:</text>
+<amend>
+<def-para id="DLM155264" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155265" xml:lang="en-NZ">CNG</def-term> means compressed
+gas consisting of more than 50% methane by volume.</text></para>
+</def-para>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by revoking the definition of <emphasis style="bold">CNG station</emphasis>, and substituting the following definition:</text>
+<amend>
+<def-para id="DLM155266" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155267" xml:lang="en-NZ">CNG station</def-term> means
+a CNG gas installation supplying CNG for use in vehicle cylinders,
+transportable cylinders, or both types of cylinder.</text></para>
+</def-para>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by omitting from <citation jurisdiction="nz">paragraph <extref href="DLM171196">(a)</extref></citation> of the definition
+of <emphasis style="bold">competent organisation</emphasis> the words <amend.in>ISO/IEC Guide 25</amend.in>, and substituting the words <amend.in>ISO 17025</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by omitting from <citation jurisdiction="nz">paragraph <extref href="DLM171196">(c)</extref></citation> of the definition
+of <emphasis style="bold">competent organisation</emphasis> the expression <amend.in>15, 18</amend.in>, and substituting the expression <amend.in>19</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171179">2(1)</extref> of the principal regulations</citation> is amended by revoking the definition of <emphasis style="bold">ISO/IEC Guide 25</emphasis>, and substituting the following definition:</text>
+<amend>
+<def-para id="DLM155268" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM155269" xml:lang="en-NZ">ISO 17025</def-term> means
+ISO 17025: ISO/IEC 17025:1999, General requirements for the competence
+of testing and calibration laboratories, published by the International
+Organisation for Standardisation.</text></para></def-para>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155270" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label>
+<heading xml:lang="en-NZ">Suitability of gas</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171572">3(1)</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>5442, New Zealand Specification
+for Natural Gas</amend.in>, and substituting the words <amend.in>5442:1999,
+Specification for Reticulated Natural Gas</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171572">3(2)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in>5435</amend.in>,
+and substituting the expression <amend.in>5435:1996</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155271" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label>
+<heading xml:lang="en-NZ">Gas pressure</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171576">4(2)(b)</extref></citation>, and substituting
+the following paragraph:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the creation of hazardous levels of carbon
+mon- oxide—</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+</prov.body>
+</prov>
+<prov id="DLM155272" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label>
+<heading xml:lang="en-NZ">Safety of distribution systems</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171583">7(a)</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>immunity from danger</amend.in>, and substituting the word <amend.in>safety</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155273" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label>
+<heading xml:lang="en-NZ">Measurement of gas</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171590">9(4)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in>5425:</amend.in>, and substituting the expression <amend.in>5425:1984:</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171590">9(7)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in>5259:1991</amend.in>, and substituting the expression <amend.in>5259:1997</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155274" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label>
+<heading xml:lang="en-NZ">Testing and installation of gas measurement
+systems</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171595">10(7)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in>5259:1991</amend.in>, and substituting the expression <amend.in>5259:1997</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155275" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">9</label>
+<heading xml:lang="en-NZ">Requests for tests to be carried out on
+gas measurement systems</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171598">11</extref> of the principal regulations</citation> is amended by inserting, after <citation jurisdiction="nz">subclause <extref href="DLM171598">(2)</extref></citation>, the following subclause:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2A</label><para xml:lang="en-NZ"><text>The Secretary
+must conduct, or arrange for, a test of the accuracy of the gas measurement
+system as soon as practicable after receiving the request (unless
+the request is withdrawn).</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155276" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">10</label>
+<heading xml:lang="en-NZ">Safety of gas installations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171701">12(1)</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>gas appliances and fittings
+to which <citation jurisdiction="nz">regulation 18</citation> applies</amend.in>, and substituting the words <amend.in>fittings used in connection
+with a CNG station</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155277" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">11</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulation <extref href="DLM171705">13</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171705">13</extref></citation>, and substituting
+the following regulation:</text>
+<amend>
+<prov id="DLM155278" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Safety of gas appliances and fittings</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies to every person who manufactures, imports, sells or offers
+for sale, hires out, leases out, or installs a gas appliance or fitting.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+to whom this regulation applies must take all practicable steps to
+ensure that the gas appliance or fitting is safe in all reasonably
+foreseeable circumstances.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Without limiting <citation jurisdiction="nz">subclause (2)</citation>, a gas appliance is not
+safe if it does not comply with NZS 5262.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Without limiting <citation jurisdiction="nz">subclause (2)</citation>, a fitting is not safe
+if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>it has a gas leakage; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>it is operated in a manner that is hazardous
+when exposed to any reasonably foreseeable torques, pressures, or
+chemical or physical conditions.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>Despite <citation jurisdiction="nz">subclause (4)(a)</citation>, minute leakages from
+some fittings are permissible under relevant testing procedures.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155279" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">12</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulation <extref href="DLM171707">14</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171707">14</extref></citation>, and substituting
+the following regulation:</text>
+<amend>
+<prov id="DLM155280" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Marking of appliances</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every gas
+appliance sold or intended for sale must be permanently and clearly
+marked in English with the following information:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the name or registered tradename or mark
+of the manufacturer or New Zealand supplier:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the appliance type:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>the model number of the appliance:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the type of gas the appliance may safely
+use:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>the gas pressure at which the appliance
+is designed to operate:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>the input rating (gas consumption) of
+the appliance:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>the standard (if any) to which the appliance
+was constructed or tested.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Liquefied
+petroleum gas appliances supplied from refillable cylinders that operate
+at cylinder pressure do not have to be marked with the information
+specified in <citation jurisdiction="nz">subclause (1)(d), (e), or
+(g)</citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Liquefied
+petroleum gas appliances connected to disposable canisters do not
+have to be marked with the information specified in <citation jurisdiction="nz">subclause (1)(c), (d), (e), or (g)</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155281" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">13</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulations <extref href="DLM171710">15 to 15F</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171710">15</extref></citation>, and substituting
+the following regulations:</text>
+<amend>
+<prov id="DLM155282" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15</label><heading xml:lang="en-NZ">Appliances and fittings to which <citation jurisdiction="nz">regulations 15A to 15F</citation> apply</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulations 15A to 15F</citation> apply to the following:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>all gas appliances; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>any fitting that the Secretary has specified,
+by notice in the <emphasis style="italic">Gazette</emphasis>, to be
+of a type to which <citation jurisdiction="nz">regulations 15A to
+15F</citation> apply (a <emphasis style="bold">specified fitting</emphasis>).</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155283" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15A</label><heading xml:lang="en-NZ">Manufacturer or importer must make supplier declaration</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>all persons who manufacture gas appliances
+or specified fittings in New Zealand; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>all importers of gas appliances or specified
+fittings.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+to whom this regulation applies must, before that person supplies
+a gas appliance or specified fitting in New Zealand, make a supplier
+declaration that relates to the appliance or fitting and either—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>publish the declaration on the website;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if the declaration relates to fewer than
+11 appliances or fittings of the same type,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>notify the Secretary that the person
+elects to comply with this paragraph instead of publishing the declaration
+on the website; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>give a copy of the declaration to the
+person to whom the person supplies the appliance or fitting.</text>
+</para></label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The manufacturer
+or importer of a gas appliance or a specified fitting must, if he
+or she elects to comply with <citation jurisdiction="nz">subclause
+(2)(b)</citation>,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>maintain a record of the name and address
+of the person to whom the manufacturer or importer supplied the appliance
+or fitting in New Zealand; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>keep the record for at least 7 years
+after the date that the manufacturer or importer supplied the appliance
+or fitting in New Zealand; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>make the supplier declaration and the
+record available to the Secretary within 10 working days of a request
+being made by the Secretary (unless the request relates to a record
+that is no longer required to be kept under <citation jurisdiction="nz">paragraph (b)</citation>).</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Notification
+under <citation jurisdiction="nz">subclause (2)(b)(i)</citation> must
+be in the form prescribed by the Secretary for the purpose by notice
+in the <emphasis style="italic">Gazette</emphasis>, if the Secretary
+has prescribed a form.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155284" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15B</label><heading xml:lang="en-NZ">Contents of supplier declaration</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every supplier
+declaration must—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>be in the form prescribed for the purpose
+by the Secretary by notice in the <emphasis style="italic">Gazette</emphasis>, if the Secretary has prescribed a form; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>specify the full name of the manufacturer
+or importer and the full name of the person making the declaration;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>specify the full address of the manufacturer
+or importer and the full address of the person making the declaration
+(including an email address, if any); and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>identify the gas appliances or specified
+fittings covered by the declaration; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>identify, in relation to the gas appliances
+or specified fittings covered by the declaration,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>any standards that have been complied
+with; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>any testing or certification that has
+been undertaken; and</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">f</label>
+<para xml:lang="en-NZ"><text>include a statement that the manufacturer
+or importer has complied with—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz">regulations
+13 and 14</citation> in relation to all gas appliances covered by
+the declaration; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz">regulation
+13</citation> in relation to all specified fittings covered by the
+declaration.</text></para></label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>For the purposes
+of <citation jurisdiction="nz">subclause (1)(a)</citation>, the Secretary
+may prescribe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a form that may only be used for declarations
+that are to be published on the website; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a form that may only be used for declarations
+made under <citation jurisdiction="nz">regulation 15A(2)(b)</citation>.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155285" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15C</label><heading xml:lang="en-NZ">Management of website</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every manufacturer
+or importer who is required to publish a supplier declaration on the
+website must ensure that he or she has—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>registered with the Secretary so as to
+enable the manufacturer or importer to publish supplier declarations
+on the website; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>supplied to the Secretary any information
+reasonably required by the Secretary to register the manufacturer
+or importer.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Secretary—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>may remove from the website any supplier
+declaration that appears to the Secretary to be incorrect, frivolous,
+non-complying, or outdated; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>must promptly send notice of the removal
+to the manufacturer or importer.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155286" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15D</label><heading xml:lang="en-NZ">Supply of documents</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every manufacturer
+or importer of a gas appliance or a specified fitting must, within
+10 working days of a request being made by the Secretary, supply to
+the Secretary a document or documents that demonstrate that the manufacturer
+or importer has,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the case of a gas appliance, complied
+with <citation jurisdiction="nz">regulations 13 and 14</citation> in
+relation to the gas appliance; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of a specified fitting, complied
+with <citation jurisdiction="nz">regulation 13</citation> in relation
+to the specified fitting.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The manufacturer
+or importer must supply with any document that is supplied an accurate
+English translation of the whole or any part of that document if the
+document or that part is in a language other than English.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155287" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15E</label><heading xml:lang="en-NZ">Duty to provide copy of supplier declaration</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who is supplied with a gas appliance or a specified fitting to which
+a declaration under <citation jurisdiction="nz">regulation 15A(2)(b)</citation> relates must provide a copy of the declaration to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>any other person to whom the person supplies
+the appliance or fitting; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>any other person who installs the appliance
+or fitting.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The copy of
+the declaration must be provided,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the case of <citation jurisdiction="nz">subclause (1)(a)</citation>, before or when the appliance or fitting
+is supplied; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of <citation jurisdiction="nz">subclause (1)(b)</citation>, before or when the appliance or fitting
+is installed.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155288" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">15F</label><heading xml:lang="en-NZ">Other suppliers and installers must check that declaration
+published or supplied</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who supplies a gas appliance or a specified fitting in relation to
+which a supplier declaration is required to be made under <citation jurisdiction="nz">regulation 15A</citation>, other than the manufacturer
+or importer, must,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>before supplying the appliance or fitting,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>ensure that a supplier declaration relating
+to the appliance or fitting is published on the website; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>in the case of an appliance or fitting
+to which a declaration under <citation jurisdiction="nz">regulation
+15A(2)(b)</citation> relates, ensure that he or she obtains a copy
+of the supplier declaration relating to the appliance or fitting;
+and</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of an appliance or fitting
+to which a declaration under <citation jurisdiction="nz">regulation
+15A(2)(b)</citation> relates,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>maintain a record of the name and address
+of the person to whom the person has supplied the appliance or fitting;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>keep the record for at least 7 years
+after the date that the appliance or fitting is supplied by the person;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">iii</label>
+<para xml:lang="en-NZ"><text>make the record available to the Secretary
+within 10 working days of a request being made by the Secretary (unless
+the request relates to a record that is no longer required to be kept
+under <citation jurisdiction="nz">subparagraph (ii)</citation>).</text>
+</para></label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+who installs a gas appliance or a specified fitting in relation to
+which a supplier declaration is required to be made under <citation jurisdiction="nz">regulation 15A</citation> must, before installing
+the appliance or fitting,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>ensure that a supplier declaration relating
+to the appliance or fitting is published on the website; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of an appliance or fitting
+to which a declaration under <citation jurisdiction="nz">regulation
+15A(2)(b)</citation> relates, ensure that he or she obtains a copy
+of the supplier declaration relating to the appliance or fitting.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155289" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">14</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulation <extref href="DLM171724">16</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171724">16</extref></citation>, and substituting
+the following regulation:</text>
+<amend>
+<prov id="DLM155290" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Repairs, modifications, and adjustments to appliances
+and fittings</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who repairs, modifies, or makes adjustments to a gas appliance or
+fitting must take all practicable steps to ensure that the appliance
+or fitting is safe in all reasonably foreseeable circumstances before
+the appliance or fitting is returned to service.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Without limiting <citation jurisdiction="nz">subclause (1)</citation>, a gas appliance is not
+safe if it does not comply with NZS 5262.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Without limiting <citation jurisdiction="nz">subclause (1)</citation>, a fitting is not safe
+if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>it has a gas leakage; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>it is operated in a manner that is hazardous
+when exposed to any reasonably foreseeable torques, pressures, or
+chemical or physical conditions.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Despite <citation jurisdiction="nz">subclause (3)(a)</citation>, minute leakages from
+some fittings are permissible under relevant testing procedures.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155291" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">15</label>
+<heading xml:lang="en-NZ">Responsibility for safe operation and use
+of gas appliances and fittings</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171726">17</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">subclause <extref href="DLM171726">(1)</extref></citation>, and substituting
+the following subclause:</text>
+<amend>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who owns, operates, or uses any fittings, gas appliance, or gas installation
+must take all reasonable steps to ensure that the fittings, appliance,
+or installation is in a safe condition, is operated in a safe manner,
+and is maintained in a safe condition.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155292" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">16</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulations <extref href="DLM171729">18 to 19A</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulations <extref href="DLM171729">18</extref> and <extref href="DLM171733">19</extref></citation>, and substituting
+the following regulations:</text>
+<amend>
+<prov id="DLM155293" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">18</label><heading xml:lang="en-NZ">Particular requirements for CNG stations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This regulation
+applies to every person who owns or installs a CNG station.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+to whom this regulation applies must take all practicable steps to
+ensure that the CNG station is designed and installed in a manner
+that ensures that the station is safe in all reasonably foreseeable
+circumstances.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Without limiting <citation jurisdiction="nz">subclause (2)</citation>, a CNG station is not safe
+if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the CNG compressor of the station allows
+the ingress of air; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>any refuelling hose or assembly is of
+a kind that does not prevent electrostatic ignition; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>any refuelling probe is of a design that
+does not minimise wear on seals or minimise any other effects that
+may result in a sudden gas release during refuelling.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>If a CNG compressor
+complies with <citation jurisdiction="nz">Part 2</citation> of NZS
+5425:1996 (Code of Practice for CNG Compressor and Refuelling Stations),
+it is deemed to be safe in all reasonably foreseeable circumstances.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>Every person
+who owns or installs a fast fill CNG station is deemed to have complied
+with this regulation, in relation to that station, if he or she has
+complied with <citation jurisdiction="nz">Part 1</citation> of NZS
+5425:1994 (Code of Practice for CNG Compressor and Refuelling Stations).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>Every person
+who owns or installs a slow (trickle) fill CNG station is deemed to
+have complied with this regulation, in relation to that station, if
+he or she has complied with <citation jurisdiction="nz">Part 4</citation> of NZS 5425:1994 (Code of Practice for CNG Compressor and Refuelling
+Stations).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Subclauses (5) and (6)</citation> are subject to <citation jurisdiction="nz">subclause (4)</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155294" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">19</label><heading xml:lang="en-NZ">Sealing of pressure limiting devices and metering
+units</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+who owns or installs a CNG station must ensure that every pressure
+limiting device and metering unit of a CNG station is sealed.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Only competent
+organisations or the Secretary may make or break the seal or adjust
+those fittings.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155295" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">19A</label><heading xml:lang="en-NZ">Maintenance and operation of CNG stations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every owner
+and every operator of a CNG station must take all practicable steps
+to ensure that the CNG station is—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>maintained in a safe condition; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>operated safely.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Compliance
+with GCP 2 is deemed to be compliance with this regulation.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155296" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">17</label>
+<heading xml:lang="en-NZ">Inspection of CNG stations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171739">22</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>and appliances</amend.in> in both places where they appear.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155297" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">18</label>
+<heading xml:lang="en-NZ">Records</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171741">23(1)(c)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in><citation jurisdiction="nz">section 5</citation></amend.in>, and substituting
+the expression <amend.in><citation jurisdiction="nz">section 4</citation></amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171741">23(2)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in><citation jurisdiction="nz">clause 8</citation>.3.1</amend.in>, and substituting
+the expression <amend.in><citation jurisdiction="nz">clause 7</citation>.3.1</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171741">23(3)(a)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in><citation jurisdiction="nz">regulation 18(6)</citation></amend.in>, and substituting
+the expression <amend.in><citation jurisdiction="nz">regulation 19</citation></amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM155298" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">19</label>
+<heading xml:lang="en-NZ">New <citation jurisdiction="nz">regulations <extref href="DLM171746">24 to 24B</extref></citation> substituted</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The principal
+regulations are amended by revoking <citation jurisdiction="nz">regulation <extref href="DLM171746">24</extref></citation>, and substituting
+the following regulations:</text>
+<amend>
+<prov id="DLM155299" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">24</label><heading xml:lang="en-NZ">Certification of gasfitting</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>For the purposes
+of <citation jurisdiction="nz">section 47(1) of the Act</citation>, this regulation and <citation jurisdiction="nz">regulations 24A
+and 24B</citation> apply to the following kinds of gasfitting:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>newly constructed gas installations:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>extensions, additions, and replacements
+to existing gas installations:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>alterations to gas installations that
+result in repositioning of pipework or changes to the operation of
+the installation:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>repairs to gas installations, gas appliances,
+or fittings following accidents that are notifiable under <citation jurisdiction="nz">section 17 of the Act</citation>.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+who is responsible for carrying out any gasfitting to which this regulation
+applies, or, if that person is acting under supervision, the person
+who is responsible for that supervision, must ensure that the gasfitting
+is certified,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the case of gasfitting carried out
+by a gas inspector, by that inspector; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of gasfitting carried out
+under <citation jurisdiction="nz">section 57(1) or (3) of the Plumbers,
+Gasfitters, and Drainlayers Act 1976</citation>, or under an employer
+licence granted under <citation jurisdiction="nz">section 39A of that
+Act</citation>, by the person carrying out the work, or, if that person
+is acting under supervision, by the person who is responsible for
+that supervision; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>in the case of gasfitting carried out
+under <citation jurisdiction="nz">section 57(5) of that Act</citation>, by a craftsman gasfitter, a person authorised under <citation jurisdiction="nz">section 57(1)(d) of that Act</citation>, or a registered
+gasfitter acting under the authority of a craftsman gasfitter; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>in any other case, by a craftsman gasfitter.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156300" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">24A</label><heading xml:lang="en-NZ">Certification requirements</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Certification
+of gasfitting must be completed within 10 working days of the completion
+of the work.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The certificate
+must contain—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>an accurate description of the relevant
+gasfitting; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a statement that the appliances and fittings
+worked on are safe; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>a statement that the gasfitting was carried
+out in accordance with all applicable requirements of the Act and
+these regulations; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>a statement that the gasfitting that
+the certification applies to does not make other parts of the installation
+unsafe or otherwise non-compliant with the Act or these regulations;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">e</label>
+<para xml:lang="en-NZ"><text>in the case of an appliance or fitting
+that has been imported or manufactured by a person for their own use,
+a statement that the appliance or fitting has been imported or manufactured
+by a person for their own use.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The certificate
+must be in the form approved by—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the Secretary (by notice in the <emphasis style="italic">Gazette</emphasis>), in the case of gasfitting carried
+out under an employer licence granted under <citation jurisdiction="nz">section 39A of the Plumbers, Gasfitters, and Drainlayers Act 1976</citation>, or under <citation jurisdiction="nz">section 57(3) of that Act</citation>; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the Board under <citation jurisdiction="nz">regulation 25</citation>, in any other case.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>However, a
+person must not certify gasfitting unless he or she is satisfied,
+on reasonable grounds, that the statements that must be provided under <citation jurisdiction="nz">subclause (2)</citation> are accurate.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>If gasfitting
+is carried out by a person exempted under <citation jurisdiction="nz">section 57(5) of the Plumbers, Gasfitters, and Drainlayers Act 1976</citation>, inspection, testing, and certification in accordance with GCP 1
+is deemed to be compliance with <citation jurisdiction="nz">subclause
+(4)</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156301" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">24B</label><heading xml:lang="en-NZ">Supply and retention of certificates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The person
+who is responsible for ensuring that the gasfitting is certified must
+ensure that—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the original of the completed certificate
+is supplied to the Board within 5 working days of the certification
+of the gasfitting if the gasfitting is carried out by a craftsman
+gasfitter, by a gas inspector, or under <citation jurisdiction="nz">section 57(1) of the Plumbers, Gasfitters, and Drainlayers Act 1976</citation>; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a copy of the completed certificate is
+supplied, within 5 working days of the certification of the gasfitting,
+to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>the person for whom the gasfitting was
+carried out; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>the person supplying or proposing to
+supply gas to the installation.</text></para></label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The person
+certifying the gasfitting or the holder of the employer licence (as
+the case may be) must retain a copy of the certificate for 7 years
+or until that person ceases (as the case may be)—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>to be involved in gasfitting; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>to be in business; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>to hold an employer licence.</text></para>
+</label-para>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156302" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">20</label>
+<heading xml:lang="en-NZ">Forms of gasfitting certification certificates</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171752">25</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in><citation jurisdiction="nz">regulation 24(2)</citation></amend.in> in both places
+where it appears, and substituting in each case the expression <amend.in><citation jurisdiction="nz">regulation 24A(3)(b)</citation></amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156303" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">21</label>
+<heading xml:lang="en-NZ">Supply of gas to gas installations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171754">26(1)</extref> of the principal regulations</citation> is amended by inserting, after the words <amend.in>with that regulation</amend.in>, the words <amend.in>and <citation jurisdiction="nz">regulation
+24A</citation></amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171754">26(3)</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>to persons and property</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156304" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">22</label>
+<heading xml:lang="en-NZ">Competent organisations to supply copies
+of seals they use</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171771">35</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in>18</amend.in>, and
+substituting the expression <amend.in>19</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156305" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">23</label>
+<heading xml:lang="en-NZ">Protection of fittings of a distribution
+system or a gas measurement system</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171773">36(2)</extref> of the principal regulations</citation> is amended by omitting the words <amend.in>possible danger to life
+or property</amend.in>, and substituting the words <amend.in>a hazard</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156306" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">24</label>
+<heading xml:lang="en-NZ">Offences and penalties</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">paragraph <extref href="DLM171775">(g)</extref></citation>, and substituting
+the following paragraph:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">g</label>
+<para xml:lang="en-NZ"><text>manufactures, imports, sells or offers
+for sale, hires out, leases out, or installs a gas appliance or fitting
+without complying with <citation jurisdiction="nz">regulation 13</citation>; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">paragraph <extref href="DLM171775">(i)</extref></citation>, and substituting
+the following paragraph:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>having repaired, modified, or made adjustments
+to a gas appliance or fitting, returns that gas appliance or fitting
+to service before taking all practicable steps to ensure that the
+gas appliance or fitting is safe in all reasonably foreseeable circumstances
+in accordance with <citation jurisdiction="nz">regulation 16</citation>; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">paragraph <extref href="DLM171775">(j)</extref></citation>, and substituting
+the following paragraphs:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">j</label>
+<para xml:lang="en-NZ"><text>being a manufacturer or importer, supplies
+a gas appliance or specified fitting without complying with <citation jurisdiction="nz">regulation 15A</citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ja</label>
+<para xml:lang="en-NZ"><text>being a manufacturer or importer, publishes
+on the website, or gives to the person to whom a gas appliance or
+a specified fitting is supplied, a supplier declaration that is false
+or misleading in a material respect; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">jb</label>
+<para xml:lang="en-NZ"><text>being a manufacturer or importer, fails
+to supply a document or documents to the Secretary in accordance with <citation jurisdiction="nz">regulation 15D</citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">jc</label>
+<para xml:lang="en-NZ"><text>being a person to whom <citation jurisdiction="nz">regulation 15E</citation> applies, fails to provide
+a copy of a supplier declaration in accordance with that regulation;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">jd</label>
+<para xml:lang="en-NZ"><text>being a person to whom <citation jurisdiction="nz">regulation 15F</citation> applies, fails to comply
+with that regulation; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">paragraphs <extref href="DLM171775">(l)</extref> and <extref href="DLM171775">(m)</extref></citation>, and substituting
+the following paragraphs:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">l</label>
+<para xml:lang="en-NZ"><text>hires out or leases out any fittings,
+gas appliance, or gas installation without complying with <citation jurisdiction="nz">regulation 17(2)</citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">m</label>
+<para xml:lang="en-NZ"><text>owns or installs a CNG station without
+complying with <citation jurisdiction="nz">regulation 18 or regulation
+19</citation>; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ma</label>
+<para xml:lang="en-NZ"><text>being a person other than the Secretary
+or a competent organisation, fails to comply with <citation jurisdiction="nz">regulation 19(2)</citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">mb</label>
+<para xml:lang="en-NZ"><text>owns or operates a CNG station without
+complying with <citation jurisdiction="nz">regulation 19A</citation>; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">paragraph <extref href="DLM171775">(q)</extref></citation>, and substituting
+the following paragraphs:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">q</label>
+<para xml:lang="en-NZ"><text>being a person who is responsible for
+ensuring that gasfitting is certified under <citation jurisdiction="nz">regulation 24</citation>, fails to ensure that the gasfitting is
+certified in accordance with that regulation and <citation jurisdiction="nz">regulation 24A</citation>; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">qa</label>
+<para xml:lang="en-NZ"><text>certifies gasfitting otherwise than in
+accordance with <citation jurisdiction="nz">regulations 24 to 24B</citation>; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)(r)</extref> of the principal regulations</citation> is amended by inserting, after the expression <amend.in><citation jurisdiction="nz">regulation 24</citation></amend.in>, the words <amend.in>and <citation jurisdiction="nz">regulation 24A</citation></amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)</extref> of the principal regulations</citation> is amended by inserting, after <citation jurisdiction="nz">paragraph <extref href="DLM171775">(s)</extref></citation>, the following paragraph:</text>
+<amend><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">sa</label>
+<para xml:lang="en-NZ"><text>being a person who is carrying out gasfitting
+and who believes on reasonable grounds that a gas installation or
+gas appliance presents an immediate danger to life or property, fails
+to comply with <citation jurisdiction="nz">regulation 27</citation>; or</text></para></label-para>
+</para></amend><follow-text space-before="no">.</follow-text></para>
+</subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Regulation <extref href="DLM171775">37(1)(x)(v)</extref> of the principal regulations</citation> is amended by omitting the expression <amend.in><citation jurisdiction="nz">regulation 33</citation></amend.in>, and substituting
+the expression <amend.in><citation jurisdiction="nz">regulation 35</citation></amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM156307" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">25</label>
+<heading xml:lang="en-NZ"><citation jurisdiction="nz">Schedule <extref href="DLM171792">1</extref></citation> amended</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Schedule <extref href="DLM171792">1</extref> of the principal regulations</citation> is amended by revoking <citation jurisdiction="nz">clause <extref href="DLM171792">2</extref></citation>, and substituting
+the following clause:</text>
+<amend>
+<prov id="DLM156308" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Cylinder filling procedures:</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ">
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>safety checks prior to commencing filling:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>filling procedures:</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>safety checks following the completion
+of filling.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM156309" xml:lang="en-NZ"><signature-block><para xml:lang="en-NZ"><text>Marie Shroff,</text></para><para xml:lang="en-NZ">
+<text>Clerk of the Executive Council.</text></para></signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 19 September 2002.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2943903">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>About
+this eprint</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>List
+of amendments incorporated in this eprint (most recent first) </text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="no" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is an eprint of the Gas Amendment Regulations 2002.
+The eprint incorporates all the amendments to the regulations as at
+4 May 2010. The list of amendments at the end of these notes
+specifies all the amendments incorporated into this eprint since 3 September
+2007.</text></para>
+<para><text>Relevant provisions of any amending enactments that contain
+transitional, savings, or application provisions that cannot be compiled
+in the eprint are also included, after the principal enactment, in
+chronological order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>About this eprint</heading>
+<para><text>This eprint has not been officialised. For more information
+about eprints and officialisation, please <emphasis style="italic">see</emphasis> <citation jurisdiction="nz"><extref href="http://www.pco.parliament.govt.nz/eprints/">http://www.pco.parliament.govt.nz/eprints/</extref></citation>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>List of amendments incorporated in this eprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz">Gas (Safety and Measurement)
+Regulations 2010 (SR 2010/76): <extref href="DLM2359678">regulation 92</extref></citation></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
