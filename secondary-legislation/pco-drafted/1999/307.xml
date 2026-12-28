@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM293910" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1999" date.as.at="1999-09-16" date.first.valid="1999-10-01" gazette-only="no" imperial="no" date.gazetted="1999-09-16" date.signed="1999-09-14" sr.no="307" stage="in-force" year="1999" sr.type="notice">
+<cover id="DLM293911">
+<title xml:lang="en-NZ">Fisheries (Quota Management Areas, Total Allowable
+Catches, and Catch Histories) Amendment Notice 1999</title>
+</cover>
+<front id="DLM293912" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM67943">sections 28C</extref> and <extref href="DLM68162">28OB</extref> of the Fisheries Act 1983</citation>, the Minister for Food, Fibre, Biosecurity and Border Control gives
+the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM293913" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM293914" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+may be cited as the Fisheries (Quota Management Areas, Total Allowable
+Catches, and Catch Histories) Amendment Notice 1999, and is part of
+the <citation jurisdiction="nz"><leg-title href="DLM116139">Fisheries (Quota Management Areas, Total Allowable Catches, and Catch
+Histories) Notice 1986</leg-title></citation> (SR 1986/267)
+(<quote.in quote="1">the principal notice</quote.in>).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This notice
+comes into force on 1 October 1999.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM293916" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Total allowable commercial catch for cardinal fish
+set</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM116150">Schedule 1</extref> of the principal notice</citation> is amended by inserting, in their appropriate alphabetical order
+and in the appropriate columns in the items relating to black cardinalfish,
+the following items:</text>
+<amend quote="1">
+<table align="center" fontsize="11.5" frame="none" id="DLM293917" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="5" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="0.90*"/>
+<colspec colname="col2" colnum="2" colwidth="0.60*"/>
+<colspec colname="col3" colnum="3" colwidth="2.00*"/>
+<colspec colname="col4" colnum="4" colwidth="1.00*"/>
+<colspec colname="col5" colnum="5" colwidth="1.00*"/>
+<thead>
+<row>
+<entry colname="col1"/>
+<entry colname="col2">A</entry>
+<entry>Auckland (East)</entry>
+<entry>1</entry>
+<entry align="right">1200</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">I</entry>
+<entry>Auckland (West)</entry>
+<entry>9</entry>
+<entry align="right">4</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM293918" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Total allowable commercial catch for pale ghost shark
+set</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM116150">Schedule 1</extref> of the principal notice</citation> is amended by inserting, after the items relating to ghost shark,
+the following items:</text>
+<amend quote="1">
+<table align="center" fontsize="11.5" frame="none" id="DLM293919" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="5" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="0.90*"/>
+<colspec colname="col2" colnum="2" colwidth="0.60*"/>
+<colspec colname="col3" colnum="3" colwidth="2.00*"/>
+<colspec colname="col4" colnum="4" colwidth="1.00*"/>
+<colspec colname="col5" colnum="5" colwidth="1.00*"/>
+<thead>
+<row>
+<entry valign="top">Pale ghost shark</entry>
+<entry align="center" valign="top">A.</entry>
+<entry valign="top">Auckland (East)</entry>
+<entry valign="top">1, 2, 3, 4</entry>
+<entry align="right" valign="top">509</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">B</entry>
+<entry>Central (East)</entry>
+<entry>10</entry>
+<entry/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">C</entry>
+<entry>South-East (Coast)</entry>
+<entry colname="col4"/>
+<entry colname="col5"/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">D</entry>
+<entry>South-East (Chatham Rise)</entry>
+<entry colname="col4"/>
+<entry colname="col5"/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">J</entry>
+<entry>Kermadec</entry>
+<entry/>
+<entry/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">E</entry>
+<entry>Southland</entry>
+<entry>5, 6</entry>
+<entry align="right">118</entry>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">F</entry>
+<entry>Sub-Antarctic</entry>
+<entry/>
+<entry/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">G</entry>
+<entry>Challenger/Central (Plateau)</entry>
+<entry>7, 8, 9</entry>
+<entry align="right">176</entry>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">H</entry>
+<entry>Auckland (West)</entry>
+<entry colname="col4"/>
+<entry colname="col5"/>
+</row>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">I</entry>
+<entry>Central (Egmont)</entry>
+<entry colname="col4"/>
+<entry colname="col5"/>
+</row>
+</tbody>
+</tgroup>
+</table>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM293920" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Total allowable commercial catch for oreo dories
+in Central/Challenger area reduced</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM116150">Schedule 1</extref> of the principal notice</citation> is amended by revoking item B of the items relating to oreo dories
+and substituting the following item:</text>
+<amend quote="1">
+<table align="center" fontsize="11.5" frame="none" id="DLM293921" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="5" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="0.90*"/>
+<colspec colname="col2" colnum="2" colwidth="0.60*"/>
+<colspec colname="col3" colnum="3" colwidth="2.00*"/>
+<colspec colname="col4" colnum="4" colwidth="1.00*"/>
+<colspec colname="col5" colnum="5" colwidth="1.00*"/>
+<tbody>
+<row>
+<entry colname="col1"/>
+<entry align="center" colname="col2">B</entry>
+<entry>Central/Challenger, South-East (Cook Strait/Kaikoura), and
+South-East (Strathallan) combined</entry>
+<entry>3A, 3B</entry>
+<entry align="right">5,9000</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM293922" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Total allowable commercial catch for paua in Stewart
+Island area reduced</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM116150">Schedule 1</extref> of the principal notice</citation> is amended by revoking so much of item E of the items relating to
+paua as relates to the Stewart Island area (PAU 5B), and substituting
+the following entries:</text>
+<amend quote="1">
+<table align="center" fontsize="11.5" frame="none" id="DLM293923" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="5" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="0.90*"/>
+<colspec colname="col2" colnum="2" colwidth="0.60*"/>
+<colspec colname="col3" colnum="3" colwidth="2.00*"/>
+<colspec colname="col4" colnum="4" colwidth="1.00*"/>
+<colspec colname="col5" colnum="5" colwidth="1.00*"/>
+<tbody>
+<row>
+<entry colname="col1"/>
+<entry colname="col2"/>
+<entry colname="col3">Stewart Island</entry>
+<entry>PAU 5B</entry>
+<entry>143.984</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM293924" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 14th day of September 1999.</sig.para>
+<sig.officer align="right">John Luxton,<brk/>Minister for Food, Fibre,
+Biosecurity and Border Control.</sig.officer>
+</signature-block><explnote id="DLM293925" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1999-09-16" date.first.valid="1999-10-01" gazette-only="no" imperial="no" date.gazetted="1999-09-16" date.signed="1999-09-14" sr.no="307" stage="in-force" year="1999" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory Note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on 1 October 1999, sets total allowable commercial catches
+(<quote.in quote="1">TACCs</quote.in> for certain species as follows:</text>
+<list xml:lang="en-NZ">
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>new TACCs are set for black cardinal fish in areas 1 and 9</text>
+</para></item>
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>new TACCs are set for pale ghost shark in areas 1 to 10</text>
+</para></item>
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>the TACC for oreo dories in the Central/Challenger area is reduced
+from 6,600 to 5,900 tonnes</text></para></item>
+<item>
+<label auto.number="yes" denominator="yes"/><para xml:lang="en-NZ">
+<text>the TACC for paua in the Stewart Island area is reduced from
+147.66 to 143.984 tonnes.</text></para></item>
+</list>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 16 September 1999.</gazette-date>
+<admin-office>This notice is administered by the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
