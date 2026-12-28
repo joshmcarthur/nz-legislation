@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM226833" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1997" date.as.at="1997-09-04" date.first.valid="1997-01-09" gazette-only="no" imperial="no" date.gazetted="1997-01-09" date.signed="1996-12-20" sr.no="1" stage="in-force" year="1997" sr.type="rule">
+<cover id="DLM226834">
+<title xml:lang="en-NZ">Bingo Rules 1996, Amendment No 1</title>
+</cover>
+<front id="DLM226835" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">section 90 of the Gaming and Lotteries Act 1977</citation> (as substituted
+by <citation jurisdiction="nz">section 3(1) of the Gaming and Lotteries
+Amendment Act 1987</citation>), the Minister of Internal Affairs hereby
+approves the Bingo Rules 1996, Amendment No 1, which were made
+by the New Zealand Lotteries Commission on the 27th day of November
+1996, and of which a copy is set out in the <citation jurisdiction="nz"><intref href="DLM226837">Schedule</intref></citation> hereto.</text></para>
+</pursuant>
+</front>
+<body id="DLM226836" prov-type="rule" xml:lang="en-NZ"/>
+<schedule.group xml:lang="en-NZ">
+<schedule id="DLM226837" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="1997-09-04" date.first.valid="1997-01-09" gazette-only="no" imperial="no" date.gazetted="1997-01-09" date.signed="1996-12-20" sr.no="1" stage="in-force" year="1997" sr.type="rule"><label auto.number="no" denominator="yes"/><empowering-prov/>
+<heading xml:lang="en-NZ">The Bingo Rules 1996, Amendment No 1</heading>
+<conv id="DLM226838" type="convention" xml:lang="en-NZ"><conv.front xml:lang="en-NZ"><preamble id="DLM226839" xml:lang="en-NZ">
+<preamble-block id="DLM226840" xml:lang="en-NZ"><para xml:lang="en-NZ">
+<text>Pursuant to <citation jurisdiction="nz">section 90 of the Gaming
+and Lotteries Act 1977</citation> (as substituted by <citation jurisdiction="nz">section 3(1) of the Gaming and Lotteries Amendment
+Act 1987</citation>), the New Zealand Lotteries Commission hereby
+makes the following rules.</text></para></preamble-block>
+</preamble></conv.front><conv.body id="DLM226841" prov-type="article" xml:lang="en-NZ">
+<head3 id="DLM2371902" toc="yes"><heading><emphasis style="bold">RULES</emphasis></heading></head3>
+<prov id="DLM226843" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
+<heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These rules
+may be cited as the Bingo Rules 1996, Amendment No 1, and shall
+be read together with and deemed part of the <citation jurisdiction="nz"><leg-title href="DLM215974">Bingo Rules 1996</leg-title></citation> (SR 1996/179)
+(in these rules referred to as <quote.in quote="1">the principal rules</quote.in>).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>These rules
+shall take effect on and from the date of their notification in the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM226845" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
+<heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM215986">Rule 2</extref> of the principal rules</citation> is hereby amended by revoking the definition of the term <emphasis style="bold">Prize Reserve Fund</emphasis>, and substituting the following
+definition:</text>
+<amend increment="1" quote="1">
+<def-para id="DLM226846" quote="1" xml:lang="en-NZ"><para quote="1" xml:lang="en-NZ"><text><def-term id="DLM226847" xml:lang="en-NZ">Prize
+Reserve Fund</def-term> means the fund of that name established by
+the Commission pursuant to <citation jurisdiction="nz">rule 20 of
+the Lotto Rules 1996</citation> (SR 1996/8)</text></para>
+</def-para>
+</amend><follow-text space-before="no">.</follow-text></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM226849" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label>
+<heading xml:lang="en-NZ">Prize Reserve Fund</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM216279">Rule 20(1)</extref> of the principal rules</citation> is hereby amended by omitting the words <amend.in quote="1">establish
+a Prize Reserve Fund, into which shall be paid</amend.in>, and substituting
+the words <amend.in quote="1">pay into the Prize Reserve Fund</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM216279">Rule 20(2)</extref> of the principal rules</citation> is hereby amended by omitting the words <amend.in quote="1">out
+of the Prize Reserve Fund such sums</amend.in>, and substituting the
+words <amend.in quote="1">the Prize Reserve Fund such sum or sums
+of money</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM216279">Rule 20</extref> of the principal rules</citation> is hereby amended by adding the following subclause:</text>
+<amend quote="1">
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">3</label><para xml:lang="en-NZ"><text>these rules allow the payment into the prize reserve fund of sums
+of money and the allocation from the prize reserve fund of sums of
+money, but do not otherwise affect the provisions of the <citation jurisdiction="nz">Lotto Rules 1996</citation>.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov deletion-status="revoked" id="DLM226850" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Extraordinary
+prizes</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM226851"><amended-provision>Rule 4</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>4 September 1997</amendment-date> by <amending-provision href="DLM239515">rule 8</amending-provision> of the <amending-leg>Bingo
+Amendment Rules 1997</amending-leg> (SR 1997/185).</history-note>
+</history></notes>
+</prov>
+</conv.body><conv.end><signature-block>
+<sig.para align="left">Dated at Wellington this 27th day of November 1996.</sig.para>
+<sig.para align="justify">The Common Seal of the New Zealand Lotteries
+Commission was, pursuant to a resolution of the Commission, hereunto
+affixed in the presence of:</sig.para>
+<sig.para align="right">[Seal]</sig.para>
+<sig.officer align="right">G W F Thompson, <brk/>Presiding Member.</sig.officer>
+<sig.officer align="right">D W Bale,<brk/>Chief Executive, New Zealand
+Lotteries Commission.</sig.officer>
+</signature-block></conv.end></conv>
+</schedule>
+</schedule.group>
+<end id="DLM226852" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 20th day of December 1996.</sig.para>
+<sig.officer align="right">J A Elder,<brk/>Minister of Internal Affairs.</sig.officer>
+</signature-block><explnote id="DLM226853" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1997-09-04" date.first.valid="1997-01-09" gazette-only="no" imperial="no" date.gazetted="1997-01-09" date.signed="1996-12-20" sr.no="1" stage="in-force" year="1997" sr.type="rule">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the rules, but is intended to indicate their general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>These rules, which take
+effect on and from the date of their notification in the <emphasis style="italic">Gazette</emphasis>, amend the <citation jurisdiction="nz"><leg-title href="DLM215974">Bingo Rules 1996</leg-title></citation> by replacing the
+Prize Reserve Fund established pursuant to the Bingo Rules 1996 with
+the Prize Reserve Fund established pursuant to the <citation jurisdiction="nz">Lotto Rules 1996</citation>. The fund established
+pursuant to the Lotto Rules 1996 relates to all games administered
+by the New Zealand Lotteries Commission.</text></para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 9 January 1997.</gazette-date>
+<admin-office>These rules are administered by the <ministry>New Zealand
+Lotteries Commission</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
