@@ -1,0 +1,987 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM2479" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2000-03-03" date.first.valid="2000-03-30" gazette-only="no" imperial="no" date.gazetted="2000-03-02" date.signed="2000-02-28" sr.no="15" stage="reprint" year="2000" sr.type="regulation">
+<cover id="DLM2480">
+<reprint-date>2000-03-03</reprint-date>
+<title xml:lang="en-NZ">Mutual Assistance in Criminal Matters (Prescribed
+Foreign Country) (Republic of Korea) Regulations 2000</title>
+<gg>Michael Hardie Boys, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 28th day of February 2000</made.at>
+<made.present>Present:<brk/>His Excellency the Governor-General in
+Council</made.present>
+</made>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Justice</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM2481" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM275000">section 65</extref> of the Mutual Assistance in
+Criminal Matters Act 1992</citation>, His Excellency the Governor-General,
+acting on the advice and with the consent of the Executive Council,
+makes the following regulations.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM2482" prov-type="regulation" xml:lang="en-NZ">
+<heading>Regulations</heading>
+<prov id="DLM2483" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+are the Mutual Assistance in Criminal Matters (Prescribed Foreign
+Country) (Republic of Korea) Regulations 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM2484" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>These regulations
+come into force on 30 March 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM2485" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations,
+unless the context otherwise requires,—</text>
+<def-para id="DLM2486" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM2487" xml:lang="en-NZ">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM273056">Mutual Assistance in Criminal Matters Act 1992</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM2488" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM2489" xml:lang="en-NZ">Treaty</def-term> means the
+Treaty between New Zealand and the Republic of Korea on Mutual Legal
+Assistance in Criminal Matters, done at Wellington on 15 September
+1999, a copy of the English text of which is set out in the <citation jurisdiction="nz"><intref href="DLM2491">Schedule</intref></citation>.</text></para>
+</def-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM2490" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Part 3 of Act to apply to Republic of Korea</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM274075">Part 3</extref> of the Act</citation> applies
+to the Republic of Korea subject to any limitations, conditions, exceptions,
+or qualifications that are necessary to give effect to the Treaty.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+
+<schedule.group xml:lang="en-NZ">
+<schedule id="DLM2491" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="2000-03-03" date.first.valid="2000-03-30" gazette-only="no" imperial="no" date.gazetted="2000-03-02" date.signed="2000-02-28" sr.no="15" stage="reprint" year="2000" sr.type="regulation"><label auto.number="no" denominator="yes"/><empowering-prov><citation jurisdiction="nz"><intref href="DLM2485">r 3</intref></citation></empowering-prov>
+<heading>Treaty between New Zealand and the Republic of Korea on Mutual
+Legal Assistance in Criminal Matters</heading>
+<conv id="DLM2492" type="treaty" xml:lang="en-NZ"><conv.body id="DLM2497" prov-type="article" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>NEW ZEALAND AND THE REPUBLIC OF KOREA (hereinafter
+referred to as <quote.in quote="1">the Parties</quote.in>),</text>
+</para><para xml:lang="en-NZ"><text>DESIRING to improve the effectiveness
+of both countries in the prevention, investigation and prosecution
+of crime through cooperation and mutual assistance in criminal matters,</text>
+</para><para xml:lang="en-NZ"><text>HAVE AGREED as follows:</text>
+</para>
+<head1 id="DLM2720221" toc="yes">
+<label auto.number="no" denominator="yes">Article 1</label>
+<heading>Scope of application</heading>
+<prov id="DLM2720222" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Parties shall, in accordance with this
+Treaty, grant each other assistance in investigations, prosecutions
+or proceedings in respect of criminal matters.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Criminal matters also include matters connected with offences
+against a law related to taxation, customs duties, foreign exchange
+control or other revenue matters, but not in connection with non-criminal
+proceedings relating thereto.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Assistance shall include:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>taking evidence or statements from persons;</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>providing information, documents, records and articles
+of evidence;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>locating or identifying persons or items;</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>serving documents;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">e</label>
+<para><text>executing requests for search and seizure;</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">f</label>
+<para><text>making arrangements for persons to give evidence or assist
+in criminal investigations in the Requesting Country;</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">g</label>
+<para><text>tracing, restraining, forfeiting and confiscating the
+proceeds and instrumentalities of criminal activities; and</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">h</label>
+<para><text>other assistance consistent with the object of this Treaty
+which is not inconsistent with the law of the Requested Country.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>Assistance granted under this Treaty does not include:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the extradition, or the arrest or detention for that purpose,
+of any person;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the execution in the Requested Country of criminal judgments
+imposed in the Requesting Country except to the extent permitted by
+the law of the Requested Country and this Treaty;</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>the transfer of persons in custody to serve sentences;</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>the transfer of proceedings in criminal matters.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>This Treaty shall not apply to Tokelau unless the Parties
+have exchanged notes agreeing the terms on which this Treaty applies.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720223" toc="yes">
+<label auto.number="no" denominator="yes">Article 2</label>
+<heading>Other assistance</heading>
+<para><text>This Treaty shall not affect any existing obligations
+between the Parties, whether pursuant to other treaties, arrangements,
+or otherwise, nor prevent the Parties from providing assistance to
+each other pursuant to other treaties, arrangements, or otherwise.</text>
+</para></head1>
+<head1 id="DLM2720224" toc="yes">
+<label auto.number="no" denominator="yes">Article 3</label>
+<heading>Central Authority</heading>
+<prov id="DLM2720225" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Parties at all times shall each have a
+person who, or an authority which, is designated as the Central Authority
+to transmit and receive requests for the purposes of this Treaty.</text>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The following persons or authorities are hereby designated
+to be the Central Authorities at the commencement of this Treaty:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>for the Republic of Korea the Central Authority is the
+Minister of Justice;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>for New Zealand the Central Authority is the Attorney-General.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Each Party shall notify the other of any change of its
+Central Authority.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>The Central Authorities shall normally communicate directly
+with one another but may, if they choose, communicate through the
+diplomatic channel.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720226" toc="yes">
+<label auto.number="no" denominator="yes">Article 4</label>
+<heading>Contents of requests</heading>
+<prov id="DLM2720227" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Requests for assistance shall:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>specify the purpose of the request and the nature of the
+assistance sought;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>identify the person, agency or authority that initiated
+the request;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>include a description of the nature of the criminal matter,
+including a summary of the relevant facts and laws and applicable
+penalties;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>include a statement indicating the current status of the
+investigation or proceeding;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">e</label>
+<para><text>include a statement specifying any time frame within which
+compliance with the request is desired.</text></para></label-para>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Requests for assistance, where relevant and so far as
+possible, shall also include:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the identity, nationality and location of the person or
+persons who are the subject of, or who may have information relevant
+to, the criminal matter;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>where the request is for assistance under Article 10 or
+11<atidlm:delete atidlm:key="2667216" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/>,</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>a description of the matters about which persons are to
+be examined including, where appropriate, any questions that the Requesting
+Country wishes to be put to those persons;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>a description of any documents, records or articles of
+evidence to be produced and, where relevant, a description of the
+appropriate person to be asked to produce them;</text></para>
+</label-para>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>where the request is for assistance under Article 12 or
+13<atidlm:delete atidlm:key="2667218" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/>, information
+about the allowances and expenses to which a person travelling to
+the Requesting Country would be entitled;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>where the request is for assistance under Article 16 or
+17<atidlm:delete atidlm:key="2667220" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/>, a description
+of the material sought and, where relevant, its likely location;</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">e</label>
+<para><text>where the request is for assistance under Article 17,</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>a statement outlining the basis of the Requesting Country's
+belief that proceeds of crime may be located in its jurisdiction,
+and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>the court order, if any, sought to be enforced and a statement
+about the status of that order;</text></para></label-para>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">f</label>
+<para><text>where the request is for assistance that may lead to or
+result in the discovery or recovery of proceeds of crime, a statement
+as to whether a special arrangement under Article 17(4) is sought;</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">g</label>
+<para><text>a statement outlining any particular requirement or procedure
+that the Requesting Country may have, or wish to be followed in giving
+effect to the request, including details of the manner or form in
+which any information, evidence, document or item is to be supplied;</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">h</label>
+<para><text>a statement setting out the wishes, if any, of the Requesting
+Country concerning the confidentiality of the request, and the reasons
+for those wishes;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>where an official of the Requesting Country intends travelling
+to the Requested Country in connection with the request, information
+about the purpose of that person's visit, the proposed time frame
+and travel arrangements;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">j</label>
+<para><text>any other supporting information, evidence or documents
+that is necessary to enable, or may assist, the Requested Country
+to give effect to the request.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>A request, any supporting documentation and any communications
+made pursuant to this Treaty, shall be in the language of the Requesting
+Country and be accompanied by a translation into the language of the
+Requested Country.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>If the Requested Country considers that the information
+contained in a request is not sufficient to enable the request to
+be dealt with in accordance with this Treaty, it may request additional
+information.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>A request shall be made in writing except that the Requested
+Country may accept a request in another form in urgent situations.
+In any such situation, the request shall be confirmed in writing within
+20 days unless the Requested Country agrees otherwise.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720228" toc="yes">
+<label auto.number="no" denominator="yes">Article 5</label>
+<heading>Refusal of assistance</heading>
+<prov id="DLM2720229" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Assistance shall be refused if, in the opinion
+of the Requested Country,</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the request relates to an offence that is regarded by
+the Requested Country as an offence of a political character or an
+offence only under military law;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the request relates to the prosecution of a person for
+an offence in respect of which the person has been convicted, acquitted
+or pardoned in the Requested Country;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>there are substantial grounds for believing that the request
+for assistance will result in a person being prejudiced on account
+of that person's race, sex, religion, nationality or political opinions;
+or</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>the request, if granted, would seriously impair the Requested
+Country's sovereignty, security or essential interests, considerations
+of which may include the safety of any person and the burden on the
+resources of the Requested Country.</text></para></label-para>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Assistance may be refused if, in the opinion of the Requested
+Country,</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the request relates to the prosecution of a person for
+an offence for which the person could no longer be prosecuted by reason
+of lapse of time if the offence had been committed within the jurisdiction
+of the Requested Country;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the request relates to the prosecution or punishment of
+a person for conduct that would not, if it had taken place within
+the jurisdiction of the Requested Country, have constituted an offence;
+or</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>the request relates to an offence which carries the death
+penalty in the Requesting Country but in respect of which the death
+penalty is either not provided for in the Requested Country or not
+normally carried out unless the Requesting Party gives such assurances
+as the Requested Country considers sufficient that the death penalty
+will not be imposed or, if imposed, will not be carried out.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Assistance may be postponed by the Requested Country if
+the request would interfere with an ongoing investigation or prosecution
+in the Requested Country.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>Before denying or postponing assistance pursuant to this
+Article, the Requested Country, through its Central Authority, shall:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>promptly inform the Requesting Country of the reason for
+considering denial or postponement; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>consult with the Requesting Country to determine whether
+assistance may be given subject to such terms and conditions as the
+Requested Country deems necessary.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>If the Requesting Country accepts assistance subject to
+the terms and conditions referred to in paragraph 4(b), it shall comply
+with those terms and conditions.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720230" toc="yes">
+<label auto.number="no" denominator="yes">Article 6</label>
+<heading>Execution of requests</heading>
+<prov id="DLM2720231" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Requests for assistance shall be carried out
+promptly by the competent authorities of the Requested Country in
+accordance with the laws of that country and, to the extent those
+laws permit, in the manner requested by the Requesting Country.</text>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country may postpone the delivery of material
+requested if such material is required for proceedings in respect
+of criminal or civil matters in that Country. If this is the case,
+the Requested Country shall, upon request, provide certified copies
+of documents.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>The Requested Country shall promptly inform the Requesting
+Country of circumstances, when they become known to the Requested
+Country, which are likely to cause a significant delay in carrying
+out the request.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720232" toc="yes">
+<label auto.number="no" denominator="yes">Article 7</label>
+<heading>Return of material to Requested Country</heading>
+<para><text>Where required by the Requested Country, the Requesting
+Country shall return material provided under this Treaty when it is
+no longer needed for the criminal matter to which the request relates.</text>
+</para></head1>
+<head1 id="DLM2720233" toc="yes">
+<label auto.number="no" denominator="yes">Article 8</label>
+<heading>Confidentiality and limitation of use</heading>
+<prov id="DLM2720234" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall, if so requested,
+use its best efforts to keep confidential a request for assistance,
+the contents of the request and its supporting documentation, and
+any action taken pursuant to the request. If the request cannot be
+executed without breaching confidentiality, the Requested Country
+shall so inform the Requesting Country before executing the request,
+and the Requesting Country shall advise whether it nevertheless wishes
+the request to be executed.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requesting Country shall, if so requested, use its
+best efforts to keep confidential information and evidence provided
+by the Requested Country except to the extent that the evidence and
+information is needed for the criminal matter to which the request
+relates and where otherwise authorised by the Requested Country.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>The Requesting Country shall, if so requested, use its
+best efforts to ensure that the information or evidence is protected
+against loss and unauthorised access, use, modification, disclosure
+or other misuse.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>The Requesting Country shall not use information or evidence
+obtained, nor anything derived from either, for purposes other than
+those stated in a request without the prior consent of the Requested
+Country.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720235" toc="yes">
+<label auto.number="no" denominator="yes">Article 9</label>
+<heading>Service of documents</heading>
+<prov id="DLM2720236" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall, to the extent
+its laws permit, carry out requests for the service of documents in
+respect of a criminal matter.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>A request for service of a summons requiring the appearance
+of a person as a witness in the Requesting Country shall be made to
+the Requested Country within 45 days before the scheduled appearance.
+In urgent cases the Requested Country may waive this requirement.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>The Requested Country shall forward to the Requesting
+Country proof of service of the documents. If service cannot be effected,
+the Requesting Country shall be so informed and advised of the reasons.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>A person who fails to comply with any process served on
+him or her shall not thereby be liable to any penalty or coercive
+measure pursuant to the law of the Requesting Country or Requested
+Country.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720200" toc="yes">
+<label auto.number="no" denominator="yes">Article 10</label>
+<heading>Taking of evidence</heading>
+<prov id="DLM2720237" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall, to the extent
+its laws permit, carry out requests for the taking of evidence in
+respect of a criminal matter, for transmission to the Requesting Country.</text>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>To the extent permitted by its law, the Requested Country
+shall permit such persons as are specified in the request to be present
+during the execution of the request and shall allow such persons to
+question the person giving evidence or to submit the questions to
+be posed to that person.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>A person from whom evidence is to be taken in the Requested
+Country pursuant to a request under this Article may decline to give
+evidence where:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the law of the Requested Country would permit or require
+that person to decline to give evidence in similar circumstances in
+criminal proceedings originating in the Requested Country; or</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the law of the Requesting Country would permit or require
+that person to decline to give evidence in such criminal proceedings
+in the Requesting Country.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>If any person in the Requested Country claims that there
+is a right or obligation to decline to give evidence under the law
+of the Requesting Country, the Central Authority of the Requesting
+Country shall, upon request, provide a certificate to the Central
+Authority of the Requested Country as to the existence or otherwise
+of that right. In the absence of evidence to the contrary, the certificate
+shall be sufficient evidence of the matters stated in it.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>For the purposes of this Article, the taking of evidence
+includes the production of documents or other articles.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720202" toc="yes">
+<label auto.number="no" denominator="yes">Article 11</label>
+<heading>Obtaining of statements of persons</heading>
+<para><text>The Requested Country shall, upon request, endeavour to
+obtain statements of persons in respect of a criminal matter in the
+Requesting Country.</text></para></head1>
+<head1 id="DLM2720204" toc="yes">
+<label auto.number="no" denominator="yes">Article 12</label>
+<heading>Transfer of persons in custody to give evidence</heading>
+<prov id="DLM2720238" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>A person in custody in the Requested Country
+may, at the request of the Requesting Country, be temporarily transferred
+to that Country to give evidence in criminal proceedings in that Country.
+For the purposes of this Article, a person in custody also includes
+a person not detained in prison but who is subject to a sentence imposed
+for an offence, not being a sentence of a monetary nature.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country shall transfer a person in custody
+to the Requesting Country only if:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the person freely consents to the transfer; and</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the Requesting Country agrees to comply with any conditions
+specified by the Requested Country relating to the custody or security
+of the person to be transferred.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Where the Requested Country advises the Requesting Country
+that the transferred person is no longer required to be held in custody,
+that person shall be released.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>A person who is transferred pursuant to a request under
+this Article shall be returned to the Requested Country in accordance
+with arrangements agreed by the Requested Country as soon as practicable
+after the evidence has been given or at such earlier time as the person's
+presence is no longer required.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>A person transferred shall receive credit for service
+of the sentence imposed in the Requested Country for the time served
+in the custody of the Requesting Country.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720206" toc="yes">
+<label auto.number="no" denominator="yes">Article 13</label>
+<heading>Availability of other persons to give evidence or assist
+investigations</heading>
+<prov id="DLM2720239" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requesting Country may request the assistance
+of the Requested Country in arranging for the transfer of a person
+(not being a person to whom Article 12 of this Treaty applies) to
+the Requesting Country to give or provide evidence or assistance in
+respect of a criminal matter in the Requesting Country.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country shall, if satisfied that satisfactory
+arrangements for that person's safety will be made by the Requesting
+Country, invite the person to consent to give or provide evidence
+or assistance in the Requesting Country. The person shall be informed
+of any expenses or allowances payable. The Requested Country shall
+promptly inform the Requesting Country of the person's response and,
+if the person consents, take all steps necessary to facilitate the
+request.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720240" toc="yes">
+<label auto.number="no" denominator="yes">Article 14</label>
+<heading>Safe conduct</heading>
+<prov id="DLM2720241" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Subject to paragraph 2 of this Article, where
+a person is in the Requesting Country pursuant to a request made under
+Articles 12 or 13<atidlm:delete atidlm:key="2667225" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/> of this
+Treaty, during the period that the person is required to remain in
+the Requesting Country for the purposes of the request:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the person shall not be detained, prosecuted or punished
+in the Requesting Country for any offence, nor be subject to any civil
+proceedings, being civil proceedings to which the person could not
+be subjected if the person were not in the Requesting Country, in
+respect of any act or omission which preceded the person's departure
+from the Requested Country; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the person shall not, without the person's consent, be
+required to give evidence in any criminal proceeding or to assist
+any criminal investigation other than the criminal matter to which
+the request relates.</text></para></label-para>
+</para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Paragraph 1 of this Article ceases to apply if that person,
+being free to leave, has not left the Requesting Country within a
+period of 15 days after that person has been officially notified
+that his or her presence is no longer required or, having left, has
+returned.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>A person who does not consent to give evidence pursuant
+to Articles 12 or 13<atidlm:delete atidlm:key="2667227" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/> of this
+Treaty shall not by reason thereof be liable to any penalty or coercive
+measure by the courts of the Requesting country or Requested Country.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>A person who consents to give evidence pursuant to Articles
+12 or 13<atidlm:delete atidlm:key="2667229" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/> of this
+Treaty shall not be subject to prosecution based on his or her testimony,
+except for perjury or contempt of Court.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720242" toc="yes">
+<label auto.number="no" denominator="yes">Article 15</label>
+<heading>Provision of information</heading>
+<prov id="DLM2720243" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall provide copies
+of documents and records that are open to public access as part of
+a public register or otherwise, or that are available for purchase
+or inspection by the public.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country may provide copies of any documents
+or records in the same manner and under the same conditions as they
+may be provided to its own law enforcement and judicial authorities.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720208" toc="yes">
+<label auto.number="no" denominator="yes">Article 16</label>
+<heading>Search and seizure</heading>
+<prov id="DLM2720244" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall, to the extent
+its laws permit, carry out requests made in respect of a criminal
+matter in the Requesting Country for the search, seizure and delivery
+of material to that country.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country shall provide such information as
+may be required by the Requesting Country concerning the result of
+any search, the place and circumstances of seizure, and the subsequent
+custody of the material seized.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>The Requesting Country shall observe any conditions imposed
+by the Requested Country in relation to any seized material which
+is delivered to the Requesting Country.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720210" toc="yes">
+<label auto.number="no" denominator="yes">Article 17</label>
+<heading>Proceeds of crime</heading>
+<prov id="DLM2720245" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>The Requested Country shall, upon request,
+endeavour to ascertain whether any proceeds of a crime are located
+within its jurisdiction and shall notify the Requesting Country of
+the results of its inquiries.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Where, pursuant to paragraph 1, suspected proceeds of
+crime are found, the Requested Country shall take such measures as
+are permitted by its law to restrain or confiscate such proceeds.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>In the application of this Article, the rights of bona
+fide third parties shall be respected under the law of the Requested
+Country.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">4</label>
+<para><text>The Requested Country shall retain any proceeds of crime
+that are confiscated unless otherwise agreed in a particular case.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">5</label>
+<para><text>For the purposes of this Treaty “proceeds of crime”
+means any property suspected, or found by a court to be property directly
+or indirectly derived or realised as a result of the commission of
+an offence or to represent the value of property and other benefits
+derived from the commission of an offence; and includes property that
+is used to commit or to facilitate the commission of an offence.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720246" toc="yes">
+<label auto.number="no" denominator="yes">Article 18</label>
+<heading>Certification and authentication</heading>
+
+<prov id="DLM2720247" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Subject to paragraph 2, a request for assistance,
+and the documents in support thereof, and documents or materials furnished
+in response to a request, shall not require any form of certification
+or authentication unless the Requested Country so requests in a particular
+case.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>Where, in a particular case, the Requested or Requesting
+Country requests that documents or materials be authenticated, the
+documents or materials shall be duly authenticated in the manner provided
+in paragraph 3.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Documents or materials are authenticated for the purposes
+of this Treaty if:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>they purport to be signed or certified by a judge, magistrate
+or other official in or of the Country sending the document; and</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>they purport to be sealed with an official seal of the
+Country sending the document or of a Minister, a Department or an
+official of the Government, of that Country.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720248" toc="yes">
+<label auto.number="no" denominator="yes">Article 19</label>
+<heading>Subsidiary arrangements</heading>
+<para><text>The Central Authority of each Party may enter into subsidiary
+arrangements consistent with the purposes of this Treaty and with
+the laws of both Parties.</text></para></head1>
+<head1 id="DLM2720249" toc="yes">
+<label auto.number="no" denominator="yes">Article 20</label>
+<heading>Representation and expenses</heading>
+<prov id="DLM2720250" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>Unless otherwise provided in this Treaty the
+Requested Country shall make all necessary arrangements for the representation
+of the Requesting Country in any criminal proceedings arising out
+of a request for assistance and shall otherwise represent the interests
+of the Requesting Country.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>The Requested Country shall meet the cost of fulfilling
+the request for assistance except that the Requesting Country shall
+bear:</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the expenses associated with conveying any person to or
+from the territory of the Requested Country, and the accommodation
+expenses of the person and any fees, allowances or other expenses
+payable to that person whilst in the Requesting Country pursuant to
+a request under Articles 9, 12<atidlm:delete atidlm:key="2667234" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/> or 13<atidlm:delete atidlm:key="2667235" atidlm:branchLabel="_NOVERSION_" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"/> of this
+Treaty;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>the expenses associated with conveying custodial or escorting
+officers;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>fees and expenses of experts and associated with the translation
+of documents;</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>where required by the Requested Country, exceptional expenses
+incurred in fulfilling the request.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+<head1 id="DLM2720251" toc="yes">
+<label auto.number="no" denominator="yes">Article 21</label>
+<heading>Consultation and settlement of disputes</heading>
+<para><text>The Parties shall consult promptly, at the request of
+either, concerning any issue relating to the interpretation, application
+or implementation of this Treaty, either generally or in relation
+to a particular case.</text></para></head1>
+<head1 id="DLM2720252" toc="yes">
+<label auto.number="no" denominator="yes">Article 22</label>
+<heading>Entry into force and termination</heading>
+<prov id="DLM2720253" irdnumbering="no" skeleton="no" toc="yes"><label auto.number="no" denominator="no">1</label>
+<prov.body><para><text>This Treaty enters into force 30 days
+after the date on which the Parties have notified each other in writing
+that their respective requirements for the entry into force of this
+Treaty have been complied with.</text></para>
+<subprov skeleton="no"><label auto.number="no" denominator="no">2</label>
+<para><text>This Treaty applies to requests whether or not the relevant
+acts or omissions occurred prior to this Treaty entering into force.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="no">3</label>
+<para><text>Either Party may terminate this Treaty by notice in writing
+at any time and it shall cease to be in force six months after the
+date of receipt of that notice. Where notice to terminate this Treaty
+has been given in accordance with this Article, any request for assistance
+received before termination shall be dealt with as if the Treaty were
+still in force unless the Requesting Country withdraws the request.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</head1>
+</conv.body><conv.end xml:lang="en-NZ"><signature-block>
+<sig.para align="left">IN WITNESS WHEREOF, the undersigned, being
+duly authorised by their respective Governments, have signed this
+Treaty.</sig.para>
+<sig.para align="left">DONE at Wellington on the fifteenth day of
+September 1999 in English and Korean, both texts being equally authentic.</sig.para>
+<para xml:lang="en-NZ">
+<table align="left" fontsize="11.5" frame="none" leading="13.5">
+<tgroup cols="3">
+
+<colspec colname="col1" colwidth="1.48*"/>
+<colspec colname="col2" colwidth="14.55pt"/>
+<colspec colname="col3" colwidth="1.52*"/>
+<tbody>
+<row>
+<entry colsep="0" rowsep="0">For New Zealand<brk/>Don McKinnon<brk/>Minister of Foreign Affairs and Trade</entry>
+<entry colsep="0" rowsep="0"/>
+<entry rowsep="0">For the Republic of Korea<brk/>Hong Soon-young<brk/>Minister of Foreign Affairs and Trade</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</para></signature-block></conv.end></conv>
+</schedule>
+</schedule.group>
+<end id="DLM2721" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block><explnote id="DLM2722" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2000-03-03" date.first.valid="2000-03-30" gazette-only="no" imperial="no" date.gazetted="2000-03-02" date.signed="2000-02-28" sr.no="15" stage="reprint" year="2000" sr.type="regulation">
+<heading xml:lang="en-NZ">Explanatory Note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the regulations, but is intended to indicate their general
+effect.</emphasis></text></para><para xml:lang="en-NZ"><text>These
+regulations come into force on 30 March 2000. They provide that <citation jurisdiction="nz"><extref href="DLM274075">Part 3</extref></citation> of the Mutual Assistance
+in Criminal Matters Act 1992 applies to the Republic of Korea (South
+Korea). The Republic of Korea may make requests to New Zealand for
+assistance in criminal matters, but requests are subject to any limitations,
+conditions, exceptions, or qualifications that are contained in the
+Treaty between New Zealand and the Republic of Korea. The Treaty is
+set out in the <emphasis style="italic"><citation jurisdiction="nz"><intref href="DLM2491">Schedule</intref></citation></emphasis>.</text>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 2 March 2000.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2720254">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Mutual Assistance in Criminal
+Matters (Prescribed Foreign Country) (Republic of Korea) Regulations
+2000. The reprint incorporates all the amendments to the regulations
+as at 3 March 2000, as specified in the list of amendments at
+the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz"/></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
