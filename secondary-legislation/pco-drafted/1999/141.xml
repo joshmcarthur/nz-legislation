@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM284988" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1999" date.as.at="1999-05-27" date.first.valid="1999-05-21" gazette-only="no" imperial="no" date.gazetted="1999-05-27" date.signed="1999-05-25" sr.no="141" stage="in-force" year="1999" sr.type="notice">
+<cover id="DLM284989">
+<title xml:lang="en-NZ">Fisheries (Declaration of New Stock Subject
+to Quota Management System) Amendment Notice (No 3) 1999</title>
+</cover>
+<front id="DLM284990" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM67918">section 28B</extref> of the Fisheries Act 1983</citation>, the Minister for Food, Fibre, Biosecurity and Border Control gives
+the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM284991" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM284992" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+may be cited as the Fisheries (Declaration of New Stock Subject to
+Quota Management System) Amendment Notice (No 3) 1999, and is
+part of the <citation jurisdiction="nz"><leg-title href="DLM239998">Fisheries (Declaration of New Stock Subject to Quota Management System)
+Notice 1997</leg-title></citation> (SR 1997/279)
+(<quote.in quote="1">the principal notice</quote.in>).</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This notice
+comes into force on the day after the date of its notification in
+the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM284994" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM240903">Clause 2</extref> of the principal notice</citation> is amended by adding the following paragraph:</text>
+<amend increment="1" quote="1">
+<label-para quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">e</label>
+<para xml:lang="en-NZ"><text>Despite anything in paragraph (d), <quote.in id="DLM284995" quote="2" xml:lang="en-NZ">CDL</quote.in> means cardinal
+fish with the species name <emphasis style="italic">Epigonus telescopus</emphasis>.</text></para></label-para>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM284996" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Cardinal fish in areas 1 and 9 to become subject
+to quota management system</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM240908">Clause 3(1)</extref> of the principal notice</citation> is amended by omitting the expression <amend.in quote="1">subclauses
+(2) and (3)</amend.in>, and substituting the expression <amend.in quote="1">subclauses (2) to (4)</amend.in>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM240908">Clause 3</extref> of the principal notice</citation> is amended by adding the following subclause:</text>
+<amend quote="1">
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">4</label><para xml:lang="en-NZ"><text>Cardinal fish (CDL) is subject to the quota management system established
+under <citation jurisdiction="nz">Part 2A of the Fisheries Act 1983</citation> on and from 1 October 1999 in quota management areas 1 and 9.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM284997" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Schedule amended</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz"><extref href="DLM240916">Schedule</extref></citation> of the principal
+notice is amended by inserting, in their appropriate numerical order
+in the entries set out in columns 2 and 3 relating cardinal fish,
+the following entries:</text>
+<amend quote="1">
+<table align="center" fontsize="11.5" frame="none" id="DLM284998" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="2" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="2.50*"/>
+<colspec colname="col2" colnum="2" colwidth="2.00*"/>
+<tbody>
+<row>
+<entry align="right">1</entry>
+<entry align="right">CDL 1</entry>
+</row>
+<row>
+<entry align="right">9</entry>
+<entry align="right">CDL 9.</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM284999" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Revocation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM247115">Clause 2(1)</extref> of the Fisheries (Declaration
+of New Stock Subject to Quota Management System) Amendment Notice
+1998</citation> is consequentially revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM285600" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 25th day of May 1999.</sig.para>
+<sig.officer align="right">John Luxton,<brk/>Minister for Food, Fibre,
+Biosecurity and Border Control.</sig.officer>
+</signature-block><explnote id="DLM285601" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1999-05-27" date.first.valid="1999-05-21" gazette-only="no" imperial="no" date.gazetted="1999-05-27" date.signed="1999-05-25" sr.no="141" stage="in-force" year="1999" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but its intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on the day after the date of its notification in the <emphasis style="italic">Gazette</emphasis>, amends the <citation jurisdiction="nz"><leg-title href="DLM239998">Fisheries (Declaration of New Stock Subject to Quota Management System)
+Notice 1997</leg-title></citation> by adding cardinal
+fish in Fishery Management Area 1 (Auckland East) and Fishery Management
+Area 9 (Auckland West) to the list of species subject to the quota
+management system established under <citation jurisdiction="nz"><extref href="DLM67912">Part 2A</extref> of the Fisheries Act 1983</citation>. Cardinal fish in those areas become subject to the quota management
+system under that Act on and from 1 October 1999.</text></para>
+<para xml:lang="en-NZ"><text>The notice also defines the species name
+of cardinal fish for the purposes of the notice.</text></para>
+</explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 27 May 1999.</gazette-date>
+<admin-office>This notice is administered in the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
