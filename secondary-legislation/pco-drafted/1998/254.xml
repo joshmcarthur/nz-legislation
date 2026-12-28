@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM258071" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2005-12-22" date.first.valid="1998-10-01" gazette-only="no" imperial="no" date.gazetted="1998-09-03" date.signed="1998-08-31" sr.no="254" stage="reprint" year="1998" sr.type="regulation">
+<cover id="DLM258072">
+<reprint-date>2005-12-22</reprint-date>
+<title xml:lang="en-NZ">Health (Needles and Syringes) Regulations
+1998</title>
+<gg>Michael Hardie Boys, Governor-General</gg>
+<made>
+<heading>Order in Council </heading>
+<made.at>At Wellington this 31st day of August 1998 </made.at>
+<made.present>Present: <brk/>His Excellency the Governor-General in
+Council</made.present>
+</made>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Health</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM258073" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in the case of <citation jurisdiction="nz"><intref href="DLM258337">regulation 10</intref></citation>, to <citation jurisdiction="nz"><extref href="DLM436563">section 37</extref> of the Misuse of Drugs Act
+1975</citation>: and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the case of the other provisions of
+these regulations, to <citation jurisdiction="nz"><extref href="DLM307994">section 117</extref> of the Health Act 1956</citation>,—</text></para></label-para>
+<text>His Excellency the Governor-General, acting by and with the
+advice and consent of the Executive Council, makes the following regulations.</text>
+</para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM258074" prov-type="regulation" xml:lang="en-NZ">
+<heading>Regulations</heading>
+<prov id="DLM258075" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
+<heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>These regulations
+may be cited as the Health (Needles and Syringes) Regulations 1998.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>These regulations
+come into force on 1 October 1998.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM258076" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
+<heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In these regulations,
+unless the context otherwise requires,—</text>
+<def-para id="DLM258077" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258078" xml:lang="en-NZ">agricultural compound</def-term> has the same meaning as in <citation jurisdiction="nz"><extref href="DLM414583">section 2(1)</extref> of the Agricultural Compounds
+and Veterinary Medicines Act 1997</citation></text></para></def-para>
+<def-para id="DLM258079" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258080" xml:lang="en-NZ">animal</def-term> has the
+same meaning as in <citation jurisdiction="nz">section 2 of the Animals
+Protection Act 1960</citation></text></para></def-para>
+<def-para id="DLM258081" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258082" xml:lang="en-NZ">animal research work</def-term> means any research, experimental, diagnostic, toxicity, or potency
+testing work involving the manipulation of a live animal, or teaching
+involving the manipulation of a live animal</text></para></def-para>
+<def-para id="DLM258083" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258084" xml:lang="en-NZ">approved by the Director-General</def-term> means approved by the Director-General under and for the purposes
+of these regulations</text></para></def-para>
+<def-para id="DLM258085" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258086" xml:lang="en-NZ">approved medical practitioner</def-term> means a medical practitioner for the time being approved by the
+Director-General</text></para></def-para>
+<def-para id="DLM258087" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258088" xml:lang="en-NZ">authorised representative</def-term>, in relation to an agency, an association, or a body approved by
+the Director-General, means a person for the time being approved by
+the Director-General as a representative of that agency, association,
+or body</text></para></def-para>
+<def-para id="DLM258089" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258090" xml:lang="en-NZ">code of ethical conduct</def-term> means a code of ethical conduct under the <citation jurisdiction="nz">Animals Protection (Codes of Ethical Conduct) Regulations 1987 (SR
+1987/12)</citation></text></para></def-para>
+<def-para id="DLM258092" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258093" xml:lang="en-NZ">dentist</def-term> means
+a health practitioner who is, or is deemed to be, registered with
+the Dental Council established by <citation jurisdiction="nz"><extref href="DLM204329">section 114(2)</extref> of the Health Practitioners
+Competence Assurance Act 2003</citation> as a practitioner of the
+profession of dentistry</text></para></def-para>
+<def-para id="DLM258095" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258096" xml:lang="en-NZ">Director-General</def-term> means the Director-General of Health</text></para></def-para>
+<def-para id="DLM258097" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258098" xml:lang="en-NZ">manipulation</def-term> has the same meaning as in <citation jurisdiction="nz">section 2
+of the Animals Protection Act 1960</citation></text></para></def-para>
+<def-para id="DLM258099" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258300" xml:lang="en-NZ">medical practitioner</def-term> means a health practitioner who is, or is deemed to be, registered
+with the Medical Council of New Zealand continued by <citation jurisdiction="nz"><extref href="DLM204329">section 114(1)(a)</extref> of the Health Practitioners
+Competence Assurance Act 2003</citation> as a practitioner of the
+profession of medicine</text></para></def-para>
+<def-para id="DLM258302" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258303" xml:lang="en-NZ">needle</def-term> means
+a needle forming part of, or attached to, or designed for attachment
+to and use with, a syringe</text></para></def-para>
+<def-para id="DLM258304" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258305" xml:lang="en-NZ">new</def-term>, in relation
+to a needle or syringe, means unused</text></para></def-para>
+<def-para id="DLM258306" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258307" xml:lang="en-NZ">pharmacist</def-term> means
+a health practitioner who is, or is deemed to be, registered with
+the Pharmacy Council established by <citation jurisdiction="nz"><extref href="DLM204329">section 114(5)</extref> of the Health Practitioners
+Competence Assurance Act 2003</citation> as a practitioner of the
+profession of pharmacy</text></para></def-para>
+<def-para id="DLM258309" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258310" xml:lang="en-NZ">pharmacy employee</def-term> means a person employed in a registered pharmacy</text></para>
+</def-para>
+<def-para id="DLM258311" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258312" xml:lang="en-NZ">public place</def-term> has the same meaning as in <citation jurisdiction="nz"><extref href="DLM53353">section 2(1)</extref> of the Summary Offences Act
+1981</citation></text></para></def-para>
+<def-para id="DLM2886705"><para><text><def-term id="DLM258314" xml:lang="en-NZ">registered pharmacy</def-term> means a pharmacy within
+the meaning of the <citation jurisdiction="nz"><leg-title href="DLM53789">Medicines Act 1981</leg-title></citation></text></para>
+</def-para>
+<def-para id="DLM258317" xml:lang="en-NZ"><para xml:lang="en-NZ"><text><def-term id="DLM258318" xml:lang="en-NZ">veterinarian</def-term> means a person for the time being registered as a veterinarian <insertwords>or a specialist under the <citation jurisdiction="nz"><leg-title href="DLM363858">Veterinarians Act 2005</leg-title></citation></insertwords>.</text>
+<notes><history>
+<history-note id="DLM258094"><amended-provision>Regulation 2</amended-provision> <emphasis style="bold">dentist</emphasis>: <amending-operation>inserted</amending-operation>, on <amendment-date>18 September 2004</amendment-date>, by
+section <amending-provision href="DLM205009">175(3)</amending-provision> of the <amending-leg>Health
+Practitioners Competence Assurance Act 2003</amending-leg> (2003 No 48).</history-note>
+<history-note id="DLM258301"><amended-provision>Regulation 2</amended-provision> <emphasis style="bold">medical practitioner</emphasis>: <amending-operation>inserted</amending-operation>, on <amendment-date>18 September
+2004</amendment-date>, by <amending-provision href="DLM205009">section 175(3)</amending-provision> of the <amending-leg>Health
+Practitioners Competence Assurance Act 2003</amending-leg> (2003 No 48).</history-note>
+<history-note id="DLM258308"><amended-provision>Regulation 2</amended-provision> <emphasis style="bold">pharmacist</emphasis>: <amending-operation>substituted</amending-operation>, on <amendment-date>18 September
+2004</amendment-date>, by <amending-provision href="DLM205009">section 175(3)</amending-provision> of the <amending-leg>Health
+Practitioners Competence Assurance Act 2003</amending-leg> (2003 No 48).</history-note>
+<history-note id="DLM258316"><amended-provision>Regulation 2</amended-provision> <emphasis style="bold">registered pharmacy</emphasis>: <amending-operation>substituted</amending-operation>, on <amendment-date>18 September
+2004</amendment-date>, by <amending-provision href="DLM205009">section 175(3)</amending-provision> of the <amending-leg>Health
+Practitioners Competence Assurance Act 2003</amending-leg> (2003 No 48).</history-note>
+<history-note id="DLM258319"><amended-provision>Regulation 2</amended-provision> <emphasis style="bold">veterinarian</emphasis>: <amending-operation>amended</amending-operation>, on <amendment-date>22 December
+2005</amendment-date>, by <amending-provision href="DLM364675">section 105</amending-provision> of the <amending-leg>Veterinarians
+Act 2005</amending-leg> (2005 No 126).</history-note>
+</history></notes>
+</para></def-para>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134500" toc="yes" xml:lang="en-NZ">Sale of needles
+and syringes by pharmacists and pharmacy employees</crosshead>
+<prov id="DLM258321" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label>
+<heading xml:lang="en-NZ">Sale of needles and syringes by pharmacists
+and pharmacy employees</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Subject to
+subclauses (2) and (3), a pharmacist or pharmacy employee may sell
+a new needle or new syringe, as long as the sale is made—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in accordance with <citation jurisdiction="nz"><intref href="DLM258329">regulation 7</intref></citation>; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>from a registered pharmacy; and</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>a person who is aged 16 years or older;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>a person under 16 years of age in accordance
+with a prescription from a medical practitioner authorising the dispensing
+of a new needle or new syringe to that person.</text></para>
+</label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Director-General
+may from time to time prohibit a pharmacist or pharmacy employee from
+selling new needles and new syringes if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the pharmacist or pharmacy employee is
+convicted of an offence against these regulations; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the opinion of the Director-General,
+the pharmacist or pharmacy employee is unsuitable to sell needles
+and syringes on the grounds that the pharmacist or pharmacy employee
+has failed to comply with any provision of these regulations.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>A pharmacy
+employee may sell new needles or new syringes from a registered pharmacy
+only if there is a registered pharmacist practising in that pharmacy
+who is entitled to sell new needles and new syringes.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>The Director-General
+may from time to time, in the manner specified in <citation jurisdiction="nz"><intref href="DLM258327">regulation 6</intref></citation> for imposing a prohibition,
+revoke a prohibition imposed under subclause (2).</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134501" toc="yes" xml:lang="en-NZ">Sale of needles
+and syringes by approved medical practitioners</crosshead>
+<prov id="DLM258323" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label>
+<heading xml:lang="en-NZ">Sale of needles and syringes by approved
+medical practitioners</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An approved
+medical practitioner may sell a new needle or new syringe, in accordance
+with <citation jurisdiction="nz"><intref href="DLM258329">regulation 7</intref></citation>, from any place
+to any person.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Director-General
+may from time to time revoke the approval of a medical practitioner
+to sell new needles and new syringes if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the medical practitioner is convicted
+of an offence against these regulations; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the opinion of the Director-General,
+the medical practitioner is unsuitable to sell needles and syringes
+on the grounds that the medical practitioner has failed to comply
+with any provision of these regulations.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134502" toc="yes" xml:lang="en-NZ">Sale of needles
+and syringes by authorised representatives</crosshead>
+<prov id="DLM258325" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label>
+<heading xml:lang="en-NZ">Sale of needles and syringes by authorised
+representatives</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>An authorised
+representative may sell a new needle or new syringe, as long as the
+sale is made—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in accordance with <citation jurisdiction="nz"><intref href="DLM258329">regulation 7</intref></citation>; and</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>from any of the places specified in subclause
+(2); and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">i</label>
+<para xml:lang="en-NZ"><text>a person who is aged 16 years or older;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>a person under 16 years of age in accordance
+with a prescription from a medical practitioner authorising the dispensing
+of a new needle or new syringe to that person.</text></para>
+</label-para>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The places
+referred to in subclause (1)(b) are as follows:</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the usual place of business of the authorised
+representative:</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>the usual place of business of the agency,
+association, or body for whom the authorised representative acts:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>any other place or vehicle approved by
+a Medical Officer of Health for the purpose of this regulation.</text>
+</para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>The Director-General
+may from time to time revoke the approval of an authorised representative
+to sell new needles and new syringes if—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the authorised representative is convicted
+of an offence against these regulations; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in the opinion of the Director-General,
+the authorised representative is unsuitable to sell needles and syringes
+on the grounds that the authorised representative has failed to comply
+with any provision of these regulations.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134503" toc="yes" xml:lang="en-NZ">Notification
+of prohibition or revocation of approval, etc</crosshead>
+<prov id="DLM258327" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label>
+<heading xml:lang="en-NZ">Notification of prohibition or revocation
+of approval, etc</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>If, under <citation jurisdiction="nz"><intref href="DLM258321">regulation 3(2)</intref></citation>, the Director-General
+prohibits a pharmacist or pharmacy employee from selling new needles
+and new syringes, the Director-General must, in accordance with subclause
+(2), send written notice of that prohibition to—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>that pharmacist or pharmacy employee;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>if a pharmacy employee is prohibited,
+the proprietor of the registered pharmacy where the pharmacy employee
+is employed.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>A notice sent
+under subclause (1) must be sent by registered post addressed to the
+pharmacist, pharmacy employee, or proprietor, at the registered pharmacy
+where the person practises or is employed or of which the person is
+the proprietor, as the case may be.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>If, under <citation jurisdiction="nz"><intref href="DLM258323">regulation 4(2)</intref></citation>, the Director-General
+revokes the approval of a medical practitioner to sell new needles
+and new syringes, the Director-General must send written notice to
+that medical practitioner, by registered post addressed to him or
+her at his or her usual place of business, that he or she is no longer
+an approved medical practitioner.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>If, under <citation jurisdiction="nz"><intref href="DLM258325">regulation 5(3)</intref></citation>, the Director-General
+revokes the approval of an authorised representative to sell new needles
+and new syringes, the Director-General must send written notice to
+that person, by registered post addressed to him or her at his or
+her usual place of business, that he or she is no longer an authorised
+representative.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>A notice sent
+in accordance with subclause (1) or subclause (3) or subclause (4)
+is to be treated as having been received on, and takes effect from,
+the close of the third working day after the day on which the notice
+is sent.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>If a notice
+is sent in accordance with subclause (1) or subclause (3) or subclause
+(4), in proving the delivery of that notice,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>it is sufficient to prove that the notice
+was properly addressed; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>it is presumed, in the absence of proof
+to the contrary, that the notice was sent on the day on which it was
+dated.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134504" toc="yes" xml:lang="en-NZ">Further provisions
+relating to sale of needles and syringes</crosshead>
+<prov id="DLM258329" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label>
+<heading xml:lang="en-NZ">Further provisions relating to sale of needles
+and syringes</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>No new needle
+or new syringe may be sold under <citation jurisdiction="nz"><intref href="DLM258321">regulation 3</intref> or <intref href="DLM258323">regulation 4</intref> or <intref href="DLM258325">regulation 5</intref></citation> unless it is—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>of a kind approved by the Director-General;
+and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>contained in a container of a kind, and
+labelled in a manner, approved by the Director-General.</text></para>
+</label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Director-General
+may from time to time approve for the purposes of these regulations—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>any kind of needle or syringe:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>any kind of container, and the labelling
+of any container, intended to contain a needle or syringe for the
+purposes of the sale.</text></para></label-para>
+</para></subprov>
+<subprov deletion-status="revoked" skeleton="no" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><para><text/>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM258330"><amended-provision>Regulation 7(3)</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>1 December 1999</amendment-date>, by <amending-provision href="DLM296889">regulation 2(a)</amending-provision> of the <amending-leg>Health
+(Needles and Syringes) Amendment Regulations 1999</amending-leg> (SR
+1999/338).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="revoked" id="DLM258331" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Director-General
+to fix fees and costs</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM258332"><amended-provision>Regulation 8</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>1 December 1999</amendment-date>, by <amending-provision href="DLM296889">regulation 2(b)</amending-provision> of the <amending-leg>Health
+(Needles and Syringes) Amendment Regulations 1999</amending-leg> (SR
+1999/338).</history-note>
+</history></notes>
+</prov>
+<crosshead id="DLM2134505" toc="yes" xml:lang="en-NZ">Return of used
+needles and syringes</crosshead>
+<prov id="DLM258334" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">9</label>
+<heading xml:lang="en-NZ">Return of used needles and syringes</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>A pharmacist,
+pharmacy employee, an approved medical practitioner, or an authorised
+representative who sells a new needle or new syringe under <citation jurisdiction="nz"><intref href="DLM258321">regulation 3</intref> or <intref href="DLM258323">regulation 4</intref> or <intref href="DLM258325">regulation 5</intref></citation> must accept for
+disposal a needle or syringe of a kind approved by the Director-General
+if it is returned to him or her—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>in a container of a kind approved by
+the Director-General; and</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>in accordance with any directions printed
+on the container.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Medical
+Officer of Health must arrange for the collection and disposal of
+all needles and syringes so returned to a pharmacist, pharmacy employee,
+an approved medical practitioner, or an authorised representative.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead deletion-status="revoked" id="DLM2134506" toc="yes" xml:lang="en-NZ">Exemptions from liability under Misuse of Drugs Act
+1975</crosshead>
+<notes><history>
+<history-note id="DLM258336"><amended-provision>Heading</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>22 June 2005</amendment-date>, by <amending-provision href="DLM356263">section 23</amending-provision> of the <amending-leg>Misuse
+of Drugs Amendment Act 2005</amending-leg> (2005 No 81).</history-note>
+</history></notes>
+<prov deletion-status="revoked" id="DLM258337" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Exemptions from
+liability under Misuse of Drugs Act 1975</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM258338"><amended-provision>Regulation 10</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>22 June 2005</amendment-date>, by <amending-provision href="DLM356263">section 23</amending-provision> of the <amending-leg>Misuse
+of Drugs Amendment Act 2005</amending-leg> (2005 No 81).</history-note>
+</history></notes>
+</prov>
+<crosshead id="DLM2134507" toc="yes" xml:lang="en-NZ">Offences</crosshead>
+<prov id="DLM258340" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">11</label>
+<heading xml:lang="en-NZ">Offences relating to use or disposal</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>offers to any other person, for use by
+that other person, a used needle or used syringe; or</text></para>
+</label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>accepts for use a used needle or used
+syringe; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>disposes of a needle or syringe in a
+public place.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Subclauses
+(1)(a) and (1)(b) do not apply to the offer or acceptance of a used
+needle or used syringe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>for the purpose of administering an agricultural
+compound to an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>for the purpose of taking any substance
+from an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>for the purpose of conducting any animal
+research work in accordance with a code of ethical conduct; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>to or by a veterinarian in the course
+of practice.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+
+<prov id="DLM258341" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">12</label>
+<heading xml:lang="en-NZ">Offences relating to sale</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who, not being a pharmacist, a pharmacy employee,
+an approved medical practitioner, or an authorised representative,
+sells or supplies or attempts to sell or supply a needle or syringe
+to any other person who—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>is not a pharmacist, a pharmacy employee,
+an approved medical practitioner, or an authorised representative;
+or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>is a pharmacist or pharmacy employee
+who is prohibited under <citation jurisdiction="nz"><intref href="DLM258321">regulation 3(2)</intref></citation> from selling new
+needles and new syringes.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who, being a pharmacist or pharmacy employee, sells
+or supplies or attempts to sell or supply a needle or syringe to any
+other person otherwise than in accordance with <citation jurisdiction="nz"><intref href="DLM258321">regulation 3</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who, being a pharmacist or pharmacy employee who
+is prohibited under <citation jurisdiction="nz"><intref href="DLM258321">regulation 3(2)</intref></citation> from selling new
+needles and new syringes, sells or supplies or attempts to sell or
+supply a needle or syringe to any other person.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who, being an approved medical practitioner, sells
+or supplies or attempts to sell or supply a needle or syringe to any
+other person otherwise than in accordance with <citation jurisdiction="nz"><intref href="DLM258323">regulation 4</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who, being an authorised representative, sells
+or supplies or attempts to sell or supply a needle or syringe to any
+other person otherwise than in accordance with <citation jurisdiction="nz"><intref href="DLM258325">regulation 5</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><para xml:lang="en-NZ"><text>Subclause
+(1) does not apply to the sale or supply of a needle or syringe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>for the purpose of administering an agricultural
+compound to an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>for the purpose of taking any substance
+from an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>for the purpose of conducting any animal
+research work in accordance with a code of ethical conduct; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>to or by a veterinarian in the course
+of practice.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">7</label><para xml:lang="en-NZ"><text>Subclauses
+(1), (2), (4), and (5) do not apply to the sale or supply of a needle
+or syringe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>for a therapeutic purpose specified in <citation jurisdiction="nz"><extref href="DLM55001">section 4</extref> of the Medicines Act 1981</citation>; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>to or by a dentist in the course of practice.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM258342" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">13</label>
+<heading xml:lang="en-NZ">Offence relating to importation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Every person
+commits an offence who imports into New Zealand—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>a used needle or used syringe; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>a new needle or new syringe other than
+of a kind approved by the Director-General.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Subclauses
+(1)(a) and (1)(b) do not apply to the importation of a needle or syringe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>for the purpose of administering an agricultural
+compound to an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>for the purpose of taking any substance
+from an animal; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label>
+<para xml:lang="en-NZ"><text>for the purpose of conducting any animal
+research work in accordance with a code of ethical conduct; or</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>to or by a veterinarian in the course
+of practice.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>Subclause
+(1)(b) does not apply to the importation of a needle or syringe—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>for a therapeutic purpose specified in <citation jurisdiction="nz"><extref href="DLM55001">section 4</extref> of the Medicines Act 1981</citation>; or</text></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>to or by a dentist in the course of practice.</text>
+</para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM258343" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">14</label>
+<heading xml:lang="en-NZ">Penalty for offences against regulations</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Every person
+who commits an offence against <citation jurisdiction="nz"><intref href="DLM258340">regulation 11</intref> or <intref href="DLM258341">regulation 12</intref> or <intref href="DLM258342">regulation 13</intref></citation> is liable on summary
+conviction to a fine not exceeding $500.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<crosshead id="DLM2134508" toc="yes" xml:lang="en-NZ">Revocation</crosshead>
+<prov id="DLM258345" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">15</label>
+<heading xml:lang="en-NZ">Revocation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz">Health (Needles and Syringes) Regulations 1987 (SR
+1987/414)</citation> are revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM258346" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">Marie Shroff,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 3 September 1998.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2886706">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="no" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Health (Needles and Syringes)
+Regulations 1998. The reprint incorporates all the amendments to the
+regulations as at 22 December 2005, as specified in the list
+of amendments at the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that contain
+transitional, savings, or application provisions that cannot be compiled
+in the reprint are also included, after the principal enactment, in
+chronological order. For more information, <emphasis style="italic">see</emphasis> <citation jurisdiction="nz"><extref href="http://www.pco.parliament.govt.nz/reprints/">http://www.pco.parliament.govt.nz/reprints/</extref></citation>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="no" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="no" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> <citation jurisdiction="nz"><extref href="http://www.pco.parliament.govt.nz/editorial-conventions/ ">http://www.pco.parliament.govt.nz/editorial-conventions/ </extref></citation> or Part 8 of the <emphasis style="italic">Tables of New
+Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations
+in Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="no" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="no" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz">Veterinarians Act 2005
+(2005 No 126): <amending-provision href="DLM364675">section 105</amending-provision></citation></reprint.amend>
+<reprint.amend><citation jurisdiction="nz">Misuse of Drugs Amendment
+Act 2005 (2005 No 81): <amending-provision href="DLM356263">section 23</amending-provision></citation></reprint.amend>
+<reprint.amend><citation jurisdiction="nz">Health Practitioners Competence
+Assurance Act 2003 (2003 No 48): <amending-provision href="DLM205009">section 175(3)</amending-provision></citation></reprint.amend>
+<reprint.amend><citation jurisdiction="nz"><extref href="DLM296883">Health (Needles and Syringes) Amendment Regulations 1999</extref> (SR 1999/338)</citation>
+</reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
