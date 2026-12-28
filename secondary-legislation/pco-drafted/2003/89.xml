@@ -1,3 +1,452 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<regulation id="DLM189383" in.amend="false" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-04" date.first.valid="2007-09-04" gazette-only="no" imperial="no" date.gazetted="2003-05-02" sr.no="89" stage="reprint" year="2003" sr.type="regulation"><cover id="DLM189384"><title xml:lang="en-NZ">Civil Defence Emergency Management Regulations 2003</title><cover.reprint-note><para xml:lang="en-NZ"></para><admin-office>These regulations are administered in the <ministry>Ministry of Civil Defence</ministry> and Emergency Management.</admin-office></cover.reprint-note></cover><front id="DLM189385" xml:lang="en-NZ"><pursuant><para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">section <atidlm:link atidlm:key="103549" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 115" atidlm:xmlId="DLM550926" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>115</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="extref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106217" atidlm:sourceXmlId="DLM550926" atidlm:targetKey="847412" atidlm:targetXmlId="DLM151435" atidlm:targetName="prov 115" atidlm:sourceName="DLM550926" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM151420.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of the <atidlm:link atidlm:key="103550" atidlm:branchLabel="_NOVERSION_" atidlm:name="Civil Defence Emergency Management Act 2002" atidlm:xmlId="DLM550927" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Civil Defence Emergency Management Act 2002</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="106218" atidlm:sourceXmlId="DLM550927" atidlm:targetKey="843207" atidlm:targetXmlId="DLM149788" atidlm:targetName="Civil Defence Emergency Management Act 2002" atidlm:sourceName="DLM550927" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM149788.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.</text></para></pursuant></front><contents><heading xml:lang="en-NZ">Contents</heading><toc></toc></contents><body id="DLM189386" prov-type="regulation" xml:lang="en-NZ"><prov id="DLM189387" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>These regulations are the Civil Defence Emergency Management Regulations 2003.</text></para></subprov></prov.body></prov><prov id="DLM189388" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>These regulations come into force on 1 June 2003.</text></para></subprov></prov.body></prov><prov id="DLM189389" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>In these regulations, unless the context otherwise requires, Act means the <citation jurisdiction="nz"><atidlm:link atidlm:key="103551" atidlm:branchLabel="_NOVERSION_" atidlm:name="Civil Defence Emergency Management Act 2002" atidlm:xmlId="DLM550928" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Civil Defence Emergency Management Act 2002</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="106219" atidlm:sourceXmlId="DLM550928" atidlm:targetKey="843207" atidlm:targetXmlId="DLM149788" atidlm:targetName="Civil Defence Emergency Management Act 2002" atidlm:sourceName="DLM550928" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM149788.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[3]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Interpretation" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="3" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</text></para></subprov></prov.body></prov><prov id="DLM189390" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Civil defence logo</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The form and specifications of the civil defence logo are set out in <citation jurisdiction="nz">Schedule <atidlm:link atidlm:key="103552" atidlm:branchLabel="_NOVERSION_" atidlm:name="schedule 1 Form of civil defence logo" atidlm:xmlId="DLM550929" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>1</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106220" atidlm:sourceXmlId="DLM550929" atidlm:targetKey="3611404" atidlm:targetXmlId="DLM189393" atidlm:targetName="schedule 1 Form of civil defence logo" atidlm:sourceName="DLM550929" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189393.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[4]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Civil defence logo" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="4" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The civil defence logo may only be used for the purposes of the Act by—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the responsible department; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>Civil Defence Emergency Management Groups; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ"><text>local authorities; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ"><text>persons authorised for the purpose by the responsible department, a Civil Defence Emergency Management Group, or a local authority.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>A person commits an offence if that person—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>uses the civil defence logo without authorisation; or</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>conceals, removes, alters, defaces, or obliterates a civil defence logo.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>A person who commits an offence under <citation jurisdiction="nz">subclause <atidlm:link atidlm:key="103553" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 4" atidlm:xmlId="DLM550930" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>(3)</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106221" atidlm:sourceXmlId="DLM550930" atidlm:targetKey="3610805" atidlm:targetXmlId="DLM189390" atidlm:targetName="prov 4" atidlm:sourceName="DLM550930" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[4]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Civil defence logo" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="4" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation> is liable on summary conviction to a fine not exceeding $500.</text></para></subprov></prov.body></prov><prov id="DLM189391" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Form of search warrant</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>A search warrant issued under <citation jurisdiction="nz">section <atidlm:link atidlm:key="103554" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 78" atidlm:xmlId="DLM550931" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>78</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="extref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106222" atidlm:sourceXmlId="DLM550931" atidlm:targetKey="846404" atidlm:targetXmlId="DLM150791" atidlm:targetName="prov 78" atidlm:sourceName="DLM550931" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM150786.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[5]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of search warrant" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="5" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of the Act</citation> must be in <citation jurisdiction="nz">form <atidlm:link atidlm:key="103555" atidlm:branchLabel="_NOVERSION_" atidlm:name="form 1 Search warrant to enter premises and obtain information in urgent cases" atidlm:xmlId="DLM550932" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>1</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106223" atidlm:sourceXmlId="DLM550932" atidlm:targetKey="3611803" atidlm:targetXmlId="DLM189399" atidlm:targetName="form 1 Search warrant to enter premises and obtain information in urgent cases" atidlm:sourceName="DLM550932" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189398.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[5]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of search warrant" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="5" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of Schedule 2</citation>.</text></para></subprov></prov.body></prov><prov id="DLM189392" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Form of declarations of emergency</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>A declaration of a state of national emergency must be in <citation jurisdiction="nz">form <atidlm:link atidlm:key="103556" atidlm:branchLabel="_NOVERSION_" atidlm:name="form 2 Declaration of state of national emergency" atidlm:xmlId="DLM550933" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>2</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106224" atidlm:sourceXmlId="DLM550933" atidlm:targetKey="3611805" atidlm:targetXmlId="DLM189702" atidlm:targetName="form 2 Declaration of state of national emergency" atidlm:sourceName="DLM550933" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189398.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[6]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of declarations of emergency" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="6" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of Schedule 2</citation>.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>A declaration of a state of local emergency must be in <citation jurisdiction="nz">form <atidlm:link atidlm:key="103557" atidlm:branchLabel="_NOVERSION_" atidlm:name="form 3 Declaration of state of local emergency" atidlm:xmlId="DLM550934" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>3</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106225" atidlm:sourceXmlId="DLM550934" atidlm:targetKey="3611807" atidlm:targetXmlId="DLM189704" atidlm:targetName="form 3 Declaration of state of local emergency" atidlm:sourceName="DLM550934" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189398.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[6]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of declarations of emergency" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="6" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of Schedule 2</citation>.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text>A declaration extending a state of emergency must be in <citation jurisdiction="nz">form <atidlm:link atidlm:key="103558" atidlm:branchLabel="_NOVERSION_" atidlm:name="form 4 Declaration extending state of emergency" atidlm:xmlId="DLM550935" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>4</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106226" atidlm:sourceXmlId="DLM550935" atidlm:targetKey="3611809" atidlm:targetXmlId="DLM189706" atidlm:targetName="form 4 Declaration extending state of emergency" atidlm:sourceName="DLM550935" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189398.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[6]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of declarations of emergency" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="6" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of Schedule 2</citation>.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><para xml:lang="en-NZ"><text>A declaration terminating a state of emergency must be in <citation jurisdiction="nz">form <atidlm:link atidlm:key="103559" atidlm:branchLabel="_NOVERSION_" atidlm:name="form 5 Declaration terminating state of emergency" atidlm:xmlId="DLM550936" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>5</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106227" atidlm:sourceXmlId="DLM550936" atidlm:targetKey="3611811" atidlm:targetXmlId="DLM189708" atidlm:targetName="form 5 Declaration terminating state of emergency" atidlm:sourceName="DLM550936" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189398.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/body[1]/prov[6]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of declarations of emergency" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="6" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of Schedule 2</citation>.</text></para></subprov></prov.body></prov></body><schedule.group xml:lang="en-NZ"><schedule id="DLM189393" in.amend="false" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-04" date.first.valid="2007-09-04" gazette-only="no" imperial="no" date.gazetted="2003-05-02" sr.no="89" stage="reprint" year="2003" sr.type="regulation"><label auto.number="no" denominator="yes">1</label><empowering-prov><citation jurisdiction="nz">r <atidlm:link atidlm:key="103561" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 4" atidlm:parentFolderId="/NZ/NZReg/C/Civil Defence Emergency Management Regulations 2003" atidlm:xmlId="DLM550938" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>4</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106229" atidlm:sourceXmlId="DLM550938" atidlm:targetKey="3610805" atidlm:targetXmlId="DLM189390" atidlm:targetName="prov 4" atidlm:sourceName="DLM550938" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189393.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="schedule" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/schedule.group[1]/schedule[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="schedule" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Form of civil defence logo" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="1" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation></empowering-prov><heading xml:lang="en-NZ">Form of civil defence logo</heading><schedule.misc><para xml:lang="en-NZ"><graphic border="no" id="DLM189394" scaletofit="0" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.1_GPH.11_V1.svg"></graphic></para><prov id="DLM189395" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Design</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The civil defence logo,-</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>if colour is used, is a yellow triangle in a blue circle, with the letters CD in blue inside the triangle and the words CIVIL DEFENCE in yellow below the triangle; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>if colour is not used, is a white triangle in a black circle, with the letters CD in black inside the triangle and the words CIVIL DEFENCE in white below the triangle.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM189396" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Colours</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The colours to be used in printed materials are—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>printing manufacturers' standard blue: PMS Pantone 294; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>printing manufacturers' standard yellow: PMS Process Yellow.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM189397" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Paint materials</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The colours to be used in painted materials must match the specifications in <citation jurisdiction="nz">clause <atidlm:link atidlm:key="103562" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 2" atidlm:xmlId="DLM550939" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>2</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="106230" atidlm:sourceXmlId="DLM550939" atidlm:targetKey="3611402" atidlm:targetXmlId="DLM189396" atidlm:targetName="prov 2" atidlm:sourceName="DLM550939" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189393.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189393.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/schedule.group[1]/schedule[1]/schedule.misc[1]/prov[3]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="prov" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Paint materials" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="3" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</text></para></subprov></prov.body></prov></schedule.misc></schedule><schedule id="DLM189398" in.amend="false" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-04" date.first.valid="2007-09-04" gazette-only="no" imperial="no" date.gazetted="2003-05-02" sr.no="89" stage="reprint" year="2003" sr.type="regulation"><label auto.number="no" denominator="yes">2</label><empowering-prov>rr 5, 6</empowering-prov><heading xml:lang="en-NZ">Forms</heading><schedule.forms><form id="DLM189399" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Search warrant to enter premises and obtain information in urgent cases</heading><form.body><para xml:lang="en-NZ"><graphic border="no" id="DLM189700" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.1_GPH.5_V1.svg"></graphic></para><para xml:lang="en-NZ"><graphic border="no" id="DLM189701" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.1_GPH.6_V1.svg"></graphic></para></form.body></form><form id="DLM189702" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Declaration of state of national emergency</heading><form.body><para xml:lang="en-NZ"><graphic border="no" id="DLM189703" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.2_GPH.7_V1.svg"></graphic></para></form.body></form><form id="DLM189704" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Declaration of state of local emergency</heading><form.body><para xml:lang="en-NZ"><graphic border="no" id="DLM189705" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.3_GPH.8_V1.svg"></graphic></para></form.body></form><form id="DLM189706" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Declaration extending state of emergency</heading><form.body><para xml:lang="en-NZ"><graphic border="no" id="DLM189707" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.4_GPH.9_V1.svg"></graphic></para></form.body></form><form id="DLM189708" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Declaration terminating state of emergency</heading><form.body><para xml:lang="en-NZ"><graphic border="no" id="DLM189709" scaletofit="1" xml:lang="en-NZ" fileref="images/REG_NZL_PUB.2003_089_END_SCH.2_FRM.5_GPH.10_V1.svg"></graphic></para></form.body></form></schedule.forms></schedule></schedule.group><end id="DLM189710" xml:lang="en-NZ"><signature-block><para xml:lang="en-NZ"><text>Diane Wilderspin,</text></para><para xml:lang="en-NZ"><text>Acting for Clerk of the Executive Council.</text></para></signature-block><explnote id="DLM189711" in.amend="false" xml:lang="en-NZ" irdnumbering="no" rule-before="yes" rule-after="yes" date.as.at="2007-09-04" date.first.valid="2007-09-04" gazette-only="no" imperial="no" date.gazetted="2003-05-02" sr.no="89" stage="reprint" year="2003" sr.type="regulation"><heading xml:lang="en-NZ">Explanatory note</heading><para xml:lang="en-NZ"><text>This note is not part of the regulations, but is intended to indicate their general effect.</text></para><para xml:lang="en-NZ"><text>These regulations, which come into force on 1 June 2003, prescribe—</text><list xml:lang="en-NZ"><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>the form and specifications of the civil defence logo; and</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>the form of a search warrant to enter premises and obtain information in urgent cases; and</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>the forms for declarations of a state of national or local emergency; and</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>forms for the extension and termination of a state of emergency.</text></para></item></list></para></explnote><promulgation><issue-authority>Issued under the authority of the <citation jurisdiction="nz"><atidlm:link atidlm:key="103560" atidlm:branchLabel="_NOVERSION_" atidlm:name="Acts and Regulations Publication Act 1989" atidlm:xmlId="DLM550937" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Acts and Regulations Publication Act 1989</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="106228" atidlm:sourceXmlId="DLM550937" atidlm:targetKey="1045212" atidlm:targetXmlId="DLM195097" atidlm:targetName="Acts and Regulations Publication Act 1989" atidlm:sourceName="DLM550937" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM195097.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM189383.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/end[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM189383" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="89" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Civil Defence Emergency Management Regulations 2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2003" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</issue-authority><gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 2 May 2003.</gazette-date></promulgation></end></regulation>
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM189383" in.amend="false" irdnumbering="no" year.imprint="2009" xml:lang="en-NZ" date.as.at="2008-10-01" date.first.valid="2003-06-01" gazette-only="no" imperial="no" date.gazetted="2003-05-02" date.signed="2003-04-28" sr.no="89" stage="reprint" year="2003" sr.type="regulation">
+<cover id="DLM189384">
+<reprint-date>2008-10-01</reprint-date>
+<title>Civil Defence Emergency Management Regulations 2003</title>
+<gg>Rt Hon Dame Sian Elias, Administrator of the Government</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At Wellington this 28th day of April 2003</made.at>
+<made.present>Present:<brk/>Her Excellency the Administrator of the
+Government in Council</made.present>
+</made>
+<cover.reprint-note><para><text>Changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in this reprint.</text>
+</para><para><text>A general outline of these changes is set out in
+the notes at the end of this reprint, together with other explanatory
+material about this reprint.</text></para>
+<admin-office>These regulations are administered by the <ministry>Ministry of Civil Defence and Emergency Management</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM189385">
+<pursuant>
+<para><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM151435">section 115</extref> of the Civil Defence Emergency
+Management Act 2002</citation>, Her Excellency the Administrator of
+the Government, acting on the advice and with the consent of the Executive
+Council, makes the following regulations.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading>Contents</heading>
+<toc/></contents>
+<body id="DLM189386" prov-type="regulation">
+<heading>Regulations</heading>
+<prov id="DLM189387" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">1</label><heading>Title</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>These regulations are the Civil Defence Emergency Management Regulations
+2003.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189388" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">2</label><heading>Commencement</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>These regulations come into force on 1 June 2003.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189389" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">3</label><heading>Interpretation</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>In these regulations, unless the context otherwise requires, <def-term id="DLM2262108">Act</def-term> means the <citation jurisdiction="nz"><leg-title href="DLM149788">Civil Defence Emergency Management Act 2002</leg-title></citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189390" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">4</label><heading>Civil
+defence logo</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">1</label><para><text>The form and specifications of the civil defence logo are set out
+in <citation jurisdiction="nz"><intref href="DLM189393">Schedule 1</intref></citation>.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">2</label><para><text>The civil defence logo may only be used for the purposes of the Act
+by—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>the responsible department; or</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>Civil Defence Emergency Management Groups; or</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>local authorities; or</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>persons authorised for the purpose by the responsible
+department, a Civil Defence Emergency Management Group, or a local
+authority.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">3</label><para><text>A person commits an offence if that person—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>uses the civil defence logo without authorisation; or</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>conceals, removes, alters, defaces, or obliterates a civil
+defence logo.</text></para></label-para>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">4</label><para><text>A person who commits an offence under subclause (3) is liable on
+summary conviction to a fine not exceeding $500.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189391" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">5</label><heading>Form of
+search warrant</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>A search warrant issued under <citation jurisdiction="nz"><extref href="DLM150791">section 78</extref> of the Act</citation> must
+be in <citation jurisdiction="nz"><intref href="DLM189399">form 1</intref> of Schedule 2</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189392" toc="yes" irdnumbering="no" skeleton="no">
+<label auto.number="no" denominator="yes">6</label><heading>Form of
+declarations of emergency</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">1</label><para><text>A declaration of a state of national emergency must be in <citation jurisdiction="nz"><intref href="DLM189702">form 2</intref> of Schedule 2</citation>.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">2</label><para><text>A declaration of a state of local emergency must be in <citation jurisdiction="nz"><intref href="DLM189704">form 3</intref> of Schedule 2</citation>.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">3</label><para><text>A declaration extending a state of emergency must be in <citation jurisdiction="nz"><intref href="DLM189706">form 4</intref> of Schedule 2</citation>.</text>
+</para></subprov>
+<subprov skeleton="no"><label auto.number="no" denominator="yes">4</label><para><text>A declaration terminating a state of emergency must be in <citation jurisdiction="nz"><intref href="DLM189708">form 5</intref> of Schedule 2</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
 
+<schedule.group>
+<schedule id="DLM189393" in.amend="false" prov-type="clause" schedule.heading.continue="no" type="schedule" irdnumbering="no" toc="yes" date.as.at="2008-10-01" date.first.valid="2003-06-01" gazette-only="no" imperial="no" date.gazetted="2003-05-02" date.signed="2003-04-28" sr.no="89" stage="reprint" year="2003" sr.type="regulation"><label auto.number="no" denominator="yes">1</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM189390">r 4</intref></citation></empowering-prov>
+<heading>Form of civil defence logo</heading>
+<schedule.misc><para>
+<graphic border="no" id="DLM189394" scaletofit="0" fileref="images/REG_NZL_PUB.2003_089_END_SCH.1_GPH.11_V1.svg"/>
+</para>
+<prov id="DLM189395" toc="yes" irdnumbering="no" skeleton="no"><label auto.number="no" denominator="yes">1</label>
+<heading>Design</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>The civil defence logo,—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>if colour is used, is a yellow triangle in a blue circle,
+with the letters CD in blue inside the triangle and the words CIVIL
+DEFENCE in yellow below the triangle; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>if colour is not used, is a white triangle in a black
+circle, with the letters CD in black inside the triangle and the words
+CIVIL DEFENCE in white below the triangle.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189396" toc="yes" irdnumbering="no" skeleton="no"><label auto.number="no" denominator="yes">2</label>
+<heading>Colours</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>The colours to be used in printed materials are—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>printing manufacturers’ standard blue: PMS Pantone
+294; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>printing manufacturers’ standard yellow: PMS Process
+Yellow.</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM189397" toc="yes" irdnumbering="no" skeleton="no"><label auto.number="no" denominator="yes">3</label>
+<heading>Paint materials</heading>
+<prov.body>
+<subprov skeleton="no"><label auto.number="no" denominator="no"/><para><text>The colours to be used in painted materials must match the specifications
+in <citation jurisdiction="nz"><intref href="DLM189396">clause 2</intref></citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</schedule.misc>
+</schedule>
+<schedule id="DLM189398" in.amend="false" prov-type="clause" schedule.heading.continue="no" type="schedule" irdnumbering="no" toc="yes" date.as.at="2008-10-01" date.first.valid="2003-06-01" gazette-only="no" imperial="no" date.gazetted="2003-05-02" date.signed="2003-04-28" sr.no="89" stage="reprint" year="2003" sr.type="regulation">
+
+<label auto.number="no" denominator="yes">2</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM189391">rr 5</intref>, <intref href="DLM189392">6</intref></citation></empowering-prov>
+<heading>Forms</heading>
+<schedule.forms>
+<form id="DLM189399" toc="yes"><label auto.number="no" denominator="yes">1</label>
+<heading>Search warrant to enter premises and obtain information in
+urgent cases</heading>
+<authorisation><citation jurisdiction="nz"><extref href="DLM150791">Section 78</extref>, Civil Defence Emergency Management
+Act 2002</citation></authorisation>
+<form.body><para>
+<label-para skeleton="no"><label auto.number="no" denominator="no"><emphasis style="bold">To</emphasis></label>
+<para><text>*[<emphasis style="italic">full name</emphasis>], a <insertwords>constable</insertwords></text></para>
+<para><text><emphasis style="bold-italic">or</emphasis></text></para>
+<para><text>*any <insertwords>constable</insertwords></text></para>
+<para><text><emphasis style="bold-italic">or</emphasis></text></para>
+<para><text>*any class of <insertwords>constables</insertwords></text>
+</para>
+</label-para>
+</para><para><text>I am satisfied on oath that—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="no">(a)</label>
+<para><text>*a state of emergency is in force in [<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or
+the name of the area of New Zealand, Civil Defence Emergency Management
+Group area, district, or ward</emphasis>]</text></para>
+<para><text><emphasis style="bold-italic">or</emphasis></text></para>
+<para><text>*the Director under the <citation jurisdiction="nz"><extref href="DLM149788">Civil Defence Emergency Management Act 2002</extref></citation> considers that an
+imminent threat of an emergency exists in [<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or the name of the
+area of New Zealand, Civil Defence Emergency Management Group area,
+district, or ward</emphasis>]</text></para>
+<para><text><emphasis style="bold-italic">or</emphasis></text></para>
+<para><text>*a Controller under the <citation jurisdiction="nz"><extref href="DLM149788">Civil Defence Emergency Management Act 2002</extref></citation> considers that an
+imminent threat of an emergency exists in [<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or the name of the
+area of New Zealand, Civil Defence Emergency Management Group area,
+district, or ward</emphasis>]</text></para>
+<para><text><emphasis style="bold-italic">or</emphasis></text></para>
+<para><text>*a person authorised by a Civil Defence Emergency Management
+Group considers that an imminent threat of an emergency exists in
+[<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or the name of the area of New Zealand, Civil Defence Emergency
+Management Group area, district, or ward</emphasis>]; and</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="no">(b)</label>
+<para><text>in or on [<emphasis style="italic">give particulars of
+the premises, not being a dwellinghouse</emphasis>] there is information
+and—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>the information is urgently required to prevent or limit
+the extent of the emergency; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>the person in possession of the information has refused
+to provide the information.</text></para></label-para>
+</para></label-para>
+</para><para><text>*Delete if inapplicable.</text></para><para><text/></para><para><text>This warrant authorises you, within 10 days
+from its date of issue,—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label>
+<para><text>to enter and search the premises stated above at any time
+by day or night during the currency of the warrant; and</text></para>
+</label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">b</label>
+<para><text>to use any assistance that may be reasonable in the circumstances
+for the purposes of the entry and search; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">c</label>
+<para><text>to use any force that is reasonable in the circumstances
+for the purposes of effecting entry, and for breaking open anything
+in or on the premises searched; and</text></para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">d</label>
+<para><text>to search for and seize information and, for that purpose,—</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">i</label>
+<para><text>to take copies or extracts of any document; and</text>
+</para></label-para>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">ii</label>
+<para><text>to require any person who has a document in his or her
+possession, or under his or her control, to reproduce, or assist the
+person executing the warrant to reproduce, any information recorded
+or stored in the document in a usable form.</text></para></label-para>
+</para></label-para>
+</para><para><text>This warrant is issued subject to the following
+special conditions: [<emphasis style="italic">set out any special
+conditions specified by the person issuing the warrant; if none, state <quote.in quote="1">None specified</quote.in></emphasis>].</text></para><para>
+<text>Issued at [<emphasis style="italic">place</emphasis>], [<emphasis style="italic">date</emphasis>].</text></para><signature-block>
+<sig.officer align="left"><field fill="dot" fill-length="40"/><brk/>District Court Judge</sig.officer>
+<para>
+<notes><history>
+<history-note id="DLM2262120"><amended-provision>Schedule 2 form 1</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 October 2008</amendment-date>, pursuant to <amending-provision href="DLM1102349">section 116(a)(ii)</amending-provision> of the <amending-leg>Policing
+Act 2008</amending-leg> (2008 No 72).</history-note>
+</history></notes>
+</para></signature-block>
+
+</form.body>
+</form>
+
+<form id="DLM189702" toc="yes"><label auto.number="no" denominator="yes">2</label>
+<heading>Declaration of state of national emergency</heading>
+<form.body><para><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM150776">section 66</extref> of the Civil Defence Emergency
+Management Act 2002</citation>, I, [<emphasis style="italic">full
+name</emphasis>], declare that a state of national emergency exists
+over the whole of New Zealand (<emphasis style="italic">or</emphasis> a state of national emergency exists over [<emphasis style="italic">names of areas or districts</emphasis>]).</text></para><para><text>This state of national emergency comes into force on the date of
+this declaration (<emphasis style="italic">or</emphasis> comes into
+force on [<emphasis style="italic">specify later date</emphasis>]).</text>
+</para><para><text>This state of national emergency expires on [<emphasis style="italic">date</emphasis>] or with the commencement of the seventh
+day after the date on which this declaration was declared, whichever
+is the earliest.</text></para><para><text>Declared by:</text></para>
+<para><text>Designation:</text></para><para><text>Time and date of
+declaration:</text></para></form.body>
+</form>
+<form id="DLM189704" toc="yes"><label auto.number="no" denominator="yes">3</label>
+<heading>Declaration of state of local emergency</heading>
+<form.body><para><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM150779">section 68</extref> of the Civil Defence Emergency
+Management Act 2002</citation>, I, [<emphasis style="italic">full
+name</emphasis>], declare that a state of local emergency exists in
+[<emphasis style="italic">name of the Civil Defence Emergency Management
+Group area, district, or ward</emphasis>].</text></para><para><text>This state of local emergency comes into force on the date of this
+declaration (<emphasis style="italic">or</emphasis> comes into force
+on [<emphasis style="italic">specify later date</emphasis>]).</text>
+</para><para><text>This state of local emergency expires on [<emphasis style="italic">date</emphasis>] or with the commencement of the seventh
+day after the date on which this declaration was declared, whichever
+is the earliest.</text></para><para><text>Declared by:</text></para>
+<para><text>Designation:</text></para><para><text>Time and date of
+declaration:</text></para></form.body>
+</form>
+
+<form id="DLM189706" toc="yes"><label auto.number="no" denominator="yes">4</label>
+<heading>Declaration extending state of emergency</heading>
+<form.body><para><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM150783">section 71</extref> of the Civil Defence Emergency
+Management Act 2002</citation>, I, [<emphasis style="italic">full
+name</emphasis>], extend the state of national (<emphasis style="italic">or</emphasis> local) emergency declared in respect of [<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or
+the areas or districts over which the state of emergency exists</emphasis>] on [<emphasis style="italic">date</emphasis>] until [<emphasis style="italic">specify the time and date, which must not be later
+than the commencement of the seventh day after the date of this declaration</emphasis>].</text></para><para><text>Declared by:</text></para><para><text>Designation:</text></para><para><text>Time and date of declaration:</text>
+</para></form.body>
+</form>
+<form id="DLM189708" toc="yes"><label auto.number="no" denominator="yes">5</label>
+<heading>Declaration terminating state of emergency</heading>
+<form.body><para><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM150784">section 72</extref> of the Civil Defence Emergency
+Management Act 2002</citation>, I, [<emphasis style="italic">full
+name</emphasis>], terminate the state of national (<emphasis style="italic">or</emphasis> local) emergency declared in respect
+of [<emphasis style="italic">state <quote.in quote="1">New Zealand</quote.in> or the areas, districts, or wards over which the state of emergency
+existed</emphasis>] on [<emphasis style="italic">date</emphasis>].</text>
+</para><para><text>The termination of the state of national (<emphasis style="italic">or</emphasis> local) emergency takes effect from [<emphasis style="italic">date</emphasis>].</text></para><para><text>Declared
+by:</text></para><para><text>Designation:</text></para><para><text>Time and date of declaration:</text></para></form.body>
+</form>
+</schedule.forms>
+</schedule>
+</schedule.group>
+<end id="DLM189710"><signature-block>
+<sig.officer align="right">Diane Wilderspin,<brk/>Acting for Clerk
+of the Executive Council.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 2 May 2003.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2262109">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Civil Defence Emergency Management
+Regulations 2003. The reprint incorporates all the amendments to the
+regulations as at 1 October 2008, as specified in the list of
+amendments at the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref> of the Acts and Regulations
+Publication Act 1989</citation>, reprints are presumed to correctly
+state, as at the date of the reprint, the law enacted by the principal
+enactment and by the amendments to that enactment. This presumption
+applies even though editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> have been made in the reprint.</text>
+</para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of Acts and Ordinances
+and Statutory Regulations and Deemed Regulations in Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> authorises the making of editorial
+changes in a reprint as set out in <citation jurisdiction="nz"><extref href="DLM195468">sections 17D</extref> and <extref href="DLM195470">17E</extref></citation> of that Act so that,
+to the extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation>, all legislation reprinted after 1 January
+2000 is in the new format for legislation and reflects current drafting
+practice at the time of the reprint.</text></para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
+Publication Act 1989</citation> are set out below, and they have been
+applied, where relevant, in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most recent first)</heading>
+<reprint.amend><citation jurisdiction="nz">Policing Act 2008 (2008
+No 72): <amending-provision href="DLM1102349">section 116(a)(ii)</amending-provision></citation></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
