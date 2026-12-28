@@ -35,40 +35,58 @@ If the site doesn't have an image, the text shows `[Image: …]` in its place. E
 
 ## The scheduled job
 
-The container does one update and exits, so any scheduler can start it.
+The container does one update, pushes it and exits, so any scheduler can start it. These steps are for a Linux host with Docker. Run them as root, because they put the secrets in `/etc/nzleg`.
+
+Push the repository to GitHub first. If the job finds an empty one, it starts the whole download again, which takes days.
+
+**1. Make a deploy key.** It works for this repository only.
+
+```bash
+install -d -m 755 /etc/nzleg
+ssh-keygen -t ed25519 -N '' -C nzleg -f /etc/nzleg/deploy_key
+chown 1000 /etc/nzleg/deploy_key
+```
+
+Add the contents of `/etc/nzleg/deploy_key.pub` on GitHub under Settings → Deploy keys, and tick "Allow write access". The program runs as user 1000 in the container, so that user has to own the private key.
+
+**2. Write the settings** to `/etc/nzleg/env`, and run `chmod 600` on it.
+
+```
+LEGISLATION_API_KEY=your-key
+REMOTE=git@github.com:joshmcarthur/nz-legislation.git
+```
+
+**3. Build the image** from a checkout of this branch. Do this again whenever the program changes, because the job doesn't update itself.
 
 ```bash
 docker build --build-arg CODE_COMMIT="$(git rev-parse HEAD)" -t nzleg .
 ```
 
+**4. Run it once** and check that it ends without an error. The first run clones the repository to the `nzleg` volume, and later runs only fetch what changed.
+
 ```bash
-docker run --rm -v nzleg:/data -e LEGISLATION_API_KEY -e REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git nzleg
+docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg
 ```
 
-In cron, a daily run at 5 am looks like `0 5 * * * docker run --rm …`.
+**5. Run it each day** from `/etc/cron.d/nzleg`. Cron uses the host's time zone. The fixed `--name` stops a second job from starting while one is running.
 
-`REMOTE` needs write access to this repository only. A deploy key works too, if you mount it and use an SSH address. Don't let two jobs run at once.
+```
+23 5 * * * root docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg >> /var/log/nzleg.log 2>&1 && curl -fsS -o /dev/null https://monitor.example/your-check
+```
 
-### On GitHub Actions
+The `curl` at the end is optional. It tells a monitoring service that the run worked, and the service can warn you when the requests stop. A missed day loses nothing, since the next run collects every version it missed.
 
-GitHub only runs schedules from the default branch, so the build puts [`update.yml`](src/nzleg/main/update.yml) on `main`. It runs this container at 5:23 am New Zealand time each day, and you can also start it from the Actions tab. It needs two repository secrets:
+In a trial with two cores, a run took under three minutes and 1.5 GB of memory. Allow a few gigabytes of disk for the volume.
 
-| Secret | Value |
-| --- | --- |
-| `LEGISLATION_API_KEY` | The developer API key |
-| `HEARTBEAT_URL` | Optional. An address from a monitoring service, which gets a request after each run that works. |
-
-GitHub turns off schedules in a public repository after 60 days without activity, and a schedule that has stopped can't report that itself. The monitor can, because the requests stop. A pause loses nothing, since the next run collects every version it missed.
-
-The build only adds `update.yml` if `main` doesn't have one, because GitHub refuses a push from a workflow that changes a workflow. To change it later, commit to `main` yourself and copy the change here.
+You can use a token in place of the key: set `REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git` and leave out the `deploy_key` mount. The token needs write access to this repository's contents and nothing else.
 
 ### If the site blocks the job
 
-The website and the API are behind a firewall, and cloud addresses such as GitHub's are more likely to be blocked. The job treats two 403 or 429 answers to the same request, five minutes apart, as a block, and a challenge page as a block straight away. The API's own 429 means the daily calls have run out, which isn't an error.
+The website is behind a firewall that turns away some cloud addresses. On 29 December 2026 it challenged every request from GitHub Actions, so the job can't run there. The API accepted the same machines, but it only links to the XML on the website. Try a new host before you rely on it: `curl -sSI https://www.legislation.govt.nz/act/public/1977/61/en/2026-06-06.xml` should answer 200, not 202 or 403.
+
+The job treats two 403 or 429 answers to the same request, five minutes apart, as a block, and a challenge page as a block straight away. The API's own 429 means the daily calls have run out, which isn't an error.
 
 After a block the job pushes what it has on `xml`, leaves `main` and `guide` alone, and fails with exit code 75. If only some files failed, it builds and pushes as usual and then fails with the same code. Files that the site lists but doesn't have (404) don't count as failures.
-
-If GitHub stays blocked, run the same container somewhere else. It still pushes here.
 
 ## Test it
 
