@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<act id="DLM348342" in.amend="false" instructing.office="Inland Revenue" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" date.first.valid="2007-09-18" stage="reprint" year="1994" prospective.consolidation="F">
-<cover id="DLM348343"><reprint-date>2010-04-01</reprint-date><title xml:lang="en-NZ">Tax Administration Act 1994</title><assent>1994-12-20</assent>
+<act id="DLM348342" in.amend="false" instructing.office="Inland Revenue" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" date.first.valid="2007-09-18" stage="reprint" year="1994" prospective.consolidation="F">
+<cover id="DLM348343"><reprint-date>2010-05-28</reprint-date><title xml:lang="en-NZ">Tax Administration Act 1994</title><assent>1994-12-20</assent>
 <cover.reprint-note>
 
 <para xml:lang="en-NZ"><text>Changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref> of the Acts and Regulations
@@ -28,9 +28,9 @@ Tax Act 1994</citation>.</text></para></subprov></prov.body><notes>
 <history><history-note id="DLM348348"><amended-provision>Section 1(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
 Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM348349"><amended-provision>Section 1(3)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>10 April 1995</amendment-date>, by section (2) of the <amending-leg>Tax Administration Amendment Act 1995</amending-leg> (1995 No 24).</history-note>
 </history></notes></prov>
-<part id="DLM348350" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Purpose and construction</heading><prov id="DLM348351" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Purpose of Act</heading>
-<prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
-<text>The purpose
+<part id="DLM348350" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Purpose and construction</heading><prov id="DLM348351" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Purpose of Act</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
+<para xml:lang="en-NZ"><text>The purpose
 of this Act is to re-enact the administrative provisions contained
 in the <citation jurisdiction="nz">Income Tax Act 1976</citation> and
 the <citation jurisdiction="nz">Inland Revenue Department Act 1974</citation> in a reorganised form.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
@@ -1921,7 +1921,9 @@ Taxation for Australia of a tax imposed by the Commonwealth of Australia.</text>
 (Urgent Measures) Act 2005</amending-leg> (2005 No 121).</history-note>
 <history-note id="DLM1253848"><amended-provision>Section 4B(1)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by section ZA 2(1) of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 </history></notes></prov></part>
-<part id="DLM350132" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commissioner and Department</heading><prov id="DLM350133" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Inland Revenue Department</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>There shall
+<part id="DLM350132" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commissioner and Department</heading><prov id="DLM350133" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Inland Revenue Department</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>There shall
 continue to be a Department of State, to be known as the Inland Revenue
 Department, which shall be the same Department as the Inland Revenue
 Department continued under the <citation jurisdiction="nz">Inland
@@ -2271,7 +2273,10 @@ Revenue Acts during the financial year.</text></para></subprov><subprov skeleton
 report shall be laid before Parliament as soon as practicable after
 it has been received by the Minister.</text></para></subprov>
 </prov.body><cf><citation jurisdiction="nz">1974 No 133 s 22</citation></cf></prov></part>
-<part id="DLM350169" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">2A</label><heading xml:lang="en-NZ">Taxpayer's tax obligations</heading><notes><history><history-note id="DLM350170"><amended-provision>Part 2A</amended-provision>: <amending-operation>inserted</amending-operation> by <amending-provision href="DLM392958">section 6</amending-provision> of the <amending-leg>Tax Administration
+<part id="DLM350169" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">2A</label><heading xml:lang="en-NZ">Taxpayer's tax obligations</heading><notes><history>
+<history-note id="DLM350170"><amended-provision>Part
+2A</amended-provision>: <amending-operation>inserted</amending-operation> by <amending-provision href="DLM392958">section 6</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes><prov id="DLM350171" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">15A</label><heading xml:lang="en-NZ">Purpose of this Part</heading>
 <prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The purpose
@@ -2324,7 +2329,7 @@ Matters) Act 2001</amending-leg> (2001 No 4).</history-note>
 (Simplification and Other Remedial Matters) Act 1998</amending-leg> (1998 No 101).</history-note><history-note id="DLM350178"><amended-provision>Section 15B(h)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
 Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM350179"><amended-provision>Section 15B(i)</amended-provision>: <amending-operation>inserted</amending-operation> by <amending-provision href="DLM431928">section 5(1)</amending-provision> of the <amending-leg>Taxation
 (Simplification and Other Remedial Matters) Act 1998</amending-leg> (1998 No 101).</history-note></history></notes></prov></part>
-<part id="DLM1253850" in.amend="false" irdnumbering="no" toc="yes" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">2B</label><heading>Intermediaries
+<part id="DLM1253850" in.amend="false" irdnumbering="no" toc="yes" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">2B</label><heading>Intermediaries
 for PAYE, provisional tax, and resident passive
 income</heading><notes><history><history-note id="DLM2459375"><amended-provision>Part 2B</amended-provision>: <amending-operation>substituted</amending-operation> (with effect
 on 1 April 2008), on <amendment-date>6 October 2009</amendment-date>, by <amending-provision href="DLM2001100">section 598(1)</amending-provision> of the <amending-leg>Taxation
@@ -2791,7 +2796,9 @@ on 1 April 2008), on <amendment-date>6 October 2009</amendment-date>, by <amendi
 (International Taxation, Life Insurance, and Remedial Matters) Act
 2009</amending-leg> (2009 No 34).</history-note></history></notes>
 </prov></part>
-<part id="DLM350180" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Information, record-keeping, and returns</heading><crosshead id="DLM350181" toc="yes" xml:lang="en-NZ">Commissioner's
+<part id="DLM350180" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Information, record-keeping, and
+returns</heading><crosshead id="DLM350181" toc="yes" xml:lang="en-NZ">Commissioner's
 powers to obtain information</crosshead><prov id="DLM350182" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">16</label><heading xml:lang="en-NZ">Commissioner may access premises to obtain
 information</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ">
 <label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
@@ -5427,13 +5434,14 @@ No 109).</history-note><history-note id="DLM1263392"><amended-provision>Section 
 (Business Taxation and Remedial Matters) Act 2007</amending-leg> (2007
 No 109).</history-note></history></notes></prov><prov id="DLM350795" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">31B</label><heading xml:lang="en-NZ">Notification requirements for PIEs</heading><prov.body><subprov skeleton="no"><label auto.number="no" denominator="yes">1</label><para>
 <text>An entity choosing under <citation jurisdiction="nz"><extref href="DLM2888874">section HM 71</extref></citation> of the Income Tax
-Act 2007 to become a PIE must notify the Commissioner
-of the election. The notice must be in the prescribed electronic format.</text>
-</para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">2</label><para><text>A PIE choosing under <citation jurisdiction="nz"><extref href="DLM2888768">section HM 29</extref></citation> of that Act to cancel
-PIE status must notify the Commissioner of
-the election. The notice must be in the prescribed electronic format
-and be provided within 1 month of the cancellation of PIE status.</text>
-</para></subprov></prov.body><notes><history><history-note id="DLM2879825"><amended-provision>Section 31B</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>1 April 2010</amendment-date> (applying for the 2010–11
+Act 2007 to become a PIE must notify the Commissioner of the election.
+The notice must be in the prescribed electronic format.</text></para>
+</subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">2</label><para><text>A PIE choosing under <citation jurisdiction="nz"><extref href="DLM2888768">section HM 29</extref></citation> of that Act to cancel
+PIE status must notify the Commissioner of the election. The notice
+must be in the prescribed electronic format and be provided within
+1 month of the cancellation of PIE status.</text></para></subprov>
+</prov.body><notes><history><history-note id="DLM2879825"><amended-provision>Section 31B</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>1 April 2010</amendment-date> (applying
+for the 2010–11
 and later income years), by <amending-provision href="DLM1401613">section 613(1)</amending-provision> of the <amending-leg>Taxation
 (International Taxation, Life Insurance, and Remedial Matters) Act
 2009</amending-leg> (2009 No 34).</history-note></history></notes>
@@ -6068,20 +6076,19 @@ other than a taxpayer to
 whom <citation jurisdiction="nz"><intref href="DLM351039">section 33A</intref></citation> applies or a multi-rate
 PIE that calculates income tax using the exit calculation or quarterly
 calculation option under <citation jurisdiction="nz"><extref href="DLM2888801">sections HM 42</extref> and <extref href="DLM2888803">HM 43</extref></citation> of the Income Tax
-Act 2007, must furnish to the Commissioner a return
-of income in the prescribed form for the preceding tax year, together
-with such other particulars as may be prescribed.</text></para>
-</subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1B</label><para xml:lang="en-NZ"><text>In an income
+Act 2007, must furnish to the Commissioner a return of income in the
+prescribed form for the preceding tax year, together with such other
+particulars as may be prescribed.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1B</label><para xml:lang="en-NZ"><text>In an income
 year, a trust, society or institution to which <insertwords><citation jurisdiction="nz"><extref href="DLM1513269">section CW 41</extref> or <extref href="DLM1513271">CW 42</extref></citation> of the Income Tax
-Act 2007</insertwords> applies, may furnish to
-the Commissioner a return of income in the prescribed form for the <insertwords>preceding tax year</insertwords>, together with such other particulars
-as may be prescribed if the trust, society or institution receives
-a taxable Maori authority distribution.</text></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">1C</label><para>
+Act 2007</insertwords> applies, may furnish to the Commissioner a
+return of income in the prescribed form for the <insertwords>preceding
+tax year</insertwords>, together with such other particulars as may
+be prescribed if the trust, society or institution receives a taxable
+Maori authority distribution.</text></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">1C</label><para>
 <text>A multi-rate PIE or a proxy for an investor in the entity
 that calculates income tax using the exit calculation or quarterly
 calculation options under <citation jurisdiction="nz"><extref href="DLM2888801">sections HM 42</extref> and <extref href="DLM2888803">HM 43</extref></citation> of that Act must
-provide returns for which the entity is responsible
-under <citation jurisdiction="nz"><intref href="DLM351593">section 57B</intref></citation>.</text></para>
+provide returns for which the entity is responsible under <citation jurisdiction="nz"><intref href="DLM351593">section 57B</intref></citation>.</text></para>
 </subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>A return must
 contain a notice of the assessment required to be made under <citation jurisdiction="nz"><intref href="DLM354189">section 92</intref></citation>.</text></para>
 </subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Subsection (2)</citation> does not apply if <citation jurisdiction="nz">subsection (1B)</citation> applies.</text></para>
@@ -6564,10 +6571,9 @@ is made for the claimant and for the personal services; and</text>
 not exceed <insertwords>$14,000</insertwords> for the tax year; and</text>
 </para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">c</label><para xml:lang="en-NZ">
 <text>tax is withheld at the <insertwords>rate
-of 12.5% from</insertwords> the personal service rehabilitation payment;
-and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ">
-<label auto.number="no" denominator="yes">d</label><para xml:lang="en-NZ">
-<text>the person is not required to furnish
+of 10.5% or 12.5% from</insertwords> the personal service rehabilitation
+payment; and</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">d</label>
+<para xml:lang="en-NZ"><text>the person is not required to furnish
 a return of income under <citation jurisdiction="nz"><intref href="DLM351039">section 33A(1)</intref></citation> for the tax year,
 ignoring for the purposes of that section income from providing personal
 services for which personal service rehabilitation payments are made.</text>
@@ -6575,7 +6581,11 @@ services for which personal service rehabilitation payments are made.</text>
 <history-note id="DLM1412125"><amended-provision>Section 33C</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 July 2008</amendment-date>, by <amending-provision href="DLM1172157">section 198</amending-provision> of the <amending-leg>Taxation
 (Business Taxation and Remedial Matters) Act 2007</amending-leg> (2007
 No 109).</history-note><history-note id="DLM1412126"><amended-provision>Section 33C(b)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 July 2008</amendment-date>, by <amending-provision href="DLM1328033">section 11(1)(a)</amending-provision> of the <amending-leg>Taxation
-(Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008</amending-leg> (2008 No 36).</history-note><history-note id="DLM1952503"><amended-provision>Section 33C(c)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2009</amendment-date>, by <amending-provision href="DLM1328033">section 11(2)</amending-provision> of the <amending-leg>Taxation
+(Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008</amending-leg> (2008 No 36).</history-note><history-note id="DLM3023400"><amended-provision>Section 33C(c)</amended-provision>: <amending-operation>amended</amending-operation> (with effect on
+1 April 2010), on <amendment-date>28 May 2010</amendment-date> (applying for the 2010–11 income year and later income years),
+by <amending-provision href="DLM2981135">section 73(1)</amending-provision> of the <amending-leg>Taxation
+(Budget Measures) Act 2010</amending-leg> (2010 No 27).</history-note>
+<history-note id="DLM1952503"><amended-provision>Section 33C(c)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2009</amendment-date>, by <amending-provision href="DLM1328033">section 11(2)</amending-provision> of the <amending-leg>Taxation
 (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008</amending-leg> (2008 No 36).</history-note><history-note id="DLM1412127"><amended-provision>Section 33C(c)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 July 2008</amendment-date>, by <amending-provision href="DLM1328033">section 11(1)(b)</amending-provision> of the <amending-leg>Taxation
 (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008</amending-leg> (2008 No 36).</history-note></history></notes></prov><prov id="DLM351124" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
 <label auto.number="no" denominator="yes">34</label><heading xml:lang="en-NZ">Presumption as to authority of person making
@@ -7099,9 +7109,9 @@ based on a corresponding income year that ends with the date of the
 annual balance of the taxpayer's accounts.</text></para></subprov>
 <subprov skeleton="no"><label auto.number="no" denominator="yes">1B</label>
 <para><text>A multi-rate PIE that does not calculate and pay tax using
-the provisional tax calculation option under <citation jurisdiction="nz"><extref href="DLM2888805">section HM 44</extref> of the Income
-Tax Act 2007</citation> must not make an election under subsection
-(1).</text></para></subprov><subprov deletion-status="repealed" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para><text/></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label>
+the provisional tax calculation option under <citation jurisdiction="nz"><extref href="DLM2888805">section HM 44</extref> of the Income Tax Act 2007</citation> must not make an election under subsection (1).</text></para>
+</subprov><subprov deletion-status="repealed" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label>
+<para><text/></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label>
 <para xml:lang="en-NZ"><text>Any election
 made by a taxpayer for the purposes of this section shall continue
 in force unless and until it is altered by the taxpayer with the prior
@@ -8864,18 +8874,16 @@ and</text></para></label-para></para></label-para><label-para skeleton="no"><lab
 liability for the investor for the period.</text></para></label-para>
 </para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">3</label><para><text>If the PIE does not calculate
 and pay its tax liability
-using the exit calculation or provisional tax calculation option in <citation jurisdiction="nz"><extref href="DLM2888801">section HM 42</extref> or <extref href="DLM2888805">HM 44</extref> of the Income
-Tax Act 2007</citation> for a tax year, the PIE must carry out their
-responsibilities for a calculation period in the tax year by the end
-of the month that follows the month in which the calculation period
-ends. </text></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">4</label><para><text>If the PIE
-calculates and pays its income tax liability
+using the exit calculation or provisional tax calculation option in <citation jurisdiction="nz"><extref href="DLM2888801">section HM 42</extref> or <extref href="DLM2888805">HM 44</extref> of the Income Tax Act 2007</citation> for a tax year, the PIE must carry out their responsibilities for
+a calculation period in the tax year by the end of the month that
+follows the month in which the calculation period ends. </text></para>
+</subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">4</label><para><text>If the PIE calculates and pays
+its income tax liability
 using the provisional tax calculation option under <citation jurisdiction="nz"><extref href="DLM2888805">section HM 44</extref></citation> of that Act for
-a tax year, the PIE must carry out their responsibilities
-for the tax year as a person with a provisional tax liability under
-the provisional tax rules.</text></para></subprov><subprov skeleton="no">
-<label auto.number="no" denominator="yes">5</label><para><text>If
-the PIE calculates and pays its income tax liability
+a tax year, the PIE must carry out their responsibilities for the
+tax year as a person with a provisional tax liability under the provisional
+tax rules.</text></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">5</label><para><text>If the PIE
+calculates and pays its income tax liability
 using the exit calculation option under <citation jurisdiction="nz"><extref href="DLM2888801">section HM 42</extref></citation> of that Act for
 a tax year, the PIE must carry out their responsibilities—</text>
 <label-para skeleton="no"><label auto.number="no" denominator="yes">a</label><para><text>for an exiting investor whose exit period falls
@@ -8893,11 +8901,11 @@ end of the tax year, for the tax year by the end of the month after
 the end of the tax year.</text></para></label-para></para></subprov>
 <subprov skeleton="no"><label auto.number="no" denominator="yes">6</label>
 <para><text>If the PIE voluntarily makes a payment of income tax under <citation jurisdiction="nz"><extref href="DLM2888807">section HM 45</extref></citation> of that Act for
-a period in a tax year that is not included in a
-return required under subsection (5), the PIE must file a return in
-the prescribed form as described in subsection (2)—</text>
-<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label><para><text>the end of the month that follows the month
-in which the
+a period in a tax year that is not included in a return required under
+subsection (5), the PIE must file a return in the prescribed form
+as described in subsection (2)—</text><label-para skeleton="no">
+<label auto.number="no" denominator="yes">a</label><para><text>the
+end of the month that follows the month in which the
 period ends:</text></para></label-para><label-para skeleton="no"><label auto.number="no" denominator="yes">b</label><para><text>15 January
 after the end of the period, if the period
 ends in November.</text></para></label-para></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">7</label><para>
@@ -9120,8 +9128,8 @@ by <citation jurisdiction="nz"><intref href="DLM351802">section 59B</intref></ci
 requirements of subsection (1).</text></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">1C</label><para>
 <text>A multi-rate PIE that does not calculate and pay tax using
 the provisional tax calculation option under <citation jurisdiction="nz"><extref href="DLM2888805">section HM 44</extref></citation> of the Income Tax
-Act 2007 must make a disclosure under subsection
-(1) in the prescribed form within the time allowed by <citation jurisdiction="nz"><intref href="DLM351161">section 37</intref></citation> for filing its return
+Act 2007 must make a disclosure under subsection (1) in the prescribed
+form within the time allowed by <citation jurisdiction="nz"><intref href="DLM351161">section 37</intref></citation> for filing its return
 for the corresponding tax year under <citation jurisdiction="nz"><intref href="DLM351593">section 57B(7)</intref></citation>.</text></para>
 </subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Commissioner
 may exempt any person or class of persons from the requirements of <citation jurisdiction="nz">subsection (1)</citation> where, in the opinion
@@ -10144,7 +10152,10 @@ the purposes of this Act or the <insertwords><citation jurisdiction="nz">Income 
 <history-note id="DLM352125"><amended-provision>Section 80</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
 Tax Act 2004</amending-leg> (2004 No 35).</history-note></history>
 </notes></prov></part>
-<part id="DLM352126" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">3A</label><heading xml:lang="en-NZ">Income statements</heading><notes><history><history-note id="DLM2536051"><amended-provision>Part 3A (comprising
+<part id="DLM352126" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">3A</label><heading xml:lang="en-NZ">Income statements</heading><notes><history>
+<history-note id="DLM2536051"><amended-provision>Part 3A
+(comprising
 sections 80A to 80M)</amended-provision>: <amending-operation>inserted</amending-operation>, by <amending-provision href="DLM431953">section 22(1)</amending-provision> of the <amending-leg>Taxation
 (Simplification and Other Remedial Matters) Act 1998</amending-leg> (1998 No 101).</history-note></history></notes><prov id="DLM352127" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">80A</label><heading xml:lang="en-NZ">Application</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ">
 <label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
@@ -10521,7 +10532,7 @@ time limit for responding to an income statement.</text></para>
 (Simplification and Other Remedial Matters) Act 1998</amending-leg> (1998 No 101).</history-note><history-note id="DLM352406"><amended-provision>Section 80I(1)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
 Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM352407"><amended-provision>Section 80I(2)(c)</amended-provision>: <amending-operation>substituted</amending-operation>, by <amending-provision href="DLM116787">section 201(1)</amending-provision> of the <amending-leg>Taxation
 (Taxpayer Assessment and Miscellaneous Provisions) Act 2001</amending-leg> (2001 No 85).</history-note></history></notes></prov></part>
-<part id="DLM1264669" in.amend="false" irdnumbering="no" toc="yes" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">3B</label><heading>Credits of Tax</heading>
+<part id="DLM1264669" in.amend="false" irdnumbering="no" toc="yes" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">3B</label><heading>Credits of Tax</heading>
 <notes><history><history-note id="DLM1264670"><amended-provision>Part
 3B</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 </history></notes><ird-crosshead id="DLM1264671" toc="yes">Applying
@@ -11201,7 +11212,8 @@ on 1 April 2008), on <amendment-date>6 October 2009</amendment-date>, by <amendi
 (International Taxation, Life Insurance, and Remedial Matters) Act
 2009</amending-leg> (2009 No 34).</history-note></history></notes>
 </prov></part>
-<part id="DLM352408" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Secrecy</heading><prov id="DLM352409" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">81</label><heading xml:lang="en-NZ">Officers to
+<part id="DLM352408" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Secrecy</heading><prov id="DLM352409" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">81</label><heading xml:lang="en-NZ">Officers to
 maintain secrecy</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
 <para xml:lang="en-NZ"><text>Every officer
 of the Department—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
@@ -11460,8 +11472,18 @@ to give that information.</text></para></label-para></proviso></para>
 under <insertwords><citation jurisdiction="nz"><extref href="DLM1520539">section RP 18</extref></citation> of the Income Tax
 Act 2007</insertwords> by an intermediary as being <insertwords>connected</insertwords> with a deposit to a tax pooling account, the details of the deposit
 that are <insertwords>connected</insertwords> with the person in the
-Commissioner's records:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">m</label><para xml:lang="en-NZ"><text>publishing a product ruling
-issued under <citation jurisdiction="nz"><intref href="DLM353678">Part 5A</intref></citation>.</text></para>
+Commissioner's records:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">lc</label><para xml:lang="en-NZ"><text>communicating to a taxpayer
+whose return
+of income is being or has been prepared by another person as an agent
+of the taxpayer—</text><label-para skeleton="no" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">i</label><para xml:lang="en-NZ">
+<text>whether the person is listed as a tax
+agent:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">ii</label>
+<para xml:lang="en-NZ"><text>any decision of the Commissioner removing
+the person from the list of tax agents or refusing to list the person
+as a tax agent:</text></para></label-para></para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">m</label><para xml:lang="en-NZ"><text>publishing
+a product ruling issued under <citation jurisdiction="nz"><intref href="DLM353678">Part 5A</intref></citation>.</text></para>
 </label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">mb</label><para xml:lang="en-NZ">
 <text>publishing a list of organisations that
 are approved organisations:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">mc</label><para xml:lang="en-NZ"><text>publishing the name of a company
@@ -11576,8 +11598,10 @@ Proceeds (Recovery) Act 2009</amending-leg> (2009 No 8).</history-note>
 (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions)
 Act 2003</amending-leg> (2003 No 5).</history-note><history-note id="DLM1264750"><amended-provision>Section 81(4)(lb)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 <history-note id="DLM352437"><amended-provision>Section 81(4)(lb)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
-Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM352438"><amended-provision>Section 81(4)(m)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>10 April 1995</amendment-date>, by section 9(2) of the <amending-leg>Tax Administration Amendment Act 1995</amending-leg> (1995 No 24).</history-note>
-<history-note id="DLM352439"><amended-provision>Section 81(4)(mb)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 2006</amendment-date>, by <amending-provision href="DLM370405">section 230(2)</amending-provision> of the <amending-leg>Taxation
+Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM3024500"><amended-provision>Section 81(4)(lc)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>19 December 2007</amendment-date>, by <amending-provision href="DLM1172188">section 220(2)</amending-provision> of the <amending-leg>Taxation
+(Business Taxation and Remedial Matters) Act 2007</amending-leg> (2007
+No 109).</history-note><history-note id="DLM352438"><amended-provision>Section 81(4)(m)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>10 April 1995</amendment-date>, by section 9(2)
+of the <amending-leg>Tax Administration Amendment Act 1995</amending-leg> (1995 No 24).</history-note><history-note id="DLM352439"><amended-provision>Section 81(4)(mb)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 2006</amendment-date>, by <amending-provision href="DLM370405">section 230(2)</amending-provision> of the <amending-leg>Taxation
 (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions)
 Act 2006</amending-leg> (2006 No 3).</history-note><history-note id="DLM352440"><amended-provision>Section 81(4)(mc)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 April 2007</amendment-date>, by <amending-provision href="DLM401610">section 189</amending-provision> of the <amending-leg>Taxation
 (Savings Investment and Miscellaneous Provisions) Act 2006</amending-leg> (2006 No 81).</history-note><history-note id="DLM352441"><amended-provision>Section 81(4)(n)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 November 1998</amendment-date>, by <amending-provision href="DLM428872">section 30</amending-provision> of the <amending-leg>Summary
@@ -13146,7 +13170,10 @@ shall, notwithstanding <citation jurisdiction="nz"><intref href="DLM352409">sect
 the identity of the maker of any donation to the gift-exempt body,
 inform the Minister accordingly.</text></para></subprov></prov.body><cf><citation jurisdiction="nz">1976 No 65 s 432A(4)</citation></cf></prov>
 </part>
-<part id="DLM353135" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">4A</label><heading xml:lang="en-NZ">Disputes procedures</heading><notes><history><history-note id="DLM353136"><amended-provision>Part 4A (comprising
+<part id="DLM353135" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">4A</label><heading xml:lang="en-NZ">Disputes procedures</heading><notes><history>
+<history-note id="DLM353136"><amended-provision>Part
+4A (comprising
 sections 89A to 89M)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 1996</amendment-date>, by <amending-provision href="DLM392963">section 11</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes><prov id="DLM353137" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">89A</label><heading xml:lang="en-NZ">Purpose of this Part</heading>
@@ -14027,8 +14054,8 @@ the period of the suspension.</text></para></label-para></para>
 (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions)
 Act 2006</amending-leg> (2006 No 3).</history-note></history></notes>
 </prov></part>
-<part id="DLM353322" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Determinations</heading><prov id="DLM353323" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">90</label><heading xml:lang="en-NZ">Determinations
-in relation to financial
+<part id="DLM353322" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Determinations</heading><prov id="DLM353323" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">90</label><heading xml:lang="en-NZ">Determinations in relation to financial
 arrangements</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ">
 <label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
 <text>For the purposes
@@ -15585,7 +15612,8 @@ changed, as applicable; and</text></para></label-para><label-para skeleton="no">
 (International Taxation, Life Insurance, and Remedial Matters) Act
 2009</amending-leg> (2009 No 34).</history-note></history></notes>
 </prov></part>
-<part id="DLM353678" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">5A</label><heading xml:lang="en-NZ">Binding rulings</heading><notes><history><history-note id="DLM353679"><amended-provision>Part 5A (comprising
+<part id="DLM353678" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">5A</label><heading xml:lang="en-NZ">Binding rulings</heading><notes><history><history-note id="DLM353679"><amended-provision>Part 5A (comprising
 sections 91A to 91I)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 April 1995</amendment-date>, by section 10
 of the <amending-leg>Tax Administration Amendment Act 1995</amending-leg> (1995 No 24).</history-note></history></notes><prov id="DLM353680" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">91A</label><heading xml:lang="en-NZ">Purpose of this Part</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The purpose
 of this Part is to—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
@@ -16724,7 +16752,8 @@ applies only to an outstanding debt that first arises on or after
 1 June 1999.</text></para></subprov></prov.body><notes><history>
 <history-note id="DLM354187"><amended-provision>Section 91J</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>20 May 1999</amendment-date>, by <amending-provision href="DLM28992">section 99(1)</amending-provision> of the <amending-leg>Taxation
 (Accrual Rules and Other Remedial Matters) Act 1999</amending-leg> (1999 No 59).</history-note></history></notes></prov></part>
-<part id="DLM354188" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Assessments</heading><prov id="DLM354189" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">92</label><heading xml:lang="en-NZ"><insertwords>Taxpayer assessment of income
+<part id="DLM354188" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Assessments</heading><prov id="DLM354189" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">92</label><heading xml:lang="en-NZ"><insertwords>Taxpayer assessment of income
 tax</insertwords></heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
 <para xml:lang="en-NZ"><text>A taxpayer
 who is required to furnish a return of income for <insertwords>a tax
@@ -18286,7 +18315,8 @@ No 59) with application to tax on taxable income as from the 1998-99
 income year.</history-note><history-note id="DLM354984"><amended-provision>Section 119A</amended-provision>: <amending-operation>repealed</amending-operation>,by <amending-provision href="DLM70828">section 69(1)</amending-provision> of the <amending-leg>Taxation
 (GST and Miscellaneous Provisions) Act 2000</amending-leg> (2000 No
 39), with application as from <amendment-date>10 October 2000</amendment-date>.</history-note></history></notes></prov></part>
-<part id="DLM354985" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Interest</heading><notes><history><history-note id="DLM354986"><amended-provision>Part 7 (comprising
+<part id="DLM354985" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Interest</heading><notes><history><history-note id="DLM354986"><amended-provision>Part 7 (comprising
 sections 120 to 124)</amended-provision>: <amending-operation>substituted</amending-operation>, by a new Part 7 (comprising sections 120A to 120U) by <amending-provision href="DLM392989">section 36(1)</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes><prov deletion-status="repealed" id="DLM354987" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">120</label><heading xml:lang="en-NZ">Commissioner
@@ -19496,7 +19526,10 @@ payments</heading><prov.body/><notes><history><history-note id="DLM355623"><amen
 Part 7 (comprising sections 120A to 120U) by <amending-provision href="DLM392989">section 36(1)</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes></prov></part>
-<part id="DLM355624" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Objections</heading><prov id="DLM355625" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">124A</label><heading xml:lang="en-NZ">Application of <citation jurisdiction="nz">Part 8</citation></heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Despite <citation jurisdiction="nz"><intref href="DLM348347">section 1(2)</intref></citation>, this Part applies
+<part id="DLM355624" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Objections</heading><prov id="DLM355625" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">124A</label><heading xml:lang="en-NZ">Application of <citation jurisdiction="nz">Part 8</citation></heading>
+<prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
+<text>Despite <citation jurisdiction="nz"><intref href="DLM348347">section 1(2)</intref></citation>, this Part applies
 to—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ">
 <text>every notice of assessment or reassessment
 issued by the Commissioner under a provision of the Inland Revenue
@@ -20308,7 +20341,8 @@ Tax Act 2004</amending-leg> (2004 No 35).</history-note><history-note id="DLM355
 income year</amendment-date>.</history-note><history-note id="DLM355921"><amended-provision>Section 138(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2005</amendment-date>, by <amending-provision href="DLM277147">section YA 2</amending-provision> of the <amending-leg>Income
 Tax Act 2004</amending-leg> (2004 No 35).</history-note></history>
 </notes></prov></part>
-<part id="DLM355922" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">8A</label><heading xml:lang="en-NZ">Challenges</heading><notes><history><history-note id="DLM355923"><amended-provision>Part 8A (comprising
+<part id="DLM355922" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">8A</label><heading xml:lang="en-NZ">Challenges</heading><notes><history><history-note id="DLM355923"><amended-provision>Part 8A (comprising
 sections 138A to 138S)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 1996</amendment-date>, by <amending-provision href="DLM392995">section 42</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes><prov id="DLM355924" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">138A</label><heading xml:lang="en-NZ">Application of this Part</heading>
@@ -20976,7 +21010,8 @@ section in this Part.</text></para></subprov></prov.body><notes>
 <history><history-note id="DLM356109"><amended-provision>Section 138S</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 1996</amendment-date>, by <amending-provision href="DLM392995">section 42</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes></prov></part>
-<part id="DLM356110" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Penalties</heading><notes><history><history-note id="DLM356111"><amended-provision>Part 9 (comprising
+<part id="DLM356110" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Penalties</heading><notes><history><history-note id="DLM356111"><amended-provision>Part 9 (comprising
 sections 139 to 152)</amended-provision>: substituted, for the previous
 Part 9 (comprising sections 139 to 155) by <amending-provision href="DLM392996">section 43</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
@@ -24391,9 +24426,8 @@ withholding payment penalty tax</heading><prov.body/><notes>
 <history><history-note id="DLM356975"><amended-provision>Section 155</amended-provision>: substituted, by <amending-provision href="DLM392996">section 43</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes></prov></part>
-<part id="DLM356976" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Recoveries</heading><crosshead id="DLM356977" toc="yes" xml:lang="en-NZ">General</crosshead><prov id="DLM356978" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">156</label><heading xml:lang="en-NZ">Mode of recovery of unpaid tax</heading>
-<prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
-<text>All unpaid
+<part id="DLM356976" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Recoveries</heading><crosshead id="DLM356977" toc="yes" xml:lang="en-NZ">General</crosshead><prov id="DLM356978" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">156</label><heading xml:lang="en-NZ">Mode of recovery of unpaid tax</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>All unpaid
 tax shall be recoverable by the Commissioner on behalf of the Crown
 by suit in the Commissioner's official name.</text></para></subprov>
 <subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Notwithstanding
@@ -25378,8 +25412,10 @@ of family credit of tax, etc</heading><prov.body/><notes>
 <history><history-note id="DLM357921"><amended-provision>Section 173(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 July 1996</amendment-date>, by section 14 of the <amending-leg>Tax Administration Amendment Act 1996</amending-leg> (1996 No 19).</history-note>
 <history-note id="DLM357922"><amended-provision>Section 173</amended-provision>: <amending-operation>repealed</amending-operation>, on <amendment-date>7 October 1998</amendment-date>, by <amending-provision href="DLM431991">section 38</amending-provision> of the <amending-leg>Taxation
 (Simplification and Other Remedial Matters) Act 1998</amending-leg> (1998 No 101).</history-note></history></notes></prov></part>
-<part id="DLM357923" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">10A</label><heading xml:lang="en-NZ">Tax recovery agreements</heading><notes><history><history-note id="DLM357924"><amended-provision>Part 10A
-(comprising
+<part id="DLM357923" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">10A</label><heading xml:lang="en-NZ">Tax recovery agreements</heading><notes><history>
+<history-note id="DLM357924"><amended-provision>Part
+10A (comprising
 sections 173A to 173J)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>20 May 1999</amendment-date>, by <amending-provision href="DLM29311">section 112(1)</amending-provision> of the <amending-leg>Taxation
 (Accrual Rules and Other Remedial Matters) Act 1999</amending-leg> (1999 No 59).</history-note></history></notes><prov id="DLM357925" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">173A</label><heading xml:lang="en-NZ">Application of Part</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This Part applies
 to tax recovery agreements negotiated between the Government of a
@@ -25581,8 +25617,10 @@ purporting to be given under <citation jurisdiction="nz">subsection
 evidence of the matters certified by the certificate.</text></para>
 </subprov></prov.body><notes><history><history-note id="DLM357952"><amended-provision>Section 173J</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>20 May 1999</amendment-date>, by <amending-provision href="DLM29311">section 112(1)</amending-provision> of the <amending-leg>Taxation
 (Accrual Rules and Other Remedial Matters) Act 1999</amending-leg> (1999 No 59).</history-note></history></notes></prov></part>
-<part id="DLM357953" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">10B</label><heading xml:lang="en-NZ">Transfers of excess tax</heading><notes><history><history-note id="DLM357954"><amended-provision>Part 10B
-(comprising
+<part id="DLM357953" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">10B</label><heading xml:lang="en-NZ">Transfers of excess tax</heading><notes><history>
+<history-note id="DLM357954"><amended-provision>Part
+10B (comprising
 sections 173K to 173U)</amended-provision>: <amending-operation>inserted</amending-operation>, by <amending-provision href="DLM149716">section 91(1)</amending-provision> of the <amending-leg>Taxation
 (Relief, Refunds and Miscellaneous Provisions) Act 2002</amending-leg> (2002 No 32).</history-note></history></notes><prov id="DLM357955" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">173K</label><heading xml:lang="en-NZ">Application</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ">
 <label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
@@ -26037,7 +26075,9 @@ on supplies made in taxable periods beginning on or after 1 April
 2002: (h) gift duty, cheque duty, totalisator duty, lottery duty,
 gaming machine duty or casino duty paid in excess, being duty paid
 on or after 1 April 2002.</history-note></history></notes></prov></part>
-<part id="DLM358317" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Remission, relief, and refunds</heading><prov id="DLM358318" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">174</label><heading xml:lang="en-NZ">Application of Part to <insertwords>tax
+<part id="DLM358317" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Remission, relief, and refunds</heading><prov id="DLM358318" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">174</label><heading xml:lang="en-NZ">Application of Part to <insertwords>tax
 years</insertwords> before 1994</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Despite <citation jurisdiction="nz"><intref href="DLM348347">section 1(2)</intref></citation>, an application
 for the remission of a penalty imposed under an Inland Revenue Act
 must be considered under this Part.</text></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Despite <citation jurisdiction="nz"><intref href="DLM348347">section 1(2)</intref></citation>, <citation jurisdiction="nz">section 413 of the Income Tax Act 1976</citation> does not apply to an application for remission made on or after
@@ -26303,6 +26343,13 @@ $100, of outstanding tax to the extent to which the amount––</text>
 and</text></para></label-para><label-para skeleton="no"><label auto.number="no" denominator="yes">b</label><para><text>is tax payable
 under <citation jurisdiction="nz"><extref href="DLM1518593">section MF 5(2)</extref> or <extref href="DLM1518595">MF 6(2)</extref></citation> of the Income Tax
 Act 2007, or is otherwise the result of WFF tax credit overpayment
+or overcrediting.</text></para></label-para></para></subprov><subprov skeleton="no"><label auto.number="no" denominator="yes">1D</label><para>
+<text>The Commissioner must write off an amount, not exceeding
+$30, of outstanding tax to the extent to which the amount––</text>
+<label-para skeleton="no"><label auto.number="no" denominator="yes">a</label><para><text>is outstanding from the 2010–11 tax year;
+and</text></para></label-para><label-para skeleton="no"><label auto.number="no" denominator="yes">b</label><para><text>is tax payable
+under <citation jurisdiction="nz"><extref href="DLM1518593">section MF 5(2)</extref> or <extref href="DLM1518595">MF 6(2)</extref></citation> of the Income Tax
+Act 2007, or is otherwise the result of WFF tax credit overpayment
 or overcrediting.</text></para></label-para></para></subprov><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The Commissioner
 must write off outstanding tax that cannot be recovered in the following
 situations:</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ">
@@ -26373,7 +26420,10 @@ from 1 April 2008), on <amendment-date>15 December 2008</amendment-date>, by <am
 105).</history-note><history-note id="DLM1775744"><amended-provision>Section 177C(1C)</amended-provision>: <amending-operation>inserted</amending-operation> (with effect
 from 1 April 2008), on <amendment-date>15 December 2008</amendment-date>, by <amending-provision href="DLM1764988">section 40</amending-provision> of the <amending-leg>Taxation
 (Urgent Measures and Annual Rates) Act 2008</amending-leg> (2008 No
-105).</history-note><history-note id="DLM1265160"><amended-provision>Section 177C(5)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
+105).</history-note><history-note id="DLM3023401"><amended-provision>Section 177C(1D)</amended-provision>: <amending-operation>inserted</amending-operation> (with effect
+on 1 April 2010), on <amendment-date>28 May 2010</amendment-date>, by <amending-provision href="DLM2981206">section 100</amending-provision> of the <amending-leg>Taxation
+(Budget Measures) Act 2010</amending-leg> (2010 No 27).</history-note>
+<history-note id="DLM1265160"><amended-provision>Section 177C(5)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 <history-note id="DLM1265161"><amended-provision>Section 177C(5B)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 <history-note id="DLM1265162"><amended-provision>Section 177C(5C)</amended-provision>: <amending-operation>substituted</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 <history-note id="DLM358359"><amended-provision>Section 177C(5B)</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>1 October 2005</amendment-date>, by <amending-provision href="DLM356086">section 151(1)</amending-provision> of the <amending-leg>Taxation
@@ -27256,7 +27306,10 @@ on 1 April 2008), on <amendment-date>6 October 2009</amendment-date>, by <amend
 <history-note id="DLM1265196"><amended-provision>Section 185D(2)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 <history-note id="DLM1265197"><amended-provision>Section 185D(3)</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 April 2008</amendment-date>, by <citation jurisdiction="nz"><extref href="DLM1523176">section ZA 2(1)</extref></citation> of the <amending-leg>Income Tax Act 2007</amending-leg> (2007 No 97).</history-note>
 </history></notes></prov></part>
-<part id="DLM359014" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Offences and penalties</heading><notes><history><history-note id="DLM359015"><amended-provision>Part 12 (comprising
+<part id="DLM359014" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">12</label><heading xml:lang="en-NZ">Offences and penalties</heading><notes><history>
+<history-note id="DLM359015"><amended-provision>Part
+12 (comprising
 sections 186 to 223)</amended-provision>: <amending-operation>repealed</amending-operation>, by <amending-provision href="DLM393217">section 64</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes><crosshead id="DLM359016" toc="yes" xml:lang="en-NZ">Penal tax</crosshead><prov deletion-status="repealed" id="DLM359017" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">186</label><heading xml:lang="en-NZ">Penal tax for
@@ -27434,9 +27487,9 @@ of names of tax evaders</heading><prov.body/><notes><history>
 <history-note id="DLM359305"><amended-provision>Section 223</amended-provision>: <amending-operation>repealed</amending-operation>, by <amending-provision href="DLM393217">section 64</amending-provision> of the <amending-leg>Tax Administration
 Amendment Act (No 2) 1996</amending-leg> (1996 No 56).</history-note>
 </history></notes></prov></part>
-<part id="DLM359306" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Miscellaneous</heading><prov id="DLM359307" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">224</label><heading xml:lang="en-NZ">Regulations—Inland
-Revenue Acts generally</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label>
-<para xml:lang="en-NZ"><text>The Governor-General
+<part id="DLM359306" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">13</label><heading xml:lang="en-NZ">Miscellaneous</heading><prov id="DLM359307" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">224</label><heading xml:lang="en-NZ">Regulations—Inland Revenue Acts generally</heading><prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The Governor-General
 may, by Order in Council, make regulations for the due administration
 of the Inland Revenue Acts and for the conduct of all persons concerned
 in the administration of those Acts and generally for carrying the
@@ -27759,7 +27812,11 @@ at the same time as the report under <citation jurisdiction="nz"><intref href="D
 </subprov></prov.body><notes><history><history-note id="DLM1198196"><amended-provision>Section 226B</amended-provision>: <amending-operation>inserted</amending-operation>, on <amendment-date>19 December 2007</amendment-date>, by <amending-provision href="DLM1172260">section 268</amending-provision> of the <amending-leg>Taxation
 (Business Taxation and Remedial Matters) Act 2007</amending-leg> (2007
 No 109).</history-note></history></notes></prov></part>
-<part id="DLM359324" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Transitional provisions and savings</heading><prov id="DLM359325" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">227</label><heading xml:lang="en-NZ">Transitional provisions and savings</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The continuity
+<part id="DLM359324" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="2007-09-18" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" stage="reprint" year="1994" prospective.consolidation="F">
+<label auto.number="no" denominator="yes">14</label><heading xml:lang="en-NZ">Transitional provisions and savings</heading><prov id="DLM359325" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">227</label><heading xml:lang="en-NZ">Transitional provisions and savings</heading>
+<prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ">
+<text>The continuity
 of the operation of the law relating to income tax and every other
 tax imposed under the enactments repealed by <citation jurisdiction="nz">section YB 3 of the Income Tax Act 1994</citation> (in this section
 referred to as the <def-term id="DLM359326" xml:lang="en-NZ">repealed
@@ -27870,7 +27927,7 @@ references to <insertwords>an officer of the Department</insertwords>.</text></p
 </body>
 
 <schedule.group xml:lang="en-NZ">
-<schedule id="DLM359333" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="166" act.type="public" date.as.at="2010-04-01" date.assent="1994-12-20" date.first.valid="2007-09-18" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="no">Schedule</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM348353">s 3</intref></citation></empowering-prov>
+<schedule id="DLM359333" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="166" act.type="public" date.as.at="2010-05-28" date.assent="1994-12-20" date.first.valid="2007-09-18" stage="reprint" year="1994" prospective.consolidation="F"><label auto.number="no" denominator="no">Schedule</label><empowering-prov><citation jurisdiction="nz"><intref href="DLM348353">s 3</intref></citation></empowering-prov>
 <heading xml:lang="en-NZ">Inland Revenue Acts</heading><schedule.misc>
 <para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM385591">Estate and Gift Duties Act 1968</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM399728">Stamp and Cheque Duties Act 1971</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM398477">Gaming Duties Act 1971</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM81034">Goods and Services Tax Act 1985</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM214669">Land Tax Abolition Act 1990</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM253150">Child Support Act 1991</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM286951">Student Loan Scheme Act 1992</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><leg-title href="DLM293076">Estate Duty Abolition Act 1993</leg-title></citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Income Tax Act
 1994</citation>.</text></para><para xml:lang="en-NZ"><text>Tax Administration
@@ -29612,7 +29669,7 @@ this eprint</text></para></item><item><label auto.number="no" denominator="no">3
 of amendments incorporated in this eprint (most recent first) </text>
 </para></item></list></para></reprint.index><reprint.notes><heading>Notes</heading><reprint.note><label auto.number="no" denominator="yes">1</label><heading>General</heading><para><text>This is an eprint
 of the Tax Administration Act 1994.
-The eprint incorporates all the amendments to the Act as at 1 April
+The eprint incorporates all the amendments to the Act as at 28 May
 2010. The list of amendments at the end of these notes specifies all
 the amendments incorporated into this eprint since 3 September
 2007.</text></para><para><text>Relevant provisions of any amending
@@ -29623,7 +29680,9 @@ chronological order.</text></para></reprint.note><reprint.note><label auto.numbe
 <para><text>This eprint has not been officialised. For more information
 about eprints and officialisation, please <emphasis style="italic">see</emphasis> <citation jurisdiction="nz"><extref href="http://www.pco.parliament.govt.nz/eprints/">http://www.pco.parliament.govt.nz/eprints/</extref></citation>.</text></para></reprint.note><reprint.note><label auto.number="no" denominator="yes">3</label><heading>List of amendments
 incorporated in this eprint<brk/>(most
-recent first)</heading><reprint.amend><citation jurisdiction="nz">Student Loan Scheme (Exemptions
+recent first)</heading><reprint.amend><citation jurisdiction="nz">Taxation (Budget Measures)
+Act 2010 (2010 No 27): <extref href="DLM2981135">73(1)</extref>, <extref href="DLM2981206">100</extref></citation></reprint.amend>
+<reprint.amend><citation jurisdiction="nz">Student Loan Scheme (Exemptions
 and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): <extref href="DLM2238018">sections 28</extref>, <extref href="DLM2238019">29</extref></citation></reprint.amend>
 <reprint.amend><citation jurisdiction="nz">Accident Compensation Amendment
 Act 2010 (2010 No 1): <extref href="DLM2417572">section 49</extref></citation></reprint.amend>
