@@ -34,13 +34,17 @@ class Repo:
         log = self.git(
             "log", "--no-renames", "--raw", "--no-abbrev", "--format=%x00%H %s", "refs/heads/xml"
         ).decode()
-        found = {}
-        for commit in log.split("\0")[1:]:
+        found, newest = {}, {}
+        for commit in reversed(log.split("\0")[1:]):
             subject, _, changes = commit.partition("\n")
             commit_id, _, version = subject.partition(" ")
             for line in changes.splitlines():
                 if line.startswith(":") and line.endswith(".xml"):
-                    found.setdefault(version, (line.split()[3], commit_id))
+                    newest[line.split("\t")[1]] = line.split()[3]
+            # A commit changes nothing if its XML is the same as the version before.
+            path = version.partition("_en_")[0].replace("_", "/") + ".xml"
+            if "_en_" in version and path in newest:
+                found[version] = (newest[path], commit_id)
         return found
 
     def pictures(self):

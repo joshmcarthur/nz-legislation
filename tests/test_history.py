@@ -104,6 +104,15 @@ def test_a_rebuild_gives_the_same_commits(repo):
     assert repo.git("for-each-ref", "refs/heads/main", "refs/tags", "refs/works") == first
 
 
+def test_a_version_with_the_same_xml_as_the_one_before_is_kept(repo, monkeypatch):
+    again = f"{CRIMES}_en_2020-11-01B"
+    monkeypatch.setitem(VERSIONS, again, VERSIONS[f"{CRIMES}_en_2020-11-01"])
+    add(repo, sorted(VERSIONS))
+    assert set(repo.xml_versions()) == set(VERSIONS)
+    history.build(repo, URL)
+    assert "2020-11-01 Crimes Act 1961: as at 1 November 2020 (version B)" in log(repo)
+
+
 def test_new_and_late_versions_are_added_on_top(repo):
     late = f"{CRIMES}_en_2007-09-03"
     newest = f"{AMENDS}_en_2021-03-01"
