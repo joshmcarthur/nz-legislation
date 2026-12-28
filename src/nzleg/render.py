@@ -371,8 +371,12 @@ class Renderer:
                 "<br>".join(filter(None, (row[i] if i < len(row) else "" for row in head)))
                 for i in range(width)
             ]
-            rows = [joined, ["---"] * width, *body]
-            lines = ["| " + " | ".join(row + [""] * (width - len(row))) + " |" for row in rows]
+            rows = [joined, *(row + [""] * (width - len(row)) for row in body)]
+            # The source uses empty columns as space between the others.
+            used = [i for i in range(width) if any(row[i] for row in rows)]
+            rows = [[row[i] for i in used] for row in rows]
+            rows.insert(1, ["---"] * len(used))
+            lines = [f"| {' | '.join(row)} |" for row in rows]
             self.lines.append((False, prefix, ("\n" + prefix).join(lines)))
 
     def row(self, row, columns):

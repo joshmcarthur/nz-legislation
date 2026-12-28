@@ -97,8 +97,8 @@ def test_links_only_go_to_known_places():
     assert body_of(xml, {"K": "x.md#K"}.get) == "[s 1](x.md#K) and s 2"
 
 
-def test_a_table_keeps_columns_when_cells_span():
+def test_a_table_keeps_columns_when_cells_span_but_drops_spacers():
     xml = """<table><heading>Fees</heading><tgroup><colspec colname='a'/><colspec colname='b'/>
-    <colspec colname='c'/><thead><row><entry namest='a' nameend='b'>Fee</entry><entry>Unit</entry></row></thead>
-    <tbody><row><entry colname='a'>x|y</entry><entry colname='c'>z</entry></row></tbody></tgroup></table>"""
-    assert body_of(xml) == "**Fees**\n\n| Fee |  | Unit |\n| --- | --- | --- |\n| x\\|y |  | z |"
+    <colspec colname='space'/><colspec colname='c'/><thead><row><entry namest='a' nameend='b'>Fee</entry><entry colname='c'>Unit</entry></row></thead>
+    <tbody><row><entry colname='a'>x|y</entry><entry colname='b'>w</entry><entry colname='c'>z</entry></row></tbody></tgroup></table>"""
+    assert body_of(xml) == "**Fees**\n\n| Fee |  | Unit |\n| --- | --- | --- |\n| x\\|y | w | z |"
