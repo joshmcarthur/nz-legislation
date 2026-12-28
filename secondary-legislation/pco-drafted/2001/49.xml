@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM23171" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2001" date.as.at="2001-03-29" date.first.valid="2001-04-01" gazette-only="no" imperial="no" date.gazetted="2001-03-29" date.signed="2001-03-26" sr.no="49" stage="in-force" year="2001" sr.type="notice">
+<cover id="DLM23172">
+<title xml:lang="en-NZ">Fisheries (Southern Blue Whiting Total Allowable
+Catch) Amendment Notice 2001</title>
+</cover>
+<front id="DLM23173" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM67674">section 13</extref> of the Fisheries Act 1996</citation>, the Minister of Fisheries, after having regard to the matters specified
+in that section, gives the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM23174" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM23175" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This notice
+is the Fisheries (Southern Blue Whiting Total Allowable Catch) Amendment
+Notice 2001.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>In this notice, <citation jurisdiction="nz">the <leg-title href="DLM3460">Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000</leg-title></citation> (SR 2000/48)
+is called <quote.in quote="1">the principal notice</quote.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM23177" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on 1 April 2001.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM23178" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Schedule amended</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">The <extref href="DLM3469">Schedule</extref> of the principal notice</citation> is amended by omitting from the final column the expression <amend.in quote="1">20 000</amend.in>, and substituting the expression <amend.in quote="1">30 000</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM23179" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 26th day of March 2001.</sig.para>
+<sig.officer align="right">Pete Hodgson,<brk/>Minister of Fisheries.</sig.officer>
+</signature-block><explnote id="DLM23180" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="2001-03-29" date.first.valid="2001-04-01" gazette-only="no" imperial="no" date.gazetted="2001-03-29" date.signed="2001-03-26" sr.no="49" stage="in-force" year="2001" sr.type="notice">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes
+into force on 1 April 2001, amends <citation jurisdiction="nz">the <leg-title href="DLM3460">Fisheries (Southern Blue Whiting Total Allowable Catch) Notice 2000</leg-title></citation>. The amendment increases
+the total allowable catch for southern blue whiting in quota management
+area 6I (Campbell Rise) from 20 000 tonnes to 30 000 tonnes.</text>
+</para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 29 March 2001.</gazette-date>
+<admin-office>This notice is administered by the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
