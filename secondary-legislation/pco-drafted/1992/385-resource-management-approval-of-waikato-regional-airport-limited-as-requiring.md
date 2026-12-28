@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1992 and 5 April 2025. The changes in that time show as one.
+> There is no text between 24 December 1992 and 5 April 2025, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2025 | [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2629f89f69e3b2b3627624e475b5398b502d64ce/secondary-legislation/pco-drafted/1992/385-resource-management-approval-of-waikato-regional-airport-limited-as-requiring.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2629f89f69e3b2b3627624e475b5398b502d64ce) |  |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/352bce8f4b36f0f5982eadc565f784a9e6115d70/secondary-legislation/pco-drafted/1992/385-resource-management-approval-of-waikato-regional-airport-limited-as-requiring.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ea484afe65858797713ca40ab670241821aadb8..86db881e3ffe98d1ff6596e1115cb24081ef5892) |
+| 5 April 2025 | [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b821d7ad22521e20f4af0647be4a07748a3c09b/secondary-legislation/pco-drafted/1992/385-resource-management-approval-of-waikato-regional-airport-limited-as-requiring.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b821d7ad22521e20f4af0647be4a07748a3c09b) |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50641f350822574bca6e6192deb39ccb857e7d52/secondary-legislation/pco-drafted/1992/385-resource-management-approval-of-waikato-regional-airport-limited-as-requiring.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffcbfadaaa6f8bedd45b710816fcc70c332cec56..705bf8985298a82bd2d664900bec2ebc13eee288) |

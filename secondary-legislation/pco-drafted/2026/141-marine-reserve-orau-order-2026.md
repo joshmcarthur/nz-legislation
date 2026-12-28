@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08c24508fd316e1a3519baaf97711a63251221b1/secondary-legislation/pco-drafted/2026/141-marine-reserve-orau-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbfd4b46d06e77ba1cc76bf42986729da8179549/secondary-legislation/pco-drafted/2026/141-marine-reserve-orau-order-2026.md) | first version |  |

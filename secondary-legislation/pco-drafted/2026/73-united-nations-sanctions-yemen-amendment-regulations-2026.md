@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/196f5cade2ae1f0c0bc7775500cdc2b51057326f/secondary-legislation/pco-drafted/2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55363c05465f57db98444fe993498b0f953a20be/secondary-legislation/pco-drafted/2026/73-united-nations-sanctions-yemen-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bba6c060cedfcdb4bf764c45326e0b0ba7f8b67))
+- 7 May 2026: [United Nations Sanctions (Yemen) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/148-united-nations-sanctions-yemen-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3701d75a1765f9c16ddac8101b40492ea82cbf7b))

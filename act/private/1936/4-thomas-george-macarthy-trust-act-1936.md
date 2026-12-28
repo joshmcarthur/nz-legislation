@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c64fb90b0ee13185b2ed9b183e429b996b57385/act/private/1936/4-thomas-george-macarthy-trust-act-1936.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0ee358dae6f02ea5a0dfe603ade6a885ec785f/act/private/1936/4-thomas-george-macarthy-trust-act-1936.md) | first version |  |

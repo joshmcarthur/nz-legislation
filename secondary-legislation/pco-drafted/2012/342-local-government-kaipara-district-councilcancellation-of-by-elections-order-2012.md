@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565b55978d6147e083ff8c0380da487bb85b8939/secondary-legislation/pco-drafted/2012/342-local-government-kaipara-district-councilcancellation-of-by-elections-order-2012.md) | first version |  |
+| 12 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8c1932b67cbe66ada3cc9422de1fe334df07aac/secondary-legislation/pco-drafted/2012/342-local-government-kaipara-district-councilcancellation-of-by-elections-order-2012.md) | first version |  |

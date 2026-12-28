@@ -1,6 +1,6 @@
 # Police Force Act 1913
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70010810e15ce99c1707bf7ac546621743eccf5f/61-police-force-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/61-police-force-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/36b7b936fe0cbc3700d06dcac47e8e0b5123a323/61-police-force-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/61-police-force-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/61/en/latest/) · [All legislation](../../../README.md)
 
 **1913 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55f3a37180c116010b2275c09ff0f84a20147f81/act/public/1913/61-police-force-act-1913.md) | first version |  |
+| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dad08cd3aa08232391062b86ed32355aa949668/act/public/1913/61-police-force-act-1913.md) | first version |  |

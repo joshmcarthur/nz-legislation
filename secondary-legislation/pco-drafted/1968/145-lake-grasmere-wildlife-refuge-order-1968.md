@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/898e94d36dfdf63da644908e4e6ffd2d7ab3ca93/secondary-legislation/pco-drafted/1968/145-lake-grasmere-wildlife-refuge-order-1968.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfb0e6385ee013fe4a79b090490d77bc1b08f8cd/secondary-legislation/pco-drafted/1968/145-lake-grasmere-wildlife-refuge-order-1968.md) | first version |  |

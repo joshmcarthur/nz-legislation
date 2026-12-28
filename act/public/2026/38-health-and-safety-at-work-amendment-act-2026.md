@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3675f606e03551f0cc1f996b89f4b26fbfec3141/act/public/2026/38-health-and-safety-at-work-amendment-act-2026.md) | first version |  |
+| 9 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26b894555086b1438308686e6f5bc92aec912032/act/public/2026/38-health-and-safety-at-work-amendment-act-2026.md) | first version |  |

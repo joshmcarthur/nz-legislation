@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Required Testing) Order Revocation Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a10d7124b69d2e7521969a1df265b474492257a9/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/193/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4970dde53fca7ddae21c9eeab54572708f1ad929/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/193/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/193** · Ended on 30 July 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a10d7124b69d2e7521969a1df265b474492257a9/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) | first version |  |
+| 30 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4970dde53fca7ddae21c9eeab54572708f1ad929/193-covid-19-public-health-response-required-testing-order-revocation-order-2022.md) | first version |  |

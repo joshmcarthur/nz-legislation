@@ -1,6 +1,6 @@
 # Land and Income Tax (Annual) Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/87b3af0b6e02174ea44d8ccadf9433f55aa7eaf4/14-land-and-income-tax-annual-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/14-land-and-income-tax-annual-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e729cde05f94313752bc07c516fbaa6a6766468c/14-land-and-income-tax-annual-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/14-land-and-income-tax-annual-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/14/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5e9372faf7c2d1f7ddba2e47f480ff2b38f0703/act/public/1956/14-land-and-income-tax-annual-act-1956.md) | first version |  |
+| 17 September 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/669890999f391905feb638e7580170a4c14b760b/act/public/1956/14-land-and-income-tax-annual-act-1956.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5cc94c4b74e40537dbe34a46f88635062b28872/secondary-legislation/pco-drafted/1991/131-automobile-association-central-order-1991.md) | first version |  |
+| 26 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc516cb9de19a7a1b106ab054b24d3318b93c8ca/secondary-legislation/pco-drafted/1991/131-automobile-association-central-order-1991.md) | first version |  |

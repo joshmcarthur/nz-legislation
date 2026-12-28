@@ -1,6 +1,6 @@
 # Appropriation Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10a97e7673754ff778487dce78c45f57bbf8200c/62-appropriation-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/62-appropriation-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/62/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7308403612315c1c4f5fa6f010687ef4884732d8/62-appropriation-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/62-appropriation-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/62/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 62** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb95f2e466af6655d8198ad3d9d7a22837ea284a/act/public/1905/62-appropriation-act-1905.md) | first version |  |
+| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e124fbc8c421e96c96cccd48821814c64a1ddf7/act/public/1905/62-appropriation-act-1905.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 October 1892 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 October 1892 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6175876fc2d67151f7855593ae83e5c651ad5cff/act/local/1892/24-whangarei-drill-shed-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6175876fc2d67151f7855593ae83e5c651ad5cff) |  |
-| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4d1b1423a6f4ec0b5189bf44b74ada2117804c4/act/local/1892/24-whangarei-drill-shed-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d14286cdb451e2b20749a9f48b302deade01527b..061b4c9146e2c53fe9d204d75fdd48f354f9b3a2) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/00cac6c36df46d585a2dd0da8060ad673ba0ab64/act/local/1892/24-whangarei-drill-shed-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00cac6c36df46d585a2dd0da8060ad673ba0ab64) |  |
+| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/762c107f6f461745d43ea973927824298488f607/act/local/1892/24-whangarei-drill-shed-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0c5f3a17daca6d8392fc9aca85ae3831a45ec84..ae1b3261b19b387170e5192f601d095cf95e7257) |

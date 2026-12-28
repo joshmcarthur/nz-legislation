@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5439c220506bbf6914e9c36b7e347b26ab70c6d5/act/public/2010/133-public-records-amendment-act-no-2-2010.md) | first version |  |
+| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ae0fa9a561265604057dadc78187985915d7cf7/act/public/2010/133-public-records-amendment-act-no-2-2010.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 February 2011: [Independent Police Conduct Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d81980a7986278aa388994c3fb00c949f62e0b68))
-- 1 February 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d753b1cae7bd22cf9417069869abf7e9e8bbfac4))
-- 1 February 2011: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8e9b8225b11dccf0aa49ac5caff3325b039df59))
-- 29 March 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c37e4debf238d2679f71b71ea9d5158325e3ce4))
+- 1 February 2011: [Independent Police Conduct Authority Act 1988](../../../act/public/1988/2-police-complaints-authority-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/335e78168ac3a81e8090757c2cc5ef1687e8c512))
+- 1 February 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/952c9731d34ddd3dca98ddb4d286ba9d2cec1414))
+- 1 February 2011: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0135b5b3d022a56b13bae46cb4c1bed8f66bf1fb))
+- 29 March 2011: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a46315c286823c03db22e83bc88f6b5bd45c5bc4))

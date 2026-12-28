@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/493b340ed0b200d0364cb656eeba429e2ed25d99/act/public/2001/73-national-parks-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/493b340ed0b200d0364cb656eeba429e2ed25d99) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e222ea6999f842054ed2b3d4f92481e432818c4a/act/public/2001/73-national-parks-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e3fd71759a0a5f23d36b1c38aeebf4cac610138..66f77d74a4615304ce280b84002d496454d7c174) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36356577902109f63681e50f5de5106de8a21baf/act/public/2001/73-national-parks-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/36356577902109f63681e50f5de5106de8a21baf) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1057a785cbc5d033b0086390a753d9a6c8ea645d/act/public/2001/73-national-parks-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e4e3563eefe36653c7316455e5fe89c112d9f5ac..46c51390e49fca31ff58d293ebee2af798054c2e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83dad52cb931f1a5cd31da2b3d0c517e72abcf69))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d095aeb88628a75b3ac03514f347453b93b7f3d4))

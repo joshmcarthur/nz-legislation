@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 | Disputes Tribunals Amendment Act 2011 Commencement Order 2013 | [text](https://github.com/joshmcarthur/nz-legislation/blob/e967e8da9bbb34b894bb2a10b20ed1b686bc4cdc/act/public/2011/37-disputes-tribunals-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e967e8da9bbb34b894bb2a10b20ed1b686bc4cdc) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18970c86a7385c4e9ee788797f8c499107a430cc/act/public/2011/37-disputes-tribunals-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2884423a5ca9f110de11b8e19aecd027e141e5c..7dc91c1024dd46e96f640fa731fd75eaa6bfe53f) |
+| 14 April 2014 | Disputes Tribunals Amendment Act 2011 Commencement Order 2013 | [text](https://github.com/joshmcarthur/nz-legislation/blob/c296c45dc5efa4f30ce6f7d352f93dcdf1de1b3e/act/public/2011/37-disputes-tribunals-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c296c45dc5efa4f30ce6f7d352f93dcdf1de1b3e) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d985a9bf754201ae8aab097a44883e6541c807d7/act/public/2011/37-disputes-tribunals-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/18358c3ed4d3a96da32e3d3bf5ee1e06fa26c5d9..e53a4a7931c8d6029bcf0f142e3c17198fb973a0) |
 
 ## What this law changed (1)
 
-- 14 April 2014: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8899258a407c81bf8d20fecb1a1d3bd722e92bc4))
+- 14 April 2014: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96ed34386256c17d2cea61904949e2f4b1ebceab))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50fd239c07ff4290f9753462324ec2a1e66ec21a/secondary-legislation/pco-drafted/2025/289-education-and-training-electrotechnology-and-information-technology-industry.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0291218ee94a64b9d21e403c3f5c25fc60d168ad/secondary-legislation/pco-drafted/2025/289-education-and-training-electrotechnology-and-information-technology-industry.md) | first version |  |

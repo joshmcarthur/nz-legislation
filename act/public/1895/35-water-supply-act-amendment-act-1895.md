@@ -1,6 +1,6 @@
 # Water-supply Act Amendment Act 1895
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85223c3bde9db4be945d3c26d49f9066183bc2a0/35-water-supply-act-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/35-water-supply-act-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/342229c430bf160551b387f3443ec2b8a1ab43a2/35-water-supply-act-amendment-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1895/35-water-supply-act-amendment-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/public/1895/35/en/latest/) · [All legislation](../../../README.md)
 
 **1895 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b731c19a8a43bbd1c42a9fa65abb0e9435dddcdf/act/public/1895/35-water-supply-act-amendment-act-1895.md) | first version |  |
+| 18 October 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21988d0b07e2389465c681baf280f7a38bd380d6/act/public/1895/35-water-supply-act-amendment-act-1895.md) | first version |  |

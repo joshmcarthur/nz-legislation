@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 December 1879 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 December 1879 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Native Land Act 1909](../../../act/public/1909/15-native-land-act-1909.md)<br>[Special Powers and Contracts Act 1881](../../../act/local/1881/27-special-powers-and-contracts-act-1881.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e741aacec68fcd220f59070d8715d836c4aaa645/act/local/1879/39-special-powers-and-contracts-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e741aacec68fcd220f59070d8715d836c4aaa645) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0464597082293e4ecefd1bb7ec50628b1d46320f/act/local/1879/39-special-powers-and-contracts-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8993dff3747a3563dd040878e37f0b85e4fe6382..c961a539c6f4a88a97da7397b3cd755279b70d26) |
+| 3 September 2007 | [Native Land Act 1909](../../../act/public/1909/15-native-land-act-1909.md)<br>[Special Powers and Contracts Act 1881](../../../act/local/1881/27-special-powers-and-contracts-act-1881.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/212ad929a32c4cc070b380472d0d248e227458f0/act/local/1879/39-special-powers-and-contracts-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/212ad929a32c4cc070b380472d0d248e227458f0) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d2d26907c2002f1dc7ffa2ebadae0476864fdba/act/local/1879/39-special-powers-and-contracts-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3feb9ee730f60368b2525350b8154cb49beba8d6..eb1eaff6b8ca2f1a27538b34ca6746c604dfc780) |

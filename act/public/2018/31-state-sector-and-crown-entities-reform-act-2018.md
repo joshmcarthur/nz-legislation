@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e8a15c96912e5e9f1109347d220187a7ddb778/act/public/2018/31-state-sector-and-crown-entities-reform-act-2018.md) | first version |  |
+| 21 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cacd742add1243b3def6bd521fb98f0273b1a0a/act/public/2018/31-state-sector-and-crown-entities-reform-act-2018.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 October 2018: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34494b8ee5cab9ab53ca7911a45251e69ad3d147))
-- 31 October 2018: [Inquiries Act 2013](../../../act/public/2013/60-inquiries-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/739c02cfbc016dcd9fda4c41791611d9ffd7f1e1))
+- 31 October 2018: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c81491ef20d4807151a0ce9ed3ee6f87f7346207))
+- 31 October 2018: [Inquiries Act 2013](../../../act/public/2013/60-inquiries-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a1194bae0a53c05e952ec453415a8f2bb78718a))

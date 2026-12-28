@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 20 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cc0e3d0bb803ebe201c7f1f84ce582c6f6e8524/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4cc0e3d0bb803ebe201c7f1f84ce582c6f6e8524) |  |
-| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/279ef136437f0e2220aca5fa186098dc4ab84d67/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42ed399dd1b478d730aea8c59610992428969db9..2be8f24edfb326bd2a2cd58a378ba74da19506b2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a1ec6724a69037e9c77c0b3f0cdea72ac883c45/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a1ec6724a69037e9c77c0b3f0cdea72ac883c45) |  |
+| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3d75448ba4891ccf820aced5c1a9dd731e53ca5/act/public/1999/57-aviation-crimes-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79536ac2191e1ef23e9b716d9c0c8d2a106c9dda..8988ba20f6ae4865e884b1f2299237a1f36b661e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c282b83a33de38af4e880d0cbcb86f28dd02d225))
+- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71b0119c2b9d7554a78bd17c6b5644dcd4f6e21a))

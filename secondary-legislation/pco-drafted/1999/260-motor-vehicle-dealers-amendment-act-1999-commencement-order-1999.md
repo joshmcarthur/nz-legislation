@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69142634a59855903f0544a0eef93e71234171fd/secondary-legislation/pco-drafted/1999/260-motor-vehicle-dealers-amendment-act-1999-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d97de04afaf50c569b0fcebe0aac79f6ad1040d5/secondary-legislation/pco-drafted/1999/260-motor-vehicle-dealers-amendment-act-1999-commencement-order-1999.md) | first version |  |

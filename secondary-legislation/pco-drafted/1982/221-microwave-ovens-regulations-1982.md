@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 October 1982 and 1 July 2013. The changes in that time show as one.
+> There is no text between 1 October 1982 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f7294dd2c1d90af986919f64121393bf3c86cf0/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f7294dd2c1d90af986919f64121393bf3c86cf0) |  |
-| 1 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4511074d68124ca141c0ffccec361b0a15388bdb/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e00933ac51dce2e4d8273247d90a2f4c8b470b1..3a16006e3183961515ca76678320f3e7df2d7adc) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e488b436d38a9e0f1d722052354f9565175c8e0/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e488b436d38a9e0f1d722052354f9565175c8e0) |  |
+| 1 October 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f19a2b23b69aa9306ee485acf500fe64403d6196/secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bfc943744e51c4fe172f091a365e95e712cfbdd6..57b639bf743d89dc53a42aae913650499fb2b1d3) |

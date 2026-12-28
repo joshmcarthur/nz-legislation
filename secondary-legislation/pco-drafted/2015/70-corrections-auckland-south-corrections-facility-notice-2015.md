@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62a070ea4f5f3ec865b0534997593866ee4b32b2/secondary-legislation/pco-drafted/2015/70-corrections-auckland-south-corrections-facility-notice-2015.md) | first version |  |
+| 31 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c478ca480a82cfc4ff8c613e32eeb074e59f4609/secondary-legislation/pco-drafted/2015/70-corrections-auckland-south-corrections-facility-notice-2015.md) | first version |  |

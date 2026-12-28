@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 September 1876 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 September 1876 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/57ca8a9642cdd1485d207c43bf39edace330a7ab/act/public/1876/10-canterbury-educational-reserves-sale-and-leasing-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57ca8a9642cdd1485d207c43bf39edace330a7ab) |  |
-| 2 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5115bfd32cb324e1c9c5155a1130b78a44cafc95/act/public/1876/10-canterbury-educational-reserves-sale-and-leasing-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4129c87d50c60ae0514cf496b6efa33225115279..0f08995bcfdf3ee77bf79fdbeed8a2bab6347b83) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d1f8a099764cc048d7e18b82860d63b3363d91a/act/public/1876/10-canterbury-educational-reserves-sale-and-leasing-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d1f8a099764cc048d7e18b82860d63b3363d91a) |  |
+| 2 September 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbcc0eb1794b501e65dc8a0f57877fbfc4814654/act/public/1876/10-canterbury-educational-reserves-sale-and-leasing-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79536bb1eaf3adeb6e5e1a56c3037fc5acfef8d1..2dc619032645086ba80ec08fac499a1dfa3c453c) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f45cc32b6bbfa6197d425ff77ac8887602dfaa9/secondary-legislation/pco-drafted/2018/138-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
+| 13 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f9f62982cd302f34bfd30dd472142903a9ab1ea/secondary-legislation/pco-drafted/2018/138-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2018: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f455ada6ac8edd5f6be25aebad488d6c50654c1))
+- 30 September 2018: [Land Transport Management (Apportionment and Refund of Excise Duty and Excise-Equivalent Duty) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/238-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aec1dfffe27d91591069309afe9203f4a984c3be))

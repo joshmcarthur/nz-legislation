@@ -1,6 +1,6 @@
 # Private Schools Conditional Integration Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/577ccb44a3cbc30820835dbdcd97e3440b15b8b7/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a2731942128a24e9964d17f80235ee3ace55c21/129-private-schools-conditional-integration-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/129-private-schools-conditional-integration-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/129/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 129** · Ended on 19 May 2017. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/577ccb44a3cbc30820835dbdcd97e3440b15b8b7/129-private-schools-conditional-integration-act-1975.md) | first version |  |
+| 19 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a2731942128a24e9964d17f80235ee3ace55c21/129-private-schools-conditional-integration-act-1975.md) | first version |  |

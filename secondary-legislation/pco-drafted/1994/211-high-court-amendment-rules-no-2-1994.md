@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/306df67fdc32b76faa90b7d27930daa0b9df1799/secondary-legislation/pco-drafted/1994/211-high-court-amendment-rules-no-2-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7391f661108c33914e6ea4cc431c5d9459de647a/secondary-legislation/pco-drafted/1994/211-high-court-amendment-rules-no-2-1994.md) | first version |  |

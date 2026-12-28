@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 30 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da314dc5c9209fcb21313c3fa8c182b15e168867/act/public/2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da314dc5c9209fcb21313c3fa8c182b15e168867) |  |
-| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f75851e102d1f1cd3769e507d1d0683dfd942009/act/public/2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f4b26ba0465f70c206880677aa8253c8d0589fb..c3a1e463a42aef40881903bf29a65989118a3ec3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24c58eeaac7b86e07dc84001bf45915000c98970/act/public/2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24c58eeaac7b86e07dc84001bf45915000c98970) |  |
+| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12cdef28734657d454b8cc0c2371aeaa4da7f0fb/act/public/2003/117-new-zealand-horticulture-export-authority-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/851389eabb64edb2140dfed9f57a95c4ff13bc04..a950ba9ff873c1c0612df054f62b5918ab5cc436) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56f836aac376ef112f697a92d03f52f953b93177))
+- 3 September 2007: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9fe8c606e887dd6df63a5850640015446ace5b7))

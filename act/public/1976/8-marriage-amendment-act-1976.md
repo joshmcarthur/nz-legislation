@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 27 August 1976 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 August 1976 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-marriages-and-relationships-registration-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/859f13815130b0817f603d64652567e595a970c2/act/public/1976/8-marriage-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/859f13815130b0817f603d64652567e595a970c2) |  |
-| 27 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c0e1725d023bd8b23dc4251617e6128ffce835/act/public/1976/8-marriage-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b44585508ae725cbe62d94fbd25a5190c43062f..8d9230e8b463ea5e281a6831e39c1ba12b8db0af) |
+| 3 September 2007 | [Births, Deaths, Marriages, and Relationships Registration Act 1995](../../../act/public/1995/16-births-deaths-marriages-and-relationships-registration-act-1995.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a818faebc474c67e1aa857a0e3ccb1d511e638b/act/public/1976/8-marriage-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a818faebc474c67e1aa857a0e3ccb1d511e638b) |  |
+| 27 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab8ef7eafbf8cd5e2532b82dc8fe208890149691/act/public/1976/8-marriage-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/628bf00f69ab6ccf9ae24f1aafdbeac48ac1ed23..0f9925df22d90112cc78ae218d82497adf9333ae) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d888b0a35fc84ae194c531da9c1a51ff36b604f))
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92b302a2b48e03e7b61bcb280014bfad50bf77a9))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))

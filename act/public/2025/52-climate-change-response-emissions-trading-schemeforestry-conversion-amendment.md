@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df229898244db6f2028a3c6b7a91a4fef6132e0a/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df229898244db6f2028a3c6b7a91a4fef6132e0a) |  |
-| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/093b1295a0d084f195bb8db37a3fa67d8afac2a4/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2662f51b0b8d4293a5c07822997be82cd5c00af..5c74cb67294ff834e8cdfd157fc18c6bd4b27310) |
+| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91fc5d6e079e85ffc3c68c5536c1dd31534648b2/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91fc5d6e079e85ffc3c68c5536c1dd31534648b2) |  |
+| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d19e6c88cd2a2266e6783832208883bd50dc642a/act/public/2025/52-climate-change-response-emissions-trading-schemeforestry-conversion-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3515b5fe7f368b6f339888064cd5425486dcee57..9a127ebc3c1a9ca20ab6a18511fb75ff6567dd87) |
 
 ## What this law changed (3)
 
-- 24 September 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a832739676718e4e2c489fe276e56b58e4d1def))
-- 31 October 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b8156783e02e17d50dffdc0357afe3a0e1f1115))
-- 1 January 2026: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0292e64586faf1e910db2d7de07817d4030987aa))
+- 24 September 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5aa699d0abf1af29bc196edf55478314ee8a08ac))
+- 31 October 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02762ff1142566eec17f1ca00b8b2f283b05a9db))
+- 1 January 2026: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b97f19f41064a2f042f7054ce31e27885880156d))

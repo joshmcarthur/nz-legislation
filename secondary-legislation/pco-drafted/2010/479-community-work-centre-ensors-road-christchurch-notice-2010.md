@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b009c4ae436b0d897714c246ee3c00e8ec06b084/secondary-legislation/pco-drafted/2010/479-community-work-centre-ensors-road-christchurch-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f7d651c1a0980745de3ee5ff6aefdce16051819/secondary-legislation/pco-drafted/2010/479-community-work-centre-ensors-road-christchurch-notice-2010.md) | first version |  |

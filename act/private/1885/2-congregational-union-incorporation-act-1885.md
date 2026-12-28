@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a988634b2a2197ffc48a6f3652683ac78355d53e/act/private/1885/2-congregational-union-incorporation-act-1885.md) | first version |  |
+| 11 August 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dee5df938578755715f46bc4dc0afe62dcb5bbe/act/private/1885/2-congregational-union-incorporation-act-1885.md) | first version |  |

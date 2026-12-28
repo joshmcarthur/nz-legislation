@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1db9038055fdb63c35d0a44de05b4484015ecc16/act/private/2009/1-eden-park-trust-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1db9038055fdb63c35d0a44de05b4484015ecc16) |  |
-| 22 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/def13c53038c03d275dea60fa89409732f816718/act/private/2009/1-eden-park-trust-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca978e2b4121a00e3fb910b39d04b078cfe4f3a4..dd9479b0f34cbe8151a0e66043df7e3edcb7cd73) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/81b7351b9629ece27c79471a334eca14737831d7/act/private/2009/1-eden-park-trust-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/81b7351b9629ece27c79471a334eca14737831d7) |  |
+| 22 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6b0443953516a1c1327f8f608be3360d26fa2b4/act/private/2009/1-eden-park-trust-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a95993b90dc4d555567334fb5749ce64c499de86..a585b4d2444c4af265061e0992f10c546e33a95d) |
 
 ## What this law changed (1)
 
-- 21 September 2009: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/363581979cd06ce092aa0612ad1be2c0070223ca))
+- 21 September 2009: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fae7ed2cb0dc394664dec6e70992f197ea450472))

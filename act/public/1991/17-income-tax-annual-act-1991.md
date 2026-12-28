@@ -1,6 +1,6 @@
 # Income Tax (Annual) Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb306d38678e71d49531ef8573981d24b23ba5e3/17-income-tax-annual-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/17-income-tax-annual-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b28c74559aef9e9a67a7532d4d22d6b695003bc0/17-income-tax-annual-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/17-income-tax-annual-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/17/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06d65457f3d944fc791fe105be0262e21901d7ec/act/public/1991/17-income-tax-annual-act-1991.md) | first version |  |
+| 31 March 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6adfcea3b564a91ad4f7172078708a459e421bbd/act/public/1991/17-income-tax-annual-act-1991.md) | first version |  |

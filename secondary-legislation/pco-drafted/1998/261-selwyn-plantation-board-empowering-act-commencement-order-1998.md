@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07cc71f5650f81f74765de4a213f72729a831cb0/secondary-legislation/pco-drafted/1998/261-selwyn-plantation-board-empowering-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a10dda525c176e22b29108de413e8d757249633/secondary-legislation/pco-drafted/1998/261-selwyn-plantation-board-empowering-act-commencement-order-1998.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Amendment Act 1985](../../../act/public/1985/60-local-government-amendment-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98746770dac540876b34ebe01ce15f94d12f3ef6))
+- 3 September 2007: [Local Government Amendment Act 1985](../../../act/public/1985/60-local-government-amendment-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2bc893cace464141b6c422d2c0b8702c61619aa))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29be9674e8d2489b4c32753e505d6b2ddc64ed51/act/public/2011/79-crimes-amendment-act-no-3-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac14bedfec117e9c64ba30bf8b3d2d32ab2e482e/act/public/2011/79-crimes-amendment-act-no-3-2011.md) | first version |  |
 
 ## What this law changed (3)
 
-- 19 March 2012: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9940e731f8ec98f7ed7d44e667b7955a14b3dea0))
-- 19 March 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1afd2a5a1d29449af26cb620f9833274be7615f))
-- 19 March 2012: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d950ff1d75583b58cd0b0e661242c49659eaa09))
+- 19 March 2012: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecfeb80662a02c629c23306a39f0e7382077a662))
+- 19 March 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29b82277dd233b5f830b5180a19c68c8a0c253da))
+- 19 March 2012: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2646efcfab8f4b2e40f5b4913c4906c85ff700af))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/554e7b501df7d135326359c497f3f61eff776456/act/public/1956/48-local-legislation-act-1956.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34a54aa059beb7d1194d44e22f44f88a069e60a7/act/public/1956/48-local-legislation-act-1956.md) | first version |  |

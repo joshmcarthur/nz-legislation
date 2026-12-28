@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1d442aa43aff16b4050b19eec6041bdca4f9f09/act/private/1957/1-church-of-jesus-christ-of-latter-day-saints-trust-board-empowering-act-1957.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a45b0414766590429403dc72cd8e284451602f17/act/private/1957/1-church-of-jesus-christ-of-latter-day-saints-trust-board-empowering-act-1957.md) | first version |  |

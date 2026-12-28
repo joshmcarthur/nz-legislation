@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29def93e5ab90ba146f88cc2ad19d660463bda8c/secondary-legislation/pco-drafted/2011/269-legal-services-quality-assurance-amendment-regulations-2011.md) | first version |  |
+| 8 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9de66beb5f41d5b3f3f222fbd07e721e73c3531c/secondary-legislation/pco-drafted/2011/269-legal-services-quality-assurance-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2011: [Legal Services (Quality Assurance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fd40602fbef6a7d1a0e4eb25fe03587b974d56e))
+- 8 September 2011: [Legal Services (Quality Assurance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cd7f1893fb16a3ac5b23916247d47ae453d8aa1))

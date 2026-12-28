@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e05df951ddfbc66b50ac2349dc5c65f8da8d210/secondary-legislation/pco-drafted/2025/283-education-and-training-transport-industry-skills-board-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e82f33fdcd8678e8d55669045b364e2b6abfc27/secondary-legislation/pco-drafted/2025/283-education-and-training-transport-industry-skills-board-order-2025.md) | first version |  |

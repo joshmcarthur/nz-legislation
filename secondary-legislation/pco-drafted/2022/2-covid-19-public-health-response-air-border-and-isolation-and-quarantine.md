@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6cf4ee910288179046b5cbacecc969ae49fca5d0/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/587c3f7e2541525d794e79b30bb82a80589181cc/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/2/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/2** · Ended on 12 September 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cf4ee910288179046b5cbacecc969ae49fca5d0/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) | first version |  |
+| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/587c3f7e2541525d794e79b30bb82a80589181cc/2-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) | first version |  |

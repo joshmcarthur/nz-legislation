@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a776bb10ac44f47e03257724fcfb9d6a1371d8/secondary-legislation/pco-drafted/2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md) | first version |  |
+| 25 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ddcd945c9fe5126ac4f48fff284b7a6fc185e1f/secondary-legislation/pco-drafted/2019/293-fisheries-south-island-customary-fishing-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Fisheries (South Island Customary Fishing) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aeda61eae1612cc89d0c8a32f3e9c953ae6e6993))
+- 1 January 2020: [Fisheries (South Island Customary Fishing) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/342-fisheries-south-island-customary-fishing-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3747129b9e303343ae7a761e5d89a202e6579c26))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5ce1c3b6915150d79ab75c997b82b38ceaca2b4/secondary-legislation/pco-drafted/2026/320-anti-money-laundering-and-countering-financing-of-terrorism-levy-amendment.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d3eea6c62f5289c434a95287ace06aad3ae1c97/secondary-legislation/pco-drafted/2026/320-anti-money-laundering-and-countering-financing-of-terrorism-levy-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 October 2026: [Anti-Money Laundering and Countering Financing of Terrorism (Levy) Regulations 2026](../../../secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa91673f712412f88002931e5c119ef3fe6bc70))
+- 8 October 2026: [Anti-Money Laundering and Countering Financing of Terrorism (Levy) Regulations 2026](../../../secondary-legislation/pco-drafted/2026/272-anti-money-laundering-and-countering-financing-of-terrorism-levy-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/616632bf0e6888fa5210625ec58afa3f3fd22d27))

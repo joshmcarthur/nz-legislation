@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb26938f019eb600dbb5d5be440e398a5f3fb170/secondary-legislation/pco-drafted/2026/71-united-nations-sanctions-kimberley-process-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd8d985f57265db737bccc2c1ccf77e9d1c266e/secondary-legislation/pco-drafted/2026/71-united-nations-sanctions-kimberley-process-amendment-regulations-2026.md) | first version |  |

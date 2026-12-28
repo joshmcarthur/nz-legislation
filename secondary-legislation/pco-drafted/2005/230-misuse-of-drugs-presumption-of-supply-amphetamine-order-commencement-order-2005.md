@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67bb911879142f313b4e344a2df9879f3ca39e98/secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e06a6b6bc909d675a89546177f4556b72f045987/secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8735eaa512123c5b75e2d19a9eb632bb5d831fd7/secondary-legislation/pco-drafted/2021/85-court-of-appeal-criminal-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489a0b1dd2618ef3dfcc2f6c87b18ec58a07d071/secondary-legislation/pco-drafted/2021/85-court-of-appeal-criminal-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [Court of Appeal (Criminal) Rules 2001](../../../secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9555922c1cba043c10abf97ac5fac59f9c4a323e))
+- 20 May 2021: [Court of Appeal (Criminal) Rules 2001](../../../secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46308319195d1b8aba321768e3bcfc83a25b2cad))

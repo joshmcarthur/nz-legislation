@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56a5b3598e7c637e70491f93ba8923d03008ac21/act/public/2001/64-electricity-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56a5b3598e7c637e70491f93ba8923d03008ac21) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b110bbe590eb8870e3a76d41e6ab8968285721f/act/public/2001/64-electricity-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7f6fb43c3253ded1aa32dca50cf7584a4e5c5bb..6d71f2bba936eded87c301ca790de900247db89d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/709fdf18012cb7bbb6a81794e2f3b0ca2cd29fa5/act/public/2001/64-electricity-amendment-act-no-2-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/709fdf18012cb7bbb6a81794e2f3b0ca2cd29fa5) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74f9c8eff14270ed0c45017f689c36bcea3baeb0/act/public/2001/64-electricity-amendment-act-no-2-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ebac8c0c3e896d130c002a748d4934ba66af5d85..854f0e27c2cfc8377153197ac874087432db7086) |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccfa796218425a8eba683f5c268930bcd58a483b))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed310afae494e36cb0928ff376f8768f4f7f2449))

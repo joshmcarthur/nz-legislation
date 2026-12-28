@@ -1,6 +1,6 @@
 # Hannaton Church Site Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4a2f75de40d74d823a28d2027dabbe4d3a64fe7a/2-hannaton-church-site-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/2-hannaton-church-site-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65564f8212fa0ea7deec5bae71bf1160e855c11c/2-hannaton-church-site-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1898/2-hannaton-church-site-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/local/1898/2/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dcbe0eb0c963a7d655c74e80c18877bac20dfdd/act/local/1898/2-hannaton-church-site-act-1898.md) | first version |  |
+| 31 August 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c71a08834841d6654a65b581bd6676283aaf714f/act/local/1898/2-hannaton-church-site-act-1898.md) | first version |  |

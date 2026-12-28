@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7caaff6b0f6c7fd0c8f31917fa13ad5d4d17fba9/act/public/2026/44-mental-health-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7caaff6b0f6c7fd0c8f31917fa13ad5d4d17fba9) |  |
-| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ae6b1c6c7e233126ab3e78fa9b7c00346b106be/act/public/2026/44-mental-health-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0655d274a0ea821368bb56dd74d2cabad916e772..3704bce930ddd1ceeab82de1500a794c3532a72e) |
+| 9 July 2026 D |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/987958a4258cfef0798ec5131768a46720e7ff4b/act/public/2026/44-mental-health-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/987958a4258cfef0798ec5131768a46720e7ff4b) |  |
+| 9 July 2026 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/859c76c979e1e2c2ac78248d579946c31a0b0da1/act/public/2026/44-mental-health-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da658d0e40f5aef0939126e756f1990f5b95c0ee..e440974be0f159f5eac968b6489c0686274a44f0) |
 
 ## What this law changed (1)
 
-- 10 July 2026: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e0439ef184072e3d67a16b61b0575eb6c1f981c))
+- 10 July 2026: [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da840ad4015839d7421ddc820d6266fda495ce1f))

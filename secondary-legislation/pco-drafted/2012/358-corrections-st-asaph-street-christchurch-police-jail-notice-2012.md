@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/284096ab35a38185f17ff776f6ef275aa2d4ec5e/secondary-legislation/pco-drafted/2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md) | first version |  |
+| 6 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2adf01139a131cd7c724e57abc27401bfd5c5b01/secondary-legislation/pco-drafted/2012/358-corrections-st-asaph-street-christchurch-police-jail-notice-2012.md) | first version |  |

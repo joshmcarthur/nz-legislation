@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b510f4c90391cf5d5320f167a27fa59f4d43ed51/secondary-legislation/pco-drafted/2018/248-electricity-safety-amendment-regulations-2018.md) | first version |  |
+| 3 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2b392664dbf106e3febbf55e4d58dc09143afba/secondary-legislation/pco-drafted/2018/248-electricity-safety-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 January 2019: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f296f5bade129361d103fb9e2951b4ba63c31537))
+- 21 January 2019: [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09e238edfb2e826411b63c3ef5b361b1c05f1c7b))

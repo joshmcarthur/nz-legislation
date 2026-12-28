@@ -1,6 +1,6 @@
 # Land Registry Amendment Act 1862
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7c2d1b57a5be88b70f1505d04bee0ff8b63cac80/13-land-registry-amendment-act-1862.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1862/13-land-registry-amendment-act-1862.md) · [Official version](https://www.legislation.govt.nz/act/public/1862/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b789d10a0e1cccc3a4a030b1af0e2a2918c2e6cd/13-land-registry-amendment-act-1862.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1862/13-land-registry-amendment-act-1862.md) · [Official version](https://www.legislation.govt.nz/act/public/1862/13/en/latest/) · [All legislation](../../../README.md)
 
 **1862 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1862 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7ace98b0639f6bf802524e4ff14823da71f8984/act/public/1862/13-land-registry-amendment-act-1862.md) | first version |  |
+| 9 September 1862 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ed1b47cc259a628ad5d9ce7f905113c04eebd60/act/public/1862/13-land-registry-amendment-act-1862.md) | first version |  |

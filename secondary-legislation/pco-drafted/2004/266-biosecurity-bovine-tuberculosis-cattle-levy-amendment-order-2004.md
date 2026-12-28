@@ -1,6 +1,6 @@
 # Biosecurity (Bovine Tuberculosis Cattle Levy) Amendment Order 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/47cc0deb163bf34282e33e82b7235da0dfa737a1/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/266/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0960a57495b3a8051b37686ae15163eb2ead9b9f/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/266/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/266** · Ended on 1 August 2016. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47cc0deb163bf34282e33e82b7235da0dfa737a1/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) | first version |  |
+| 1 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0960a57495b3a8051b37686ae15163eb2ead9b9f/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) | first version |  |

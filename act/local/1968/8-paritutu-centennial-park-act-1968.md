@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8db0161749731df0649d83fb2ea54c70b39542f2/act/local/1968/8-paritutu-centennial-park-act-1968.md) | first version |  |
+| 22 September 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c9e731512894a5b860ef39a899235c57f1ed992/act/local/1968/8-paritutu-centennial-park-act-1968.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ab2a5f85d8a723e89881566974a133ea9f45a9d/act/public/2005/103-forests-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ab2a5f85d8a723e89881566974a133ea9f45a9d) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b19b78a92f98c0170626c7e7716fc4181d288b17/act/public/2005/103-forests-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/114a0220e50dd4a8c8c51e4791c6b5640448299e..c9fa111563874c16cb57a3d30671d151ada943c2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/027f363f64a068579517b18239129928e69d09b8/act/public/2005/103-forests-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/027f363f64a068579517b18239129928e69d09b8) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/382f69ae5fbf39c784f2fd0bb8f0abbe3e665417/act/public/2005/103-forests-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16e5d2ee2e4ab53d8835e13b166931cc7101e8ec..319cc120dd378b4b28d517ede3d19e0ae38cc7c7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8e3b8c86800e0e2f50c5ae480d1fc730a012dc))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac091db4b6df57d9afbadc813c630750a46d24ec))

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 6 November 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 November 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99b2ec82c5e587fb77061f21acb3d4934450b51b/act/public/2001/90-child-support-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99b2ec82c5e587fb77061f21acb3d4934450b51b) |  |
-| 6 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/919ae18b7838754e34e9bab0f6bcaf392828d102/act/public/2001/90-child-support-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45419344689fd1a6f3d2adf7f06db7cb6ecc900e..74fdd83d94f5e552bf3d8e1b98b15d3d0fda244a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb1a0b1bbb59e68c19a1f631c1dbd7836482ae79/act/public/2001/90-child-support-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb1a0b1bbb59e68c19a1f631c1dbd7836482ae79) |  |
+| 6 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a294f51905512be8217d06405b860b7a3aa7c893/act/public/2001/90-child-support-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/59c7cac2bfca3e379aecbc3b7a119f9ade7ce569..7b70978bc05727d8982bcebf9e075918ec344a36) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))

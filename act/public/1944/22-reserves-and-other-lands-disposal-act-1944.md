@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51495000908c64fa13b8c9ba446c2dfcb40527f5/act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | first version |  |
+| 27 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28e8bdff1ec7b9e6d54ceeb54f5e66a429f2db4/act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | first version |  |

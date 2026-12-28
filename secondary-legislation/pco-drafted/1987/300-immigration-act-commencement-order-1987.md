@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c28a19c7aa5631428ce23c07245778207d58352/secondary-legislation/pco-drafted/1987/300-immigration-act-commencement-order-1987.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdd24033bdfecc2733e868d3c67732d207501408/secondary-legislation/pco-drafted/1987/300-immigration-act-commencement-order-1987.md) | first version |  |

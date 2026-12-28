@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d6a6d370411be3441b3f88e0a044483005d0492/act/public/2014/61-employment-relations-amendment-act-2014.md) | first version |  |
+| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c33257f644eeb0a0229c1ff43bb49f460a145cd5/act/public/2014/61-employment-relations-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (2)
 
-- 6 March 2015: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdfb6202a5c44b3b1add524c3f65af8f59073fc9))
-- 6 March 2015: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77321a4599122ffb255e9d2c561022699b439768))
+- 6 March 2015: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b13754428a272fa93505ab15c5884def5023dac0))
+- 6 March 2015: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21edee08be6fec689ac4b8bc13583a4d41f634f5))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b35007e92d593cb422cc0429517844d6a7d9ee0d/secondary-legislation/pco-drafted/1998/46-gas-operator-nova-gas-limited-order-1998.md) | first version |  |
+| 20 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68ff2e8dee0223084c7b98acd3e9fbbd3ac34f0f/secondary-legislation/pco-drafted/1998/46-gas-operator-nova-gas-limited-order-1998.md) | first version |  |

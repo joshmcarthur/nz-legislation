@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 29 June 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 June 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75c73c3cbcae069a80be791bef3ab06b14e25c99/act/public/2000/20-fisheries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/75c73c3cbcae069a80be791bef3ab06b14e25c99) |  |
-| 29 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a03cc2578e5560de4e9e3ea8f30a6770c3f03b1f/act/public/2000/20-fisheries-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afc1dad0da3979635574bf782592be5bb2d501b7..1c20423bf21bb85de8d68ab060eea21b0a7c9c0f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/753b52226cf6103c380e710c71bf073753726c24/act/public/2000/20-fisheries-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/753b52226cf6103c380e710c71bf073753726c24) |  |
+| 29 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f04c325cdd493d93207b7adab5e2ff4b4d686fdc/act/public/2000/20-fisheries-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3515d5efda8c523ad9524ff6640951b337df5bf9..d315ac6897664225404939b397af109431c63a3c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a386cef82082a955343db86512666faefa71f4))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd342beb9e1fba7d787a278696e9537297bcf551))

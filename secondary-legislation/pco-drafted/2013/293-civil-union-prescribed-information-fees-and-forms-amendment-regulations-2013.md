@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1934d4891bf19901974be8deca59eca499505fc2/secondary-legislation/pco-drafted/2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md) | first version |  |
+| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0006ad6ee37cf4c9bf39cf4c903f330bb752715a/secondary-legislation/pco-drafted/2013/293-civil-union-prescribed-information-fees-and-forms-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 August 2013: [Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e5d5e28388c941f4ab000d7caeec2c338254524))
+- 16 August 2013: [Civil Union (Prescribed Information, Fees, and Forms) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/81-civil-union-prescribed-information-fees-and-forms-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb12bc976e8f1cc1fa5d5932e0a6d81518a31a40))

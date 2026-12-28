@@ -1,6 +1,6 @@
 # Trustee Savings Banks Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c6c9195b3019b5a4b7d7986f9fc49a2ecbef08f/106-trustee-savings-banks-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/106-trustee-savings-banks-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3fbaab8fd81b1b48cf5cb9c734f78c25ebff890d/106-trustee-savings-banks-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/106-trustee-savings-banks-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/106/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 106** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45c511cb633442c5b6d1558b8adfed5999d25c7c/act/public/1961/106-trustee-savings-banks-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b46c5988089be9894905dec8b158d564c9c3cc72/act/public/1961/106-trustee-savings-banks-amendment-act-1961.md) | first version |  |

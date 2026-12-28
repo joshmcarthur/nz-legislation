@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218fa09016156c133f2153944c6bfebda1adf185/secondary-legislation/pco-drafted/2013/408-court-of-appeal-criminal-amendment-rules-no-2-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db0cb5ebc947c231ea5f8c2a976f236dde7b40bc/secondary-legislation/pco-drafted/2013/408-court-of-appeal-criminal-amendment-rules-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2013: [Court of Appeal (Criminal) Rules 2001](../../../secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bf1c147c6b6797a370e34e0d37a7d8e6a617a27))
+- 4 October 2013: [Court of Appeal (Criminal) Rules 2001](../../../secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1521922b5cc508cecd89276d84bddd16124a4390))

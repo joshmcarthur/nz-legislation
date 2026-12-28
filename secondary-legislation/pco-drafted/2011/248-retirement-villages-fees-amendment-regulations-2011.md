@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8595b149d51632b9833a01c2975d24e893ab0f47/secondary-legislation/pco-drafted/2011/248-retirement-villages-fees-amendment-regulations-2011.md) | first version |  |
+| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07a51d0729e3dcac18806b411a6ea62f7aec937e/secondary-legislation/pco-drafted/2011/248-retirement-villages-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 August 2011: [Retirement Villages (Fees) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acf780eb00f0e5f25ee943573be4d8abf8c15ce5))
+- 11 August 2011: [Retirement Villages (Fees) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/297-retirement-villages-fees-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0deef365e6f0bb183c3260809777a4406ba776ce))

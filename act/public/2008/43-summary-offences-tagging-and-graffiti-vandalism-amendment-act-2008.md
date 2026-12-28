@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b5db187dec4b4ece611aaf28189811d771ea009/act/public/2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md) | first version |  |
+| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0fe338f0de3e7379d4e07688f268204b8cab76c/act/public/2008/43-summary-offences-tagging-and-graffiti-vandalism-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 26 June 2008: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96ac48b70a0a5a5a400cf138b793c453811e2e94))
-- 25 September 2008: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92cb61eace6fd0d196f49df4e8e067f6065ff2d4))
+- 26 June 2008: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc3140d5b7e954b8bbe50cfc2328d8166ce0496d))
+- 25 September 2008: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e4aa417149d3f6637f86783fe62193bae030dec))

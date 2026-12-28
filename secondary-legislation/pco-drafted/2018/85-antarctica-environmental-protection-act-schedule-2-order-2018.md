@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2018 | [Subordinate Legislation Confirmation Act (No 2) 2018](../../../act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b30960a78c858840477caa37b2ab12bd8287da0/secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b30960a78c858840477caa37b2ab12bd8287da0) |  |
-| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fafda46a5672e90e85738ee5301766d9d5657d5/secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62cc2630e6b1c9a01116c2ed4a1189bbafeef3b0..42a7246822433709709803f05d143a17b416b4a9) |
+| 19 December 2018 | [Subordinate Legislation Confirmation Act (No 2) 2018](../../../act/public/2018/56-subordinate-legislation-confirmation-act-no-2-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/be59c8f00a3d240f0d01611c61818aa16d1891ac/secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be59c8f00a3d240f0d01611c61818aa16d1891ac) |  |
+| 28 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3642409a78a532357d57971ff0aa22d2c2e1d2bc/secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfcb278c4b61c88898074071ce1e0c02de7d84a9..a56494e7f263df6bb450776d3fd6a70a395618c5) |
 
 ## What this law changed (1)
 
-- 28 June 2018: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/855a8c76ff4d3d387d068a1210580dad85dc0479))
+- 28 June 2018: [Antarctica (Environmental Protection) Act 1994](../../../act/public/1994/119-antarctica-environmental-protection-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65dd1a058c78701a2f05f037d19dadf29eb997e9))

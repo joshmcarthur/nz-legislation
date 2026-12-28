@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dc86aced76bad5b09b42aa83af97fc7b53aada9/secondary-legislation/pco-drafted/2021/142-sale-and-supply-of-alcohol-vesting-of-undertaking-of-ashburton-licensing-trust.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5faeaca869e2ea12c27122251866167aaef56787/secondary-legislation/pco-drafted/2021/142-sale-and-supply-of-alcohol-vesting-of-undertaking-of-ashburton-licensing-trust.md) | first version |  |

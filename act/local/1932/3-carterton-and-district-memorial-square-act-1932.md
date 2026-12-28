@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1932 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/765bd6b923a8fc5702b51c4e8c805dc2b5755546/act/local/1932/3-carterton-and-district-memorial-square-act-1932.md) | first version |  |
+| 10 December 1932 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31dee52fd32ef96f26ba68f27d73516d18cc44b/act/local/1932/3-carterton-and-district-memorial-square-act-1932.md) | first version |  |

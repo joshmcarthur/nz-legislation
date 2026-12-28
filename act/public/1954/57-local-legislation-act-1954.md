@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64c77380b5083ce9d5a062e240416b2545026c9c/act/public/1954/57-local-legislation-act-1954.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b213c3d16211ea83d86e76a271e9f2525ea473e9/act/public/1954/57-local-legislation-act-1954.md) | first version |  |

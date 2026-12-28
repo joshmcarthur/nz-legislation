@@ -1,6 +1,6 @@
 # Control of Prices Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10fd41a736039640002a1c3204f009cd581b9c1f/51-control-of-prices-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/51-control-of-prices-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fab4cd6c00e304c6e55de1097d197db0c1a4087a/51-control-of-prices-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/51-control-of-prices-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/51/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/698eeb014b75e0203c924df7062a84d5d581ed56/act/public/1947/51-control-of-prices-act-1947.md) | first version |  |
+| 25 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbd4c0de62953a1db591618bc703a968652174cd/act/public/1947/51-control-of-prices-act-1947.md) | first version |  |

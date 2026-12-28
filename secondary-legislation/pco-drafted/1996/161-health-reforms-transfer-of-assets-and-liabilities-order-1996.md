@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6aef1fe0ca50dcf4fd4575b83d72177a8ae6978/secondary-legislation/pco-drafted/1996/161-health-reforms-transfer-of-assets-and-liabilities-order-1996.md) | first version |  |
+| 21 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/def8f666e935f5926b74d9ead73a285580310f1f/secondary-legislation/pco-drafted/1996/161-health-reforms-transfer-of-assets-and-liabilities-order-1996.md) | first version |  |

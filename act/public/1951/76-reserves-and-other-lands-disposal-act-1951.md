@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/862db9e76681e0912d4fd7494842e93caea80044/act/public/1951/76-reserves-and-other-lands-disposal-act-1951.md) | first version |  |
+| 7 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e3ae3ad4703ef380e21ab296ffe642eec2a4df7/act/public/1951/76-reserves-and-other-lands-disposal-act-1951.md) | first version |  |

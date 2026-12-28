@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d9786d08a084c4a4f912dc718e4a54dcf32e020/secondary-legislation/pco-drafted/2011/395-tax-administration-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74663a1953e2daf7a6307300bcaeb61cecafc95f/secondary-legislation/pco-drafted/2011/395-tax-administration-amendment-act-2011-commencement-order-2011.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aea5a78cf88bab420698e56278b11b7e99450250/secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md) | first version |  |
+| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/486f49e5959149b39ba22c1a18ea073e65c5883d/secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 April 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c769cf648ce6eee3bd6655939bee0483bcc154f))
+- 30 April 2012: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/351be092ff5752a96185fd927716770a051b2e49))

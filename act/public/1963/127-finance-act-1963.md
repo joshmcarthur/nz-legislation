@@ -1,6 +1,6 @@
 # Finance Act 1963
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c9d94920ea4dd645bcfb91f7e5d66f1a4ffced1/127-finance-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/127-finance-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/127/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7c2d1acf7c66848ea8cbccba090dd60b833b96e6/127-finance-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1963/127-finance-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/public/1963/127/en/latest/) · [All legislation](../../../README.md)
 
 **1963 No 127** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c9d94920ea4dd645bcfb91f7e5d66f1a4ffced1/127-finance-act-1963.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c2d1acf7c66848ea8cbccba090dd60b833b96e6/127-finance-act-1963.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28099a96888ecd027a77c4168e99ae3b13bb04c3/secondary-legislation/pco-drafted/1994/107-the-new-zealand-police-long-service-and-good-conduct-medal.md) | first version |  |
+| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e38efd6f2d1644eab5055222cece9890d05715a0/secondary-legislation/pco-drafted/1994/107-the-new-zealand-police-long-service-and-good-conduct-medal.md) | first version |  |

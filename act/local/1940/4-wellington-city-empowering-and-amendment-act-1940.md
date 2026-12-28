@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1940 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c0e19bf0929a536f1bc38d8eac8ffc666eebc97/act/local/1940/4-wellington-city-empowering-and-amendment-act-1940.md) | first version |  |
+| 31 August 1940 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71c68ee5b999139c26ad3ea291debc0eedebd5dd/act/local/1940/4-wellington-city-empowering-and-amendment-act-1940.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wellington City Empowering Act 1930](../../../act/local/1930/13-wellington-city-empowering-act-1930.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c347ef6f1152d537ad2ad02fb376b50b12ced286))
+- 3 September 2007: [Wellington City Empowering Act 1930](../../../act/local/1930/13-wellington-city-empowering-act-1930.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0e23c90243cb7739ea85e3632de070bbd2c2019))

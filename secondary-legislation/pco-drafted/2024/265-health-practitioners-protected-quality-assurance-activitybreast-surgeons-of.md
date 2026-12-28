@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b84b23320b4047205cf8e054e8ee05201a1cfed3/secondary-legislation/pco-drafted/2024/265-health-practitioners-protected-quality-assurance-activitybreast-surgeons-of.md) | first version |  |
+| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a358ca022641ff5c4fb77ef814c643162820449e/secondary-legislation/pco-drafted/2024/265-health-practitioners-protected-quality-assurance-activitybreast-surgeons-of.md) | first version |  |

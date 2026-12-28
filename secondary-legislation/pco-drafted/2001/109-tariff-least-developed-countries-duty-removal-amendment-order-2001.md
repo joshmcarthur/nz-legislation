@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01757a55478be724d6a531ecf9a7b0a110184ac4/secondary-legislation/pco-drafted/2001/109-tariff-least-developed-countries-duty-removal-amendment-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ba1b6ea2a4632f8bee23b19a64edbd4db0d39db/secondary-legislation/pco-drafted/2001/109-tariff-least-developed-countries-duty-removal-amendment-order-2001.md) | first version |  |

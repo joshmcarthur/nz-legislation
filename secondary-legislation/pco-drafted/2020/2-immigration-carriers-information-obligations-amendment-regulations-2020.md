@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96dc76aa60c1b92cc4dd5fcbc550aa92d42a8737/secondary-legislation/pco-drafted/2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md) | first version |  |
+| 3 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be2f0520ba9a5f7c649a80be3755b880280062e/secondary-legislation/pco-drafted/2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 February 2020: [Immigration (Carriers' Information Obligations) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f851b605fff5c75ef169ad49ce6976545c86309))
+- 5 February 2020: [Immigration (Carriers' Information Obligations) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05e5d65f1140f22ede2f2470e95b1f2ae875180a))

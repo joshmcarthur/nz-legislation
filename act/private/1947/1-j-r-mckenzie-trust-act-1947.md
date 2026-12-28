@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/085f6a687383fb6dc6db3fbad852c4612ff30672/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | first version |  |
+| 18 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c79b43016bf1ae84775c62da8b0ca22b8fe47d94/act/private/1947/1-j-r-mckenzie-trust-act-1947.md) | first version |  |

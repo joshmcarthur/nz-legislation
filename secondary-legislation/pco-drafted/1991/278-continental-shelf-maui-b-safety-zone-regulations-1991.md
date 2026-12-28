@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 December 1991 and 1 July 2013. The changes in that time show as one.
+> There is no text between 20 December 1991 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/99924ed074d6395c242fc737253fdbc534b12f1c/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99924ed074d6395c242fc737253fdbc534b12f1c) |  |
-| 20 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97aa858342f86ace035547aa2b029535397f5ffc/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92616b73b15a9473956f6b8c00597b975afe0a9a..f198afd8216ccccf6cca8d926cd4be34ad2d883e) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/21f2265eb0c227634b34f8c7faf021b4d74da110/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/21f2265eb0c227634b34f8c7faf021b4d74da110) |  |
+| 20 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/201f1c233dad24300c3e7e6901c40bf472c55e51/secondary-legislation/pco-drafted/1991/278-continental-shelf-maui-b-safety-zone-regulations-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a54f4a085e08be5c5def4dcd86508d2f7fdd99c..b64720d4ac2dd0eb4d618ea174dc27dd1d1dfced) |

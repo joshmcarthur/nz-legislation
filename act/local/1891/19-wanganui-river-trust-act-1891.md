@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 24 September 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 September 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb3091dd0c9eead0ec76fc281f6cdc7776b7e3f0/act/local/1891/19-wanganui-river-trust-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb3091dd0c9eead0ec76fc281f6cdc7776b7e3f0) |  |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/89abc724ca222b20ef1ab6590d52fa19b88bf569/act/local/1891/19-wanganui-river-trust-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89abc724ca222b20ef1ab6590d52fa19b88bf569) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a0a1d51d84515ca3ce77e79022928638b29322b..f188de563cbfea1fa7bb1898133d11e304c81dc9) |
-| 24 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bcabe7cdeb8e15ce19db73dc847d09ec1440e28/act/local/1891/19-wanganui-river-trust-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/915ba632e5a202a805b1539731fe861ff1d218cd..f188de563cbfea1fa7bb1898133d11e304c81dc9) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/206f29f9be8f19e11100fed96c63644afe586dd7/act/local/1891/19-wanganui-river-trust-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/206f29f9be8f19e11100fed96c63644afe586dd7) |  |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/74fa4607539b34ada522866f1dc80dbe262a49c1/act/local/1891/19-wanganui-river-trust-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74fa4607539b34ada522866f1dc80dbe262a49c1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c486789552c73594b992b6c42ed9fd5b00c254d..f1747c10cf40a360caca0c5cdb06e04757ecdefd) |
+| 24 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fae0973c4c32e1cddd7603cb471e0151c39ccfa6/act/local/1891/19-wanganui-river-trust-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f8f90f76f8c95c16ac3f4ac47141f0a67054d436..f1747c10cf40a360caca0c5cdb06e04757ecdefd) |

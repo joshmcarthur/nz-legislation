@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a61a497b4b68101b2bb10b85f892c58d06d9005/secondary-legislation/pco-drafted/2018/71-supreme-court-amendment-rules-2018.md) | first version |  |
+| 14 May 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52cb187fede62ff3727010e6b4fc35a1e3ff4d7b/secondary-legislation/pco-drafted/2018/71-supreme-court-amendment-rules-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 June 2018: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/588d2f1828a36fde721719d1e31d921a74a96749))
+- 14 June 2018: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/210e1ef1a456ece0bbc8c85482ad97eb1813aa3a))

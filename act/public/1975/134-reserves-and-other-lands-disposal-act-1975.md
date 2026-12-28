@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3bfb6545b9253c978a9f66b5b042dc959510d92/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | first version |  |
+| 8 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/953b41adc2dca92680542175c5c1d16d70675869/act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 May 1989: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1ebaccd91b511a065af94266ade2e36f47c1972))
+- 24 May 1989: [Reserves and Other Lands Disposal Act 1970](../../../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0812041543adbba29a366fddbd271bdc266e21f3))

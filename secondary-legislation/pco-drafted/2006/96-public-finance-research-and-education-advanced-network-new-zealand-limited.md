@@ -1,6 +1,6 @@
 # Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33b78827c1509a1a6c43d0a45601402bf02d66b1/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/96/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d07e3b39b3b645c296aad29c1ac4fbce4b7476f5/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/96/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/96** · Ended on 12 May 2011. Not on `main` · Treasury
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33b78827c1509a1a6c43d0a45601402bf02d66b1/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d07e3b39b3b645c296aad29c1ac4fbce4b7476f5/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8cf0490d0b723edf915e8ef9791fd6f6c05be5a/secondary-legislation/pco-drafted/2007/42-wildlife-white-pointer-shark-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b3ea461c640c6e544d86ccebce01a8aa59600b8/secondary-legislation/pco-drafted/2007/42-wildlife-white-pointer-shark-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a94c2830f7725bf1c37d42e03880eec4d5f2e295))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6121c294103c38549a21916b48ce8b7211bb081f))

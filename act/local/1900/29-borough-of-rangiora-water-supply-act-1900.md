@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 October 1900 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 October 1900 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1017aa83e8294d68fa8871d7ce87b54c2acc70f7/act/local/1900/29-borough-of-rangiora-water-supply-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1017aa83e8294d68fa8871d7ce87b54c2acc70f7) |  |
-| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f09de339afa994ff30e72b5a0103ff8ac038990/act/local/1900/29-borough-of-rangiora-water-supply-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fc5f0536019bfdf620e3c56dad63d725c5e89ac..50d76d235aa1aec9613f97069b23e5c85d6cb816) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/03edc971d92f92edbfc2604e13d40d5fbb81176b/act/local/1900/29-borough-of-rangiora-water-supply-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03edc971d92f92edbfc2604e13d40d5fbb81176b) |  |
+| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7a2b503445d0edf531a5d1b80ea4c27e1b67268/act/local/1900/29-borough-of-rangiora-water-supply-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac33b252e7fb9065e235aa37b6dbe03c9836aedf..55a21fac397ee3d10f6b7dd5d6a513cd51cb4ab7) |

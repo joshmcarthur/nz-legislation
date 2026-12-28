@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/538b724baad9cd520877836fabdf96236a9fa294/secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20ef1464fa627ebc6f50c2302595989485e2a20d/secondary-legislation/pco-drafted/2007/190-evidence-act-2006-commencement-order-2007.md) | first version |  |

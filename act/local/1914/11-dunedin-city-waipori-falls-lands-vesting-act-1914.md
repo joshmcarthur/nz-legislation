@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 November 1914 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 November 1914 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3b47aa5d49ef3f5662b30e60f7868f604c935b2/act/local/1914/11-dunedin-city-waipori-falls-lands-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3b47aa5d49ef3f5662b30e60f7868f604c935b2) |  |
-| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13d165c777b8f903a68e8d934eb339e94fa9bb33/act/local/1914/11-dunedin-city-waipori-falls-lands-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f59d1cdc4eb236f85ee0e5746976ece7d6ce5c9..e5995820a50019d4a6422bb858ced3919956c3b6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39f2294eecbf0b1d754a9678082ae878cdf17d76/act/local/1914/11-dunedin-city-waipori-falls-lands-vesting-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39f2294eecbf0b1d754a9678082ae878cdf17d76) |  |
+| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef3dbc1e5e1787c58881f3b1ac9e45e3cb85f98/act/local/1914/11-dunedin-city-waipori-falls-lands-vesting-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13e279578536e1d57dfab90fed3c62e2ae4a44c7..82745abf64f93e0ccde2fed8aa8bef8b64ab2cdb) |

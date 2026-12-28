@@ -1,6 +1,6 @@
 # Land Tax (Annual) Act 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2717204e9e6f06d7809bb203405d2fd06c6f0379/105-land-tax-annual-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/105-land-tax-annual-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8a4806cb678f9f202226b9e1ce051b54466ce4c/105-land-tax-annual-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/105-land-tax-annual-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/105/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be632b7e1ecccc493e7a9c40c57d3d1fd526c999/act/public/1987/105-land-tax-annual-act-1987.md) | first version |  |
+| 22 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba75aa4f89016bc883c88eae00f0b6c50f705a0b/act/public/1987/105-land-tax-annual-act-1987.md) | first version |  |

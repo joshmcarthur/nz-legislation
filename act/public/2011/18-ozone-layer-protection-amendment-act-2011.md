@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | Ozone Layer Protection Amendment Act 2011 Commencement Order 2011 (SR 2011/196) | [text](https://github.com/joshmcarthur/nz-legislation/blob/52948339694b44aa997697c23517febb47ca7c8d/act/public/2011/18-ozone-layer-protection-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52948339694b44aa997697c23517febb47ca7c8d) |  |
-| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa101de6eb0e64359dfb0144956f43e99c1ce44/act/public/2011/18-ozone-layer-protection-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3994c0b22162923adeb806f9d10e16a10a67d77..4fb397afffc56148465d8c51c8a4e53878364efe) |
+| 1 July 2011 | Ozone Layer Protection Amendment Act 2011 Commencement Order 2011 (SR 2011/196) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2597e314e0b1b42758b8eb03f02bfa7c86659c55/act/public/2011/18-ozone-layer-protection-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2597e314e0b1b42758b8eb03f02bfa7c86659c55) |  |
+| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffead1f6b6b7d1c5f7710898f11f63ce9830120d/act/public/2011/18-ozone-layer-protection-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d9b462c6e81b4e1904797b164cdd6da9851a342..ea6d7bec48ba30c7b77a0aa8f199abcf821cdf6f) |

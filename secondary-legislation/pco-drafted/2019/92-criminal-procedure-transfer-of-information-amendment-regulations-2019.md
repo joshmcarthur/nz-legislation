@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/202aa10a934a13952e7091dbab42d9c51cd473f0/secondary-legislation/pco-drafted/2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4833528ffcff845a44e502fbe986e718c3db0956/secondary-legislation/pco-drafted/2019/92-criminal-procedure-transfer-of-information-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f5bbdd53b2a2eadf9c2ddca2f2e2ca79733bd8d))
+- 1 July 2019: [Criminal Procedure (Transfer of Information) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b2127068e89162578b620617d5bb8dcae36552))

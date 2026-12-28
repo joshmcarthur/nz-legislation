@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1cf6a58fbbf3c2f97faab52280e0a1626d0e3a8/act/public/2010/15-designs-amendment-act-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f545c3490ab97d49e93ec8a132c9154c61011592/act/public/2010/15-designs-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 20 April 2010: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dca7a8f2074099acac525261f0b062e11e38235))
-- 19 April 2011: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11e84c3307914f2aa48da399c3b728315f44b101))
-- 19 April 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f3b555c5eced74e6603b882a9de8ccadb71c9e4))
+- 20 April 2010: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be9c680e2e3e346a01b5b73574e6c7d51673909c))
+- 19 April 2011: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2a38277dd0985cb982ae74bba4ae36a5d5f10ff))
+- 19 April 2011: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37f23f144dfc7ba237882c70c97087151a3fd094))

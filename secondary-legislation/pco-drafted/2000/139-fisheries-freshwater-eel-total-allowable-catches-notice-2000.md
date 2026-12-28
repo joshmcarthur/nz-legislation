@@ -1,6 +1,6 @@
 # Fisheries (Freshwater Eel Total Allowable Catches) Notice 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00eae7b939d0b1bad878f71ada1ea0b1cdae018b/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/139/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6e8776b6fd41d2325c32f819789c0a67a8901650/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/139/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2000/139** · Ended on 29 September 2015. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00eae7b939d0b1bad878f71ada1ea0b1cdae018b/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) | first version |  |
+| 29 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e8776b6fd41d2325c32f819789c0a67a8901650/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) | first version |  |

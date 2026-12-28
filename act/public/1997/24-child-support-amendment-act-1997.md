@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 30 June 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 June 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/350d0c9cb077e71af599341df0c210a963acf7b7/act/public/1997/24-child-support-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/350d0c9cb077e71af599341df0c210a963acf7b7) |  |
-| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9bf64911bd1505ae3ae6bec6918f89b239dab75/act/public/1997/24-child-support-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fcf94aacf460f71b2571f8f0c819db8c64a6c92..b3fdec1e7873f122f090f434fc7b5bcad4b3d0ba) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb077addafb26b1fb4d06dd4f4af8f4f43d3cf72/act/public/1997/24-child-support-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb077addafb26b1fb4d06dd4f4af8f4f43d3cf72) |  |
+| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47cb46c37aa022ba0f6cf4ae2c366afee34b7fd9/act/public/1997/24-child-support-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c18e28226924181a113948a0d37925f8c9f0bded..2eddcffa20f8d24064b048ddc05069e82ea0e8a3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))

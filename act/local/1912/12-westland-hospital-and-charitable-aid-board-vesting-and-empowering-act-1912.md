@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 October 1912 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 October 1912 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0010854a8d9d9cf3979a13e1bdedfa82eec9aaea/act/local/1912/12-westland-hospital-and-charitable-aid-board-vesting-and-empowering-act-1912.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0010854a8d9d9cf3979a13e1bdedfa82eec9aaea) |  |
-| 26 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff4d8836937758fd5815de1a10b3f323ffe0d538/act/local/1912/12-westland-hospital-and-charitable-aid-board-vesting-and-empowering-act-1912.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/593e7ff0732f6667ee22a315f72fc608ed253c2f..bb86e2a62f4fb74c1afe148f9255e8b4b8328a6b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/919c7088a9cbbdd890805b3a55a1968b7afccbeb/act/local/1912/12-westland-hospital-and-charitable-aid-board-vesting-and-empowering-act-1912.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/919c7088a9cbbdd890805b3a55a1968b7afccbeb) |  |
+| 26 October 1912 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54562d0a583403b8ad02231dc2335b9d52ae7c4a/act/local/1912/12-westland-hospital-and-charitable-aid-board-vesting-and-empowering-act-1912.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/239af30d03ee60a0bb10f4eb3deaba2cf47e8d1b..c1a746ff23e14d077b6878ebf2acaabed4890dbd) |

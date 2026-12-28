@@ -1,6 +1,6 @@
 # Medical Practitioners (Quality Assurance Activity: Obstetricians and Gynaecologists: New Zealand Committee Practice Visits) Notice 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6848bed3a7f3504738dc6b829855863502af62d1/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/144/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/922eb8db667d6b877396729e59b977874e1341b2/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/144/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/144** · Ended on 12 May 2011. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6848bed3a7f3504738dc6b829855863502af62d1/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/922eb8db667d6b877396729e59b977874e1341b2/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) | first version |  |

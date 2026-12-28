@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 7 July 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 July 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/458e45ce9badfe542bafcf87b3c6f4833d964076/act/public/2003/38-biosecurity-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/458e45ce9badfe542bafcf87b3c6f4833d964076) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa15cf15064c78dbb9d47de1e2d08e13dccb00fc/act/public/2003/38-biosecurity-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8be8adb1f8e76c5e7b54ea92adba14a73107961..2aa4b4f4aa13051b7e5af76f82d5440f7d40b0f9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eed6cd64464c29cb15ffdce8a4db8349b4d2d8ef/act/public/2003/38-biosecurity-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eed6cd64464c29cb15ffdce8a4db8349b4d2d8ef) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3eba69c82362c1fa2a642a38fc6110ec2d80b806/act/public/2003/38-biosecurity-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad9a1b5e208c37d94f38ba7f606dc2d89d6b2c9b..0eb9640f45895809ab74b2449b19f9174152202d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8e3b8c86800e0e2f50c5ae480d1fc730a012dc))
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac091db4b6df57d9afbadc813c630750a46d24ec))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be80199dbaf2dd2cec2ebbe18b52ceb495beb7af))

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d5fe1d4b99ba027606141e5419c5fc77807be0/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4d5fe1d4b99ba027606141e5419c5fc77807be0) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a5cf2e8399f9c20e9659b3dca85cc6beb10c294/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/612bc6bd8e80d514b5c277e27748864ccad9c32c..b7a3dbb1af58d8e73e0b5c1bcfd4ccc0a21ea2b8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1a9eb2643044e6d315515827a8aee985d4e31a8/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1a9eb2643044e6d315515827a8aee985d4e31a8) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bd1e895757cf6815f7ffaae9a0db5af5afbbf7b/act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81d77ff06083232fbffe0367eab2a358d3d46a6d..61d47e7fc4f5e5cc134b42bac02a324a25bcfcbe) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5072302ae39a291307f73cb16eb56412b6e4fb82))
+- 3 September 2007: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c094d259c8680c3b71c04a23fad48618c15f7663))

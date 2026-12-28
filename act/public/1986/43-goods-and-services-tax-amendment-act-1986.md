@@ -1,6 +1,6 @@
 # Goods and Services Tax Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/64a544b9785fcb9b338585e2ea4a3a6c3568a412/43-goods-and-services-tax-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/43-goods-and-services-tax-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c12f1436d47f50967b3ed5c54fd9130b689ae661/43-goods-and-services-tax-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/43-goods-and-services-tax-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/43/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 43** · Repealed. Not on `main`
 
@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24491e3f1272fd64411d4ea697b764d9b7f35f2a/act/public/1986/43-goods-and-services-tax-amendment-act-1986.md) | first version |  |
+| 8 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc505be232eef7c31194951a4715e5ade55d69ca/act/public/1986/43-goods-and-services-tax-amendment-act-1986.md) | first version |  |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
-- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c8c419e8ffd7c341a0c1dc4e5ab64abcce7da60))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
+- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244b065edd4c97d2db0d7b99752d3a41b8ddca9c))

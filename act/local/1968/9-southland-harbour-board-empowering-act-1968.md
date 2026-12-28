@@ -1,6 +1,6 @@
 # Southland Harbour Board Empowering Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d3a143e4ca4b5803e32a18f145eb03a65021da8/9-southland-harbour-board-empowering-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1968/9-southland-harbour-board-empowering-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/local/1968/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b4c0962ad4c67c9e81ebf446fb25bfb1fc1a322/9-southland-harbour-board-empowering-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1968/9-southland-harbour-board-empowering-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/local/1968/9/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e83fa332229094d3b32ebf58e46a01684beff647/act/local/1968/9-southland-harbour-board-empowering-act-1968.md) | first version |  |
+| 7 October 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af2e9f0de230f4e20ac115b27904a5429f2cd2f8/act/local/1968/9-southland-harbour-board-empowering-act-1968.md) | first version |  |

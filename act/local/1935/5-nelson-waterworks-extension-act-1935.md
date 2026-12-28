@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2a78c3888b5cc34561b3f879a22a4f4a4c83ba/act/local/1935/5-nelson-waterworks-extension-act-1935.md) | first version |  |
+| 1 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58bcfcaafb1e38d16c19078f100bf26ff6ad155c/act/local/1935/5-nelson-waterworks-extension-act-1935.md) | first version |  |

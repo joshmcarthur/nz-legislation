@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 October 1875 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 1875 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52d2b14a780b471fca5fe1efa845dd192d0db16f/act/public/1875/61-onehunga-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52d2b14a780b471fca5fe1efa845dd192d0db16f) |  |
-| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1f9d8e3862ae360d99887b7a7b6d6c39d5a2747/act/public/1875/61-onehunga-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/920654d4f36ffa5f2aab7d8f51faca82b53d0388..efc55c441c110414a6251ec71484a9f28dd606e1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6081a2e51ddf0208cb2fc30325d13ea018b37d2e/act/public/1875/61-onehunga-reserves-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6081a2e51ddf0208cb2fc30325d13ea018b37d2e) |  |
+| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ef683772c9d562ee53f8215e48cfc6ececf8a40/act/public/1875/61-onehunga-reserves-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc56cd5e88f72e6b15d95b72623136efddfcbf18..eba87a375ef903f42dc381c05a27250940886a13) |

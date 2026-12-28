@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 28 September 1993 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 September 1993 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2f42729640ebb51807890355038909105461111/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d2f42729640ebb51807890355038909105461111) |  |
-| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb4e69c1971db8f886bbc71512398a86a8ba313c/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7db5031509b9a43b8df287a402441c3a5d92abe3..b6e99fcdfb125acef1d0ab352e72690ab65c035f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e40a0843190907d6ae36177c34a3a93f19b9d2d/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e40a0843190907d6ae36177c34a3a93f19b9d2d) |  |
+| 28 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b18eac32ca5ced1efaf85b85e57766421d02b6b6/act/public/1993/113-corporations-investigation-and-management-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/675b51481fc122af9099922fd36d3256dbfc15cd..a4f6358e87a78ead73b795dced510ec1503d7764) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ad99244f9bf6d25e47cc2686bb169f32b678633))
+- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0472406b1329027905108dd9f1bd0c2d7b141503))

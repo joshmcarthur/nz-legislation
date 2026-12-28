@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b86a54db7d92f96a2217d7d7453f635f3391ca5/secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b373a04c2d5be2919c0eff5af26e31a72f27d97/secondary-legislation/pco-drafted/2019/331-local-government-opotiki-district-council-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 January 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f296c83f3c4e44f54036b7a5644bc0a31d3858c))
+- 17 January 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e26371d3e20b00455671f91323e3e14dd470f269))

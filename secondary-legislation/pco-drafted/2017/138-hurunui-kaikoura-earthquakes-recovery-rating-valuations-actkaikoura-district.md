@@ -1,6 +1,6 @@
 # Hurunui/Kaikōura Earthquakes Recovery (Rating Valuations Act—Kaikoura District Council) Order 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3699d8a355c3364b4b259a69ac88c8f9c565569/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/138/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/95cb11c70d5f4eb62c7397625d2b2413fe25295d/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/138/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/138** · Ended on 1 July 2019. Not on `main` · Land Information New Zealand
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3699d8a355c3364b4b259a69ac88c8f9c565569/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) | first version |  |
+| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95cb11c70d5f4eb62c7397625d2b2413fe25295d/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) | first version |  |

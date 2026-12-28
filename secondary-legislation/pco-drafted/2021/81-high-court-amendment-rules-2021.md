@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0f9df8c6e0f50e5c05fe66e10953e2c655debd4/secondary-legislation/pco-drafted/2021/81-high-court-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/994298d41e2aac2c19a84b0c707ab48de68d7f54/secondary-legislation/pco-drafted/2021/81-high-court-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3867d8f259f3da16d4afaa5f5ae8ecf4ed66cd6e))
+- 20 May 2021: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd0e3e3d6883c04220e628068c4551410f4350f9))

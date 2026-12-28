@@ -1,6 +1,6 @@
 # Criminals Executions Act 1883
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f379e151b3a775827ca23d9acd387beab7863531/7-criminals-executions-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/7-criminals-executions-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f104bda85868f9596386b422a4c1805242ffcf52/7-criminals-executions-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/7-criminals-executions-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/7/en/latest/) · [All legislation](../../../README.md)
 
 **1883 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74c4f07abbd8cf5f0ab6c5b4981b323ed66dd523/act/public/1883/7-criminals-executions-act-1883.md) | first version |  |
+| 20 August 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03ca7dcdb8b01ee9b3ed75600337966f7f5f67d6/act/public/1883/7-criminals-executions-act-1883.md) | first version |  |

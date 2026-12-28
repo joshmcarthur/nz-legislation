@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0120325b71ee187ee33039869efef93b06b6148b/secondary-legislation/pco-drafted/2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b992efa35e01f38c6c28534f2ccb5419fdba8033/secondary-legislation/pco-drafted/2026/150-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 May 2026: [Customer and Product Data (Designations for Banking and Other Deposit Taking) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c5ebc9c941b34053d039c00d6d13e6745f52abb))
+- 29 May 2026: [Customer and Product Data (Designations for Banking and Other Deposit Taking) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/228-customer-and-product-data-designations-for-banking-and-other-deposit-taking.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/282abd9806755ee71da4609434e649fd57accc56))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83816ed7a14b98dde0864e1a04ab4eea88d95e75/secondary-legislation/pco-drafted/1988/230-protection-of-personal-and-property-rights-resealing-of-court-orders-order-1988.md) | first version |  |
+| 7 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4182e945c3755922a627e079a1e26abea0adae4/secondary-legislation/pco-drafted/1988/230-protection-of-personal-and-property-rights-resealing-of-court-orders-order-1988.md) | first version |  |

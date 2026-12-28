@@ -1,6 +1,6 @@
 # Arms Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24b7059af4a43d0761e39da52a2b81ede6af11a3/21-arms-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/21-arms-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/902019d001d138f61650e611a2af3fa55e683149/21-arms-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/21-arms-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/21/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 21** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33859332412a6c6087f700bd8a904de1cbf93ccb/act/public/1958/21-arms-act-1958.md) | first version |  |
+| 18 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b0a658b2d6f87ff539a182b93a1a325c7d45291/act/public/1958/21-arms-act-1958.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53c96c91ed478adfc0646a02fe5ac4b9dfca4012/act/public/1892/11-provincial-ordinances-act-1892.md) | first version |  |
+| 15 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2f89801a7084d97ac62eeee9a965e49bb05295a/act/public/1892/11-provincial-ordinances-act-1892.md) | first version |  |

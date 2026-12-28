@@ -1,6 +1,6 @@
 # Fisheries Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/52038a1744989a8568344971ffbeabf0391576db/72-fisheries-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/72-fisheries-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40c1475aedb33341b386abecc6190c6de444a672/72-fisheries-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/72-fisheries-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/72/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9d4e2d40cf18fbed3230f5a8a50b5c143c1896/act/public/1971/72-fisheries-amendment-act-1971.md) | first version |  |
+| 3 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fc8d07b849a5d70aa368c93886f5ebeecc31a04/act/public/1971/72-fisheries-amendment-act-1971.md) | first version |  |

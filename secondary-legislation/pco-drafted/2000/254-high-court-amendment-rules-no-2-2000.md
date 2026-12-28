@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c4eff9b88dc585e412473e870e6937bbfe5ec5b/secondary-legislation/pco-drafted/2000/254-high-court-amendment-rules-no-2-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f915f6df88e82c5c68a761850b0305cfb3e8b76e/secondary-legislation/pco-drafted/2000/254-high-court-amendment-rules-no-2-2000.md) | first version |  |

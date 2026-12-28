@@ -1,6 +1,6 @@
 # Commodity Levies (Passionfruit) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79ca8bbe3a6239005c1847f1867c66472e45b660/140-commodity-levies-passionfruit-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/140/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c29aaa625f29a2f2a4e79bfd52915f24458718e/140-commodity-levies-passionfruit-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/140-commodity-levies-passionfruit-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/140/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/140** · Ended on 11 August 2026. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79ca8bbe3a6239005c1847f1867c66472e45b660/140-commodity-levies-passionfruit-order-2020.md) | first version |  |
+| 11 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c29aaa625f29a2f2a4e79bfd52915f24458718e/140-commodity-levies-passionfruit-order-2020.md) | first version |  |

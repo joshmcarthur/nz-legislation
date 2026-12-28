@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 September 1928 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 September 1928 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e72d8f1d8aca1c114ce32592d4f9b7f405abfd1/act/local/1928/10-timaru-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e72d8f1d8aca1c114ce32592d4f9b7f405abfd1) |  |
-| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/599008e3598353686b40168e912dee51872b3f81/act/local/1928/10-timaru-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8133b9503efe96e23ce969394bd3bb390e8e21a5..1a7dce819d667b47b48b20eeaec4820a4882748b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3d3fd79b63a089ffb630d7dd49245188d00db95/act/local/1928/10-timaru-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c3d3fd79b63a089ffb630d7dd49245188d00db95) |  |
+| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d6eac8fa22de1083392a180aa8def3e5038669b/act/local/1928/10-timaru-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1ee644b994475ddc00c0596824ccef709e0270d..6f2dc076674102c939337f47a81ecf69982124a0) |

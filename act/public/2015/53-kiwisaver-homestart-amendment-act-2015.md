@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0599fb32c5bf003a6d5233ccb2551945199b04f5/act/public/2015/53-kiwisaver-homestart-amendment-act-2015.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc31d18e8d7e99f5c427a94bef7a1057bf90d174/act/public/2015/53-kiwisaver-homestart-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 May 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1d4680ebf57ead0c2cec568cca0ba10c71f97ec))
+- 27 May 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/865d8a7139b821dca8667dfaf06d7dc93567a9c7))

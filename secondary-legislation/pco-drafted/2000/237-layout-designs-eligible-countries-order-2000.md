@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 November 2000 and 23 August 2012. The changes in that time show as one.
+> There is no text between 10 November 2000 and 23 August 2012, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2012 | [Layout Designs (Eligible Countries) Amendment Order 2012](../../../secondary-legislation/pco-drafted/2012/188-layout-designs-eligible-countries-amendment-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/55c78e496b57610e0bd988a474dee59e07601ee0/secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55c78e496b57610e0bd988a474dee59e07601ee0) |  |
-| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab3a9ee08e863e8d5a677c5c383a34861de2b23/secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f68bd494f6de272715178a975b1ce9c6c0813b9..f13fab6bc74266cd55d452a5179253f476221811) |
+| 23 August 2012 | [Layout Designs (Eligible Countries) Amendment Order 2012](../../../secondary-legislation/pco-drafted/2012/188-layout-designs-eligible-countries-amendment-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/afb25df3e314d603a66b6d828a2adab150bd3287/secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/afb25df3e314d603a66b6d828a2adab150bd3287) |  |
+| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76bcfb914c4c84dcf8788247be68d10490a74c61/secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/833ec3307e39a74327213a6aa19b51e5e0bb956f..7f380ca37bf5d9c49c89f01ab05f24cd0ef78807) |

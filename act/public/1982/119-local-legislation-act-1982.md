@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72abae40cd94c919335e63182cd2f5e7c1d31a08/act/public/1982/119-local-legislation-act-1982.md) | first version |  |
+| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35d35ed71c3364bca664783ad639aff5f6a3d830/act/public/1982/119-local-legislation-act-1982.md) | first version |  |

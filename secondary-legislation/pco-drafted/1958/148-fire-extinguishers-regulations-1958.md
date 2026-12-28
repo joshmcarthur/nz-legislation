@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ca33a23b04ced44a5b915ca07f827268013b77c/secondary-legislation/pco-drafted/1958/148-fire-extinguishers-regulations-1958.md) | first version |  |
+| 12 July 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba225b634e0e9f3d73c4a782413bb58c9cbca04a/secondary-legislation/pco-drafted/1958/148-fire-extinguishers-regulations-1958.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0894e1b1ec1c7bbaf0efb3b9efa59da8824bbeea/secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f231e6d45f4d5c79c139182937f92c400eb22400/secondary-legislation/pco-drafted/2003/70-infectious-and-notifiable-disease-sars-order-2003.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 May 2004 and 1 July 2013. The changes in that time show as one.
+> There is no text between 6 May 2004 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0948db5b3ce0b60fa4c2caf3d517dddf3b7587c1/secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0948db5b3ce0b60fa4c2caf3d517dddf3b7587c1) |  |
-| 6 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d803b8df86e41012933add4f0c2840d0742bbd3/secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/367ba4af35a2ded7cdedd91820f0b7e4e37ecf4d..f0b142749d741fa785be06d7420c135ad5099991) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e464ab84cf24325c62393bca369356cca89fc242/secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e464ab84cf24325c62393bca369356cca89fc242) |  |
+| 6 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29cb44ee6ba1a99de8581a6cf7022243f39fdac1/secondary-legislation/pco-drafted/1978/149-armed-forces-establishments-road-traffic-bylaws-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5cc51076556d580ef1bbad184752066fb5f40459..c2ed7339b1b813a2e1b18c15c97cef7494698c2d) |

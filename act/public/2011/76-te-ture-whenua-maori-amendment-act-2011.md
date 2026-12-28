@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23447c6b79641c9e087adff5670718d38f280824/act/public/2011/76-te-ture-whenua-maori-amendment-act-2011.md) | first version |  |
+| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d72f0764b04bc9c8a409eb413d0b9d29bda924a/act/public/2011/76-te-ture-whenua-maori-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 September 2011: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96ae4518f32fedefe0bac5ddf1b610570000c72b))
-- 16 September 2011: [Maori Incorporations Constitution Regulations 1994](../../../secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/036bec8fced51f85fb2c72c3debfa285b005ec44))
+- 16 September 2011: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6083486ea29b2343b35397a3c681ffa73e0f3e6f))
+- 16 September 2011: [Maori Incorporations Constitution Regulations 1994](../../../secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcf6197b8f1cd1ba64f23f7fb63e06c4474b0a19))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f35976437307a70bb4436884db0dba8080c320d2/secondary-legislation/pco-drafted/1998/403-community-work-centre-mangakino-waiomatatini-road-ruatoria-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7467bec4eedaee84f88eb74a86bb1f4b5b37d7b9/secondary-legislation/pco-drafted/1998/403-community-work-centre-mangakino-waiomatatini-road-ruatoria-notice-1998.md) | first version |  |

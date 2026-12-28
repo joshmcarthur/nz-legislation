@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e851126896d61f719a53283f397a0c2c3ca46ffb/act/public/2012/20-trade-marks-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b03654ddf3b34d4448646302f9a31b7ed46063be/act/public/2012/20-trade-marks-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc0bf93ca9f588863cdd2b7196f1397675ee697a))
+- 25 February 2012: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f36724ee83592f5c720ee6e0ac1d182f77319005))

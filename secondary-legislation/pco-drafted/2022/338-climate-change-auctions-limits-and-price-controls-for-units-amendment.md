@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed0e073521364902fbb6c110bced7dbd66caa7af/secondary-legislation/pco-drafted/2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md) | first version |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60b8db74d8e536180361308a6496478d66aee1af/secondary-legislation/pco-drafted/2022/338-climate-change-auctions-limits-and-price-controls-for-units-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2023: [Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1432221211a40c794fd10be091c1902d953b4d60))
+- 1 January 2023: [Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8e3652b4eaca66beed05d1bf8d6615e986c5573))

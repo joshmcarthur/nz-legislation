@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02599e386e5895d7fd7f9249549f721c9868bcc0/secondary-legislation/pco-drafted/2026/168-sentencing-offender-levy-amendment-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/648903465a9883c18c5c5ba83504afb2d622968e/secondary-legislation/pco-drafted/2026/168-sentencing-offender-levy-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b16bae308ca5a090e0502e3b28b7e058de707c7d))
+- 1 July 2026: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cb140d35cb20efb3b76b5710f758819383338db))

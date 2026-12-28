@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 October 1892 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 October 1892 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/16935b5f14e41767fd90050402a29355a8c70505/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16935b5f14e41767fd90050402a29355a8c70505) |  |
-| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fc491206f73b370bc1ccff9232ca32454c860ec/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b28c43329de09e6f152b76077cade1ac7794ef8..432a3236edce588e3e8701f768ce8d9907433f75) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/de19789e129daaa2bcf69845c3fc1a0b506c1956/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de19789e129daaa2bcf69845c3fc1a0b506c1956) |  |
+| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd3a7fc88cc398f3ef3f9eab196533300d1d26b/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b560d9f5e173cdfd13097e5f21b7dbec513778d..b998a6360d1360abba4c641f3a9385292ac6764b) |

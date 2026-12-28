@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/337cdb0fde92aa0782a3f3816f09a74519a4b0fb/secondary-legislation/pco-drafted/2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82c2f1580a7aa990008ba600ee4d36ab7e9707d0/secondary-legislation/pco-drafted/2007/280-fisheries-total-allowable-catches-notices-amendment-notice-2007.md) | first version |  |

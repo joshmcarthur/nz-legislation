@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63944cf36337322da55ec40f084b1bb5bec2eaac/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version |  |
+| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/599aaf5fbc3f95657d2cfbd5b1bec491f7d67346/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version |  |

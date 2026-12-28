@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e57a4a323bdca51677060c9221f89603547e369/act/private/1954/1-mckenzie-trusts-act-1954.md) | first version |  |
+| 19 August 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a609c943ca0523f9d2d0c32dbe44e12af2325ab7/act/private/1954/1-mckenzie-trusts-act-1954.md) | first version |  |

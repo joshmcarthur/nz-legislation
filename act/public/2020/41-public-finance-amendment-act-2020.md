@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15622e6aab15ba098673013cf2f0f8873a275ca0/act/public/2020/41-public-finance-amendment-act-2020.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c48cfedb8145644602629d84b92b96e1648f1b6/act/public/2020/41-public-finance-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 August 2020: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/388e1d099e2121d8063b0a51945056f59673cd44))
+- 7 August 2020: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92f3498c8eab48d6f88d9f43c986b8cbbbfaca3f))

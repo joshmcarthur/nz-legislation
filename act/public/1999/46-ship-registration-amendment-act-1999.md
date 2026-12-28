@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5fe812888a10852c92f8e3986f9ae2d315a5397/act/public/1999/46-ship-registration-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a5fe812888a10852c92f8e3986f9ae2d315a5397) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c1ed67cd50f5725c449878be1458e7ad8ee9f2e/act/public/1999/46-ship-registration-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3654efc05a21bb94c5b656f960833f5cc038b126..cdb447ace456a8a3eee15d1d40de16560b649c9a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a73d1d88a05773a5acd5c0d07055f5f2ec45dea6/act/public/1999/46-ship-registration-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a73d1d88a05773a5acd5c0d07055f5f2ec45dea6) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ebdfceff90a42490426c8af8e268b976281d2c5/act/public/1999/46-ship-registration-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/65e15ba5a6e1faac68d0f15f570cfc5a55fcb475..7d94201989a73a5b4b08f89d38c8202228143737) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b07f95fca9c4658c71b9dc40a453ed9f1feb39c1))
+- 3 September 2007: [Ship Registration Act 1992](../../../act/public/1992/89-ship-registration-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/021ff8ac4412469e9b929f343bff50faf9218e8c))

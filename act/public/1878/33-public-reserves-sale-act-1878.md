@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 1 November 1878 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 November 1878 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8789ba036cca896ae864defb1630e196475722/act/public/1878/33-public-reserves-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d8789ba036cca896ae864defb1630e196475722) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9f87f705ec40d9ce128beb8744468cfbee43d33/act/public/1878/33-public-reserves-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9f87f705ec40d9ce128beb8744468cfbee43d33) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ae63638a702dc59a90e8eb21d427f95ba24bd30..0c9d260bcfd5951940ddfb7cd4f5aef6708c268e) |
-| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c6b9f592a02157c9f99ac02ea4394cb59c16e34/act/public/1878/33-public-reserves-sale-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0bd05d528063bffa6447561a1f0f2205db7c0dc2..0c9d260bcfd5951940ddfb7cd4f5aef6708c268e) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f3df1bb94bb3e6aed96e8e0ba2b8e9888b655a7/act/public/1878/33-public-reserves-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f3df1bb94bb3e6aed96e8e0ba2b8e9888b655a7) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b56692352929f2ee316443688cc946e3e5da810/act/public/1878/33-public-reserves-sale-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b56692352929f2ee316443688cc946e3e5da810) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a3e2ccc3e40740a632971736bcb1af5d748d1e8..465355cc26b235069b0bc41f14088d978ea03a0c) |
+| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b74da36eec895e1cac92b4a14e4a856b461f2edc/act/public/1878/33-public-reserves-sale-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5bd4704c6144036654ff4888f6b92e27eb5ec7e..465355cc26b235069b0bc41f14088d978ea03a0c) |

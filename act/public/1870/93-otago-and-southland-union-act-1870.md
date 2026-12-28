@@ -1,6 +1,6 @@
 # Otago and Southland Union Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43f110959e94e4a54b2546a158a01bbfd548747b/93-otago-and-southland-union-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/93-otago-and-southland-union-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/93/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/93e4c91f53cbaab7f84beeb89181b55e719179e5/93-otago-and-southland-union-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/93-otago-and-southland-union-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/93/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 93** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/834f3797dd22b88674eb3780fca02be1037716a5/act/public/1870/93-otago-and-southland-union-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/903026f562be1ca510473523d349af99a00c92a8/act/public/1870/93-otago-and-southland-union-act-1870.md) | first version |  |

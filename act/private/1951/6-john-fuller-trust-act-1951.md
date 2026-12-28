@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fcc33d39793dbd91d0ab75020a9004583960e7d/act/private/1951/6-john-fuller-trust-act-1951.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ab19cebcfeb42370deaa561b96fdca02bbff839/act/private/1951/6-john-fuller-trust-act-1951.md) | first version |  |

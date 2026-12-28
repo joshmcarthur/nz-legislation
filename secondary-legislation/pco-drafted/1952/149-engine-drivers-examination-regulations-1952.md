@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 18 September 2004 and 1 August 2020. The changes in that time show as one.
+> There is no text between 18 September 2004 and 1 August 2020, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6432ceecfb13a94b1cdfbba40362b47a30a8565/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6432ceecfb13a94b1cdfbba40362b47a30a8565) |  |
-| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c031ae5c2b4403fa58a247ca521055d56eb32f2e/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25f83759405570054ec87c5daec4eb03866c9f62..ec6fa992a06c2abeb868aa215a1455997eaffe59) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e555b239364c88403de710270fb4f69f31948f3/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e555b239364c88403de710270fb4f69f31948f3) |  |
+| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06b50cb1f66ff8cc57789f194f57decb91e771f1/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fae648924ab78241fd799eedd62247b7f7c494ad..af2856425d768c106a13395f6a3077ecf8e58058) |

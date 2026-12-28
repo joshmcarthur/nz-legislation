@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/234aec539aebfdda01e9c538800b56d8c46b336a/secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5c1938690a3be99bb6c8047023f721878ac9932/secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md) | first version |  |

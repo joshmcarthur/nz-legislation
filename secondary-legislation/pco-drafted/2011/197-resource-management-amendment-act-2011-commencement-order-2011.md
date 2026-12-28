@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a69a01477f6490afadcc7f122f81510536b37c9/secondary-legislation/pco-drafted/2011/197-resource-management-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a0ed007708dc063a7be510e81d909f40c18d5ac/secondary-legislation/pco-drafted/2011/197-resource-management-amendment-act-2011-commencement-order-2011.md) | first version |  |

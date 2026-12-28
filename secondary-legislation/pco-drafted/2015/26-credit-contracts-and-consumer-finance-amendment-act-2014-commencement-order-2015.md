@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a31eb26fb169e3091ea0d98262288d032f9f2230/secondary-legislation/pco-drafted/2015/26-credit-contracts-and-consumer-finance-amendment-act-2014-commencement-order-2015.md) | first version |  |
+| 16 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12cb624945fe7765e8f464b4c7fdb84ec437052b/secondary-legislation/pco-drafted/2015/26-credit-contracts-and-consumer-finance-amendment-act-2014-commencement-order-2015.md) | first version |  |

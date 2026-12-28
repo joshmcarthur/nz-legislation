@@ -1,6 +1,6 @@
 # Magistrates' Courts Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a362e1f12da53943783f03f8278d5c5e04ebf16f/42-magistrates-courts-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/42-magistrates-courts-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c307fbad64d732608d0194465b8552e907d9f3e2/42-magistrates-courts-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/42-magistrates-courts-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/42/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6923bca4564c6549e56c50225d134f6a8ce5b7e8/act/public/1967/42-magistrates-courts-amendment-act-1967.md) | first version |  |
+| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cbed0978c4a2167f4be198c0c4c62361c83a4e3/act/public/1967/42-magistrates-courts-amendment-act-1967.md) | first version |  |

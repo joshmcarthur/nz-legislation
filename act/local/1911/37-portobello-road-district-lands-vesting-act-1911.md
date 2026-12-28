@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b05c8cc38dede6edee87821394ac54ca51464c69/act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b05c8cc38dede6edee87821394ac54ca51464c69) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4457cbcff383fd63974aa2841c575686b549f5dd/act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eac6ded25746fe0fdea37843ab25a66a0e928d4f..0849982c96e7ecf741e1147a177a7f49bba07a29) |
+| 3 September 2007 | [Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/860e302643cced77e18784aa5fd808316dff8001/act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/860e302643cced77e18784aa5fd808316dff8001) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbfc7653eba779d73e4528e7cea3040cc3848bca/act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb44555692a435db9ff09308762090d63779fcb5..31709d3b8e6fe166375e0f4d7cc449351ecad44a) |

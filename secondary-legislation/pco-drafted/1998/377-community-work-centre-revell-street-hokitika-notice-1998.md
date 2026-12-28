@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91b288a53b84d7e4abbb3c6625d3b0d741ef23c2/secondary-legislation/pco-drafted/1998/377-community-work-centre-revell-street-hokitika-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dd4710bd0bebc97c893c24af0e1a9f962ac9a23/secondary-legislation/pco-drafted/1998/377-community-work-centre-revell-street-hokitika-notice-1998.md) | first version |  |

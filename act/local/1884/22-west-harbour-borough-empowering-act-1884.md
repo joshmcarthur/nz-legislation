@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 November 1884 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 November 1884 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/60400f8006bdc704161d2d42c55f304576c122b8/act/local/1884/22-west-harbour-borough-empowering-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60400f8006bdc704161d2d42c55f304576c122b8) |  |
-| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08e308f042fbc2836e0b4ab83f46ae77f92a25dc/act/local/1884/22-west-harbour-borough-empowering-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/419d5b7b75aef068fd2505e8fc2eead3df8a91df..0a0b43418fbed93d85f6d24f51e67470cadc8c75) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/beffd76336cc2ecbaf0b129fbf40d703b13dcb41/act/local/1884/22-west-harbour-borough-empowering-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/beffd76336cc2ecbaf0b129fbf40d703b13dcb41) |  |
+| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20a97102790c67fd2db64f3c73e3de9268805fb4/act/local/1884/22-west-harbour-borough-empowering-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23cb1e91658303e5cba60ad7eb4cdf785cf6f94f..f9f806ae4f8e51d12c23d8f302aa3b2ec1817df2) |

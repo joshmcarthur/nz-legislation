@@ -1,6 +1,6 @@
 # Apprentices Amendment Act 1946
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d28ef6f750f2a090fb5953ab677e5f777b76e521/4-apprentices-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/4-apprentices-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4d3b5f9535d68c1b4200402e06c6219d8c3db2dd/4-apprentices-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/4-apprentices-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/4/en/latest/) · [All legislation](../../../README.md)
 
 **1946 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4beb3af247267356d97a3c7470c620d3e142a094/act/public/1946/4-apprentices-amendment-act-1946.md) | first version |  |
+| 9 August 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c94c5a18b52dab20469b3bb9ebcf23b26bebee86/act/public/1946/4-apprentices-amendment-act-1946.md) | first version |  |

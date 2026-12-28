@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42cde79db815d5c0e8ffc8b38d424165ae03237d/act/public/1972/135-maori-purposes-act-1972.md) | first version |  |
+| 1 July 1993 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e9e6e0de0539cabb886b73ea08107774975d859/act/public/1972/135-maori-purposes-act-1972.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 October 1972: [Lake Waikaremoana Act 1971](../../../act/public/1971/152-lake-waikaremoana-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82ef7f5ea64de171260d18812b104da9908b845d))
-- 3 September 2007: [Tarawera Forest Act 1967](../../../act/public/1967/45-tarawera-forest-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4437c1fa0d09c554f98870068d3040708dc21cdb))
+- 20 October 1972: [Lake Waikaremoana Act 1971](../../../act/public/1971/152-lake-waikaremoana-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f177d7e77408780ef0ce4a7962fef5a67205d3e0))
+- 3 September 2007: [Tarawera Forest Act 1967](../../../act/public/1967/45-tarawera-forest-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d39e82f87dc64d3a8a22def075333381f5d6be13))

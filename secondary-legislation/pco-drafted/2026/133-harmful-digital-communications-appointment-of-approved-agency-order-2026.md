@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/880d15e4ea4e9cfb22f6cee719d2abf22d69ac06/secondary-legislation/pco-drafted/2026/133-harmful-digital-communications-appointment-of-approved-agency-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/582e5359fe592bb340f2484cb2c4eba40bbfbd52/secondary-legislation/pco-drafted/2026/133-harmful-digital-communications-appointment-of-approved-agency-order-2026.md) | first version |  |

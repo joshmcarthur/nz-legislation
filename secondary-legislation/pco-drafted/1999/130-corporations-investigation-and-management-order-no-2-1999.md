@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84fa1206a71d44513781c5f8c5f67a52ce4c8314/secondary-legislation/pco-drafted/1999/130-corporations-investigation-and-management-order-no-2-1999.md) | first version |  |
+| 28 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77ae278e22e1d349a7dcf0688ecd31c0a8c01fc7/secondary-legislation/pco-drafted/1999/130-corporations-investigation-and-management-order-no-2-1999.md) | first version |  |

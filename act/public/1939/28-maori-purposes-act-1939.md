@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aae0debc5c9943e69d9735364c895b71b15ddd4/act/public/1939/28-maori-purposes-act-1939.md) | first version |  |
+| 25 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bc33fac23161f6540b93329c49cb6e34912eb43/act/public/1939/28-maori-purposes-act-1939.md) | first version |  |

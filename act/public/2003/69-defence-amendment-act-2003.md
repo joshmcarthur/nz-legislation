@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec88e26ac791bf029d7f7b917f67ea4edcc09aa5/act/public/2003/69-defence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ec88e26ac791bf029d7f7b917f67ea4edcc09aa5) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a6b9b5f8ff7c190056cfa1402137435306ab237/act/public/2003/69-defence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ff3adc49eb1db5bf2a7987eaa755b8d42dacf4e..5b843bc4a145ecac81addd153f9b0699777e478b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bfb3886dbaa1b85e9c659610dcc66c361a006aa/act/public/2003/69-defence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bfb3886dbaa1b85e9c659610dcc66c361a006aa) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3164d9f92ae78d9f68eefe01fd7246e9ad9566f6/act/public/2003/69-defence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a58f91253759e3a23c9fdfd7e2a0ca9012ed2b4..95d3ac686640f55e50d9b4ddb350d42a16903b51) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0cbceb3a7b31d8014ebb88742d7055703d188e8))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))

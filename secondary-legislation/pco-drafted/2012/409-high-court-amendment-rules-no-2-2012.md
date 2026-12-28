@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b99eb4961a4333e5292660cfdbcd6f3e3fda89f/secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/875cb0855797a33fad6f5532e9b3318ad6d9d80b/secondary-legislation/pco-drafted/2012/409-high-court-amendment-rules-no-2-2012.md) | first version |  |

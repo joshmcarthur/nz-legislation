@@ -1,6 +1,6 @@
 # Bank of New Zealand Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f71b4de7b32aed961a725399f249508c3f8d8f5b/53-bank-of-new-zealand-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/53-bank-of-new-zealand-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1f23c0f13a0b827878395fec11309142a7eee75/53-bank-of-new-zealand-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/53-bank-of-new-zealand-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/53/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 53** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dd506c1e9e2e0914a9fe9b3e4f13656503ba15f/act/public/1989/53-bank-of-new-zealand-amendment-act-1989.md) | first version |  |
+| 31 July 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/155d5392538a00835b9087daab6ea06906a4e9f3/act/public/1989/53-bank-of-new-zealand-amendment-act-1989.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 July 1989: [Bank of New Zealand Act 1988](../../../act/public/1988/172-bank-of-new-zealand-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95e81048694dc91bf69465c825ce6d391dce7746))
+- 31 July 1989: [Bank of New Zealand Act 1988](../../../act/public/1988/172-bank-of-new-zealand-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11db8a6f42d24464f19987b1479b418cbdde8b23))

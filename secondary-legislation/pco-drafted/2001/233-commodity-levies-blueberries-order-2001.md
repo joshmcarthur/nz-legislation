@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ac9e4368384fbf0ccfcad8527caa2cf42769504/secondary-legislation/pco-drafted/2001/233-commodity-levies-blueberries-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ed2ebd0bf0db1f042a82eb91fea3b205967c2cf/secondary-legislation/pco-drafted/2001/233-commodity-levies-blueberries-order-2001.md) | first version |  |

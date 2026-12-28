@@ -1,6 +1,6 @@
 # Counties Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1349d1b281f4f33d2eedb79c5d563a6d6753ff08/31-counties-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/31-counties-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8787bf3c1080b1d626ea13b148f4c8ffe696167/31-counties-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/31-counties-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/31/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 31** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5ca7d8e4d5389c0bdec39f2581d8933d04543e7/act/public/1908/31-counties-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56dda6a44198b0e2dbe5c3d449a642c1cc9f9ab5/act/public/1908/31-counties-act-1908.md) | first version |  |

@@ -1,6 +1,6 @@
 # Animal Remedies (Fees) Regulations 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18f7b3322f5aad0e5deafa21101757bb05c5903f/367-animal-remedies-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/367-animal-remedies-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/367/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/007b49024b79385568d61c334748e86431a20429/367-animal-remedies-fees-regulations-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1997/367-animal-remedies-fees-regulations-1997.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1997/367/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1997/367** · Ended on 17 October 2007. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18f7b3322f5aad0e5deafa21101757bb05c5903f/367-animal-remedies-fees-regulations-1997.md) | first version |  |
+| 17 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/007b49024b79385568d61c334748e86431a20429/367-animal-remedies-fees-regulations-1997.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc73e4118cd135b65a3ea37f8fbf14256480f448/act/public/1935/30-reserves-and-other-lands-disposal-act-1935.md) | first version |  |
+| 6 May 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eceececadf3bf20eb3bef4fc817a98eb0e2a2e40/act/public/1935/30-reserves-and-other-lands-disposal-act-1935.md) | first version |  |

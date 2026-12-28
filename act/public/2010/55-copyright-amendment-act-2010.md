@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0407fa363af3cdf1876934f576b09492af66e327/act/public/2010/55-copyright-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5c363456e793175574c5ce7bdc02befd82c90da/act/public/2010/55-copyright-amendment-act-2010.md) | first version |  |

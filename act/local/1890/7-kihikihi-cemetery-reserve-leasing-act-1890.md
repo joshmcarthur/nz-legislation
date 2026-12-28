@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 September 1890 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 September 1890 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5c12a07ceaa671395b84c684fb3a2b6e87ff72d/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5c12a07ceaa671395b84c684fb3a2b6e87ff72d) |  |
-| 1 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bf7199dbb122848420452bdb758278a27321f99/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bdf4c65742643cc4c1526af83e2a74b56f13728..7584fdc816ffc3b42612d162e92a6ad8bd6585a2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12ecd3fefb102877f6babeb8b7e97bde5e0998c4/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12ecd3fefb102877f6babeb8b7e97bde5e0998c4) |  |
+| 1 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/763028e20d60cc1c6d8ab80844ef6b97371898ea/act/local/1890/7-kihikihi-cemetery-reserve-leasing-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8823f1efc4a20b777dadb400f3873b5d2c968c2f..accd437e7e35f8062f5bdae1aa7b8e3133870bff) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2010 | [Subordinate Legislation (Confirmation and Validation) Act 2010](../../../act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/23a2c09263f380c80adf5f67df7d04a669e6eef8/secondary-legislation/pco-drafted/2009/341-civil-aviation-safety-levies-amendment-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23a2c09263f380c80adf5f67df7d04a669e6eef8) |  |
-| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd5819d4d6a0a270d58d88ec14d6c7b3230f4bae/secondary-legislation/pco-drafted/2009/341-civil-aviation-safety-levies-amendment-order-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e819b17d49c98e3cfeec5ab0bbc3f1c7ad08fee9..0d33119c57134e990530d5b17ae1b6b2b4361869) |
+| 27 November 2010 | [Subordinate Legislation (Confirmation and Validation) Act 2010](../../../act/public/2010/127-subordinate-legislation-confirmation-and-validation-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/914f3fe3323aa231f5d95cd9ee1bac3f263e8e12/secondary-legislation/pco-drafted/2009/341-civil-aviation-safety-levies-amendment-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/914f3fe3323aa231f5d95cd9ee1bac3f263e8e12) |  |
+| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/569ee26c065cc9c8596b6eb2cf3c111d68616405/secondary-legislation/pco-drafted/2009/341-civil-aviation-safety-levies-amendment-order-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d740793f4fbffdc1e38ab107cd7d92d2bd9f49a2..e3154a1041315fb9b8d533694428ccdbe4a245e5) |
 
 ## What this law changed (1)
 
-- 4 December 2009: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e7f96579844c313fc78581f5e247c1d597229a6))
+- 4 December 2009: [Civil Aviation (Safety and Security) Levies Order 2002](../../../secondary-legislation/pco-drafted/2002/84-civil-aviation-safety-levies-order-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e96ed034a0674d115b346070ba31a958c926b56))

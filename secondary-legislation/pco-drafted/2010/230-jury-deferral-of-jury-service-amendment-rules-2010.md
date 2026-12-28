@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209955d39d1a05064751840218d636608767aa82/secondary-legislation/pco-drafted/2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md) | first version |  |
+| 9 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dea8147c8f282658397243ad1ce0f605bc46ce59/secondary-legislation/pco-drafted/2010/230-jury-deferral-of-jury-service-amendment-rules-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2010: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e32defce4f4bf423aafb30eece6cbca4725e9745))
+- 4 October 2010: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b413f76a0a215059e017884052149862abf72dc4))

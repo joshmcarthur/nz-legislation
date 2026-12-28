@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3367d536fce671c8f17f072dd60862f9bf5ad202/secondary-legislation/pco-drafted/2020/314-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245d5345dcc827ca0ddc031eb0147f065d3d9c4f/secondary-legislation/pco-drafted/2020/314-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 March 2021: [Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019](../../../act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5d792dcd5fd16b80db5a59feca8d82300b46f37))
+- 14 March 2021: [Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019](../../../act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f878a6cd444b6686d550b8ac7a4cec8f44e483a))

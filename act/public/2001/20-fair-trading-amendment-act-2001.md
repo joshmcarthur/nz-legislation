@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 2 May 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 May 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cabc10f99dd9917a2a41c6a59742c5d67feac191/act/public/2001/20-fair-trading-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cabc10f99dd9917a2a41c6a59742c5d67feac191) |  |
-| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e298e4276bc84c109fdc57801e47b39ea49e1419/act/public/2001/20-fair-trading-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3adf9f243bda78bee046318f967c8f01898e69f9..d374de0484508977cb5d3a5949fdc38d0034ac64) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d9b26370ad3a388ea6e50e72a1c9d949f4b09cf/act/public/2001/20-fair-trading-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0d9b26370ad3a388ea6e50e72a1c9d949f4b09cf) |  |
+| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7dd30298392a692fb6ed6d497a248dafaf53ac4/act/public/2001/20-fair-trading-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6590530ee5552a96aff99442a7f401e906b84505..f0359e1203ad5cb9b095333e48c6e97547bd74a5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad3c006dc4171ce51f26d4193e0dce34f2ae2ad2))
+- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b63d7ab2ea8e165454864d61182a603f7a9a9615))

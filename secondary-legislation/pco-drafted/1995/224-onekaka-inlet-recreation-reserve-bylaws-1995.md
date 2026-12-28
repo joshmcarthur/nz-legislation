@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/185c88e23e2555c2323d865ad36aea974e0e5a8e/secondary-legislation/pco-drafted/1995/224-onekaka-inlet-recreation-reserve-bylaws-1995.md) | first version |  |
+| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/586c9bac928886a04b93f27c788f2abca504484b/secondary-legislation/pco-drafted/1995/224-onekaka-inlet-recreation-reserve-bylaws-1995.md) | first version |  |

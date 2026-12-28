@@ -1,6 +1,6 @@
 # Financial Advisers (Non-NZX Brokers—Client Money) Exemption Notice 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65caed1187a6602c02f2ba0a4ceb4117a8b89da8/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/169/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75b8c900ff75901ad662ce1c80082afa52912474/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/169/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/169** · Ended on 15 March 2021. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65caed1187a6602c02f2ba0a4ceb4117a8b89da8/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) | first version |  |
+| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75b8c900ff75901ad662ce1c80082afa52912474/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) | first version |  |

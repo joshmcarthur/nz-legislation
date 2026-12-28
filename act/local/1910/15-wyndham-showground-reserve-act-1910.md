@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 November 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e10cd1ca30b6bbf4a1581480d074b373dd7abaa/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e10cd1ca30b6bbf4a1581480d074b373dd7abaa) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f0b1ce09d818a4e66fcd73b93bcfded42d47415/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80ad51bd3783cd11d5d191dd41d1793d5ceb6ae9..b838ddc66bc763481b01f9a0c3b10f9224f455c6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8411acd86ab0d225b8945fa88d38a837b96e2e7/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8411acd86ab0d225b8945fa88d38a837b96e2e7) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cbfd3704a4103f849b6241fba74662f96f32f3c/act/local/1910/15-wyndham-showground-reserve-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ee95a4f375cd45d97ecd6a162185230a5c892f14..41aeadb379b1fa17aa1cddc9739e3d5be134232d) |

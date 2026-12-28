@@ -1,6 +1,6 @@
 # Valuation of Land Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/602149a2e3116b642a1055b9538752be84706748/118-valuation-of-land-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/118-valuation-of-land-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/118/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e7f5c04e5c4485372621a42fbc2ed98f1ead5974/118-valuation-of-land-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/118-valuation-of-land-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/118/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 118** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a865ea991ea3f9fba393296d392af052e13b19/act/public/1970/118-valuation-of-land-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da41f481d9d2074d636cd9922d24051978ddba5c/act/public/1970/118-valuation-of-land-amendment-act-1970.md) | first version |  |

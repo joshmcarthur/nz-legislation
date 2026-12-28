@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8695f43067bf0a95273ba394441139415e966b31/act/public/1976/66-stewart-island-reserves-empowering-act-1976.md) | first version |  |
+| 2 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bb4410fbc0df0cdd78179a2c2682728df56cbe8/act/public/1976/66-stewart-island-reserves-empowering-act-1976.md) | first version |  |

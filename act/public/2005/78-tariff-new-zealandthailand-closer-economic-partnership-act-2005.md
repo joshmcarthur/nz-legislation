@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 June 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 June 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54c0aa146fb0ea92ba29458667c49afa229c3322/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54c0aa146fb0ea92ba29458667c49afa229c3322) |  |
-| 21 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/819860af69829ee86c6077fa2692e386d1984ba1/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bdf75b1f7c33b17be03e260757eb01b6fc45363e..0f2e4d837f39d9d1aa5911766b05507f60a63edf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1c7d3603e68cda3a771209d67b51d1197570dbb/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1c7d3603e68cda3a771209d67b51d1197570dbb) |  |
+| 21 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d790d9dd8472ef9ada127d19f282cadc1deacc3/act/public/2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbdd7657e8bc768316afe9c492fffe70b80c2d7d..f48cab8f99db1778ac6db3253145a4a97d2f6322) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7665de7078a3c5147d497c9a1baab0e0257d83a7))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/588024afe29ef29cd8514d722841722ee1fd76c8))

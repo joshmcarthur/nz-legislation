@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c50878f2688fedb4d893fdd1e57507816d69bdc/secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md) | first version |  |
+| 12 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73a48853390550a845d4bbba45493c9229767382/secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 October 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f0dc227e4b983af3f9427073f43f954c916b916))
+- 13 October 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7af7b19b364a0356753599b75ad0ff0438599bb9))

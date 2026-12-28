@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 October 1904 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 October 1904 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/423e257e76c233c87ce0e28554e8919b3f3f7191/act/local/1904/5-inglewood-town-board-leases-validation-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/423e257e76c233c87ce0e28554e8919b3f3f7191) |  |
-| 26 October 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b891983e01f5995ffcc461af6b5ecb3718d43e0e/act/local/1904/5-inglewood-town-board-leases-validation-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af04f938f541d597305ad97583d5c8642c06d393..533d47072e5e57f90187d47ce95c05d9bae1f08b) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/22388e454aac42bf7b0fb5a6b6bfd9cb6ad17b37/act/local/1904/5-inglewood-town-board-leases-validation-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22388e454aac42bf7b0fb5a6b6bfd9cb6ad17b37) |  |
+| 26 October 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b818dda43baedab3c645f6f3a1a7d5e7eb6caaa8/act/local/1904/5-inglewood-town-board-leases-validation-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c382789795454ea595d9acc24485eaa26e82d87f..89e3a1ce71fdfb35f70592d61ff8d56bc6acba05) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f490ea2bd89b5b4eaf2442e434d64eeaf53cde5/act/public/1998/70-valuation-department-restructuring-act-1998.md) | first version |  |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13e45c376adecc20d2b7ccabf96d6f8630d5b257/act/public/1998/70-valuation-department-restructuring-act-1998.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/656d915792721c20e36a6754b2cbbb67e8ee4123))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))

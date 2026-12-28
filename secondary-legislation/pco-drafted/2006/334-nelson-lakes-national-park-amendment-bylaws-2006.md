@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e00352fc72fea079c6aa79a812152daaa3f2218/secondary-legislation/pco-drafted/2006/334-nelson-lakes-national-park-amendment-bylaws-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbc9038c6adc415ff3472f1247af67e9c4a447db/secondary-legislation/pco-drafted/2006/334-nelson-lakes-national-park-amendment-bylaws-2006.md) | first version |  |

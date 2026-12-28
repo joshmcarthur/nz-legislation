@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f311c963863dcdad5c28f8eca3f190242b84579e/secondary-legislation/pco-drafted/2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md) | first version |  |
+| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68bf94838a5d282a38cc749dd8bcdf627759fc38/secondary-legislation/pco-drafted/2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 June 2023: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a90cf0e85f4c4a55cf9616377ed839dcd715e695))
+- 21 June 2023: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d84e7d268196922145dd7231664ab52254fc79f))

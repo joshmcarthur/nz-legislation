@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c38e5d88ce1ea93f7b7c3801cf77c1427d7d994c/secondary-legislation/pco-drafted/2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md) | first version |  |
+| 18 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9f0c47bc148bd00b689577b5c73b282dd295cf/secondary-legislation/pco-drafted/2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2017: [Accident Compensation (Review Costs and Appeals) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3020ab53a447084ba2f14eb64d252ecd644e9216))
+- 1 June 2017: [Accident Compensation (Review Costs and Appeals) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d4372d04ce0ed794b880eedf9f906015f8609e0))

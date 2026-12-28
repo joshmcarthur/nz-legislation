@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e034c1b69715ce7163d9686f1d2d8514d6599f4a/act/public/2007/14-justices-of-the-peace-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ecb301d74479421022978eca7814e4779b2947f/act/public/2007/14-justices-of-the-peace-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 April 2007: [Justices of the Peace Act 1957](../../../act/public/1957/89-justices-of-the-peace-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04a8f68a24dd56101cb3379e5998aeaa9d2f9aa4))
+- 15 April 2007: [Justices of the Peace Act 1957](../../../act/public/1957/89-justices-of-the-peace-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb2b2af831c5a576cba5060f0fafc4247c9a4070))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe49d91087691656bd04b76ca7344a8d8db9ffa7/act/public/2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md) | first version |  |
+| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28789a111defa154de7c347e35c57f62fd00df23/act/public/2012/48-fair-trading-soliciting-on-behalf-of-charities-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2012: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f804d175eeb83b97e663127831fc9b0cc66f09))
+- 30 June 2012: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/195aee2ecb0760a7cebc7e3e3edfdf024e1e32f9))

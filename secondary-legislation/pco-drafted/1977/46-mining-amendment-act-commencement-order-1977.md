@@ -1,6 +1,6 @@
 # Mining Amendment Act Commencement Order 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/693bf2f0369fff52c14bd553035995691ec42836/46-mining-amendment-act-commencement-order-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/46-mining-amendment-act-commencement-order-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0bdbfdd64a079518a004caca3d8b29c0fec61c4/46-mining-amendment-act-commencement-order-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/46-mining-amendment-act-commencement-order-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/46/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1977/46** · Ended on 1 October 1991. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/693bf2f0369fff52c14bd553035995691ec42836/46-mining-amendment-act-commencement-order-1977.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0bdbfdd64a079518a004caca3d8b29c0fec61c4/46-mining-amendment-act-commencement-order-1977.md) | first version |  |

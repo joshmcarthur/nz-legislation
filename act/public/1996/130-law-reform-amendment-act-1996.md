@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 2 September 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 September 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edd63d6913aa0ee2c439a255592a7186cedf270c/act/public/1996/130-law-reform-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edd63d6913aa0ee2c439a255592a7186cedf270c) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b49220ae28bc635a89f932199e4e94d9a727d64/act/public/1996/130-law-reform-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f9b175c71d0a6b18af39a55c2710bbe7961530d..f63975b5a6881817801077c2ba6d0c998226bd88) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d4138baaa87fabcb9ffb2da99c8e1f06a49d9a5/act/public/1996/130-law-reform-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d4138baaa87fabcb9ffb2da99c8e1f06a49d9a5) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1d1c60ee6ab3ecfe06de2723489d5a09d0f68b3/act/public/1996/130-law-reform-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4db7e15648a9948246a922b2efc8d3acd53fd3bf..36aaaa4f4ca1e62f66f244eafb4bf3a4b873acc7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Law Reform Act 1936](../../../act/public/1936/31-law-reform-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/424bbb22c8d8a7b3c7c60ab288fdf5250f8f5407))
+- 3 September 2007: [Law Reform Act 1936](../../../act/public/1936/31-law-reform-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4adb7c4d1f6a111bb8914e72370d0d1d8699fb8))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2dcd5819d34e5ec0a39be80b79ee8a019c5ca229/act/private/1982/4-cornwall-park-endowment-and-recreation-land-act-1982.md) | first version |  |
+| 18 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a70f469d55e303a9f84878fb776e426758e9b047/act/private/1982/4-cornwall-park-endowment-and-recreation-land-act-1982.md) | first version |  |

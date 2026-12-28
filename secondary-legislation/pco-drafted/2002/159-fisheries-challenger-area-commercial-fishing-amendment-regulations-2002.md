@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faa8acef6a55dd4dbe6ded6d1fb82d760efcd317/secondary-legislation/pco-drafted/2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d9defb9bbb545a583bdde63398815ada0575b4b/secondary-legislation/pco-drafted/2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md) | first version |  |

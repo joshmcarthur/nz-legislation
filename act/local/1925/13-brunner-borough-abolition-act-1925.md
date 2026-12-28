@@ -1,6 +1,6 @@
 # Brunner Borough Abolition Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d95dce30da338eeceb6901a72ccc0b63eca16c61/13-brunner-borough-abolition-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1925/13-brunner-borough-abolition-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/local/1925/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2af2c422fb5947aae8e0093d1b3f25c6eaa2d63/13-brunner-borough-abolition-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1925/13-brunner-borough-abolition-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/local/1925/13/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e45fcb2e715dcf34ad0bf982238d689773851ce/act/local/1925/13-brunner-borough-abolition-act-1925.md) | first version |  |
+| 1 October 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a29935254572b3b9b8e2522dde3b5c704a877128/act/local/1925/13-brunner-borough-abolition-act-1925.md) | first version |  |

@@ -1,6 +1,6 @@
 # Law Practitioners Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9b4809e39b84c245ad175efc248ddecaef0975c/121-law-practitioners-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/121-law-practitioners-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/121/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1da4fd935cc9b277fe25275fce7046093f415bd1/121-law-practitioners-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/121-law-practitioners-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/121/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 121** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/055d685d5335875a88e0c085997050ebd4435811/act/public/1962/121-law-practitioners-amendment-act-1962.md) | first version |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4705d21bbf5614865314ae32582c637cb487ce59/act/public/1962/121-law-practitioners-amendment-act-1962.md) | first version |  |

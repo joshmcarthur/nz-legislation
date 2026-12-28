@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd48d40254ae8444a3a9d9c9fdc0a61d5c69689/secondary-legislation/pco-drafted/2026/220-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | first version |  |
+| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13461721121ba5ff3b328fdc9085346fe0511061/secondary-legislation/pco-drafted/2026/220-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | first version |  |

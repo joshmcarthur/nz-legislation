@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98c64629a286ed18a7bcf5ae0b8ce004da0b112d/secondary-legislation/pco-drafted/2015/229-exclusive-economic-zone-and-continental-shelf-environmental-effectsburial-at.md) | first version |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51527773c636b7b55268fd4d7619b4df7e21fd58/secondary-legislation/pco-drafted/2015/229-exclusive-economic-zone-and-continental-shelf-environmental-effectsburial-at.md) | first version |  |

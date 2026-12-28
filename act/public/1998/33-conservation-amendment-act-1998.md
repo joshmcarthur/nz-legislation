@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 June 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 June 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a340fa702c83e133457e696e4f865cd96b287776/act/public/1998/33-conservation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a340fa702c83e133457e696e4f865cd96b287776) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc08791359f3bf142ed7afb1cb7930a60d341bfe/act/public/1998/33-conservation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7e4c0e6aec3c20b25f522dbdd9323938728e5be0..4583acc7a6de21c050d2572ca0839432a7508c66) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d91e8a4e1b5e85a0be7b80642731964720caceec/act/public/1998/33-conservation-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d91e8a4e1b5e85a0be7b80642731964720caceec) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75bc6147664fc6d8b9325087584a6191e5aae46a/act/public/1998/33-conservation-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cabc248d8455cf7e757c1b2d367b52c337f90817..4f942075110432a3996f8b49e806aeb47c23e84e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cf32fcdc0f15a6c4b06f3cf0c7418754b1ed6))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))

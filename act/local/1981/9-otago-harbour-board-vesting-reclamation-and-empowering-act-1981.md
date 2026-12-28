@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e9f3f0ee941f0216cc0b2524ab0c5817a3b6b05/act/local/1981/9-otago-harbour-board-vesting-reclamation-and-empowering-act-1981.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f8098a250cedc111d63ff0ad5d2f234952418e0/act/local/1981/9-otago-harbour-board-vesting-reclamation-and-empowering-act-1981.md) | first version |  |

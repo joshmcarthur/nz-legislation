@@ -1,6 +1,6 @@
 # Securities Act (Continuous Debt Issues) Exemption Notice 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c7a595011182b930920a81e33d8142145dc6d092/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/296/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/625336d2bc9185efbf29a73450a2971cea203067/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/296/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/296** · Ended on 1 October 2012. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7a595011182b930920a81e33d8142145dc6d092/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) | first version |  |
+| 1 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/625336d2bc9185efbf29a73450a2971cea203067/296-securities-act-continuous-debt-issues-exemption-notice-2002.md) | first version |  |

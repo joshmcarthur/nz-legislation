@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf93ca96f8385b3d3a9fc61b8b4ed1d1547b82ef/secondary-legislation/pco-drafted/2008/10-submarine-cables-and-pipelines-protection-maari-development-order-2008.md) | first version |  |
+| 11 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9be099f8a3a58da9afa0f6cf9cfc91acd59a6d3/secondary-legislation/pco-drafted/2008/10-submarine-cables-and-pipelines-protection-maari-development-order-2008.md) | first version |  |

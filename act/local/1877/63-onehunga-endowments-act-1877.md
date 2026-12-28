@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 November 1877 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 November 1877 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserves and other Lands Disposal Act 1937](../../../act/public/1937/39-reserves-and-other-lands-disposal-act-1937.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1c284927f01bcd2bf241fcc5970b3aa8f67ec72/act/local/1877/63-onehunga-endowments-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1c284927f01bcd2bf241fcc5970b3aa8f67ec72) |  |
-| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b501df4b2f32baf6e96059d1788892ac37a17a2f/act/local/1877/63-onehunga-endowments-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9288951a791311c5da7579816b307550a66ea8bb..f82ed513a680e6e49080fb2b2a1efbf694a2ac41) |
+| 3 September 2007 | [Reserves and other Lands Disposal Act 1937](../../../act/public/1937/39-reserves-and-other-lands-disposal-act-1937.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5303dab5e31bc6d609c7b0e4bea2dde826cbcfc3/act/local/1877/63-onehunga-endowments-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5303dab5e31bc6d609c7b0e4bea2dde826cbcfc3) |  |
+| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb12577e864b3a170c6b0c68b45565b269b20181/act/local/1877/63-onehunga-endowments-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ebda813a62a8c2cc9bcdf280caffc4aac9327798..29584640a72106f4b37692f8045ea80cebabb326) |

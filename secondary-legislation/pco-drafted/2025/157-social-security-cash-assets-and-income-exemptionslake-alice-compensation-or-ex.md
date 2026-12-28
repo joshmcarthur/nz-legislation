@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ccbd0f2a67602d18b8878c5e1da06088180ee69/secondary-legislation/pco-drafted/2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md) | first version |  |
+| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fc63a273c0a8951d1e0d4abe8fa622a0857d811/secondary-legislation/pco-drafted/2025/157-social-security-cash-assets-and-income-exemptionslake-alice-compensation-or-ex.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d827490824546c0413fcc5c5f1c5cd53c3f07e70))
+- 1 August 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/291e00b5073242a0463a1ac62d0db0de5ce5577b))

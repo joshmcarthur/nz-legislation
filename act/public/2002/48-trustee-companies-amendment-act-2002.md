@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 November 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 November 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8b55506d091888a53dae60da993051a42dd8646/act/public/2002/48-trustee-companies-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8b55506d091888a53dae60da993051a42dd8646) |  |
-| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d261c5ce14082a6cc8c43df00df9bb88b82076a5/act/public/2002/48-trustee-companies-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4d85c4d1e3503245518b8c35bae447e3c1916fa..b1bf02d6dd004b5844e1e31d2a15b188918be831) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41beee8f219c24fcd8084fd4e1d2a7b17d1e5954/act/public/2002/48-trustee-companies-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41beee8f219c24fcd8084fd4e1d2a7b17d1e5954) |  |
+| 26 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5db6127b926d98d4234544c866446486ecf8e0e2/act/public/2002/48-trustee-companies-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4430bd140983f9ef1de7dbd178769ddfd3b32703..e804018e47a0e6719a6232b741a9d28346a8e265) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/698472c16d54a1e5761ad5a8065f2f1bbec389d3))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c22022b5d034bf54c1ad666e63577b3dec7d8dc2))

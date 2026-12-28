@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ef4d5bd7118b713ed41bc486ac120f1f0357c14/secondary-legislation/pco-drafted/1957/258-deeds-register-office-amending-regulations-1957.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70ffba0c38f16ac02fecbc90d56db69ac3a57c01/secondary-legislation/pco-drafted/1957/258-deeds-register-office-amending-regulations-1957.md) | first version |  |

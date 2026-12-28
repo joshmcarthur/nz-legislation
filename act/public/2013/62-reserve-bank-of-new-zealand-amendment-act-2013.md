@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72b6a70123cd04de1631ebb336c55a6b6d04b934/act/public/2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md) | first version |  |
+| 3 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a1deb2ea68a3f03ea421768f78b66d6eef17933/act/public/2013/62-reserve-bank-of-new-zealand-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2013: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64228a0607be5f4199e9f57df5110794cecedb51))
+- 4 September 2013: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67a584b02b05947877dc2c7fd6983e73d1a79093))

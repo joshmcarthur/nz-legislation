@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ecc0e514c41bc9450a9d71b7cc260ef2402d157/act/local/1970/19-taupo-borough-empowering-information-centre-act-1970.md) | first version |  |
+| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1e57a705045c66f22229b48e9d08f3bad1394de/act/local/1970/19-taupo-borough-empowering-information-centre-act-1970.md) | first version |  |

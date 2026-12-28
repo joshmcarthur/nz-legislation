@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3206810a96cb14d35dbce98061e73b41cafe97d5/secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85c496f8b5d2dbcee6e8806976678e84f369205a/secondary-legislation/pco-drafted/2009/71-trans-tasman-mutual-recognition-changes-to-permanent-and-special-exemptions-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2009: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35fbaa36ab4bb62af4a274142591148108edf9fe))
+- 1 May 2009: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fd5f4c3e18f46efa1aa146adcb4b31083b2b3ed))

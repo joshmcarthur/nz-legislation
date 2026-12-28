@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe8dd1022bb6fb098493f2a4de0a29345d86b738/secondary-legislation/pco-drafted/2003/281-district-courts-amendment-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0429b761263862bfd2ea23c86cdbcc233e47571e/secondary-legislation/pco-drafted/2003/281-district-courts-amendment-act-commencement-order-2003.md) | first version |  |

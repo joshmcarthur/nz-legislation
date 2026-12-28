@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a5c609287fa164fc80bf145d8fa751084c5d6b4/secondary-legislation/pco-drafted/2002/231-new-zealand-general-service-medal-indian-ocean-regulations-2002.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3610828dce82a828800cb2b16cbc8ed106fe44ac/secondary-legislation/pco-drafted/2002/231-new-zealand-general-service-medal-indian-ocean-regulations-2002.md) | first version |  |

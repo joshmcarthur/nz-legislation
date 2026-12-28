@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/885ce286f20ea05f29c1f0bfffa8861a5384b218/act/public/2012/101-dumping-and-countervailing-duties-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7353b462b6c6df26a334e7cf30c60aa36093f696/act/public/2012/101-dumping-and-countervailing-duties-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/068d3a6479079d151990cd921abc03c63fad84dd))
+- 12 December 2012: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ca124fae2cd1f8522b882356a2320beff5b1d0d))

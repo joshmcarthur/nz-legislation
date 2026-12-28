@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ad7af8861e3a8d4d808e780d956f5446d3768a5/act/local/1979/6-waimea-county-council-empowering-act-1979.md) | first version |  |
+| 8 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c1a0716e9676138a4e40e3b1a3086c15022dc7/act/local/1979/6-waimea-county-council-empowering-act-1979.md) | first version |  |

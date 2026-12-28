@@ -1,6 +1,6 @@
 # Reporting Centres Notice 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b260eb75afcda6668952765826cc4e8fe6b355e/79-reporting-centres-notice-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/79-reporting-centres-notice-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c51a58e8529f5a2b30c825c86b2369521e95cb1/79-reporting-centres-notice-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/79-reporting-centres-notice-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/79/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1988/79** · Ended on 12 May 2011. Not on `main` · Department of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b260eb75afcda6668952765826cc4e8fe6b355e/79-reporting-centres-notice-1988.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c51a58e8529f5a2b30c825c86b2369521e95cb1/79-reporting-centres-notice-1988.md) | first version |  |

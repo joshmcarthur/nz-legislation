@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd07a807c7993cebc9ecedd2e575356d309f23a8/secondary-legislation/pco-drafted/2017/182-regulatory-systems-commercial-matters-amendment-act-2017-commencement-order-2017.md) | first version |  |
+| 8 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60264bd7db8350e7f01b871537aa1237c7f71dc5/secondary-legislation/pco-drafted/2017/182-regulatory-systems-commercial-matters-amendment-act-2017-commencement-order-2017.md) | first version |  |

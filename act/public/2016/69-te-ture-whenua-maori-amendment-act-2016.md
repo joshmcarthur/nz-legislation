@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cbc7e61702fff81120edd19ff6fa15790a9e769/act/public/2016/69-te-ture-whenua-maori-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c67b0c271eb5e1b9179357c91ab32d853096d25a/act/public/2016/69-te-ture-whenua-maori-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12c63eb1ee6f939e011db474d7e8f7d9d169719e))
+- 1 March 2017: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ec218016e2c16acb3b17b9a278417849cbd478e))

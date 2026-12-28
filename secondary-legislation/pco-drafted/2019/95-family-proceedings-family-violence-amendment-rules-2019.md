@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36613ac7205de03792a3445a7c6d29f07d71cb7c/secondary-legislation/pco-drafted/2019/95-family-proceedings-family-violence-amendment-rules-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbde50bd1e9dbb48570b5e2b9d791a3327f0909f/secondary-legislation/pco-drafted/2019/95-family-proceedings-family-violence-amendment-rules-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8da1d3d5312b24ef24f9f22293234652ffc8e72a))
+- 1 July 2019: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f80c48f64ac59fbad8fd1031c3c1bc00c251f8c0))

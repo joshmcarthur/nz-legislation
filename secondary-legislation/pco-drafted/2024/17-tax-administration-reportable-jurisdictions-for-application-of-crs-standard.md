@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff3ec0a7507d6461802dd8d264e88368ca3d5464/secondary-legislation/pco-drafted/2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) | first version |  |
+| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e24e9022f04dffd989e36f8adac165710712af01/secondary-legislation/pco-drafted/2024/17-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 March 2024: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d33cc3166a244690cc9f540b20cea31dac92424))
-- 31 March 2025: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52bb5474591d91599319d419bc081ce658c5b80c))
+- 31 March 2024: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddff38a433489d355a5fd352238947bcd8daebc4))
+- 31 March 2025: [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9cd0b9e1025d82723d9bf7dd0cf21b92b728021b))

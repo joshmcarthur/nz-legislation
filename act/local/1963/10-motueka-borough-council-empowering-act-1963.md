@@ -1,6 +1,6 @@
 # Motueka Borough Council Empowering Act 1963
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/864089b734f696f4fd987769a70277c8939b350e/10-motueka-borough-council-empowering-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1963/10-motueka-borough-council-empowering-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/local/1963/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b5532bbb9abb8cb4c7950c6e8b3bada0eda65c3/10-motueka-borough-council-empowering-act-1963.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1963/10-motueka-borough-council-empowering-act-1963.md) · [Official version](https://www.legislation.govt.nz/act/local/1963/10/en/latest/) · [All legislation](../../../README.md)
 
 **1963 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7db80ae2e876042d9cf1fd5a2b5eb0aaeec344a6/act/local/1963/10-motueka-borough-council-empowering-act-1963.md) | first version |  |
+| 6 September 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fa2581673cfad7308455fc60c657892c0eff737/act/local/1963/10-motueka-borough-council-empowering-act-1963.md) | first version |  |

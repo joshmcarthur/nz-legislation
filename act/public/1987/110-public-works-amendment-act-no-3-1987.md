@@ -1,6 +1,6 @@
 # Public Works Amendment Act (No 3) 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e2cc9bba2da4031e60f0a38acf5c1a9368f9d444/110-public-works-amendment-act-no-3-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/110-public-works-amendment-act-no-3-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/110/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b04d3be6e1b084ceb46252cd10e08737ae009fd2/110-public-works-amendment-act-no-3-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/110-public-works-amendment-act-no-3-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/110/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 110** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/579a7d26a8baba21c24928145219567d05ce3a28/act/public/1987/110-public-works-amendment-act-no-3-1987.md) | first version |  |
+| 29 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dc2e9cb7f1061a63171f9986ea155ebcb049464/act/public/1987/110-public-works-amendment-act-no-3-1987.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8133751ffb73b7dacda64f56629216d6683d64f4))
+- 3 September 2007: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fa89407b630e821a3993d085340a5685ab65671))

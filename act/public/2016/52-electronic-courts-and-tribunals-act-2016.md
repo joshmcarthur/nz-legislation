@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/753513dd0d52775565e5b8f2aeec6fe2f6b06334/act/public/2016/52-electronic-courts-and-tribunals-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/753513dd0d52775565e5b8f2aeec6fe2f6b06334) |  |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e472af8f4a256305779086af9e013f3e041ca66a/act/public/2016/52-electronic-courts-and-tribunals-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9cbc167e542cbfa414d4d3f580c51fec5ad8c929..eb07cd8fcaf651ee0de83977fdccaece4fc0325f) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20c1f7d0cccabdfcf0edefc23a9767ddc1c79362/act/public/2016/52-electronic-courts-and-tribunals-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20c1f7d0cccabdfcf0edefc23a9767ddc1c79362) |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/456ebd58e931d448931e5e10970cef4c411bd071/act/public/2016/52-electronic-courts-and-tribunals-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f48f1a84216d8fa0d0ecb5321b419097810a469a..196d9c21406eb109433587d5807e205ab2799459) |
 
 ## What this law changed (2)
 
-- 1 March 2017: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39a722131e6706e1c2eea6549669f195a2f00fb2))
-- 1 March 2017: [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11a9868fa54579deb3da500c92661e202716730e))
+- 1 March 2017: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f0a361f19a543ba7d75a1b1bedd0c857dda380e))
+- 1 March 2017: [Electronic Identity Verification Act 2012](../../../act/public/2012/123-electronic-identity-verification-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c7301713ced37b565d69533f555e4be513786ce))

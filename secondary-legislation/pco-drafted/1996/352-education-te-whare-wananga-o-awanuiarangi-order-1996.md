@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd20788b6e93b946fc5a1b3f3e3f70772e0b5646/secondary-legislation/pco-drafted/1996/352-education-te-whare-wananga-o-awanuiarangi-order-1996.md) | first version |  |
+| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/017863751ec7ee72c09d50ffebe563e6f0c341b9/secondary-legislation/pco-drafted/1996/352-education-te-whare-wananga-o-awanuiarangi-order-1996.md) | first version |  |

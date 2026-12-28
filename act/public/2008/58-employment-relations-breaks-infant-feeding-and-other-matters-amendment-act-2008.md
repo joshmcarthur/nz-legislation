@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f5a31f46cfd6cc09b237a106b0b23cbdf50d183/act/public/2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md) | first version |  |
+| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58b6400d0246d2aa864f8a883834f5e77fd83dba/act/public/2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (3)
 
-- 10 September 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8229e450dd32fcefe3e3ebc499e92cd47444681))
-- 10 September 2008: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3dc0c10be0d35947b5bfd18f89bf2ff461368163))
-- 1 April 2009: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fc26c3da4f715791cc4aa5486b53c7dc1d53e95))
+- 10 September 2008: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76e6f5e26d0ab76956f6de5e2971fea4f479d7aa))
+- 10 September 2008: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41663ac534b83bae8b18797e29e438de33c9235b))
+- 1 April 2009: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f64baf600df8af3b80430ac42dfe78c8c6479f72))

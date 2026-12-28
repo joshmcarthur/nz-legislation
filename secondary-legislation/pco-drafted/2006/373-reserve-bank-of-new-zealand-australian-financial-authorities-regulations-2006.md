@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 15 December 2006 and 1 July 2022. The changes in that time show as one.
+> There is no text between 15 December 2006 and 1 July 2022, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 | [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c141d79145f9718bf95a47eed1fa5130fd9fa03/secondary-legislation/pco-drafted/2006/373-reserve-bank-of-new-zealand-australian-financial-authorities-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c141d79145f9718bf95a47eed1fa5130fd9fa03) |  |
-| 15 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f232c8ae7ee42d42236afabe877537ee9a2d416/secondary-legislation/pco-drafted/2006/373-reserve-bank-of-new-zealand-australian-financial-authorities-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5adc5a4e2d6226686681af7eefba72c0eddf23e0..39b95a147a489f60e25d1bb86bce67dce86b4235) |
+| 1 July 2022 | [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c6a4a3647ccd316310f48ccbd3658edfcb0e566/secondary-legislation/pco-drafted/2006/373-reserve-bank-of-new-zealand-australian-financial-authorities-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c6a4a3647ccd316310f48ccbd3658edfcb0e566) |  |
+| 15 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e3610e811d86669896fc60a636a0d4fe648c54/secondary-legislation/pco-drafted/2006/373-reserve-bank-of-new-zealand-australian-financial-authorities-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d50d016139a06b63d94d38884be6f0e5bb0a97df..7f26e5980207392e30d42ab6765945d06a015d5b) |

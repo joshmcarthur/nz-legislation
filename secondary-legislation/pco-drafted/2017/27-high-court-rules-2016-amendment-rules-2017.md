@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/601dc90f1bbadc51975a9ff99b01b1158a2f03c9/secondary-legislation/pco-drafted/2017/27-high-court-rules-2016-amendment-rules-2017.md) | first version |  |
+| 27 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50b6141b76b1c87d1f114016b4d03268efc843db/secondary-legislation/pco-drafted/2017/27-high-court-rules-2016-amendment-rules-2017.md) | first version |  |

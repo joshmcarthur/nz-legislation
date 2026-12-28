@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b7d4292b8b9e694fa644cafa7deaea8d4483445/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b7d4292b8b9e694fa644cafa7deaea8d4483445) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d6008b1f71fff9adf6927670705cece26c06b05/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4fb5c31dd5436834dda3c87925cc1179a8e7cf0..6b2ab6ae78ca703d482b4acda5b1947afe072519) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d7d42e5be94048ade00f3defbae337158d8eea/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99d7d42e5be94048ade00f3defbae337158d8eea) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68a4c0a3c82f4a133bf4876f4916eea1c50b5df5/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0ec9145e8410de8403032bd3fa63c7ebdf9e90a..5a65eb434ac1d1e26ce00c39a12f616cc95c5399) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d15c9dbbc2d8dcf5722deba4a1ee0ba677a1d337))
+- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d3e23a0d3ff9bda6607418a924dd253b68b5ac))

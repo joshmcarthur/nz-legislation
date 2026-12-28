@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b1d361eaf7f4ba897756cf4ee96d7c5c39b223b/secondary-legislation/pco-drafted/2025/249-land-transport-drug-driving-amendment-act-2025-commencement-order-2025.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a967c1c0ae8ddcf3ffa8bcbdb8559f4ffa16ad89/secondary-legislation/pco-drafted/2025/249-land-transport-drug-driving-amendment-act-2025-commencement-order-2025.md) | first version |  |

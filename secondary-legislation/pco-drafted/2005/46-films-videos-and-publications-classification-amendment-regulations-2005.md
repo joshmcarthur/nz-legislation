@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277b66b6008189e0225bee37fa4c28d71541fe0c/secondary-legislation/pco-drafted/2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8e52131643b038f20c0169db4a5bb5286b9cfee/secondary-legislation/pco-drafted/2005/46-films-videos-and-publications-classification-amendment-regulations-2005.md) | first version |  |

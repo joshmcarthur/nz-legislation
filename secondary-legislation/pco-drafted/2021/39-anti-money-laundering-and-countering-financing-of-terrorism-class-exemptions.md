@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02327f32cdeb368e5de433fa1cf922ec260365e4/secondary-legislation/pco-drafted/2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) | first version |  |
+| 9 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d29a3e3dc36dc7428b49ef293ec7bd683fb791b/secondary-legislation/pco-drafted/2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](../../../secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83748f58ae8eaf48084ae26f6f605462bd56aa75))
+- 15 March 2021: [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](../../../secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9439c0ff11a70538791954c724fd9d636e1d39da))

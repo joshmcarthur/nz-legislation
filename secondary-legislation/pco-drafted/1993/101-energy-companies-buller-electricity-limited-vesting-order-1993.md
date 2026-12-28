@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d329ae25b64cc53a156f6b58c9a3649d646f4de0/secondary-legislation/pco-drafted/1993/101-energy-companies-buller-electricity-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7a422ceef89c6ed3cb55b7af6659a0fee1526ed/secondary-legislation/pco-drafted/1993/101-energy-companies-buller-electricity-limited-vesting-order-1993.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97ee441f4cd1e8b487530f061b31ef03a93ed88d/secondary-legislation/pco-drafted/2003/201-community-work-centre-water-lane-new-plymouth-notice-2003.md) | first version |  |
+| 15 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50fc9934473c11850134f919d8fe07ed3b74aaf7/secondary-legislation/pco-drafted/2003/201-community-work-centre-water-lane-new-plymouth-notice-2003.md) | first version |  |

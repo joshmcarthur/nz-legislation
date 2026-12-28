@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9568176019e5e7380895ead6252a8feac6d8370/secondary-legislation/pco-drafted/1999/136-new-zealand-railways-staff-welfare-society-dissolution-act-commencement-order.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79f9d836548b7517dfd2f540032fc257cd4bd8ea/secondary-legislation/pco-drafted/1999/136-new-zealand-railways-staff-welfare-society-dissolution-act-commencement-order.md) | first version |  |

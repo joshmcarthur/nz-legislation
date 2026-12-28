@@ -1,6 +1,6 @@
 # West Coast Settlement Reserves Amendment Act 1913
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c13cdb8048f74bba14aa6044020fb91fcfb1c0eb/59-west-coast-settlement-reserves-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/59-west-coast-settlement-reserves-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/798e6acc4a7e74b02f31df78d5ea60f3a7f52423/59-west-coast-settlement-reserves-amendment-act-1913.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1913/59-west-coast-settlement-reserves-amendment-act-1913.md) · [Official version](https://www.legislation.govt.nz/act/public/1913/59/en/latest/) · [All legislation](../../../README.md)
 
 **1913 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a178c57fae6d50b7aa9e2d5ce260d5fb62188c9/act/public/1913/59-west-coast-settlement-reserves-amendment-act-1913.md) | first version |  |
+| 15 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c03185f2fc8ed3212d2b3146d6f5a85203e06ba/act/public/1913/59-west-coast-settlement-reserves-amendment-act-1913.md) | first version |  |

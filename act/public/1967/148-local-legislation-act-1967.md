@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed7ba362a0f54a93cbe85e92e8fb1c3b45077794/act/public/1967/148-local-legislation-act-1967.md) | first version |  |
+| 31 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f308ecf35b75599783e068ccdaad18863415119/act/public/1967/148-local-legislation-act-1967.md) | first version |  |

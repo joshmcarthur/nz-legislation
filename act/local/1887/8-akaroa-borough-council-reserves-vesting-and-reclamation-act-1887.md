@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 December 1887 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 December 1887 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e69946d6306944960bebebf165aee38349b175ba/act/local/1887/8-akaroa-borough-council-reserves-vesting-and-reclamation-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e69946d6306944960bebebf165aee38349b175ba) |  |
-| 19 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efdd54deef957bd52322d09bdbf22de9dbec6259/act/local/1887/8-akaroa-borough-council-reserves-vesting-and-reclamation-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffea3a02db96a969cad2cb07128bfe5d40eb28ec..00c9647803ac09ddea2f0874e20a0c67e5b9075e) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a64b6d4e3358bdbd8373c96031b645fdc0908e2c/act/local/1887/8-akaroa-borough-council-reserves-vesting-and-reclamation-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a64b6d4e3358bdbd8373c96031b645fdc0908e2c) |  |
+| 19 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81e1f84b45a15d9dc113bb827085992d45dc92ee/act/local/1887/8-akaroa-borough-council-reserves-vesting-and-reclamation-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19d707136fd2fa30cc53bd1d861e4e1b49648ee5..6ea5b171bbde2517cf39ab21685257a9e54063ee) |

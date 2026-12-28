@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c2aa018d83e1237dfeb4e0847a096cdf75a5a38/secondary-legislation/pco-drafted/2022/132-education-board-elections-regulations-2022.md) | first version |  |
+| 9 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38adfb7eb12e3e4f2668f79e502bbf6692135058/secondary-legislation/pco-drafted/2022/132-education-board-elections-regulations-2022.md) | first version |  |

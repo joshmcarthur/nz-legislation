@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41c0f9f6871e077d3072467bb9de32cd62ac0b0e/secondary-legislation/pco-drafted/2011/349-family-courts-amendment-rules-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65e57d293dcd6b5b6dcc5ae0eeb391c0b7077e0d/secondary-legislation/pco-drafted/2011/349-family-courts-amendment-rules-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 November 2011: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44f675f147aa3bd77894a00f0dce2eee98b4d808))
+- 17 November 2011: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b92012d1a998492b3e08ea6e8b7cd91d8c918be))

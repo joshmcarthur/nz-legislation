@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9711625225423bba5634d095497777d27a9bf392/secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md) | first version |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf71c81eb5ee88ec6d19a2472fde173be57ee5d/secondary-legislation/pco-drafted/2008/318-building-schedule-1-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7a32e8c02eba5578bafcd069def94dd8930fff4))
+- 16 October 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b41ed8fbb2a7658b93096c60ee22752d3a8a24ff))

@@ -1,6 +1,6 @@
 # Radiation Protection Amendment Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/87401c155934fda41f32741f7431cb8bf8aec470/90-radiation-protection-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/90-radiation-protection-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/717893b2897ea25ce21c8d98db631089de21dfd9/90-radiation-protection-amendment-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/90-radiation-protection-amendment-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/90/en/latest/) · [All legislation](../../../README.md)
 
 **1981 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abe327e7004797e96f8b7e86ba6e618000379c2e/act/public/1981/90-radiation-protection-amendment-act-1981.md) | first version |  |
+| 22 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8147f8dbb5f54a2817db166d60cfabbc49b51d2/act/public/1981/90-radiation-protection-amendment-act-1981.md) | first version |  |

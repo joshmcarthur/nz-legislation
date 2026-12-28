@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/784799afa4d0150a68dd2d4d212384e3728f5750/act/public/1976/161-reserves-and-other-lands-disposal-act-1976.md) | first version |  |
+| 14 July 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/890216f6dd8cb196831a5cc4506bf1beddeaf6f9/act/public/1976/161-reserves-and-other-lands-disposal-act-1976.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Canterbury Provincial Buildings Vesting Act 1928](../../../act/public/1928/38-canterbury-provincial-buildings-vesting-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b45e01a51077d636b2bbcb5335b6ffbe2acf6bb3))
+- 3 September 2007: [Canterbury Provincial Buildings Vesting Act 1928](../../../act/public/1928/38-canterbury-provincial-buildings-vesting-act-1928.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab1911a550db386d762ec351058ab4c55b563b93))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 October 1935 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 October 1935 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc90583a7cec00418a77e772a9f3b5e1717345f0/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc90583a7cec00418a77e772a9f3b5e1717345f0) |  |
-| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0002ccb2496db4332e13fda7fd6b1b6d4f05a6c0/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a01f1896990da7ff96bf74f7baf54cc27d5005a1..61bb5921819fa84ca6e6e5ba423ec8fa1a32d297) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddf385fbc1044feb71fe47c36186ec1fd0ef242b/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddf385fbc1044feb71fe47c36186ec1fd0ef242b) |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e17c70f3b396d78b2c7e570f1f33e99260fc861/act/local/1935/4-wellington-city-empowering-and-amendment-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2eb12675ee6894447f95303ab7a66d102635b43..443abce7cbc9625b04b0f6de4a9659375fa58666) |

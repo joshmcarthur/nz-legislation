@@ -1,6 +1,6 @@
 # Securities Act (AMP/Ergo Mortgage and Savings Limited) Exemption Notice 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d92ce12ba3c268ae79e8f4b44d0ad82db1041ef/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/287/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/341c6b43c7434e3f777d4c5068b130098df03d60/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/287/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1996/287** · Ended on 21 September 2007. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d92ce12ba3c268ae79e8f4b44d0ad82db1041ef/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) | first version |  |
+| 21 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/341c6b43c7434e3f777d4c5068b130098df03d60/287-securities-act-amp-ergo-mortgage-and-savings-limited-exemption-notice-1996.md) | first version |  |

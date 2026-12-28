@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 December 1962 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 December 1962 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8738be6e0b5641c070b2fda90c04196d45cb78f0/act/public/1962/61-companies-bondholders-incorporation-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8738be6e0b5641c070b2fda90c04196d45cb78f0) |  |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0a91fc63fe9f55703edfbd6750f97d68efdeb3b/act/public/1962/61-companies-bondholders-incorporation-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16352f49ab0c6efc17b9e019fefbe96976971832..7c5e4e603b543179b2b9d254fd990728f7ff15d4) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee4a325b7fa3bfe6574981cdf5e544370255985c/act/public/1962/61-companies-bondholders-incorporation-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee4a325b7fa3bfe6574981cdf5e544370255985c) |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28df97e2eb180d42671ec3eafa2c7235779a0027/act/public/1962/61-companies-bondholders-incorporation-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5dbb5f3aa90ee8c95fe62297d64ea2f0ebbcd3a6..30a2f9b17835e554c14f3e6db5ed802ee913d64d) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf75bbf18d62af257ebd14beb75bc7ae79f787a6/secondary-legislation/pco-drafted/2010/62-horticultural-prescribed-products-blackcurrants-amendment-order-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1769541ca766f4011a60b0cdc9eb61aa9fb2ec64/secondary-legislation/pco-drafted/2010/62-horticultural-prescribed-products-blackcurrants-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 April 2010: [Horticultural Prescribed Products (Blackcurrants) Order 1990](../../../secondary-legislation/pco-drafted/1990/188-horticultural-prescribed-products-blackcurrants-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3a2764cf68943baa11e35a2829d2947cc26c8b0))
+- 22 April 2010: [Horticultural Prescribed Products (Blackcurrants) Order 1990](../../../secondary-legislation/pco-drafted/1990/188-horticultural-prescribed-products-blackcurrants-order-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6b68364388c8e6b25465edafab682279a8a200a))

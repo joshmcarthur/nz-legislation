@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17bd7f9ceee4c08e10111e123dcaf225171255ee/act/public/2025/53-privacy-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17bd7f9ceee4c08e10111e123dcaf225171255ee) |  |
-| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df955e6104f4385aa690a76e1fbdab8bb88e76e9/act/public/2025/53-privacy-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/061a199f1f5258418a11c85e14942a00a09e8bae..3c7e4226f5878e11a49f9a30a2ef5821c3f7efc9) |
+| 23 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3c8216f0d3d9b81a351bb304c07615f01bc3d83/act/public/2025/53-privacy-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e3c8216f0d3d9b81a351bb304c07615f01bc3d83) |  |
+| 23 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e74440007149c6087490ee4e7053a83a94cb0d/act/public/2025/53-privacy-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/747268b47268ff4e1177156267c31ec807aa208b..4353133f32cd610845c9d10b0f6dcabcf2bb12b1) |
 
 ## What this law changed (3)
 
-- 24 September 2025: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c967862025e6c7914d842f8997a7e956a26c2f1a))
-- 1 May 2026: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48315ea7a5ccf0e0a81ed9ee6946a9db169787fe))
-- 1 May 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6f86aee091015df9d3f11dc3631c888b13e5e06))
+- 24 September 2025: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74f6009b83dd1ea0f5173dd6b5b6a7b43331a444))
+- 1 May 2026: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8861a7f5300a03df46166fd6f5b08637f3acd2e5))
+- 1 May 2026: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7894d5ac1813fc2d682864b74b18bb1b43b08534))

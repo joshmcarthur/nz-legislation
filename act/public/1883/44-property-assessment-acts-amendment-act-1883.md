@@ -1,6 +1,6 @@
 # Property Assessment Acts Amendment Act 1883
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80184389bbc910d4bf1c0762399fd75699f50d14/44-property-assessment-acts-amendment-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/44-property-assessment-acts-amendment-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2b0d47abea086fc9efe69ddeb59c7fd38ce61322/44-property-assessment-acts-amendment-act-1883.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1883/44-property-assessment-acts-amendment-act-1883.md) · [Official version](https://www.legislation.govt.nz/act/public/1883/44/en/latest/) · [All legislation](../../../README.md)
 
 **1883 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72c672f2e15bc9f28f44aa6f8b1cd48977b4b3ae/act/public/1883/44-property-assessment-acts-amendment-act-1883.md) | first version |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef3de237465f6801e6ae268b9630eade512955d9/act/public/1883/44-property-assessment-acts-amendment-act-1883.md) | first version |  |

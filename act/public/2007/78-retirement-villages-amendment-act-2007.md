@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c5e0e40665c48de07b172f5ba6ad7247ce038f1/act/public/2007/78-retirement-villages-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5bb793a9a3a12b6c1076939be315242b0aec352/act/public/2007/78-retirement-villages-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83f4d8f5b62594b1d78ca5c765e2dd87706701de))
+- 20 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d56d5a30285abee4a5011c220933ba8ef59f49d3))

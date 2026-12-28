@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5381a8836e9674feb31db6f0107185f4e61e248/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
+| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52b45f0ecbb139d3fd0cdb7bb6e64e6b41fa05bf/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0dfc4e67d3216fffb82d5a05ad66f305f441263))
-- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6af5ea84560b30dc745eac66bf5c1dd89b1b2ee9))
+- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd4d4a52b9f00254632d2ac0e7545f5fb5b44bdf))
+- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9b48ca414a1689cbea96c54b8e1a7d4a75fd079))

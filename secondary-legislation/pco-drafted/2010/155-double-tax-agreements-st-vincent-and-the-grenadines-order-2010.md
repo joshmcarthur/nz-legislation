@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04db2e6b5f24f9db2d633a4a9457237a2aced779/secondary-legislation/pco-drafted/2010/155-double-tax-agreements-st-vincent-and-the-grenadines-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73dde67ed07537cbd35ee7ea2be80ef0eb25d18b/secondary-legislation/pco-drafted/2010/155-double-tax-agreements-st-vincent-and-the-grenadines-order-2010.md) | first version |  |

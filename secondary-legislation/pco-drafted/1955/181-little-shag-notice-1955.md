@@ -1,6 +1,6 @@
 # Little Shag Notice 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eff86daf0596b02f774eba53d348fc78a4e6a36f/181-little-shag-notice-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/181/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/50a2becec4443e170e0a2d6c1db83a084a7683fb/181-little-shag-notice-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/181-little-shag-notice-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/181/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1955/181** · Ended on 16 August 2012. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eff86daf0596b02f774eba53d348fc78a4e6a36f/181-little-shag-notice-1955.md) | first version |  |
+| 16 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50a2becec4443e170e0a2d6c1db83a084a7683fb/181-little-shag-notice-1955.md) | first version |  |

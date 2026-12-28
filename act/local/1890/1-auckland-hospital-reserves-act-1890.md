@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 22 August 1890 and 3 September 2007. The changes in that time show as one.
+> There is no text between 22 August 1890 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/51d9e8cef0477af0fe4d120923290bc2e55c722d/act/local/1890/1-auckland-hospital-reserves-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51d9e8cef0477af0fe4d120923290bc2e55c722d) |  |
-| 22 August 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87b038b5346c981d4ebf88ec53abf0cf5b2c9996/act/local/1890/1-auckland-hospital-reserves-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd8f7263bec804a345aa43d31712388019118b47..5d76fc2a1a84852f1d0b44e90e832c750726a079) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c73445b632edcb39ae07b4dc11061d21b87a7a34/act/local/1890/1-auckland-hospital-reserves-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c73445b632edcb39ae07b4dc11061d21b87a7a34) |  |
+| 22 August 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e094d81030afeaf4c87ad9f167a1e34404ea88e6/act/local/1890/1-auckland-hospital-reserves-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54ebb57520be65cd6ce8ba8e1b19862d709bb11f..e78f97934e67c89058fdc6d04fa73f583c16db8d) |

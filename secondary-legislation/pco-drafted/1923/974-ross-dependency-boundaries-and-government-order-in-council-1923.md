@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d84858e40c303b646400542ac2a03e824e1bcdf0/secondary-legislation/pco-drafted/1923/974-ross-dependency-boundaries-and-government-order-in-council-1923.md) | first version |  |
+| 17 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f21a5f84d43c78b8c7098029192e079ddd702f3c/secondary-legislation/pco-drafted/1923/974-ross-dependency-boundaries-and-government-order-in-council-1923.md) | first version |  |

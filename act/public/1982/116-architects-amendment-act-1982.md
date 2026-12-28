@@ -1,6 +1,6 @@
 # Architects Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e0b98e44c8c0864779d12c5afd8fa35b8969e7b/116-architects-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/116-architects-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/116/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/43d469ab1b762cf1731ad8cb9a755414ea7da615/116-architects-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/116-architects-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/116/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 116** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d687c5a2ce9ff7a2615bb049b51f968933c87ab8/act/public/1982/116-architects-amendment-act-1982.md) | first version |  |
+| 30 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6824800e7f1bd49cc6b4d24f054efc2cda68616/act/public/1982/116-architects-amendment-act-1982.md) | first version |  |

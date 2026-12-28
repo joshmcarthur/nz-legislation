@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53701c2101a3b762a31c7c129c360140cdb84f66/secondary-legislation/pco-drafted/2014/187-corrections-tongariro-prison-and-rangipo-prison-notice-2014.md) | first version |  |
+| 29 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031343cdae6a1d851be10d9d98596c0c4bd64d5b/secondary-legislation/pco-drafted/2014/187-corrections-tongariro-prison-and-rangipo-prison-notice-2014.md) | first version |  |

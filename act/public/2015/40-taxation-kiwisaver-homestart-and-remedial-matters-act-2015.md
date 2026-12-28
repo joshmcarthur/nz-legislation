@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72e884789b724ac1d1e72244cabda56d59627ee4/act/public/2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md) | first version |  |
+| 31 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac5196e1ad7e684209c2f92568be8ee3453c58e5/act/public/2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md) | first version |  |
 
 ## What this law changed (4)
 
-- 31 March 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a10c7cf802d08a39b70d4f0feb7f3bb3e23e478))
-- 31 March 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cb8a315b258f5a24c3af5d0bc73393f0adc6bb2))
-- 1 April 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f434b27bb343084c0c6a21fc0a318d635463cdc9))
-- 1 June 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f0960429cb282996e8b18836241429e76a7e159))
+- 31 March 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b5a6d6219a1d4f20f5c5e5a5095afa2fb8c603d))
+- 31 March 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74eb3829cabba653cbe5e32747f76666f65f6848))
+- 1 April 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35f8c25edffc01c946eeacf862c33a2a78f1a29b))
+- 1 June 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6ee8efb06f079bff6f2dac757ad291f406c8aa8))

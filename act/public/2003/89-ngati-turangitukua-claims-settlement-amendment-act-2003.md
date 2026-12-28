@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5299f69f3888c8265e2d77165bad6a892759297e/act/public/2003/89-ngati-turangitukua-claims-settlement-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5299f69f3888c8265e2d77165bad6a892759297e) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d71a9921d806ba95cbb23555261c216eae416db8/act/public/2003/89-ngati-turangitukua-claims-settlement-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95c73c7581d5127ff3c19c7343001ab41120aca5..22d03b6f723a74134bfb86282f4968e016145c2a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da66cf2b609b7824aa4eb4dd235f4abf08e4db49/act/public/2003/89-ngati-turangitukua-claims-settlement-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da66cf2b609b7824aa4eb4dd235f4abf08e4db49) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/600032dd0f2c92bfce9c1c7ba373166ed74c8eac/act/public/2003/89-ngati-turangitukua-claims-settlement-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d6478ae9073fa279309364aa7e59d4bc111866b..f50e251a557c3ba82be31a0b9aa939c7799d6a4c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ngāti Tūrangitukua Claims Settlement Act 1999](../../../act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/290c6dd01aa5fc5da073b477e179d355b9854966))
+- 3 September 2007: [Ngāti Tūrangitukua Claims Settlement Act 1999](../../../act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd16a0ed70400e789189109ae8753ce667710f7))

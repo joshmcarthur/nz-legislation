@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 1 December 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 December 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c85b86324c7dfdfedc622d1d12a7e03fb9f09975/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c85b86324c7dfdfedc622d1d12a7e03fb9f09975) |  |
-| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a6ded63627588e364a44913d041cbb33c963625/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d0d4b94a0287c050ab35c0fe3f89cb9b42904dd..a84eb02c923304492af8300ca90b1e05e2d09312) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c11bd5d3e0b0b8fcefa7493ec79a6dc2ef44c98/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c11bd5d3e0b0b8fcefa7493ec79a6dc2ef44c98) |  |
+| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d8fc5977267029dce9dab6ac914b6568415c445/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70cd7997500ac1708f3c6b515d4d17762045cf18..b43c48e864c36234ef724cd0459d13f77c347493) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51b08b917693cd3b15e1797bd9841bf12e4efd1c))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec4d3af06d711edb23291c28b5109f27de2f3213))

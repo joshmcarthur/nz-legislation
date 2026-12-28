@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 2 May 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 May 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Mutual Assistance in Criminal Matters Amendment Act 2002](../../../act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1129312d6f422baf8647b7d16fd3921af253b3e3/act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1129312d6f422baf8647b7d16fd3921af253b3e3) |  |
-| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7126f96695be82cd88a7de892d91166f7bc85e9b/act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b14203ef5a5b96618ef5855bb4558f54c63301f..abcef5ea4165f4848bc9d2fe5bfbbae05ddcf835) |
+| 3 September 2007 | [Mutual Assistance in Criminal Matters Amendment Act 2002](../../../act/public/2002/23-mutual-assistance-in-criminal-matters-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0af0064fc52da79133af842c73f33dd3f49628e/act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0af0064fc52da79133af842c73f33dd3f49628e) |  |
+| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9748c5cd976a5d937edd5db1e6d8b5b1d49ff95/act/public/2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b68e7a0850728fdbf4f4c886e5ac2d15cc14146e..77b21fe2718ed1a70bfa20fa843b6f9274f9dbc2) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29e96311d43d941718d2a1b09466050355f99935))
-- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137e8dcb2baa94216a81b622fedf68f8a10526c0))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95b4c75902795a6a997c27c329380238e1c1a392))
+- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/463991433d21ca3d6558a7dfc37bb1821cd4c2a1))

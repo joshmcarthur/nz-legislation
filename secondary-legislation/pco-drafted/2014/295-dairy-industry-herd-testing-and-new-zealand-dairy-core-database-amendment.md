@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee33d9296c59de57ad9b044bb0db8aff84e833a0/secondary-legislation/pco-drafted/2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | first version |  |
+| 1 September 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efecf0830735c6441be4c8fc6091e9fc9d25a6e8/secondary-legislation/pco-drafted/2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 October 2014: [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6eebd52833ac502cf034c0232e195d6c1e7be25))
+- 2 October 2014: [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ee0ae0853a98b436ca0370cea6aec254aa9ce4a))

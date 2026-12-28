@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efc19165efaf745cc7886ba6925ff333bf07ea95/secondary-legislation/pco-drafted/2022/270-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |
+| 3 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87ec3abf2374b039b6bcf69b8af7aaf996136643/secondary-legislation/pco-drafted/2022/270-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 October 2022: [Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edff4413ee4515277a5ff59a068e305969c8b0da))
+- 7 October 2022: [Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0f51deb9a9539a59ee6334d17b332122acce362))

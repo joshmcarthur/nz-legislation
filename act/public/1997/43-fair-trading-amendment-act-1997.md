@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 28 July 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 July 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2812ff67889e8084edd00b8ac0f96e2602b59097/act/public/1997/43-fair-trading-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2812ff67889e8084edd00b8ac0f96e2602b59097) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/947339c92db0bce0ef80f6a68364ce0d440d388c/act/public/1997/43-fair-trading-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f78b6e7bd4e5313ad45ea7e3e87b927cd8d5394e..ab0f380a68c2871dc0b2178c0f3a8145036e6ec5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d754498fc1eb9406ea901db21fb56957be261a5/act/public/1997/43-fair-trading-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d754498fc1eb9406ea901db21fb56957be261a5) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/333845538d63cf50d0c2a4e97276cf7ac63bfb4d/act/public/1997/43-fair-trading-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e44cc1ff7c3dabb4dd8da463ec0fd1f1aa3ed75..3460a71b375a4507018c1d341fbb677e52ed12d7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad3c006dc4171ce51f26d4193e0dce34f2ae2ad2))
+- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b63d7ab2ea8e165454864d61182a603f7a9a9615))

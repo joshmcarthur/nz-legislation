@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/631ec70371c89a924c35ebf4d9f75d8e593642b7/secondary-legislation/pco-drafted/2025/299-education-and-training-universal-college-of-learning-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7273fd277e997163aa6a4785a4c82fbfcb8adcfa/secondary-legislation/pco-drafted/2025/299-education-and-training-universal-college-of-learning-order-2025.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c45f85ddd1d25c385ee0e2f2fd0e0b4c6a8f0424/secondary-legislation/pco-drafted/2010/61-climate-change-prescribed-rate-of-interest-order-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc4f2c92e596ef9750f77226593aafe9975bd7bb/secondary-legislation/pco-drafted/2010/61-climate-change-prescribed-rate-of-interest-order-2010.md) | first version |  |

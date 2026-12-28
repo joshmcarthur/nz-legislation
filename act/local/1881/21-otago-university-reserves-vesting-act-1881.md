@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 September 1881 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 September 1881 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bc07cf185ac43b238282f388f11eaffcd85addf/act/local/1881/21-otago-university-reserves-vesting-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9bc07cf185ac43b238282f388f11eaffcd85addf) |  |
-| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06df3063ba864deed25e017a5806b1b072b01c77/act/local/1881/21-otago-university-reserves-vesting-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de3a58ac5935ada5f4c172836687a88f78efaf1e..dfb5a6deb7757b9d9a5529c7e7e7e3bdbed9e035) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/902e25c1b6d815e40b27c52074bf951459105cb1/act/local/1881/21-otago-university-reserves-vesting-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/902e25c1b6d815e40b27c52074bf951459105cb1) |  |
+| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66f0613b11488f36efe4c289a4560853c9625801/act/local/1881/21-otago-university-reserves-vesting-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f397f5f64cf34789bef33aca6769a806fa5509a..feaacecea2548c47ff7ccf6f380262e7408cc262) |

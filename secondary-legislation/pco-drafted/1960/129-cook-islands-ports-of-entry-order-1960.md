@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb18dbfe19c7c42a97fef490b6d174f3c3df5088/secondary-legislation/pco-drafted/1960/129-cook-islands-ports-of-entry-order-1960.md) | first version |  |
+| 2 September 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04564c727d05fdeb7c233d8c2a66826c22153190/secondary-legislation/pco-drafted/1960/129-cook-islands-ports-of-entry-order-1960.md) | first version |  |

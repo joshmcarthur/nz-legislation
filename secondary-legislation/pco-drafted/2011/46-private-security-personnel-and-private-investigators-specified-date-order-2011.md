@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a62f99f85f85e430c382de6a8ac2db3b78be8ac/secondary-legislation/pco-drafted/2011/46-private-security-personnel-and-private-investigators-specified-date-order-2011.md) | first version |  |
+| 14 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61ccdef16b20f102ea4eca1c4d7154202d24e3d3/secondary-legislation/pco-drafted/2011/46-private-security-personnel-and-private-investigators-specified-date-order-2011.md) | first version |  |

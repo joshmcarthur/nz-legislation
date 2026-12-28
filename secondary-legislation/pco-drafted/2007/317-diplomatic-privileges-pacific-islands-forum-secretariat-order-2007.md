@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a267de95be910cab8b97ae50684fb35c20af41/secondary-legislation/pco-drafted/2007/317-diplomatic-privileges-pacific-islands-forum-secretariat-order-2007.md) | first version |  |
+| 18 October 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1609af2790c09f00299df793cd67b04f8e12f6b/secondary-legislation/pco-drafted/2007/317-diplomatic-privileges-pacific-islands-forum-secretariat-order-2007.md) | first version |  |

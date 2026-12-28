@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fa620c8dea9669ea02160a405a7e02fbf672052/secondary-legislation/pco-drafted/2013/426-double-taxation-relief-malaysia-amendment-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e05fa4e7affb1436dafa50cfade5d1b9646b17fa/secondary-legislation/pco-drafted/2013/426-double-taxation-relief-malaysia-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2013: [Double Taxation Relief (Malaysia) Order 1976](../../../secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c2f42d2f6cb01a2bbf658c1231d64aeb22e2912))
+- 1 November 2013: [Double Taxation Relief (Malaysia) Order 1976](../../../secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdfd5c1f70b09564dffd37a5af6e1416b2d4db6c))

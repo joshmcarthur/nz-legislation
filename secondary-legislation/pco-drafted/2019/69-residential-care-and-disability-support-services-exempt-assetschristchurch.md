@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9e7323ec23ea7381087fb7717de2b201e66754c/secondary-legislation/pco-drafted/2019/69-residential-care-and-disability-support-services-exempt-assetschristchurch.md) | first version |  |
+| 1 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df23620217373fef19655802fab1a12489d9925f/secondary-legislation/pco-drafted/2019/69-residential-care-and-disability-support-services-exempt-assetschristchurch.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 April 2019: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee0af88c932195a8ec7dd508427ed13b349a3083))
+- 2 April 2019: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/642c67313daa659fc41c0d86011c967b5e41deb3))

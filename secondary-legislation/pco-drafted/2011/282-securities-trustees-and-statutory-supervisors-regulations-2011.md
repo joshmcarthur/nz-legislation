@@ -1,6 +1,6 @@
 # Securities Trustees and Statutory Supervisors Regulations 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e6ee15dba8e507f4ad5939b278e58d4272d35747/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/282/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5b1c3304b7a9c4af08ccf1a9398525414c3a0a34/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/282/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/282** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6ee15dba8e507f4ad5939b278e58d4272d35747/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) | first version |  |
+| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b1c3304b7a9c4af08ccf1a9398525414c3a0a34/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) | first version |  |

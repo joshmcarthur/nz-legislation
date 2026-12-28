@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a344199f2dba3e50c1f2e1c845c9e749e530ee10/secondary-legislation/pco-drafted/2009/84-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c937f1396e41e5ca7914eb4a1e5dc01e2472165b/secondary-legislation/pco-drafted/2009/84-intellectual-disability-compulsory-care-and-rehabilitation-amendment-act-2008.md) | first version |  |

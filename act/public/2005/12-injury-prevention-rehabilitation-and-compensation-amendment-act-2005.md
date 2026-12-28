@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../../../act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0de91d79d418b432a8dbdd8ed9a60fd454473c21/act/public/2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0de91d79d418b432a8dbdd8ed9a60fd454473c21) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df8187ff5847a4239bd533b261d1399b0ae3a668/act/public/2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a84a08e4c3daf8c320181a3e9e6ea6aa1b5eb12..a24fb50efcd11f1aa7e05d0154974a97706b0ce2) |
+| 3 September 2007 | [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../../../act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e135584cad844820e6ce204c38d8a7d43072186f/act/public/2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e135584cad844820e6ce204c38d8a7d43072186f) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bef52f81377381c37a078fa920b6d95bf808efcf/act/public/2005/12-injury-prevention-rehabilitation-and-compensation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/544246c4fe7326039e73d68a9b22d9ce030c558d..5b79ae8e269bf3b4306ab62a45a3620aeac3f1d7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e38f8fbb2347c4ea5d6f409d44f1f9c00d5fce49))
+- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69082dbe41858f95e197b81f651405fcb22d6d4d))

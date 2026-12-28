@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65aaeff2daf1794141ed038c4c9dadb58d8a95f3/secondary-legislation/pco-drafted/2012/177-community-work-centre-haszard-street-waihi-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96c814a33b7155c59563277e08e526c98f958270/secondary-legislation/pco-drafted/2012/177-community-work-centre-haszard-street-waihi-notice-2012.md) | first version |  |

@@ -1,6 +1,6 @@
 # COVID-19 Recovery (Fast-track Consenting) Referred Projects Amendment Order (No 3) 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a9a30ae87d1d86b6b74a7e75ba1e4193569fcb0a/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a485a5ab818ed81297bca5c2c87e5c434d28e6d4/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/11/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/11** · Ended on 8 July 2023. Not on `main` · Ministry for the Environment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a30ae87d1d86b6b74a7e75ba1e4193569fcb0a/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) | first version |  |
+| 8 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a485a5ab818ed81297bca5c2c87e5c434d28e6d4/11-covid-19-recovery-fast-track-consenting-referred-projects-amendment-order-no-3.md) | first version |  |

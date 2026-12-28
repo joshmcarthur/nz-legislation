@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e14ba40ad2063fda0fe9b4e7cb1c2746403992ac/secondary-legislation/pco-drafted/2015/113-auditor-amendment-regulations-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d793c4256b3d176e12049185d3ad22f7b638470f/secondary-legislation/pco-drafted/2015/113-auditor-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2015: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11a5cb5b841106cd4af2032c0f8ed1babaa1888e))
+- 1 July 2015: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a79a9e34cac6c762eb7e1bc363f741b2a4b61c4))

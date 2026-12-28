@@ -1,6 +1,6 @@
 # Fisheries (Southland and Sub-Antarctic Areas Amateur Fishing) Amendment Regulations 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e8d11843337b7f0d14cff6e2575172956ffda14/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/336/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/01b643015859532df3d4307692fc25b9dd39848a/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/336/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/336** · Ended on 1 February 2014. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e8d11843337b7f0d14cff6e2575172956ffda14/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) | first version |  |
+| 1 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01b643015859532df3d4307692fc25b9dd39848a/336-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-amendment.md) | first version |  |

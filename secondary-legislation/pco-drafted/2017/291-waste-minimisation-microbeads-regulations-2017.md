@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd383382ced718e7b2a850bd5903b6b6c1692e69/secondary-legislation/pco-drafted/2017/291-waste-minimisation-microbeads-regulations-2017.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cabaaae17ff9ac484093d762eeec4974b9fccec/secondary-legislation/pco-drafted/2017/291-waste-minimisation-microbeads-regulations-2017.md) | first version |  |

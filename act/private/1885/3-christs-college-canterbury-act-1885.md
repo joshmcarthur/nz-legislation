@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 September 1885 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 September 1885 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbf24de482d360285c43f5dce4d1ea69d467d655/act/private/1885/3-christs-college-canterbury-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fbf24de482d360285c43f5dce4d1ea69d467d655) |  |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1eeecd14285091e4c1716928721dfbeff3fe48bf/act/private/1885/3-christs-college-canterbury-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb86cf8f8a23a7ea00169ea5c9f1a420d7e5c851..aba73495c9284eec31260e10de9890267d3730df) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f07c47a3c24a613860737f75de59e61d48a3c59/act/private/1885/3-christs-college-canterbury-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f07c47a3c24a613860737f75de59e61d48a3c59) |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5048e7046285dbc277c9d615feb1b30046f3ff61/act/private/1885/3-christs-college-canterbury-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3bba4dec2ea1a6b36f05b41bd0f784bab2381a6a..25228200c533b1eb75c91db291b933e6ca9ef342) |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 September 1914 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 September 1914 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0950b27013b16d3099d188c9cb25a55a2f5c02ed/act/public/1914/19-imprisonment-for-debt-limitation-amendment-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0950b27013b16d3099d188c9cb25a55a2f5c02ed) |  |
-| 28 September 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44255e782e33aaf5175957174d7b7aaae60a5dbf/act/public/1914/19-imprisonment-for-debt-limitation-amendment-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9b115d1f111dbf7ad86d26b4dd22fe747664d9ce..11cfc16fdcd6aeeb0cf2c4bf1bb62992b3b771cf) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c967007a57770a7d0e922128380b0443fc821d4c/act/public/1914/19-imprisonment-for-debt-limitation-amendment-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c967007a57770a7d0e922128380b0443fc821d4c) |  |
+| 28 September 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e333595fcf0b5b0e8e6fd75d1e1f33d43f973e0e/act/public/1914/19-imprisonment-for-debt-limitation-amendment-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7986f06ad9cf6f3de96122f9cbb810715ec5e1c3..fdfde7de26b7d5f3a810c55905b2968fe1d564de) |

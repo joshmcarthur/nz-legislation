@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b087e2f9a02fedb1f823cacf10d0e87d866a77d2/act/private/1942/1-mina-tait-horton-estate-act-1942.md) | first version |  |
+| 28 August 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a341b369dc1a72450a8249917adbd6625672867b/act/private/1942/1-mina-tait-horton-estate-act-1942.md) | first version |  |

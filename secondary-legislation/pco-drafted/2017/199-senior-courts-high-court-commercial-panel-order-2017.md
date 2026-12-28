@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/977060898a2a98634bdbaf2b62d14e7615ebf306/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/977060898a2a98634bdbaf2b62d14e7615ebf306) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8faede609950d100969d2d5fc2e4f3230acd92b/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5e612864eb9eca1228d152b7075d70cda2b410b..518050805f2136cd31162a97777f4516b1e57168) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63e7a3eb9cfa98bba15718b58ebd5592c51b593e/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63e7a3eb9cfa98bba15718b58ebd5592c51b593e) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ee30effc4930a7035530f08dcccc2bc93660ab5/secondary-legislation/pco-drafted/2017/199-senior-courts-high-court-commercial-panel-order-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6cf86397e8f9992e61fd49254098dca89767406a..efcf46de229edbe2ddb5f71eb5cfb16458c096db) |

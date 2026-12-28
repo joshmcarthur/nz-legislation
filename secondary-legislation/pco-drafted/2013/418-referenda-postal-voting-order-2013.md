@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53dae72bcb706995cea3e6fb77952844f23305c2/secondary-legislation/pco-drafted/2013/418-referenda-postal-voting-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb931ba7cb10a6fcbff4bcd258206b41ce0b351/secondary-legislation/pco-drafted/2013/418-referenda-postal-voting-order-2013.md) | first version |  |

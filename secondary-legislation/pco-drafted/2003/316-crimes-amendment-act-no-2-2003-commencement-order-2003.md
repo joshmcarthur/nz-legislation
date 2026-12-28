@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69e57f7e42b80d1cb6dbd2db03f9b8eedfd87156/secondary-legislation/pco-drafted/2003/316-crimes-amendment-act-no-2-2003-commencement-order-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8333f21de1a2df4ce3b8bbd44a7b426942ed054/secondary-legislation/pco-drafted/2003/316-crimes-amendment-act-no-2-2003-commencement-order-2003.md) | first version |  |

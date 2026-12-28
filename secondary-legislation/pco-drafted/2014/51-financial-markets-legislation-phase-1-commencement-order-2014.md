@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96ac5a206372412b179ae5cc2bbe3fb6aa6d9316/secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md) | first version |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a6f72d8d26deee4a2f7983c93e4dc107bb3eb18/secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2014: [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cb85c05d2add99c292ce8b485a49f3640508aae))
+- 1 April 2014: [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94146b73917b3e3cb2193d6c4d3750973974c1f0))

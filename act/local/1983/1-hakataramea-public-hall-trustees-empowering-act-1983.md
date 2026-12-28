@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8c0d4a7d190a5fe769df32cefb8e8bf3cefc000/act/local/1983/1-hakataramea-public-hall-trustees-empowering-act-1983.md) | first version |  |
+| 4 May 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f30e6198ac2c4c56b9ea4931ce14fa48c122a344/act/local/1983/1-hakataramea-public-hall-trustees-empowering-act-1983.md) | first version |  |

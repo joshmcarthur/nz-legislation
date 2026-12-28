@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa41df02596bc67e151d06fe67b07b8021f656e0/secondary-legislation/pco-drafted/2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a2bdb465eae4fe73c3b5bda6b1005960a7996f/secondary-legislation/pco-drafted/2026/72-united-nations-sanctions-sudan-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2026: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4470109cc5847cb06fef8329720df7b2e0744796))
+- 7 May 2026: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99257e2883efd911ee161c0a062163f445f0f88b))

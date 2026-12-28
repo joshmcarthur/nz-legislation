@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 October 1906 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 October 1906 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14dccb4e8b0c8f3cecaffb6d709c66804ced4fdb/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14dccb4e8b0c8f3cecaffb6d709c66804ced4fdb) |  |
-| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d4523603e4098f5786dab9a7e8460026c7f4ddb/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac6ede3748e831c2318664d7d92ee101e494f6d1..9947d372e3f626808fc7b9d93ec9130e70e45631) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ebc36615eea390a4a8f5019fdc919416337e55b/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ebc36615eea390a4a8f5019fdc919416337e55b) |  |
+| 25 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1380310181d4c8c9d3325ce1d403f8bfeb1da3a/act/local/1906/17-thames-deep-levels-enabling-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a42ea46c9de7cc09f908e8b129012722b79c2834..6beae6058af085427c596c9a8eab44d3347b2596) |

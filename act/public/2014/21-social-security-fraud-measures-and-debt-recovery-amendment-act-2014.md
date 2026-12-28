@@ -1,6 +1,6 @@
 # Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c6463f7584749e7dedcc4c83d78662922c57b692/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/21/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f2fa29d267f6a2a54f838f61ea8ade688649037/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/21/en/latest/) · [All legislation](../../../README.md)
 
 **2014 No 21** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6463f7584749e7dedcc4c83d78662922c57b692/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f2fa29d267f6a2a54f838f61ea8ade688649037/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) | first version |  |

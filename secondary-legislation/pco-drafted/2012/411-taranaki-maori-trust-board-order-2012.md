@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f52f166fe7d24b51a1b347b1033905155fd866/secondary-legislation/pco-drafted/2012/411-taranaki-maori-trust-board-order-2012.md) | first version |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489c83bdb493a3be926d632ab0ead6d6fa02ce60/secondary-legislation/pco-drafted/2012/411-taranaki-maori-trust-board-order-2012.md) | first version |  |

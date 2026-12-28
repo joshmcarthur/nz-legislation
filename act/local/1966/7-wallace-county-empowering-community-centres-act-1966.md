@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a25e08280965c63a841fc7b1d1c4b40c396cc0/act/local/1966/7-wallace-county-empowering-community-centres-act-1966.md) | first version |  |
+| 13 August 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c14323c157e276b03144c34c1c63f1129d4aec4d/act/local/1966/7-wallace-county-empowering-community-centres-act-1966.md) | first version |  |

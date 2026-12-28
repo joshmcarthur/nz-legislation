@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d79bdb34e99946c54a0037f114e2358e8cb6a2a7/secondary-legislation/pco-drafted/2013/412-district-courts-and-high-court-criminal-fees-amendment-regulations-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71a0b952435f4521514593a40657a3113aec6e8c/secondary-legislation/pco-drafted/2013/412-district-courts-and-high-court-criminal-fees-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2013: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aa872e25fde5808ddc5827a7c498a2d9c553543))
+- 4 October 2013: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d281daa9d74b93e82e89cb76e3c282d4d2a27c0))

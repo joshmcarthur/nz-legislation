@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e90aa93c509723196f87729f0153876e482e909c/secondary-legislation/pco-drafted/2002/200-electricity-line-owners-commerce-commission-costs-levy-amendment-regulations.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d0fe8568e5d946634904c98b3d57a534c4f5eba/secondary-legislation/pco-drafted/2002/200-electricity-line-owners-commerce-commission-costs-levy-amendment-regulations.md) | first version |  |

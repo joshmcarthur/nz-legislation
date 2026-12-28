@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d534d76da584dd6650ad5a691e34a12bb05638e/act/public/2013/25-criminal-procedure-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f3dd2c27ee8d32250e0c1ee53df4d0d367e06ff/act/public/2013/25-criminal-procedure-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b80a2f2c9eefc19beda68add6fa6011e1d8d04f))
+- 1 July 2013: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f655b3749e40e220c247b02f7245a155ce98d08))

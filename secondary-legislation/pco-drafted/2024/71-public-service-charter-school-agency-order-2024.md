@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef6e65228132ed169a40b09e7e20cd35b57a456f/secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/994e75296505095a7802b8792a92a257e2be4ff9/secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56da6fce92452915f90f26de004df9f94e4491f6))
+- 1 July 2024: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a609738033f0013af774ac0e2dee6e3d135d2c4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c688667ffa3c1debfba0170b8577da023f11751f/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | first version |  |
+| 17 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f103634a69f410205a5928ae993c7ecedb96022f/act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | first version |  |

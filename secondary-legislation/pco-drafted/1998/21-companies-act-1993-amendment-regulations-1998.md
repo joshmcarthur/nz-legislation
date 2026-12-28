@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b44ae053ce6da9feea0b6a0375701944e52889f9/secondary-legislation/pco-drafted/1998/21-companies-act-1993-amendment-regulations-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ad9172aabb9cee684530a07f0af8080dee7aeb/secondary-legislation/pco-drafted/1998/21-companies-act-1993-amendment-regulations-1998.md) | first version |  |

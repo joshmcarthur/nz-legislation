@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6bce9207e16ac85bd339b2148e531e2e16d792f/act/public/1999/10-nuclear-test-ban-act-1999.md) | first version |  |
+| 28 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f7d332bc7539331aaf4eea7236d2aa2011588a4/act/public/1999/10-nuclear-test-ban-act-1999.md) | first version |  |

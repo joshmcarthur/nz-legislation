@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3638e9b4cf346eeffa7dd846541212c7be90453a/secondary-legislation/pco-drafted/2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43e5fb35df6d956ffb93b9122f41b87ed4c22a7/secondary-legislation/pco-drafted/2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md) | first version |  |
 
 ## What this law changed (3)
 
-- 19 January 2015: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66c2c53a13be453b6a3fd6c1d78a2f32c54654ed))
-- 1 April 2015: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d0c4a9feae9a8268e72ec6aad7d7fe298629f7d))
-- 1 January 2016: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1810f96efe26b851f350871030610362c47fea9))
+- 19 January 2015: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10016c6824ca1e0924de307eae3f608121e02726))
+- 1 April 2015: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/123bce9e68c277e010afbe62188059190892e857))
+- 1 January 2016: [Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/065aa77340bad1218721ae9fe91bc1d4b2e24899))

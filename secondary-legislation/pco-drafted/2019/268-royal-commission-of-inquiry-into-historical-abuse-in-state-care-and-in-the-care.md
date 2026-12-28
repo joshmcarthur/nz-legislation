@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d37941e1a192c4b382996965288d81dac7be031/secondary-legislation/pco-drafted/2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) | first version |  |
+| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ca061feedb7f9ac31baada5f0ea600912887bd9/secondary-legislation/pco-drafted/2019/268-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 November 2019: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd34a3f4be95f4ae94b0116207bcbc8b465b0aa7))
-- 18 June 2020: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b022189731fe707305de41aa0d4f00eb98b9379))
+- 15 November 2019: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/425afeb3e9ecc273a93c9ac3a89d4488c12a238c))
+- 18 June 2020: [Royal Commission of Inquiry into Historical Abuse in State Care and in the Care of Faith-based Institutions Order 2018](../../../secondary-legislation/pco-drafted/2018/223-royal-commission-of-inquiry-into-historical-abuse-in-state-care-and-in-the-care.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1a7beb2314d84a14ac220cbfca41e9f343e685f))

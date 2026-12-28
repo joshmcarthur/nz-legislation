@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2022 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aad8910edd65f8547c657761835d7603ad8b29a1/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aad8910edd65f8547c657761835d7603ad8b29a1) |  |
-| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8dfb96b15f2db7cb61216f202481cb0ea5f36b6/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3672ff662457de666f4d8e9581d48e41eb785c71..bf166758a2276deb3240c6a589a776e11d0664cc) |
+| 12 December 2022 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb69367ea2ab395956c1cdb909067c478956fa8b/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb69367ea2ab395956c1cdb909067c478956fa8b) |  |
+| 12 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45fb959a33faf1b13e91f50f649419493ed3cdb5/act/public/2022/76-te-rohe-o-rongokako-joint-redress-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1038531d1b7537fc18bd8fc974c99eadd8170588..5b21a003b40b063b19c17eab730b8956e3e60135) |

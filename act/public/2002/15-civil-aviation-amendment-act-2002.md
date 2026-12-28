@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 27 May 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 May 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Civil Aviation Amendment Act 2004](../../../act/public/2004/8-civil-aviation-amendment-act-2004.md)<br>[Civil Aviation Amendment Act (No 2) 2004](../../../act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5def9dfb22a600117a25f9795c2e15e5dc05705/act/public/2002/15-civil-aviation-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5def9dfb22a600117a25f9795c2e15e5dc05705) |  |
-| 27 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f6e4d1b85f0bcefeffe497d296b44bc26ced1e0/act/public/2002/15-civil-aviation-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a554a271d3a76287872fe3ffb46d4f7f321e80aa..fb03c0b29d79329c92f71b9c7fd646d875614b04) |
+| 3 September 2007 | [Civil Aviation Amendment Act 2004](../../../act/public/2004/8-civil-aviation-amendment-act-2004.md)<br>[Civil Aviation Amendment Act (No 2) 2004](../../../act/public/2004/95-civil-aviation-amendment-act-no-2-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/97848906310a24a552ab372adab554052f1e822c/act/public/2002/15-civil-aviation-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97848906310a24a552ab372adab554052f1e822c) |  |
+| 27 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/776fe039a3cfe6f5566065b60e211f220e305b1e/act/public/2002/15-civil-aviation-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc11bdacf241d7bf6136393e5eaef81683d0387b..f16e894e5e7558043bb863e8bc2656b117c739b2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c282b83a33de38af4e880d0cbcb86f28dd02d225))
+- 3 September 2007: [Aviation Crimes Act 1972](../../../act/public/1972/137-aviation-crimes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71b0119c2b9d7554a78bd17c6b5644dcd4f6e21a))

@@ -1,6 +1,6 @@
 # Motor Regulation Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a219021c24ca94c769085017ce565c00a425eb71/32-motor-regulation-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/32-motor-regulation-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b35ad0ed8aa9afd883871ac477db9791347246a3/32-motor-regulation-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/32-motor-regulation-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/32/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 32** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af6504dbc9375bf22eb5e0d390a25ee3cef3b309/act/public/1906/32-motor-regulation-act-1906.md) | first version |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9333a08ed6de1e386cc89f2bab17309bb45056f3/act/public/1906/32-motor-regulation-act-1906.md) | first version |  |

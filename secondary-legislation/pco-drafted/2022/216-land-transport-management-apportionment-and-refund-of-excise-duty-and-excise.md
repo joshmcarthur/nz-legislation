@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6926dafc02ddb47210d584bc45604b6d57a8d4e5/secondary-legislation/pco-drafted/2022/216-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |
+| 18 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba29398d21451ed76d3e4f4166916eb6b6d3473d/secondary-legislation/pco-drafted/2022/216-land-transport-management-apportionment-and-refund-of-excise-duty-and-excise.md) | first version |  |

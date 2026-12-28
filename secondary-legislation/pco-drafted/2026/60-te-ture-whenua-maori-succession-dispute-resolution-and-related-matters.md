@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58cf4bdbf8b0ee434199d1f0b6fd9d24fbd1dd28/secondary-legislation/pco-drafted/2026/60-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md) | first version |  |
+| 30 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b1074e8b2193372cc46752d427e038baaa086f7/secondary-legislation/pco-drafted/2026/60-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md) | first version |  |

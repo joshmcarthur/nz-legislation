@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b684e920e5fecb3fc7e7d89f53452b2ff46c7c12/secondary-legislation/pco-drafted/1954/13-the-queens-medal-for-champion-shots-of-the-air-forces-regulations-1954.md) | first version |  |
+| 1 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa867fb376343766f9ba83bfa572072d1470147/secondary-legislation/pco-drafted/1954/13-the-queens-medal-for-champion-shots-of-the-air-forces-regulations-1954.md) | first version |  |

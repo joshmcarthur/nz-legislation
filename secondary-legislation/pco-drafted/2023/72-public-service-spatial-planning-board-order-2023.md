@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bee414300571eac5e0c433d5122f5683b15df9b8/secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md) | first version |  |
+| 8 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/605acd72c0a48551db31de4f4c6ce02905bc5c5f/secondary-legislation/pco-drafted/2023/72-public-service-spatial-planning-board-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3946b10a401fcdd7510cb86fbdd2c10f40204bb8))
+- 1 July 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ea234d155934b72eebe17f6f25ac5b3bbc22528))

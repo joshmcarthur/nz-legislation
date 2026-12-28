@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be9a6e8b9191786c57f5d1e4f32767d478de5cc4/act/public/1989/119-abolition-of-the-death-penalty-act-1989.md) | first version |  |
+| 1 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cce5cc555aca5da32604c0c0e411acfe2e5c0cc/act/public/1989/119-abolition-of-the-death-penalty-act-1989.md) | first version |  |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba74f73339bb9a675f8a61c7610c14668524bb96))
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba74f73339bb9a675f8a61c7610c14668524bb96))
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba74f73339bb9a675f8a61c7610c14668524bb96))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))

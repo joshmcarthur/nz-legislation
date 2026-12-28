@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2df81bb38eec902294910c7455d2feb3e69033df/act/local/1972/1-wellington-harbour-board-reclamation-and-empowering-act-1972.md) | first version |  |
+| 30 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23fa8f33d0e1f5887ffba75beafaa5ea17bbb29a/act/local/1972/1-wellington-harbour-board-reclamation-and-empowering-act-1972.md) | first version |  |

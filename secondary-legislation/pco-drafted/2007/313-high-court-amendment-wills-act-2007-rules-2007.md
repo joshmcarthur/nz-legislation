@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbf7db19ce2fa5c34b2dbb1a73bc69e9bf1774be/secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e327dd170fdd64afb0febd0216e96a6b4ee18e0/secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md) | first version |  |

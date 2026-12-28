@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bc7ad009a3eec71f6524ea59eef4976b1dd8b98/secondary-legislation/pco-drafted/1990/76-telecommunications-network-operator-sky-network-television-limited-order-1990.md) | first version |  |
+| 6 April 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04b747b72e3838be75f894ec19746b785f820a2b/secondary-legislation/pco-drafted/1990/76-telecommunications-network-operator-sky-network-television-limited-order-1990.md) | first version |  |

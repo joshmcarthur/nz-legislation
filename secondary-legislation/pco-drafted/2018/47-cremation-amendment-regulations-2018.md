@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb4beacc5b446dfdda449620b541e2a9d9fc1ce2/secondary-legislation/pco-drafted/2018/47-cremation-amendment-regulations-2018.md) | first version |  |
+| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdd80aa1a541ee7dd5981247f3467dfbca08f42c/secondary-legislation/pco-drafted/2018/47-cremation-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 March 2018: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a7e6d9e65a6cae232d0498eb8c7153dbd9192f9))
+- 30 March 2018: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc2f20202bcf52361b9b0bf87848423bcd61d26c))

@@ -1,6 +1,6 @@
 # Social Security (Childcare Assistance) Amendment Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b8eb5c540d045d9560a486ee3558e942f9f85705/61-social-security-childcare-assistance-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/231e1d11c53658e6c2a0fd0aa23f93a496851811/61-social-security-childcare-assistance-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/61-social-security-childcare-assistance-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/61/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/61** · Ended on 1 April 2009. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8eb5c540d045d9560a486ee3558e942f9f85705/61-social-security-childcare-assistance-amendment-regulations-2007.md) | first version |  |
+| 1 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/231e1d11c53658e6c2a0fd0aa23f93a496851811/61-social-security-childcare-assistance-amendment-regulations-2007.md) | first version |  |

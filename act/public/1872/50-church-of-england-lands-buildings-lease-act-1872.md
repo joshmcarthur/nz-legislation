@@ -1,6 +1,6 @@
 # Church of England Lands Buildings Lease Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7548244b48451c243003d63d968125cd1cb77cf7/50-church-of-england-lands-buildings-lease-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/50-church-of-england-lands-buildings-lease-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/812f0a4929b6486f0969dd17f8acd50b53d1427c/50-church-of-england-lands-buildings-lease-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/50-church-of-england-lands-buildings-lease-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/50/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6641918235f8c51f586043ebba4e78ce4c1d38e7/act/public/1872/50-church-of-england-lands-buildings-lease-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b0904705636da9d0cf997a3489fef2b388a4780/act/public/1872/50-church-of-england-lands-buildings-lease-act-1872.md) | first version |  |

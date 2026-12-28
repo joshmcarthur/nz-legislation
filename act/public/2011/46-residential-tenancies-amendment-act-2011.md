@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 April 2014 | [Residential Tenancies Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/421-residential-tenancies-amendment-act-2011-commencement-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5b67ffb783c630ba417f4a6950f590106b5e0cd/act/public/2011/46-residential-tenancies-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5b67ffb783c630ba417f4a6950f590106b5e0cd) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2917771623a4b6ff7cbfccf5044d5b8e3dc7deef/act/public/2011/46-residential-tenancies-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8fe1175b119bceae75b7136f915080340f5f5aa9..e809daa4bfdf49d88fe10f550f99d530fa43bdd6) |
+| 14 April 2014 | [Residential Tenancies Amendment Act 2011 Commencement Order 2013](../../../secondary-legislation/pco-drafted/2013/421-residential-tenancies-amendment-act-2011-commencement-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bce83fc3efb7e06be7b28b4260cf6bfbc9fa7190/act/public/2011/46-residential-tenancies-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bce83fc3efb7e06be7b28b4260cf6bfbc9fa7190) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/099d936120092b79a52c42db1718e4cd3b80476a/act/public/2011/46-residential-tenancies-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2baad85996f5192ff65db4bbcd6ada7097c53e8c..8097713d6292fdd5c56ed97f4e7c800a8c16159d) |
 
 ## What this law changed (1)
 
-- 14 April 2014: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b010fb85b61e77cdf4dd7fcc03ccd42bf7397cf5))
+- 14 April 2014: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e18608884b7a0bd66535e43c9e0a1307be27cfb3))

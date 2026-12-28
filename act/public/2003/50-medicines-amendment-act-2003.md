@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 September 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 September 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/990440bac47a87eed5e76a04f020097260024449/act/public/2003/50-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/990440bac47a87eed5e76a04f020097260024449) |  |
-| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9fa7987c91e1f6c6c5fdcc0ac6fe6c9b027f450/act/public/2003/50-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcd1c90ca8aa6f69fb5c44105050fe0f79eaf743..d7115160ca0131170a33ef97d3052084d68663ae) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e3e09bc2db26839bc838efacff4c100ff984a94/act/public/2003/50-medicines-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4e3e09bc2db26839bc838efacff4c100ff984a94) |  |
+| 18 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7c597d05e1d845aec838668f51a45a9912aaa45/act/public/2003/50-medicines-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a708cdf4dcf0a3cb134fd6e58a775f606dda9489..c892b21c251395e48de993272f530428d7eccd7f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/789419d76cf176fb32df47afcc464c2d2abd1bff))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2191d369d089af72db77957d7ee51e9635f3e1))

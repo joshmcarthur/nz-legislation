@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87918119590ae56f44f690782dd28f936d4063d8/act/local/1997/1-west-coast-regional-council-loans-and-rates-validation-act-1997.md) | first version |  |
+| 25 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f66c66d530126115abab685119bc4ed359f1f05b/act/local/1997/1-west-coast-regional-council-loans-and-rates-validation-act-1997.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7feec15e6a3fd91eaebe848d25829b84f128f58d/act/public/1974/42-niue-constitution-act-1974.md) | first version |  |
+| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3bea9c3733ab5347a5f08f13bbbf0de0382e91b/act/public/1974/42-niue-constitution-act-1974.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ff184da5d5b4fc6ef3bd5227de6cbadcac152b/secondary-legislation/pco-drafted/2001/42-penal-institutions-rolleston-prison-notice-2001.md) | first version |  |
+| 23 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a50e457e6543bf948a94b4ece2f8c706557931b4/secondary-legislation/pco-drafted/2001/42-penal-institutions-rolleston-prison-notice-2001.md) | first version |  |

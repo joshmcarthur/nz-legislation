@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 12 October 1946 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 October 1946 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Bills of Exchange Amendment Act 1979](../../../act/public/1979/3-bills-of-exchange-amendment-act-1979.md)<br>[Local Restoration Polls Act 1990](../../../act/public/1990/4-local-restoration-polls-act-1990.md)<br>[Railway Safety and Corridor Management Act 1992](../../../act/public/1992/111-railway-safety-and-corridor-management-act-1992.md)<br>Local Election and Polls Act 1953 | [text](https://github.com/joshmcarthur/nz-legislation/blob/70e242ea37d4340d6c15074d0970ad9436fd3064/act/public/1946/40-statutes-amendment-act-1946.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70e242ea37d4340d6c15074d0970ad9436fd3064) |  |
-| 12 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16647162258641693852e4213bcd351a8770c0f1/act/public/1946/40-statutes-amendment-act-1946.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/587e51cbd4b36b9e48abff18c832c11bfc6c13c7..b71c909f5cd705f92c0896eba64fd397bf2c1d2f) |
+| 3 September 2007 | [Bills of Exchange Amendment Act 1979](../../../act/public/1979/3-bills-of-exchange-amendment-act-1979.md)<br>[Local Restoration Polls Act 1990](../../../act/public/1990/4-local-restoration-polls-act-1990.md)<br>[Railway Safety and Corridor Management Act 1992](../../../act/public/1992/111-railway-safety-and-corridor-management-act-1992.md)<br>Local Election and Polls Act 1953 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fe0a6e61c23f2b3f016e19042a791cc6d17eb08/act/public/1946/40-statutes-amendment-act-1946.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fe0a6e61c23f2b3f016e19042a791cc6d17eb08) |  |
+| 12 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11cb59f7253a4214c918a78079906a006f302f68/act/public/1946/40-statutes-amendment-act-1946.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45776dc22fd2e9bd6db3bf9111737441b0b79810..a2176c8e2bb2936dc43c097bba3036d7f0ced0f1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7c915da3c8a984d2b162bfa2a2545181681ec60))
+- 3 September 2007: [Bills of Exchange Act 1908](../../../act/public/1908/15-bills-of-exchange-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ff8525a812d7d63e57e7c66c774d08d0082b99e))

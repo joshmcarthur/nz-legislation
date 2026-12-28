@@ -1,6 +1,6 @@
 # Immigration and Public Works Loan Act 1873
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/de60575627e6f06981322f1c464bb3d67b0cc497/49-immigration-and-public-works-loan-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/49-immigration-and-public-works-loan-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aa37f191304e3d06f882516855e8cc9e997143be/49-immigration-and-public-works-loan-act-1873.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1873/49-immigration-and-public-works-loan-act-1873.md) · [Official version](https://www.legislation.govt.nz/act/public/1873/49/en/latest/) · [All legislation](../../../README.md)
 
 **1873 No 49** · Ended on 4 August 1908. Not on `main` · The Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de60575627e6f06981322f1c464bb3d67b0cc497/49-immigration-and-public-works-loan-act-1873.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa37f191304e3d06f882516855e8cc9e997143be/49-immigration-and-public-works-loan-act-1873.md) | first version |  |

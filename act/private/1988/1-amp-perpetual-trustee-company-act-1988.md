@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5021d34c7286000f66a0ce54deb0592448fa439/act/private/1988/1-amp-perpetual-trustee-company-act-1988.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2146f247b51dd7ee84348c690af80d98df97579d/act/private/1988/1-amp-perpetual-trustee-company-act-1988.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/698472c16d54a1e5761ad5a8065f2f1bbec389d3))
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/698472c16d54a1e5761ad5a8065f2f1bbec389d3))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c22022b5d034bf54c1ad666e63577b3dec7d8dc2))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c22022b5d034bf54c1ad666e63577b3dec7d8dc2))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 March 1987 and 16 April 2021. The changes in that time show as one.
+> There is no text between 20 March 1987 and 16 April 2021, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2021 | [Amendment of Statutes of the Order of New Zealand](../../../secondary-legislation/pco-drafted/2021/72-amendment-of-statutes-of-the-order-of-new-zealand.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0916867145ea0dabdc17f8a936dc501ee9da0f33/secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0916867145ea0dabdc17f8a936dc501ee9da0f33) |  |
-| 20 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b86ae9b055f536cfefa9983d19e511e89fbaeb/secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23dacb2ad27f266f226c179a9d1c0f0a5024ce5a..1781835f8dc5f4b557d81f7eb205e752c0a617d6) |
+| 16 April 2021 | [Amendment of Statutes of the Order of New Zealand](../../../secondary-legislation/pco-drafted/2021/72-amendment-of-statutes-of-the-order-of-new-zealand.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6c1cc4729c279a411054cb8a5d45dd9239f1862/secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6c1cc4729c279a411054cb8a5d45dd9239f1862) |  |
+| 20 March 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75472460291444b3586185a3a9fe393ae5d03c22/secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6b396394af6d4a31ea507393077e1541380b037..a1d3d9bbe80d7228c9cd72aada1f3ff8d30fdc86) |

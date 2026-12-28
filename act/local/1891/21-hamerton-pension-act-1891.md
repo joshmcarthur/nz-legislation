@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 September 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 September 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6e062bd3b95b3cfdbcbf40c2d1047056f6944cc/act/local/1891/21-hamerton-pension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6e062bd3b95b3cfdbcbf40c2d1047056f6944cc) |  |
-| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7375593ed5c9cdd366d26f12d1e4d465054d31c4/act/local/1891/21-hamerton-pension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56fa47188e65ad9203e3530ae74c7b3164b39fc3..f02dda66e00eda2d02e29da6451b9491b360562e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40fec547ed21d2dd5cdc374dc5acc49e69765592/act/local/1891/21-hamerton-pension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40fec547ed21d2dd5cdc374dc5acc49e69765592) |  |
+| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f006dd9f24b76594d6faabc8ee7eb0dcbc4213e/act/local/1891/21-hamerton-pension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6a99da3ce777b9746029c02c595ac83a88ff04d..c76b2e3ebf9475fa626c035a094ab824fc050450) |

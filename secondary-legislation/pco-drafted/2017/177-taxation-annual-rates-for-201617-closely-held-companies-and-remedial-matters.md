@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d686bee1b8448115c08f172a33208ab022b1ef7/secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) | first version |  |
+| 31 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cd069d4b53d0a99fbb35b586ff2e477bea2d70c/secondary-legislation/pco-drafted/2017/177-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md) | first version |  |

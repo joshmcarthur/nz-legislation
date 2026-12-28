@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f948055e28381f9c140785e9a0d567934fc43546/secondary-legislation/pco-drafted/2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md) | first version |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cd95d0151cd103aa2ac4b1951cfaccd360483c3/secondary-legislation/pco-drafted/2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 March 2022: [Biosecurity (Infringement Offences) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/953f00f9c60d3e3792ab361811b486321bdd0c14))
+- 25 March 2022: [Biosecurity (Infringement Offences) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de002943dcd049afd1caa60e9ca91ec8a538c183))

@@ -1,6 +1,6 @@
 # Road User Charges (Rates) Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dfd231db96b346f6ca32ee5b78cabcf6682ae688/243-road-user-charges-rates-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/243/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/959965f8d702bd97d553692961fadd85bcf07b63/243-road-user-charges-rates-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/243-road-user-charges-rates-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/243/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/243** · Ended on 1 August 2012. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfd231db96b346f6ca32ee5b78cabcf6682ae688/243-road-user-charges-rates-order-2010.md) | first version |  |
+| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/959965f8d702bd97d553692961fadd85bcf07b63/243-road-user-charges-rates-order-2010.md) | first version |  |

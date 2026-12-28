@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 11 October 1892 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 October 1892 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cefa25e1bba1ebbdf65b3457180bbcb87df4af48/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cefa25e1bba1ebbdf65b3457180bbcb87df4af48) |  |
-| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/154684db4b1405a2562386f1bf2c142ed3f6f632/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f60396a6384f05348e8d58dd9f3e2b08626f3fe..8c052fa04691983e418c2d9b784fb6118ae529cb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65980e21660fdf83cfd8b79ea615d5a2d833cb60/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65980e21660fdf83cfd8b79ea615d5a2d833cb60) |  |
+| 11 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dbd3352be35532fb484788a6bbe36aa564160f4/act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/92e7d3a7952b0566d300bf7851eb34deca247448..b58b16694a9de672e693573bf7233a40bc935a23) |

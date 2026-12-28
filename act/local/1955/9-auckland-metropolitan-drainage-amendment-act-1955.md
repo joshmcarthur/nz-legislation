@@ -1,6 +1,6 @@
 # Auckland Metropolitan Drainage Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1e6bb8440df51fae0af398de29f98be85220117/9-auckland-metropolitan-drainage-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1955/9-auckland-metropolitan-drainage-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/local/1955/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/407ed23045048aaa6d29a8e7d8e7aafb257dff49/9-auckland-metropolitan-drainage-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1955/9-auckland-metropolitan-drainage-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/local/1955/9/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64cb61a1305561c1fc581aed6c3963a800ad22ac/act/local/1955/9-auckland-metropolitan-drainage-amendment-act-1955.md) | first version |  |
+| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eee6729235fdf03ec1c3314102a3196ac5af7c12/act/local/1955/9-auckland-metropolitan-drainage-amendment-act-1955.md) | first version |  |

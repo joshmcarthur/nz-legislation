@@ -1,6 +1,6 @@
 # Securities Act (Genesis Energy Limited) Exemption Notice 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45ddb17f1af457bc0e8536fb65e1b19833a3c331/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fbb057d986bc7738aa95b38a5cb05a93ec1b96cf/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/87/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/87** · Ended on 1 January 2014. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ddb17f1af457bc0e8536fb65e1b19833a3c331/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) | first version |  |
+| 1 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbb057d986bc7738aa95b38a5cb05a93ec1b96cf/87-securities-act-genesis-energy-limited-exemption-notice-2011.md) | first version |  |

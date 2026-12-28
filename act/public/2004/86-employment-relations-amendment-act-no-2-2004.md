@@ -6,18 +6,18 @@
 
 ## 2 versions
 
-> There is no text between 28 October 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eed0245418b0c1263a5e3c0c6306bcde7975a5e2/act/public/2004/86-employment-relations-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eed0245418b0c1263a5e3c0c6306bcde7975a5e2) |  |
-| 28 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96b919074181ebec78e710de5e9167ea57457eee/act/public/2004/86-employment-relations-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25256128ca210ab065392a5f8bd69dd6f9e9f464..e8859ace85412b0521d025fd2122ac66a1083988) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a381ef34dfbc0d917d59943f3c98fb4bd0acd8a6/act/public/2004/86-employment-relations-amendment-act-no-2-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a381ef34dfbc0d917d59943f3c98fb4bd0acd8a6) |  |
+| 28 October 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/718efbc39451c3aa52182666d31c078512af7fa3/act/public/2004/86-employment-relations-amendment-act-no-2-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34f41b15351f28724bd62fce98c34dbfd031c9cf..afef0701b2ef198789c0ddaa74bd3b185e8aac6d) |
 
 ## What this law changed (6)
 
-- 25 January 2005: [Museum of New Zealand Te Papa Tongarewa Act 1992](../../../act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6846a6ced7fa82413887faecb08b3f246822729f))
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1da6aa5041a6c806fbb1d24cfc1aecc71ddafdd))
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03ea46eb1554f03968a93139ce2e6e42218fc046))
-- 3 September 2007: [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../../../act/public/2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3b797208a9a3a068e6a64557890d930d628bed0))
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fab1560a2faae669b538e4979d3445753e4599f))
+- 25 January 2005: [Museum of New Zealand Te Papa Tongarewa Act 1992](../../../act/public/1992/19-museum-of-new-zealand-te-papa-tongarewa-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66e474e7d744af14befcecf5a49816ca4a7ad2c8))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc11074ebc5272589baefbce7ac6a9b99aecdda))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e589f9266336feaa853aa403f3ec2f4467696dbb))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c42400fbcbd1f3a41fa9ed6aafb5d6e4be794810))
+- 3 September 2007: [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../../../act/public/2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72567f6e9086eb9c70f49fc06814865d788e9971))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))

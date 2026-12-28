@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfee57c974d0e3856853f1a49fd7d7fe1e54fb51/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bfee57c974d0e3856853f1a49fd7d7fe1e54fb51) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf1436e713ea687693d55dbb4573102bc7997b8a/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29ff537ba9979e00d5d5445f0f193b037a51c77e..9580af6aaebda168c68654d35f87bdae3bc15306) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d010b71d30c1674ab752b8f9ad1e0c5d17507d/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72d010b71d30c1674ab752b8f9ad1e0c5d17507d) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8f933b0135bff11d51a1cf07d2e8731cc45702f/act/public/2008/84-protection-of-personal-and-property-rights-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae31190a8e580bbcdff37b4b8deb6dc0dbe37385..ecc48c28b1083b045f9d7c7d5f9d524966963c83) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a4287e08ee7a60e94ad5159ea02457609a58510))
+- 18 May 2009: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4fb34f203c9aed513c40c9bc7b898e0eb4ec429))

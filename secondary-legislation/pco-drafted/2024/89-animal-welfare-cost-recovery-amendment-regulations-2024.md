@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c3990839a5f480bbd0984fd36996bfd5f433a3d/secondary-legislation/pco-drafted/2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edfffb92995a865d15542b94c9a2a62a3280cb09/secondary-legislation/pco-drafted/2024/89-animal-welfare-cost-recovery-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Animal Welfare (Cost Recovery) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a9c9a2a73e11531155a3680e186b6c6054dd288))
+- 1 July 2024: [Animal Welfare (Cost Recovery) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/89-animal-welfare-cost-recovery-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/697c0b5347cef8f620206f9c7d61786e4ee94065))

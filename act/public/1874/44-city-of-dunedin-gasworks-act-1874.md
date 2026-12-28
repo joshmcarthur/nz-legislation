@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 August 1874 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 August 1874 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/51c7817ad635a5488ccdd58e81250e5a6e38b789/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51c7817ad635a5488ccdd58e81250e5a6e38b789) |  |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/123a0f4b94dd58d0560116fc69d4d3337fddfbe5/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a659c04e3f2dc89ef9643674e84eae8d2a64df1..a1f50728bcc4d63d55defb269e3362273c1e8246) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cfb458fc442b2a692b5a45b39d077fa371f9362/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1cfb458fc442b2a692b5a45b39d077fa371f9362) |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01ae5c6fe0fc3cdd448106dc2a5ad30511d5d19f/act/public/1874/44-city-of-dunedin-gasworks-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11780c8e564a776272a13338325d259d17bf1b26..f80b26e6e94507a7a2bb7a464815a59882a9f6ec) |

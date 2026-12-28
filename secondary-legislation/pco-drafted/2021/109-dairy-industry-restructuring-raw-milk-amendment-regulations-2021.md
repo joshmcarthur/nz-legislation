@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b376aa2b3ff44d33ffbcba57b6fa9a7be1ed92c0/secondary-legislation/pco-drafted/2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md) | first version |  |
+| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd639fcf4dd58f902a7b537d2d02860067d33b24/secondary-legislation/pco-drafted/2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2021: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0466afe14cb34e5ae1ef6f83b1aea00d6286d199))
+- 1 June 2021: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2a855a48cd3fcbf40c337ee22033c1974ae361e))

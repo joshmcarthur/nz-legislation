@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bdc1b7a3acef429eaf712f07f91c5a45da1ea7b/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0bdc1b7a3acef429eaf712f07f91c5a45da1ea7b) |  |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7231a4a1d8fd8af25019efed38d0da62be36a913/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/984d7336de6dbebd1c29f7aa087c02f45b64683a..bf06b39b381a6c3926588489134877987ba8ddd3) |
+| 5 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/151d9be6ba7febbf8af316e5170a51a77f15ddb9/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/151d9be6ba7febbf8af316e5170a51a77f15ddb9) |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81a9ace083f53d8f21123e749c7aa93db2483d5c/act/public/2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1162cca0a6b9751ae3746d56c3e619e5146fbae3..10e9ee7a89c9a0207e10bad1f7aa43dd01a3fc68) |
 
 ## What this law changed (1)
 
-- 5 January 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3603895b156b28d90359270d9b7ad80470c42754))
+- 5 January 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a01ed29e467c67cfa04a0c2d557cc4c9f47fd847))

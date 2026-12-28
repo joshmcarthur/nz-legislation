@@ -1,6 +1,6 @@
 # Hawke's Bay Rivers Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f3a71369014f5d64374aa9c1082e93c315dbcff/30-hawkes-bay-rivers-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1910/30-hawkes-bay-rivers-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/local/1910/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a91739664b86f1cacc2c3acb6d9927d51897cd58/30-hawkes-bay-rivers-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1910/30-hawkes-bay-rivers-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/local/1910/30/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e86ed2b20c9b0dbf5d080987de21060980fead6b/act/local/1910/30-hawkes-bay-rivers-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6f3804ea572481ed2e99f639d93c36dae66ae78/act/local/1910/30-hawkes-bay-rivers-act-1910.md) | first version |  |

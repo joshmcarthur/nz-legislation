@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/231f2bc8a127b44fe81f251ec9881fe14c2157dd/secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md) | first version |  |
+| 1 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aa8222934f86aa0ffbf9d2dfefa44272d4c4cd1/secondary-legislation/pco-drafted/2010/394-high-court-amendment-rules-no-2-2010.md) | first version |  |

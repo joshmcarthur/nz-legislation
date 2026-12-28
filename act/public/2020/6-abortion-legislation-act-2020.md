@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c832d62f2335c8198d2a737f4627fcbcb635fcb/act/public/2020/6-abortion-legislation-act-2020.md) | first version |  |
+| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/225fbf2b98f01adde86bb9455452521dd3d06998/act/public/2020/6-abortion-legislation-act-2020.md) | first version |  |
 
 ## What this law changed (6)
 
-- 24 March 2020: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81fc1712e487604d52bba76507dbc956b9da4c16))
-- 24 March 2020: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e83bfa92f78152d6ea6e432cc31e4adbe5340bc))
-- 24 March 2020: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6668de7a5bc505101b53aa36824532ef52097e80))
-- 24 March 2020: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcd735ab4ddfc8d0eed3c619b7222b8f9a66b166))
-- 24 March 2020: [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc8279147fff26a13aaa7f9a77d6579248732d64))
-- 24 March 2020: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7469653905f7abf8b57708ddb7cfbdf8039a894))
+- 24 March 2020: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff065bd082c21e6040d3e95b739a723a48b763dc))
+- 24 March 2020: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/148d7e50f626f08185ef24e184c5baf05288df89))
+- 24 March 2020: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa6db31aa38c66fea407c416a83ad89e8a77f5a7))
+- 24 March 2020: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bac22663c609e56b312c68205049e367d607155f))
+- 24 March 2020: [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c048908cb17d65cafcc301ab0bc5718d526bcea4))
+- 24 March 2020: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc262188fa5f8ef5c51de7291cad268c19def5f7))

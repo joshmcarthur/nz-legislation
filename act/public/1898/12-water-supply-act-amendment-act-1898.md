@@ -1,6 +1,6 @@
 # Water-supply Act Amendment Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f21084bffe6b369d5ad5d7c8ae059f4c40a4e07b/12-water-supply-act-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/12-water-supply-act-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a12fd6180b02aab0da37029ffd399abfbfa10236/12-water-supply-act-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/12-water-supply-act-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/12/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8774da604b878ae1ed1ce0ffed3681379c0fd176/act/public/1898/12-water-supply-act-amendment-act-1898.md) | first version |  |
+| 28 October 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ef3ef7266c9b8a4828aea0471967d5b650f82ff/act/public/1898/12-water-supply-act-amendment-act-1898.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b75aafbadaf58d8ccd33b507d37d47ce884310e/secondary-legislation/pco-drafted/2016/76-hauraki-maori-trust-board-order-2016.md) | first version |  |
+| 4 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3810ba2c8a6bcfd7cfe5289b6d53fbaf085365b1/secondary-legislation/pco-drafted/2016/76-hauraki-maori-trust-board-order-2016.md) | first version |  |

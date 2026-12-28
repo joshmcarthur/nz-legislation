@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 20 August 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 August 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d95da180a2144401218e69e5583ec31f1ce31722/act/public/2003/45-crown-minerals-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d95da180a2144401218e69e5583ec31f1ce31722) |  |
-| 20 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/279f0599334dc580c1bd5b3631d648b41917d653/act/public/2003/45-crown-minerals-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37f58d57b80ed1f41a95b4a8448f856248dc2a89..536306a028317ab949582e5a54414acbee899cf6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa2ed083db9f129f664420e467fda7f2d6549b97/act/public/2003/45-crown-minerals-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa2ed083db9f129f664420e467fda7f2d6549b97) |  |
+| 20 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a94c359c0bca08e4e9b8d8f777e32bc89ca8c87/act/public/2003/45-crown-minerals-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ed778c8ed0e9dc09a626fff999ff8a9532b80c32..a4d32371f8f349f7df8618af6b6f982ffba04370) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/436efddfcad2546d7a080bb7161e574b8a7fcd9f))
+- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f1ec68b365e11f1ef818432afed2cde6424b1df))

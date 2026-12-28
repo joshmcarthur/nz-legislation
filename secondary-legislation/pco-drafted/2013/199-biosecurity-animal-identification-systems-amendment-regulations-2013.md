@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d9869af05cb1d3d914458242454cf521b6e5645/secondary-legislation/pco-drafted/2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/111075a3de958c7938aebbf9e68a05a6601611a6/secondary-legislation/pco-drafted/2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Biosecurity (Animal Identification Systems) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fc3e52d320cdf5b071cdb2e288bd9c45e190570))
+- 1 July 2013: [Biosecurity (Animal Identification Systems) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e84d360aebb4d42138852e8595af7279dbaf048d))

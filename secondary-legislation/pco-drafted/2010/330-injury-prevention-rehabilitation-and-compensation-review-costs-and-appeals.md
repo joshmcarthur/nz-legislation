@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba2dc028d4ae05efbaeb4ce1ef3f8ad3060e5601/secondary-legislation/pco-drafted/2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | first version |  |
+| 20 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03773b112fc99bdb7f705be1c5c947548045e2b0/secondary-legislation/pco-drafted/2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Accident Compensation (Review Costs and Appeals) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1356aa52079b4182734497dc88842307bbef57f))
+- 1 October 2010: [Accident Compensation (Review Costs and Appeals) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d996eb73098c5b91177dcc2480c0bfa088ea200a))

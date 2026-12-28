@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44b2fae314b6cc6466887034c6eac87fc5e082ca/secondary-legislation/pco-drafted/2025/104-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59323e1f37c457f87e54b3bbe7d9241c96f14aea/secondary-legislation/pco-drafted/2025/104-lawyers-and-conveyancers-act-disciplinary-tribunal-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7036fe5ec65444bb91cc55401948109693059dd7))
+- 1 July 2025: [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8701355dfe74fc3dc0f8344ef137620ae2326f95))

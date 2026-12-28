@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 October 1996 and 29 September 2015. The changes in that time show as one.
+> There is no text between 1 October 1996 and 29 September 2015, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2015 | [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04764bea8e7e2442056c65e355bdd36e1fd03862/secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04764bea8e7e2442056c65e355bdd36e1fd03862) |  |
-| 1 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/546e5b95cfe3d3074b684a7414471445025b8445/secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/533c2a2c574ca7cc37b7d0b21cded9fd71c549e4..0e8a4c1b1527aca99eae0735a677d848b5abde44) |
+| 29 September 2015 | [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](../../../secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5481de749b61cbb75236adc85e13f76d4cbc023/secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5481de749b61cbb75236adc85e13f76d4cbc023) |  |
+| 1 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfb73ab8a6cfb531dbb025ada01f7c04bd6c34ed/secondary-legislation/pco-drafted/1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/049b0b6012e06a3c41457d27fed594f737ae5375..8b04eae754ebda59d5e3e7d1c6e53de6f1022ad6) |

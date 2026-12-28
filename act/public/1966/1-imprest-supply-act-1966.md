@@ -1,6 +1,6 @@
 # Imprest Supply Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0a2db618d87b5f2738efeb17a7856c1e08755316/1-imprest-supply-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/1-imprest-supply-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b3319bd4208936614d48503ea7edfd54a9f0f32e/1-imprest-supply-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/1-imprest-supply-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/1/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/376ab47663c90e55d24b0e2df6b5fc788d945ab7/act/public/1966/1-imprest-supply-act-1966.md) | first version |  |
+| 27 June 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c40f84d2079a31da92563f5362535414e3003e79/act/public/1966/1-imprest-supply-act-1966.md) | first version |  |

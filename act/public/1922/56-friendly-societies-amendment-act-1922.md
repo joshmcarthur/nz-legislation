@@ -1,6 +1,6 @@
 # Friendly Societies Amendment Act 1922
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb26cf5fbc8da0bfb43a31d6fa0868d5c6098bf6/56-friendly-societies-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/56-friendly-societies-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/545e9a81a9b60c8b1f4e4fd72bbe40c5182394f9/56-friendly-societies-amendment-act-1922.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1922/56-friendly-societies-amendment-act-1922.md) · [Official version](https://www.legislation.govt.nz/act/public/1922/56/en/latest/) · [All legislation](../../../README.md)
 
 **1922 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9089e73dcc8dd73cc674025009ce18233e2ab36c/act/public/1922/56-friendly-societies-amendment-act-1922.md) | first version |  |
+| 31 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77835b57f6a60548837fd82824a3be615698a92e/act/public/1922/56-friendly-societies-amendment-act-1922.md) | first version |  |

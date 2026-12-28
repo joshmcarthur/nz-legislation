@@ -1,6 +1,6 @@
 # Fisheries Amendment Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/708c1e102db7c09fba7ccdbf57d67f36b0528398/77-fisheries-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/77-fisheries-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed75ea4a95dcb83320eb268b74d0fa9af282cc42/77-fisheries-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/77-fisheries-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/77/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3ef96eeb0e94091a5c6b57c27cccb48626d689/act/public/1956/77-fisheries-amendment-act-1956.md) | first version |  |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aacc7bffefd91bf3f4eb6ec9240311009d630d1f/act/public/1956/77-fisheries-amendment-act-1956.md) | first version |  |

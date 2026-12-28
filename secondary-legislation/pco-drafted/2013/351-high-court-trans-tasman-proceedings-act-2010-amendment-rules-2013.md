@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/671e40b0ac228c09c28232507d047e7099a60827/secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed3909cd97537c1c42417f3e99d6835e0b3667fa/secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |

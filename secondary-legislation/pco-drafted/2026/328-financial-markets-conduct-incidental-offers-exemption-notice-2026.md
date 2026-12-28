@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc1d62702a548551c4308bc9a19e4fb5caffe971/secondary-legislation/pco-drafted/2026/328-financial-markets-conduct-incidental-offers-exemption-notice-2026.md) | first version |  |
+| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98daed0d3b99eb0502abd92671ca6a2f30e8857f/secondary-legislation/pco-drafted/2026/328-financial-markets-conduct-incidental-offers-exemption-notice-2026.md) | first version |  |

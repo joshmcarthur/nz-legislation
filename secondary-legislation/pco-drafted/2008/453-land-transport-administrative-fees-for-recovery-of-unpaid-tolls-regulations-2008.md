@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86b59d1a4337149ec30997867ce5d62018f06ed5/secondary-legislation/pco-drafted/2008/453-land-transport-administrative-fees-for-recovery-of-unpaid-tolls-regulations-2008.md) | first version |  |
+| 17 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6540de906b55279671a317862de76601b110d9a/secondary-legislation/pco-drafted/2008/453-land-transport-administrative-fees-for-recovery-of-unpaid-tolls-regulations-2008.md) | first version |  |

@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1848aa4e5513d2bc7e68db91b88a41ba39e555f/act/public/1999/49-tokelau-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1848aa4e5513d2bc7e68db91b88a41ba39e555f) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c69d43599059fdc03cd5ea9e38f6d0668b7c0d/act/public/1999/49-tokelau-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f7aab0df102b7b3eed13ff21f5f6b0ca0eb4935..d90adf113b10e8be4c5d0bde4dd02f2b5b88ac2c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e22a6622afd3ade5af2891265e3330b4291196c/act/public/1999/49-tokelau-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e22a6622afd3ade5af2891265e3330b4291196c) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a42d963a0aecb2403e7a8f7311571f1229fba1d/act/public/1999/49-tokelau-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a9dbbc6445d368a0fbba7182b5e0a31e816caa0..e235de5e762797d638fd23318201f7b2d3b04ccf) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))
-- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0527ecbd9578428c84149bd5028d16405def317b))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc11074ebc5272589baefbce7ac6a9b99aecdda))
+- 3 September 2007: [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bec6dc377b0dcf17235730eae535323684d4fd25))

@@ -1,6 +1,6 @@
 # Marine Farming Amendment Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef07cd33e942f4360d7ae280d4e0207baf2e12fb/188-marine-farming-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/188-marine-farming-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/188/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/691eaabfcde882a672df1dc7434ea58cfeb42c2b/188-marine-farming-amendment-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/188-marine-farming-amendment-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/188/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 188** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81cd20ad40b2fb8279267b66d0eb5b37f8741e9c/act/public/1977/188-marine-farming-amendment-act-1977.md) | first version |  |
+| 23 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0c683f22a8880a8f800fb3125f486f7fa6296f3/act/public/1977/188-marine-farming-amendment-act-1977.md) | first version |  |

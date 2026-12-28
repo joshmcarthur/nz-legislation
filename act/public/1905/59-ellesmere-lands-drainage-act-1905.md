@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 October 1905 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 October 1905 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Finance Act (No. 2) 1936](../../../act/public/1936/36-finance-act-no-2-1936.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/54b9c09ba8342b13003d6ff0a13d666c50093d66/act/public/1905/59-ellesmere-lands-drainage-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54b9c09ba8342b13003d6ff0a13d666c50093d66) |  |
-| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d29ef0d8fa952dce2c5c4ed5f94763bb63027d46/act/public/1905/59-ellesmere-lands-drainage-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f4ce8a5afcf3fb126d3fbee76be9fadf2080ddf..392221139849d8e46f8fc65c32afab8f8c1f6453) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Finance Act (No. 2) 1936](../../../act/public/1936/36-finance-act-no-2-1936.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/406c207eeff7a45ac43cc1c6af1ad6483c191f08/act/public/1905/59-ellesmere-lands-drainage-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/406c207eeff7a45ac43cc1c6af1ad6483c191f08) |  |
+| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77ad4b6900f79b10e2cd1f4732f0bd649a8a2407/act/public/1905/59-ellesmere-lands-drainage-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8dd201ff617fef6e801dafbf9b55b511062b905..be1b5248026bd7e37bf6f0144f888ef886050532) |

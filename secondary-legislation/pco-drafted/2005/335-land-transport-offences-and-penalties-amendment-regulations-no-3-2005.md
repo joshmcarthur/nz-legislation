@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3dc1a5d8c6716b19e9248aca444202688f8735/secondary-legislation/pco-drafted/2005/335-land-transport-offences-and-penalties-amendment-regulations-no-3-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/116b660a0f2ae5fde2d8a375b14f86cfee287e24/secondary-legislation/pco-drafted/2005/335-land-transport-offences-and-penalties-amendment-regulations-no-3-2005.md) | first version |  |

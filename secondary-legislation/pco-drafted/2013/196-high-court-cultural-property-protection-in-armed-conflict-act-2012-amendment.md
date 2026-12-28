@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d00fcb51f82200ee86ad89edd7aad66998b3c2ab/secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fb35e90342e38309817b67510711c0357608969/secondary-legislation/pco-drafted/2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md) | first version |  |

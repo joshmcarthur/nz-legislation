@@ -1,6 +1,6 @@
 # Transport Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe9e2f9311d750ea25154e75cd7f794db3ede92c/105-transport-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/105-transport-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c9cae07f878d4d3401ac1fcaeda70656b9c01f2c/105-transport-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/105-transport-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/105/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aab94aa607993a7377f82596d56ddcd18e8d7b02/act/public/1959/105-transport-amendment-act-1959.md) | first version |  |
+| 23 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a964c0601927d65594cc4be73a9328436cf7cfd0/act/public/1959/105-transport-amendment-act-1959.md) | first version |  |

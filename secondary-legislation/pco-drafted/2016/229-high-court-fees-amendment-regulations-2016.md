@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e969e2ddf7dfa5416b9370a3e78f3fc0bf5e30b/secondary-legislation/pco-drafted/2016/229-high-court-fees-amendment-regulations-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22c87b32b0fc40649dae0cce3abcfb14bfbaa85c/secondary-legislation/pco-drafted/2016/229-high-court-fees-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2016: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e48f568054ad5fa4cc5064e7e4ecb04e87e6224))
+- 21 November 2016: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c41fa18793cceab23f036a16f519921c5d3657d2))

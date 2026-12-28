@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b635bcf9991b9e8309d15a5bfebf644538557e02/secondary-legislation/pco-drafted/2015/261-double-tax-agreements-samoa-order-2015.md) | first version |  |
+| 9 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5b66d1a489c36bba5b750146e5321b30c49ddd/secondary-legislation/pco-drafted/2015/261-double-tax-agreements-samoa-order-2015.md) | first version |  |

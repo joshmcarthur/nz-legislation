@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d953bc945240d885b04131cb1e6c7c0d2da75f/secondary-legislation/pco-drafted/2006/231-overseas-investment-amendment-regulations-no-2-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2419364358adcabc7d2169b78ed0e82261ead2cc/secondary-legislation/pco-drafted/2006/231-overseas-investment-amendment-regulations-no-2-2006.md) | first version |  |

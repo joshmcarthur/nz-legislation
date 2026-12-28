@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55d4268fc36a02af4c1fd6def00e12f734c2fe79/act/public/1954/58-reserves-and-other-lands-disposal-act-1954.md) | first version |  |
+| 19 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0842935e507c3412f2e173e0233b6c6e62997ae1/act/public/1954/58-reserves-and-other-lands-disposal-act-1954.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Otago Museum Act 1877](../../../act/local/1877/56-otago-museum-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6e1f4065c5d1a2eee5d5159237779b35c4b8e28))
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1920](../../../act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1104f085013c7b4e90e8d2c62bc190a345a09857))
+- 3 September 2007: [Otago Museum Act 1877](../../../act/local/1877/56-otago-museum-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c338c1b66e81913b1215f1d2f9c78a383438b370))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1920](../../../act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c8a7ff95a7a1108b1706db8a5cbf777b3fe676a))

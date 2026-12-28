@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9ad8ac6ab52e43c3d8079ec9bbed0153d9d7785/act/public/2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md) | first version |  |
+| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3259967f6601fe6a033d26ad9a1c268badc870f9/act/public/2024/32-resource-management-extended-duration-of-coastal-permits-for-marine-farms.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2024: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51504d9154310f4b2b12979ac9b642c5b7598d12))
+- 3 September 2024: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99e7bfee561dbc505ffd1d2913b2dec44fef6882))

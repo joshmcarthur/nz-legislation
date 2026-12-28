@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94fea32c3c69efc9363c396be484baf5ee163304/act/public/2026/35-redress-system-for-abuse-in-care-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/94fea32c3c69efc9363c396be484baf5ee163304) |  |
-| 30 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6b615431b6cf7fb81dda57a52e32d677c7f39b0/act/public/2026/35-redress-system-for-abuse-in-care-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0790e1f20c48cf81a2611042ec8d1826bf3a5fa..71bfb64abab5585627e5cc5a8d3432d9959e5346) |
+| 30 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d656bdd03e9ccc0523c1d0fea34816e5eec63926/act/public/2026/35-redress-system-for-abuse-in-care-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d656bdd03e9ccc0523c1d0fea34816e5eec63926) |  |
+| 30 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11b079113a5e5fa190efa85e166f5af0c073e7a9/act/public/2026/35-redress-system-for-abuse-in-care-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c7ad24f174c1989c920670ac967c23c094d7928..fca3acc39e1b34b8444d672aa64228d8e70e1c19) |

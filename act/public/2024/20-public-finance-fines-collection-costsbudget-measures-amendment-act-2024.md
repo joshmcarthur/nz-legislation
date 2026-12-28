@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/798c4051e0068235818da552a3b83d854628c898/act/public/2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd621fc94114c78fe112e84b63e06427adcbf77a/act/public/2024/20-public-finance-fines-collection-costsbudget-measures-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76be2606ad08a491e96ed18f4afa16e6a26d19eb))
+- 1 July 2024: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cb0bccb9c978bfe65297f4dce77c2478646307d))

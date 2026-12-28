@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 6 October 1899 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 October 1899 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e818dac156f196346df6bb157dcf98b74b339904/act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e818dac156f196346df6bb157dcf98b74b339904) |  |
-| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/122ba4713fa933d51c3f7ef22f6bd68364735cc4/act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/722c08ce7e680f102118205abad4e18f949d3298..8356d37983daba197a531f8d3c6b1102483765de) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a145c8f4e7c58b29b2a36fb7919588c6dc667c80/act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a145c8f4e7c58b29b2a36fb7919588c6dc667c80) |  |
+| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cac3b49bcc363a5ad6858c60df71ec7b6d8d9fc8/act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4ccf59e09336779d0b6d13df0e9da6b4a444eb3..ed7bea449572c45e1b61171423e66cda1a38de77) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Napier Harbour Board Amendment and Endowment Improvement Act 1887](../../../act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d009fd029aae72ad6517cfb8c342b46c5d7c8882))
+- 3 September 2007: [Napier Harbour Board Amendment and Endowment Improvement Act 1887](../../../act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fcc9ae404c48b7ee1ac04c1d1bc489a80b3c97f))

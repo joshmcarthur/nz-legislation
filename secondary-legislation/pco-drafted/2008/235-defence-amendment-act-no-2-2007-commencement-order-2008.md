@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a1a38aa12a829f85d1a7e4399b85c91f92c95fb/secondary-legislation/pco-drafted/2008/235-defence-amendment-act-no-2-2007-commencement-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94a2bd47e10fdba9516b8fb225f3166c54a9d576/secondary-legislation/pco-drafted/2008/235-defence-amendment-act-no-2-2007-commencement-order-2008.md) | first version |  |

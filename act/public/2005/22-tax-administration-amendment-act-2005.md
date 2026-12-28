@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5df7e6f8560138c3fced5b90faeea84b7a58641/act/public/2005/22-tax-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a5df7e6f8560138c3fced5b90faeea84b7a58641) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10f41e4d583687d59178b572b98ddaa45dbb6c6a/act/public/2005/22-tax-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa4cdb63a359fbdd7fa5308e5a888be1cba6c70e..db7e1b40e82d96ae5f614a5a3cb6a06f37931ebd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd8dbbda974d9b06f17c70907fc9bae45ae2df78/act/public/2005/22-tax-administration-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd8dbbda974d9b06f17c70907fc9bae45ae2df78) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c3ea2d53fabdafef7e192ef5250925ccf4abd1f/act/public/2005/22-tax-administration-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ee35d0057ff5adf9ada4807f19a4e613a127bb7..86220a9cf39a0d056a2a8ff00b28a20529943eaa) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))

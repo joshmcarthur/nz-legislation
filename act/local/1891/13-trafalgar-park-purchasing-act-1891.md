@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 September 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 September 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e0e4c01ba78159dc79493798092f1ae6a0132eb/act/local/1891/13-trafalgar-park-purchasing-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e0e4c01ba78159dc79493798092f1ae6a0132eb) |  |
-| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb02ac94a655893fe66b3b58b88204d5d05d69ad/act/local/1891/13-trafalgar-park-purchasing-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/783841db002d9fa578087ddcf383f4a27401d062..b6bbc97c2ff98a6b1a6ff849c49d0933bf85a254) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b24531bad7dc45f11acd67e805ecdf5857bdcb7/act/local/1891/13-trafalgar-park-purchasing-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b24531bad7dc45f11acd67e805ecdf5857bdcb7) |  |
+| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac8f04fad5c41b25d957369a847afa99fb8d15a6/act/local/1891/13-trafalgar-park-purchasing-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d9725ebdb00f5f562657f04ed28d5030268d331..85559a85afeef228487ce9ce37d0b2adad7eee39) |

@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 25 May 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 May 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Commerce Amendment Act 2001 Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/64-commerce-amendment-act-2001-commencement-order-2002.md)<br>[Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bdcbd055ab62874949ded60327550a53392a609/act/public/2001/32-commerce-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bdcbd055ab62874949ded60327550a53392a609) |  |
-| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76b36d4f04f2884972d93e634b4f7fcecbd640cf/act/public/2001/32-commerce-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98f2ffefab880d2a2f24aaef864b923cb1aa652d..a1bc79f68ac6dffa3b38fa83b3dea04fffbae850) |
+| 3 September 2007 | [Commerce Amendment Act 2001 Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/64-commerce-amendment-act-2001-commencement-order-2002.md)<br>[Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eed939c7a43cfb269e6ba0f08efeb602036f582/act/public/2001/32-commerce-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2eed939c7a43cfb269e6ba0f08efeb602036f582) |  |
+| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac00a53aed7bee96433b3c0f04f408dd67160126/act/public/2001/32-commerce-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7f5143e5c1647805cb5bc9cd277a71ee98a6efd..07d850ce8acbf503af57b0b3b85e2c688ccda76b) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1da6aa5041a6c806fbb1d24cfc1aecc71ddafdd))
-- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3176185bb2012541aa3134e0660e2ba8aebd2f8c))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e589f9266336feaa853aa403f3ec2f4467696dbb))
+- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3efd55e1454977f249e3e17b0ba15fe8ad457616))

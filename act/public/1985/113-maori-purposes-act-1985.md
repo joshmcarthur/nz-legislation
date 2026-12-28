@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed80c80496e35b58d95ae6fcf808c32d0f6e5b89/act/public/1985/113-maori-purposes-act-1985.md) | first version |  |
+| 30 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/736904b54ec037f75aa065a81f6c59a228307144/act/public/1985/113-maori-purposes-act-1985.md) | first version |  |

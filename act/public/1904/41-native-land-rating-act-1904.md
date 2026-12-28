@@ -1,6 +1,6 @@
 # Native Land Rating Act 1904
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/60096b9e25a8183f0e730b3ce05662967db8091b/41-native-land-rating-act-1904.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1904/41-native-land-rating-act-1904.md) · [Official version](https://www.legislation.govt.nz/act/public/1904/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bb7d6874caaf6721272f1f4da0a1d9ed958032f/41-native-land-rating-act-1904.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1904/41-native-land-rating-act-1904.md) · [Official version](https://www.legislation.govt.nz/act/public/1904/41/en/latest/) · [All legislation](../../../README.md)
 
 **1904 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0bd17806de7b4c515af7ba5d30d3b32defcee01/act/public/1904/41-native-land-rating-act-1904.md) | first version |  |
+| 8 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f108b612c5fdee4ab54de6f7b0db0c02d6db70b/act/public/1904/41-native-land-rating-act-1904.md) | first version |  |

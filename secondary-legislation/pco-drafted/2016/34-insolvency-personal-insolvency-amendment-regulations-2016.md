@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31a8ffaf59d74322d0be0930417426f8b75df562/secondary-legislation/pco-drafted/2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md) | first version |  |
+| 22 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1af733044f085ffa36a931f2f3ffb5a7db8b825b/secondary-legislation/pco-drafted/2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 March 2016: [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/008a91054700cae4a089c9ec0ed6d7d5af9ca634))
+- 24 March 2016: [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12bbcebc188e4c8cd5a14d3c9823548d9229df0e))

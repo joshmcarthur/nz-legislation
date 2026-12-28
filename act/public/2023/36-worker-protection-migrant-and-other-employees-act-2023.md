@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9928614dbff27388e6cee64c6d739dbcefdc809/act/public/2023/36-worker-protection-migrant-and-other-employees-act-2023.md) | first version |  |
+| 6 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3d6fe696a3fcb0570e4a43cb2ac34073a03677f/act/public/2023/36-worker-protection-migrant-and-other-employees-act-2023.md) | first version |  |
 
 ## What this law changed (4)
 
-- 6 January 2024: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30bcbaf743affa1c3072aa5a11ac0ed8c8b2ecb0))
-- 6 January 2024: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cf8c8b8c4dcdff060bffb6923d140f728129e03))
-- 6 January 2024: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfa94b7bf2ee55aa8c97ac37d4e255a513692121))
-- 6 January 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b10bb0e42057882fa4960794f868decadbeb89c6))
+- 6 January 2024: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6686f5c8e4cb2d1511d0c98e16c180ba82b4478))
+- 6 January 2024: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1da536f5c6c4df10331680b14aa6b5c8cfe37cc7))
+- 6 January 2024: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6081256e6c5c4268b68e91c66fa5f31b5865d42b))
+- 6 January 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d999139378950452773f7090e1542daecbb034f))

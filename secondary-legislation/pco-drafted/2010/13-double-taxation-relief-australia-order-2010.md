@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af509904f1abecfb192380a63445c4ced4996beb/secondary-legislation/pco-drafted/2010/13-double-taxation-relief-australia-order-2010.md) | first version |  |
+| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8f2d86131cc41e68c6035f67ea13a5f4ca048da/secondary-legislation/pco-drafted/2010/13-double-taxation-relief-australia-order-2010.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 27 July 2007 and 9 January 2015. The changes in that time show as one.
+> There is no text between 27 July 2007 and 9 January 2015, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 January 2015 | [Submarine Cables and Pipelines Protection (Tui Area Development) Amendment Order 2014](../../../secondary-legislation/pco-drafted/2014/379-submarine-cables-and-pipelines-protection-tui-area-development-amendment-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/29ee434b58aed910fc9cd4473b3f13f061ae86d2/secondary-legislation/pco-drafted/2007/201-submarine-cables-and-pipelines-protection-tui-area-development-order-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29ee434b58aed910fc9cd4473b3f13f061ae86d2) |  |
-| 27 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/039ac849371e182a771359cb5f50524d06101ef9/secondary-legislation/pco-drafted/2007/201-submarine-cables-and-pipelines-protection-tui-area-development-order-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d8a5bad3565945e9f9db2bb10d9be5dde3b2ccd..95a26f37c0b16b97e245ec6d98d65e1cc1e968cf) |
+| 9 January 2015 | [Submarine Cables and Pipelines Protection (Tui Area Development) Amendment Order 2014](../../../secondary-legislation/pco-drafted/2014/379-submarine-cables-and-pipelines-protection-tui-area-development-amendment-order.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/82f7e4dba33ec5388676d81908b1e02831a247da/secondary-legislation/pco-drafted/2007/201-submarine-cables-and-pipelines-protection-tui-area-development-order-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82f7e4dba33ec5388676d81908b1e02831a247da) |  |
+| 27 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b71a5bacbd9cd1912c31ac611f8d4d06191739a1/secondary-legislation/pco-drafted/2007/201-submarine-cables-and-pipelines-protection-tui-area-development-order-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94a565483dd4a500949ee0fe6db146d01a486aaf..3dc3caae7f761ff779b9baa70a44fd2f92dcdde8) |

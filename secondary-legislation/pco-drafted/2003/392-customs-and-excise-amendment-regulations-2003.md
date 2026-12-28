@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c193392136f9d6e75a1e1f0f8954dbf2a970bbc/secondary-legislation/pco-drafted/2003/392-customs-and-excise-amendment-regulations-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6710462add44d72e09d0bce2d74ad2ee809dc11a/secondary-legislation/pco-drafted/2003/392-customs-and-excise-amendment-regulations-2003.md) | first version |  |

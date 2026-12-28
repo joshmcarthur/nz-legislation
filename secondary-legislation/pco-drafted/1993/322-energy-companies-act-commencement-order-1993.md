@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/175e85c3685d0347eea421a4c8d20f0cb3f2f241/secondary-legislation/pco-drafted/1993/322-energy-companies-act-commencement-order-1993.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b52df825f987341da23271047738515e301703c/secondary-legislation/pco-drafted/1993/322-energy-companies-act-commencement-order-1993.md) | first version |  |

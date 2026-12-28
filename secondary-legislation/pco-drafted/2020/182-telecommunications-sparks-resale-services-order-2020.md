@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a901f35316be85f0c097adc583c09a610268663e/secondary-legislation/pco-drafted/2020/182-telecommunications-sparks-resale-services-order-2020.md) | first version |  |
+| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2ccec889ff40256e7a118d8c5f79dedcc4f4d82/secondary-legislation/pco-drafted/2020/182-telecommunications-sparks-resale-services-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2020: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a794d38934d54a74c4934d194d756ed9d3ee72ec))
+- 3 September 2020: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d96bd5b222c04e49a0bb4979a8bd632aafbc24d6))

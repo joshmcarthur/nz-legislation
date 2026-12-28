@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ba61fc2530a50f0e4c5da981982485c87d4331/secondary-legislation/pco-drafted/2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5fd54b0b676d1392f2ae52f54cf41d3f63a1c38/secondary-legislation/pco-drafted/2026/269-social-security-cash-asset-exemptionbonus-payments-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 October 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67a58ac0925d6c79c83995acaf32795a360894e1))
+- 20 October 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b36b278503d6c1cee112b6f0759bd13213193ea3))

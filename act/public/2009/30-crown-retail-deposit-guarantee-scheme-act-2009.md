@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/638ac91d95f0be9de0a4501e8bfb43351ef9d045/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/638ac91d95f0be9de0a4501e8bfb43351ef9d045) |  |
-| 12 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a8647a6ee7ab35bb0493ca42b7e74871911acd3/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c56e091fc8d4b20bdf56cea15bfa8a88dc1a742..ff6e59eae09599a7ed305c5cedf1b49d15b9b8b9) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca5330f905d3f8803cad2a38bdd1e7f204e32957/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca5330f905d3f8803cad2a38bdd1e7f204e32957) |  |
+| 12 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a3e671c2a3a227cc5bf0c26f3e2b10f2ce20663/act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/317622729a315e14cd5efebe9bfe7d9893f534c9..85d033b3d776f8d405e257b51846133765c37a22) |
 
 ## What this law changed (1)
 
-- 13 September 2009: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecfabc3531369456ccb12241c84f4c46f6ab6420))
+- 13 September 2009: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b11d712035105a9e5f906f9fd8a4e9fb2527376))

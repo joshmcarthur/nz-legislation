@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b5288362af667416bbb7b2a2314e4ebde37b657/act/public/2001/34-fishing-industry-board-repeal-act-2001.md) | first version |  |
+| 25 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2e4e8f054e652203e033935a709d4de50fee189/act/public/2001/34-fishing-industry-board-repeal-act-2001.md) | first version |  |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/155aae9df9e78cc321014424ad1d8dcbe63292d2))
-- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6661d6b14c9338954b8e44c191ae9ec1861fcc49))
-- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73fbd2799647c4dc1ffa42766ae71bde5da9b96e))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348cd8c638be5910269a627e3aaaf28100fe82cd))
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a386cef82082a955343db86512666faefa71f4))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e22d2cb0dc7d8629ff2f3ec5fd51e12b1ca232d4))
+- 3 September 2007: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2114ff5ff3d0adf7e1a2e7d510740c4d16c20fd7))
+- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/794f7ecfccb8c315be11cf60bce89ecff65cda6f))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c813d6c2a171ad27e5c10c3b8142010f274f129))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd342beb9e1fba7d787a278696e9537297bcf551))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f47236bd13002c353d6937cc97794c7d12896d79/secondary-legislation/pco-drafted/2014/340-takeovers-code-approval-amendment-regulations-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68aa23c671303614127c4226236e90868bd44dc1/secondary-legislation/pco-drafted/2014/340-takeovers-code-approval-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2014: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/810b9e9056e9f47b1e6c3dfb6ed88ab1d21e20cc))
+- 1 December 2014: [Takeovers Regulations 2000](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/388f2e1d7c1ed88e937963f16517e9694aefcd93))

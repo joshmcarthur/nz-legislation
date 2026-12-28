@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 August 1886 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 August 1886 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5cc1ce5c2c755857e660cb7048734ec20d4d8e5/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5cc1ce5c2c755857e660cb7048734ec20d4d8e5) |  |
-| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c94dbe9c4b58cfed6b75471a14d8d224a74769e4/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/782a7b625ee4e46bef6c3d06d397e1895dfafe75..39da688f49270b2586ee1e7db7a56c6877a3ee00) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3f6b751ee400db0365ed559a10ce30c998814d9/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d3f6b751ee400db0365ed559a10ce30c998814d9) |  |
+| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fa8cb544ff9c620630d43071ee5c3e64a269020/act/local/1886/8-hakateramea-racecourse-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c978518cca6b28dfcf74c482fca979f1379e066c..b3b4e41a6cef1ccdb58958a09826ce21270533f4) |

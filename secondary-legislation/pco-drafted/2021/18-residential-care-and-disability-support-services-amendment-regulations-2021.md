@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4684a885c53112cb539d0f64e1151ee942882a92/secondary-legislation/pco-drafted/2021/18-residential-care-and-disability-support-services-amendment-regulations-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfdca3248885c3d58ea5600729a0e45736b5e13b/secondary-legislation/pco-drafted/2021/18-residential-care-and-disability-support-services-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2021: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75886006ca8a35faf854bbbe844776fac08d9199))
+- 1 April 2021: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d092efc73880adc545b40d1699ed25941d426fd7))

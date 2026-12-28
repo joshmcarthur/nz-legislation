@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity—MercyAscot Hospitals) Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/55e627fffdef55f311cae698e7f3b3278fe4d3a1/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/119/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/83c911fd422d8621b615f6fd457f901b4be29480/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/119/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/119** · Ended on 9 April 2014. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e627fffdef55f311cae698e7f3b3278fe4d3a1/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) | first version |  |
+| 9 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c911fd422d8621b615f6fd457f901b4be29480/119-health-practitioners-quality-assurance-activitymercyascot-hospitals-notice-2009.md) | first version |  |

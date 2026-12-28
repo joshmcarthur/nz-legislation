@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60e35000a77051d4337e6ac16e1c59087886f84d/secondary-legislation/pco-drafted/2024/101-family-courts-fees-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09ef17c3632b2965817cdecde72b59db68dd19b5/secondary-legislation/pco-drafted/2024/101-family-courts-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Family Court (Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8df61405e5c244e236d58b67dbe0ba416705f83))
+- 1 July 2024: [Family Court (Fees) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/88-family-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1b3af6ad1183cda0bf70686b80f10f90f50409b))

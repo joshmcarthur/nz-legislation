@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e1f492200ad1900d8210ebe3c7b41281e715ac2/secondary-legislation/pco-drafted/2024/221-evidence-declaration-of-australian-court-notice-2024.md) | first version |  |
+| 24 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c98a7da94233da75bd5aa6e28cdb48a91886369a/secondary-legislation/pco-drafted/2024/221-evidence-declaration-of-australian-court-notice-2024.md) | first version |  |

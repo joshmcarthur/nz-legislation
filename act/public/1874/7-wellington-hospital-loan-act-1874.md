@@ -1,6 +1,6 @@
 # Wellington Hospital Loan Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46cbb2d62de01a76228fadd712043382fdfe9c07/7-wellington-hospital-loan-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/7-wellington-hospital-loan-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/12bf5569d776c4869a07da2c03a275867fccad88/7-wellington-hospital-loan-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/7-wellington-hospital-loan-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/7/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30d6450fbf134e92f8172ff757b671d1577474de/act/public/1874/7-wellington-hospital-loan-act-1874.md) | first version |  |
+| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bfb20afef9f763641e3bc82b8af66524c5b8eb0/act/public/1874/7-wellington-hospital-loan-act-1874.md) | first version |  |

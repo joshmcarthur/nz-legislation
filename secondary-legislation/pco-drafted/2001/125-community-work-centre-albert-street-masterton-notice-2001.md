@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d987ca6916af67de55227d8a841a5d1834491f9/secondary-legislation/pco-drafted/2001/125-community-work-centre-albert-street-masterton-notice-2001.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f280838d974b6fc82853034296232c229afca73/secondary-legislation/pco-drafted/2001/125-community-work-centre-albert-street-masterton-notice-2001.md) | first version |  |

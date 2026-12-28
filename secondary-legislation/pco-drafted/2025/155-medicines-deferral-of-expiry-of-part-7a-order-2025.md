@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d52ff655a73efb7d6d6c1c71326936a18c269be/secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md) | first version |  |
+| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a9da63ba9504c26e614bd4a074a5e6362625eb/secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2025: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86e9633014555a7ee9b483b2a20a95fe0e1c5e1d))
+- 29 September 2025: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13cc1df19485813677f2248e04044fb493007803))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7fb3192d7e1db737a0fa7633386fe4b20aa9ea2/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | first version |  |
+| 8 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0f1d9362ee9b18a2911338a8448a9581747ed92/act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | first version |  |

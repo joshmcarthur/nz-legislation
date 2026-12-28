@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e386d36f69b5ec81f0e95c9d50da51cd99a4e44/secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | first version |  |
+| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2502dc5bfa184bd0a76af15bdeb0f8ccfdf469f3/secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2019: [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../../../act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d01bb6342e09f14114caa7301cbc7010bc82d61e))
+- 1 October 2019: [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../../../act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17092f20fcf93d8ffefc997ae2ed8c3354e3bb90))

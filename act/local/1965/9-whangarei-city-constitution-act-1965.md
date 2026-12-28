@@ -1,6 +1,6 @@
 # Whangarei City Constitution Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/026e788b33f979095c12897f25b418dd8ad1184a/9-whangarei-city-constitution-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/9-whangarei-city-constitution-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b2cbe15ca2f2a8ecd9c71d8d5a9e26e3a30f73f8/9-whangarei-city-constitution-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1965/9-whangarei-city-constitution-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/local/1965/9/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203c75887ca16a2a23b8ca982f36da1c70e34a34/act/local/1965/9-whangarei-city-constitution-act-1965.md) | first version |  |
+| 1 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74f87787fc85831af20fc6840de093c817af361c/act/local/1965/9-whangarei-city-constitution-act-1965.md) | first version |  |

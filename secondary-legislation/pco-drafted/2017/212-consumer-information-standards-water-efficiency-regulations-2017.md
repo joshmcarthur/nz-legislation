@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/040a4c9cf3d5d7351d54c4baa1b89663c4a87098/secondary-legislation/pco-drafted/2017/212-consumer-information-standards-water-efficiency-regulations-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95d2bca288b2081574dc12239d23c91cd48c0c80/secondary-legislation/pco-drafted/2017/212-consumer-information-standards-water-efficiency-regulations-2017.md) | first version |  |

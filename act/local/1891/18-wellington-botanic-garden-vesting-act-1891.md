@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 September 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 September 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a4c05b90ba26f76041fa63345fed25b271a454b/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a4c05b90ba26f76041fa63345fed25b271a454b) |  |
-| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/981de63ea76a74c96b392acef2ff4aeabe3e69a0/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c7bf3f6c75b9078e8c48a1f6ce4743e80a46fb3..d26657581708742de9bb1c7bf9f337d950e2ff71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/798f93eea9ba7a0e1b80676aee64f9c5781c69b5/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/798f93eea9ba7a0e1b80676aee64f9c5781c69b5) |  |
+| 21 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5edebc6f5d842885b2fac91f86ca5d0f08cd330d/act/local/1891/18-wellington-botanic-garden-vesting-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05e58f1c5de9da3d26b195978dfdc58cc99fedd7..2e80adf899d7e4c658c193bcc4d8f4aa04c0c23e) |

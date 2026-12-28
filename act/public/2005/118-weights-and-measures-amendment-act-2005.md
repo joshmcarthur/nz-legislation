@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9d765e59733254302f97e5525c673fe1e93e50/act/public/2005/118-weights-and-measures-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b9d765e59733254302f97e5525c673fe1e93e50) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d0bab20f57f79a0d92b29d0665eecca451a70bc/act/public/2005/118-weights-and-measures-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ee358ac5c57820997a990c2921f37280e6e1754..a271eec3f6e1f197560ef3ba8ea66c457eab7307) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfe8700dce9082a536910715ce6d422de4709306/act/public/2005/118-weights-and-measures-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bfe8700dce9082a536910715ce6d422de4709306) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b9f4e81daf7e77c698f0c1ec7b43749d9606b4d/act/public/2005/118-weights-and-measures-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c94307d674e7ce4a6578f3f2035a42e187923023..c8951e4516e163cf40aa5635a2f49191289765a7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9999ed96727cb5690026933ceccc092f89fed93))
+- 3 September 2007: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f9f687ebcc964fd3b58ed49aa821477fdeffef))

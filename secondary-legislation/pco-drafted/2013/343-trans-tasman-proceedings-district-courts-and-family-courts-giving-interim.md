@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/551e97592deb8c6a51c870bfa915eb6067918b4d/secondary-legislation/pco-drafted/2013/343-trans-tasman-proceedings-district-courts-and-family-courts-giving-interim.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ce5277181f0af4a20134a8390f2ed24afe7c43e/secondary-legislation/pco-drafted/2013/343-trans-tasman-proceedings-district-courts-and-family-courts-giving-interim.md) | first version |  |

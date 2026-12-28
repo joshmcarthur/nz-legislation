@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d72d4155639e172bd6fbeaa2d11ad2733eaa4580/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d72d4155639e172bd6fbeaa2d11ad2733eaa4580) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03c52818f95d80e202924398c98c2f2cd5db6136/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da8a34cd9cf1d2480c626b700386a7d848697f95..8bf8f587c7beaf01fa47a26b1ad4b37d55d84bac) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91dc6b9458a57c6bc3e86eeec8dd33074de5f410/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91dc6b9458a57c6bc3e86eeec8dd33074de5f410) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8173f392b4f8a9957f04b1b101ab9b958f50655d/act/public/1999/43-oaths-and-declarations-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/18570c004a558983de9f98c86fb884d8b974bddd..9cd39487de72182ef9f943a576b6ae7203ac830d) |

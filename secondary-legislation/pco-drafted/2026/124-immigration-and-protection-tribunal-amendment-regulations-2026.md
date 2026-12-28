@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18a2e69525dea33c90fa8dd4e8204c7bac00970/secondary-legislation/pco-drafted/2026/124-immigration-and-protection-tribunal-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec455663f9aea308fe12deaa552c85b11787fbe1/secondary-legislation/pco-drafted/2026/124-immigration-and-protection-tribunal-amendment-regulations-2026.md) | first version |  |

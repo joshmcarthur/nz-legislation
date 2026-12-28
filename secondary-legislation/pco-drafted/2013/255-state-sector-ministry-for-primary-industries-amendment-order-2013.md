@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48f7466b9984af7a4ca46e5ed70ba4bceeb37eb7/secondary-legislation/pco-drafted/2013/255-state-sector-ministry-for-primary-industries-amendment-order-2013.md) | first version |  |
+| 10 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bbd6d64c7472e7c4aae88b31b5c59b2ca417c31/secondary-legislation/pco-drafted/2013/255-state-sector-ministry-for-primary-industries-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2013: [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c9bcdbc8a3da464f56869f2ca679c34b5eb68c2))
+- 30 June 2013: [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc8d29e1bdc6c61415ab87673fd07e23d0035110))

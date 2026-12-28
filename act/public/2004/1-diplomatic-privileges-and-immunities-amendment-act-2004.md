@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 1 March 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 March 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa9c145e65aed254030057b2254d9d3b2ccd2195/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa9c145e65aed254030057b2254d9d3b2ccd2195) |  |
-| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d68d3dd304a7d81cea19922483bf776e1c7da5/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b959354fbaeb260d89b0ed78701bed962d5dbfd..4f7790c8dda9447534480dbc2029d4492900bb41) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dae1d9dc1b4dc4e6512385cb69ac0a7965f21f4/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7dae1d9dc1b4dc4e6512385cb69ac0a7965f21f4) |  |
+| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fc09bdc03b7a82348d9e2282ead3b3ffb8ae6de/act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5d6d5b9f6bf637d56bda851996d5dfac45eb21a..697d6f3ca3e42c551d0be3a8f00ff724fddc9897) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95d5413b99846fbdc248b5e542c3c058c0de1c03))
+- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9131ac5722513fd8df0cd51c683bc0f5c4dfb574))

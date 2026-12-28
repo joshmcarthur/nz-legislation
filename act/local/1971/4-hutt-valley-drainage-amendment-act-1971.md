@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 20 August 1971 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 August 1971 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9a80eabcd175acbd05a70d2b419efcc79bd0519/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9a80eabcd175acbd05a70d2b419efcc79bd0519) |  |
-| 20 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbdf0e2c620d8003854cc4ef7216eda2633448ac/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d7ef8160f4b278aa4b3e4e879c68ddc0d99c34a..14a86337ec36d85c04bca1d3d142f6c8fbe80014) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e345e24061ba80e7f69649fed38a4dda6d982c/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52e345e24061ba80e7f69649fed38a4dda6d982c) |  |
+| 20 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68e085d7f89185d8b2395db6b30262005a8db62b/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c7a73adf57660ba992262f3385454e5f23b2625..ab597857dd9275912e64259839176c63db623010) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hutt Valley Drainage Act 1967](../../../act/local/1967/3-hutt-valley-drainage-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3b5749938915ad772fe9f54abb8886d7ca76b6c))
+- 3 September 2007: [Hutt Valley Drainage Act 1967](../../../act/local/1967/3-hutt-valley-drainage-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b652f885f584ec8a035aa63af5edf0a8cfae4ee))

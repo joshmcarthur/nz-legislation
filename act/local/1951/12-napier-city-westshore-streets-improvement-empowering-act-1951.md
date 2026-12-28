@@ -1,6 +1,6 @@
 # Napier City (Westshore Streets Improvement) Empowering Act 1951
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4bc9ed7c0be2b612be6ba7984754209b708129e/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/68dc6322f5079a2f413f7ca345b40d28bf24b6d3/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/12/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/516145e0fcccade8cec0c23eb07d9c655e409ddf/act/local/1951/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) | first version |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3558b12a9ca4c041309ab35c1d5a18bb182cd24/act/local/1951/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) | first version |  |

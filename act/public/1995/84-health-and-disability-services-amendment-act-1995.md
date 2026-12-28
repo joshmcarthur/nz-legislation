@@ -6,17 +6,17 @@
 
 ## 2 versions
 
-> There is no text between 15 December 1995 and 3 September 2007. The changes in that time show as one.
+> There is no text between 15 December 1995 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Health and Disability Services Amendment Act 1998](../../../act/public/1998/74-health-and-disability-services-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eda8e79b52a305fa87b39072480dc654d2916af/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8eda8e79b52a305fa87b39072480dc654d2916af) |  |
-| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bff8ee954a5c2079ab17c9a005bb31976bb39b2/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f0037c0d2a4d5e4fae73f17d29481c261b74ad69..6dafa883efdb4038fd1f4a1cfc385a3b24226a22) |
+| 3 September 2007 | [Health and Disability Services Amendment Act 1998](../../../act/public/1998/74-health-and-disability-services-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8b1ae5451484fef211a64fc56015e21854978c4/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8b1ae5451484fef211a64fc56015e21854978c4) |  |
+| 15 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abe7afd64d7e49db974a76def3753539cdafc402/act/public/1995/84-health-and-disability-services-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00f7988faa1ac21ffb39fb8ef5cbbe2784d26410..1f2ce3e636f43aee885f547cbf0eda590ef64035) |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
-- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d86870caeaf54aae666b82300bac2d8371ed9b97))
-- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf3802818fcbfa3a9c0345bc70cbbdd459e24552))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/656d915792721c20e36a6754b2cbbb67e8ee4123))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))
+- 3 September 2007: [Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fda39be9c02d16b5b600fb6cc874534012ca897a))
+- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/002a3dc4f21abe3767a367670fe0502355747c40))

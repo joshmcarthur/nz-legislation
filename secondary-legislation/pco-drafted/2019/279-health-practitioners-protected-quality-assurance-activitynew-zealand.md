@@ -1,6 +1,6 @@
 # Health Practitioners (Protected Quality Assurance Activity—New Zealand Orthopaedic Association Practice Visit Programme) Notice 2019
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2b885cbe985c2e237338bc492057da8f0fe8d1ac/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/279/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1396abe6d6d7f867d407d68011d045e3cae0a0c1/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/279/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2019/279** · Ended on 22 November 2024. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b885cbe985c2e237338bc492057da8f0fe8d1ac/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) | first version |  |
+| 22 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1396abe6d6d7f867d407d68011d045e3cae0a0c1/279-health-practitioners-protected-quality-assurance-activitynew-zealand.md) | first version |  |

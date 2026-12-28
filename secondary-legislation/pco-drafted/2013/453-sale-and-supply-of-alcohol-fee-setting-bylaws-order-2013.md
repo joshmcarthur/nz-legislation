@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d9177b25847c54a84e4c419dd911d46fcc77d26/secondary-legislation/pco-drafted/2013/453-sale-and-supply-of-alcohol-fee-setting-bylaws-order-2013.md) | first version |  |
+| 18 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bc114e3d2ea692006f1fdab8dc88ed0845f645f/secondary-legislation/pco-drafted/2013/453-sale-and-supply-of-alcohol-fee-setting-bylaws-order-2013.md) | first version |  |

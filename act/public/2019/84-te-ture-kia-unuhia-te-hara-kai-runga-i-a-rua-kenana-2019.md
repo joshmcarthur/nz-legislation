@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ba395b5057880ad340b559654db1daf7c2ed5ad/act/public/2019/84-te-ture-kia-unuhia-te-hara-kai-runga-i-a-rua-kenana-2019.md) | first version |  |
+| 21 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3ea42622dde31d9e35809e9f0cca69168117137/act/public/2019/84-te-ture-kia-unuhia-te-hara-kai-runga-i-a-rua-kenana-2019.md) | first version |  |

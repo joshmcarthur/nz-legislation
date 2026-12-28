@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/612259c487521205cb302fbec3de09320f303fd7/secondary-legislation/pco-drafted/2019/276-copyright-marrakesh-treaty-implementation-amendment-act-2019-commencement-order.md) | first version |  |
+| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4201c33941c55c6a327a8cfa3b0b64139a73809d/secondary-legislation/pco-drafted/2019/276-copyright-marrakesh-treaty-implementation-amendment-act-2019-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 January 2020: [Copyright (Marrakesh Treaty Implementation) Amendment Act 2019](../../../act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaf96fc2dfb65a3633269e253c4c21f2b804911e))
+- 4 January 2020: [Copyright (Marrakesh Treaty Implementation) Amendment Act 2019](../../../act/public/2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f55e98b8ec6ca6817575e1c1eb2e46c3b4cbe231))

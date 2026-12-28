@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2d3466ccf5966525aba69ea55d8238ad4ac30ad/act/public/2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md) | first version |  |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da8071ba7257509c7a3d48f776a3456b489530ed/act/public/2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (2)
 
-- 13 December 2016: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4a39ae74a68e0e597a2da8e67beaa7102ddbe04))
-- 13 December 2016: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e00c55bfab6af2ced7dd5915f863e5839d71004))
+- 13 December 2016: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03dfa4dfbe905fa650ca22718f40b4469b454ba0))
+- 13 December 2016: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/783f027f350ce02fd979db5ef7553691cff9172a))

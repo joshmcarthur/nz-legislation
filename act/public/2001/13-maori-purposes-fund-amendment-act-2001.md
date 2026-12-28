@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 10 April 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 April 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18de53242c8dce43d3c4b6a121b8484857714b7/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d18de53242c8dce43d3c4b6a121b8484857714b7) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9425076ca6a0cb66dda3d79efc615d7e5196f1cd/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d068cf07f7f1f5105eb8bb660df83e80242a96b9..6573df6ff52167d7b21c98ccd142bf6d2d6d0835) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f606574ce584110677a57a54a2e8f8cd8217634/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f606574ce584110677a57a54a2e8f8cd8217634) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04741b8f8039994c1123bc6ab1ffc204db3c50eb/act/public/2001/13-maori-purposes-fund-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9bf6469dca5e1427761a262fa931e91d8cc2176b..8edc80e76564ad7c08fd246eba5729d3198be0bb) |
 
 ## What this law changed (1)
 
-- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9de272d60dbc1ee16bf94c0a26c8e52ee4817c41))
+- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f565ee9bbdd6085877fb6ae0ef639fb95c7514e5))

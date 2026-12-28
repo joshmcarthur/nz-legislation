@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d72dc61712f2c6267ad0fc5554ea561434ac2897/secondary-legislation/pco-drafted/2013/193-cultural-property-protection-in-armed-conflict-convention-emblem-regulations.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37f9f0cd24eda9031beb4fa05e082e16eccbde43/secondary-legislation/pco-drafted/2013/193-cultural-property-protection-in-armed-conflict-convention-emblem-regulations.md) | first version |  |

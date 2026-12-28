@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/148740760c0e16cfd65a9bf391990dc49a49b0a0/secondary-legislation/pco-drafted/1993/183-education-aotearoa-institute-order-1993.md) | first version |  |
+| 25 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0dc7704cd92a8b16b71fae740348e8a82a922b1/secondary-legislation/pco-drafted/1993/183-education-aotearoa-institute-order-1993.md) | first version |  |

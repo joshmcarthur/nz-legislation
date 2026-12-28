@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d8a6db0a06376cf2b9e4b4873bae51a8dcea700/act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md) | first version |  |
+| 17 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5a5d2baa1dc6680c70544137005013f699aa65e/act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 December 2018: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e48c84ccd38cfcffa0e7c9c571c070c77f4a5ce7))
-- 18 December 2018: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c1aa8da490b5c3d3755437083a29afb81265f69))
+- 18 December 2018: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e7cdacfc12c585b699531218e4b647b8d542315))
+- 18 December 2018: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad74c575ecb79748cb5a568ae4cdd3449830238c))

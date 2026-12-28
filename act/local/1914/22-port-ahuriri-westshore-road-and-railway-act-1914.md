@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 5 November 1914 and 3 September 2007. The changes in that time show as one.
+> There is no text between 5 November 1914 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915](../../../act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0544f67fcadc5398bf432a68c59510c034f7f401/act/local/1914/22-port-ahuriri-westshore-road-and-railway-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0544f67fcadc5398bf432a68c59510c034f7f401) |  |
-| 5 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60093733f28627a5697219461378b173ceb0c796/act/local/1914/22-port-ahuriri-westshore-road-and-railway-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2b17d56a140e646a11c2c7694bc8c88b61bb9fa..1abac457d85e110922fa6368c730f9acca7c41d3) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves and Other Lands Disposal and Public Bodies Empowering Act 1915](../../../act/public/1915/68-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1915.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4df15ff81067ae986da7e1d59b4dda3a37ee8fe/act/local/1914/22-port-ahuriri-westshore-road-and-railway-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4df15ff81067ae986da7e1d59b4dda3a37ee8fe) |  |
+| 5 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ffa940df8af3e2dc1fae9cb0a4428ae89fd49c/act/local/1914/22-port-ahuriri-westshore-road-and-railway-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b70b1070dbbc5539dee993837aac0e93b062d1bb..029eb5205d7fb1246679bff8557fb0e2025c0f8f) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d12fe40291bd0d6de31ea9318d08647ce6628fa5/act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md) | first version |  |
+| 12 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31ca16898683bb9e3a5a4b2a4cccc212c4ce402/act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 March 2021: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80155b9e2fb60cb5fb941467e84bc0070940df52))
-- 15 March 2021: [Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46ba3ff0e4420155ea07790512fcbaecd6ca4aa5))
+- 15 March 2021: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b6da3c5fcc5b35cfb2cebd9aa7d9f3f0f529af2))
+- 15 March 2021: [Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/863e56ba0b973e411b20e3be68df072f4911dc70))

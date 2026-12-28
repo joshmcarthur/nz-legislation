@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d945258c6fbc0968065ddcd983f1efde3fb9bc33/act/public/2006/91-summary-proceedings-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d945258c6fbc0968065ddcd983f1efde3fb9bc33) |  |
-| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e9207149a8affabb4a864afc7fb2b4dc224c94a/act/public/2006/91-summary-proceedings-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49eb5370351cf200b646f7e94f635adc6a880b3a..d5883c3a9eae9484e4bd4615da4e45b189190fcd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9d18282bb208aba391b834cd763feecf617f9b8/act/public/2006/91-summary-proceedings-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9d18282bb208aba391b834cd763feecf617f9b8) |  |
+| 18 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3691dfb16d1af7c0a77f7cd9372922f1fef54f65/act/public/2006/91-summary-proceedings-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/798d4cb6192dd8c10ba28dc1f40e32bfc55b952e..683618d016b094fb4f2d9b1e30393602788e7b8a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))

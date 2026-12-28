@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7709f8b393e37d389b93a0615eb1dda945bc370/secondary-legislation/pco-drafted/1999/334-high-court-amendment-rules-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f25cdf17b867869c2520f5fa151e444d4e683ec8/secondary-legislation/pco-drafted/1999/334-high-court-amendment-rules-1999.md) | first version |  |

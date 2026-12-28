@@ -1,6 +1,6 @@
 # Financial Advisers (Personalised Digital Advice) Exemption Amendment Notice 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a57c28c204387d01d9fbf7ec51d339b7bfd26048/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0e22e8db64334cb443f6ea8033531b5c1819491/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/30/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/30** · Ended on 15 March 2021. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a57c28c204387d01d9fbf7ec51d339b7bfd26048/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) | first version |  |
+| 15 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0e22e8db64334cb443f6ea8033531b5c1819491/30-financial-advisers-personalised-digital-advice-exemption-amendment-notice-2021.md) | first version |  |

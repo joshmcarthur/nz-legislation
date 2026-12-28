@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2552cca9ccb1e0b81839977a3bd1f19861067fd/secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e76a186dab619c297c764b5ce2b8205670bb37/secondary-legislation/pco-drafted/2003/250-social-workers-registration-act-commencement-order-2003.md) | first version |  |

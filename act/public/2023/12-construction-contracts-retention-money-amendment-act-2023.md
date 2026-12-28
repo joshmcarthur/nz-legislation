@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0018f288f15403f74daa2412848c327398ecbf81/act/public/2023/12-construction-contracts-retention-money-amendment-act-2023.md) | first version |  |
+| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01837f3b3f784c9c10b8410e758c5c263a819967/act/public/2023/12-construction-contracts-retention-money-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (2)
 
-- 5 October 2023: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e0c2fb55ed2ef2294441e98091a408843914dfa))
-- 5 October 2023: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4bf6b2d1bdb2a7c79a85178ce3195ddb36204ad9))
+- 5 October 2023: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab0332005f7eb32f4641130aff29ed73f5400d5b))
+- 5 October 2023: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/457f559819f71a67b7e4a24fa6791c67d7650f5d))

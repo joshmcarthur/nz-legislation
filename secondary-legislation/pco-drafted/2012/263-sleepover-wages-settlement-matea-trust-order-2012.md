@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Matea Trust) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1b3c1b060a7cf3b963a8ca27048e3be25e976f53/263-sleepover-wages-settlement-matea-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/263-sleepover-wages-settlement-matea-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/263/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00bdc31cb8fb3c90e638a37cc68940fe3f8f4bf7/263-sleepover-wages-settlement-matea-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/263-sleepover-wages-settlement-matea-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/263/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/263** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b3c1b060a7cf3b963a8ca27048e3be25e976f53/263-sleepover-wages-settlement-matea-trust-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00bdc31cb8fb3c90e638a37cc68940fe3f8f4bf7/263-sleepover-wages-settlement-matea-trust-order-2012.md) | first version |  |

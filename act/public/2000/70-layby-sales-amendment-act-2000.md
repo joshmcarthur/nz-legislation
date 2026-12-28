@@ -1,6 +1,6 @@
 # Layby Sales Amendment Act 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/618e5dfc7d3eacb2e63404e7cdada19aadd0e22f/70-layby-sales-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/70-layby-sales-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/17075b90cc84d373aa7b168aafe711871e05f7d4/70-layby-sales-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/70-layby-sales-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/70/en/latest/) · [All legislation](../../../README.md)
 
 **2000 No 70** · Ended on 17 June 2014. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/618e5dfc7d3eacb2e63404e7cdada19aadd0e22f/70-layby-sales-amendment-act-2000.md) | first version |  |
+| 17 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17075b90cc84d373aa7b168aafe711871e05f7d4/70-layby-sales-amendment-act-2000.md) | first version |  |

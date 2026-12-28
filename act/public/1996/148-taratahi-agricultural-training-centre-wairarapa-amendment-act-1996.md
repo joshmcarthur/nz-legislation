@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 2 September 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 September 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ce3c61ae6505922c5185f3d2b38f212fda543aa/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4ce3c61ae6505922c5185f3d2b38f212fda543aa) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17f2f9b016bc89178a7c15d16552009eea3e7925/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba50f2d31d7b71f902af3021c938b62b012d8d9e..625057ebcbe6e955a3026d9fc8b4f6ff446c9473) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab15c88551ab0d3ef25eda49230776190853c5f7/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab15c88551ab0d3ef25eda49230776190853c5f7) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce83d5630595e7618d141fcde1fd235c45227a02/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b9bb11a8e4aba26391a9f46c73a415af7f654da..5d1e80cf2d4529df29c7b03cafc3dbba8614ab5e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/117188818a3cdde9a0a4d6db6d0b3c18aceb9a79))
+- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b642e4793ffa2d4e874f29c25676648169007bb3))

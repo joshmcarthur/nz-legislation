@@ -1,6 +1,6 @@
 # Police Amendment Regulations 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65ea4571e67efdd04c30ff0509e32f9cf9b26931/87-police-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/87-police-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/87/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dba65067eec6d59d70ffa1d69ff80f54f3d9d668/87-police-amendment-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/87-police-amendment-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/87/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1999/87** · Ended on 1 October 2008. Not on `main` · New Zealand Police
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ea4571e67efdd04c30ff0509e32f9cf9b26931/87-police-amendment-regulations-1999.md) | first version |  |
+| 1 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dba65067eec6d59d70ffa1d69ff80f54f3d9d668/87-police-amendment-regulations-1999.md) | first version |  |

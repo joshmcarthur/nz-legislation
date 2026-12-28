@@ -1,6 +1,6 @@
 # Hamilton Gasworks Act 1895
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/49671480d6c8d2f5f671af183ee37708468edbb9/1-hamilton-gasworks-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1895/1-hamilton-gasworks-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/private/1895/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e5a1c7f1ef122a191d40a6aa79935f3dec8f452/1-hamilton-gasworks-act-1895.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1895/1-hamilton-gasworks-act-1895.md) · [Official version](https://www.legislation.govt.nz/act/private/1895/1/en/latest/) · [All legislation](../../../README.md)
 
 **1895 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fe03d3946ea11b9179cf518f627cc02fd0eb9f1/act/private/1895/1-hamilton-gasworks-act-1895.md) | first version |  |
+| 30 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3e049872992bd1649b660448ffa52c858221b26/act/private/1895/1-hamilton-gasworks-act-1895.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee8f1f14436285b02fddda3b762fdd3b17a7990b/act/public/1950/79-local-legislation-act-1950.md) | first version |  |
+| 27 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ab0ac4ed90f85709d1c5d0c6b68712b9606c864/act/public/1950/79-local-legislation-act-1950.md) | first version |  |

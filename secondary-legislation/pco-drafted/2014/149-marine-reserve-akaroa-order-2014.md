@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d5e131f1d4a198f75cb194a65493c98692920e/secondary-legislation/pco-drafted/2014/149-marine-reserve-akaroa-order-2014.md) | first version |  |
+| 12 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/759723f0e82e34d898634860e6e22e33208ee1cc/secondary-legislation/pco-drafted/2014/149-marine-reserve-akaroa-order-2014.md) | first version |  |

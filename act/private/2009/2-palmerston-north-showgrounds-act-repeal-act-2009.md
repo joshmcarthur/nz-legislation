@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2478b44a7292dbecf7d813016894a7bfe71a8b66/act/private/2009/2-palmerston-north-showgrounds-act-repeal-act-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3244840e7e4bcb4d7e838925c55fb1090aa43153/act/private/2009/2-palmerston-north-showgrounds-act-repeal-act-2009.md) | first version |  |

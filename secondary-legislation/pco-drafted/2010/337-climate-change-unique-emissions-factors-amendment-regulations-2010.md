@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98822871c28987aee802b6a0d03dfdf6d0d635a8/secondary-legislation/pco-drafted/2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md) | first version |  |
+| 23 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/601ba4410a02057b395da40a47cc6b3bf73cec18/secondary-legislation/pco-drafted/2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2011: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ad995ecce881cbfdf42e6e210e75e2273f28ba8))
+- 1 January 2011: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8067f21995f9cf3a94246d845ea0b5a9eab9f4ec))

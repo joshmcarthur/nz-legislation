@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d7acdda7b1de399974b26ff6457798fff72f142/act/public/2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73f1e262c871bbf079ebb01ee562e7e2a478e254/act/public/2012/64-friendly-societies-and-credit-unions-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3abf72d84584dd63ed83903940454df541bade8a))
+- 31 August 2012: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f5c1a9e538b76c85375daf263d63db8f3f647b6))

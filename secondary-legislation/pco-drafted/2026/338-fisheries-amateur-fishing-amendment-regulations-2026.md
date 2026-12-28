@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/364d2dce4c9542dcce1dd96f9e808d2b71818b73/secondary-legislation/pco-drafted/2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e41d38c86b3c020e3f9d2a3dfd8435563f26d05a/secondary-legislation/pco-drafted/2026/338-fisheries-amateur-fishing-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2026: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c38831a9c4ae6fa952f391c12ba5831c360bff9))
+- 26 November 2026: [Fisheries (Amateur Fishing) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3df250a78e1354e6e3c52cfb9563e407aa73bfe3))

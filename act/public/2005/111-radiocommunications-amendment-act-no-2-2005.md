@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54981ff66930e5759a79421262ef1e6acadec2c4/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54981ff66930e5759a79421262ef1e6acadec2c4) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9201d73d17dacd9eb33e10168be54f35a761f44/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dbdf8eeb64ff23f8045e6451676086a4261961fa..efb76628d14412f8f9c775bde65ae784b002a164) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fee193d0aaab0c12e296be31940e2a9003825d0/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fee193d0aaab0c12e296be31940e2a9003825d0) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/363f1a54d99b8327fcd274dcf80bdd4959f75705/act/public/2005/111-radiocommunications-amendment-act-no-2-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2ee43d46040a71ea1597b4890f286da85bec96a..8e46d303ec693cffd9904435aaf125ec5c5de232) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/437b515105f834a23b8545f47c8c170241b62dfa))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6a1d3cb37db48e9a41b95f2848dcef3dc313954))

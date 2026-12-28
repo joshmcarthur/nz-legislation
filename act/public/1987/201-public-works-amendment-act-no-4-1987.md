@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 18 December 1987 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 1987 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Irrigation Schemes Act 1990](../../../act/public/1990/52-irrigation-schemes-act-1990.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cf6f587f9e0891ee344c7b67651b94b676979ca/act/public/1987/201-public-works-amendment-act-no-4-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1cf6f587f9e0891ee344c7b67651b94b676979ca) |  |
-| 18 December 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36698251a4633d0c12b42c21ad432f291f1b5f1b/act/public/1987/201-public-works-amendment-act-no-4-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f1d2efb26ea841590e013d9eda6c2a6d1f9052c..b8c0714cdba7965bffd4fe9571b1853abb5b0fe3) |
+| 3 September 2007 | [Irrigation Schemes Act 1990](../../../act/public/1990/52-irrigation-schemes-act-1990.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f23158fe67d5b59481887de40f28bb55a4d665e/act/public/1987/201-public-works-amendment-act-no-4-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f23158fe67d5b59481887de40f28bb55a4d665e) |  |
+| 18 December 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b9cd7483997a11023ff28554ed46bfb23f5778c/act/public/1987/201-public-works-amendment-act-no-4-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d62f28932269c02414ecb7dfb80077c61ab7d75..120351c0122c6b33ac19dc5f56e7539743879007) |

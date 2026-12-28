@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 May 1996 and 1 October 2010. The changes in that time show as one.
+> There is no text between 10 May 1996 and 1 October 2010, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2010 | [Electoral (Administration) Amendment Act 2010](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a9122d5527b945f4b2ee289b35559279c02940f/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a9122d5527b945f4b2ee289b35559279c02940f) |  |
-| 10 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8094f8a1257d097bec1610a75d3176987dc67d0/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85fb1b664341a6c1599fe9db23f37cc677227eed..f81b7757acd1a0c103e128303943b95c33b10aa6) |
+| 1 October 2010 | [Electoral (Administration) Amendment Act 2010](../../../act/public/2010/26-electoral-administration-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c44c76be57c6b89dc858673fbc7457030b6d2c48/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c44c76be57c6b89dc858673fbc7457030b6d2c48) |  |
+| 10 May 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4b5846f1ac69b5f1653322fb4a1358f69c80726/secondary-legislation/pco-drafted/1995/227-citizens-initiated-referenda-regulations-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f60cd3e9f0d769dc1b4ae66794aa4aedb7159a0d..f1572a597156c68093fa937ccaec95e8e875d30b) |

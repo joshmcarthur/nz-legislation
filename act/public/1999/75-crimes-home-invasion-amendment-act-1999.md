@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 1 July 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 July 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b41bed0027f82dcef96a6c7a537d6f077613a8e/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b41bed0027f82dcef96a6c7a537d6f077613a8e) |  |
-| 1 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4c605f12706bb60233e44a0246e2ec1a96e40c/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbb50d850a02e7e512a1ff7be3e78b7c0cd78961..4ac0519fc61056a5a55a993f297579e6e1621c88) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b62a216801c2a57ae77dcac448f4324f62c4695c/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b62a216801c2a57ae77dcac448f4324f62c4695c) |  |
+| 1 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d177d71fd620a5c750619316c0685baa64044606/act/public/1999/75-crimes-home-invasion-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99ff251ee120c7a416551308b709f1d2b7caf542..dc6ea052ec6ee51c107c3205da41fb8ff21e3494) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))

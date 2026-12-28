@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a2a9437c05475287b6872f59581c95aa21fe890/act/local/1936/4-napier-harbour-board-and-napier-borough-enabling-act-1936.md) | first version |  |
+| 12 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8dfa23663a4991b9990962f4536ef2b0fb0d20e/act/local/1936/4-napier-harbour-board-and-napier-borough-enabling-act-1936.md) | first version |  |

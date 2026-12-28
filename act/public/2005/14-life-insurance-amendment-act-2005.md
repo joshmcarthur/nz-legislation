@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/224ef15fcceb0a62c8805eb0c081355f4cccc8d9/act/public/2005/14-life-insurance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/224ef15fcceb0a62c8805eb0c081355f4cccc8d9) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52175ed9861b008feab9b840603062c37224918f/act/public/2005/14-life-insurance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c3ebc63475ae8ed5f38005a163c64842ccb12b1..2ff974b6e0c9f3aa77ebb9b580c31dae1ac0e6a3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4549eebb7e2af0e794fb29edf9c387d493b4cc10/act/public/2005/14-life-insurance-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4549eebb7e2af0e794fb29edf9c387d493b4cc10) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0706079f5f9bfccb879ca140c4d1cf02e842d415/act/public/2005/14-life-insurance-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/616c830457dcbfcdf86e1c66d848688327f6be24..82ae08990a42ce8c1257e2120786fda557332b34) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36a81a9ddbb96104a02c986c1cb143827814d5ac))
+- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73db0b0c16a5c0acbdf8e4f8c5ea098ee9ffb9b9))

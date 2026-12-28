@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d74d5a2369c84b4b86108cba5c628d549fc467c6/act/public/2002/74-radiocommunications-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d74d5a2369c84b4b86108cba5c628d549fc467c6) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c54a54a77f531f154eae7bf59c3c9edd71d93be/act/public/2002/74-radiocommunications-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/75c80184478741d6ad1d21eee5355d921150e0e4..7b88cf09ea910b4261ce367544dc6f92c317ec52) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fed89b0b3a5326cff893558e52229360bfc826b/act/public/2002/74-radiocommunications-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6fed89b0b3a5326cff893558e52229360bfc826b) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c97e0713533db77cc667e89e1e39d7f4e926d56/act/public/2002/74-radiocommunications-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ed562b9697e1bccacc9412ea26061f67515d4da..4c73377230ba42d7a320225ee7e5de43cd663d17) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/437b515105f834a23b8545f47c8c170241b62dfa))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6a1d3cb37db48e9a41b95f2848dcef3dc313954))

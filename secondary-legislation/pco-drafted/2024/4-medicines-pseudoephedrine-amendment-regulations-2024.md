@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b28be4934b96a24068ea956dce4d770492673137/secondary-legislation/pco-drafted/2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md) | first version |  |
+| 19 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e034dfe2f9666d818b134865d0056fb8fea2b5c/secondary-legislation/pco-drafted/2024/4-medicines-pseudoephedrine-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 March 2024: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/412927199df3e517be1ff124ddb1ad20ffbacb6f))
+- 21 March 2024: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54c7582abf21cb7fb5086fc3f5b1b0e76ba69406))

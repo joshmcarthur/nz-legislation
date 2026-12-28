@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba09ceb8a67d87d83d78ca7143bf8dece85db346/act/public/1942/13-reserves-and-other-lands-disposal-act-1942.md) | first version |  |
+| 19 November 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8984095116bda90fb068a32125c9a86493543a9/act/public/1942/13-reserves-and-other-lands-disposal-act-1942.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Otago Boys' and Girls' High Schools Act 1877](../../../act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f85f6ce3fa9ec2395e5941abf133f725fe697fb5))
+- 3 September 2007: [Otago Boys' and Girls' High Schools Act 1877](../../../act/local/1877/52-otago-boys-and-girls-high-schools-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1e2b733be6f7c2f29f69b43f4040b121317a1a8))

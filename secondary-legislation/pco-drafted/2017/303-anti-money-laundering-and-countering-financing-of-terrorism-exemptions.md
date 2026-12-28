@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edccc04d0c87b386b0d20783974f626246a0cfb2/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a88a3ff405dbb6e284af8dc11f9e1a9cafd54a6/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee442630ec1355db8b97922315606b612037df6f))
-- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e42138f32ea07621d00c0ae54edb9e187ffd0042))
+- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78d1798a7ff8100e78bb8d792f535dc87db40e8e))
+- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa5ad62b0cc844b74320108a862ccf98851ce09a))

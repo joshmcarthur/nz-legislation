@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89129396e0303a3050220bd98e03228e0944c36e/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | first version |  |
+| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ae884f77872b978a0052a1393b16267a55a3b49/act/public/1997/9-taxation-income-tax-rates-act-1997.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))

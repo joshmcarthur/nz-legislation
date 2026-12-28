@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf151c033db0f115e743d11dd2f3145fc238d607/act/private/1969/5-clarke-adoption-act-1969.md) | first version |  |
+| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36185f8a1b030309fa37c3418876cfa99833a2c2/act/private/1969/5-clarke-adoption-act-1969.md) | first version |  |

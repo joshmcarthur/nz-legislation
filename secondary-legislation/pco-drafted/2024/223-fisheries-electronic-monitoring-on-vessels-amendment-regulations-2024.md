@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eab476afa776e965d867005128739c50d655ae6/secondary-legislation/pco-drafted/2024/223-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2024.md) | first version |  |
+| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6f15b9fcb3ba4db2f35a36606cb4eafaf62bf74/secondary-legislation/pco-drafted/2024/223-fisheries-electronic-monitoring-on-vessels-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 December 2024: [Fisheries (Electronic Monitoring on Vessels) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70f7c4edb1a6478684b90d566868a99899c42b07))
+- 2 December 2024: [Fisheries (Electronic Monitoring on Vessels) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/156-fisheries-electronic-monitoring-on-vessels-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29c6c7867c4bb107978ef036f6a196851828b6c8))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f7f63b6af4745974707bd222e59f047339b1fb4/act/public/1980/67-maori-purposes-act-1980.md) | first version |  |
+| 1 July 1993 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d5ac5525936d286a1e7508b4be9228a4329faa7/act/public/1980/67-maori-purposes-act-1980.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/115a3695b20edb48d0c1b605ca773718655a6af9))
+- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e813f2288f76121ae655a433c1145f638fbb66fb))

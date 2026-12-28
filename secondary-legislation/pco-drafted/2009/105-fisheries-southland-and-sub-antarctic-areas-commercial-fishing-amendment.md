@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/522c6f10f0aad233cbb1c7552994c893477ad4f9/secondary-legislation/pco-drafted/2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
+| 24 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c2ee285476540f3857c8530d2e5925604835b8d/secondary-legislation/pco-drafted/2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 June 2009: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8dae88bb39110cfc3faf4f0d80df7775d8a8c96))
-- 12 May 2011: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4e46824ff9badbd1392900e412005e8b0e00c3d))
+- 1 June 2009: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf9f31aeaa71c532da5956b2f7305e3dbf96127d))
+- 12 May 2011: [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34d3cbc74b630017c410a7438822cd24a059c0c8))

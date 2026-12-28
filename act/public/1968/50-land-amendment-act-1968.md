@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 11 December 1968 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 December 1968 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c1133e0f5de38b65c2de0b2ceb790c411e799e8/act/public/1968/50-land-amendment-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c1133e0f5de38b65c2de0b2ceb790c411e799e8) |  |
-| 11 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e312e4075d3124bf7864201f4b5f729a48054603/act/public/1968/50-land-amendment-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8c48770c6aaf0ec7029aec6b936697acdf69d26..b4e438fd4fcf2dfef67359338b0edfd0608d4dc1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43df0cc40fde8864fbb9d7d320dd1cae02013213/act/public/1968/50-land-amendment-act-1968.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43df0cc40fde8864fbb9d7d320dd1cae02013213) |  |
+| 11 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b8ee5f4074d562dd5b60d8fe6569278bdebfd0c/act/public/1968/50-land-amendment-act-1968.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcecbaa0b1e22c5ac59e751dc43fd4b528c16ec8..a04632ea2cd5564e348ad8a0fe8582f6b624f9de) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb520bed9d5b8b468538223caff0f2cbb6cd9586))
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb520bed9d5b8b468538223caff0f2cbb6cd9586))
-- 3 September 2007: [Land Amendment Act 1965](../../../act/public/1965/48-land-amendment-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab209a846cef08afee30320d70bf29631c679f43))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
+- 3 September 2007: [Land Amendment Act 1965](../../../act/public/1965/48-land-amendment-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebc60ae8e64b6686eec7fefd89c06396ca839749))

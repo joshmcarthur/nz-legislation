@@ -1,6 +1,6 @@
 # Accident Compensation (Work Account Levies) Regulations 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/732acc4243df16c70e9ec7d328118ec2cd4e4639/32-accident-compensation-work-account-levies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/32-accident-compensation-work-account-levies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c50929c98120e983a464b63e97f6c9be79e271a/32-accident-compensation-work-account-levies-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/32-accident-compensation-work-account-levies-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/32/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/32** · Ended on 1 April 2015. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/732acc4243df16c70e9ec7d328118ec2cd4e4639/32-accident-compensation-work-account-levies-regulations-2014.md) | first version |  |
+| 1 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c50929c98120e983a464b63e97f6c9be79e271a/32-accident-compensation-work-account-levies-regulations-2014.md) | first version |  |

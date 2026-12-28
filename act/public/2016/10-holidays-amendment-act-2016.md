@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ba8c502693007eee085ac238d5c1faa6a0d172/act/public/2016/10-holidays-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37ba8c502693007eee085ac238d5c1faa6a0d172) |  |
-| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6791c44fff71f4afcf910fd3cd6f876a58cfca1/act/public/2016/10-holidays-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb7d1125f582cc4813d54ea01614c41d808fc2ef..866f9d4cd6a4dd21d17c45679a2f3f99f38727f7) |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f01db3886fe42eec730c5728249f82cb848a1c3a/act/public/2016/10-holidays-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f01db3886fe42eec730c5728249f82cb848a1c3a) |  |
+| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14f239f415f5c47b0c15a6514c3d37294196c239/act/public/2016/10-holidays-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3fd62d371266cfb620477de68654a2a9eb68dab..037fbcdcf29f5da41b0bb43fa05af61db6f590a3) |
 
 ## What this law changed (1)
 
-- 1 April 2016: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f0670457a45385ff0cfa10e4ecfaefe8b82df5e))
+- 1 April 2016: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e45096a1a49e86652bcc29c67c17a99d44336a3c))

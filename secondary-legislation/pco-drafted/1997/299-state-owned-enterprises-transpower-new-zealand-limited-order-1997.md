@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/698fc1eaef8e06dfba42541f8278d8f24318e961/secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87789258c0ea8ab1f41dd68450e71ab3b0a68b43/secondary-legislation/pco-drafted/1997/299-state-owned-enterprises-transpower-new-zealand-limited-order-1997.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccfa796218425a8eba683f5c268930bcd58a483b))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed310afae494e36cb0928ff376f8768f4f7f2449))

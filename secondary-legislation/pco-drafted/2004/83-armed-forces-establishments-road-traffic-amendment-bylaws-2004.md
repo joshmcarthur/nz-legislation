@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58c123ac6bdde57a76ccdfb279cc6f80b5670ba3/secondary-legislation/pco-drafted/2004/83-armed-forces-establishments-road-traffic-amendment-bylaws-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/610db67f81a12cb6b0884f3cb1cabc5ae9a38a67/secondary-legislation/pco-drafted/2004/83-armed-forces-establishments-road-traffic-amendment-bylaws-2004.md) | first version |  |

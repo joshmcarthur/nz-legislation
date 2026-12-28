@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e3a53b3dfd1ff3b73fa1e83d6b77d77b9187b34/secondary-legislation/pco-drafted/2007/206-high-court-amendment-rules-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/564f9a66d1ac593c4151560484f716dfd5b2d928/secondary-legislation/pco-drafted/2007/206-high-court-amendment-rules-2007.md) | first version |  |

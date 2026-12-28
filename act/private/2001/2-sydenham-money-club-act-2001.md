@@ -1,6 +1,6 @@
 # Sydenham Money Club Act 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aadd75b799f96a0211b5acc4848161ff7f6e53dd/2-sydenham-money-club-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/private/2001/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7f029563298e1bd047d6d26def0f26f640dac981/2-sydenham-money-club-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2001/2-sydenham-money-club-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/private/2001/2/en/latest/) · [All legislation](../../../README.md)
 
 **2001 No 2** · Ended on 3 June 2017. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aadd75b799f96a0211b5acc4848161ff7f6e53dd/2-sydenham-money-club-act-2001.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f029563298e1bd047d6d26def0f26f640dac981/2-sydenham-money-club-act-2001.md) | first version |  |

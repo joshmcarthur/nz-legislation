@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4b737a3d0bb7aed201085d05184aa5a938e2457/act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md) | first version |  |
+| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c65840d07a79ccc81a5d02d5703b074b8bb2768e/act/public/2021/51-covid-19-response-vaccinations-legislation-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2021: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f868b60e42693f8d74b47ccc1ea7b5e9cee6141e))
+- 26 November 2021: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a64f7b851d191e85024a31246f56159237703f08))

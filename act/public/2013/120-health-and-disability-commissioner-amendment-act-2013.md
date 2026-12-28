@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d274197fea4dcc0a7c40abccfbc78d164725782b/act/public/2013/120-health-and-disability-commissioner-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50949ee2373cb661418a238a1119e1f9ab9ef43a/act/public/2013/120-health-and-disability-commissioner-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31290b136a56dffac1fb6f5a8a9cbe8b005fcc82))
+- 5 December 2013: [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6540e7e638c3e25655c79ac97a7f2bf1e3b47002))

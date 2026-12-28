@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 8 September 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 September 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Human Rights Amendment Act 2001](../../../act/public/2001/96-human-rights-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecffb467b7d7fcb3ffb9475c359840c3900744e2/act/public/1999/100-human-rights-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ecffb467b7d7fcb3ffb9475c359840c3900744e2) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f783794a1b51d03b7a64712af537b81ee33cef5/act/public/1999/100-human-rights-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5ce2d18b2b95e736eeec56e12e90388b1107930..6efac08492b473067230fd8b92af25cca919559c) |
+| 3 September 2007 | [Human Rights Amendment Act 2001](../../../act/public/2001/96-human-rights-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b9b095710d1234d0ac8ad2699b8a7c7f94b3c07/act/public/1999/100-human-rights-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b9b095710d1234d0ac8ad2699b8a7c7f94b3c07) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3c5cf3651312f21c98d9c4991fd83cd398cbd9/act/public/1999/100-human-rights-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c96e0d51db3c904fc8214cf2f47cf3730291cfba..0bee700c8fb7158efeeab146cdca14e1226f5b01) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1a123ef67ddfe60daa68629d92f6be9df6f50d2))
+- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6207f37ed263091beed4df9bce676b0680d45cd2))

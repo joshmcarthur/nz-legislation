@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d61d88b58bd9429da142336d9f2c5e004b861857/secondary-legislation/pco-drafted/2017/264-gambling-fees-amendment-regulations-2017.md) | first version |  |
+| 4 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eccc57ffff49904fe535ebfdf7381140f6d2078e/secondary-legislation/pco-drafted/2017/264-gambling-fees-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2017: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0270ee4f6e8efeda7deb6704fb7c43d6c86d6bd))
+- 8 September 2017: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d868262c64f389de9e3afe9d009a65d6693b36c9))

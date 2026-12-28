@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a65ab4858dff07b0dce8613bf0773d19b4bd2781/secondary-legislation/pco-drafted/2006/166-tariff-brunei-darussalam-order-2006.md) | first version |  |
+| 4 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9c15dffd5f33ce188294c00b28080b5a1c565d0/secondary-legislation/pco-drafted/2006/166-tariff-brunei-darussalam-order-2006.md) | first version |  |

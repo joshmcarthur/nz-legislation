@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9efb95f354243c03e203db4828f7824018f958e7/secondary-legislation/pco-drafted/2026/265-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d41ee54a94c7bc61b571765dbb15f8aa57a2239/secondary-legislation/pco-drafted/2026/265-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |

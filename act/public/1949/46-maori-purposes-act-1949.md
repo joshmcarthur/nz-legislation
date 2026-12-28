@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d6e6a7f06d29bd1fd88e14b6d6aa02c85636a68/act/public/1949/46-maori-purposes-act-1949.md) | first version |  |
+| 1 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac143c610d677f0bd357ec7ae749225f4ce30eea/act/public/1949/46-maori-purposes-act-1949.md) | first version |  |

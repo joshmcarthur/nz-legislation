@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85feaaf04ac08da61f24d2f99d62ecbcf26f93d0/secondary-legislation/pco-drafted/2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00da23aa652a95baf2f2efd548a6ff4ae235a217/secondary-legislation/pco-drafted/2021/145-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 July 2021: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc1bc88989052688212a4dc1b27b2a2a4e2e21f))
+- 9 July 2021: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92a1ef82add9f8700270d296e31b3c6799337590))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2712dc66f15a26047ad5145472cdc906c0c5e5d/secondary-legislation/pco-drafted/2002/83-tariff-harmonised-system-amendment-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a75fb93ae3c961f29d2c0cabf1f85ab10f5fef19/secondary-legislation/pco-drafted/2002/83-tariff-harmonised-system-amendment-order-2002.md) | first version |  |

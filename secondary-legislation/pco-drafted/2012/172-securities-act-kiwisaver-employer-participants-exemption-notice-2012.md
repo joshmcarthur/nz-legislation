@@ -1,6 +1,6 @@
 # Securities Act (KiwiSaver Employer Participants) Exemption Notice 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3baa48e7eaa93056fbeb7fc66787910e93b6e76/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/172/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96f9266243e23707f1d00efbdbaf331548b5e07e/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/172/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/172** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3baa48e7eaa93056fbeb7fc66787910e93b6e76/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96f9266243e23707f1d00efbdbaf331548b5e07e/172-securities-act-kiwisaver-employer-participants-exemption-notice-2012.md) | first version |  |

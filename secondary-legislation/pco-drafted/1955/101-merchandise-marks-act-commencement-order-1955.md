@@ -1,6 +1,6 @@
 # Merchandise Marks Act Commencement Order 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18fec5ae7354dc9166772d8a4399416773fa315b/101-merchandise-marks-act-commencement-order-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/101-merchandise-marks-act-commencement-order-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/101/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb9fc7775cd510685c02d1c31219c851d501d38f/101-merchandise-marks-act-commencement-order-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1955/101-merchandise-marks-act-commencement-order-1955.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1955/101/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1955/101** · Ended on 12 May 2011. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18fec5ae7354dc9166772d8a4399416773fa315b/101-merchandise-marks-act-commencement-order-1955.md) | first version |  |
+| 12 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb9fc7775cd510685c02d1c31219c851d501d38f/101-merchandise-marks-act-commencement-order-1955.md) | first version |  |

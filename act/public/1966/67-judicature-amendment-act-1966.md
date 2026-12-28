@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb66031784893683f59871261b6014a36de2c78a/67-judicature-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/67-judicature-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2b1ce28ea553149c6772ee41a28253f981d56774/67-judicature-amendment-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1966/67-judicature-amendment-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/public/1966/67/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 67** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2daef4a49e349909546215bc233fceb49311a511/act/public/1966/67-judicature-amendment-act-1966.md) | first version |  |
+| 19 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4e8c3ae3749b41fa72d14ce7fa07d2fd7267ef7/act/public/1966/67-judicature-amendment-act-1966.md) | first version |  |

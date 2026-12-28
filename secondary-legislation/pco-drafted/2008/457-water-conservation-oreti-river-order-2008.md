@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d99a84688bd75e6ad9fde930d0cfbb8c64675243/secondary-legislation/pco-drafted/2008/457-water-conservation-oreti-river-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb0cce9458d48631540dbe72e92b42ad6e415920/secondary-legislation/pco-drafted/2008/457-water-conservation-oreti-river-order-2008.md) | first version |  |

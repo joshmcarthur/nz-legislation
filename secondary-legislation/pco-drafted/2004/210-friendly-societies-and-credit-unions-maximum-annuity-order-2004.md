@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f152d31b322d38d75bdcc3e6443d3ada6133262/secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a78544696df33fa40c18551ec72245e2b888050/secondary-legislation/pco-drafted/2004/210-friendly-societies-and-credit-unions-maximum-annuity-order-2004.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b55fac9f4af3d18cd93606b00f4de260d9f284fd))
+- 3 September 2007: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d3b552af90c548573d5056541fa91a02f3508ed))

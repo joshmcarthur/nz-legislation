@@ -1,6 +1,6 @@
 # Vocational Training Council Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c6b3074b6d3201fb977a442c72c841f0365be74/129-vocational-training-council-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/129-vocational-training-council-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/129/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3bc992256c0393284b5d7763a0bc28e3c540e709/129-vocational-training-council-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/129-vocational-training-council-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/129/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 129** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d71a546afff98615c79a50a741022404ae0baf0/act/public/1976/129-vocational-training-council-amendment-act-1976.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49acd6bc4fff30641e715e902c2e654069b10614/act/public/1976/129-vocational-training-council-amendment-act-1976.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 June 1978 and 7 August 2020. The changes in that time show as one.
+> There is no text between 9 June 1978 and 7 August 2020, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/539df8e90f314a8ac35c972b55f8c3a340fa857f/secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/539df8e90f314a8ac35c972b55f8c3a340fa857f) |  |
-| 9 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48d2a5a0ece69db42a5f36ed8c2436ca73775d4e/secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1442e713d8a54726388256bbda31cb9ef1d20205..a77d1df74a23c9ad33efd2856c2fe5e05d601606) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bddf40f095704d279992f0700138b6edbc928c2a/secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bddf40f095704d279992f0700138b6edbc928c2a) |  |
+| 9 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bcead4543b340d00b88cc20e7f5f37a3cc0b4ae/secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/baf0d17bb564992e4c636a8cae43e19165aff756..c9150c77eacbee9652e31d4242003b03f379f12c) |

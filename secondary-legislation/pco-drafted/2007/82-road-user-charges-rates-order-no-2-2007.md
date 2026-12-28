@@ -1,6 +1,6 @@
 # Road User Charges (Rates) Order (No 2) 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f2ec4ef6a8c1d0d16a9fddaee7df0fb7f34005d/82-road-user-charges-rates-order-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/82-road-user-charges-rates-order-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/82/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a801c4f85776e374d962e7cab74f6c4f12177460/82-road-user-charges-rates-order-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/82-road-user-charges-rates-order-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/82/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/82** · Ended on 1 July 2008. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f2ec4ef6a8c1d0d16a9fddaee7df0fb7f34005d/82-road-user-charges-rates-order-no-2-2007.md) | first version |  |
+| 1 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a801c4f85776e374d962e7cab74f6c4f12177460/82-road-user-charges-rates-order-no-2-2007.md) | first version |  |

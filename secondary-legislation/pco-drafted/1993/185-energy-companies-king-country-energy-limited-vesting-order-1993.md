@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a52c721c624d5349f96af19801b04045c7c06eb/secondary-legislation/pco-drafted/1993/185-energy-companies-king-country-energy-limited-vesting-order-1993.md) | first version |  |
+| 25 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f2ec45c7915c36169269b3c2a02396a753aa338/secondary-legislation/pco-drafted/1993/185-energy-companies-king-country-energy-limited-vesting-order-1993.md) | first version |  |

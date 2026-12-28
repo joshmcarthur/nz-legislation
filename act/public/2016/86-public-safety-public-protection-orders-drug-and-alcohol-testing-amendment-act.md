@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74dcc6e1a7a29d9b17950c149f00b5b0ded66114/act/public/2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md) | first version |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f60a55b927d6d277688e95a9a2d75c5fbec97d58/act/public/2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Public Safety (Public Protection Orders) Act 2014](../../../act/public/2014/68-public-safety-public-protection-orders-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed920561937ee141f852b6e84709322628a4ec55))
+- 15 May 2017: [Public Safety (Public Protection Orders) Act 2014](../../../act/public/2014/68-public-safety-public-protection-orders-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c46c7aba8f22cd440d31530f93fb642eb80418b))

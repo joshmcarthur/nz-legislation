@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd73d602045219daed5189011ca95cdfeb287c9c/act/public/2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md) | first version |  |
+| 2 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/809fe6c3af0459847434e8783d76f2291ffc4a27/act/public/2021/43-films-videos-and-publications-classification-urgent-interim-classification-of.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2022: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2b5694c9ef6fe62b8e51fc18bc0615fa69250a3))
+- 1 February 2022: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63eb3c506c5a245595fc87942b6d32996cee7f07))

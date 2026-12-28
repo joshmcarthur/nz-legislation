@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c65231418931c98abaad1551738261778b6e7e3/secondary-legislation/pco-drafted/2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md) | first version |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eb774361128c20cc392f07ffa9be2588ca928f0/secondary-legislation/pco-drafted/2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md) | first version |  |

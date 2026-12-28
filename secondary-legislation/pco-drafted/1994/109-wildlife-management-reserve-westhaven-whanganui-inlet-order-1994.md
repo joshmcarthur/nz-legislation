@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a9e3fdb4c0f95d1079fce0becf5353dece450e4/secondary-legislation/pco-drafted/1994/109-wildlife-management-reserve-westhaven-whanganui-inlet-order-1994.md) | first version |  |
+| 3 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be632c567c918f85ce966195b996200ef06e913/secondary-legislation/pco-drafted/1994/109-wildlife-management-reserve-westhaven-whanganui-inlet-order-1994.md) | first version |  |

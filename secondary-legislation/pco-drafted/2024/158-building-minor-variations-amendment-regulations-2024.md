@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6487804bd95e764bae0b87fd538ded7a2351d85/secondary-legislation/pco-drafted/2024/158-building-minor-variations-amendment-regulations-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/683f9313f5ba504bcd09e8d1c38d10229789d605/secondary-legislation/pco-drafted/2024/158-building-minor-variations-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2024: [Building (Minor Variations) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/408-building-minor-variations-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/64afceabfa535d86746fc8d4d1902ec60f893ec8))
+- 30 September 2024: [Building (Minor Variations) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/408-building-minor-variations-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d1c11795213faf8bb3bc2d8872ea61484b50491))

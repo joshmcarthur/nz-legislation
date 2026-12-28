@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75472c1df7cf2a38c11f2a31719812e9d5c8ddf9/act/imperial/1914/13-prize-courts-procedure-act-1914.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b272f679bb4130c2375b217667f2e796deb6bb09/act/imperial/1914/13-prize-courts-procedure-act-1914.md) | first version |  |

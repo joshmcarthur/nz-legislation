@@ -1,6 +1,6 @@
 # Mining Act Amendment Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b09a9361849e1b2c70684eb63a4289028bac6770/47-mining-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/47-mining-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d6564f1b1ce586c2295fc0077a491d64a1705d2/47-mining-act-amendment-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/47-mining-act-amendment-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/47/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ef009ea0809a05146f128af707f6035f9678dcf/act/public/1906/47-mining-act-amendment-act-1906.md) | first version |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a295d34b55586ba902584ac0cec9c9ccb8920e4/act/public/1906/47-mining-act-amendment-act-1906.md) | first version |  |

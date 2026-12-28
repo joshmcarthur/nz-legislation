@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031df1fd7e60e2fcd2d91d834f1457d2f7e0efcc/secondary-legislation/pco-drafted/2021/212-tariff-specified-cptpp-partiesperu-amendment-order-2021.md) | first version |  |
+| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bad1f145e5e0c540728e6065a99e26784b73b3a/secondary-legislation/pco-drafted/2021/212-tariff-specified-cptpp-partiesperu-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 September 2021: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09cdbba1597a87f1aab19afae94311b4139ac3f6))
+- 19 September 2021: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3be57772a043fa978aa9792f6f2158ed697e6945))

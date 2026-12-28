@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61b51a2b54300b8618c5affbd1a13c0b0531e143/secondary-legislation/pco-drafted/1987/81-state-owned-enterprises-post-office-bank-limited-mortgages-order-1987.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9053d9c12c7c3e48b0f96a216bc8d182b842ec04/secondary-legislation/pco-drafted/1987/81-state-owned-enterprises-post-office-bank-limited-mortgages-order-1987.md) | first version |  |

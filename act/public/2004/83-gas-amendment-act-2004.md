@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 17 October 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 17 October 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 | [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/91fa8cb3dd8b97b0f0d3e28d331b2d3bc1e3ef3d/act/public/2004/83-gas-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/91fa8cb3dd8b97b0f0d3e28d331b2d3bc1e3ef3d) |  |
-| 3 September 2007 | [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e741b387879db958fd085d9888256e6ffc57b0dc/act/public/2004/83-gas-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e741b387879db958fd085d9888256e6ffc57b0dc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9da6177209b19db620f559ec0083ddbe17cd615..a93024586a53d436f2de1679c9f67e075b945a97) |
-| 17 October 2004 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68669a13a55b6c04f669f2f45edcdcdfc7a4ff37/act/public/2004/83-gas-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f17709013987491978dd6a1eea3fba812d7f5191..a93024586a53d436f2de1679c9f67e075b945a97) |
+| 1 November 2010 | [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/659e3943c06c6e161b26edd01a92926a8de2c927/act/public/2004/83-gas-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/659e3943c06c6e161b26edd01a92926a8de2c927) |  |
+| 3 September 2007 | [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/66d8d423d2d4a248b1d4a016567d575eaed66a34/act/public/2004/83-gas-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66d8d423d2d4a248b1d4a016567d575eaed66a34) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c669f78ecac88e36a15462e33a591bf1f22af5f..a04937367a3d6e87099b6e9fa5935320ca5d1360) |
+| 17 October 2004 A |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98abccd5424062138d025585bac635ef6092d1e3/act/public/2004/83-gas-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78a41928623eb4aaea5381f9b69d45f21de7bff2..a04937367a3d6e87099b6e9fa5935320ca5d1360) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98b64735bbca8e62d639f41c76a53d52929f3a4a))
+- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/241a922c07b2de1a967284260c3d413f218d2d28))

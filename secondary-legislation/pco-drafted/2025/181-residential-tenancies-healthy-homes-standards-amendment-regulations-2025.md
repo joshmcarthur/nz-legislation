@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b83180bd4b6cb2f02871c699c25817b8813788a1/secondary-legislation/pco-drafted/2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77babe8d723b48d255fd25a7fc378b2271c420d5/secondary-legislation/pco-drafted/2025/181-residential-tenancies-healthy-homes-standards-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 September 2025: [Housing Improvement Regulations 1947](../../../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbc6d3321977c625a3429af396a339c4001b8eca))
-- 25 September 2025: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6818a4385417bb9c4f8ad96a15c23351957f6b3))
+- 25 September 2025: [Housing Improvement Regulations 1947](../../../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5a35a655d86d5d2f5d504ae537aca3a942472ab))
+- 25 September 2025: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1153017568b647807cfe09e35c214019bf41d620))

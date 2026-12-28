@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfbdc304b763b18cb4acbda282cf0c0d1e5e76f1/secondary-legislation/pco-drafted/2026/294-dairy-industry-reserve-albumin-export-licences-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a952521996c82182db6c5e9a882a4c1533cf2773/secondary-legislation/pco-drafted/2026/294-dairy-industry-reserve-albumin-export-licences-regulations-2026.md) | first version |  |

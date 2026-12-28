@@ -1,6 +1,6 @@
 # Appropriation (2022/23 Estimates) Act 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19f553632af2affd897c0113984bea2b19e0be55/47-appropriation-2022-23-estimates-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e60ebb293ef2154c23336c8d1ae3de197c74d23/47-appropriation-2022-23-estimates-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/47/en/latest/) · [All legislation](../../../README.md)
 
 **2022 No 47** · Ended on 25 August 2023. Not on `main` · The Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19f553632af2affd897c0113984bea2b19e0be55/47-appropriation-2022-23-estimates-act-2022.md) | first version |  |
+| 25 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e60ebb293ef2154c23336c8d1ae3de197c74d23/47-appropriation-2022-23-estimates-act-2022.md) | first version |  |

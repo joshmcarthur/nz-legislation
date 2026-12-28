@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/536d9bf9dcad9d80fcde931f2d5d67ca1961f7f3/act/provincial/1875/501-invercargill-athenaeum-reserve-management-ordinance-1875-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e72fd536b75b571ed2ec9e71f398485d563c1f6/act/provincial/1875/501-invercargill-athenaeum-reserve-management-ordinance-1875-o.md) | first version |  |

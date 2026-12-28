@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35423e09d937272db7df9cb8d29fa7de606a0e2b/secondary-legislation/pco-drafted/2015/271-fisheries-akaroa-harbour-taiapure-order-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6f0106233ebb496cd8b8a930baac72f6e6c1900/secondary-legislation/pco-drafted/2015/271-fisheries-akaroa-harbour-taiapure-order-2015.md) | first version |  |

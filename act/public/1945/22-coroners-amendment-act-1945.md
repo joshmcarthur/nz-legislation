@@ -1,6 +1,6 @@
 # Coroners Amendment Act 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d9cf781731952dbe413baccce75496f3d67b9e3/22-coroners-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/22-coroners-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c7f126b982f0fb41d19aa4433b00623c441018f/22-coroners-amendment-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/22-coroners-amendment-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/22/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f83c1f6d805baf120d9139b4c08acea618a5e2f/act/public/1945/22-coroners-amendment-act-1945.md) | first version |  |
+| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eaaa32cafaffd58a275b37539140461d67f3277/act/public/1945/22-coroners-amendment-act-1945.md) | first version |  |

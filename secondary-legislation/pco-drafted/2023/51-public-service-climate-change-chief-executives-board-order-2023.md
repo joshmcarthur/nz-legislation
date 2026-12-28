@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03e52b2aae9396cf0b8f5b597983154d3297d159/secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md) | first version |  |
+| 11 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4603f4317304e37fa516249f2b0ad3111ac9af48/secondary-legislation/pco-drafted/2023/51-public-service-climate-change-chief-executives-board-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 May 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b73898c342c07ada357e1713957345f356cdfc85))
+- 12 May 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/771abae4cb83ebeb779a48dc7ec41c508976833a))

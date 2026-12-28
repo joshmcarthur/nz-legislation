@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a703a41b2bbe909d1f16cd3d3b7e1f8569db099a/act/private/1986/2-new-plymouth-boys-high-school-empowering-act-1986.md) | first version |  |
+| 24 August 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2fba90eabc1ea43cac78ed64c05c51403279ccc/act/private/1986/2-new-plymouth-boys-high-school-empowering-act-1986.md) | first version |  |

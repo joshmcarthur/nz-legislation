@@ -1,6 +1,6 @@
 # Fire Service Amendment Act 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8f18b733712dbb2a9fb37d22d12c7f88bf52d851/36-fire-service-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e119cfce6ae3a67b3544903ca4efeb6b848a1a6f/36-fire-service-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/36-fire-service-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/36/en/latest/) · [All legislation](../../../README.md)
 
 **2000 No 36** · Ended on 1 July 2017. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f18b733712dbb2a9fb37d22d12c7f88bf52d851/36-fire-service-amendment-act-2000.md) | first version |  |
+| 1 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e119cfce6ae3a67b3544903ca4efeb6b848a1a6f/36-fire-service-amendment-act-2000.md) | first version |  |

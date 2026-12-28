@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2015 | Auditor Regulation Amendment Act 2014 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c8f7e9631b1141c098a7ed71f74a4286d6db9ef/act/public/2014/62-auditor-regulation-amendment-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c8f7e9631b1141c098a7ed71f74a4286d6db9ef) |  |
-| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74df1fcea27452f661c58db2dc45abfbf39dc429/act/public/2014/62-auditor-regulation-amendment-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6cedf4c7bf103ddca49fc9d93f110f5f9da63cb..fa62dc2fadce9415567e61cfd33ea615a87db028) |
+| 1 July 2015 | Auditor Regulation Amendment Act 2014 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f43a7d9b229bec52a83e1041f65970fedca9cbc/act/public/2014/62-auditor-regulation-amendment-act-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f43a7d9b229bec52a83e1041f65970fedca9cbc) |  |
+| 6 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3193f5d0f20a04e933e4cbf948b63b2dbf0c6261/act/public/2014/62-auditor-regulation-amendment-act-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83f75cd5c529661264c0ce716547e0271431d841..f00c31d609201ed2c6cc27ed9440738bb370673b) |
 
 ## What this law changed (1)
 
-- 1 July 2015: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/159eb85f71957bec359096085b419be786e9b34b))
+- 1 July 2015: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e64f7b9e711015841f3b34fdbfb6054735b83cc7))

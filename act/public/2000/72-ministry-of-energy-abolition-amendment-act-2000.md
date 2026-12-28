@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 November 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 November 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a141d43634ea1601d4c24af7af658293317d94c/act/public/2000/72-ministry-of-energy-abolition-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a141d43634ea1601d4c24af7af658293317d94c) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b73a7d0729f63dc51dbf859ead417d7fe89b443/act/public/2000/72-ministry-of-energy-abolition-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d183e79a2730c5a2336b94ebeade2d92103dae24..0e11270fe3d807bc5853644858a60f727ba425fd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d822d41d656aa6b14829c1917c269f95ac7f25f5/act/public/2000/72-ministry-of-energy-abolition-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d822d41d656aa6b14829c1917c269f95ac7f25f5) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28418f52431339dc89f2e84bfa5ace860c0f6cb8/act/public/2000/72-ministry-of-energy-abolition-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3da99a610e25eda0e6f648f8a14a45e280941c48..9d26e5580391dbbaf5cbb20625445618654c1300) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3176185bb2012541aa3134e0660e2ba8aebd2f8c))
+- 3 September 2007: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3efd55e1454977f249e3e17b0ba15fe8ad457616))

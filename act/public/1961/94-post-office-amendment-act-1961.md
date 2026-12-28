@@ -1,6 +1,6 @@
 # Post Office Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b353c68c4160e4626bea0e21532675adcc400a46/94-post-office-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/94-post-office-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/878cd1be7b82d3c0b88cf94a4b6284556e607e46/94-post-office-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/94-post-office-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/94/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 94** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78df130d9fa476025cd7e9e739c039dbc8621b25/act/public/1961/94-post-office-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/845a8a60b528d1335d85f0d796f6eef903f03f96/act/public/1961/94-post-office-amendment-act-1961.md) | first version |  |

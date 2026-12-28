@@ -1,6 +1,6 @@
 # Income Tax (Minimum Family Tax Credit) Order 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4e5c866cc5c3b1653ed179f496d9c4da2e3d5cf/384-income-tax-minimum-family-tax-credit-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/384/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bcebfee430119778376be6644dad67ce85e440e/384-income-tax-minimum-family-tax-credit-order-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/384/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/384** · Ended on 1 April 2012. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4e5c866cc5c3b1653ed179f496d9c4da2e3d5cf/384-income-tax-minimum-family-tax-credit-order-2008.md) | first version |  |
+| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bcebfee430119778376be6644dad67ce85e440e/384-income-tax-minimum-family-tax-credit-order-2008.md) | first version |  |

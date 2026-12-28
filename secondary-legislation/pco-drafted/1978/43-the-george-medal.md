@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/323aafc119235464a14d75f144136fbf0e551a42/secondary-legislation/pco-drafted/1978/43-the-george-medal.md) | first version |  |
+| 10 March 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77fbc207613052c1c52c7471858713df42964fda/secondary-legislation/pco-drafted/1978/43-the-george-medal.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2509f2365336ed3368b59277662627d52e003c18/act/private/1957/6-presbyterian-church-property-trustees-empowering-act-1957.md) | first version |  |
+| 24 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffe7098049a289353fabc58312015c4ccda57a95/act/private/1957/6-presbyterian-church-property-trustees-empowering-act-1957.md) | first version |  |

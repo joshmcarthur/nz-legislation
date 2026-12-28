@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6084386ab88ca2ac430f5d89face3981812f7f3/secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/490e62619cbe4bc31971a1f6cc7c3c512033309a/secondary-legislation/pco-drafted/2008/242-taxation-business-taxation-and-remedial-matters-act-commencement-order-2008.md) | first version |  |

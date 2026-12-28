@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/311682bf33fb8af4d122c263d08742b5e15f9c90/secondary-legislation/pco-drafted/2025/294-education-and-training-southern-institute-of-technology-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa19e65fbf56103cd696c0cb0e6903f375a234a5/secondary-legislation/pco-drafted/2025/294-education-and-training-southern-institute-of-technology-order-2025.md) | first version |  |

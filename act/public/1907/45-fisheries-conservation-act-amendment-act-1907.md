@@ -1,6 +1,6 @@
 # Fisheries Conservation Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b1a8a1e13fe9f2ad086c869d622cb7f6ca082388/45-fisheries-conservation-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/45-fisheries-conservation-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0511e1e1db0e5e56c94ed72f894b31db1944853/45-fisheries-conservation-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/45-fisheries-conservation-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/45/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdadaf9f596ffcef0a84b6deccee00c0223e0a5f/act/public/1907/45-fisheries-conservation-act-amendment-act-1907.md) | first version |  |
+| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4e8f42a8689e843ee40c11a11014abacbd55aa/act/public/1907/45-fisheries-conservation-act-amendment-act-1907.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 August 1990 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 August 1990 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [State-Owned Enterprises (Crown Forestry Management Limited) Order 1996](../../../secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1be6c1cba2310df394f5e9b8dafede6266d7df5/act/public/1990/83-state-owned-enterprises-amendment-act-no-3-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1be6c1cba2310df394f5e9b8dafede6266d7df5) |  |
-| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/512486099a3202ee3350b6c1405ed57fa9cb478d/act/public/1990/83-state-owned-enterprises-amendment-act-no-3-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff62d0f4c11b98979928dfc567734c1f8008e853..0c8ffb2a56e5144f4cecc3330484654002120fa6) |
+| 3 September 2007 | [State-Owned Enterprises (Crown Forestry Management Limited) Order 1996](../../../secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0dbfc879e95f1e9ab7f1b096d6c3aaf32536eaf/act/public/1990/83-state-owned-enterprises-amendment-act-no-3-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0dbfc879e95f1e9ab7f1b096d6c3aaf32536eaf) |  |
+| 1 August 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2885554cb36339ff49665f98d914cc08bbd61cc4/act/public/1990/83-state-owned-enterprises-amendment-act-no-3-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e48eb236509ae218038de88a2aafc157ca706075..f3b6f72ffa73f3808ef84cd85448f9b184ccd063) |

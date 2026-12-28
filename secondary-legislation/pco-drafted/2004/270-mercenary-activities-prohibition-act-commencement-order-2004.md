@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faffd05636574c4587a94424e4cd946eb3f1f548/secondary-legislation/pco-drafted/2004/270-mercenary-activities-prohibition-act-commencement-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee20fa99f2c01012876bb636cee80917b2b9ec4/secondary-legislation/pco-drafted/2004/270-mercenary-activities-prohibition-act-commencement-order-2004.md) | first version |  |

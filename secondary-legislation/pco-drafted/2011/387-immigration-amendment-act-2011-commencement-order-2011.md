@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f917d97d81461b8b23d911684a3e1bc2bb55584/secondary-legislation/pco-drafted/2011/387-immigration-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39b2e1dae215048f89e1a06565b719a88f8e7ecc/secondary-legislation/pco-drafted/2011/387-immigration-amendment-act-2011-commencement-order-2011.md) | first version |  |

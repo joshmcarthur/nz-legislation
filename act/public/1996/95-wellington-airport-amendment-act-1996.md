@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 13 August 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 13 August 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e8a11132ae574391307212b3bd3a4238b6eef26/act/public/1996/95-wellington-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e8a11132ae574391307212b3bd3a4238b6eef26) |  |
-| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3787269036ba7a6283eb4332e75212b70d5d4cd/act/public/1996/95-wellington-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/364fcbdf2ab8e743014a2f29bfe657ca5a76da7a..7c7155ccd612ca42c6b1493fe3b4ba4450febeec) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/928a4935339fcb0223bbe791b22b08d589b7968a/act/public/1996/95-wellington-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/928a4935339fcb0223bbe791b22b08d589b7968a) |  |
+| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2704c0e1237bb8d8321af44d31a97eafef987a7/act/public/1996/95-wellington-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74419b3740c50d3d00ba0d06b8e349bf9f8d57d4..d98c6e5a1b33bb115a64d34dca266f8292eb17e3) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Wellington Airport Act 1990](../../../act/public/1990/56-wellington-airport-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcbe23b008b65db7727b892ca9e3d7b743f005ff))
+- 25 January 2005: [Wellington Airport Act 1990](../../../act/public/1990/56-wellington-airport-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15bac367d07b4d7a731b1062a75940aeb02e1fce))

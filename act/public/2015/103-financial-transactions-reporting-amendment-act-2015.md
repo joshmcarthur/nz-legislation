@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e8f2c80119c1f9a2efdd73558d1de7c61a4ca8c/act/public/2015/103-financial-transactions-reporting-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13a683ba403d7f7766f1684cccf4067dd3967317/act/public/2015/103-financial-transactions-reporting-amendment-act-2015.md) | first version |  |

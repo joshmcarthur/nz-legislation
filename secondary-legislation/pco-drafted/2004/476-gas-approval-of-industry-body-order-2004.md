@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcac58575e08a04e60bc72cfb2247e9538932b0d/secondary-legislation/pco-drafted/2004/476-gas-approval-of-industry-body-order-2004.md) | first version |  |
+| 24 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2459f6654940f9097e518f919624e9da06a8cb25/secondary-legislation/pco-drafted/2004/476-gas-approval-of-industry-body-order-2004.md) | first version |  |

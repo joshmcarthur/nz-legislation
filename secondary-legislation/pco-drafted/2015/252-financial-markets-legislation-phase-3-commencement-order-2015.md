@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39ae8bfbda73828d59bfd088e7040118cd9a68d/secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md) | first version |  |
+| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d7ecb01cb3aafa3efcc58038001de7eb2c2c7a4/secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md) | first version |  |

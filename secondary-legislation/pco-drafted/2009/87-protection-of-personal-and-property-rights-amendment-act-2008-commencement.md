@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82ac917197c3c77848d2e1ddb30d3d482e3435ca/secondary-legislation/pco-drafted/2009/87-protection-of-personal-and-property-rights-amendment-act-2008-commencement.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2b72c5e4a42e662dce5f7a17f7595ac12b52ff9/secondary-legislation/pco-drafted/2009/87-protection-of-personal-and-property-rights-amendment-act-2008-commencement.md) | first version |  |

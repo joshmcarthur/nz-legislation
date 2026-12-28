@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5bde2daab5e50f0586db9465214dd8985491112/secondary-legislation/pco-drafted/2019/49-united-nations-sanctions-isil-daesh-al-qaida-and-taliban-amendment-regulations.md) | first version |  |
+| 11 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dc1d7ec2f1c741a095ed10cfd820e478db25e97/secondary-legislation/pco-drafted/2019/49-united-nations-sanctions-isil-daesh-al-qaida-and-taliban-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 April 2019: [United Nations Sanctions (ISIL (Da’esh), Al-Qaida, and Taliban) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e1c726249b31704e34aff80aed0cb082292e769))
+- 11 April 2019: [United Nations Sanctions (ISIL (Da’esh), Al-Qaida, and Taliban) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/356-united-nations-sanctions-al-qaida-and-taliban-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea71d381ab78b4f0e00f7d66bc4ec8c464123907))

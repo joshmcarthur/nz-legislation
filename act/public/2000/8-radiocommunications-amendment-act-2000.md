@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 April 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 April 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/864325b842806829e0c569d1055a8996c744b733/act/public/2000/8-radiocommunications-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/864325b842806829e0c569d1055a8996c744b733) |  |
-| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50bee43acc8c19cfc660d169f010c961f1d8445e/act/public/2000/8-radiocommunications-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/168ddb8335b8aa5a2e2b657999ed66f0b1572669..2389f4944b93fb79f6f763fc43bfd7f1ed9fdd95) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1610345dd4bfc7d694db57318c8b39fb1d78f51f/act/public/2000/8-radiocommunications-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1610345dd4bfc7d694db57318c8b39fb1d78f51f) |  |
+| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9896d04ad2d7bf1c53070fed38f12223c35edef/act/public/2000/8-radiocommunications-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9857310c4c4067aedd6f93c28bf86314a9075844..a0ee86f76c228b1d022c522a3df4aa42f26349d9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/437b515105f834a23b8545f47c8c170241b62dfa))
+- 3 September 2007: [Radiocommunications Act 1989](../../../act/public/1989/148-radiocommunications-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6a1d3cb37db48e9a41b95f2848dcef3dc313954))

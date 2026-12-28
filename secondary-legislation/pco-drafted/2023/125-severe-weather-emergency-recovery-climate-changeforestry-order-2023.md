@@ -1,6 +1,6 @@
 # Severe Weather Emergency Recovery (Climate Change—Forestry) Order 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91c6a31b4747bb8ba472a30b9641b881cc76516e/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/125/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eeb8740206152d82599837dec12bd26c8b299a80/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/125/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/125** · Ended on 1 January 2025. Not on `main` · Ministry for the Environment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91c6a31b4747bb8ba472a30b9641b881cc76516e/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) | first version |  |
+| 1 January 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eeb8740206152d82599837dec12bd26c8b299a80/125-severe-weather-emergency-recovery-climate-changeforestry-order-2023.md) | first version |  |

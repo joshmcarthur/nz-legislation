@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 3 June 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 June 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0eac68c4ae094919378b4b03c7e34caaa19a6bb8/act/public/1998/49-historic-places-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0eac68c4ae094919378b4b03c7e34caaa19a6bb8) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb3c5f1f1b94be2c51171a9aafea86e82e38ec86/act/public/1998/49-historic-places-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c28d66aa6f4d8c2973294c0c6b961f2a7969cbc..26d4f7d2aa1dd7e1629644d0802b8530abce6b8b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0a4e978a83d73171cfb65f82fd91f54303071af/act/public/1998/49-historic-places-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0a4e978a83d73171cfb65f82fd91f54303071af) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d057cdeca05f66deefad3c30d2b099ab9af946d9/act/public/1998/49-historic-places-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4dc8145651442c62392be269d66538d04de1c786..53422b3cb34d5ce7ced64e030e07549ef8297094) |

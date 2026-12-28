@@ -1,6 +1,6 @@
 # Imprest Supply Act 1924 (No. 3)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4017ca5bf218647b40b0efa5abef004090b0a33/4-imprest-supply-act-1924-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/4-imprest-supply-act-1924-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9202d54d1fc268d1ee7b433d87810cf69b74fa8b/4-imprest-supply-act-1924-no-3.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/4-imprest-supply-act-1924-no-3.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/4/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d46574cca4013988daa66dcd8352268bd924e1c/act/public/1924/4-imprest-supply-act-1924-no-3.md) | first version |  |
+| 29 August 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e036df30c837190f19d850dcf34a1e957b4a4fbd/act/public/1924/4-imprest-supply-act-1924-no-3.md) | first version |  |

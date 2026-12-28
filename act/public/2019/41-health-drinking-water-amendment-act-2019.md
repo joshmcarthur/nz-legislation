@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1de900033144132be7b9352d70b06e0ae768f75b/act/public/2019/41-health-drinking-water-amendment-act-2019.md) | first version |  |
+| 31 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035d1d52855f173ad44fa5ded5a157db51171169/act/public/2019/41-health-drinking-water-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2019: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d47bfabc0832136cbeb9c6a11fc6deb50f19c123))
+- 1 August 2019: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a17bb15c35712f1e5323a2af5e672048183b9f28))

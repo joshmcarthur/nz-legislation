@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e91bef8d8ff7d7f63be63fbef86fa42f8e7fa3d9/secondary-legislation/pco-drafted/1993/135-lake-rotorua-motutara-wildlife-refuge-order-1993.md) | first version |  |
+| 21 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b46b97f08b95842e9609b04f5bf7c59a0cf467d9/secondary-legislation/pco-drafted/1993/135-lake-rotorua-motutara-wildlife-refuge-order-1993.md) | first version |  |

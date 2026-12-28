@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 17 September 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 17 September 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b3fa704f053d41067942a1c94b1f26132746b7b/act/local/1891/8-wellington-boys-institute-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b3fa704f053d41067942a1c94b1f26132746b7b) |  |
-| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c80ef8f136993f0a128d085e50b5cd56a0a38a1/act/local/1891/8-wellington-boys-institute-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b83abd87e1e8af3dd84c20344fadccc6a02eb650..f987057d6699199d31fa95693f3f55549fff1f1e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c10458391c50f7f66c16e0ff183e7dbb5ee696e4/act/local/1891/8-wellington-boys-institute-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c10458391c50f7f66c16e0ff183e7dbb5ee696e4) |  |
+| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ecb55d054a33cdd7297f310da33437fbbf98c55/act/local/1891/8-wellington-boys-institute-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c244dff76a5596e855f7dafb692d942aac3699d..389a2a757e79cf2a9705b8893d2e982261977f80) |

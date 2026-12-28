@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afd6b92e7ed18bfb43b38cbc33adc0ee83dc4c5a/secondary-legislation/pco-drafted/2000/205-children-young-persons-and-their-families-residential-care-amendment.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e9d335d158bcf64a01900d017bfceea0f6af038/secondary-legislation/pco-drafted/2000/205-children-young-persons-and-their-families-residential-care-amendment.md) | first version |  |

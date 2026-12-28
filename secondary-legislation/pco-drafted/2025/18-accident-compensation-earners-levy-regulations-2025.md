@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8acc542948d34143a1ea3a6a6e85753492731ed/secondary-legislation/pco-drafted/2025/18-accident-compensation-earners-levy-regulations-2025.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8174d799bee4a6949f5efa8ab30f6a34d8f506fe/secondary-legislation/pco-drafted/2025/18-accident-compensation-earners-levy-regulations-2025.md) | first version |  |

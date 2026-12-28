@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 1 March 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 March 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8920d044c8cea5283b55e4ff409a9573b00df72d/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8920d044c8cea5283b55e4ff409a9573b00df72d) |  |
-| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a781e30ed7319172579decf4fbdaf23e384f9dcb/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84601be2f8d6457b6ca9fe6163f3cd2973e257d5..426e31d4ac31da2f640c2471e57411e48908005c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f145e756c989bc7937abd77ea47fd27852c31604/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f145e756c989bc7937abd77ea47fd27852c31604) |  |
+| 1 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b2fd92d53477c5cf2a5a4faa953f41db9c185c7/act/public/2004/2-resource-management-energy-and-climate-change-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61951c4c13a437ef0bef8efc9e2fc7ed8852f83f..588db3c3af2e3458c56ac1e009258995c5351a5d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))

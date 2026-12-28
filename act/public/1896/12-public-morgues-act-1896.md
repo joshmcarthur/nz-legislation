@@ -1,6 +1,6 @@
 # Public Morgues Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1b78af20af7ae7e0484ee5c119416babe7c26262/12-public-morgues-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/12-public-morgues-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/677be89429b786c6171d6d2c39a2e58f377199fe/12-public-morgues-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/12-public-morgues-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/12/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c101416ae20aa5b87e5dc7614f0ad328bd6ba35/act/public/1896/12-public-morgues-act-1896.md) | first version |  |
+| 11 September 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1674d665f71bfbf80a2739a6c95c4dc6c5540bad/act/public/1896/12-public-morgues-act-1896.md) | first version |  |

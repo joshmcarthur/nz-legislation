@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Protection Framework) Order 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d1ff92aff81794ce6e0b47da46dadad83d90acd5/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e178d5c7d1415108fc4e0cb1e41c40bd491f8a96/386-covid-19-public-health-response-protection-framework-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/386/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2021/386** · Ended on 12 September 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1ff92aff81794ce6e0b47da46dadad83d90acd5/386-covid-19-public-health-response-protection-framework-order-2021.md) | first version |  |
+| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e178d5c7d1415108fc4e0cb1e41c40bd491f8a96/386-covid-19-public-health-response-protection-framework-order-2021.md) | first version |  |

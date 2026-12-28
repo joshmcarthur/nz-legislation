@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12b7c7028665ff0b2727100d8251c4d65081b85f/secondary-legislation/pco-drafted/2016/261-major-events-management-world-masters-games-2017-order-2016.md) | first version |  |
+| 14 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec8db132ff3295f3f680fbb64a34fd25c02813b9/secondary-legislation/pco-drafted/2016/261-major-events-management-world-masters-games-2017-order-2016.md) | first version |  |

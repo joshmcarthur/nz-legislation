@@ -1,6 +1,6 @@
 # Education Reserves Leases Validation and Empowering Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/29fda06270b844f96b85616c3500b103d52743bd/235-education-reserves-leases-validation-and-empowering-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/235-education-reserves-leases-validation-and-empowering-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/235/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1cd606c8834e7c4a1d89132b1f0c0b49ebc33bb2/235-education-reserves-leases-validation-and-empowering-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/235-education-reserves-leases-validation-and-empowering-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/235/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 235** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0a06c1ecaef32762bf5743437c50fd0698adbdd/act/public/1908/235-education-reserves-leases-validation-and-empowering-act-1908.md) | first version |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/629975145579b40b24b5e8ea994f0a4989f197eb/act/public/1908/235-education-reserves-leases-validation-and-empowering-act-1908.md) | first version |  |

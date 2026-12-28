@@ -1,6 +1,6 @@
 # Kaiapoi Native Industrial School Grant Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8887fe522e60f2238b1566421e2488f74757cee8/69-kaiapoi-native-industrial-school-grant-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/69-kaiapoi-native-industrial-school-grant-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8dcc03043b7ed932de180a6e8dc7acf84303616/69-kaiapoi-native-industrial-school-grant-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/69-kaiapoi-native-industrial-school-grant-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/69/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 69** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c3406c02e5bf43bd50d54b1cb24ca53b5e66a8f/act/public/1870/69-kaiapoi-native-industrial-school-grant-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d695a92332f3c9a29f285410eab30994b25215af/act/public/1870/69-kaiapoi-native-industrial-school-grant-act-1870.md) | first version |  |

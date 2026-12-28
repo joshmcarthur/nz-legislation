@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b2e455abc176edddddadf258cf23ff5d73010c8/secondary-legislation/pco-drafted/2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0de88fb8c5df318313bac61ee665b4c782c23b84/secondary-legislation/pco-drafted/2022/222-united-nations-sanctions-somalia-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [United Nations Sanctions (Somalia) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1d5f14c256553b99a851f599003718aaf37859a))
+- 1 September 2022: [United Nations Sanctions (Somalia) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/68-united-nations-sanctions-somalia-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07c6e4bea2c248305424ee376e7f890144903fe9))

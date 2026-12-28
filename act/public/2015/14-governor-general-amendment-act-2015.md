@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1525803040a25099941a285d371c1a4debfb2ffd/act/public/2015/14-governor-general-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de87a47ccfad793a140a94a4547151e967ea4cd7/act/public/2015/14-governor-general-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/279867cbab6d673bf3f2f455d6cef39bb0e3d7f3))
+- 26 March 2015: [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c8f9e39e053da1dab883e9b982633932be22621))

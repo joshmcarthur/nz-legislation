@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c12e38256dc3f93a702e889fb10eb443f803e01/secondary-legislation/pco-drafted/2019/193-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |
+| 12 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43fdc0531e9b093444d0379d434e6652d3656dd/secondary-legislation/pco-drafted/2019/193-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |

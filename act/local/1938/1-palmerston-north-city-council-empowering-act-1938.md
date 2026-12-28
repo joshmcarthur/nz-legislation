@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2dc8d73090c36dd68a41bcac06840a7ed94e2fb/act/local/1938/1-palmerston-north-city-council-empowering-act-1938.md) | first version |  |
+| 15 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d59b5486a38576b8f2946f089fd5691208004d26/act/local/1938/1-palmerston-north-city-council-empowering-act-1938.md) | first version |  |

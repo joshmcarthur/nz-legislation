@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 21 November 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb96b1c02986b6476ec4ff1b1f3a78f307114d4/act/public/2004/91-status-of-children-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cb96b1c02986b6476ec4ff1b1f3a78f307114d4) |  |
-| 21 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f290568c393fc878ccb996727554f3da8064a2d/act/public/2004/91-status-of-children-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e70eb028cbecfb4b1f7cb583a6fd5efc5b2f5f46..9bdb72c2f65728d2613c36def8666fbe4d191c21) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/899ab4e8c7ce9caf9596172cf30b7cb47123cb7e/act/public/2004/91-status-of-children-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/899ab4e8c7ce9caf9596172cf30b7cb47123cb7e) |  |
+| 21 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b2356216c8d1209825efbfc19a0860ca42e4086/act/public/2004/91-status-of-children-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/805ec00095215c189dc5392d984b1b4ebceac97a..4990db0d6873c5ab5cfdb94815baec3ebafb2142) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7da50bd02963b8c6ee13aaf115a895ea018243c))
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e33ac25dba90b83e3de43ad27fd7041f8bfd104))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))
+- 3 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65ded760363bef1842fcbab5290f077eb4cb884b))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))

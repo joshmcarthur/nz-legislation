@@ -1,6 +1,6 @@
 # Standards Amendment Act 2006 Commencement Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6f6e8bbdd4c9f487053b0c96fdd16151fec84362/326-standards-amendment-act-2006-commencement-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/326-standards-amendment-act-2006-commencement-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/326/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44b39ffd964bbe2240fe98c5c10fff0e14e99725/326-standards-amendment-act-2006-commencement-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/326-standards-amendment-act-2006-commencement-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/326/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/326** · Ended on 1 March 2016. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f6e8bbdd4c9f487053b0c96fdd16151fec84362/326-standards-amendment-act-2006-commencement-order-2006.md) | first version |  |
+| 1 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44b39ffd964bbe2240fe98c5c10fff0e14e99725/326-standards-amendment-act-2006-commencement-order-2006.md) | first version |  |

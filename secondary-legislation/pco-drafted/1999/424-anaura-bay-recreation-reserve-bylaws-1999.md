@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f5d8e58d30572f05245640a13011afa280e130b/secondary-legislation/pco-drafted/1999/424-anaura-bay-recreation-reserve-bylaws-1999.md) | first version |  |
+| 17 December 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c0529857e91d6b95235c6ed7f871cc8192e05d/secondary-legislation/pco-drafted/1999/424-anaura-bay-recreation-reserve-bylaws-1999.md) | first version |  |

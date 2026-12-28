@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fc2c81619f6c95d194be2ec3c68f18ddf25bab2/secondary-legislation/pco-drafted/2016/117-financial-reporting-amendment-regulations-2016.md) | first version |  |
+| 30 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc74dc29d38e342940a7c832e1e92bb1a3cc3a04/secondary-legislation/pco-drafted/2016/117-financial-reporting-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2016: [Financial Reporting Regulations 2015](../../../secondary-legislation/pco-drafted/2015/117-financial-reporting-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e133121dfeca59a5e68ebd8cc92a473b8721bae))
+- 30 June 2016: [Financial Reporting Regulations 2015](../../../secondary-legislation/pco-drafted/2015/117-financial-reporting-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ce3acbe781bcd943d3c5b578360cc578cff970c))

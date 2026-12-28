@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ad81f9043e1cbe07187968470f5f267cba6b097/act/public/2015/92-construction-contracts-amendment-act-2015.md) | first version |  |
+| 22 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c95621693fb75edf52ed720aac3d75ef42453912/act/public/2015/92-construction-contracts-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 December 2015: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a1057b196d41a77b922a8e3132b42f991dbe524))
-- 1 September 2016: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab9f7fa99fb3b47b30e5bd3e0005059a72b02646))
-- 31 March 2017: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aba09060d5071a2cd874084a2e44e67f561f2889))
+- 1 December 2015: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da07d98e741b500cd20a7c4fbf12b1a562be3dad))
+- 1 September 2016: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6509e814710801b95b6b33777eb3a28754c2c33))
+- 31 March 2017: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6b0a24747ea7b58a44ef074a159ccac4a62a734))

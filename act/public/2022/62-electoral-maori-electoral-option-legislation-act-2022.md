@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbaae7d4ee8ac08657ec8e174ad64b868f4fc8a0/act/public/2022/62-electoral-maori-electoral-option-legislation-act-2022.md) | first version |  |
+| 18 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b89688ba50316182bc734bc58fef491e12a4bd5/act/public/2022/62-electoral-maori-electoral-option-legislation-act-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 31 March 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d59163b68ae574f45a560104268a9eb37a6e6e4))
-- 31 March 2023: [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../../act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cd52ccfe775479581b4c919468c4e3af2703863))
-- 31 March 2023: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77b99266aa36a60adb8b0c76288f074b90b7ab82))
+- 31 March 2023: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f78ffdc2fcc5de8bb93bb02e0c0c3e1c54f0aca))
+- 31 March 2023: [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../../act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f115148950a89d145fdf312d76bd455e8ec654fe))
+- 31 March 2023: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/691ac67aed70b02a949a6945b71a451db81a6139))

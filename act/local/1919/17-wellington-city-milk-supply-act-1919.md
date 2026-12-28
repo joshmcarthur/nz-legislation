@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 4 November 1919 and 3 September 2007. The changes in that time show as one.
+> There is no text between 4 November 1919 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Wellington City Milk-supply Amendment Act 1926<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a09b6d5132ded1af14e9b4ab9e39d5cdd0cf715b/act/local/1919/17-wellington-city-milk-supply-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a09b6d5132ded1af14e9b4ab9e39d5cdd0cf715b) |  |
-| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cf4e72e58f9978ebcf715c56f2e9389ca40a26d/act/local/1919/17-wellington-city-milk-supply-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ba74dc71139c6308b910d55bfc8ec7952a75c1e..f0dcd67caad49588c29c320d034156c64cab3a52) |
+| 3 September 2007 | Wellington City Milk-supply Amendment Act 1926<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d9081a6dca05c483570aef1bad98b37e3f00087/act/local/1919/17-wellington-city-milk-supply-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d9081a6dca05c483570aef1bad98b37e3f00087) |  |
+| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/653c57d1522e9c60d6b3b115b675f2c491b7efee/act/local/1919/17-wellington-city-milk-supply-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/027b2d93b35f9ad0369b2fe48b12ac90e28479cf..9b75a2f5fbee8e54ff9e194a7e636ea3363d6247) |

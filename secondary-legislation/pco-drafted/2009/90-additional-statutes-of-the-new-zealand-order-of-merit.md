@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5415b475c0b8670a5e43f9b17ffb894c946fbed8/secondary-legislation/pco-drafted/2009/90-additional-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |
+| 23 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44cd6a6ed39002cca03979829a402f250f5a0733/secondary-legislation/pco-drafted/2009/90-additional-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |

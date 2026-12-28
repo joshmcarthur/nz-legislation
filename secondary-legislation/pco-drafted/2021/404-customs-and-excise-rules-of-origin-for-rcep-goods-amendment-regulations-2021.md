@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46ca22dfa5b6785acfa8e2d58d437cd3aa5a2c22/secondary-legislation/pco-drafted/2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md) | first version |  |
+| 1 January 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4cdf6fe23480daf81397ae4ad37d5c35b0b6aae/secondary-legislation/pco-drafted/2021/404-customs-and-excise-rules-of-origin-for-rcep-goods-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaa715b149f87ace88129519e063db2f0db365f5))
+- 1 January 2022: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bca06d1a0d6054c6e0f8b9e3a7e9740b8503fc6))

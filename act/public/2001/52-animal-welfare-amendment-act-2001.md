@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c06a7b1276a865abe584e471d8f0956bb068c05a/act/public/2001/52-animal-welfare-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c06a7b1276a865abe584e471d8f0956bb068c05a) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/979a036df9ab5534e0249acdcff4b645c82be823/act/public/2001/52-animal-welfare-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3cc963f4923c0688954d7634a7b57cbb2068e65..4b7bd920ff8117976726e0b08a85ae98a72277a9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f61345721ef25de88df5700fbeab1f160c9b599/act/public/2001/52-animal-welfare-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f61345721ef25de88df5700fbeab1f160c9b599) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d2a4cb22039178f726ee206b7c5c3142144595/act/public/2001/52-animal-welfare-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17ec78ae1d9137ce00133811eff4e0e9d630f892..e99c6ea167a278e8b0d16b52d0c81617d2fa5078) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08a8b53351b8f89667e823ef238bf1ae006e6874))
+- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244b2bf9bfb65d1ffb957aef3d3d9e1cb25201a5))

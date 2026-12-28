@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1909 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 December 1909 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0619716337ba83b70411617d9e75f4d8c1bdec14/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0619716337ba83b70411617d9e75f4d8c1bdec14) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f348a6ae705323bd07356763e2d40677ae6e7b6/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c36ca1ec6506f022d90b88eb64209441bd675fb7..01bcbb6a8f5873aaaeea4dcdfa2d84b93604c732) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e6b326e7e419636b99e9f5c3bacb3746e3ffedc/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e6b326e7e419636b99e9f5c3bacb3746e3ffedc) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d04b0c0125c268849d6408d95bbee8c3a01a981/act/local/1909/25-wellington-city-streets-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0ba2e5101e07d09ab116d31964e668fa2bbdc58..df75ba24744d1718b56540b29f086b3274424cfa) |

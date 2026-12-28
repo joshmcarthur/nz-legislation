@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cec394cdeca63a1468da61e1e16ac6f9be5346d/secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md) | first version |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bec1bb86a3733dde86865dcbd82b1915f948095c/secondary-legislation/pco-drafted/2008/312-infectious-and-notifiable-disease-invasive-pneumococcal-disease-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2008: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bbb644f7375325053c0f536bd601dd3e4f2dd99))
+- 16 October 2008: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7223e85352fb40bb1dc6b70f28bc386f74ec59d))

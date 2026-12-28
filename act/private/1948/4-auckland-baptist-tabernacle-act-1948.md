@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0026805bc2e7331fbdf40e63639f15a3b0c09423/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9c0aeb921822aaf7dbf76389614a46ab7f5310b/act/private/1948/4-auckland-baptist-tabernacle-act-1948.md) | first version |  |

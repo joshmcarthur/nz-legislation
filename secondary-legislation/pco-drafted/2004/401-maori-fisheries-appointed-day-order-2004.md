@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a747af1e6014aa347d968dc8a6da71dcfa725fc/secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b600b55c7db8f84f65720aea4a1ff9eff8143d34/secondary-legislation/pco-drafted/2004/401-maori-fisheries-appointed-day-order-2004.md) | first version |  |

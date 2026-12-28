@@ -1,6 +1,6 @@
 # Public Revenues Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b2739bc6705c77ff827360c16027604997fc9447/25-public-revenues-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/25-public-revenues-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0c01451c9b825a29e87b72ed81f03e45e7b135e/25-public-revenues-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/25-public-revenues-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/25/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00726390b7e99c8fd4dc5ce8be3af01585421092/act/public/1872/25-public-revenues-act-1872.md) | first version |  |
+| 21 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e18c485ee945b1370fb5c313702f4f6aec40e844/act/public/1872/25-public-revenues-act-1872.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fed4526d31f6c4f21bea7dd62ba57ba44e4047bd/secondary-legislation/pco-drafted/2026/225-education-2027-school-staffing-order-2026.md) | first version |  |
+| 10 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74c01ea80d58f10152ae9426f98b272d560b9079/secondary-legislation/pco-drafted/2026/225-education-2027-school-staffing-order-2026.md) | first version |  |

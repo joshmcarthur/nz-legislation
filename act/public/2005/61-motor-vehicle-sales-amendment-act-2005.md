@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 16 May 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 May 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bca03ce3d0b258810661d84c3764ced374db0d95/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bca03ce3d0b258810661d84c3764ced374db0d95) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4cbe4c1abd4992dad1b25975f8deddcf03e5f0d/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec1bb837bb56ea0ced59e7ad60af3a574e74bfd2..12b6f80a3b0e7bc5030ec018cad9fc90d766e14c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ffe810c10c7c1d2e18b80c002b3a611afd923f8/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ffe810c10c7c1d2e18b80c002b3a611afd923f8) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e619c3fdd691f977c1903ee7f436cd2046d40a1b/act/public/2005/61-motor-vehicle-sales-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9abde57b30aaca7209f75a2729e12b50bbad4be..019bd13438d671c1aa4575f6737fe250bc01dc96) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f4c21ade2fcfeceebeb51578f5de0fc1875bf9a))
+- 3 September 2007: [Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4248eff0c7a635e099be707b2c77a40bfa734c5))

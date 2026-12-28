@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3780b9171253d43bf91ff6d9ae30bacca0094266/act/public/1932/46-reserves-and-other-lands-disposal-act-193233.md) | first version |  |
+| 1 April 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9dd1cc3dd741ec6d4eb2156ba4ec39a409f1230/act/public/1932/46-reserves-and-other-lands-disposal-act-193233.md) | first version |  |

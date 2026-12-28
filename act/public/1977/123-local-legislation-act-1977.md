@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed529fc0f96187206d1dcbfda1f6bf9d0dd58581/act/public/1977/123-local-legislation-act-1977.md) | first version |  |
+| 19 January 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/463cdb25ba4ab10d72bc0647f25f5bd56b804e4f/act/public/1977/123-local-legislation-act-1977.md) | first version |  |

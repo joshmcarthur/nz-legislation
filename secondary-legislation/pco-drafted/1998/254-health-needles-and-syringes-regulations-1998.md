@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 22 December 2005 and 1 July 2013. The changes in that time show as one.
+> There is no text between 22 December 2005 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/573f4f1106100d3948b9f0be4ac23bb68b3fcc64/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/573f4f1106100d3948b9f0be4ac23bb68b3fcc64) |  |
-| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a7ba38d081ebe4390dd3d07520ccfd72001df14/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/846aec46a3d5b39b08651177264ec81f896a6420..56821802bd9392d8812a1f21a1e06aefc109a9a6) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7241f5070ffc1ae8c25fdb3a434faadcc4a8eff5/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7241f5070ffc1ae8c25fdb3a434faadcc4a8eff5) |  |
+| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13dfee55c27610fb84b7748a2661324072b54ddc/secondary-legislation/pco-drafted/1998/254-health-needles-and-syringes-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f7d278ea1f31e70f8ab94c61f8b19931ca2f595..20d0e0975673fc3f1890d0b3b0a438a62853d6f7) |

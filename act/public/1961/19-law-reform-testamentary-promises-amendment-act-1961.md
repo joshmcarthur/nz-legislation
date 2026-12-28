@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 October 1961 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 October 1961 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af138839101bbbaa3b4dbfa81eb1f9aff7a24f37/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af138839101bbbaa3b4dbfa81eb1f9aff7a24f37) |  |
-| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd920008f05a355ae90730dcd378c82de7a3cec4/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/167200fc459c9f5b3158db3308fb300c91ed2d7e..d054a665beaf779ce1b983ec3fbeabaa087dc4a1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56aed54c64327706e216946c624ef908b712234c/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56aed54c64327706e216946c624ef908b712234c) |  |
+| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d5d3441091155f6d8bfb80a1887997bb366b7f7/act/public/1961/19-law-reform-testamentary-promises-amendment-act-1961.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f73dd227641cebe9a3c31036a82149c34e4aa3bb..186825acfe7b92ca0f4f26b9ea1bdd07aaa9005f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5e665c0ec476ad0fa139fdc01567642da6f69f1))
+- 3 September 2007: [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abf2d72705dc0d04739b77af3edcc51366d51924))

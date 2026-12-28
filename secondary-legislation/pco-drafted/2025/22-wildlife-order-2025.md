@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008068a40b9b03b9de4a28e33a2049e976cec117/secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5192e2f87baf716345174e354da3f83752fe7a50/secondary-legislation/pco-drafted/2025/22-wildlife-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 May 2025: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f76920f00f8f03044ec63c1f780fa4638dbbb3e9))
+- 3 May 2025: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e5f625dc7656c635195c0eb1596b9664c6ea897))

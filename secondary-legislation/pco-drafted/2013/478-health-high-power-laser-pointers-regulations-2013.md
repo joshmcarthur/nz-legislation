@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/256171854689869620f9481e8a1d559cd001702e/secondary-legislation/pco-drafted/2013/478-health-high-power-laser-pointers-regulations-2013.md) | first version |  |
+| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8db769f0985d6714eca1ccd9f304ee2117d381e/secondary-legislation/pco-drafted/2013/478-health-high-power-laser-pointers-regulations-2013.md) | first version |  |

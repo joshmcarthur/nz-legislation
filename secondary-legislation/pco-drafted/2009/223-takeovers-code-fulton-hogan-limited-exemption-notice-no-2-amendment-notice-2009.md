@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/931042bb7c03c2a2727a59a59d66fe402b98485f/secondary-legislation/pco-drafted/2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md) | first version |  |
+| 20 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c1aa56e17134dad962eef94ad341ee79f437d96/secondary-legislation/pco-drafted/2009/223-takeovers-code-fulton-hogan-limited-exemption-notice-no-2-amendment-notice-2009.md) | first version |  |

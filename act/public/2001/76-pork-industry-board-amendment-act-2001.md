@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbfa9b437b5016899c168df348765f208df7811f/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fbfa9b437b5016899c168df348765f208df7811f) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39c22ccad1483cd7058ace5e52d03a9d3679f22/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/726b148e39162598a0c59b2b7ff350b7dd2c4925..094457ae72c4ab67e23b13d9a3ac752c16b16a15) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb46111e7e5cd23303dfe97e54f6c23fd08c867e/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb46111e7e5cd23303dfe97e54f6c23fd08c867e) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaad3ab39674f1ead5290fda508c54431a180801/act/public/2001/76-pork-industry-board-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88f41a7c6c701e94e516f194b4ac637ca7df6d5e..321eee7aea968f5fa956c94da2165fbdde91746e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d4361dc1475bbaa347553f544420d71f12f70d2))
+- 3 September 2007: [Pork Industry Board Act 1997](../../../act/public/1997/106-pork-industry-board-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d0f48806d4fdcb54d0ddd4154af4fbdd5ed8620))

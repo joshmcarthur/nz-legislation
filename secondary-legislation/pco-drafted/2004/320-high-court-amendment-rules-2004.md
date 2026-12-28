@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc91edbc14f3fe09a5bc4df1f544b3f8941f75d5/secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b680df33b5b32930587c5e5ff22bd55718a5c2e8/secondary-legislation/pco-drafted/2004/320-high-court-amendment-rules-2004.md) | first version |  |

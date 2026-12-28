@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32efd03b77d480509ebd5c0dbde3940e2c05758/secondary-legislation/pco-drafted/2016/165-new-zealand-general-service-medal-iraq-2015-regulations-2016.md) | first version |  |
+| 6 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d858ba0408c768eecf820769e9ebb713395e2f6/secondary-legislation/pco-drafted/2016/165-new-zealand-general-service-medal-iraq-2015-regulations-2016.md) | first version |  |

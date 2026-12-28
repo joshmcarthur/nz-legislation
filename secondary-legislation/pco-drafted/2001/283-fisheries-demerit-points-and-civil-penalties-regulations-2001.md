@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 11 November 2004 and 1 October 2017. The changes in that time show as one.
+> There is no text between 11 November 2004 and 1 October 2017, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2017 | [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/88c2d4b354adaa9ceec7f29943df04059afe08e3/secondary-legislation/pco-drafted/2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88c2d4b354adaa9ceec7f29943df04059afe08e3) |  |
-| 11 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae4777cffdde078d830c05b6cb0b617c627cd2c9/secondary-legislation/pco-drafted/2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5561ece8c0189b33a6152d41bab9ce108c3bc0c4..1d807f2639180a8f969434d5958103f71c29a38a) |
+| 1 October 2017 | [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0800ebebed4dc33b2c492711335ed5646931326/secondary-legislation/pco-drafted/2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0800ebebed4dc33b2c492711335ed5646931326) |  |
+| 11 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcc256e5ece70f34b3b890084a0e14ee4118be18/secondary-legislation/pco-drafted/2001/283-fisheries-demerit-points-and-civil-penalties-regulations-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f025ee51148045b767452f4676d3c1b85fffd2ef..3d5a0236892f0b8851258667f9124cbf9c454a63) |

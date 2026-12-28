@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9830903bb527fb8efeac401dddd80ff07f6e70a7/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | first version |  |
+| 20 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5958ad2c069283e700635288ffdb279e3819686e/act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | first version |  |

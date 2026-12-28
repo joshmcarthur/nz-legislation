@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 23 September 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 September 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c486a3fd033c1e9cb6a65c0c72dd9f4ae812063/act/public/1997/76-child-support-amendment-act-no-3-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c486a3fd033c1e9cb6a65c0c72dd9f4ae812063) |  |
-| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5b744f365a3024fa1e72fb6d3369e73b5e8e236/act/public/1997/76-child-support-amendment-act-no-3-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdbb0d24a2f4ba28e639d212b76e487ad2749bfb..e40dd0923e5842e3d6e710a29fdb4439c27dea2c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ba64de72d7664dca520045e1f8e8dacbf9def84/act/public/1997/76-child-support-amendment-act-no-3-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ba64de72d7664dca520045e1f8e8dacbf9def84) |  |
+| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be9cf7ce6703aa13ed0e2ac9b11cfa4c7a0eef50/act/public/1997/76-child-support-amendment-act-no-3-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/638f725b7d34c88ecd34837bd1ddca0d985de718..88b2f04782b021a5bfd53d8bad14905a7ca463d0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d40097a799b1788fdc233fad89fa26400ee923fb))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))

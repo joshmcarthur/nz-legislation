@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0565e6ec78cb0acc362c1679fa81592c011fa976/act/public/2013/29-evidence-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab59c74169786e83c1a2c50487fc24b7c5df3b6e/act/public/2013/29-evidence-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0b28389fd8d95682008fdcae7617cea2a553319))
+- 1 July 2013: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae3a0a5d699c8a25c3293d9a2b112f2f5888ccc9))

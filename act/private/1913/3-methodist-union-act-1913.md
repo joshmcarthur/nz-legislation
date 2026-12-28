@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f3a40b83db9b23c3fbfebfdac3c22ed390be560/act/private/1913/3-methodist-union-act-1913.md) | first version |  |
+| 4 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50d85d091a0d1ee929bc70533701f495f52f52e5/act/private/1913/3-methodist-union-act-1913.md) | first version |  |

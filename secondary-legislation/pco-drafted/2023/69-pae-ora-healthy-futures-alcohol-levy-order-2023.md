@@ -1,6 +1,6 @@
 # Pae Ora (Healthy Futures) Alcohol Levy Order 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d5b45f234e961ea8e4973dcedb0ee20ee73bf48f/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/69/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ada355a20464004dc9a966916ad24f6fc9e9d6ca/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/69/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/69** · Ended on 1 July 2024. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5b45f234e961ea8e4973dcedb0ee20ee73bf48f/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) | first version |  |
+| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ada355a20464004dc9a966916ad24f6fc9e9d6ca/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) | first version |  |

@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 8 September 1894 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 September 1894 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/09722e5e05b9bec3faff59af65562c45c87eb654/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09722e5e05b9bec3faff59af65562c45c87eb654) |  |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b863e35f42cf83b084f78a81b0253fab8ac2e0b/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b863e35f42cf83b084f78a81b0253fab8ac2e0b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c6ba4c034f01ec1d93b02dd7b597e68db030d5cf..f479c9c99f5d7e03450538149ff89c3c04a17bf3) |
-| 8 September 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f235798200fdc5d240a517fc1f3e14c1fbaf4a/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ef39ad6e819f18e33cb55e1fd9a87d9380bcedb2..f479c9c99f5d7e03450538149ff89c3c04a17bf3) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b7c48259d7bcd97be51d340b38cf8824da0dc29/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4b7c48259d7bcd97be51d340b38cf8824da0dc29) |  |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/36cbad2c592ad8f514271b69144e00bcd2b7c878/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/36cbad2c592ad8f514271b69144e00bcd2b7c878) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d4c9936865f2f0e4bc24b41a66e5732fa9534a6f..8c6e7cb172277e3405bf56ee3ada75247f510967) |
+| 8 September 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fea7411899e133f45f27baadc779b7a1d8cddf8a/act/local/1894/6-wellington-city-drainage-empowering-act-1894.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a4e7a1b010d1c678fb3315864e65cdd94778cc2f..8c6e7cb172277e3405bf56ee3ada75247f510967) |

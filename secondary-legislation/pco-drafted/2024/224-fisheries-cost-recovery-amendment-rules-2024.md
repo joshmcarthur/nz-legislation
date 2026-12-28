@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f7024bcb9a9e3546255f314547ce2bcba782c25/secondary-legislation/pco-drafted/2024/224-fisheries-cost-recovery-amendment-rules-2024.md) | first version |  |
+| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43b0a2f7dff7dd8c484f39b4c77d2708d1e2b237/secondary-legislation/pco-drafted/2024/224-fisheries-cost-recovery-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 December 2024: [Fisheries (Cost Recovery) Rules 2001](../../../secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e69d739b109b17a45449396de66413d848c80d33))
+- 2 December 2024: [Fisheries (Cost Recovery) Rules 2001](../../../secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/049ac81686bfa75f5ea580f225cb210729f6ef50))

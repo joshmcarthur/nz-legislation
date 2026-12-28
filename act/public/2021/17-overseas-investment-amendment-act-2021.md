@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2021 | [Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021](../../../secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f66a40f25ed0aff7fd2852196fe2ca3e2df97c2/act/public/2021/17-overseas-investment-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f66a40f25ed0aff7fd2852196fe2ca3e2df97c2) |  |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79cd06941cb90aa8a6934c47c8d816e3cd01f1d4/act/public/2021/17-overseas-investment-amendment-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0e135c8112006fb5bab9621f5b3b902b263b188..74b33243e4f95047955ef1d8a7861c8ff4ed6e03) |
+| 24 November 2021 | [Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021](../../../secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab7e40427d2add174176e155cb1b3de60ea2af33/act/public/2021/17-overseas-investment-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab7e40427d2add174176e155cb1b3de60ea2af33) |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15bc911b9e05ecc75efc7a000a932eb181cf6e1e/act/public/2021/17-overseas-investment-amendment-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/554e9316b20238fea93fe2460f6f26f610f276f0..9b8b6e34c0c29cd94f72946679dc704223054a67) |
 
 ## What this law changed (4)
 
-- 5 July 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d2530c052bfe5ffa335fefd5b223b0f84f46ad4))
-- 5 July 2021: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c221c2b865300a32ce96a058adc7cc770445549))
-- 24 November 2021: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1620a14e2f18f235d3a62937095164246d269672))
-- 24 November 2021: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/898b5622a0bf3c04106ffb23b03c77114bc6b251))
+- 5 July 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de2201366c87d59e292b7e0c48e09ecc7ec3e4ca))
+- 5 July 2021: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0513279c6b244545b6ba25b84949fd8e725b6bf1))
+- 24 November 2021: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb8f38a8fb517f4c724ef55dc791848d9c8a9992))
+- 24 November 2021: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/587b7acb5e0a946f020ca2f5c88eb0cf317ac851))

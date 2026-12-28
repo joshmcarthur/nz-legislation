@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71b7acc5ad6ac211e9dc3f5b8c60b4d93d337b8e/secondary-legislation/pco-drafted/1997/272-health-reforms-transitional-provisions-act-commencement-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7f32ff7eeaa25e7b55c0ca226931a8d30d66996/secondary-legislation/pco-drafted/1997/272-health-reforms-transitional-provisions-act-commencement-order-1997.md) | first version |  |

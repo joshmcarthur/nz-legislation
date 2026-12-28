@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1b527b724a32e4f1744256a5826ab896ee06228/act/local/1934/4-timaru-borough-empowering-act-1934.md) | first version |  |
+| 19 September 1934 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70f0b2dbfbee4fd4db171022b14dc54572cffabe/act/local/1934/4-timaru-borough-empowering-act-1934.md) | first version |  |

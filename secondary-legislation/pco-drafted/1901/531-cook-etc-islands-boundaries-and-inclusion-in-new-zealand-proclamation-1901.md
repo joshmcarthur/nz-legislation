@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85ca216184d0f606df079c2c81d06995aa4ba7d3/secondary-legislation/pco-drafted/1901/531-cook-etc-islands-boundaries-and-inclusion-in-new-zealand-proclamation-1901.md) | first version |  |
+| 14 June 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18f3189de11692165db0cf0037b328a236cd3be1/secondary-legislation/pco-drafted/1901/531-cook-etc-islands-boundaries-and-inclusion-in-new-zealand-proclamation-1901.md) | first version |  |

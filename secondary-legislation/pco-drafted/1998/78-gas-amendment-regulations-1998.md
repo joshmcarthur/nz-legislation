@@ -1,6 +1,6 @@
 # Gas Amendment Regulations 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/34f8e00ab1cfba98b3f6de4a6c1a2d8b406c1864/78-gas-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c76e733e5c0aa664f4baead624f4ce1aecc5775b/78-gas-amendment-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/78/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/78** · Ended on 4 May 2010. Not on `main` · Ministry of Commerce
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34f8e00ab1cfba98b3f6de4a6c1a2d8b406c1864/78-gas-amendment-regulations-1998.md) | first version |  |
+| 4 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c76e733e5c0aa664f4baead624f4ce1aecc5775b/78-gas-amendment-regulations-1998.md) | first version |  |

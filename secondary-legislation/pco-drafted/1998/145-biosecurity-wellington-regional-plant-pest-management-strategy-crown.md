@@ -1,6 +1,6 @@
 # Biosecurity (Wellington Regional Plant Pest Management Strategy) Crown Obligations Order 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e429101e2fa8ee940310fe89a2db16213fd8eed/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/145/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e900618be48ad46d63ea588029f9405d8bbae74a/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/145/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1998/145** · Ended on 6 November 2008. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e429101e2fa8ee940310fe89a2db16213fd8eed/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e900618be48ad46d63ea588029f9405d8bbae74a/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) | first version |  |

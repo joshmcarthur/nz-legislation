@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/358bcd067a2c23f070406a3b1af195ecaa540b13/secondary-legislation/pco-drafted/2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md) | first version |  |
+| 16 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8c864d89ddeade054bcd2cfc515b330f1111aec/secondary-legislation/pco-drafted/2025/136-financial-markets-conduct-depositor-compensation-scheme-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a56232ea00bb8989ee84f7e8da34b068b0fd4b1))
+- 1 July 2025: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d6db8559a1ff6bcaeb437c7fa42581f3c774a64))

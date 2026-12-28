@@ -1,6 +1,6 @@
 # Education (Polytechnics) Amendment Act 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1765a81da59be2531ca3875ef06e67d40e16337/70-education-polytechnics-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/70-education-polytechnics-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69924f7ec877560bfa4625c57ba9205eb519926e/70-education-polytechnics-amendment-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/70-education-polytechnics-amendment-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/70/en/latest/) · [All legislation](../../../README.md)
 
 **2009 No 70** · Ended on 1 April 2020. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1765a81da59be2531ca3875ef06e67d40e16337/70-education-polytechnics-amendment-act-2009.md) | first version |  |
+| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69924f7ec877560bfa4625c57ba9205eb519926e/70-education-polytechnics-amendment-act-2009.md) | first version |  |

@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a39de6b2c3102a69baac8785fa34415f3e00fe7/act/public/2026/27-social-security-modernisation-amendment-act-2026.md) | first version |  |
+| 5 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2a465d7ae6871260bea31c1a11b87a6cf24499d/act/public/2026/27-social-security-modernisation-amendment-act-2026.md) | first version |  |
 
 ## What this law changed (5)
 
-- 1 July 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f09ff2ff39e7fd68012440e1a8397b3a6ea3771f))
-- 1 July 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a586228d5c7b475acd4b1e5c5d1d29708fd69687))
-- 4 September 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d21bb0f0ba7395958bba2d6a74e84c91e2713866))
-- 30 November 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/038eb9d8d1d3dffed27519a382b6b7f06ecb990f))
-- 30 November 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea0e7d3202095243e84ae19f34149e39b90398f3))
+- 1 July 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/912e73b4850ee1da6f8708650f3b569da53eb11b))
+- 1 July 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1449df91279414f1cf08d8f64448cd3f9997f92e))
+- 4 September 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a20f1ac75c793ad5190af138302cf3c750e928b))
+- 30 November 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26218aa826e08ff8317b6a85ec2f15d9ee5e64cb))
+- 30 November 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b15e0f8b0da085eb80212b18382f427aa6df532))

@@ -1,6 +1,6 @@
 # Shipping and Seamen Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ea81c39c40ade26fc61515d83a9f672a86c9fbd6/119-shipping-and-seamen-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/119-shipping-and-seamen-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/119/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f73f36c05075dfd6535380ec2272b2803434e667/119-shipping-and-seamen-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/119-shipping-and-seamen-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/119/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 119** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a283f3ff328940e832a481a7c2468c19bb5346/act/public/1976/119-shipping-and-seamen-amendment-act-1976.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6144543f4d9b8bb724485d669c6321fbbc3fc99b/act/public/1976/119-shipping-and-seamen-amendment-act-1976.md) | first version |  |

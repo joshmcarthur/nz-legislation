@@ -1,6 +1,6 @@
 # Fisheries Encouragement Act Amendment Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ae0499a698671574efa6b8b3fc0ce68f3fd5836/31-fisheries-encouragement-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/31-fisheries-encouragement-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a194982a000668695fb37a617efb16cd2f90e86e/31-fisheries-encouragement-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/31-fisheries-encouragement-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/31/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 31** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d31ed58dac7a74c7f0adbbdf88a7410b232f4f2/act/public/1900/31-fisheries-encouragement-act-amendment-act-1900.md) | first version |  |
+| 9 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42f4ea49a579e62684e6dcd9b9be28d18693a409/act/public/1900/31-fisheries-encouragement-act-amendment-act-1900.md) | first version |  |

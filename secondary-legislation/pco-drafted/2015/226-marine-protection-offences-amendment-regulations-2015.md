@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee8ce0eb00f8dd9a98a470736c368d89f644f22/secondary-legislation/pco-drafted/2015/226-marine-protection-offences-amendment-regulations-2015.md) | first version |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae58e8b51c1ecb1e809740017bd02e2653f40415/secondary-legislation/pco-drafted/2015/226-marine-protection-offences-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 October 2015: [Marine Protection (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6407e53af9ef17efabf332145f9d1a8c6e5c87e))
+- 31 October 2015: [Marine Protection (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57f9595ace8edb6bc3dd6aa63bf17fe45eed113e))

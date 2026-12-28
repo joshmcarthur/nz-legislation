@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dff8521b6a63ca963e2ac09b704659d10f9a5933/act/public/1979/39-arbitration-international-investment-disputes-act-1979.md) | first version |  |
+| 15 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b03dd2ae1ba5491f0cb3d8912ff170353bd0716/act/public/1979/39-arbitration-international-investment-disputes-act-1979.md) | first version |  |

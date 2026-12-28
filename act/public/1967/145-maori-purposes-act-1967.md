@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5ca99b6fa7cd7e0b8ff7014896a1432df4588bd/act/public/1967/145-maori-purposes-act-1967.md) | first version |  |
+| 1 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39a788aad78caf9a6311dc0668cb3c47536e5427/act/public/1967/145-maori-purposes-act-1967.md) | first version |  |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Maori Housing Act 1935](../../../act/public/1935/34-native-housing-act-1935.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4e88320a19632d0110ef7de7b2a576fe8d5969b))
-- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f6c79a07937177b96898e74996ba06eecfe4577))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcec382a4661845c38cc82f6b663e5d32a9c3133))
-- 3 September 2007: [Maori Purposes Act 1960](../../../act/public/1960/120-maori-purposes-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5c8ca7b31e8eebf615c2094ae29dffaf9fdad32))
-- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9de680450bb16a024b25121d9fc6c3005db7650e))
+- 3 September 2007: [Maori Housing Act 1935](../../../act/public/1935/34-native-housing-act-1935.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00ea3de4c27ec79181e9ef897b7de4977cbd6dbb))
+- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92da935568a4250b770163c2d25bb6f3a6507092))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03334286d890bbd14c78f6394452fdcdfadd9ee7))
+- 3 September 2007: [Maori Purposes Act 1960](../../../act/public/1960/120-maori-purposes-act-1960.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d05f748bae9e92157454f9f162f17e985f09d0a0))
+- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adfd60ba05e7bc99617ef3a7ae933c6afe13a381))

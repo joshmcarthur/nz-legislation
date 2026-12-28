@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 August 1893 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 August 1893 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f4972e85f5856ffda4de025785a55ac660803ab/act/private/1893/1-william-robinson-estate-trusts-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f4972e85f5856ffda4de025785a55ac660803ab) |  |
-| 21 August 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02cec958291c30f9e67a0964b05d8f6c3c01dc88/act/private/1893/1-william-robinson-estate-trusts-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80c29358b17340d24335a553891ce719f92d6872..21c32e2d4b3430412e9938542be89939005e6987) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/05323a8f3da44189f5e93430af6bc6e228115083/act/private/1893/1-william-robinson-estate-trusts-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05323a8f3da44189f5e93430af6bc6e228115083) |  |
+| 21 August 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40443ebde61fda27023330676b3c6895c8ae206b/act/private/1893/1-william-robinson-estate-trusts-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5fc7c8666fd5775b71b86a579820fb8906985613..e1b1d9f7b1ea7cacae18fd0cde275f60bdbe5072) |

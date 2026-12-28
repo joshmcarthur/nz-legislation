@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5cde56f6aed64cb3d024e82306a2ed24951b157/act/public/2005/115-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5cde56f6aed64cb3d024e82306a2ed24951b157) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f9802687f9ecb6fb47698b1e7745edabcdcb1a7/act/public/2005/115-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ed4f3b876efaec2d2142e432b32a2476f03bfa29..a704941b15f37dd21489abd2518e41f4d6a54981) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e16a3ec51fc21ade46e4eaf713705fbb893337a/act/public/2005/115-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e16a3ec51fc21ade46e4eaf713705fbb893337a) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab635ce3b3324bd1dc754ec5507259f8151f971f/act/public/2005/115-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c84aa88f97a5f53ecb755c8e57bff5a28cd2d9cb..827ef8180a8be0b5269156627e10d1e7b1244ea8) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddeb8bda0a1e9910173ee3e54baf8515bc1a2792))
+- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cf8afc8238d128e3aa44f94202be494b7b3dfe1))

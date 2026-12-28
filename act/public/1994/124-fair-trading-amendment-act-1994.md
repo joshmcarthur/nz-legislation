@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 9 December 1994 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 December 1994 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68e2c6d615ffefc010da82a6fa1dfbbf73b0dde7/act/public/1994/124-fair-trading-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68e2c6d615ffefc010da82a6fa1dfbbf73b0dde7) |  |
-| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fa09aa46daa79a90693a1827b063d8d510c6a1e/act/public/1994/124-fair-trading-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a807910945e491b67bcc3b1f4ae9ab5f03625914..2e904900b67750e3fb5ede68994596c4b6489ba8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ad62b94947840de86581a86cf6161db357d54e7/act/public/1994/124-fair-trading-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ad62b94947840de86581a86cf6161db357d54e7) |  |
+| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41f2babb5260d87b18ee54f38d47620f9afe2608/act/public/1994/124-fair-trading-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d27c09e24dc1e2997520a4a1bfd349475ec4f770..50cf7bf261729e0a98c4cc9d8c60f9a9ed7f1af4) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad3c006dc4171ce51f26d4193e0dce34f2ae2ad2))
+- 3 September 2007: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b63d7ab2ea8e165454864d61182a603f7a9a9615))

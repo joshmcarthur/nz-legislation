@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51a755a503cbfb9ed834000e2072806f41454dfc/secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8ca5c9508fdec4986f1abcbb18b81ef63698e05/secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md) | first version |  |

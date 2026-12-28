@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff67130f0859e24071f51e68a2e8b2e4b790cc66/act/public/2009/3-corrections-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff67130f0859e24071f51e68a2e8b2e4b790cc66) |  |
-| 9 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b46d1ba6ebaed62b226a5cb3763a874ee4180448/act/public/2009/3-corrections-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/74dc74721d4eba77de04dda5a1c6ec192ba2cf88..213b4c30366c8f2f51b4a0d748098a55f1ca3252) |
+| 3 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/054aa9d3152c20cc389edacd4a7f9140d601d114/act/public/2009/3-corrections-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/054aa9d3152c20cc389edacd4a7f9140d601d114) |  |
+| 9 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2ff51f68c680b49305b056614f5965ad7237368/act/public/2009/3-corrections-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/610e74be93576d70a572ed301213e48b8ece6a5a..ebf04d7092be6225a22396d2f26fbf132072f160) |
 
 ## What this law changed (4)
 
-- 3 April 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7692ee6903c5848bbc555b46c43de6651e6a25b))
-- 3 April 2009: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d42dac246b40d0661adc442408864e4612ba6378))
-- 3 April 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/159521dae062f82dd43c4c3bca97efc84814bd89))
-- 1 July 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/998dea4fa2b68c81e97f977fd70007118f2ad510))
+- 3 April 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b08d062dcc954e684534b06329000377a5a3a29))
+- 3 April 2009: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47fa15eb59e14d904c2f4a00b3bc9412b9bbe61d))
+- 3 April 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cac5ae500aa161f2e2a963f7cbe1e94f860ee5f6))
+- 1 July 2009: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bb30349c491dddc0f5d74b29b94b456dd28711b))

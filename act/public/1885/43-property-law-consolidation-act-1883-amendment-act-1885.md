@@ -1,6 +1,6 @@
 # Property Law Consolidation Act 1883 Amendment Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f9968d9b833e2acc0437f20b687017a662842f2/43-property-law-consolidation-act-1883-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/43-property-law-consolidation-act-1883-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44b50b33c8b427e862492ca6b7a8b5996bcc6c5e/43-property-law-consolidation-act-1883-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/43-property-law-consolidation-act-1883-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/43/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6894701da57f73079274d8f3a428401d873b8e0/act/public/1885/43-property-law-consolidation-act-1883-amendment-act-1885.md) | first version |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb47800c62e121628c2c2f103a1768e1df6778c7/act/public/1885/43-property-law-consolidation-act-1883-amendment-act-1885.md) | first version |  |

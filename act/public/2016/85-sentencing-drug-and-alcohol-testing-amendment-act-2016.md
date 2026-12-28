@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba9b57ae91f81307be698cc393a845da13d78387/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba9b57ae91f81307be698cc393a845da13d78387) |  |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33fbe4be389c673997ac1d5aa8ae296e709ca32e/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac08aa196deb6a0606a08bc3cc14418937729b24..dea56ee07cef015a4e6950fe417f0546929c44c9) |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/155bc49619851a9f98e7ebe05c1aff26f0bba91a/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/155bc49619851a9f98e7ebe05c1aff26f0bba91a) |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b72b7628c39190a8b399a679971c7480c2139ff/act/public/2016/85-sentencing-drug-and-alcohol-testing-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f02042ed69f77dfb63fcbdfc1e7ad1fdb48b793d..ce43ac4ea0a713cb23def8ee1ca1dda1eb5245b7) |
 
 ## What this law changed (1)
 
-- 15 May 2017: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b16b32ecfc77358921a3788b288f9b40220804e2))
+- 15 May 2017: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caf50ad1807cec1071bc2e963467850d6e915387))

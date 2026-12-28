@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2440e6f42fa13f7bf0c7ad6c50a31b4ee767d6e8/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2440e6f42fa13f7bf0c7ad6c50a31b4ee767d6e8) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23709731972f42ca4d90a5241579c26515f3a7d5/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6805f35316931471292989212d3519dbfc0c94e..238e1aeb0b654b41ce3a18a9b326251b44267c22) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8dd4eff8139dadb44bf399064c8aa1c52fbee6/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8dd4eff8139dadb44bf399064c8aa1c52fbee6) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e855c031ab4530630e8bca8af51255d82da79010/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60c25d5693a37440af7fb1af5d9b7d8c62811fad..69aae77fddb6a1ed9db797a7c57108a08b6e9036) |

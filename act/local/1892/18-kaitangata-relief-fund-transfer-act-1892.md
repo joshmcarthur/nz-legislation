@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 October 1892 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 October 1892 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22](../../../act/public/1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf62ae383f4c97dd1d55a6fac6b2de73c05f32f4/act/local/1892/18-kaitangata-relief-fund-transfer-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf62ae383f4c97dd1d55a6fac6b2de73c05f32f4) |  |
-| 1 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10f4139c18f4c5061d82507a6b39afc57f3a6c88/act/local/1892/18-kaitangata-relief-fund-transfer-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a2fb2cbed65274129001ccc86184128588f7da5..783b703ca7db4df7d5659c6db479f2f5aa154f9c) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Reserves and Other Lands Disposal and Public Bodies Empowering Act 1921–22](../../../act/public/1921/59-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-192122.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1169f0a425a2dced9e034d99d147d7b7494ef3d7/act/local/1892/18-kaitangata-relief-fund-transfer-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1169f0a425a2dced9e034d99d147d7b7494ef3d7) |  |
+| 1 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e7b08720cd4f6ad6f1685f0b907bf87942a0884/act/local/1892/18-kaitangata-relief-fund-transfer-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54d55a22a85ab148e5fc36ce0e2197788e1c6137..7073cac82d9c562fa421a650f001eb5adc1fc549) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dd9bf6e54834c0fdfe101cffdb84dc8a827f41a/act/public/2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2934f7905efc08fcc4c6b870067a95496b60f88/act/public/2013/110-children-young-persons-and-their-families-amendment-act-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d73e849841f69903b4a89274c56b5f777b4d7e6))
+- 5 December 2013: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63227616579b6821019c57925190d1344b72c26e))

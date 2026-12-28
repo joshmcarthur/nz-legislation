@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9922e436306998ad601204f999b097a9a31c3da/act/public/2013/39-immigration-amendment-act-2013.md) | first version |  |
+| 18 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93586f2df2bfe84783b318b38ba8dca9e85c70b1/act/public/2013/39-immigration-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 19 June 2013: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96548c0e63e2effa95318fb08ba5454f6e51f4cb))
-- 19 June 2013: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfa82e8087721d3a7085add0eab5011fbc56dc79))
+- 19 June 2013: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e088c88f882b84bd41726c3a436e0f89609d9ec0))
+- 19 June 2013: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/105100ba0317fce6825996ee33a391e8de9fe20c))

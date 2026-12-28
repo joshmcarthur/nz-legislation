@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3234f03ff4d320190a7ca68d817652cba049fdfc/secondary-legislation/pco-drafted/2004/342-reserves-model-bylaws-notice-2004.md) | first version |  |
+| 24 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87f79c2ff1b3f1cdf072132555e3bd6184952555/secondary-legislation/pco-drafted/2004/342-reserves-model-bylaws-notice-2004.md) | first version |  |

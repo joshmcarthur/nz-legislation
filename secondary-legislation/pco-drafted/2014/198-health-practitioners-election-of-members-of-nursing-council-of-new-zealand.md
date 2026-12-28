@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/833cd11667c4719e07e1a42266be47f26c123786/secondary-legislation/pco-drafted/2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e58541420756d7df965a448c4a560f9d29417c91/secondary-legislation/pco-drafted/2014/198-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 July 2014: [Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/251673fd51548537d35b8314b40ff9c4dc3c56c3))
+- 24 July 2014: [Health Practitioners (Election of Members of Nursing Council of New Zealand) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/211-health-practitioners-election-of-members-of-nursing-council-of-new-zealand.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94cb7b945984b2503c19e9acc20270fe6b062b36))

@@ -1,6 +1,6 @@
 # Local Government Elected Members Determination (No 3) 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4e75e5e02b7b4dd4c743b2b074f12a53b21c775f/198-local-government-elected-members-determination-no-3-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/198-local-government-elected-members-determination-no-3-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/198/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4367496d533b3cb1138735af69b87e438fb33458/198-local-government-elected-members-determination-no-3-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/198-local-government-elected-members-determination-no-3-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/198/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/198** · Ended on 30 June 2006. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e75e5e02b7b4dd4c743b2b074f12a53b21c775f/198-local-government-elected-members-determination-no-3-2005.md) | first version |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4367496d533b3cb1138735af69b87e438fb33458/198-local-government-elected-members-determination-no-3-2005.md) | first version |  |

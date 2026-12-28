@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91e513097bbd3062daa57583a006e51558104bd5/act/public/2010/104-taxation-definitions-of-dependent-child-act-2010.md) | first version |  |
+| 25 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f41d83fb09beb0913a5e193da79d5cb8d362b9c8/act/public/2010/104-taxation-definitions-of-dependent-child-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 August 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12b077bbd7f9ac1a35361429b934f66ee6bb3cc8))
+- 24 August 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86b46e94f245fdcb9d3955e647a2613fd4cc7233))

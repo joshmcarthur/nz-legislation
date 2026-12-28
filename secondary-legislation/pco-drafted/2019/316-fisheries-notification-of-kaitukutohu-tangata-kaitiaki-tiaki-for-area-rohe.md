@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea772c22c948c2363d6beaaa1e29b9991076d9b0/secondary-legislation/pco-drafted/2019/316-fisheries-notification-of-kaitukutohu-tangata-kaitiaki-tiaki-for-area-rohe.md) | first version |  |
+| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37c7312135e2eddb5c57a386a7584a32bb09244a/secondary-legislation/pco-drafted/2019/316-fisheries-notification-of-kaitukutohu-tangata-kaitiaki-tiaki-for-area-rohe.md) | first version |  |

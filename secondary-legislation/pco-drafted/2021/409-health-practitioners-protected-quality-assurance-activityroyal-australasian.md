@@ -1,6 +1,6 @@
 # Health Practitioners (Protected Quality Assurance Activity—Royal Australasian College of Physicians Training and Accreditation Management (TRACC)) Notice 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/37ffbab721d8e11601306297461f6a8bf64c4501/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/409/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bbbbbd67c93e66ca2b11d1cc36a43aae8b93e452/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/409/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2021/409** · Ended on 3 December 2026. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ffbab721d8e11601306297461f6a8bf64c4501/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | first version |  |
+| 3 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbbbbd67c93e66ca2b11d1cc36a43aae8b93e452/409-health-practitioners-protected-quality-assurance-activityroyal-australasian.md) | first version |  |

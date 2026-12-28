@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d3fe6d087abb3c4b2b2baddb98c94f03bbe90c6/act/public/2003/65-conservation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d3fe6d087abb3c4b2b2baddb98c94f03bbe90c6) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0646e26495c54453ad61d6e3991543e427fa371b/act/public/2003/65-conservation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8bae8eb920ba8c1f6c642dc3e3fcbf070bc9ba25..b2c2654d0f9a9ee4b868da041bd2962bce1c8d71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/498516c221e3b12e207d0d89198e67e8bef8631f/act/public/2003/65-conservation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/498516c221e3b12e207d0d89198e67e8bef8631f) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c7a86b1bfc2aa39198de105a71fd2eac38852df/act/public/2003/65-conservation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5053cc01d43fe9a171176ec6cfe845504165a566..82cb3fbfab182c48201259475a6719c902cf07b2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/975cf32fcdc0f15a6c4b06f3cf0c7418754b1ed6))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))

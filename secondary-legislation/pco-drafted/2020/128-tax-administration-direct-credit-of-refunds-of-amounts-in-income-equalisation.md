@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82eec3d16d0ada8cba0d00b168db9611e021a522/secondary-legislation/pco-drafted/2020/128-tax-administration-direct-credit-of-refunds-of-amounts-in-income-equalisation.md) | first version |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd0da54f254423e6233ab635fc63aecc054972c5/secondary-legislation/pco-drafted/2020/128-tax-administration-direct-credit-of-refunds-of-amounts-in-income-equalisation.md) | first version |  |

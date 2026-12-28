@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4380a818c054747fdf595d4d5dcc02935dcf286/secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md) | first version |  |
+| 20 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ae74053e8170b37fe2bdf507aa3b2e6971ba7b7/secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2018: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e51388fe9966c6b35350aefeab39b8d56d2fdab2))
+- 1 October 2018: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bbeb9a7b5aa2b9a4777b75061a73c844baf6bbb))

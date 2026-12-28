@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b33fe817b98bb817d9299673c52cc46e3053f00/secondary-legislation/pco-drafted/2021/113-financial-markets-conduct-approval-of-catalist-electronic-transfer-system-order.md) | first version |  |
+| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e32f159cf6cc6fd9acc7bc0870e169800473a40/secondary-legislation/pco-drafted/2021/113-financial-markets-conduct-approval-of-catalist-electronic-transfer-system-order.md) | first version |  |

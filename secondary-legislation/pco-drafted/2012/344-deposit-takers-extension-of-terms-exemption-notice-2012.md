@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d796409163d1befe5f8e3014cac9979d45cee57/secondary-legislation/pco-drafted/2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md) | first version |  |
+| 19 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c017968a987b2264fc0e15fb76cb718c5f16d62/secondary-legislation/pco-drafted/2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md) | first version |  |

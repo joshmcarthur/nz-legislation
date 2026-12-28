@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e24df58d1b309b982e0754cd1c78cec3dd8e550/secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed9082ba84e207f10c38adb710b311f152ee5d44/secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |

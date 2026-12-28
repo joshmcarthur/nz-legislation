@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb61b8585e082c92fc015bae6fdf578e44a7a15e/secondary-legislation/pco-drafted/2014/324-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32f6a1cdec52047bb4b5c7b21c4dd238eed3ae81/secondary-legislation/pco-drafted/2014/324-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 November 1929 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 November 1929 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d857cb7e9df964f31088650cc5f4d5a0d9ee4e4/act/local/1929/11-otago-harbour-board-empowering-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d857cb7e9df964f31088650cc5f4d5a0d9ee4e4) |  |
-| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d94b3809afa1a4d40bd1154df64805c29535a0c/act/local/1929/11-otago-harbour-board-empowering-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9be4b6ed413440b14b26483eb46f10e86c2136ef..31fd2e8dc1fb47a5d2972ff10567d3d1f1289955) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ed35cd5a257b2b0e625de4dece13b7c4e31a306/act/local/1929/11-otago-harbour-board-empowering-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6ed35cd5a257b2b0e625de4dece13b7c4e31a306) |  |
+| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da709a2702ae6b987809693386d208b9eaf463ab/act/local/1929/11-otago-harbour-board-empowering-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc21c83bec7d761680d65cc556fa01f69be9fca7..45eff1c6a7ec89057973b2d6f27c5720a2c04348) |

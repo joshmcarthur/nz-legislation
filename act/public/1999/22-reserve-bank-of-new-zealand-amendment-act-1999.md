@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 April 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 April 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02173572f9f400eb6269dc5ce2a245c65fb29847/act/public/1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02173572f9f400eb6269dc5ce2a245c65fb29847) |  |
-| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af818ba96c6553aae96f35d51d68232f42c7b41a/act/public/1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4398c1b50324f8b1a58858b16902ef871e9868a..1712982fce48b32b88d113a5c3a8185602697af7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3fddc183473fb9c3abc5a8a382e3871fc3377f/act/public/1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e3fddc183473fb9c3abc5a8a382e3871fc3377f) |  |
+| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dcea26003ef58c95f50a9f5f6f690c4c41b099f/act/public/1999/22-reserve-bank-of-new-zealand-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/776c01969ad09248f0b3462bea8effce4ab92d24..511423490e3b311e03aedb379a6ea9ab0f2452c0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eefe876535816f4bb58e506f97c950d02e0dcc6))
+- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac2eb458fd373f3350163889fade6c11234d3380))

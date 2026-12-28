@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ae3cc5b976a7e7e7fcfcd66d7fa158c2743877f/secondary-legislation/pco-drafted/2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/617e9143556fb6d6755991d72fee596e3d502ffb/secondary-legislation/pco-drafted/2026/339-crown-minerals-royalties-for-petroleum-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 November 2026: [Crown Minerals (Royalties for Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27e3fe04045d559cb9e3ca0ed674dd8ea4957b28))
+- 27 November 2026: [Crown Minerals (Royalties for Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a37fe34dbcd5b45b9f702cf1d8f13859157b77e5))

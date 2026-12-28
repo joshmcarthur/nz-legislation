@@ -1,6 +1,6 @@
 # Transport Services Licensing Regulations 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/216388498687686b57f61381e88bf4b28dbca4ee/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a77e72575a883a2a784027715cf1ba675af474a/313-transport-services-licensing-regulations-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/313/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1989/313** · Ended on 1 October 2023. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/216388498687686b57f61381e88bf4b28dbca4ee/313-transport-services-licensing-regulations-1989.md) | first version |  |
+| 1 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a77e72575a883a2a784027715cf1ba675af474a/313-transport-services-licensing-regulations-1989.md) | first version |  |

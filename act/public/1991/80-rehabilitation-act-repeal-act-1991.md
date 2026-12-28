@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ad0f4770c6e333e8df1d01bb50b5dbbdd8cb23f/act/public/1991/80-rehabilitation-act-repeal-act-1991.md) | first version |  |
+| 1 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/021f81f7e67b10ffdb4bc3d50638f120c2c3effa/act/public/1991/80-rehabilitation-act-repeal-act-1991.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef32df06ce06ddd2f8099139e2d7a1e565a4600b))
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))
+- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f64298e44bd3b856b7045793b139a599c9de2618))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/604cb27ce21db66106528a9387ad9f595e715976))

@@ -1,6 +1,6 @@
 # Roman Catholic Bishops Empowering Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a739c112f393a6d239f955a10da34e518cb0f155/2-roman-catholic-bishops-empowering-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1970/2-roman-catholic-bishops-empowering-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/private/1970/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff76a8a4dc6103b59df76900a1edab6d9e3daf7b/2-roman-catholic-bishops-empowering-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1970/2-roman-catholic-bishops-empowering-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/private/1970/2/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e3be5e43ae521412a4995d5b9338152782a7269/act/private/1970/2-roman-catholic-bishops-empowering-amendment-act-1970.md) | first version |  |
+| 5 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61baf1d7a382854e463be1fffe2c92bd453f1c14/act/private/1970/2-roman-catholic-bishops-empowering-amendment-act-1970.md) | first version |  |

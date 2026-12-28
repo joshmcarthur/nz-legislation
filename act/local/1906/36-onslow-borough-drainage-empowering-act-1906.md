@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 October 1906 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1906 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Public Health Act 1908](../../../act/public/1908/155-public-health-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dcd70ebe17eb72b755b3021f68d5ca8dabbf012c/act/local/1906/36-onslow-borough-drainage-empowering-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dcd70ebe17eb72b755b3021f68d5ca8dabbf012c) |  |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a9af178ede5a220a203c680ff7beb68ec0025fc/act/local/1906/36-onslow-borough-drainage-empowering-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/93ef08303299441d9941c9aab74b63f65a4a734a..a1a6e1f2001c8bbd5b9c00fd4a9951da6a61f919) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Public Health Act 1908](../../../act/public/1908/155-public-health-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/709a750130f31debf2abfb24efb9a3fc1d979efb/act/local/1906/36-onslow-borough-drainage-empowering-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/709a750130f31debf2abfb24efb9a3fc1d979efb) |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ffb7d2641ffa422298154a30a8a2a898a610fe/act/local/1906/36-onslow-borough-drainage-empowering-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dec8367b65c202ae42801b0b894b38e396f63a54..d3cb321a9b9d473bff00de90b25c00c2bf9da914) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/275b2458141df34922a5e443b58fae75d51fb9a1/act/public/2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3fea423cd41d89f887b6c42ad28e521904a38b/act/public/2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2207cce3b20631a68f4b18cc95a2753627196675))
+- 24 October 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2008a4c306e8a01f37a967e837e503bf0e0c26af))

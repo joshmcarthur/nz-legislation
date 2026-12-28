@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a88c10a1ba0fb683329fe2476c8ff1dee2047639/act/public/2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md) | first version |  |
+| 13 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a83db59b37709f270c76d5dde61d9b3a5f4f4a2f/act/public/2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 April 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b53eabafeae5f21238f053535ead90d87eb26498))
+- 14 April 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58db6cd786112991e6a0d21445d1dbf366a9b827))

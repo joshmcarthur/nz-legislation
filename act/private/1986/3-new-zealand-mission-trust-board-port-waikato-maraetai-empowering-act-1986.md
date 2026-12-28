@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c91eb2bac7087708ded52aa9e0746b9b48bf680/act/private/1986/3-new-zealand-mission-trust-board-port-waikato-maraetai-empowering-act-1986.md) | first version |  |
+| 16 September 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550be13c34774e2accb65fc54392462128a821f4/act/private/1986/3-new-zealand-mission-trust-board-port-waikato-maraetai-empowering-act-1986.md) | first version |  |

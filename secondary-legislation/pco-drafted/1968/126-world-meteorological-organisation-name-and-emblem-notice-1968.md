@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 July 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f978da7f59137b2726c4b9b762693f6ed8b8f437/secondary-legislation/pco-drafted/1968/126-world-meteorological-organisation-name-and-emblem-notice-1968.md) | first version |  |
+| 19 July 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78428ef0970bc6ea52fad24ad36685f0ffef0873/secondary-legislation/pco-drafted/1968/126-world-meteorological-organisation-name-and-emblem-notice-1968.md) | first version |  |

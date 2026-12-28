@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/333de258df48c05d5183c0d9b8d690c551ca0e26/act/public/2009/58-policing-constables-oaths-validation-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78ce07ee45de4c02220464879f9b913c09d465d0/act/public/2009/58-policing-constables-oaths-validation-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 December 2009: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a7fc9b1c3d7deff77b437d6ade0237ab83c63f4))
+- 8 December 2009: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7ff5dd2aaf97fa2732d6241788a4a06c620b4b8))

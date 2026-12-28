@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c917c6b9c9dfb859dc753afd8fc12b227a804c07/secondary-legislation/pco-drafted/2000/43-health-entitlement-cards-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15e0048ec23523738db78edb4609ff39926f2668/secondary-legislation/pco-drafted/2000/43-health-entitlement-cards-amendment-regulations-2000.md) | first version |  |

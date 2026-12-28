@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 April 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31f7eefc253ff1dbabd8a437c18abbb6cf82b78/secondary-legislation/pco-drafted/1994/56-marine-reserve-westhaven-te-tai-tapu-order-1994.md) | first version |  |
+| 15 April 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/499218968b6ffeea4d3cea7425837265c3c60324/secondary-legislation/pco-drafted/1994/56-marine-reserve-westhaven-te-tai-tapu-order-1994.md) | first version |  |

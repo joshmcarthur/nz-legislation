@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4749aecbcb88186182c692ebbd712159e0347a77/secondary-legislation/pco-drafted/2014/376-road-user-charges-amendment-regulations-no-2-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d4fbadc82dd7b5e967c61648d79b54028353c33/secondary-legislation/pco-drafted/2014/376-road-user-charges-amendment-regulations-no-2-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 January 2015: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d2a9f67f1d821a8c7a7b6109bc101766a283e30))
+- 19 January 2015: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e9af2f8172054c319d83a25c8aa4958c66169ec))

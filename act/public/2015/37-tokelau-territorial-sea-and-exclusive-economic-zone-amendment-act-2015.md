@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fce933d2b623b34adc2b7ac439984435de14b1e/act/public/2015/37-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d2e40653d369b8a433d91f8dd7c07b336f86f57/act/public/2015/37-tokelau-territorial-sea-and-exclusive-economic-zone-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b6c24032b20a17022a9a45932a9e7b1080fbbd8))
+- 26 March 2015: [Tokelau (Territorial Sea and Exclusive Economic Zone) Act 1977](../../../act/public/1977/125-tokelau-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c585b16f7dfe6526a9620aad42331a80cc9c4d9))

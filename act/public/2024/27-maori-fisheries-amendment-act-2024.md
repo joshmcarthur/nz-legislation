@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2026 | [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/48420f5aba4b91f0785e64e14a3584bde42db643/act/public/2024/27-maori-fisheries-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48420f5aba4b91f0785e64e14a3584bde42db643) |  |
-| 26 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f8fc23490718736b6235e2e3ea4330f2e8e633a/act/public/2024/27-maori-fisheries-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44c8378a1cce39146642c2432e5730d62be7ebc5..e1edc95ef8263ea4ac9d0a5f803568f4664fc2cc) |
+| 31 March 2026 | [Taxation (Annual Rates for 2025–26, Compliance Simplification, and Remedial Measures) Act 2026](../../../act/public/2026/8-taxation-annual-rates-for-202526-compliance-simplification-and-remedial.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/add08466fc9625c7e9c3d7a6d4a0215a4d5c4829/act/public/2024/27-maori-fisheries-amendment-act-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/add08466fc9625c7e9c3d7a6d4a0215a4d5c4829) |  |
+| 26 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c72aa03176b9f17c0bc1a679ec0068a626d6c34e/act/public/2024/27-maori-fisheries-amendment-act-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4701fb6244f95282157a40ae926211fb863b1a93..d22c4c95ff2c3255de56927814a803124e598088) |
 
 ## What this law changed (4)
 
-- 27 July 2024: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/299ce2268f3f796d5075c1e1164e33e2a704fe79))
-- 26 July 2026: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70085fb3c8bf7c526bd1acf0ba8f1898fe8566c8))
-- 26 July 2026: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/beb0bf693356529f470717fa91ddf9d7a0145bb9))
-- 26 July 2026: [Ngati Porou Claims Settlement Act 2012](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6b8c7e67f9802a60cf5b0813caf11e8a3ce04cd))
+- 27 July 2024: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ad02f0a4a7f847084e02e3486ec89dd01d1619b))
+- 26 July 2026: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a11dd26e484c0cd9635f4e613baea62ee4e8eb07))
+- 26 July 2026: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3879acedc3135d081f8522ff906c6bf9864fd814))
+- 26 July 2026: [Ngati Porou Claims Settlement Act 2012](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45e1401993d224a908d8fdbdd0d062d1e23750b1))

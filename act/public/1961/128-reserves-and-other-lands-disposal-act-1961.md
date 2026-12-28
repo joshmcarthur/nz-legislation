@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a2f052e7ad01ce070b960b423b634defd4a8fa1/act/public/1961/128-reserves-and-other-lands-disposal-act-1961.md) | first version |  |
+| 24 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a8764d50b91c8a4b157783426ca79d95b77b6b6/act/public/1961/128-reserves-and-other-lands-disposal-act-1961.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2003: [Reserves and Other Lands Disposal Act 1949](../../../act/public/1949/34-reserves-and-other-lands-disposal-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9073cf539f0e1567be98eb60ec731ba01a60e29))
-- 3 September 2007: [Soil Conservation and Rivers Control Amendment Act 1946](../../../act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da6ac35c6eb15c2e073cc795487fe0c0514bf88c))
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 1 July 2003: [Reserves and Other Lands Disposal Act 1949](../../../act/public/1949/34-reserves-and-other-lands-disposal-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2b059195d0683074b02f11c3696f75cb847de98))
+- 3 September 2007: [Soil Conservation and Rivers Control Amendment Act 1946](../../../act/public/1946/29-soil-conservation-and-rivers-control-amendment-act-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24a860c64666361e526b4e573fb635d2c2d1cf5e))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))

@@ -1,6 +1,6 @@
 # Repeal of Section 13 of the Factories and Commercial Premises Act 1981
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d8958a0eb6d4600d35e5350466a11d73d98fe08/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/73/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/371009a8ba3af7489d65051349ff1f99046c41c6/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1982/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1982/73/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1982/73** · Ended on 6 November 2008. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d8958a0eb6d4600d35e5350466a11d73d98fe08/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/371009a8ba3af7489d65051349ff1f99046c41c6/73-repeal-of-section-13-of-the-factories-and-commercial-premises-act-1981.md) | first version |  |

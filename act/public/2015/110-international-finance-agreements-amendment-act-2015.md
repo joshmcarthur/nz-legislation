@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2015 | International Finance Agreements Amendment Act 2015 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9fbc6a3f875a5d5e50b485ff3765a73a3a01466/act/public/2015/110-international-finance-agreements-amendment-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9fbc6a3f875a5d5e50b485ff3765a73a3a01466) |  |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58ce341bb1f90e5c57e5602846a4fa9fa06a5d88/act/public/2015/110-international-finance-agreements-amendment-act-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/017623d4e2ada67f5192acbb3f463c724ef46323..3aa6826ab453966b2991fbd76caece33bea4e843) |
+| 11 December 2015 | International Finance Agreements Amendment Act 2015 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/842d1fde4fd182adca39c4b3bd755bb732bd71f9/act/public/2015/110-international-finance-agreements-amendment-act-2015.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/842d1fde4fd182adca39c4b3bd755bb732bd71f9) |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75a63a02d9f5f222807bdf29849586bab6e28c38/act/public/2015/110-international-finance-agreements-amendment-act-2015.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16c852e41014af287006503dc17ee0a9a1314b70..f74099aa2b1dd8423d5a78cda825b2817ebc7c36) |
 
 ## What this law changed (1)
 
-- 11 December 2015: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b07242fb27f016f6a30edbaf112b2088a7b7dacc))
+- 11 December 2015: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/478d3d3efadf3b18c79fdc27a49175ecf6fedfd7))

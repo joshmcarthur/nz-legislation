@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25856811f68faefa45e038909929f2f74447f8dc/act/public/2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md) | first version |  |
+| 5 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df924e9895996e95f82dd6318de31fc6160909d7/act/public/2021/27-district-court-protection-of-judgment-debtors-with-disabilities-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 July 2021: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab32a6f8ffd6e7536aea4f87a1dfa7ca244654e8))
+- 6 July 2021: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f616816639126e0359a2202e526011cbe9ebdde))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cba8d92f5040acaa5aa147c921adcb98886a05c7/secondary-legislation/pco-drafted/2009/86-property-relationships-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7b7e1034e669fe1851f44f1707690f594b1b30c/secondary-legislation/pco-drafted/2009/86-property-relationships-amendment-act-2008-commencement-order-2009.md) | first version |  |

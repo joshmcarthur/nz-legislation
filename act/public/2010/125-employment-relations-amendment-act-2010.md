@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/875f4583ef6fef9c8b874f7f0e35c04bf07bcfb1/act/public/2010/125-employment-relations-amendment-act-2010.md) | first version |  |
+| 26 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b656e1af388498226baf7d3a111af1527f0d127/act/public/2010/125-employment-relations-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 April 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f7f94ceafe302cdf0e991ed94cd12306a08699a))
-- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/249b32c7f29f6dff1b8c9ff9501c995e42cd9412))
-- 1 July 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57fde23f69993ee3e67a4800c01eeaf3bcc42a3e))
+- 1 April 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/898e85da524b8922900ff98c8c2c3628739675c1))
+- 1 April 2011: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/048cfddd98b63ed47f99b2e725bf29e7621b6063))
+- 1 July 2011: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9aed0b3a3c50ceef2ffe8935f8cefb010063324e))

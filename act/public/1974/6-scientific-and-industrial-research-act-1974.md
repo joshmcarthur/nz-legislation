@@ -1,6 +1,6 @@
 # Scientific and Industrial Research Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a509f53d50db34a4b1ecaf1a80fdb1ab2597d80c/6-scientific-and-industrial-research-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/6-scientific-and-industrial-research-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/88438081d42121c10e11b1207472c24977d276fa/6-scientific-and-industrial-research-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/6-scientific-and-industrial-research-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/6/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/025fab10f08d45ce7eeed34d903024f387bd257a/act/public/1974/6-scientific-and-industrial-research-act-1974.md) | first version |  |
+| 1 April 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad92eda82feb732c877bf0af9d788433231e3588/act/public/1974/6-scientific-and-industrial-research-act-1974.md) | first version |  |

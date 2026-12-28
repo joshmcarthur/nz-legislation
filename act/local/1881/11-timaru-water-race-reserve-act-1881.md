@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 September 1881 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 September 1881 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9054f2e4018e7696719a0c52b9d1dd9c2a22944/act/local/1881/11-timaru-water-race-reserve-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9054f2e4018e7696719a0c52b9d1dd9c2a22944) |  |
-| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/845f40671323cda1e96822279260441c93ee6150/act/local/1881/11-timaru-water-race-reserve-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fb0050733b8da51cb0c5971d8039a44bf391485..3245de36bdc94703f3b151f2ebee3e6effe52294) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6934ae33876be85f6df9bcec2c7ed09f0722ba14/act/local/1881/11-timaru-water-race-reserve-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6934ae33876be85f6df9bcec2c7ed09f0722ba14) |  |
+| 19 September 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6cae774a187805707db32d9802982cf5db91b55/act/local/1881/11-timaru-water-race-reserve-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c05d70ce52ee1703b437176d6eee80cc60a3097..d9a9b29cae9f25f6a02e1311a4e52b05d783c3d1) |

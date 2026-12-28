@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c7df018946b2eec5655d9106a614bc107844909/secondary-legislation/pco-drafted/2024/234-financial-markets-conduct-disclosure-of-relevant-interests-by-directors-and.md) | first version |  |
+| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3019e8a3aa27ad7634387a57e0ce8a2240057493/secondary-legislation/pco-drafted/2024/234-financial-markets-conduct-disclosure-of-relevant-interests-by-directors-and.md) | first version |  |

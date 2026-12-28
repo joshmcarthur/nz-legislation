@@ -1,6 +1,6 @@
 # Takeovers Code (ING Property Trust Holdings Limited) Exemption Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1366c4b1da7d13a7c7a82c02cafd764c8efab16/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/110/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a69859782ddcfe505e34c11e6408c45720ad1c20/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/110/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/110** · Ended on 6 November 2008. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1366c4b1da7d13a7c7a82c02cafd764c8efab16/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a69859782ddcfe505e34c11e6408c45720ad1c20/110-takeovers-code-ing-property-trust-holdings-limited-exemption-notice-2005.md) | first version |  |

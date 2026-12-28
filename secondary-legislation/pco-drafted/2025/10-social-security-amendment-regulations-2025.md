@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/768539aa3ea329dbe4dcf91f7fbe027d5480c0a8/secondary-legislation/pco-drafted/2025/10-social-security-amendment-regulations-2025.md) | first version |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fae4e43dbaa1e6f37f5b2d1c5794b96a37427b4d/secondary-legislation/pco-drafted/2025/10-social-security-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a49686e05a93c21601e20bc265051bc4149a809))
-- 1 April 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0183c04d59edc141adc77bd94eb6428f5057f3ae))
+- 1 April 2025: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49394635f7134315a3fc1be2f45459c5e1d40bb4))
+- 1 April 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716bb0a01151812ab6a247b0529de54271ee9e48))

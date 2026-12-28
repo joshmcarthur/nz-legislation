@@ -1,6 +1,6 @@
 # Government Accident Insurance Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04a41e0145ad9adfcaf3ad5e718cff45f9132464/71-government-accident-insurance-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/71-government-accident-insurance-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9249cbe7133ca65744a17771d142f0d9a9c7b63/71-government-accident-insurance-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/71-government-accident-insurance-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/71/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ac030424daf7c2ff699642cba1aa9f796813286/act/public/1962/71-government-accident-insurance-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a61f7d65a730fb8fb535e8fae6b28d81bcb5662/act/public/1962/71-government-accident-insurance-amendment-act-1962.md) | first version |  |

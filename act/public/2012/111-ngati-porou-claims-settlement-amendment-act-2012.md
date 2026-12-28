@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/663881a56b0397553f1773e876ed3a45bea858f8/act/public/2012/111-ngati-porou-claims-settlement-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9832e0f1e23f70e7f96522dbd3ea305e9b5bc808/act/public/2012/111-ngati-porou-claims-settlement-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Ngati Porou Claims Settlement Act 2012](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed61b29c61c52712ad259a4bdcce309e9bf55654))
+- 12 December 2012: [Ngati Porou Claims Settlement Act 2012](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e51630bd50d112ed0e3f87be82e736ee75c3571))

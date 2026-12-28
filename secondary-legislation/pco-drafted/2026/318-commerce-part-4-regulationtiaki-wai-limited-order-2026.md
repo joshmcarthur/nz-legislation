@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31a19a241a6aedf4be10a98ecccd9bbc8e45b7c4/secondary-legislation/pco-drafted/2026/318-commerce-part-4-regulationtiaki-wai-limited-order-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af167ef386f5af925892c98090f071f9c63f0e5b/secondary-legislation/pco-drafted/2026/318-commerce-part-4-regulationtiaki-wai-limited-order-2026.md) | first version |  |

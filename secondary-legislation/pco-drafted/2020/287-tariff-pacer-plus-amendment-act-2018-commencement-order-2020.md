@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/130f89721df45df0de9134b5daeebc4c147bd6d8/secondary-legislation/pco-drafted/2020/287-tariff-pacer-plus-amendment-act-2018-commencement-order-2020.md) | first version |  |
+| 23 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c574e4dd236f3f07c1652874687294232b44c91/secondary-legislation/pco-drafted/2020/287-tariff-pacer-plus-amendment-act-2018-commencement-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2020: [Tariff (PACER Plus) Amendment Act 2018](../../../act/public/2018/29-tariff-pacer-plus-amendment-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60c40529a5716de6a2a9d6357b10a23db4b8f0b0))
+- 13 December 2020: [Tariff (PACER Plus) Amendment Act 2018](../../../act/public/2018/29-tariff-pacer-plus-amendment-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/469efe3c162312f9e3d070a0d745415ed766c84c))

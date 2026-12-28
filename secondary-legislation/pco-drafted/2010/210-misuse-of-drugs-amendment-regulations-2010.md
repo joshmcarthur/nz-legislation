@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74532d34869b27a8433c12bd04237662e4962f49/secondary-legislation/pco-drafted/2010/210-misuse-of-drugs-amendment-regulations-2010.md) | first version |  |
+| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dab72bc37e3bae8289974c14f158727ec2bd1be4/secondary-legislation/pco-drafted/2010/210-misuse-of-drugs-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2010: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f7e00b79ce03b04340891a26365c3557645a8b9))
+- 1 December 2010: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe4d490753751d7323d2482ce13fd758563f6716))

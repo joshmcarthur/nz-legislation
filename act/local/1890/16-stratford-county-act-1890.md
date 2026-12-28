@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 September 1890 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 September 1890 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e2705c381c1f7d801dd70fe20c4770777fef3d2/act/local/1890/16-stratford-county-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e2705c381c1f7d801dd70fe20c4770777fef3d2) |  |
-| 10 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f562256adb76dd25384d3af3e796761daad21aa/act/local/1890/16-stratford-county-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7fc743d6586edbeb5324efa4ba0834ede97068a3..3743a89197649d527359183c70e51dc7c9542625) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dade212c2541724bcb1b819d03be4601a59a7ed/act/local/1890/16-stratford-county-act-1890.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1dade212c2541724bcb1b819d03be4601a59a7ed) |  |
+| 10 September 1890 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d3096bc8a90b74dd797207c277ff60aa03d29d5/act/local/1890/16-stratford-county-act-1890.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c04e6484a29b2a3acafff8d22f03dd950e7eb9f3..d2e0151b55228a1952ad7d737b9ad8a763dd452e) |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 22 October 1999 and 1 July 2013. The changes in that time show as one.
+> There is no text between 22 October 1999 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa7abff86ff3b4cd5181355f4218e5a459cc88df/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa7abff86ff3b4cd5181355f4218e5a459cc88df) |  |
-| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fb1a0d31bd7853ae85ac53a9b7febcca25a0e69/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c662cd3705a5ace015eb8c0a79dfee7b4e04749..b99105a0e1b6d4b40b9a90086c5ae099140fc64f) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/65c0c4321800a582b5ccceb42159cbf27860d698/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/65c0c4321800a582b5ccceb42159cbf27860d698) |  |
+| 22 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd6a97b7ecc11255df74f955bb2da76949bc2a78/secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/264d45f228593f1793b81cc150b9b67182423e46..7a1ba2591265df7a9dc66f833e73096783d4f97f) |

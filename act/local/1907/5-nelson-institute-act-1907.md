@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 September 1907 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 September 1907 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/10b1559d495a76aa9f5d856be9eff794d11af65e/act/local/1907/5-nelson-institute-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10b1559d495a76aa9f5d856be9eff794d11af65e) |  |
-| 24 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9b62062a03180f71955ff995a0ed2d81a605c7e/act/local/1907/5-nelson-institute-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f0a5f02e9ca99e64750c9e280c2f8dd36dc57cd..e1f9a3af829314a08e7b2cddd3a4dd135db3960a) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3899e14e5403add085eec16c1d29120ca2b8949/act/local/1907/5-nelson-institute-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a3899e14e5403add085eec16c1d29120ca2b8949) |  |
+| 24 September 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da538bae25c4e6e57b95d66a09a93ac0af4b21f1/act/local/1907/5-nelson-institute-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e75e6551dd8de1053d0313d8df5494949173bfea..3d02d508c52f10edcf994c435fa550ba5d268153) |

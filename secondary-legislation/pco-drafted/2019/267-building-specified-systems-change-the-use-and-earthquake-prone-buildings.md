@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/520dea3692742990ccc49565917b3dca69c815ec/secondary-legislation/pco-drafted/2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | first version |  |
+| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25c509a9facd4bf165def751c4c5ab6b6a9e05a9/secondary-legislation/pco-drafted/2019/267-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 December 2019: [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14021c7404e944ccd593fb2579a640524a9eab38))
+- 16 December 2019: [Building (Specified Systems, Change the Use, and Earthquake-prone Buildings) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/32-building-specified-systems-change-the-use-and-earthquake-prone-buildings.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6515e903cc1b4b05ef2c9cee20184349c41c2b52))

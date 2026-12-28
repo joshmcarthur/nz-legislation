@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c036c905255930a14181ba6692390bef8df725b/secondary-legislation/pco-drafted/2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md) | first version |  |
+| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0bced208bb25ce0f6a6552b4bd2095bae4fefcb/secondary-legislation/pco-drafted/2009/291-care-of-children-appointment-of-additional-guardian-by-parents-form-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2009: [Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005](../../../secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d1d39cd184a2e503a781b8a1dcbdc27d736df75))
+- 1 November 2009: [Care of Children (Appointment of Additional Guardian by Parents) (Forms) Rules 2005](../../../secondary-legislation/pco-drafted/2005/97-care-of-children-appointment-of-additional-guardian-by-parents-form-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/218d895bc0199b48494cf5153c47362959ba8f33))

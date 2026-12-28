@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/863539e8d0b685c2808805b642d4313a8b20dafe/secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md) | first version |  |
+| 31 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6284ea03bbd6b0e26a5791f27d757e93d46556a5/secondary-legislation/pco-drafted/2008/92-limited-partnerships-act-2008-commencement-order-2008.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 April 1988 and 7 August 2020. The changes in that time show as one.
+> There is no text between 1 April 1988 and 7 August 2020, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c93a47ac67d9674fe2fa13a9dd304762027f9d0/secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c93a47ac67d9674fe2fa13a9dd304762027f9d0) |  |
-| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edae659389d22930a7befd91239364edfce4f00a/secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38fce3ad8fa8a3bb6201bf961a7f880b5fc6d5d7..899f994f757d587eb6e3c82ef0725414126ab436) |
+| 7 August 2020 | [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ef4fd1dc4c579ccbc76cf3ee8b592f8c652e5c9/secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ef4fd1dc4c579ccbc76cf3ee8b592f8c652e5c9) |  |
+| 1 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9de9668f86edf1843203443693cb24521d76140/secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9166e3d568c0ddad8ee3505f4ab7e04670c8c796..2ccc18fb1ef07d09d0108aaf4ecfc43efa609672) |

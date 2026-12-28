@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Iosis Limited) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ac49bf19882ece9e27cae895aabe691eed55f95b/388-sleepover-wages-settlement-iosis-limited-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/388-sleepover-wages-settlement-iosis-limited-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/388/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e4ca48a1d200b9cffa2a4f5e2c1a51b02983f5be/388-sleepover-wages-settlement-iosis-limited-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/388-sleepover-wages-settlement-iosis-limited-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/388/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/388** · Ended on 19 October 2016. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac49bf19882ece9e27cae895aabe691eed55f95b/388-sleepover-wages-settlement-iosis-limited-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4ca48a1d200b9cffa2a4f5e2c1a51b02983f5be/388-sleepover-wages-settlement-iosis-limited-order-2012.md) | first version |  |

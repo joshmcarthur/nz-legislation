@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 13 November 2006 and 24 June 2008. The changes in that time show as one.
+> There is no text between 13 November 2006 and 24 June 2008, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f5b5451846b545588dd6cd3f57babfce58f13f9/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f5b5451846b545588dd6cd3f57babfce58f13f9) |  |
-| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0fd2d74922b7cf8f92c90c5b6eb8c9a3e3329c2/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/653d1eca24fad088c6029bba6b045708a1144306..7393ee0a151f8164a8cdf4fab2861ed7435b07d6) |
+| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/900dfa8fc31a3e6d76bdee0a63fa7eae6cf48d88/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/900dfa8fc31a3e6d76bdee0a63fa7eae6cf48d88) |  |
+| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1100c869e0972d590ff629e1578992e3739630c1/act/local/2006/2-rotorua-library-trust-fund-variation-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d90977f2fe00d27ec36428f51a870b9456ab1aea..e287d96020de1216481376a8d470e91b1c6b626a) |

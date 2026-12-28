@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1f2f03debe533aa81d1c6d936df35a125564625/secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8abe324c77c44096734ee10400fd8f3713602799/secondary-legislation/pco-drafted/1964/201-wildlife-sanctuary-sulphur-point-lake-rotorua-order-1964.md) | first version |  |

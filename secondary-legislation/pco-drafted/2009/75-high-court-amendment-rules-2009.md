@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9943a3807f33faf0838b95aa1e72d4f30b656d9/secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff4e8c49e39d86f118e84fb7d53b178ccea310e1/secondary-legislation/pco-drafted/2009/75-high-court-amendment-rules-2009.md) | first version |  |

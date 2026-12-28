@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ea680e08e48c2b17fddffad0bb7b9b7c826695b/secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md) | first version |  |
+| 24 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4105709a0ddeeacec6f0e3d47ac03e8dc72c873a/secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 September 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a760c0b74c2cd0e2415652463ceeeb2614feea5))
+- 26 September 2015: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eda73b1bf61a2d7790413e4ac0e89ba6bd9feb1))

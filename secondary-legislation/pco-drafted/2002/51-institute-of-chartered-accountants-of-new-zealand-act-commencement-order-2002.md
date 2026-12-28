@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad601ec1679d5a3ab349b009e187287d45b81434/secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0959ae8007ca859d268ecb1828a474145cbc26d7/secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md) | first version |  |

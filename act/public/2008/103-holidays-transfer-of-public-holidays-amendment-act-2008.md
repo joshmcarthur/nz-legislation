@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2672c9efccd925a9b0672fc179ee64e876a47029/act/public/2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d4b1d0b0ae5d7b8c0a1bacc27b60782a1eee47f/act/public/2008/103-holidays-transfer-of-public-holidays-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2008: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77b12ecdad277c6a4ecd61215389117b8a62ef5b))
+- 30 September 2008: [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/891ea52386ba4ed33214b9818e99dfce88d40ae8))

@@ -1,6 +1,6 @@
 # Christchurch Tramway District Act 1920
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2240c2cbff09b8c9d096f1a7f8ff5a3a44d9f4a7/15-christchurch-tramway-district-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/15-christchurch-tramway-district-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/03f3fb84506873cda2f3a289fe16e4524b31a96f/15-christchurch-tramway-district-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1920/15-christchurch-tramway-district-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/local/1920/15/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0cc1a061f87e5ec27717391fa82dc5ef83b2428/act/local/1920/15-christchurch-tramway-district-act-1920.md) | first version |  |
+| 28 October 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9858f5d3bbd4be5a2116b3065809e1bc5875b86b/act/local/1920/15-christchurch-tramway-district-act-1920.md) | first version |  |

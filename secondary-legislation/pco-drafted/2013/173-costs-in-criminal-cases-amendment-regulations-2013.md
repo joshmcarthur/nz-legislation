@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdce71849e6d89e426b5dbc619949972b01b1404/secondary-legislation/pco-drafted/2013/173-costs-in-criminal-cases-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00531fc75d944c3c2fb3e74cdb7ed5020bc863d3/secondary-legislation/pco-drafted/2013/173-costs-in-criminal-cases-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Costs in Criminal Cases Regulations 1987](../../../secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41da5725487a8840596e50818545aeda610e145e))
+- 1 July 2013: [Costs in Criminal Cases Regulations 1987](../../../secondary-legislation/pco-drafted/1987/200-costs-in-criminal-cases-regulations-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/711ddec3381a3b9971357ef633b53ccf81324b52))

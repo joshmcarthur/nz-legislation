@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2733452ab902f9c15e126472d4640840c581eda/act/public/2018/39-electoral-integrity-amendment-act-2018.md) | first version |  |
+| 3 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29cd98d9f2fdc6ed313cca376fe81e8eb6ba6331/act/public/2018/39-electoral-integrity-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2018: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c4e30bbee4ab087dd8aa78249b968cb82ebabdb))
+- 4 October 2018: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66943c122650f368f9ff52cac267f5e49c32850e))

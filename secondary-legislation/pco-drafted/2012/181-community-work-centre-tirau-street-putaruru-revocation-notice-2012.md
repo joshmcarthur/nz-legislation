@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c39d084892fd888a25728299de46787baeae3d1/secondary-legislation/pco-drafted/2012/181-community-work-centre-tirau-street-putaruru-revocation-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddc04b08e722f3c4a96a88d727ca2e27359268e1/secondary-legislation/pco-drafted/2012/181-community-work-centre-tirau-street-putaruru-revocation-notice-2012.md) | first version |  |

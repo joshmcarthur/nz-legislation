@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 26 October 1988 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 October 1988 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 July 2010 | [New Zealand Institute of Chartered Accountants Amendment Act 2010](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd0edf5a8ea937f0280286187f72aa89989570b8/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd0edf5a8ea937f0280286187f72aa89989570b8) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b21d81114a075fba2202d2bb12bc8940bab0f80f/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b21d81114a075fba2202d2bb12bc8940bab0f80f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4494c9b4cbd5762d37cd1bd75ff5e22b38dce06..60b10fcb3504e82585f3a5163c03dcb2a3b8ed0b) |
-| 26 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddd71f85a69f0ec4ab7ed100a080f5984bc79a81/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b6302d468df24caa6fbc28c51bf3bedc8b0966d..60b10fcb3504e82585f3a5163c03dcb2a3b8ed0b) |
+| 7 July 2010 | [New Zealand Institute of Chartered Accountants Amendment Act 2010](../../../act/public/2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/168fcfff6d9b2ddc9358cdf7decf2602dc1e2524/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/168fcfff6d9b2ddc9358cdf7decf2602dc1e2524) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d0add88a1eb5bfedc410d0c6851a987a1036def/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d0add88a1eb5bfedc410d0c6851a987a1036def) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3888b187ac7d420d48ced88d4162fda771231171..3779fa25d425020aa0f5ed8593b085faa4818792) |
+| 26 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/096bfddf0fd144d0a1669d64637903fe181680d1/act/local/1988/6-hamilton-city-council-gas-empowering-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/259ccf5264224ea0d8c44c42d289022fe454529c..3779fa25d425020aa0f5ed8593b085faa4818792) |

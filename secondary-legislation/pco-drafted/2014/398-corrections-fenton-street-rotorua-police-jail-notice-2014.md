@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4027945d1b91cbf6e37855c91b35d91f48e25be/secondary-legislation/pco-drafted/2014/398-corrections-fenton-street-rotorua-police-jail-notice-2014.md) | first version |  |
+| 12 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24d4d46c17ad405a0ef6eaaf48a76c00b0c0b8dd/secondary-legislation/pco-drafted/2014/398-corrections-fenton-street-rotorua-police-jail-notice-2014.md) | first version |  |

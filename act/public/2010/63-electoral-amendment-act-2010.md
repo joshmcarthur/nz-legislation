@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4162d4989fdc7034aeb125e7cb670d4b1c5db28/act/public/2010/63-electoral-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7590d02afe04ce61c3337eb2b12e5a273a0ce278/act/public/2010/63-electoral-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04695d86486288e4e3b19a3bcfb30e186bbdd549))
+- 7 July 2010: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17cdbe5bae186d31d66faea215e468c70c68ae0f))

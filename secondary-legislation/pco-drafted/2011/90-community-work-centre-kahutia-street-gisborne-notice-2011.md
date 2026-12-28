@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fb197b7aa19886f538ba1c468ac04082aae65bb/secondary-legislation/pco-drafted/2011/90-community-work-centre-kahutia-street-gisborne-notice-2011.md) | first version |  |
+| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fc35f4c0c365e76587d403b3c81b0b261d8704e/secondary-legislation/pco-drafted/2011/90-community-work-centre-kahutia-street-gisborne-notice-2011.md) | first version |  |

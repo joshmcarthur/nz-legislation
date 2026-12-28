@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 26 July 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 July 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/172d29d9c846c2445c966b7646290a4d2952cff2/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/172d29d9c846c2445c966b7646290a4d2952cff2) |  |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f8ea76c14c773854c8d19b1428f31bae9fc1133/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f8ea76c14c773854c8d19b1428f31bae9fc1133) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d4507add5af01f18b6586625d997468673cedee..7ae3df48edd0a3d9b477c562337d95caafb14306) |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a80aabb55949cc2893278c4db4efb24cb5d301d5/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6458c814ea31f5464061411f451ce0b06c9bb2b7..7ae3df48edd0a3d9b477c562337d95caafb14306) |
+| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e2c6882bcd938dad3f4d088dc39892d7607f3bd/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e2c6882bcd938dad3f4d088dc39892d7607f3bd) |  |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c22a6b838b388ce735a4bbfb3393ef31ca861a5c/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c22a6b838b388ce735a4bbfb3393ef31ca861a5c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8deaadc52c93ad1483fb6c377df84a2638cebbf1..842fefff51ed71093f0213aca77f3707a787b63c) |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22e6488efd4c2ff62cf6b418ebb57f0b71ac5147/act/public/1996/82-state-owned-enterprises-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af45fd4a885e416c5b6f2c1c10326a5301ae4db5..842fefff51ed71093f0213aca77f3707a787b63c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b0a2e325207c744fab553131cc576ebd93b208))

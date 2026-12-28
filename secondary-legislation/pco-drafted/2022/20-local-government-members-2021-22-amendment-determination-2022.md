@@ -1,6 +1,6 @@
 # Local Government Members (2021/22) Amendment Determination 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e276f1658fcdf3222fa826c0bfbf86db58a41d77/20-local-government-members-2021-22-amendment-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/20-local-government-members-2021-22-amendment-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c4666abfbf0d32c89ac73141a74301c69480263/20-local-government-members-2021-22-amendment-determination-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/20-local-government-members-2021-22-amendment-determination-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/20/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/20** · Ended on 1 July 2022. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e276f1658fcdf3222fa826c0bfbf86db58a41d77/20-local-government-members-2021-22-amendment-determination-2022.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c4666abfbf0d32c89ac73141a74301c69480263/20-local-government-members-2021-22-amendment-determination-2022.md) | first version |  |

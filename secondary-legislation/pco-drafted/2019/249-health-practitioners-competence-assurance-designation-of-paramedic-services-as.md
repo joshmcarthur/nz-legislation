@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda753c357045d209def3828e74f6c4ea5bf5492/secondary-legislation/pco-drafted/2019/249-health-practitioners-competence-assurance-designation-of-paramedic-services-as.md) | first version |  |
+| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/777156428cc657baaff7827e1d2c933a2163dd83/secondary-legislation/pco-drafted/2019/249-health-practitioners-competence-assurance-designation-of-paramedic-services-as.md) | first version |  |

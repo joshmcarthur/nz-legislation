@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca2efb581dac86c8cbbbcfc126be81ab47d0dd47/act/public/2005/113-retirement-villages-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca2efb581dac86c8cbbbcfc126be81ab47d0dd47) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74c59a28f6d2e360f6fba7e2c4837e8c4297816f/act/public/2005/113-retirement-villages-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/322a2e9db7f81a2dbbb1cc5e6a06c394f8cf78df..b29792eb8b6185f284385a4cf1f2f226976c5c5e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d40ee1ad0e4845cad9292e591fbbcee1b71620d/act/public/2005/113-retirement-villages-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d40ee1ad0e4845cad9292e591fbbcee1b71620d) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1db8e961017c4096a24fd139aaab109f6c75a5fb/act/public/2005/113-retirement-villages-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe5e0abe79f692d0ed0c2bedef9a35b96d17a7d4..edcec2e12605e2ca4ef37c858ee6b20d32097b53) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b1f19574b5070451950bfaeef05c0c01bd47c1a))
+- 3 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fa49cc86e117659b096232b25ba2889b52b648e))

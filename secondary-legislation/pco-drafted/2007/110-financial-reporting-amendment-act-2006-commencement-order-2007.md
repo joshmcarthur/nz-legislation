@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/015092c1a728734ef8cf1f31b998352e02c2c712/secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52292829053e0a2985046bad7fb5a4c8457ff5d9/secondary-legislation/pco-drafted/2007/110-financial-reporting-amendment-act-2006-commencement-order-2007.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5be07ec411d1be1b02ab29cee1e4a6b92cf3a7ef/secondary-legislation/pco-drafted/2017/111-resource-management-exemption-regulations-2017-amendment-regulations-2017.md) | first version |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db4f411436a0f75d9a2ea1ab9fa380adac0aad5a/secondary-legislation/pco-drafted/2017/111-resource-management-exemption-regulations-2017-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 June 2017: [Resource Management (Exemption) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae62d6684ddf1a72cf34dd94d5dc513ffdd7cece))
+- 2 June 2017: [Resource Management (Exemption) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/21-resource-management-exemption-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e6409b4358f0c428a1151e557f5fc9f0f9a0900))

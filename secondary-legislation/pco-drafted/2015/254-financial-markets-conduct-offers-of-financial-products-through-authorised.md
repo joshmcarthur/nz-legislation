@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/41cf5beb9322d8cc590b14bd78c312b4d57a84dc/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/254/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aba089e80abe025c460ab4b64ea47a1fa197fcbb/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/254/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/254** · Ended on 6 November 2020. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41cf5beb9322d8cc590b14bd78c312b4d57a84dc/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) | first version |  |
+| 6 November 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aba089e80abe025c460ab4b64ea47a1fa197fcbb/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) | first version |  |

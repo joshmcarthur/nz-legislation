@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adbe1adbc16e4f4e51f895450c7ba4201d5d6e9a/secondary-legislation/pco-drafted/2025/321-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) | first version |  |
+| 15 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e35759b29eee97296d7ebfaf40f34a2cb36c8e/secondary-legislation/pco-drafted/2025/321-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) | first version |  |

@@ -1,6 +1,6 @@
 # State Supply of Electrical Energy Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9f72798f3bcf913088d8558feac045a08e5d561d/102-state-supply-of-electrical-energy-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/102-state-supply-of-electrical-energy-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/102/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/caf5ae803c478d6adbf2bb5b928bb7fbe0e0f259/102-state-supply-of-electrical-energy-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/102-state-supply-of-electrical-energy-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/102/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 102** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5486bdfe503ef42cc31937f526a156438d24131d/act/public/1961/102-state-supply-of-electrical-energy-amendment-act-1961.md) | first version |  |
+| 1 December 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec77b08ecb9b214b1029038d69768a5106c1c7ce/act/public/1961/102-state-supply-of-electrical-energy-amendment-act-1961.md) | first version |  |

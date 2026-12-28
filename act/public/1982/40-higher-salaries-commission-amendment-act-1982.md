@@ -1,6 +1,6 @@
 # Higher Salaries Commission Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45f1e1f263d8696283118f6a7282cdabd577a46d/40-higher-salaries-commission-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/40-higher-salaries-commission-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c7957829ec291144101038e3c5b249dc59ed0857/40-higher-salaries-commission-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/40-higher-salaries-commission-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/40/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 40** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6efb7e417209c02f49ea40d0ae728c2d176a023a/act/public/1982/40-higher-salaries-commission-amendment-act-1982.md) | first version |  |
+| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cded3069d3cacd2b1ebda03fbb9f82e305ace8fb/act/public/1982/40-higher-salaries-commission-amendment-act-1982.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27c9b21baf272ef6eba15f5fac0f80ab334d4340))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56393734bddeae2a9497e781b6d4b67e69140f91))

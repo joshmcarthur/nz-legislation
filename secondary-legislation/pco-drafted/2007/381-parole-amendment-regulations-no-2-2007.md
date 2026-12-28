@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3ce2acaeeaf8e69ff39093ac1f1412506f3aca7/secondary-legislation/pco-drafted/2007/381-parole-amendment-regulations-no-2-2007.md) | first version |  |
+| 11 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f77c81a96983fa0026064902922ceac14dc20c5/secondary-legislation/pco-drafted/2007/381-parole-amendment-regulations-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 December 2007: [Parole Regulations 2002](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9498860b0e174c218306a81d1cb2dac64c491f59))
+- 14 December 2007: [Parole Regulations 2002](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be96ebef176b1e0dc3f160e4bc45894d637094c7))

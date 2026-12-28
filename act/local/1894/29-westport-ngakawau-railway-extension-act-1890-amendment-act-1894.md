@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 October 1894 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 October 1894 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Westport-Ngakawau Railway Act 1900](../../../act/public/1900/54-westport-ngakawau-railway-act-1900.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f29d0d05e3b8d38ff62b47e472eef069469cef69/act/local/1894/29-westport-ngakawau-railway-extension-act-1890-amendment-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f29d0d05e3b8d38ff62b47e472eef069469cef69) |  |
-| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da34041fd90dd12ed1a3e03c8ebf7e5ec71113a6/act/local/1894/29-westport-ngakawau-railway-extension-act-1890-amendment-act-1894.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/244a9c00b83480c3804c6a0707ac4666e44a8ed5..7b381852e6c681082511ed5680ac6705ff7b91f2) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Westport-Ngakawau Railway Act 1900](../../../act/public/1900/54-westport-ngakawau-railway-act-1900.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d006e5a75d8c83fa8899f66e4a1f2611ff93080/act/local/1894/29-westport-ngakawau-railway-extension-act-1890-amendment-act-1894.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d006e5a75d8c83fa8899f66e4a1f2611ff93080) |  |
+| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01d4afa3eb28bd3d45091c99d15c2f3a883da23c/act/local/1894/29-westport-ngakawau-railway-extension-act-1890-amendment-act-1894.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c500ead308278c1cd81fb9ceed4d3ba30c42d9a..d12b0a94bb7187ecdf836214dc7ab1f7522354f9) |

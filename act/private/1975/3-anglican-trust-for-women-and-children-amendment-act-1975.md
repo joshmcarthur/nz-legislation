@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 3 October 1975 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 October 1975 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24171e4666720782b1a36251f0b5a9eea8515504/act/private/1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24171e4666720782b1a36251f0b5a9eea8515504) |  |
-| 3 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fc0206f22d5efc72b3bf6c9011433a0ab6b3cbd/act/private/1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5001811c50df3c8756862a412c63fdf51c0bf506..fd07b09e9e9c80391838e0bc8cc95e53e325f9d1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a19e401c8fce773818c9f7922a84f8a80ef84ce5/act/private/1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a19e401c8fce773818c9f7922a84f8a80ef84ce5) |  |
+| 3 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f234d03b5ff06c1a2bad318d097b35609141692b/act/private/1975/3-anglican-trust-for-women-and-children-amendment-act-1975.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/252150bd04c84e3ac0cd6c88046b03ae5a9cd281..aabacba3197c9c8177a99623f17a3cbb6eaf6759) |
 
 ## What this law changed (3)
 
-- 3 October 1975: [Anglican Trust for Women and Children Act 1962](../../../act/private/1962/4-church-of-england-childrens-trust-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b76155a7c74f3d936a059f4f244a46a9b913c513))
-- 3 October 1975: [Anglican Trust for Women and Children Act 1962](../../../act/private/1962/4-church-of-england-childrens-trust-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b76155a7c74f3d936a059f4f244a46a9b913c513))
-- 3 September 2007: [Anglican Trust for Women and Children Amendment Act 1968](../../../act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b060a73e52080e3a1d99080fbba4ee554a0739b8))
+- 3 October 1975: [Anglican Trust for Women and Children Act 1962](../../../act/private/1962/4-church-of-england-childrens-trust-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12d18bfae4af52389b7f5e1c8a74a7a78a305bb3))
+- 3 October 1975: [Anglican Trust for Women and Children Act 1962](../../../act/private/1962/4-church-of-england-childrens-trust-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12d18bfae4af52389b7f5e1c8a74a7a78a305bb3))
+- 3 September 2007: [Anglican Trust for Women and Children Amendment Act 1968](../../../act/private/1968/4-anglican-childrens-trust-amendment-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cce8ab509ef533aaa9a2f1b406751c7d67dcb33a))

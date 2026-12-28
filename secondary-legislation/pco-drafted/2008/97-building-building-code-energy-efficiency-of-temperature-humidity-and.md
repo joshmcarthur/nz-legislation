@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5b7e0ebdd9b5f65634b28237c9c30c27ed2a15d/secondary-legislation/pco-drafted/2008/97-building-building-code-energy-efficiency-of-temperature-humidity-and.md) | first version |  |
+| 7 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20b5a33ad8e4f5c32f7f08d6d2274b76cab7b512/secondary-legislation/pco-drafted/2008/97-building-building-code-energy-efficiency-of-temperature-humidity-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2009: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e52da1638515cfda97b1414165c4f4e1a8858ca4))
+- 1 February 2009: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/967daea402c4fe9414311817be54c21278aef6a4))

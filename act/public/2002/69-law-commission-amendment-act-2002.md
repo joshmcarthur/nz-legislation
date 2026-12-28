@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/224cdc352bed438d3c1cc558429f2abee8ae27a9/act/public/2002/69-law-commission-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/224cdc352bed438d3c1cc558429f2abee8ae27a9) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de5340027d7d3e5a42004eeda27f3fd6691d9039/act/public/2002/69-law-commission-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16f31985fbac75a3c5ff743af7973c2e37ed3447..a7b8157a05f516d60469622a25473e0b39700f07) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbed1a4127757a919e2556f97acfb0cd9ce739cd/act/public/2002/69-law-commission-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbed1a4127757a919e2556f97acfb0cd9ce739cd) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b008b7fee2662ac1097ac54b85a5f2ec835471c/act/public/2002/69-law-commission-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4114a376a67f414adf247693030f206a1b08123c..fd7d40a08ed98636d489dea747ceefce89a5743e) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Law Commission Act 1985](../../../act/public/1985/151-law-commission-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/082abbf46e92dd7547123a8c14d7592d0a6ddd7b))
+- 25 January 2005: [Law Commission Act 1985](../../../act/public/1985/151-law-commission-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbba15005fbff2c7bb9df545c94d8bfc827ca9d7))

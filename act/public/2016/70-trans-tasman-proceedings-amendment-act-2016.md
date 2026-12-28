@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b132c656133e8cb36ac348ab14f4f23dd200269/act/public/2016/70-trans-tasman-proceedings-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baf661e371f82e1bf48b38941285910df28c5149/act/public/2016/70-trans-tasman-proceedings-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 March 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b42387403b3fd233d7cd430539c421b4d1f62a59))
-- 1 March 2017: [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c94a90b653060625cdf1d71a3b3f08ae99d995a7))
+- 1 March 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e28fc5ff7345aee605531264ef40384da82b5a7))
+- 1 March 2017: [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fe864aeaafc40278db3cae4aba4dfd490a8d38f))

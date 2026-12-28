@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07ef5c5fac6017d57a355d80df916314d343b5e2/secondary-legislation/pco-drafted/2008/32-fisheries-cost-recovery-amendment-rules-2008.md) | first version |  |
+| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f45c06bf48005f8efcb8ce8f9e871b1cd3882953/secondary-legislation/pco-drafted/2008/32-fisheries-cost-recovery-amendment-rules-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Fisheries (Cost Recovery) Rules 2001](../../../secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe7953e03b6092b16011f3325cbf005c5ad82525))
+- 1 April 2008: [Fisheries (Cost Recovery) Rules 2001](../../../secondary-legislation/pco-drafted/2001/229-fisheries-cost-recovery-rules-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbc7f17ffdd116fce843f5fc225a8e60a1fa6fc3))

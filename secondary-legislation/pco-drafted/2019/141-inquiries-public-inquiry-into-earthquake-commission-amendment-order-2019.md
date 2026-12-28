@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68f2066398d582829cb329ecfabce3032077f319/secondary-legislation/pco-drafted/2019/141-inquiries-public-inquiry-into-earthquake-commission-amendment-order-2019.md) | first version |  |
+| 24 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d9a80f247921803f29b238a1f135141262c1e73/secondary-legislation/pco-drafted/2019/141-inquiries-public-inquiry-into-earthquake-commission-amendment-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 June 2019: [Inquiries (Public Inquiry into Earthquake Commission) Order 2018](../../../secondary-legislation/pco-drafted/2018/225-inquiries-public-inquiry-into-earthquake-commission-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a369a29f2d9cc8a3e14e440296e992c6b77f1f8))
+- 28 June 2019: [Inquiries (Public Inquiry into Earthquake Commission) Order 2018](../../../secondary-legislation/pco-drafted/2018/225-inquiries-public-inquiry-into-earthquake-commission-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db8b2d899bd0aa40616106890ff1a858ccf159e7))

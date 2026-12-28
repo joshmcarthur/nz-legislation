@@ -1,6 +1,6 @@
 # Education (Disestablishment of Tairāwhiti Polytechnic and Incorporation in Eastern Institute of Technology) Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e51bdbcd7181c13d4aefe9ca8544321e253a85a/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/449/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/610f602aea4231190540eb9ef04e924d37b0b595/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/449/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/449** · Ended on 1 April 2020. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e51bdbcd7181c13d4aefe9ca8544321e253a85a/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) | first version |  |
+| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/610f602aea4231190540eb9ef04e924d37b0b595/449-education-disestablishment-of-tairawhiti-polytechnic-and-incorporation-in.md) | first version |  |

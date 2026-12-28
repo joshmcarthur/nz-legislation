@@ -1,6 +1,6 @@
 # Payroll Tax Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4d4686c7ed860cbe8090c7fb8265a11e67efea7a/20-payroll-tax-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/20-payroll-tax-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d2c47bfce939d1efb43691fe83118d3988b7874/20-payroll-tax-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/20-payroll-tax-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/20/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd27675d79985c15ea6b87f7fd0a95f0138d01a/act/public/1970/20-payroll-tax-act-1970.md) | first version |  |
+| 14 September 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/059251195cccdd4f67effc8c82c48b5c8fa59e56/act/public/1970/20-payroll-tax-act-1970.md) | first version |  |

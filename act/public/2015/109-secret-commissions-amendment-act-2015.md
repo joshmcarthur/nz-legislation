@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fce45443cb59758a81316495ec17541499ecc9c/act/public/2015/109-secret-commissions-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beb8eff6bc8fdd708f0351d533b47180d325680f/act/public/2015/109-secret-commissions-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Secret Commissions Act 1910](../../../act/public/1910/40-secret-commissions-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c685dbbeffcea779bae5c2ac9c8e9d0067b8e4c0))
+- 7 November 2015: [Secret Commissions Act 1910](../../../act/public/1910/40-secret-commissions-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af4963acfac0a5671cc826563882af3773bb2917))

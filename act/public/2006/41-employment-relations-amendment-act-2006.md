@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 13 September 2006 and 10 September 2007. The changes in that time show as one.
+> There is no text between 13 September 2006 and 10 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2182230aa931d670848d589c89aaa9256a453783/act/public/2006/41-employment-relations-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2182230aa931d670848d589c89aaa9256a453783) |  |
-| 13 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cc5892943f7aa9e94dd97837d0d7fa816957b07/act/public/2006/41-employment-relations-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e00cada44ec96df436470157ba3e5f7de672acec..a89f5908ee382c37f8884e3f08883301eedf21b3) |
+| 10 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4885811c9e46ded81af8c2c45df6db29aa765e6/act/public/2006/41-employment-relations-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4885811c9e46ded81af8c2c45df6db29aa765e6) |  |
+| 13 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa08e801f977126e762ed479cfda36b19a879a4b/act/public/2006/41-employment-relations-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a0d49985e98b62cfeb163db57db43572b3f899e..f4f04e197c5e19ab1eacb9d7e91c590430a737dd) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fab1560a2faae669b538e4979d3445753e4599f))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))

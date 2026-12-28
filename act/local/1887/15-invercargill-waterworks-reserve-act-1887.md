@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 December 1887 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 December 1887 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b56c19f006a15c06a836f233693fbf776d3bd90/act/local/1887/15-invercargill-waterworks-reserve-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b56c19f006a15c06a836f233693fbf776d3bd90) |  |
-| 23 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8f9e5bf8213240f99c09c778d848e8aae6d38c6/act/local/1887/15-invercargill-waterworks-reserve-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25cd3f2478274d610c97fe756dd2cdfea6cef6da..dfad93494d9818d53f5126a284df1f4066ce27ae) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a91f3965ff2cb1e8bae4152e8913c40fe194ca2/act/local/1887/15-invercargill-waterworks-reserve-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a91f3965ff2cb1e8bae4152e8913c40fe194ca2) |  |
+| 23 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d4027c5c32f876b9d508db46bd8f3c9a639ad0/act/local/1887/15-invercargill-waterworks-reserve-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1fe59c055ac79c6317e7efde1a38fa2818f99402..5b6504bda31c4ac103642e2678ecf61a9e231744) |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 September 1901 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 September 1901 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8e15126600846b1fbe5c8a38a266e4b844eee71/act/private/1901/1-rhodes-trust-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f8e15126600846b1fbe5c8a38a266e4b844eee71) |  |
-| 12 September 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a74a3c3d6f3c8cbd2c568a462febdc6526cc45d/act/private/1901/1-rhodes-trust-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c4a4e88fe6fb4899e17a5c403872be613420149..98e4ceb2cdcc1adc860891ae7669995c67f2f5b4) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe9e77b11bcfbcec19167f74aa5d5af1a92222df/act/private/1901/1-rhodes-trust-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe9e77b11bcfbcec19167f74aa5d5af1a92222df) |  |
+| 12 September 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d723dbbeef7f7eb7638f37e4af945f7eb17e8df/act/private/1901/1-rhodes-trust-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16e1d7a239026850d84418d0b8fe5306e519f711..05208191a13e154fa71d05fea732a29d3e10f3f2) |

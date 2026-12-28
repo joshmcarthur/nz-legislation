@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce29a5982834529d593452e4786d0ccaffc7cb15/act/local/1911/39-waikoikoi-public-hall-transfer-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce29a5982834529d593452e4786d0ccaffc7cb15) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13a4621e3694e00dc913d24c45e8442cbb38b6de/act/local/1911/39-waikoikoi-public-hall-transfer-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19c36f12c696a1093d242fde782c9af266e43ac3..45af3ed7d8797e9347094d96b9ae30b7f99f78e3) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Land Transfer Act 1952](../../../act/public/1952/52-land-transfer-act-1952.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b4532a3049c7953ef761063c9067d64b159963f/act/local/1911/39-waikoikoi-public-hall-transfer-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9b4532a3049c7953ef761063c9067d64b159963f) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/042c1b654de1eeaed05a742895ecd8d2396ce4be/act/local/1911/39-waikoikoi-public-hall-transfer-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3b1d170a4108b7e85b38b28462f7b21a3e500e8..dbab6b5a22264fa7244413f412bb36e53f6b9865) |

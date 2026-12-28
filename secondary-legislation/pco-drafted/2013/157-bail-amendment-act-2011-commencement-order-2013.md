@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9cce089406d221c369995d2f1022d8ac140157d/secondary-legislation/pco-drafted/2013/157-bail-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1c869c68efe40cf11b20cdb4c56f3f3b77ada12/secondary-legislation/pco-drafted/2013/157-bail-amendment-act-2011-commencement-order-2013.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05950586754eeb0475854f4013ab842b2d6f57a3/act/public/2013/136-telecommunications-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/672923a866ad3dd10dab08ede17906ea4f0ae161/act/public/2013/136-telecommunications-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5b305ccfd0d58b782fe026edbcb12fbf662cebd))
+- 5 December 2013: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2cf32e5810b810b9b2f6edc8523f46e9700035ad))

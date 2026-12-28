@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aa5ae11d3a93c322134ea20b51e3e6b057c518b/secondary-legislation/pco-drafted/2011/125-residential-tenancies-fees-amendment-regulations-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78b05b5f7a97db8313592b1ea4468239033210cb/secondary-legislation/pco-drafted/2011/125-residential-tenancies-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 June 2011: [Residential Tenancies (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5612970c3533c180858f729a399a92f4ebb902f8))
+- 20 June 2011: [Residential Tenancies (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/244-residential-tenancies-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8902c51c08f6235d0af77f8bae98e635ebe68b8c))

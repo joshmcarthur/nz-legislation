@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 6 December 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 December 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acd6c8b61ba3c2130cfe5c52dc2d443e4f6a3dd1/act/public/2004/100-broadcasting-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/acd6c8b61ba3c2130cfe5c52dc2d443e4f6a3dd1) |  |
-| 6 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/403d983ef2dbae52f23486483d86840ec9f1db0b/act/public/2004/100-broadcasting-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3574585e120107da70b80f739be76c21c427d6c9..488871c3c964ac880731aa07e87e9a90626f54de) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b96d554967c4a4e879730f5351191e443c7f211/act/public/2004/100-broadcasting-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b96d554967c4a4e879730f5351191e443c7f211) |  |
+| 6 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99b6a6ba584f6f667efe018c522fed0b0e832ccb/act/public/2004/100-broadcasting-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/328b731227ce5143fb5c16290639348e1b2086a4..04f39d1bf4be33e508ad5d73f440792b70802526) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dcea8a4abd36f3804adea2322b1d7beae58f300))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ec0ed8c659d691019e04eddb3d835b82aefdc58))

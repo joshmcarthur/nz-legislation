@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db70e1b18d38964ced3a93bc0baaaf4814540251/secondary-legislation/pco-drafted/2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md) | first version |  |
+| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbb53d53d4f16d52de5b6c40aa8454b6380dff58/secondary-legislation/pco-drafted/2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 September 2016: [Misuse of Drugs Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91ebf43a47f8a0562942440ff37e9b2e400e3150))
+- 19 September 2016: [Misuse of Drugs Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/139-misuse-of-drugs-amendment-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28350b5b5d8a2378be3d3ec2d1e52d800789afde))

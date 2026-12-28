@@ -1,6 +1,6 @@
 # Resident Magistrates' Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a03125606a5889962a2a77e9ac4b3bc44f607be/13-resident-magistrates-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/13-resident-magistrates-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/779adbbf88f7309cbf558ce8d50b69522f06c223/13-resident-magistrates-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/13-resident-magistrates-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/13/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d34c8a18cb20080902199d4df736ba3bead23b2/act/public/1867/13-resident-magistrates-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b71ebb8fb0fbdf556bb9784b1b9cc9ae086e3670/act/public/1867/13-resident-magistrates-act-1867.md) | first version |  |

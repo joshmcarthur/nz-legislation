@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90a824789f30b3139b561a62c006736e6b7c2b72/secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ed10289a43c7fe31a4663349abcec5db622c53c/secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md) | first version |  |

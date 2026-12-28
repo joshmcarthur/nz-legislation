@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/420567a89a7eedfabf6dad1b67bdb0d4dd39b626/secondary-legislation/pco-drafted/1996/384-import-control-tyres-conditional-prohibition-order-1996.md) | first version |  |
+| 20 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdf93f77a45c3c32b21e1616a30f747d6fee6de5/secondary-legislation/pco-drafted/1996/384-import-control-tyres-conditional-prohibition-order-1996.md) | first version |  |

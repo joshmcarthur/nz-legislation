@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c68f38a6e4c5aadf197ba5e0df2d6746db691c/secondary-legislation/pco-drafted/2008/400-fisheries-kaimoana-customary-fishing-amendment-regulations-2008.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd924d7fe95f01aa0362f97ffc9d2b42f8856044/secondary-legislation/pco-drafted/2008/400-fisheries-kaimoana-customary-fishing-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2008: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8097f82ffff295716789700d226583db94633ac6))
+- 20 November 2008: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdcedd57831e09bff82f41a3fd6c3e6f46c5a74e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bd2e8ec2126ced2a5a53e91a77306f2d22c22ed/act/public/2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md) | first version |  |
+| 19 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17091d7680e09a2331465447741c96ee4436d31d/act/public/2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2019: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abafed4ea7f6721d1a6eec7ee617f9a57c8434d6))
+- 20 December 2019: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c98da8b6a73a143f9eaf1eff51d3d29b3dc640c))

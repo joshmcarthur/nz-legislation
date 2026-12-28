@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2b4316a7069a246d57401ffb00e8d648f4725bf/secondary-legislation/pco-drafted/2019/198-takeovers-code-charitable-trusts-exemption-notice-2019.md) | first version |  |
+| 13 August 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ed731c38b10099a466deb0be4c9cee72af2de1c/secondary-legislation/pco-drafted/2019/198-takeovers-code-charitable-trusts-exemption-notice-2019.md) | first version |  |

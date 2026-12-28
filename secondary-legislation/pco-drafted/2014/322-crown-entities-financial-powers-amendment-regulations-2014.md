@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73613d266dccb7913c51be8b92b48eb529d09597/secondary-legislation/pco-drafted/2014/322-crown-entities-financial-powers-amendment-regulations-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e18b4d632132a17b2aa8f9aa1b6a09eaa10f110/secondary-legislation/pco-drafted/2014/322-crown-entities-financial-powers-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2014: [Crown Entities (Financial Powers) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84763eb897eb7cbbe20b45585fb2215cbd3fff0f))
+- 1 December 2014: [Crown Entities (Financial Powers) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/68-crown-entities-financial-powers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/356f98e6c265571b31c992a309afb825b08fa93b))

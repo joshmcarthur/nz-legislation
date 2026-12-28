@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 23 March 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 March 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccea59e94d0f368f31f659dc2ccfc10c7daa1877/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccea59e94d0f368f31f659dc2ccfc10c7daa1877) |  |
-| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ad22c644adc87a65c90e9022f07cd995af01ac0/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3bc0db4ac4b0ad349151c7edccdf19db2b47a7be..9410b613fb2fb0cc5799a19110294f2a651754e6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed289bb400fca592e75bf96b673cf139a86e1353/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed289bb400fca592e75bf96b673cf139a86e1353) |  |
+| 23 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565f6ec2c98cbd787b68bb1b7080fc66b2159620/act/public/1999/13-films-videos-and-publications-classification-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/16e7da3a3f75ddfb0db00a86f524c5a923f21c72..bc3c99c247784028b8a44f52f2749a39f3cb4a58) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0697843734afcdff69f17b685bd1f1be4bf8c0c7))
+- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280345f835004d68ed27e094d9e851889ac7c1b2))

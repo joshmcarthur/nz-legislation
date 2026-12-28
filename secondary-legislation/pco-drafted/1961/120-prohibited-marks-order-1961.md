@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4f04936c6bdcc7bd9534b63cd7708480bff5847/secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md) | first version |  |
+| 15 September 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3a11bf7482dc78f8f3ed6d3e88c69a56f99cb47/secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md) | first version |  |

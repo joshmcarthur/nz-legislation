@@ -1,6 +1,6 @@
 # New Zealand Teachers Council (Making Reports and Complaints) Amendment Rules 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/42c549b6426c53492d7c363d1f1c8591400c395c/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/215/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ba3476129c5febdcc6089b1a6fb972d0f016e35a/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/215/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/215** · Ended on 1 July 2016. Not on `main` · Education Council of Aotearoa New Zealand
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42c549b6426c53492d7c363d1f1c8591400c395c/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) | first version |  |
+| 1 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba3476129c5febdcc6089b1a6fb972d0f016e35a/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) | first version |  |

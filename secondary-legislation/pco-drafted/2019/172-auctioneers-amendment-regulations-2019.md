@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/007e542615954651db8bb07f9a7499d39a5e903b/secondary-legislation/pco-drafted/2019/172-auctioneers-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b33efa27358500874cdb06a0780167fe74240e51/secondary-legislation/pco-drafted/2019/172-auctioneers-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 September 2019: [Auctioneers Regulations 2014](../../../secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d2039181ed30a9e8f30913267614dfabc4938b4))
+- 2 September 2019: [Auctioneers Regulations 2014](../../../secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d504831a2183b6c68f9d9df38595ac134e0f54))

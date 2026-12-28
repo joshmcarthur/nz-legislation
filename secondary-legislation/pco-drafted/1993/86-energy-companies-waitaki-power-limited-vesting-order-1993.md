@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4585931f1c331bad7c69ce3d38dcacada67f9550/secondary-legislation/pco-drafted/1993/86-energy-companies-waitaki-power-limited-vesting-order-1993.md) | first version |  |
+| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97f4d1b0b6ea59acd0b7a579f8f01a72e150f14e/secondary-legislation/pco-drafted/1993/86-energy-companies-waitaki-power-limited-vesting-order-1993.md) | first version |  |

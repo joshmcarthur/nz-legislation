@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e70affccded29ddc8cd16fca03fca6a0116125e/secondary-legislation/pco-drafted/2005/245-education-2006-secondary-school-and-form-1-to-7-school-staffing-order-2005.md) | first version |  |
+| 4 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27821359765c2ea54f1a26bc1f6873717cfa34fc/secondary-legislation/pco-drafted/2005/245-education-2006-secondary-school-and-form-1-to-7-school-staffing-order-2005.md) | first version |  |

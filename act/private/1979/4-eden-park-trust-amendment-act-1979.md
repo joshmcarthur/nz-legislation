@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 30 November 1979 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 November 1979 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c339b35672e9890ea2498ac664548c55489944d/act/private/1979/4-eden-park-trust-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c339b35672e9890ea2498ac664548c55489944d) |  |
-| 30 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5203f1249f551d096e7827ca7ef36f358d9cfea1/act/private/1979/4-eden-park-trust-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/90eae1f4ede3bae3b89abc4cbb894bfb3e893dbc..b28a5f332d431b0a25a04f89ada4d67d88c52b53) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/506650911b37acf2d572f6b5daaf9150a51aa615/act/private/1979/4-eden-park-trust-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/506650911b37acf2d572f6b5daaf9150a51aa615) |  |
+| 30 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bdea31b39d9f9333777173450c24b1f812942cb/act/private/1979/4-eden-park-trust-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/458717134eebdad09a74a44add236edb0eb302eb..556617521d1636046c5ad9f910d947f7fa322edb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/775e7e117e3bd2d18259b1c32eabf7c549040adb))
+- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0e6ba7426b88047ecc534bf50535df3728d752a))

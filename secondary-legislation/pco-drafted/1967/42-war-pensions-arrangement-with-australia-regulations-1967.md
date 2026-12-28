@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 17 March 1967 and 7 December 2014. The changes in that time show as one.
+> There is no text between 17 March 1967 and 7 December 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2014 | [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6063ccb13b1044d1a928404c6a5679e89d54ebf0/secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6063ccb13b1044d1a928404c6a5679e89d54ebf0) |  |
-| 17 March 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36f5531686f9dd08bd244806585e793bd4580918/secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd4b7e839a13a32da4498bba12b8a332d68c979b..d6022092f4298f463b60a14691f737d193a81c99) |
+| 7 December 2014 | [Veterans' Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbb86ac2b060d93f399d5ca692209c1decd1f5b6/secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dbb86ac2b060d93f399d5ca692209c1decd1f5b6) |  |
+| 17 March 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed0a0d8c96abd374d47f64f90537e18c86b781ca/secondary-legislation/pco-drafted/1967/42-war-pensions-arrangement-with-australia-regulations-1967.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2e19fe9282cbb67fea1bb865ce38035279852b7..75ba00d103b801064ad04efab2ce10c71821c8f5) |

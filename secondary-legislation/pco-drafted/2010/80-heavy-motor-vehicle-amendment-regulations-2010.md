@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ebebf443a268b279e17f4520442dc25a45f94a2/secondary-legislation/pco-drafted/2010/80-heavy-motor-vehicle-amendment-regulations-2010.md) | first version |  |
+| 29 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62f3ed82695850264edd3f0fc03173c2a0069834/secondary-legislation/pco-drafted/2010/80-heavy-motor-vehicle-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2010: [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cde9f7d26fa8a2d849cbee1795ac252b0069852))
+- 1 May 2010: [Heavy Motor Vehicle Regulations 1974](../../../secondary-legislation/pco-drafted/1974/218-heavy-motor-vehicle-regulations-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7183d58c1ad96505665e7b4a3ecf44c05b684544))

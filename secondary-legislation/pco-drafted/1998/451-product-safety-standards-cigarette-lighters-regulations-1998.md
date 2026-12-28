@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 18 December 1998 and 1 October 2018. The changes in that time show as one.
+> There is no text between 18 December 1998 and 1 October 2018, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/25dae20ec75bd9e0733a2a06508017bca071fdbf/secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/25dae20ec75bd9e0733a2a06508017bca071fdbf) |  |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6aafd46daedafd970e13b098af910c6d6e8810d0/secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81ddca2dc9f94dc1768788cd52e80302043d2850..7f4ba2274401e7c4fdadae82d462c62d39c64c3f) |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e3259037022307d610d6558444c516a37d778dd/secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e3259037022307d610d6558444c516a37d778dd) |  |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4199db91f83e088ef3e2c61b6969c33404fef47d/secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a73e0eac3028dcc6188b8c2a67e8ff50f6aacf7..7f4ad6f733c61af1adf41b0b33d04ea519188328) |

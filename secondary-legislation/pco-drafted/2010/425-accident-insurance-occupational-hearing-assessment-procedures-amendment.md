@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08727a603b4d15386dd22c4405cfd6509eaf112b/secondary-legislation/pco-drafted/2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
+| 22 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62b6591c2aa05a5808f0922658e740e59cc111d4/secondary-legislation/pco-drafted/2010/425-accident-insurance-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2011: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/449cbe25cfac4a6d515f45cd3126dd98ed12cb8d))
-- 1 January 2012: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec6b12fe21b4006d5087ee6e34d749973bd4c206))
+- 1 January 2011: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11c2d94462457efa1e70c865b228a66d3c1b5cf3))
+- 1 January 2012: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd448c1b71e70f5020763906d4ceb4c8a6fb0809))

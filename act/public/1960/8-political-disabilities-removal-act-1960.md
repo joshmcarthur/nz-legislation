@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68239a4cfc21c5ec4cee98c2398b291df6ad58e6/act/public/1960/8-political-disabilities-removal-act-1960.md) | first version |  |
+| 8 March 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b173a380a6f42624043fc11276a2bc0e53b56e78/act/public/1960/8-political-disabilities-removal-act-1960.md) | first version |  |

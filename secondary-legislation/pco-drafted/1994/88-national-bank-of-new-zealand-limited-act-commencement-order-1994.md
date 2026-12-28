@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db6d15580ab69d803c2c68e13e10fc0bd08ef240/secondary-legislation/pco-drafted/1994/88-national-bank-of-new-zealand-limited-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9f7c0bacea719a42f72d73f369dbadfd56feaf6/secondary-legislation/pco-drafted/1994/88-national-bank-of-new-zealand-limited-act-commencement-order-1994.md) | first version |  |

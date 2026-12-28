@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 28 July 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 July 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9f5d507b51170bf1416a2c96208484d398d40f8/act/public/1997/38-copyright-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9f5d507b51170bf1416a2c96208484d398d40f8) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de08056cc9b2dc898bb65b1942257cb99f18140a/act/public/1997/38-copyright-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/718358935dc98ece436b1e671379d31dabbc27b4..6b7478db5ebe09c90608a4851e0216c69a5504b8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/572475ef6f5d9334cfd5c2fe819dbf3509403fc1/act/public/1997/38-copyright-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/572475ef6f5d9334cfd5c2fe819dbf3509403fc1) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f4b3a763e3aabb4342d41d121dd5bb554d75113/act/public/1997/38-copyright-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/097352dd54e15b8e4d8266628d541aea58f3beed..c819c5dcf7607001f3fab4ef173a153505616730) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9212e2b369e8fcab5a3c3232e92801be0bd0806b))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e52e85a1a2b9a08089cb589cf5ddf4a6d358c3))

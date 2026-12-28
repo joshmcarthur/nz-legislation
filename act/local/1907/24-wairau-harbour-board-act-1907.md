@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 November 1907 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 November 1907 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md)<br>[Harbours Amendment Act 1961](../../../act/public/1961/114-harbours-amendment-act-1961.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/44eed15d94de6bdb220003a2738cd1007bffa30b/act/local/1907/24-wairau-harbour-board-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44eed15d94de6bdb220003a2738cd1007bffa30b) |  |
-| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3a41096f6525053f3e22273d2080bb0b832e742/act/local/1907/24-wairau-harbour-board-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b84aa4001945d5cf1b995082ad2b5f983636ac38..9830ad2520302c1d1447b8148f1ff296193e1748) |
+| 3 September 2007 | [Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md)<br>[Harbours Amendment Act 1961](../../../act/public/1961/114-harbours-amendment-act-1961.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/88774121c37e3c0143513960537227f78be60d1a/act/local/1907/24-wairau-harbour-board-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/88774121c37e3c0143513960537227f78be60d1a) |  |
+| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3701fcfe20e1a65e1dcfc45a80218782caf3d6f8/act/local/1907/24-wairau-harbour-board-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a17bfeed08c3f6de3a541fa752932999f1481fc2..e5951e8e55bd8b8c848dfeaccc4f3295b4e305c8) |

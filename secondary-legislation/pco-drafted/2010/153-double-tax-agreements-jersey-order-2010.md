@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b985aa37af57deda8740de7fa1d3cb9e238a6142/secondary-legislation/pco-drafted/2010/153-double-tax-agreements-jersey-order-2010.md) | first version |  |
+| 8 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35b0477fd49468ddb7ac0d952c6e18e54fdc79bc/secondary-legislation/pco-drafted/2010/153-double-tax-agreements-jersey-order-2010.md) | first version |  |

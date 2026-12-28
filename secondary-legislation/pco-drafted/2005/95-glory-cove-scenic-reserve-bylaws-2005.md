@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1006dbd6673a9342651d6de5b6c47674fdf33949/secondary-legislation/pco-drafted/2005/95-glory-cove-scenic-reserve-bylaws-2005.md) | first version |  |
+| 15 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a44b0910fc72b39ca3bb69cdfa25254dd131575/secondary-legislation/pco-drafted/2005/95-glory-cove-scenic-reserve-bylaws-2005.md) | first version |  |

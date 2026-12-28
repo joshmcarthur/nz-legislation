@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32620b0cba91f3a5b21640ca617e82bb66c55112/secondary-legislation/pco-drafted/2011/131-citizenship-amendment-regulations-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f6509482b80532f7933a72afa3458b2de6f6298/secondary-legislation/pco-drafted/2011/131-citizenship-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 June 2011: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bef9efa920160cbbbb37decadd179a318238b72b))
+- 9 June 2011: [Citizenship Regulations 2002](../../../secondary-legislation/pco-drafted/2002/73-citizenship-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b97d4b2b4e7692976d08179107847a432e27b72))

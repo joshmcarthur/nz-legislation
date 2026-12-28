@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3613fa639af17ac380bf46f0bf07011c897427ce/secondary-legislation/pco-drafted/2016/133-legal-services-amendment-regulations-2016.md) | first version |  |
+| 13 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b177b0d1adb3e7cc8cb246fd3df7e9f929b26493/secondary-legislation/pco-drafted/2016/133-legal-services-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 July 2016: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81a6dcfd9b12bd6e50bf63c0d3ba4707a646e3cd))
+- 4 July 2016: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ab39cf7861677c208ab3dddcbd60128081ae040))

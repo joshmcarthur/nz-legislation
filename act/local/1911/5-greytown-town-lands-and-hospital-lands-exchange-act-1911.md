@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a337a436f7d2efc38e738c9a7a561301242318f/act/local/1911/5-greytown-town-lands-and-hospital-lands-exchange-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a337a436f7d2efc38e738c9a7a561301242318f) |  |
-| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b12f3e4e817a8d0b22f370bb6592029801a19a7b/act/local/1911/5-greytown-town-lands-and-hospital-lands-exchange-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44279382833fa867e7ecbcb48f9c4b998d5dc77b..548e7c708b01de4d03d0d93acd3308ee433827f1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18ab9c0fa0d1587153f282ea4c1062eedcba131/act/local/1911/5-greytown-town-lands-and-hospital-lands-exchange-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d18ab9c0fa0d1587153f282ea4c1062eedcba131) |  |
+| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84624f9bd405150e52f168f753b1276560aad7bb/act/local/1911/5-greytown-town-lands-and-hospital-lands-exchange-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e22a8f945f918d7a8403b1cb2eb7ef45d52a91d..d1db44ec17f4b0982c1d327d9521b835c092c73c) |

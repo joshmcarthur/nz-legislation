@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/494df8497a5591d38acac7b9268ba7691bca83d9/secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md) | first version |  |
+| 23 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53338544b7c2f360c45a2a2df3a77a3d0dbbb91b/secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c51a8f44266d0d57cf773f3b4bc0edcde29ec0e6/secondary-legislation/pco-drafted/2013/13-deposit-takers-classification-of-loans-made-against-more-than-one-form-of.md) | first version |  |
+| 25 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d31846122e070558f39b511f3d0df5ff913812/secondary-legislation/pco-drafted/2013/13-deposit-takers-classification-of-loans-made-against-more-than-one-form-of.md) | first version |  |

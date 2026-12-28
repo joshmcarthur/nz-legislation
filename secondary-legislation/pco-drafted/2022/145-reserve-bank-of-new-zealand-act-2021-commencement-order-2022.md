@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9bedcec3d82233da2058a65f45cb79224d016f7/secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/644324228cd93f68129e587c411022483caf080a/secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c27a7949f5582a6e00cdecbc1684ca1accd7abd))
+- 1 July 2022: [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/625cdaf7651f747eabb9fcd58f8cd381d6a3215d))

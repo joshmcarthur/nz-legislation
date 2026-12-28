@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 November 1884 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 November 1884 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/803cbf276d0e3238fdbcb9dc32a21565d23b7499/act/local/1884/6-wellington-college-reserves-confirmation-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/803cbf276d0e3238fdbcb9dc32a21565d23b7499) |  |
-| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e713734ab9d6a009509cc363abceaa95b9def4f/act/local/1884/6-wellington-college-reserves-confirmation-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3214ae37446abbf6343d822f8e5dbcc1e069b327..6fce999973b796428bed277f8d6931b54047a52a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1af9dd0484103e27dbc5036333da531e940b30e/act/local/1884/6-wellington-college-reserves-confirmation-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f1af9dd0484103e27dbc5036333da531e940b30e) |  |
+| 8 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aee75c6e3d286a705585bda285bf6ed1e4284ada/act/local/1884/6-wellington-college-reserves-confirmation-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43c7877450488d2e8d9ab35e717b1347441c941f..4af140038c9fba6460bec25b602a1dc985e6b784) |

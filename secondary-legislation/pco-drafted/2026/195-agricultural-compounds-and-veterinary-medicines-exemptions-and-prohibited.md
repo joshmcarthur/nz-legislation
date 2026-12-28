@@ -1,6 +1,6 @@
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2022 Amendment Regulations 2026
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f2c92adcd29cc582c55747f844a159ce35ed2b0/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/195/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/84a1d0bf2231e5ac1af9f21e51ab2f5f9b55744a/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2026/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/195/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2026/195** · Ended on 10 July 2026. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f2c92adcd29cc582c55747f844a159ce35ed2b0/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |
+| 10 July 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84a1d0bf2231e5ac1af9f21e51ab2f5f9b55744a/195-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) | first version |  |

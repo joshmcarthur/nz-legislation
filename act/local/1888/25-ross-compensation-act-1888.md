@@ -1,6 +1,6 @@
 # Ross Compensation Act 1888
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5821cfd9957dcd3e5ae90f99c0d9c0c4024808b9/25-ross-compensation-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/25-ross-compensation-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28c1366425178c754235e56bb6df63f7071af097/25-ross-compensation-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/25-ross-compensation-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/25/en/latest/) · [All legislation](../../../README.md)
 
 **1888 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ce0d88b8cc6275756509a8b223f2816eecc5511/act/local/1888/25-ross-compensation-act-1888.md) | first version |  |
+| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c288a41e58168df56576f3173291364a1c69937/act/local/1888/25-ross-compensation-act-1888.md) | first version |  |

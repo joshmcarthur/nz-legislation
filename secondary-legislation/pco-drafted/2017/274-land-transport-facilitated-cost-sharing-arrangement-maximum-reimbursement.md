@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbed2d77c18c14f42380a355a0a3e287b28746da/secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md) | first version |  |
+| 15 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/907563ecd99663050ef3fa9fd66f5c16d6ceed59/secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2017: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6cd0e6d2496a2fa4646d598d33828124bdf573b))
+- 1 October 2017: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96116214b7fff9d901668984390060ae8f1915e3))

@@ -1,6 +1,6 @@
 # Financial Markets Conduct (Superannuation Schemes and Workplace Savings Schemes Being Wound up—Securities Allotted under Securities Act 1978) Exemption Notice 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b37c3bb669d0570e506f797f3858a303fc8cc2d/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/161/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82f1dafb404709f02e461610fc9e3dedc8bf7ff7/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/161/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/161** · Ended on 14 July 2022. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b37c3bb669d0570e506f797f3858a303fc8cc2d/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) | first version |  |
+| 14 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82f1dafb404709f02e461610fc9e3dedc8bf7ff7/161-financial-markets-conduct-superannuation-schemes-and-workplace-savings-schemes.md) | first version |  |

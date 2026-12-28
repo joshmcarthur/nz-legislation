@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/331fcf72df189ced1a87a6f97c5cffcb3c50d314/act/local/2016/2-riccarton-racecourse-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/331fcf72df189ced1a87a6f97c5cffcb3c50d314) |  |
-| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b5689bd24e4377717c32bdb1eb777df82dfc2a6/act/local/2016/2-riccarton-racecourse-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14c042d24790cabcda9ca6cc83118585680457c0..c09c3ec32272e9f67e1e5c72680ea4adfae9d355) |
+| 16 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccdbadb97428b00118e611ec372badcb33cbbfaa/act/local/2016/2-riccarton-racecourse-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccdbadb97428b00118e611ec372badcb33cbbfaa) |  |
+| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b8382aac3ef4cfc038dad80b74082a1d968768d/act/local/2016/2-riccarton-racecourse-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/004e17a72d1309f86334d3eb54c262fd7c3e5ffa..b40169ca21cb742343584fe622711aefb7d3af6c) |

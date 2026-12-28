@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08057ef09345933888669de5cf276e5ac738fe87/act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd62dc94dcc08ca4f1355622d8488946be9bc15f/act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (5)
 
-- 8 December 2009: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/935b23ae6dbb21af911e8a0041bab327f8c9a43e))
-- 8 December 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc2e376470470a2d1c68945f99fe10ade8a10154))
-- 8 December 2009: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b71391884d8736bce749e81d367ef9baa22c529))
-- 8 December 2009: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78b71b00b5ce3c0aa47ccfe0c2c2ebeaa661ff50))
-- 8 December 2009: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c1f7f47d3dcc75923857a09f7f0a6bb899256ef))
+- 8 December 2009: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e589ace9f6abdd4fdf353cfcf9396f833e7b3fc8))
+- 8 December 2009: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/262572ffa33096adc7b58f1bbce4b6d70aca4e03))
+- 8 December 2009: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0f9424bffbadf0b3455e015c2ec733e64033c57))
+- 8 December 2009: [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/479003ff5e8073687381bd7e087315d4d620d945))
+- 8 December 2009: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4dc0cff492716c901a422d0c55a8fe4def6404a))

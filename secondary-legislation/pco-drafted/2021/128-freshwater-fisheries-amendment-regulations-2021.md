@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be528f4f49ca1db2fc77795dd005334c7959d2aa/secondary-legislation/pco-drafted/2021/128-freshwater-fisheries-amendment-regulations-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5f3d9b0d7cc4ffaf5625c840138557f208ee2cc/secondary-legislation/pco-drafted/2021/128-freshwater-fisheries-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 June 2021: [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/612e346048a9d09e784c0f8233f9a573977a1b2a))
+- 25 June 2021: [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52377612656e2b7ec6bdf6b159d353e7592262d3))

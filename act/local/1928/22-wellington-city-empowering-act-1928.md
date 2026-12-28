@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 October 1928 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 October 1928 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9985c90a40cf0e84a3ccfc886418572c39c00a95/act/local/1928/22-wellington-city-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9985c90a40cf0e84a3ccfc886418572c39c00a95) |  |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dd9d1a5f6b11bdc2d03d06a957fced850eb17d6/act/local/1928/22-wellington-city-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d80ceb3aa6dd3529b878c75f02b3ba401596a05f..83c96a1732a32b0c08abe972a916d0ed623c5230) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c1a62806c57b70070e72d4d58235bc57dca6e67/act/local/1928/22-wellington-city-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c1a62806c57b70070e72d4d58235bc57dca6e67) |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/094cadcfb9d7bc95578d57af103af54f894cda02/act/local/1928/22-wellington-city-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25b4a28df432bb0faaaee2d2eedfb20cb162a0e7..85cd50758d4bc45bf742c87db354425876b6db0b) |

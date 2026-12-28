@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d506aee6ab044093cd61b9a3aeb09bd47ad70d04/secondary-legislation/pco-drafted/2008/291-tax-information-exchange-netherlands-antilles-order-2008.md) | first version |  |
+| 1 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3910b819f9666f44f30878bb341dab04106f7aed/secondary-legislation/pco-drafted/2008/291-tax-information-exchange-netherlands-antilles-order-2008.md) | first version |  |

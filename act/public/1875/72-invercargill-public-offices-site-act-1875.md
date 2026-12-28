@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 October 1875 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 1875 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5a52e2c751e853ee16dcb0c2c5410d4305bf196/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5a52e2c751e853ee16dcb0c2c5410d4305bf196) |  |
-| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f87bdbcc007b8fbe213f0348e1d2643b018f1cc/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4071f523883ad90ab50ec2de8e5ba9517f4ab1cf..3cda754bba8af599381dcb28d356510ee2c91b47) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b25d166bdff352a5b7ab1682a5cca49da2842462/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b25d166bdff352a5b7ab1682a5cca49da2842462) |  |
+| 21 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/177283f2db365c9220b654026cdbb167da002c39/act/public/1875/72-invercargill-public-offices-site-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05efc1b103db1f8e428ab9baf7563d8a3eac191c..83a210266eb911cb7da927679d8c786d795fb51a) |

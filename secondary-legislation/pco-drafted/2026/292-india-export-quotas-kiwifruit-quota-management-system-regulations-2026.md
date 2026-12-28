@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e23e27ee0094b72f9b768d01f03739f20a7000d5/secondary-legislation/pco-drafted/2026/292-india-export-quotas-kiwifruit-quota-management-system-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5243ece05826445dae31ea8d5673a6085eeec80b/secondary-legislation/pco-drafted/2026/292-india-export-quotas-kiwifruit-quota-management-system-regulations-2026.md) | first version |  |

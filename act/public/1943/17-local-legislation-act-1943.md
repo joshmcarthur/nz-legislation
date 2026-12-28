@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b8aa0e307ccac2d43f4406f9f7f672423a7e32f/act/public/1943/17-local-legislation-act-1943.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69c875f8458d2e57631adf782593a1c7e3fe43d5/act/public/1943/17-local-legislation-act-1943.md) | first version |  |

@@ -1,6 +1,6 @@
 # Cook Islands Constitution Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bb8119772cffa1ab7019bfc8e63d1a33cfd88a14/2-cook-islands-constitution-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/2-cook-islands-constitution-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6306a0a9a5d7cb358afe4d61413a182565aee13e/2-cook-islands-constitution-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/2-cook-islands-constitution-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/2/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d68e818ee76aeb5b759ee5a0b14f9f3ae278633/act/public/1965/2-cook-islands-constitution-amendment-act-1965.md) | first version |  |
+| 7 June 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6400bda4976040f7a372928dfa8c288b17a7a0fa/act/public/1965/2-cook-islands-constitution-amendment-act-1965.md) | first version |  |

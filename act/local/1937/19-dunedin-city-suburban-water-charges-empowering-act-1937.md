@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/244d6b7c3bbe634ac3daa17e8b64f58ab5b2b2c8/act/local/1937/19-dunedin-city-suburban-water-charges-empowering-act-1937.md) | first version |  |
+| 15 September 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e04b8282dfc9ce7e0e62d08a44fd2f936549d336/act/local/1937/19-dunedin-city-suburban-water-charges-empowering-act-1937.md) | first version |  |

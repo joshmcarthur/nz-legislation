@@ -1,6 +1,6 @@
 # Fisheries (Satellite Vessel Monitoring) Amendment Regulations 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c40fc89bfa14842e7c5f7417d4211326df1968b2/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/309/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/66fd73474888869bfad8140bdef9687dbe5e9785/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/309/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/309** · Ended on 1 October 2017. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c40fc89bfa14842e7c5f7417d4211326df1968b2/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) | first version |  |
+| 1 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66fd73474888869bfad8140bdef9687dbe5e9785/309-fisheries-satellite-vessel-monitoring-amendment-regulations-2007.md) | first version |  |

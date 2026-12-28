@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 September 1870 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 September 1870 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cedf7a8f27f97b282a83328b1a76b8f2499d693/act/public/1870/91-nelson-college-act-1870.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5cedf7a8f27f97b282a83328b1a76b8f2499d693) |  |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ba1bb1ddfbe3722c0b16653ccd686f18d47a8b6/act/public/1870/91-nelson-college-act-1870.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19171d59098d72c20971c57e0380b61003be6e16..cf0aba20350ca1cfcbe400c4fa7a3be43ff2f78d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfb9fa5c828fc77ea3ff44cc1820ceeffdb1d51c/act/public/1870/91-nelson-college-act-1870.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dfb9fa5c828fc77ea3ff44cc1820ceeffdb1d51c) |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e70a88488a8b018b9486cfcd4a8e65af78900873/act/public/1870/91-nelson-college-act-1870.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/206471ea495d0787c75b07da6511262c9dd4d46a..6fdd19ce0f186b42c83cc940f692299ded1391f0) |

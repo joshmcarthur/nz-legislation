@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f13d1f810406a8454da852c84955517535dfb383/secondary-legislation/pco-drafted/2011/339-copyright-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b35a990a8aaa1cec6c8ad2dfb6c6bbfd1bbd3975/secondary-legislation/pco-drafted/2011/339-copyright-amendment-act-2011-commencement-order-2011.md) | first version |  |

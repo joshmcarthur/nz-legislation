@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9757720f5753392c447ebd7c03d1dad07f889334/secondary-legislation/pco-drafted/2018/263-horticultural-prescribed-products-avocados-amendment-order-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cbb257b3e1e502c9517cf381600e42e3bf261da/secondary-legislation/pco-drafted/2018/263-horticultural-prescribed-products-avocados-amendment-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 January 2019: [Horticultural Prescribed Products (Avocados) Order 1989](../../../secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffd85eb61db83aa33ebb2c0f36755f0f3d61ba9e))
+- 18 January 2019: [Horticultural Prescribed Products (Avocados) Order 1989](../../../secondary-legislation/pco-drafted/1989/237-horticultural-prescribed-products-avocados-order-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d760d1d927babe6ae7705d0addfe41d46870075b))

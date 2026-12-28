@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 October 1924 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 October 1924 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c4b67bf4210f30640f0b6e0c82612d7989ad964/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c4b67bf4210f30640f0b6e0c82612d7989ad964) |  |
-| 6 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/593153ac31c46ba5d4d5d082b59220b7017c71d9/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0b13d1a4870d824a29980b0751d5613831890e5..e3009c0697867a96816c8d6e88c5ba8b5643819a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/033d4a84683e51dc53c4c664c4fc9d2d8b489bc7/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/033d4a84683e51dc53c4c664c4fc9d2d8b489bc7) |  |
+| 6 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bc0500c0f594f6d80d87e518daabccf3f90f914/act/local/1924/6-dunedin-city-corporation-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/825c51ca08a33466f2d5e5da776eac8225fcb495..b997d62c5dcf388c5ad26a0cc546a645a30484ea) |

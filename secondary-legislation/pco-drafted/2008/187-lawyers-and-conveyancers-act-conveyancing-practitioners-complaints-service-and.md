@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05c53c4ed093ba9fc35e150ce2c5f5b6f24654ab/secondary-legislation/pco-drafted/2008/187-lawyers-and-conveyancers-act-conveyancing-practitioners-complaints-service-and.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e9a336714ac55d026d35fd9697e625dd97f3ed6/secondary-legislation/pco-drafted/2008/187-lawyers-and-conveyancers-act-conveyancing-practitioners-complaints-service-and.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f66da249614278c3ca6ecb584a1261a22e17dee3/secondary-legislation/pco-drafted/1998/433-public-finance-removal-of-crown-entity-status-wellington-international-airport.md) | first version |  |
+| 7 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71d11807e5494a2b3ca93c23b39b425831f705ab/secondary-legislation/pco-drafted/1998/433-public-finance-removal-of-crown-entity-status-wellington-international-airport.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))

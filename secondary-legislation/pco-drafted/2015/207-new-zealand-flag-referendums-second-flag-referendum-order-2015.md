@@ -1,6 +1,6 @@
 # New Zealand Flag Referendums (Second Flag Referendum) Order 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee0b7e4b7c90f9d98635958b42ff46d462d6331d/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/207/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24b010f9f5f5a47dda2771b0f6d5ea1dcfa8061e/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/207/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/207** · Ended on 31 March 2018. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee0b7e4b7c90f9d98635958b42ff46d462d6331d/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) | first version |  |
+| 31 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24b010f9f5f5a47dda2771b0f6d5ea1dcfa8061e/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) | first version |  |

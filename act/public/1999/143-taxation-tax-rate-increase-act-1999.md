@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d9f07fbf7cad3642fdff6d4ca1d76ea12ed539d/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | first version |  |
+| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ba36056704bcb721fe771a9f4d9bbfdcc899ac/act/public/1999/143-taxation-tax-rate-increase-act-1999.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))

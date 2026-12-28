@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccfff77196e1dd4cfd4d34e1c55310da80b1e61d/secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md) | first version |  |
+| 25 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0251fe1a268ce1c0dccb358a7809b3f27af5f2a/secondary-legislation/pco-drafted/2008/33-fisheries-schedule-6-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61583d58ed7afc57d3e9177ed58dd0400574688b))
+- 1 April 2008: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dcdb3b9b943233664a51a7c3d0a6becaf67b46c))

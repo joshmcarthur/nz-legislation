@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/24e5ae4449b298b7b90968b1868462113891eba4/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24e5ae4449b298b7b90968b1868462113891eba4) |  |
-| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/712ff767fbbcf99eefa6cae5cb56bdc8aa451023/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c98913f5bc67c79cbdf9d9dad2b61132c684bb0f..b65f020047a96b60570453f3d526c187d26aabf8) |
+| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/83ec74508e8b7cd8299664534193deec8846b498/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/83ec74508e8b7cd8299664534193deec8846b498) |  |
+| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7385eecb68292681b58d7d5dfc8cfdd683b994c2/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc618184caf14f9f42b8ac92f84c6c077a47ee1f..1034b3474dabdb72dfa85a4c7f09cff0079a3ec4) |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26a11ba13b1b5d6bcec30585e3fd022422085d57))
+- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/867b366532f8a1ec1f3e3ee5f83e783d5682ace6))

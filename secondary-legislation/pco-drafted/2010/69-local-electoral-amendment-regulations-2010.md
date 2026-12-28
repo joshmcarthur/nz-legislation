@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d96b2ac889aea81b56fdedf7f7b204440fd458a/secondary-legislation/pco-drafted/2010/69-local-electoral-amendment-regulations-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d09aa21b237cb5f3eaa8b9260e67fd70a538d15b/secondary-legislation/pco-drafted/2010/69-local-electoral-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 April 2010: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0366bc1752cb9cb516a5b858589a51f28bda8cdb))
+- 22 April 2010: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f98087824ff3bbdc2192aa7b5f4f355677101555))

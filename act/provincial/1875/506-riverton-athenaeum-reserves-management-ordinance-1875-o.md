@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2565a094f8d9cf5c0ab2b55d055f7dfaea053d1b/act/provincial/1875/506-riverton-athenaeum-reserves-management-ordinance-1875-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b1b1010e7cc95db78570e924177bbf56bafe3f6/act/provincial/1875/506-riverton-athenaeum-reserves-management-ordinance-1875-o.md) | first version |  |

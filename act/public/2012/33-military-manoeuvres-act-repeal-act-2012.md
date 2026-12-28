@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d18431eb51101d5a6148668266145479a2ae5847/act/public/2012/33-military-manoeuvres-act-repeal-act-2012.md) | first version |  |
+| 11 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f5992e79e7dd2f2ed0a7d5c2e1b06d8b5958563/act/public/2012/33-military-manoeuvres-act-repeal-act-2012.md) | first version |  |

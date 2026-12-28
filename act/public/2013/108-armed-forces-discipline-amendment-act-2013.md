@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/062cdeb287f25f6c525f9aa8bd3dcad64b0ad955/act/public/2013/108-armed-forces-discipline-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfa26a15a83fa5be6840e9abf28d3e53b5d84d5a/act/public/2013/108-armed-forces-discipline-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 5 December 2013: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a629c66ad8f9396fa813c302ae7de33c10dfe5f))
-- 5 December 2013: [Armed Forces Discipline Rules of Procedure 2008](../../../secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf920b2d78e19531eb52eaf8d0750d22a4c93412))
+- 5 December 2013: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c1b1ccf34d57133d92069090f49272cece5f2c2))
+- 5 December 2013: [Armed Forces Discipline Rules of Procedure 2008](../../../secondary-legislation/pco-drafted/2008/237-armed-forces-discipline-rules-of-procedure-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a79f71f081e4af7b5c32ff6b2c7fe15f3815755))

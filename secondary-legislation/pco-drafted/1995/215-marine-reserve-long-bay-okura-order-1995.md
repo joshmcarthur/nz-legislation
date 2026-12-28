@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7e90c5929ed8bd98b616b7e8f83c22a32769ba7/secondary-legislation/pco-drafted/1995/215-marine-reserve-long-bay-okura-order-1995.md) | first version |  |
+| 13 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8b608b27ec952f8a220b3028fc1ae2a056791fc/secondary-legislation/pco-drafted/1995/215-marine-reserve-long-bay-okura-order-1995.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83f63efbebe4e69c7538997e805eda72c8ff905a/secondary-legislation/pco-drafted/2019/241-double-tax-agreements-china-order-2019.md) | first version |  |
+| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4659b84104811781cdc9098829ee08f134d8330f/secondary-legislation/pco-drafted/2019/241-double-tax-agreements-china-order-2019.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cec6f9d7e73d2df877f614c40486a76cefd8d0fb/secondary-legislation/pco-drafted/1998/45-traffic-amendment-regulations-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdf34fc06769704ba2cd9206f12b0bd090f19af9/secondary-legislation/pco-drafted/1998/45-traffic-amendment-regulations-1998.md) | first version |  |

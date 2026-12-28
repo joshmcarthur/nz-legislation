@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f836389806ba79c52eb893d2d951a1581fc19be3/secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2c12cbe0b1f7e1c23ce7d44ef1bddab6ab863a4/secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md) | first version |  |

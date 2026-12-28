@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1089c693f8016a75084cadb9c7bd03f379def797/act/local/1988/1-wanganui-harbour-act-1988.md) | first version |  |
+| 29 June 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2241cdb667b85abc62f24ed868829de79254ec2/act/local/1988/1-wanganui-harbour-act-1988.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47848b7926f1bcd2484425ee2f6d61869568bfc5))
-- 3 September 2007: [Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47848b7926f1bcd2484425ee2f6d61869568bfc5))
+- 3 September 2007: [Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c826ff1822a909b6afb46236cca95f775025e4cd))
+- 3 September 2007: [Port Companies Act 1988](../../../act/public/1988/91-port-companies-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c826ff1822a909b6afb46236cca95f775025e4cd))

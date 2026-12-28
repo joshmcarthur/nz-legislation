@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/650396f8133121f3866bb9a290e8341470cb7c77/act/local/1953/14-gisborne-harbour-board-empowering-act-1953.md) | first version |  |
+| 13 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/481ab7135610b49fb6a7b777d8720faae77b0d1f/act/local/1953/14-gisborne-harbour-board-empowering-act-1953.md) | first version |  |

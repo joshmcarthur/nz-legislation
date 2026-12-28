@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 3 October 1913 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 October 1913 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fb6700c6aec360e3999255ec33a885ab084921a/act/private/1913/1-mcdougall-trust-estate-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0fb6700c6aec360e3999255ec33a885ab084921a) |  |
-| 3 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1b29acbf08131de6e81cfdb50febdeacb18d8e6/act/private/1913/1-mcdougall-trust-estate-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b2becc73556bc2420db907f11fe47f6534db3c5c..3b45be2269d64151cd5f7cf9f9a61d46dac3a0e4) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7099733ba4910c585a8e5586188f8e5dd77e2ba1/act/private/1913/1-mcdougall-trust-estate-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7099733ba4910c585a8e5586188f8e5dd77e2ba1) |  |
+| 3 October 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6221f29d87f290021e16030915c1dc58065ab953/act/private/1913/1-mcdougall-trust-estate-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5f149d8bc4ff6a085e949a5a0a5f2edc53e80b7..ae5e56302ee15b837ef2d08fc2aab62591dfbe52) |

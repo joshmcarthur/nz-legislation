@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82b2a6fb39e437d6d3572ae4e474a34cd6b5321d/secondary-legislation/pco-drafted/2015/210-fisheries-declaration-of-mataitai-reserve-notice-1998-amendment-notice-2015.md) | first version |  |
+| 9 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70f5194b762698cad15ed977bd2b1706cd45aa45/secondary-legislation/pco-drafted/2015/210-fisheries-declaration-of-mataitai-reserve-notice-1998-amendment-notice-2015.md) | first version |  |

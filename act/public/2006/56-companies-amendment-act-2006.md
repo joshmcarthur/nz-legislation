@@ -6,18 +6,18 @@
 
 ## 3 versions
 
-> There is no text between 7 November 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 November 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2007 | [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2864b82470b201cce3ba409b42d5b058cd43db51/act/public/2006/56-companies-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2864b82470b201cce3ba409b42d5b058cd43db51) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c086469d85eed23aaac117f512e7c91808965863/act/public/2006/56-companies-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c086469d85eed23aaac117f512e7c91808965863) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e679815ff4d48ab2e94fd9b154e9a9bf4836ebb..98df345dd1305ba87389dd89a6fb1038b31af2f9) |
-| 7 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcecea29c7fb1abfe98336cceb52da6e836b5e96/act/public/2006/56-companies-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3add04ff31954f45393a1464ecb01fec1cc154c..98df345dd1305ba87389dd89a6fb1038b31af2f9) |
+| 1 November 2007 | [Companies Amendment Act 2006 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cde13b928032a01e631b1c2c887905a97b90f351/act/public/2006/56-companies-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cde13b928032a01e631b1c2c887905a97b90f351) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7abd85b284ec47e27c138464091cc7d40adceac/act/public/2006/56-companies-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b7abd85b284ec47e27c138464091cc7d40adceac) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/990c33ed0fbe86813acbc5feb53ecd2474a907b8..ad88f0caf7cca935072a9692e1d984876e298ac5) |
+| 7 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce9cebd08d774ccbb13c616eb00cbc4eb2770658/act/public/2006/56-companies-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be83147eb7eeb9703e4ddbb6bd9ae730683c8780..ad88f0caf7cca935072a9692e1d984876e298ac5) |
 
 ## What this law changed (5)
 
-- 1 November 2007: [Industrial and Provident Societies Amendment Act 1952](../../../act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0852d49e2c39ecc036f8587a4ce31149fce34ef))
-- 1 November 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/677e4485fcfe5e50d5d96199392ae1e0565a8a8c))
-- 1 November 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fb9700ca03a2450fed58d6a89bda24d19fb9b38))
-- 1 November 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f03a647fa785e3248eb85cda0bafabfe3c2ec18e))
-- 1 November 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/065629b2a534d76c348f75cd7e9b6b460a5533a3))
+- 1 November 2007: [Industrial and Provident Societies Amendment Act 1952](../../../act/public/1952/45-industrial-and-provident-societies-amendment-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a492fd5cfa27ea8d0f1cb4cdb46efb4ee12e41b))
+- 1 November 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/767859a4f3d5c024092d57fd650888df4ac877c5))
+- 1 November 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e918e17b93b8b15111f16e559db02276a2b326b))
+- 1 November 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/644a51f98d656971e4ee2bf122e67dc76afcb51f))
+- 1 November 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8ec5af4b0182c8cd96a2bbab4ed8296099b5b1a))

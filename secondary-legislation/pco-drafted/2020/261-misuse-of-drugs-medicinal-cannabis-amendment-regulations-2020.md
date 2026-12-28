@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/deb5ecc9200a581f9435f37791cb8ef0b9ebd51d/secondary-legislation/pco-drafted/2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md) | first version |  |
+| 21 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/077edab4e98ff3b573aafe0e644a4ca7d3b41005/secondary-legislation/pco-drafted/2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2020: [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/252e961f3c100aa084eaeff147459b3e23a2a903))
+- 30 September 2020: [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/852cf6af44317406440618a542bbff4c7759dca5))

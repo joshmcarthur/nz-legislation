@@ -1,6 +1,6 @@
 # Borough of Mornington Tramways Act 1901
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/98a8da744856b1d4bdf9b119e91ed9d36fa21ba5/6-borough-of-mornington-tramways-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1901/6-borough-of-mornington-tramways-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/local/1901/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e2da7476df3032593d29d9f30570a89f1b3eb75/6-borough-of-mornington-tramways-act-1901.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1901/6-borough-of-mornington-tramways-act-1901.md) · [Official version](https://www.legislation.govt.nz/act/local/1901/6/en/latest/) · [All legislation](../../../README.md)
 
 **1901 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43bee395db0bd522ece2084caa53ad2d5a2a7a09/act/local/1901/6-borough-of-mornington-tramways-act-1901.md) | first version |  |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/249f76e3ee1393d2747f5d316579a38e9692e805/act/local/1901/6-borough-of-mornington-tramways-act-1901.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 2 May 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 May 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d42ad0dfd30b3f23211d7b722b2db39e3d1db1/act/public/2001/18-companies-act-1993-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c8d42ad0dfd30b3f23211d7b722b2db39e3d1db1) |  |
-| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4735aaebcf79ed88f20f9204cc76c4ddd5756f/act/public/2001/18-companies-act-1993-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b3796b2f22102b3027843d37b87287d8a43efd5..a0f3ac83d8c1f0897686f8e436f05251997ec45c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a44f6d32dcd6c5722fe42b3fac8b56533cf988a/act/public/2001/18-companies-act-1993-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a44f6d32dcd6c5722fe42b3fac8b56533cf988a) |  |
+| 2 May 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/effc1fea6de3b69a2fc78836329da124b2fa56a5/act/public/2001/18-companies-act-1993-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42abfa2da23cd3d248834c5ab53add7929d72531..9a309a32d11576e798bfd1e24247db90e7a11ea7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8284a26eb03c047b49a71ecfdbfff2abc52f014))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df025050c1bc899f9ae2ecfd7704eb36e8d9fd97))

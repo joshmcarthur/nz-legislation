@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f713fb51ddf1d995a8c0bd2d12c518aa5157a0f1/secondary-legislation/pco-drafted/1996/205-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |
+| 26 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be9bb77e0e261307c4ab74db03b67a8a64521a1/secondary-legislation/pco-drafted/1996/205-statutes-of-the-new-zealand-order-of-merit.md) | first version |  |

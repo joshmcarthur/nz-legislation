@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 November 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 November 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ed27d6ff9c80522c028620a883a920eb7b8469/act/public/2000/69-gas-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44ed27d6ff9c80522c028620a883a920eb7b8469) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00c79271fea1b830ab33f8d91396208932af7f5b/act/public/2000/69-gas-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b77396d020542749c6fcfee0f533d2e1ed517ee0..8acd8702dc4672cdfb57d33f47f7ff1bf6c4aaa3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6345a1705c5b3d4b29250b370416f98a35fa5e6a/act/public/2000/69-gas-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6345a1705c5b3d4b29250b370416f98a35fa5e6a) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31dc1c143560511f939068bbe6f1535e77267eaa/act/public/2000/69-gas-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8434d3b2fe6a145032ec1eeea2e171265a6d756c..6fcd3fb7ca8a4418e66a36778f840ae5f22aa1d0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98b64735bbca8e62d639f41c76a53d52929f3a4a))
+- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/241a922c07b2de1a967284260c3d413f218d2d28))

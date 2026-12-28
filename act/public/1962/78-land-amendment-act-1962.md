@@ -1,6 +1,6 @@
 # Land Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9cc5b8790aff8fa21a0192b151af729f96b622cb/78-land-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/78-land-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/78/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bba008eb4ff1a9af10f35abd759d39872b72a73/78-land-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/78-land-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/78/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 78** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90f543b53ca78d4711b39830fc8173e58bf8dda7/act/public/1962/78-land-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2947f43f491b28d75fd4f30d9d841320fb590f34/act/public/1962/78-land-amendment-act-1962.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb520bed9d5b8b468538223caff0f2cbb6cd9586))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))

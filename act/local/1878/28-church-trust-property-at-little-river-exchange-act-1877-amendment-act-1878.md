@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 29 October 1878 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1878 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34a13699793e1e1628c47a60c372c29fb1bde120/act/local/1878/28-church-trust-property-at-little-river-exchange-act-1877-amendment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/34a13699793e1e1628c47a60c372c29fb1bde120) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f16eade7b67bd5ad52acd55b3916160378809480/act/local/1878/28-church-trust-property-at-little-river-exchange-act-1877-amendment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38b89e8dce54c5074ca949f9414fe78e246ce09e..31dc0d61e50c90be2247df19169e4e9f9712c35d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6e8b7d7484e9ca41e7db1f71179fe336adf2da8/act/local/1878/28-church-trust-property-at-little-river-exchange-act-1877-amendment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6e8b7d7484e9ca41e7db1f71179fe336adf2da8) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd25c3e1570481d538314ae05bf90027db9708fb/act/local/1878/28-church-trust-property-at-little-river-exchange-act-1877-amendment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c71b75d4b3605459194fb1c6dba49aaaa790bcb..3024a9fb817d0fb390898569023643e10f625d30) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Church Trust Property at Little River Exchange Act 1877](../../../act/local/1877/53-church-trust-property-at-little-river-exchange-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1332a399dea7725ce22d59c723d9a0d1f9d5694f))
+- 3 September 2007: [Church Trust Property at Little River Exchange Act 1877](../../../act/local/1877/53-church-trust-property-at-little-river-exchange-act-1877.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b259a30f9ecea6c12f066ed75dc65d4f7a1b7b71))

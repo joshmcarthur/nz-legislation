@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9d9d5838595b0319f527991f8f9aff2ad004799/secondary-legislation/pco-drafted/1996/336-maritime-transport-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1fedac736a320c741dc634e40ef3d71cfc98ff3/secondary-legislation/pco-drafted/1996/336-maritime-transport-act-commencement-order-1996.md) | first version |  |

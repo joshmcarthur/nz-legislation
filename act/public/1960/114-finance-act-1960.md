@@ -1,6 +1,6 @@
 # Finance Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/839b2c92b4bc1d95a396adf526221afbb193906f/114-finance-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/114-finance-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/114/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9352a7f95265c2631d156db115d614e3f5c0f6a1/114-finance-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/114-finance-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/114/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 114** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/839b2c92b4bc1d95a396adf526221afbb193906f/114-finance-act-1960.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9352a7f95265c2631d156db115d614e3f5c0f6a1/114-finance-act-1960.md) | first version |  |

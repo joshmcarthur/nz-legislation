@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209b098c386ad974d4f9e39d8d2b557f96ebed74/act/public/2010/29-national-provident-fund-restructuring-amendment-act-2010.md) | first version |  |
+| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b4be15fda5f16009bc13a5aa21108db112aa973/act/public/2010/29-national-provident-fund-restructuring-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2010: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7078ab741acf0fd86792e29b41556e7763c288e5))
+- 20 May 2010: [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36b769c0bbf50a74b89bc16c136aad365fa92b80))

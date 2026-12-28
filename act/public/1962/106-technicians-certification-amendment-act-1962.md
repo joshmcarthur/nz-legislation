@@ -1,6 +1,6 @@
 # Technicians Certification Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ccb98433315df847a41d01ae887581e819f8420/106-technicians-certification-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/106-technicians-certification-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6431a9ca2de442d4fec9875d8323b868db7475da/106-technicians-certification-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/106-technicians-certification-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/106/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 106** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ad5bcfdf14c99f6f1eb2adf2f77d34a4e6110d7/act/public/1962/106-technicians-certification-amendment-act-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86db876f14b6bb60affaa54e86c504e726652adb/act/public/1962/106-technicians-certification-amendment-act-1962.md) | first version |  |

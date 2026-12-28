@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e253819fb6248d48f004345c805f3f2ff8422183/secondary-legislation/pco-drafted/2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md) | first version |  |
+| 13 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5b774f48ea94812135ed91fd29165210698e89c/secondary-legislation/pco-drafted/2021/422-customs-and-excise-rules-of-originharmonised-system-and-other-matters-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaa715b149f87ace88129519e063db2f0db365f5))
+- 1 January 2022: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bca06d1a0d6054c6e0f8b9e3a7e9740b8503fc6))

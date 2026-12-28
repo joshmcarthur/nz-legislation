@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c69df8a1eb3ea8583b15debb065b5327a77d103/secondary-legislation/pco-drafted/1977/197-wakatu-incorporation-order-1977.md) | first version |  |
+| 4 August 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a817f6b9257d8c6cf51b7bd5b598265e05f38b3/secondary-legislation/pco-drafted/1977/197-wakatu-incorporation-order-1977.md) | first version |  |

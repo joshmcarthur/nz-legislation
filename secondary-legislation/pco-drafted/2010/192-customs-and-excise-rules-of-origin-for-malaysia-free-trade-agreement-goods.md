@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd8d18cc71a4aa049250447d3f5ba0ea68f6f5f1/secondary-legislation/pco-drafted/2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md) | first version |  |
+| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a912f75e94c525903f90d9a99c31aa7592f25693/secondary-legislation/pco-drafted/2010/192-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbcaf4bc0f5f612994a0313b55aac8a37ed754cf))
+- 1 August 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/947d70eb223a49a57bbb06b5d40231f831011a77))

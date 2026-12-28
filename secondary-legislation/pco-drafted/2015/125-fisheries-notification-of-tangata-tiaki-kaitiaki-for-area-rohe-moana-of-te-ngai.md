@@ -1,6 +1,6 @@
 # Fisheries (Notification of Tangata Tiaki/Kaitiaki for Area/Rohe Moana of Te Ngāi Tūāhuriri Rūnanga) Notice 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2329a43ecf90ae210c8471396003c5a9eeb7327/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/125/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/03fcd6378cb8b594e4b800ed7f8b84081cc98866/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/125/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/125** · Ended on 29 May 2020. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2329a43ecf90ae210c8471396003c5a9eeb7327/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) | first version |  |
+| 29 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03fcd6378cb8b594e4b800ed7f8b84081cc98866/125-fisheries-notification-of-tangata-tiaki-kaitiaki-for-area-rohe-moana-of-te-ngai.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 January 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e10445d664bbb5ae2b6804fa10dc656959dbd55a/secondary-legislation/pco-drafted/2017/2-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | first version |  |
+| 24 January 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a3b0aaff05994e7d93428328d9e80bbf956fc0/secondary-legislation/pco-drafted/2017/2-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | first version |  |

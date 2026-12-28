@@ -1,6 +1,6 @@
 # Takeovers Code (New Zealand Finance Holdings Limited) Exemption Notice 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7da08e2c04f8cd304ed0c84b11b5d99ff3f8e564/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/293/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0b5249846cdff6a1bf31751289f69a2340228f00/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/293/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/293** · Ended on 6 November 2008. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7da08e2c04f8cd304ed0c84b11b5d99ff3f8e564/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b5249846cdff6a1bf31751289f69a2340228f00/293-takeovers-code-new-zealand-finance-holdings-limited-exemption-notice-2005.md) | first version |  |

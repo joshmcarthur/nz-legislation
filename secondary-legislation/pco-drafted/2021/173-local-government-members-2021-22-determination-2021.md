@@ -1,6 +1,6 @@
 # Local Government Members (2021/22) Determination 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/04621f0ae958de20b782c934e38ee86a3f52d44c/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7421931794b4619350ce31feefd571400f599202/173-local-government-members-2021-22-determination-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/173-local-government-members-2021-22-determination-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/173/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/173** · Ended on 1 July 2022. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04621f0ae958de20b782c934e38ee86a3f52d44c/173-local-government-members-2021-22-determination-2021.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7421931794b4619350ce31feefd571400f599202/173-local-government-members-2021-22-determination-2021.md) | first version |  |

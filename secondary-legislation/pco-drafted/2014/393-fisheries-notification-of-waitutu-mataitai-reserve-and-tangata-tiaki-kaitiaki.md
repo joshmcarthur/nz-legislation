@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1889947be38a9e4839891f1070275790c36f28e7/secondary-legislation/pco-drafted/2014/393-fisheries-notification-of-waitutu-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/560b0ea4f9760598df9c179bb1b6660969d3c7ea/secondary-legislation/pco-drafted/2014/393-fisheries-notification-of-waitutu-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2014: [Fisheries (Notification of Waitutu Mātaitai Reserve and Tangata Tiaki/Kaitiaki) Notice 2014](../../../secondary-legislation/pco-drafted/2014/238-fisheries-notification-of-waitutu-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5215214c9b77e3f3bc660127dbd08f40c981917))
+- 12 December 2014: [Fisheries (Notification of Waitutu Mātaitai Reserve and Tangata Tiaki/Kaitiaki) Notice 2014](../../../secondary-legislation/pco-drafted/2014/238-fisheries-notification-of-waitutu-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c38c3daa00c5a67f4f6d882664e025d5d4e9880f))

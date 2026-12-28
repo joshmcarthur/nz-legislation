@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2021 | [Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/af5de4a9badc3947c7d4fc869ce7e1d0e0502628/act/public/2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af5de4a9badc3947c7d4fc869ce7e1d0e0502628) |  |
-| 28 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/690c746c59a00ff81c9a31b2410817ff1d8479ed/act/public/2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3339f602a9087f7cb0ad4a3762cd59b82e2f7a3..d2ce33724383cef5bb5c1d5453eca5f0d9b06e5b) |
+| 28 November 2021 | [Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bd913b905c2cc66b6cdaadea88339996b91e7ad/act/public/2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5bd913b905c2cc66b6cdaadea88339996b91e7ad) |  |
+| 28 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92036afefa2366c4114e9ac8baee4b2d51d9270a/act/public/2020/19-smoke-free-environments-prohibiting-smoking-in-motor-vehicles-carrying-children.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e51d11409e8ae3e5a8a221374126e3088207972..05cb219def361297bb16a1e35c369d8647d5d72f) |
 
 ## What this law changed (2)
 
-- 28 November 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cea68f0501e931b3f9279aa72742155943d76d8d))
-- 28 November 2021: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb3e76cfe263f936e11e2d7d9ce3929844fd512))
+- 28 November 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f066d8715e3c54dc5e3b321ee769660476ac7e8e))
+- 28 November 2021: [Smokefree Environments and Regulated Products Act 1990](../../../act/public/1990/108-smoke-free-environments-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8751e973476875ba51d843ae526cb45bb0563c4f))

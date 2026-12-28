@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 30 July 1886 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 July 1886 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2cde6b396936f5b308fc56e88c8e0c85a9139af/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2cde6b396936f5b308fc56e88c8e0c85a9139af) |  |
-| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bf2d7c2af7415f21ff552821acbe988c059c577/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/870b985a4a00c6d13f3a607a8a4a9fcb1c4dacdc..a06b46952832a9396878147b0f34033c8bff0152) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1bf9e74105701e07bb3aeeb0d84bfde110b0ff4/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a1bf9e74105701e07bb3aeeb0d84bfde110b0ff4) |  |
+| 30 July 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6539d1cc847e0ffdf43b34c97682918754378bdb/act/local/1886/15-wyndham-show-ground-reserve-act-1886.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0db486abca75f759c4eb71f9316eb8e341d228b..88abbaac01ce53133d0d63cb5919f2d2aaf249f0) |

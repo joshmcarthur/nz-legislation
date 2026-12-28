@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 October 1992 and 1 August 2012. The changes in that time show as one.
+> There is no text between 9 October 1992 and 1 August 2012, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 | [Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/97eb3b3cc697ac7cb813ea50d49fcce4f9527412/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/97eb3b3cc697ac7cb813ea50d49fcce4f9527412) |  |
-| 9 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf139f112b4e38d8807015abbb7c7dbecf406b1/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f835895cb8b43cf83bbf5736a5f43360a585f53d..2ab4d6f38a0856177372ec0d7b0fb225706f9227) |
+| 1 August 2012 | [Friendly Societies and Credit Unions (Fees) Amendment Regulations 2012](../../../secondary-legislation/pco-drafted/2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/13351f8193cd3097689b55cbb511ba51e5b5cbe0/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/13351f8193cd3097689b55cbb511ba51e5b5cbe0) |  |
+| 9 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e4dcfd5232f06e627a0ab28a4f8a6f52078b51/secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76e95cf5820641a63d6dc795db971152d4137180..dce76c15dd1f4401f4acbad10e179e30250a1d24) |

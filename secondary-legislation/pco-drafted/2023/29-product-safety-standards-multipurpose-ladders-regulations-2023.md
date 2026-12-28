@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/813acf822ba4709e11cd7ddfd4923a6f9e5cb517/secondary-legislation/pco-drafted/2023/29-product-safety-standards-multipurpose-ladders-regulations-2023.md) | first version |  |
+| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed1b91d5cb5a669e97be09fbce1d02b265ed6998/secondary-legislation/pco-drafted/2023/29-product-safety-standards-multipurpose-ladders-regulations-2023.md) | first version |  |

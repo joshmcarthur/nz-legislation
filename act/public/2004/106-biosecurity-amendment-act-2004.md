@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 December 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 December 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8973b8be1fe5ad8acd784ac408c8094ad4bedaa/act/public/2004/106-biosecurity-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8973b8be1fe5ad8acd784ac408c8094ad4bedaa) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55c417196720e2127e95ee9adab114059d41fc3c/act/public/2004/106-biosecurity-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb22bee95a34528cc0417522ebfb2475773b6451..eeb07b361de8019c9cf57baeab8dcaf984216ac2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d59465b4e411eb53fd4dac18cf50e81f280385f/act/public/2004/106-biosecurity-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d59465b4e411eb53fd4dac18cf50e81f280385f) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/894df70838fe9c21049ba7757fbff53dd9872bba/act/public/2004/106-biosecurity-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba78a17bf8ee6131f98a91134485ccea393a59a3..174298e132baf3accf472d1133ebf5abd4d116cb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be80199dbaf2dd2cec2ebbe18b52ceb495beb7af))

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 10 April 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 April 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce0f6384904be0e33a6400795a1f3b751c8332b3/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce0f6384904be0e33a6400795a1f3b751c8332b3) |  |
-| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b82fc71a690b8511b9ca84b98436414f10a80723/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eebf111bf08cf82447710f500c22738024ff0cc7..4b8866532069525108430fc7b09a07f2b791d477) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1056d2247f64dd56d06dc4601f73b90a2128882/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1056d2247f64dd56d06dc4601f73b90a2128882) |  |
+| 10 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/150760ee3dae9456a93a722d4c6f0600239e796a/act/public/2001/14-maori-soldiers-trust-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07e3f4bab0bbe8e9bc768684a7e403c3caa3b475..403ef6b863e75abf77c78f36e9e5deb5bb29ae9d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716bf7684cb3ea451160e2992e856f527fd99dac))
+- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23475da2da0ae693a69049f6c631fe1e4fbd0f6b))

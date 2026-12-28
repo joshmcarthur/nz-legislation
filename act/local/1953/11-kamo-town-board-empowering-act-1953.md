@@ -1,6 +1,6 @@
 # Kamo Town Board Empowering Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f56ee071659566e4d6716727c0b823c50a394b6a/11-kamo-town-board-empowering-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1953/11-kamo-town-board-empowering-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/local/1953/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f81c5740a95170122068acc5556171c3c1acbbba/11-kamo-town-board-empowering-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1953/11-kamo-town-board-empowering-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/local/1953/11/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fec7d93f1ec6c406b44a8538bcb8269fc2ab3fe/act/local/1953/11-kamo-town-board-empowering-act-1953.md) | first version |  |
+| 12 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d570cb5211e77dede7561a0ad50006f0b504c977/act/local/1953/11-kamo-town-board-empowering-act-1953.md) | first version |  |

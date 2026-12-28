@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a00dbf61eecabf9d5a2d4aaa13b30fc93ee58c8/secondary-legislation/pco-drafted/2025/285-education-and-training-food-and-fibre-industry-skills-board-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b1391111260fea5befde844258923b3c9162cdb/secondary-legislation/pco-drafted/2025/285-education-and-training-food-and-fibre-industry-skills-board-order-2025.md) | first version |  |

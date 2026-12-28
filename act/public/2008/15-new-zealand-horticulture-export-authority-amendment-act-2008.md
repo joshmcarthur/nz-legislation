@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2ddbc6b6b577c506ec052c5bd9a83c15e403e0a/act/public/2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae7f637a358f3d3b8f1a002d324af68482e0071/act/public/2008/15-new-zealand-horticulture-export-authority-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 March 2008: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1052907d6c043db29438736243e003f54c71918))
+- 27 March 2008: [New Zealand Horticulture Export Authority Act 1987](../../../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8487ac696ca883c4d6fa9ad7d8147dad5b43ee04))

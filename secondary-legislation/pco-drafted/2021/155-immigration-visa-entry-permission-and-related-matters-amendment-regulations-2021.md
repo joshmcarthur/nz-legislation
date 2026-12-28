@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c0bb0535d279d93454691d06032033c38f507d/secondary-legislation/pco-drafted/2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md) | first version |  |
+| 14 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262bb1cf871927e333e293f851064b09fc659d5e/secondary-legislation/pco-drafted/2021/155-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 July 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6d691debd8cad40d36be14f76879c2d85cefc7a))
-- 15 July 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5aabbd32f30b9d980ea932588f9c7fd3a6b1e3b0))
-- 5 August 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5f27d783fe7cd5207e527639285b5a8a005790d))
+- 1 July 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6bae35826084e4473311081ec9d59e8b7f28fb2))
+- 15 July 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/303cd6bf2df5c6d6d579ad9d78065c2cad40f345))
+- 5 August 2021: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03e8133dfd4c610fb17c55eeb41f7804e0bfedfd))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69033f2914221d578cda4bb10fdcd84e7321d82b/secondary-legislation/pco-drafted/2013/237-medicines-designated-pharmacist-prescribers-regulations-2013.md) | first version |  |
+| 4 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f24849ddebd8f0ba6babbd1cdc1f7d09931b242/secondary-legislation/pco-drafted/2013/237-medicines-designated-pharmacist-prescribers-regulations-2013.md) | first version |  |

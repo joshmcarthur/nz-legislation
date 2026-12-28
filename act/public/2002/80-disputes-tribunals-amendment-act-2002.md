@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e67e5e8eb71536d40e89004c982f066eefafaae9/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e67e5e8eb71536d40e89004c982f066eefafaae9) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7003ac50baaa886018c7b90dfb7c96dbcce850cb/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ecf9fcbc1946c6379bf1ca6bde7ba77e8042e87..1f0501e08c9b3cb737c39fee7c4dbd9f17a51e49) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12da2cb27124a4b9b59f22e9175c84acab17c73f/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12da2cb27124a4b9b59f22e9175c84acab17c73f) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d62db247a896cfa42195dc57f183789c08baea17/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1e503bb8022a852b3dc1db4d3fb66238e5b62b9..72b5c7813caa5ea5dd3bb4cf60665c183baf6922) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d81af9e211132f9debb20e9aea5e720e1e70922))
+- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df75d89e53d5116f4bdb2de43126abc322af3eb6))

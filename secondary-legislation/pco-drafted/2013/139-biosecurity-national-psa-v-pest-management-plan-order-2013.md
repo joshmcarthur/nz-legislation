@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2013 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11c21dc495170267337deacd936b23488032b203/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/11c21dc495170267337deacd936b23488032b203) |  |
-| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/676bfe149e57630c1db8462599a69f600df25369/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ef3236241bc2fa19400b1768424c89d3c93d7fc..54c1806d47a2acc236ee8a2d134401be1ce03508) |
+| 13 May 2013 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e829fafc8b7019de8604c648bb15f497ee6f69c/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e829fafc8b7019de8604c648bb15f497ee6f69c) |  |
+| 13 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01759489ed64bfc4f09ff315d7c453f1055cda7b/secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22e6b13bbdd8c05a84cb63f645c4bedb86f711fa..3b8ec7c76cc962034a59ef9017527e596d52810d) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd06163e5b04d565b1dddc37a243b5aeafeb004f/secondary-legislation/pco-drafted/2023/290-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) | first version |  |
+| 4 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b309eaf5d956ca76ea35564094125199289bf5c1/secondary-legislation/pco-drafted/2023/290-financial-markets-conduct-same-class-offers-asx-nzx-quoted-financial-products.md) | first version |  |

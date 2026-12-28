@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80e5c2752c270071f283ea028e6fa37fbcb98c6e/secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md) | first version |  |
+| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be33d505e40bc50fa4c24d3e410165b2f3c25eee/secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md) | first version |  |

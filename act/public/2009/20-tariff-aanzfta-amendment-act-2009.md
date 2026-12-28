@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/972770c443916422799c67aacfb1bc567b653d4f/act/public/2009/20-tariff-aanzfta-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/972770c443916422799c67aacfb1bc567b653d4f) |  |
-| 22 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e0223a2517ac5e093a220c0aaa6433dc3177838/act/public/2009/20-tariff-aanzfta-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17602c4858222c84b9501949f9942777c9509b0c..c864eb0090aa07f38f460ad18a6e306cc836d29e) |
+| 1 January 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5faa857282de8cb4e6020ea91119b58a6087c0cd/act/public/2009/20-tariff-aanzfta-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5faa857282de8cb4e6020ea91119b58a6087c0cd) |  |
+| 22 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/711a93a8e23efbf5cf2352ea377eb83164c8d5cb/act/public/2009/20-tariff-aanzfta-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/174f6e636d13671803b892663196bfacb9ce25d7..d67fc68f2ebea88fe0f6ea60c5ab818f86048b7f) |
 
 ## What this law changed (1)
 
-- 1 January 2010: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1be3b8997f0c2abf5c9d880722ea1da3c31a7448))
+- 1 January 2010: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdfd2affc4d706574629579783d7f22139913980))

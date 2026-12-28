@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 27 October 1905 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 October 1905 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc1eef9dc88f164524a8893ac6d344da469cf5f/act/local/1905/42-wellington-city-streets-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5dc1eef9dc88f164524a8893ac6d344da469cf5f) |  |
-| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf15cfcafeed5d19a5315fe47aa37ce787b84c0/act/local/1905/42-wellington-city-streets-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c11a9fc1133bebda0553685cb961a86358147ca5..b1011a401761be60034e69d8c673533fdd4b2c5f) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c18c6f28c77cca8106c551fa2502d2bde1400bf/act/local/1905/42-wellington-city-streets-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c18c6f28c77cca8106c551fa2502d2bde1400bf) |  |
+| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/914ee35bb1c960dcc8ec839ccdb62b44df201c2f/act/local/1905/42-wellington-city-streets-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6fe14911e8556f7960718c81828eb905f047857..064f6e30cac988d6f4d95b553a4b5373c4ec27db) |

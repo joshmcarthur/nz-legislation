@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 June 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82ece0ea5bd945f2ae8bff93d4ef433f03deadfd/secondary-legislation/pco-drafted/1974/130-invercargill-licensing-trust-district-order-1974.md) | first version |  |
+| 7 June 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bf3f974670a4fa907af90cdf69fc7967b387dd9/secondary-legislation/pco-drafted/1974/130-invercargill-licensing-trust-district-order-1974.md) | first version |  |

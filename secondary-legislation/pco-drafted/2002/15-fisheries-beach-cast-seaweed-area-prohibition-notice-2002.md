@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 January 2006 and 26 October 2009. The changes in that time show as one.
+> There is no text between 12 January 2006 and 26 October 2009, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2009 | [Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2009](../../../secondary-legislation/pco-drafted/2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f07c021446b757468022d0a331d68fc0f80b2ddc/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f07c021446b757468022d0a331d68fc0f80b2ddc) |  |
-| 12 January 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cf7da6b9119887dd6b5441f3951cfe768aa7dcc/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ccc47374ba09a696c0f417b29f32cc34a37b962..2e0145a4f6f2ab256d3b3d74d399a72868102277) |
+| 26 October 2009 | [Fisheries (Beach Cast Seaweed Area Prohibition) Amendment Notice 2009](../../../secondary-legislation/pco-drafted/2009/275-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca0ea64cb4c573c134f1ca5b23eeb9541d0872d/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ca0ea64cb4c573c134f1ca5b23eeb9541d0872d) |  |
+| 12 January 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd3350af6f11775385fac1b3649d1475b45545b8/secondary-legislation/pco-drafted/2002/15-fisheries-beach-cast-seaweed-area-prohibition-notice-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/179b6cbc11412821f16e972b4c648ca9c6672d36..c5c30e409fe9f9b6cdc7002f06d9190a3f5873a5) |

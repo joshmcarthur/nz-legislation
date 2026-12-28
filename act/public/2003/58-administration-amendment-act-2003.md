@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ee660d3d574574b00216bb22a1a44fc3d280af9/act/public/2003/58-administration-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ee660d3d574574b00216bb22a1a44fc3d280af9) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fab1539f43e0fd3d6d6a8c847a9c91feeb55d120/act/public/2003/58-administration-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a645505d55eb38a10766b30b9cd7761f2c4cc586..b7677807c07fe8aea18aa2112c43a09262863cba) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc2d08e3d1063e0aef92190636fe8d5e2dfb5e4/act/public/2003/58-administration-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cfc2d08e3d1063e0aef92190636fe8d5e2dfb5e4) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a76793788ec3d99255775b97d7c89dafb530cb0/act/public/2003/58-administration-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c096afd8827f946fa8a24351a82a45537c34f044..f9b59b0fcbd35179f2173a7249a3199638f108e6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57e62950bb7a480317aa6ba401d21ed9236d93b0))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c5b43e8ba312c0e03bc9bc9c319fd7ed6f01ae8))

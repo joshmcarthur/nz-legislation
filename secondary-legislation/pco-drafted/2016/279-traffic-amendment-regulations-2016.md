@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7ddc1d07c480c24d0c0f96becf861a73d73e93f/secondary-legislation/pco-drafted/2016/279-traffic-amendment-regulations-2016.md) | first version |  |
+| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb9e656603eca62d1dad55e805a9be57183090eb/secondary-legislation/pco-drafted/2016/279-traffic-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2017: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d441a111525f70125ab6bef1a55c3ba44b4480d1))
+- 1 February 2017: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6de89ef022f87ac08fbe9b893ea165901fd5a4f6))

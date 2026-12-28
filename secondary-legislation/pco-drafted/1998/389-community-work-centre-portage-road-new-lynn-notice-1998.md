@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfda258d11d33316ae05812ac023a22b30de3d88/secondary-legislation/pco-drafted/1998/389-community-work-centre-portage-road-new-lynn-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b72536d006d90c0153e22f79ca866423d46cf9d/secondary-legislation/pco-drafted/1998/389-community-work-centre-portage-road-new-lynn-notice-1998.md) | first version |  |

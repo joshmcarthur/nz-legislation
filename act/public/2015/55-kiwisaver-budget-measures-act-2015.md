@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68c2973d259d376496c9877bf85e5efe9a76a22b/act/public/2015/55-kiwisaver-budget-measures-act-2015.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74082627a403435d4d3fc743edf3b21853285639/act/public/2015/55-kiwisaver-budget-measures-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 May 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1d4680ebf57ead0c2cec568cca0ba10c71f97ec))
+- 27 May 2015: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/865d8a7139b821dca8667dfaf06d7dc93567a9c7))

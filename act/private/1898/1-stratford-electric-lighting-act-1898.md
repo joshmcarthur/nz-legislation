@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 13 September 1898 and 3 September 2007. The changes in that time show as one.
+> There is no text between 13 September 1898 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6836bcebdcd2c5fca0e40f0053acc9ead8f02fc8/act/private/1898/1-stratford-electric-lighting-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6836bcebdcd2c5fca0e40f0053acc9ead8f02fc8) |  |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bdf7d9634781d57be8636ac0219070909916c53/act/private/1898/1-stratford-electric-lighting-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6bdf7d9634781d57be8636ac0219070909916c53) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/959c8bf4d09bfe5ebd9b1f5b400192f079b6cb4a..e44405a1e5b3966143562e5fb5a4b6e32d3680f7) |
-| 13 September 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cd3f3df8797c1f80f44beaae11bb5abd3f82305/act/private/1898/1-stratford-electric-lighting-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79682798167ab1afbf69bdac5bcd738a03eef6a0..e44405a1e5b3966143562e5fb5a4b6e32d3680f7) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d64aeb01ee6a118e495c12f06d6dd69f6311a1/act/private/1898/1-stratford-electric-lighting-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64d64aeb01ee6a118e495c12f06d6dd69f6311a1) |  |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f99e57b056a0b496d696baf70821a0058720535e/act/private/1898/1-stratford-electric-lighting-act-1898.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f99e57b056a0b496d696baf70821a0058720535e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/065c3e8a48357f069167bef5f0dbcef93f424243..d4b6830f219355cd3571035f989319b76f9f635c) |
+| 13 September 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/069d9bf8e50473c2c10dc40302b761ad25c4bd14/act/private/1898/1-stratford-electric-lighting-act-1898.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/007b63f675ca919e518a3e29fa0de9e489034bbc..d4b6830f219355cd3571035f989319b76f9f635c) |

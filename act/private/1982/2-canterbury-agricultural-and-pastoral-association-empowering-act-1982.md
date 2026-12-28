@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c28c8f54065037ccd7589276e22f07542bdb5fe/act/private/1982/2-canterbury-agricultural-and-pastoral-association-empowering-act-1982.md) | first version |  |
+| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8785b11f97bfb9419583fb9a190cf1ef2e657615/act/private/1982/2-canterbury-agricultural-and-pastoral-association-empowering-act-1982.md) | first version |  |

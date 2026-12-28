@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1779911f8c99d5d143891f11cf1abea71a1b82db/act/public/2015/89-passports-amendment-act-2015.md) | first version |  |
+| 20 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/999871631ed66b813e237b855c9a8232e4f46653/act/public/2015/89-passports-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 November 2015: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd3bb854fc0309180e95177c7a99a50127f9140d))
+- 30 November 2015: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b3635596e17f1b40517e6b1dde1279c75951602))

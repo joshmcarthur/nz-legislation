@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c8cb756537f4bb3c50c1d2f94ef0c5d97e2b250/secondary-legislation/pco-drafted/2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | first version |  |
+| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d4028fcae7956baa1f0fb0ac04cbe77078ca20d/secondary-legislation/pco-drafted/2023/80-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2023: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/377184a1b509ecd5ec9a9405f64bb7e4e2d0d1ec))
-- 1 July 2023: [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/218621ae524ebe7ce3c1cd268afa0fa4b80de5d9))
+- 1 July 2023: [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c0e2cad865efcc028bf6f64ec5829467666a031))
+- 1 July 2023: [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017](../../../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c308295cdae44d3fe5c1d56b6b1f3a8ddc6b4344))

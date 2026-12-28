@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6e1e2cd76f6cc8d87273f286e32cb587202ba6f/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | first version |  |
+| 1 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98379841aaff631c9c9b7c9f6d95a7b857b857aa/act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | first version |  |

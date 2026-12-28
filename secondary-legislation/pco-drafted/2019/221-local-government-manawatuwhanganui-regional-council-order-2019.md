@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e109117289771b6e97d62cbe998619b5ae8782c/secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md) | first version |  |
+| 16 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1853e1054a39d1c68ab1475c200e40d15c62c6c/secondary-legislation/pco-drafted/2019/221-local-government-manawatuwhanganui-regional-council-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 October 2019: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf9573856df2e6d9a823774ca9daa4213e6f8eab))
+- 18 October 2019: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6d4f0cf7b5dbde6b5761822ce931e0b625126f2))

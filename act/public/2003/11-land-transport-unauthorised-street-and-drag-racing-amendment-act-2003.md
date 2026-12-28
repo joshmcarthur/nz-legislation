@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 4 April 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 4 April 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0313a5ceb54f8ed5a2a98187afe8020e91b03f99/act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0313a5ceb54f8ed5a2a98187afe8020e91b03f99) |  |
-| 4 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20e0bc12cffb220bf826af773d9dd51fcd054b22/act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d13218b7a65d07cd4048626f612d8d8f74d09d81..38e3e89ab83945bb380cc9a06af39f5678678820) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12319dab75de17afeecb2e177cfc9bd40ec7fd70/act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12319dab75de17afeecb2e177cfc9bd40ec7fd70) |  |
+| 4 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31eaf70a440482eb28cf15aff008dcb6cf50f2d9/act/public/2003/11-land-transport-unauthorised-street-and-drag-racing-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c70f4f61908d4d209465e54050e4d0e7fb21edfb..156bbbb730efe4af402a7c90a0e2daf6e28bcd35) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
-- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10793173dc10743490a9cf9e422c92a7146cb106))
-- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1960088398f6b86a366f92b357aa42d65ad8acea))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
+- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7314b163493044df6a08f4684cbdb5dd3966004b))
+- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f361cbc36c53bc0eaa9bd27a95f3177c42672d1))

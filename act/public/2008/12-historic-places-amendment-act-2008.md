@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccf606926149def0307f36dd4cbb3cd443069f93/act/public/2008/12-historic-places-amendment-act-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec0ed39e201a6ea83e66531e555b30ce36067e91/act/public/2008/12-historic-places-amendment-act-2008.md) | first version |  |

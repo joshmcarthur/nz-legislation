@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2062a18465ef0297c0672b7bd326d5197a5eea9/act/public/2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c80e4bafc80bef1870360895d7e3ad0f6eee052/act/public/2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 August 2012: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14828c83302122f64136f46beee930f3b42731a8))
+- 31 August 2012: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c092b1bcedbed29c9abe8d98df4202ef5a79978))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b3e427cc948dc2d4dfbed98131e777a05891d70/act/private/1968/6-slack-adoption-act-1968.md) | first version |  |
+| 26 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f623e04506263a057d9adbe65bcc8d929d4c8d08/act/private/1968/6-slack-adoption-act-1968.md) | first version |  |

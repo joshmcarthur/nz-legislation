@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203abb7abd12ea4b276cc12dd4b339d05326276c/secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fb3d4dd9cf7cf28b15bb3cab61633095d2e5e39/secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md) | first version |  |

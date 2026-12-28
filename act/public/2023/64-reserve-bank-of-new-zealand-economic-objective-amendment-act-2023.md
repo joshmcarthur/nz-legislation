@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01ad79660863af764c62c14891b2102624f8f45b/act/public/2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md) | first version |  |
+| 19 December 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff06b8a6a2cb2667f01849b03314f5a898961e85/act/public/2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2023: [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06fe71e2b513cb7ca5303756109ecca47a4b736b))
+- 20 December 2023: [Reserve Bank of New Zealand Act 2021](../../../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d8d7aa37937bd5566fbb368a15ad2da3d99e964))

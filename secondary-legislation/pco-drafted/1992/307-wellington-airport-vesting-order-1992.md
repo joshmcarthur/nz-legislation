@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3724a8530182c35e0fd747d8a535c09d40347c3/secondary-legislation/pco-drafted/1992/307-wellington-airport-vesting-order-1992.md) | first version |  |
+| 30 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abe3540ebbd8d2bc34de964c2afdeb84f652c909/secondary-legislation/pco-drafted/1992/307-wellington-airport-vesting-order-1992.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de406c3297e9cd63fb686008a29eb3ca1ca7739/secondary-legislation/pco-drafted/2007/208-high-court-amendment-rules-no-2-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a774cf1c435f1352d04d22e4c844a1ed404ed07/secondary-legislation/pco-drafted/2007/208-high-court-amendment-rules-no-2-2007.md) | first version |  |

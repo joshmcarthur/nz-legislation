@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 November 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 November 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9840d439830ce56bf41152718ba880c715644aae/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9840d439830ce56bf41152718ba880c715644aae) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd82dd10780d4f4cb08b6a90ecc1f43c81e8433e/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b801510bf450ab8b6bbf695ff03e429fa8d3a72..1b5f10e6f8aa7fd4061530a6b614ffad20518f07) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d7f990db6d3c70463359083b6c18fc07dede9f2/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d7f990db6d3c70463359083b6c18fc07dede9f2) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89e32ee6d3a3c7ed6a437fcd14ca0f03eb50883/act/public/2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/222d528780c404f50e07169c577047db29c8867a..70f7baf2ad629102b3f7625344ba79bedf98ff14) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0515177ce24df94f7a43ceabbef29443d421a418))
+- 3 September 2007: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5665cbf3130395752979ce0c392f4b6ebf8823d))

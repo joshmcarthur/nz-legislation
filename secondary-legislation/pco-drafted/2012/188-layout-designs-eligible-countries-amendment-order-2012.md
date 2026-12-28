@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d727a4d633769b66729999af504d212af6f10574/secondary-legislation/pco-drafted/2012/188-layout-designs-eligible-countries-amendment-order-2012.md) | first version |  |
+| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d9d71adc300efe780ca3abed80f049fabb21666/secondary-legislation/pco-drafted/2012/188-layout-designs-eligible-countries-amendment-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 August 2012: [Layout Designs (Eligible Countries) Order 2000](../../../secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55c78e496b57610e0bd988a474dee59e07601ee0))
+- 23 August 2012: [Layout Designs (Eligible Countries) Order 2000](../../../secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afb25df3e314d603a66b6d828a2adab150bd3287))

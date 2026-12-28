@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee81ca545a5d41a691294cd0d0530da0221df13/act/public/2015/35-summary-proceedings-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/242dbf95d41ddef5f1b114eb2f1c3c84a2ac4adf/act/public/2015/35-summary-proceedings-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c797cb256cb4b384f935b07e5a1f321135ab9aa))
+- 26 March 2015: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/681458f171db0e3810d076a6ad98150eae556e3f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e3bf6dd6e1c67a0b5e3b99e33f27d96df04825c/secondary-legislation/pco-drafted/1987/357-horticultural-prescribed-products-nectarines-order-1987.md) | first version |  |
+| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01d41ee2cefdd4721fbcf1c2fc05194b5bdd55a6/secondary-legislation/pco-drafted/1987/357-horticultural-prescribed-products-nectarines-order-1987.md) | first version |  |

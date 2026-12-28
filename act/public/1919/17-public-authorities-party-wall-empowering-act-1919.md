@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 29 October 1919 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1919 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/47cce3367229f69754f1a6ebf11085d141b3042a/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/47cce3367229f69754f1a6ebf11085d141b3042a) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bb2bc322875e1f62a3b7ee0f03c00474c4a2c5c/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bb2bc322875e1f62a3b7ee0f03c00474c4a2c5c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e278fc13572c650e8660553efc5ae714ad617622..fed59a92d6201f3cc8d412a598deda7f523c24bd) |
-| 29 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44ba78a81a283b1ca6a8b6ed303030df8c227010/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7eb7a0f772c878b8ed77bc8827cb12f916f850d..fed59a92d6201f3cc8d412a598deda7f523c24bd) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/460736aefdd295acae829d5e702d5a35e2af1776/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/460736aefdd295acae829d5e702d5a35e2af1776) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96e726cd8b5d0ab4c102ffc348fdcaa8afab8104/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/96e726cd8b5d0ab4c102ffc348fdcaa8afab8104) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8eded146d14a9c4a9e45f054bf168f788dce338..c078dc484b8908da31d90c6364afa84c80bfbdb0) |
+| 29 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fd59d94d213b6b8218176731a05484e5d07462b/act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5ea80d6bc20ac94f04381a50a3db4987dcc6c373..c078dc484b8908da31d90c6364afa84c80bfbdb0) |

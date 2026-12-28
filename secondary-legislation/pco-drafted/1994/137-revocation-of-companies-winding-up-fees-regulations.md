@@ -1,6 +1,6 @@
 # Revocation of Companies (Winding Up) Fees Regulations
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a80854dce85927586b9a619dd1d94ac2fc1ad9a9/137-revocation-of-companies-winding-up-fees-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/137-revocation-of-companies-winding-up-fees-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aeca4bf743b082bc13a01b611ee5fd74c4b29560/137-revocation-of-companies-winding-up-fees-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/137-revocation-of-companies-winding-up-fees-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/137/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1994/137** · Ended on 6 November 2008. Not on `main` · Department of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a80854dce85927586b9a619dd1d94ac2fc1ad9a9/137-revocation-of-companies-winding-up-fees-regulations.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aeca4bf743b082bc13a01b611ee5fd74c4b29560/137-revocation-of-companies-winding-up-fees-regulations.md) | first version |  |

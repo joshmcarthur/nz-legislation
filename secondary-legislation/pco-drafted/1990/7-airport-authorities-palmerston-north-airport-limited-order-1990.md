@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 January 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ad72cd945a01644401814fe8ecfb9a8f475311d/secondary-legislation/pco-drafted/1990/7-airport-authorities-palmerston-north-airport-limited-order-1990.md) | first version |  |
+| 26 January 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8251123dd2cc3f5fe623ff4275e96606786840f7/secondary-legislation/pco-drafted/1990/7-airport-authorities-palmerston-north-airport-limited-order-1990.md) | first version |  |

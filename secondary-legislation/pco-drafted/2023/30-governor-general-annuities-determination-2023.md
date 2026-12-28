@@ -1,6 +1,6 @@
 # Governor-General (Annuities) Determination 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/328d0c4f3d9abd5888a8117dc6be8088b9777384/30-governor-general-annuities-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/295cc94cc696c78211471a0c576a175ea5f8b7dd/30-governor-general-annuities-determination-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/30/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/30** · Ended on 1 April 2024. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/328d0c4f3d9abd5888a8117dc6be8088b9777384/30-governor-general-annuities-determination-2023.md) | first version |  |
+| 1 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/295cc94cc696c78211471a0c576a175ea5f8b7dd/30-governor-general-annuities-determination-2023.md) | first version |  |

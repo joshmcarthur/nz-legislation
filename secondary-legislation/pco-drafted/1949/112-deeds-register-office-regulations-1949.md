@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c0c4328ef04d4942d52173777878f96dc46255d/secondary-legislation/pco-drafted/1949/112-deeds-register-office-regulations-1949.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd848b6e253f71a559c87d0e704da8bdd05fe520/secondary-legislation/pco-drafted/1949/112-deeds-register-office-regulations-1949.md) | first version |  |

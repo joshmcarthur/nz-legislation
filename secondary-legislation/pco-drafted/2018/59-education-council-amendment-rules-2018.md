@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a7da8c24d6f4b6d1f9f79e90ca0c9ad9bf6c0e9/secondary-legislation/pco-drafted/2018/59-education-council-amendment-rules-2018.md) | first version |  |
+| 28 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54ef754264165e94fc2b92031e8e770fbdc4c59b/secondary-legislation/pco-drafted/2018/59-education-council-amendment-rules-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 May 2018: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaafbf5cc336a6ad69c498f07223be25ee9810a8))
+- 19 May 2018: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/849d1ead1f207e1d3b054c82850b1fe07b8bba07))

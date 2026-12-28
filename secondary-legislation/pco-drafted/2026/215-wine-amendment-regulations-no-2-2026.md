@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b0c03470990f448d4227cf47012b483f80898e5/secondary-legislation/pco-drafted/2026/215-wine-amendment-regulations-no-2-2026.md) | first version |  |
+| 27 July 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/092be03e72866fec86c4800aaeb5a03ef03e5107/secondary-legislation/pco-drafted/2026/215-wine-amendment-regulations-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2026: [Wine Regulations 2021](../../../secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9f5295b7a1a03f0d3d213405f63078f5e1d8cc))
+- 28 August 2026: [Wine Regulations 2021](../../../secondary-legislation/pco-drafted/2021/401-wine-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9512f2bf7b52c63822db4b2a7b13772d6bda1bb2))

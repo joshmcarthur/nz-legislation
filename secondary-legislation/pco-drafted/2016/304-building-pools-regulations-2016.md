@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0611ceb5495c44d36d807ae9d58ee313916077d2/secondary-legislation/pco-drafted/2016/304-building-pools-regulations-2016.md) | first version |  |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91ffc495fe1134ec24945a3b416d19abe7f542c7/secondary-legislation/pco-drafted/2016/304-building-pools-regulations-2016.md) | first version |  |

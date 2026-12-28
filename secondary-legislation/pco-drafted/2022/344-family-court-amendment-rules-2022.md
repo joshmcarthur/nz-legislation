@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04238a322c834e588dda5d4c5eeeaa26774aed0b/secondary-legislation/pco-drafted/2022/344-family-court-amendment-rules-2022.md) | first version |  |
+| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c4229bfdedd8c0bb77d163c19288ff9ee542855/secondary-legislation/pco-drafted/2022/344-family-court-amendment-rules-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 December 2022: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/524ec5e7c17ee2ccbde80a5a79ac3ebd627f2f80))
+- 23 December 2022: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0511f91bcd887cf21af75cbf90bfcaa23760de6))

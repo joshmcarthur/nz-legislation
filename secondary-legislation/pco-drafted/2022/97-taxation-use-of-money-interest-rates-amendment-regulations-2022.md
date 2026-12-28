@@ -1,6 +1,6 @@
 # Taxation (Use of Money Interest Rates) Amendment Regulations 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/27d071b54005f264cfe98831ff1935db9fa3db78/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a65840fa086edc54df477d6398f56e9ddac70e2/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/97/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/97** · Ended on 31 March 2026. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d071b54005f264cfe98831ff1935db9fa3db78/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) | first version |  |
+| 31 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a65840fa086edc54df477d6398f56e9ddac70e2/97-taxation-use-of-money-interest-rates-amendment-regulations-2022.md) | first version |  |

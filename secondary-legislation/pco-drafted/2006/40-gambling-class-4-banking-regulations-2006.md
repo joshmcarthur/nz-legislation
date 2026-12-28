@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f35b6110114310b9589569b1562d35cc0af4177/secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f35b6110114310b9589569b1562d35cc0af4177) |  |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d9b31af28e446c8f0e5c11361f9864570358914/secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e677841e4aa48a1a18ceeadcf84c86b96ae4b1a..cb093f59ec45d2a9130b2d6890abc5e29251ed02) |
+| 10 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c672f8d8a470c62b8e9d303e669d70746e33dfdd/secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c672f8d8a470c62b8e9d303e669d70746e33dfdd) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2edf73a99f3944586a2e2cb8408ad0f24b3326f1/secondary-legislation/pco-drafted/2006/40-gambling-class-4-banking-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4427c67b291747ea573be5de84ed675b80d964e..6ba097b3705cd8c4c03489fb82d8a42be2d19244) |

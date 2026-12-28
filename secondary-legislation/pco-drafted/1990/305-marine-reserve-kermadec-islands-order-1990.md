@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3eaed3a6cca1ade79d091a6d89a5b6b28be8af2/secondary-legislation/pco-drafted/1990/305-marine-reserve-kermadec-islands-order-1990.md) | first version |  |
+| 4 July 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d618c7f0433c4da5182196d97d0e51d19194e5fb/secondary-legislation/pco-drafted/1990/305-marine-reserve-kermadec-islands-order-1990.md) | first version |  |

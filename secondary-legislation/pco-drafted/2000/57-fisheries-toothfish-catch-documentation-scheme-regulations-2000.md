@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 September 2005 and 1 July 2013. The changes in that time show as one.
+> There is no text between 8 September 2005 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56c84ab97ef5de74b08a4e13a24e2714205b7f4/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c56c84ab97ef5de74b08a4e13a24e2714205b7f4) |  |
-| 8 September 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10e109489565646bcc1bb0efd33151147819abb5/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/08e61dc975ce910484bb6e50012e935e928c67f3..d6f51c8deb4907f0e4373c0f0ae5511b08ad1363) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d35bba9b7b1c47ed061197bfaf40f68ffde551ed/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d35bba9b7b1c47ed061197bfaf40f68ffde551ed) |  |
+| 8 September 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b05c07cb3b64182884f5bdf385eb8aa39c13f28d/secondary-legislation/pco-drafted/2000/57-fisheries-toothfish-catch-documentation-scheme-regulations-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3172a042815620b384e4fb4447d5271b1d209906..bb2b876d15a496f0edfea48d0eb507fcb258337f) |

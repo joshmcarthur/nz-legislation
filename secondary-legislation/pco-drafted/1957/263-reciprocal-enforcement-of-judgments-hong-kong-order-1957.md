@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cae8d1c441467d8c3770e96c226d0ccea46fe01/secondary-legislation/pco-drafted/1957/263-reciprocal-enforcement-of-judgments-hong-kong-order-1957.md) | first version |  |
+| 6 December 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f423fd3979b15105e96ad83c7d32d8ec0b4ab71d/secondary-legislation/pco-drafted/1957/263-reciprocal-enforcement-of-judgments-hong-kong-order-1957.md) | first version |  |

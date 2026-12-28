@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6264b088da15bd3d04ad77e2a38816d72f64b2a/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6264b088da15bd3d04ad77e2a38816d72f64b2a) |  |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/790fad7121fcccd42ea9320380de043ffe536444/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1b31c2682676fe0923ecba513a3dc18edb160670..757f38e84b74ac2cbd36489c713f68a5e64be1c1) |
+| 2 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0758c824b972580f8e0e52b3746474a7ed86e1e/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0758c824b972580f8e0e52b3746474a7ed86e1e) |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c80a60791825b87701653f50083f83f544fc7cc/act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cfc7ab3731a79df3aed3057fa8344f73f8c473f1..82712e6a44771922eaa81f75280859fd71d7d569) |
 
 ## What this law changed (3)
 
-- 3 June 2026: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/138707d5c5fd62160cab4810691cca7f2b2c62e0))
-- 30 June 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc5b3db1da202453cf736258163c18855019454d))
-- 30 June 2026: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12b44b5b24e9d162d928cf33c60f3b1828e1f93c))
+- 3 June 2026: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19bd12b1c26168660676acdc56846de35c7bc78c))
+- 30 June 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21eb4a2bca54cb692e00d2715ccf9d945b86f756))
+- 30 June 2026: [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a327780dafcafff4f5d9382322b0bbcc34a84800))

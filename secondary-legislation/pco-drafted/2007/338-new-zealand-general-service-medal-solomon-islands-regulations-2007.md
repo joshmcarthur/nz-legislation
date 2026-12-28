@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ffe8c44306d5e9043ae52f6bf2166a7be731a0d/secondary-legislation/pco-drafted/2007/338-new-zealand-general-service-medal-solomon-islands-regulations-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/435d16772a55b16387b2c5db87f0f420f3b01956/secondary-legislation/pco-drafted/2007/338-new-zealand-general-service-medal-solomon-islands-regulations-2007.md) | first version |  |

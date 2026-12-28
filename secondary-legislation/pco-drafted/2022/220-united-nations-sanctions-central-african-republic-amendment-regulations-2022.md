@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b1964a6fe5a87cb652d81ea36f1aac1b13fb6f6/secondary-legislation/pco-drafted/2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md) | first version |  |
+| 1 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9edcb92085a0c5f9f66eb4698f0d37edd39dba93/secondary-legislation/pco-drafted/2022/220-united-nations-sanctions-central-african-republic-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [United Nations Sanctions (Central African Republic) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d64e7216c3905de452db7a07ce6374700c2aad8))
+- 1 September 2022: [United Nations Sanctions (Central African Republic) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/147-united-nations-sanctions-central-african-republic-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84546e9f5a7beb1887fe855005462a0cea7670ca))

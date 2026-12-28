@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c025fce488e5ceb96eb54c913f17a2e38aa29c53/act/local/1996/5-wellington-regional-council-stadium-empowering-act-1996.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77579c02ed3bb2b34cbd748d06a29db4db4c4f15/act/local/1996/5-wellington-regional-council-stadium-empowering-act-1996.md) | first version |  |

@@ -1,6 +1,6 @@
 # Fraudulent Debtors Act 1875
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70dbac274e74d7cce77a9f81fb46f320110bfd9b/80-fraudulent-debtors-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/80-fraudulent-debtors-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/990a0db76624af4a43220d8294fdda1aa92c920f/80-fraudulent-debtors-act-1875.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1875/80-fraudulent-debtors-act-1875.md) · [Official version](https://www.legislation.govt.nz/act/public/1875/80/en/latest/) · [All legislation](../../../README.md)
 
 **1875 No 80** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f43c689565b236c85f75f2fdb127f27a94a89844/act/public/1875/80-fraudulent-debtors-act-1875.md) | first version |  |
+| 18 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a54b461443ffc8fe20f816d146ebee245fb3cd74/act/public/1875/80-fraudulent-debtors-act-1875.md) | first version |  |

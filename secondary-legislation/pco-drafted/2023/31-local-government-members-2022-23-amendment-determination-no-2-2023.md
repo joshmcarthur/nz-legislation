@@ -1,6 +1,6 @@
 # Local Government Members (2022/23) Amendment Determination (No 2) 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/746496f088572d4ec9b45967303a333612cceb44/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe360c085fe44854337863de8f08f608f7e2d9dc/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/31/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/31** · Ended on 1 July 2023. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/746496f088572d4ec9b45967303a333612cceb44/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) | first version |  |
+| 1 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe360c085fe44854337863de8f08f608f7e2d9dc/31-local-government-members-2022-23-amendment-determination-no-2-2023.md) | first version |  |

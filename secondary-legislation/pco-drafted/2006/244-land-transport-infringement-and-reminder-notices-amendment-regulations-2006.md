@@ -1,6 +1,6 @@
 # Land Transport (Infringement and Reminder Notices) Amendment Regulations 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/567512613fc3e558ee216d833c129a9366776571/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/244/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b351766262d488b35eed718f1878363b9e743cda/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/244/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/244** · Ended on 1 August 2012. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/567512613fc3e558ee216d833c129a9366776571/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) | first version |  |
+| 1 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b351766262d488b35eed718f1878363b9e743cda/244-land-transport-infringement-and-reminder-notices-amendment-regulations-2006.md) | first version |  |

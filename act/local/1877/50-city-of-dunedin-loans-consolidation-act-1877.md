@@ -1,6 +1,6 @@
 # City of Dunedin Loans Consolidation Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c99b1a8a879ce0e8fb581ef33f9e285ab343c93a/50-city-of-dunedin-loans-consolidation-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/50-city-of-dunedin-loans-consolidation-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2375b4a4b74d052605260315e67bea171af0fcb3/50-city-of-dunedin-loans-consolidation-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/50-city-of-dunedin-loans-consolidation-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/50/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e25fe14b01913a2afe4b8f79dc0e19615ed3fb10/act/local/1877/50-city-of-dunedin-loans-consolidation-act-1877.md) | first version |  |
+| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57cbce89e7ce44598e1ba3f1ffe058c954d7371d/act/local/1877/50-city-of-dunedin-loans-consolidation-act-1877.md) | first version |  |

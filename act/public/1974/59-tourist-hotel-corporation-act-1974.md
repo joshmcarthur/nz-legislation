@@ -1,6 +1,6 @@
 # Tourist Hotel Corporation Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6a75cfd2e301c0e281c65770e567d10f040fb6d/59-tourist-hotel-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/59-tourist-hotel-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c749e7856da8a224cadcbe1417114bce77e98c3/59-tourist-hotel-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/59-tourist-hotel-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/59/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a8fa29b8d4967bb403a5b69e1a6984fe835cf9/act/public/1974/59-tourist-hotel-corporation-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b7e068eda389360c86cdda13c4e575ec9145ef7/act/public/1974/59-tourist-hotel-corporation-act-1974.md) | first version |  |

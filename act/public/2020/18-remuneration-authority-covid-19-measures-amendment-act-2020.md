@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6861a0b6ef16d161db64595d73d9af335ab38a2/act/public/2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md) | first version |  |
+| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c77d8e4c218c30d6c5b310d1aec61903ba30410c/act/public/2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 May 2020: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36fc57b0e24998bb9689ae705f19f49d2fab5455))
+- 16 May 2020: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f8aaab310a05b499c9cbef19a56f6fb78671e06))

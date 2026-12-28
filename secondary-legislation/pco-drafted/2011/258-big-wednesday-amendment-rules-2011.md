@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8725799eedd9ad2f4391349b97093386339566ea/secondary-legislation/pco-drafted/2011/258-big-wednesday-amendment-rules-2011.md) | first version |  |
+| 6 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0a618efea72b53711149dd1aa293675ccd42885/secondary-legislation/pco-drafted/2011/258-big-wednesday-amendment-rules-2011.md) | first version |  |

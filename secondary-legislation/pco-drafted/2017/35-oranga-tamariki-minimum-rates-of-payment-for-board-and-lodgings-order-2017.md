@@ -1,6 +1,6 @@
 # Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b71754995827f89c49842b4f1d72c8d57f997212/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a744ec4e7ffaab2d9ed3d8517f55fe9beb25931/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/35/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/35** · Ended on 1 April 2018. Not on `main` · Ministry for Vulnerable Children, Oranga Tamariki
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b71754995827f89c49842b4f1d72c8d57f997212/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) | first version |  |
+| 1 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a744ec4e7ffaab2d9ed3d8517f55fe9beb25931/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) | first version |  |

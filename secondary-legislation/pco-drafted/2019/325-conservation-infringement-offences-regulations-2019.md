@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/051624cf82b741215e6b1924c6176d9bad95c555/secondary-legislation/pco-drafted/2019/325-conservation-infringement-offences-regulations-2019.md) | first version |  |
+| 16 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55b0b324df5a68df6dc27d9c91ca9058c308936b/secondary-legislation/pco-drafted/2019/325-conservation-infringement-offences-regulations-2019.md) | first version |  |

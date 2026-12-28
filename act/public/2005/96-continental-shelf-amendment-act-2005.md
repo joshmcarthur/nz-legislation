@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a151ed028e0ee43e23368f6720623d0bde23ad7d/act/public/2005/96-continental-shelf-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a151ed028e0ee43e23368f6720623d0bde23ad7d) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9fa460c772e9fbf260739af111013ffe3af2f35/act/public/2005/96-continental-shelf-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f26b2bd50ba1fe513f43bbf8fff17450452fe83..d11faaf4c502f0b29930f190f16df97cf2d6048e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dde7a557b64888b3338970d950c7d3eb3a8554a/act/public/2005/96-continental-shelf-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4dde7a557b64888b3338970d950c7d3eb3a8554a) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c07c8d4f56b14a7666c953db163a98dc8319b3bc/act/public/2005/96-continental-shelf-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b3a49db46664966985fb46d91475c13d8a6ab1bb..f936ec709447118bcb5ba8c319c21ba0190970e3) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84b0980283d8158f9ed6d4393a09a9fec73415e6))
+- 15 December 2005: [Continental Shelf Act 1964](../../../act/public/1964/28-continental-shelf-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84938a382410e18b2ce5901549fd710ae7e54b17))

@@ -1,6 +1,6 @@
 # Margarine Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf3138649706295b74e3e60915454b69d6723833/111-margarine-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/111-margarine-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/111/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e78d65553854031dd53b7ab040f6800e6f9c148d/111-margarine-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/111-margarine-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/111/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 111** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c11f56c124d6f82662ce7fa7354dcc926f309c/act/public/1908/111-margarine-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57fce15bbe48397be57c8ddd91e30d6e0aa4867f/act/public/1908/111-margarine-act-1908.md) | first version |  |

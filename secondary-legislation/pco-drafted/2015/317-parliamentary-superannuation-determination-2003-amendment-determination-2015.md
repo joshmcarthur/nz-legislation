@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6352074fcd85454c591df58cb92ef9f3cd30c0d8/secondary-legislation/pco-drafted/2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md) | first version |  |
+| 1 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5596e7c348e60bed93a147e0de853adace12671c/secondary-legislation/pco-drafted/2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 December 2015: [Parliamentary Superannuation Determination 2003](../../../secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8864d2efef7abf61c95f9bed5bc84c9298a26bb1))
+- 11 December 2015: [Parliamentary Superannuation Determination 2003](../../../secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fafc547679e2a15321116fd2c8d0c0577c6c390d))

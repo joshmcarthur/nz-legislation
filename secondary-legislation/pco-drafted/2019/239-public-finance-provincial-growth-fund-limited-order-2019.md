@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e1ed58db8709f4f08135957478fec51ce6484e3/secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md) | first version |  |
+| 30 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d911f1f2db074434e7e5b285936047a2ce38ffd9/secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 October 2019: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72619aa2561d51efa7d8682a37983277d2613e67))
+- 4 October 2019: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/988b595814ad25aac2f61c73b926680878a61161))

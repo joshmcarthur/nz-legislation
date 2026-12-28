@@ -1,6 +1,6 @@
 # New Zealand Bank Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b23b21efe0186be2a1a76c991e07e8855e97ceea/84-new-zealand-bank-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/84-new-zealand-bank-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dd3070f7a8f7979f6d03bda1246256419c8e1dec/84-new-zealand-bank-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/84-new-zealand-bank-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/84/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0453d3fc18489b9cdf1d09f617786b1167f0b2f8/act/public/1958/84-new-zealand-bank-amendment-act-1958.md) | first version |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebd724f13c9d94cfb52e05007112a9b2dd211476/act/public/1958/84-new-zealand-bank-amendment-act-1958.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 20 April 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 April 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89b44c470468b944330773a0d0e8e4d70d47bc96/act/public/2005/44-passports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89b44c470468b944330773a0d0e8e4d70d47bc96) |  |
-| 20 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37dda7e2bead54ec39d2de31864d3f0871d11774/act/public/2005/44-passports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25ab1f27c1b50cd0711f06c07aed8ed2f73e41f0..4a1d4ed16fdfa54b0e8380f06df2ea3b4725a846) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6915c52604895944f3a803e510fe09bb78c6c0/act/public/2005/44-passports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de6915c52604895944f3a803e510fe09bb78c6c0) |  |
+| 20 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f996685723e1b6e145e2cb46443436def1e04dd/act/public/2005/44-passports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/623991c92806fb95afcbd2f5c29799a7ea680486..1b05e5502daab6002179a96a178ae3d8f5632618) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6067f11e623d1d05bb54c4c8fdbccece99d3164))
+- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2055bf879d8990fee1d654de2974c4334b57154))

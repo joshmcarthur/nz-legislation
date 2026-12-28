@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4c07926c88056b39c9b12747bf1b8a3f95539a3/act/public/2002/64-extradition-amendment-act-no-2-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4c07926c88056b39c9b12747bf1b8a3f95539a3) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97e235e11ab0a1e62bc285262806b0c6122bad9d/act/public/2002/64-extradition-amendment-act-no-2-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b489e23a7cb5632b190b5618c601e7b97ce9e48d..e7a6e530fbd70f2ea38a613f8334004e5d7ef2bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d947fc9e816860ffbcd0317235963b0fe01bd969/act/public/2002/64-extradition-amendment-act-no-2-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d947fc9e816860ffbcd0317235963b0fe01bd969) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca62508346cb3252917093d703aa736dbf362c31/act/public/2002/64-extradition-amendment-act-no-2-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ff183d59a396926d14da47a75cdbc15f7037f24..ca647ed56a2095e1f693ef950e242485f34a2f69) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137e8dcb2baa94216a81b622fedf68f8a10526c0))
+- 3 September 2007: [Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/463991433d21ca3d6558a7dfc37bb1821cd4c2a1))

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 17 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 17 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0672fa0086f377f4d454ac8e500c49466e843e39/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0672fa0086f377f4d454ac8e500c49466e843e39) |  |
-| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f013ed1ce6a9b2a13a80c0104c05430842e9d3f4/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec3b4f0d9dbae075e7359d4906e660ffe49e4511..c4a27db92b2debd5ef1a1c882dcdeabacc1ca65c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4e119b23c65c3ad5c33b1a433cc595f747bc815/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4e119b23c65c3ad5c33b1a433cc595f747bc815) |  |
+| 17 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae7c3ebdff928eda918fe3644a395bf32f9f4d42/act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edb5e96e13a1f168f83c554d1b35372d860daa8b..3821e11a0fdd9381ffb88994022777d54118b0c7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be80199dbaf2dd2cec2ebbe18b52ceb495beb7af))

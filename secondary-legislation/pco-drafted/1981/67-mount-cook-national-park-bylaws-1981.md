@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 January 1997 and 1 July 2013. The changes in that time show as one.
+> There is no text between 2 January 1997 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f47c5e1495f7308003be68037f907fbb0f5094f/secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f47c5e1495f7308003be68037f907fbb0f5094f) |  |
-| 2 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71272787214b36382abee1c7cc7b85268bba045c/secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1dee462cbfb5f343139ddf10e6d945914f06fb6..1e9bca018ec738400de5d3ebbbd559fc7899bfb7) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/745f6a3d8b39d4e3d60079fea5874ece3c5fede6/secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/745f6a3d8b39d4e3d60079fea5874ece3c5fede6) |  |
+| 2 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70ebaf4c78b6e6bc437fdc749085d2d3e7da3bd8/secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77d3005795929fa68daadfd2cc77a0b6552128d5..9cca27fad390bf3b8b5f94758f789856b59f65a3) |

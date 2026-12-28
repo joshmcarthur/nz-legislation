@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 22 October 1993 and 1 July 2013. The changes in that time show as one.
+> There is no text between 22 October 1993 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3b7249c07fde78dd78fd02576cc9deb610ad9f/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a3b7249c07fde78dd78fd02576cc9deb610ad9f) |  |
-| 22 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32bb18e0ffdf540e635e1a19f177eed7d7c74ce5/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/133a5119c1a27fbd34a5a78278824518a56a45fb..63ecd9295ffe62d18e13a02997653081ae1b425c) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc227a3df97378a7facc7a4ea9a143a612184b13/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc227a3df97378a7facc7a4ea9a143a612184b13) |  |
+| 22 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f1247e75acd7bbeeec7e8c1f45c2c74dcc4789d/secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37f30102783952ca26ad6a6d5662acd6c4fe2444..81f985aa097fe78144bef480db256383c1b4d302) |

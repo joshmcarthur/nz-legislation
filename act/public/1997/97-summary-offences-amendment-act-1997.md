@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 1 December 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 December 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5560a70e06d2b972b101e280bc5ec97259c025e6/act/public/1997/97-summary-offences-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5560a70e06d2b972b101e280bc5ec97259c025e6) |  |
-| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27c7d1d2d8a82fb4cb243d9b0b562fb176b99403/act/public/1997/97-summary-offences-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f967ce95831c8722e6f878f198cb4a3aaf62b1cb..75085620d785ecb12a80eebbac1fd1e0e8fa697e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba0ad318becc60622ced0980d2cef5d701e9d8cd/act/public/1997/97-summary-offences-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba0ad318becc60622ced0980d2cef5d701e9d8cd) |  |
+| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16f75d7b7e3310485e3373a980897b7de5c6ccaf/act/public/1997/97-summary-offences-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ccf1c6e00a41f63ab6360baf9574527968f8633..c0bc11cd2660366c411cee779524ef63cf0c967e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffa29b706399d374e95acb017d42284a99bfecc5))
+- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfbb46dfbf91b2a38242ec20246c287d7cad10f))

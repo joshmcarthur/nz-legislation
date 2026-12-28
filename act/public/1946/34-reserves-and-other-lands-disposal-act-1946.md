@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203434556e6b59dc0f0c5ea37bfd6f5d4e5a63f5/act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) | first version |  |
+| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1188b48eb9bbe557c381076a3fe08bb339032f62/act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) | first version |  |

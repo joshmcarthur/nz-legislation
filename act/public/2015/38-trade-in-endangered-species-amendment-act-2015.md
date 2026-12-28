@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4b23bbd9ee8f6f0671a1e0e561a0c33b3b94c2/act/public/2015/38-trade-in-endangered-species-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5eddf5e91977b3c6ec65679a1887032c00b4c0f/act/public/2015/38-trade-in-endangered-species-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88bd571648f28d65ac49987f7df9a03db2b41d7d))
+- 26 March 2015: [Trade in Endangered Species Act 1989](../../../act/public/1989/18-trade-in-endangered-species-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c38654b217e1f39e6556b10d7c0052e2dbe955c6))

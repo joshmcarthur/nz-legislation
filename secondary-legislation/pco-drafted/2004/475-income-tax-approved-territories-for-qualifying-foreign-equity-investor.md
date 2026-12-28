@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e20d068384ec0661b9541106dd586b233b4b7609/secondary-legislation/pco-drafted/2004/475-income-tax-approved-territories-for-qualifying-foreign-equity-investor.md) | first version |  |
+| 24 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36b5959de62da9eacd982c571e7db962c2ad242c/secondary-legislation/pco-drafted/2004/475-income-tax-approved-territories-for-qualifying-foreign-equity-investor.md) | first version |  |

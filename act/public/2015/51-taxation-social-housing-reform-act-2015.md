@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84745c590d7a2d456adbec277262a5d0b7214250/act/public/2015/51-taxation-social-housing-reform-act-2015.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5aa83f138ee789445f7a3c0cf2d33ce21e08ea1/act/public/2015/51-taxation-social-housing-reform-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2015: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecff2bf109bd6e28467b50a4868da488212ab9d8))
+- 28 May 2015: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63ed3935bdf2bb9025c855c01bb765246d01bbd9))

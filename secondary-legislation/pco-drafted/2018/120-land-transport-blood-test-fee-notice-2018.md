@@ -1,6 +1,6 @@
 # Land Transport (Blood Test Fee) Notice 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d460f1b96e3534e094d668133cbb6169567098a/120-land-transport-blood-test-fee-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/120-land-transport-blood-test-fee-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abfe266897f865136879dbbae23f3350bad08755/120-land-transport-blood-test-fee-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/120-land-transport-blood-test-fee-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/120/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/120** · Ended on 11 March 2023. Not on `main` · New Zealand Police
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d460f1b96e3534e094d668133cbb6169567098a/120-land-transport-blood-test-fee-notice-2018.md) | first version |  |
+| 11 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abfe266897f865136879dbbae23f3350bad08755/120-land-transport-blood-test-fee-notice-2018.md) | first version |  |

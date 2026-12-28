@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab31249dc4246e2b24068e5084f71654c5a68af/secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md) | first version |  |
+| 22 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9783267ebf06c0d58baa79cca5ec90cb210998c/secondary-legislation/pco-drafted/2006/395-employment-relations-code-of-good-faith-for-public-health-sector-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fab1560a2faae669b538e4979d3445753e4599f))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))

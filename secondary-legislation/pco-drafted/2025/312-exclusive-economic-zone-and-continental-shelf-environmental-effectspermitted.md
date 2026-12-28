@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7325045bdfc81580cd72ce49d7a205fa2853dd7/secondary-legislation/pco-drafted/2025/312-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a30971778d0a759c679db4729b50523ade82fe43/secondary-legislation/pco-drafted/2025/312-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 December 2025: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d98d60402522e49f23c85870be88a18a3c3775f6))
+- 19 December 2025: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e27a7c18105dce4703f647b8b2c5f229da98c9f))

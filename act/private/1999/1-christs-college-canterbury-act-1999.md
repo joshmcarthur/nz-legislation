@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/814de60d5594bcf7c6a6a14e63730cae1e8d7f42/act/private/1999/1-christs-college-canterbury-act-1999.md) | first version |  |
+| 19 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4be256491bede43ea555f8d9910727f2efbc6958/act/private/1999/1-christs-college-canterbury-act-1999.md) | first version |  |

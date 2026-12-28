@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606958d746d3a686f9dee3e13376201c36139ef0/secondary-legislation/pco-drafted/2001/200-te-runanga-o-ngai-tahu-declaration-of-membership-order-2001.md) | first version |  |
+| 3 August 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6df5e1c019fb5fd9dddbdd16bdd89a78b1e12285/secondary-legislation/pco-drafted/2001/200-te-runanga-o-ngai-tahu-declaration-of-membership-order-2001.md) | first version |  |

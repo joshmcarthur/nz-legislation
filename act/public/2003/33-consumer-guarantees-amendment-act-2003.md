@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 July 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 July 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f96595273ab81b6240ccd904a9c32c8a39f6b1d4/act/public/2003/33-consumer-guarantees-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f96595273ab81b6240ccd904a9c32c8a39f6b1d4) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65f1b3df737d39f1e25617d8e76ec82d0a730fed/act/public/2003/33-consumer-guarantees-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71cd86d17d6a211f074d64f387723d4ca8309eed..74604fd9eacce4a56887172b44b937f29e3e1a2c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc9b21b81f18af699f7d1ac918bdf1f2a3fd2021/act/public/2003/33-consumer-guarantees-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cc9b21b81f18af699f7d1ac918bdf1f2a3fd2021) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2faac9ce48b499ebfd3fa306602aee1a9e9bddf9/act/public/2003/33-consumer-guarantees-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4af908390df89529b583d09f09259e2f864fe7d5..01e29c84a28a550293df0b6090c9cc3636de74a2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Consumer Guarantees Act 1993](../../../act/public/1993/91-consumer-guarantees-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8c24c28457b30a3c9461a979a4de983d50ce85))
+- 3 September 2007: [Consumer Guarantees Act 1993](../../../act/public/1993/91-consumer-guarantees-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cfe6355df66c0281f562c9005d7424b26eec9fb))

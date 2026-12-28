@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2da873d1afc42d5a2d1a973ab351c262c8004487/act/private/1963/4-st-marys-church-karori-burial-ground-act-1963.md) | first version |  |
+| 1 April 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc5a366e8f8a6d015b634c18b653397a9dcf2462/act/private/1963/4-st-marys-church-karori-burial-ground-act-1963.md) | first version |  |

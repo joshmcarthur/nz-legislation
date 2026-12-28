@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4f3ef232e09c50aef92103c55cf86ed329e198c/act/public/1991/36-animal-control-products-limited-act-1991.md) | first version |  |
+| 25 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08110fa8856f97b097a8303dad246a5ec39483e8/act/public/1991/36-animal-control-products-limited-act-1991.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348cd8c638be5910269a627e3aaaf28100fe82cd))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c813d6c2a171ad27e5c10c3b8142010f274f129))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca93f892db273096d59fdf93b552986d7e77d3c7/secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md) | first version |  |
+| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25a1d7d0936b48e219b4cffced8228b8547848e5/secondary-legislation/pco-drafted/2010/91-state-owned-enterprises-amendment-act-1992-mcs-limited-commencement-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [State-Owned Enterprises Amendment Act 1992](../../../act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5c942cb84d8f7447a7e2678eabb473083d787e0))
+- 1 July 2010: [State-Owned Enterprises Amendment Act 1992](../../../act/public/1992/27-state-owned-enterprises-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9918010c3de1dfff31c61e05469edbcecbcc450c))

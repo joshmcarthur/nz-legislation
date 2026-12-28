@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 November 1929 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 November 1929 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md)<br>[Rating Act 1967](../../../act/public/1967/123-rating-act-1967.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/52daeacf4764f09a443b4c206d94d6ea64c8516d/act/local/1929/1-new-plymouth-borough-council-empowering-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52daeacf4764f09a443b4c206d94d6ea64c8516d) |  |
-| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/354791e546e36a9e6647b74735362691f1694855/act/local/1929/1-new-plymouth-borough-council-empowering-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1236b962c7deaf0c5c329db4b3e1791d02c3928..7b10b6f53e6ddf0560b2cb7c2a6002c3c03ad41a) |
+| 3 September 2007 | [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md)<br>[Rating Act 1967](../../../act/public/1967/123-rating-act-1967.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3139ae4f49d8026df92a0e112ecefaf55ccb30d/act/local/1929/1-new-plymouth-borough-council-empowering-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b3139ae4f49d8026df92a0e112ecefaf55ccb30d) |  |
+| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adad2cdff94b245681e87b76faebed3092ed2abc/act/local/1929/1-new-plymouth-borough-council-empowering-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a569180403ab33974b09a79bb20e03b2bdaf67f..bfb8acdba3366d5f394ff1c260a419ecf10961b3) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99c21c479a51dc50fe9e5937b9d2db24ebbee0ab/secondary-legislation/pco-drafted/2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md) | first version |  |
+| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f3d8ea811487507c101bbb8159e96ca33e7c9e/secondary-legislation/pco-drafted/2022/109-residential-tenancies-healthy-homes-standards-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 May 2022: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a563b80566c81419e81753fb5b72b46708acb8ea))
+- 12 May 2022: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd4f9d2bd7a2a3ba7ac32e8848d29ea3cdb192e7))

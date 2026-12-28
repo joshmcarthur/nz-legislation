@@ -1,6 +1,6 @@
 # Customs and Excise Amendment Act 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/700e92ca57150733fa95bde930e3dccd9deded6e/13-customs-and-excise-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0caeb7c80db84876b6b46949547c57da9b16855/13-customs-and-excise-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/13-customs-and-excise-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/13/en/latest/) · [All legislation](../../../README.md)
 
 **2000 No 13** · Ended on 1 October 2018. Not on `main` · New Zealand Customs Service
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700e92ca57150733fa95bde930e3dccd9deded6e/13-customs-and-excise-amendment-act-2000.md) | first version |  |
+| 1 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0caeb7c80db84876b6b46949547c57da9b16855/13-customs-and-excise-amendment-act-2000.md) | first version |  |

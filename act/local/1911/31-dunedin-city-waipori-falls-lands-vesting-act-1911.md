@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc769a898bded05647d11176503583fcc8db50be/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc769a898bded05647d11176503583fcc8db50be) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d92efdc0e5c8db53aa84490a6783ba82bda6f5e5/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/478fe3bf73dd02b61d77b9e065a3b488738f6402..e4ee1ef261e3e603355309901506f2928f87f1fb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05feb2ed7d965505ee774968d059796055019203/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05feb2ed7d965505ee774968d059796055019203) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d220e3fcd6fd9676d24759a2cda5f8c9049b366a/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b99b1496da25e67dd2047cd099e59ca80148ba8c..19ca21bc8376c59076934b6f3bc3624b58774bb2) |

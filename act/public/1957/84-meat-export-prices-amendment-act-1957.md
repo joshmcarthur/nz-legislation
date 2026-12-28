@@ -1,6 +1,6 @@
 # Meat Export Prices Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24d679d6ec4597d71ab04e712018b5447465c22f/84-meat-export-prices-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/84-meat-export-prices-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20f668f886ee10701cfb1a689d1f6e0d6d2384dd/84-meat-export-prices-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/84-meat-export-prices-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/84/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/607cf46e10734e1f5b3ff252a90f07641214cd16/act/public/1957/84-meat-export-prices-amendment-act-1957.md) | first version |  |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/272024de0fa2487f216f00ee224963f4db64590b/act/public/1957/84-meat-export-prices-amendment-act-1957.md) | first version |  |

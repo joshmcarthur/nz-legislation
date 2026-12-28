@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abf6ef457aef1778daa9088a1c971be1263379c1/secondary-legislation/pco-drafted/2006/188-medicines-fees-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69ec85c64cffd8699c4f32a335f641e46da6c7d5/secondary-legislation/pco-drafted/2006/188-medicines-fees-amendment-regulations-2006.md) | first version |  |

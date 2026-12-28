@@ -1,6 +1,6 @@
 # Fisheries (Maunganui Bay Temporary Closure) Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b778fc7a26bdd7a881e93e5a35f0be07d3de5e52/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/399/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6f92c23aa34775473c01241a7ba53d6b3d74398e/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/399/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/399** · Ended on 1 December 2012. Not on `main` · Ministry of Fisheries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b778fc7a26bdd7a881e93e5a35f0be07d3de5e52/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) | first version |  |
+| 1 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f92c23aa34775473c01241a7ba53d6b3d74398e/399-fisheries-maunganui-bay-temporary-closure-notice-2010.md) | first version |  |

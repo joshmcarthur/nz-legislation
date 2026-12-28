@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f97fa86cdbe384231969892e9bd28ccb49184ca9/secondary-legislation/pco-drafted/2016/55-chartered-professional-engineers-of-new-zealand-levy-regulations-2016.md) | first version |  |
+| 7 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/054e7fdacca5a107959fd48eda2adb8b56afac22/secondary-legislation/pco-drafted/2016/55-chartered-professional-engineers-of-new-zealand-levy-regulations-2016.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72722535a75bc8249040b3b9276a506bff1c1bda/act/local/1945/6-dunedin-waterworks-silverstream-supply-extension-act-1945.md) | first version |  |
+| 25 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b584d6687800460f337383f8e198424453d34ff/act/local/1945/6-dunedin-waterworks-silverstream-supply-extension-act-1945.md) | first version |  |

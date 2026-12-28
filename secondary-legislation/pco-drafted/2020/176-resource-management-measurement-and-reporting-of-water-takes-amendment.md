@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6611b4850b98573e1c8748685f4ed81797d3080b/secondary-legislation/pco-drafted/2020/176-resource-management-measurement-and-reporting-of-water-takes-amendment.md) | first version |  |
+| 3 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe5c5a088bbfa6f1d5e907bf078eeaa99af902e6/secondary-legislation/pco-drafted/2020/176-resource-management-measurement-and-reporting-of-water-takes-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2020: [Resource Management (Measurement and Reporting of Water Takes) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/267-resource-management-measurement-and-reporting-of-water-takes-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff28567e77a2304079d0d515c35faedabbeca483))
+- 3 September 2020: [Resource Management (Measurement and Reporting of Water Takes) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/267-resource-management-measurement-and-reporting-of-water-takes-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b386b85d67730dd2d392a76c4d922bb5ab83d2dd))

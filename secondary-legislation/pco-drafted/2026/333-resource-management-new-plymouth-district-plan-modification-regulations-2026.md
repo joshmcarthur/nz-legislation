@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fee79b2e5894d787d8ef2bd2a5927ddc7f7cc35/secondary-legislation/pco-drafted/2026/333-resource-management-new-plymouth-district-plan-modification-regulations-2026.md) | first version |  |
+| 27 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f87a6f824b232bbae041f2eedb8a39934207a14/secondary-legislation/pco-drafted/2026/333-resource-management-new-plymouth-district-plan-modification-regulations-2026.md) | first version |  |

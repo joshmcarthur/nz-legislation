@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da606219eaa892238b415b70508627cdbbefb144/act/private/1998/2-university-of-hawkes-bay-trust-board-dissolution-and-vesting-act-1998.md) | first version |  |
+| 26 August 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04217a620fc20dc3c7b59dbf4d7b1a048b387ca1/act/private/1998/2-university-of-hawkes-bay-trust-board-dissolution-and-vesting-act-1998.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/155aae9df9e78cc321014424ad1d8dcbe63292d2))
+- 3 September 2007: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e22d2cb0dc7d8629ff2f3ec5fd51e12b1ca232d4))

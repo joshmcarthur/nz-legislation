@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49d462c243ea08310007df20256c71eb634f7e64/secondary-legislation/pco-drafted/2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4036be6414cb3b7bcd4cf47588d57dcf9adf01fd/secondary-legislation/pco-drafted/2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md) | first version |  |

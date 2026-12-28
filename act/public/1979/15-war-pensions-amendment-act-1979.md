@@ -1,6 +1,6 @@
 # War Pensions Amendment Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf6bbb1928b534f87e8db62847e8696c89cb9c68/15-war-pensions-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/15-war-pensions-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbd22d99fe1d1340590bb0c8f9489c74f40cc78d/15-war-pensions-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/15-war-pensions-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/15/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc474878556be8b5b0f06f558814bd96d4b5924d/act/public/1979/15-war-pensions-amendment-act-1979.md) | first version |  |
+| 7 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de4e1229313945714b61b8c759a33d9eacda1598/act/public/1979/15-war-pensions-amendment-act-1979.md) | first version |  |

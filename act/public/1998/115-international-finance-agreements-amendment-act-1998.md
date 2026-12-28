@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 18 December 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7de1fbb3fe75834a20e9447c3874b5945c85120b/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7de1fbb3fe75834a20e9447c3874b5945c85120b) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e59c1ab0aecb2e56b9d152ad42556ef26825781c/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e59c1ab0aecb2e56b9d152ad42556ef26825781c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f44af29f5f83839691022ea6764a68fccee690a8..72a5078350996f09185de87807dfdddb5cc826c3) |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94e961bbc30ddeb72335596de4223dde6a456d6b/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bdb34fa28e3114e3f62cd08520b00b40f835b2e3..72a5078350996f09185de87807dfdddb5cc826c3) |
+| 1 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03e7f5193d03a2182a8a54cfeaab299b073b60a3/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03e7f5193d03a2182a8a54cfeaab299b073b60a3) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fabe9360877c33f163e3b66c047df6824a5870cc/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fabe9360877c33f163e3b66c047df6824a5870cc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ece352166d288be52db1973a01ba5503146f5e5a..95fd0b1dcd102961d5c7beb761f01a08bb6eda0f) |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a40f51a0b28f5fe5dc9ad3cad4204fdf22ab3195/act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9445dfb0514f3ae61563ea089b1713b76adc5801..95fd0b1dcd102961d5c7beb761f01a08bb6eda0f) |
 
 ## What this law changed (1)
 
-- 1 October 2010: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bee323f578d6b97ad2f1717c558cbb43b6ea7a39))
+- 1 October 2010: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57b9abee922d14d61a29e7a55e75b0117506b949))

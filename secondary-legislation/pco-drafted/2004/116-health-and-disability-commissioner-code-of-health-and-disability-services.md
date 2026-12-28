@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16380bcdc31a032ca18ce1fbd26ba067747955ba/secondary-legislation/pco-drafted/2004/116-health-and-disability-commissioner-code-of-health-and-disability-services.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff1110b8a6ca20051f1d856e670b3e1d3a36b007/secondary-legislation/pco-drafted/2004/116-health-and-disability-commissioner-code-of-health-and-disability-services.md) | first version |  |

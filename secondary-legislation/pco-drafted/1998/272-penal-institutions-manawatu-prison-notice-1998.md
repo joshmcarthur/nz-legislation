@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f465c9e4cf438a1d1aeb15504c04538b49b2b92/secondary-legislation/pco-drafted/1998/272-penal-institutions-manawatu-prison-notice-1998.md) | first version |  |
+| 18 September 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f69c97d50bea7cf21160d2eae56414976314b078/secondary-legislation/pco-drafted/1998/272-penal-institutions-manawatu-prison-notice-1998.md) | first version |  |

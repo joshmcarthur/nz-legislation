@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22cdb6736b865b298d252d88b5fd99769fa1adb5/secondary-legislation/pco-drafted/2021/164-health-and-disability-services-safety-standards-notice-2021.md) | first version |  |
+| 24 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/533450e9133d0f49dcb5236face1ac3249f657bb/secondary-legislation/pco-drafted/2021/164-health-and-disability-services-safety-standards-notice-2021.md) | first version |  |

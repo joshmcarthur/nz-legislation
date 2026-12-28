@@ -8,17 +8,17 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12cf6dfd476b488cdf4405aaf1b2dac2092dd588/act/public/2022/27-companies-office-registers-funding-validation-act-2022.md) | first version |  |
+| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db1dcf534eb79a57a2b79fcdd75f5232b7626b6c/act/public/2022/27-companies-office-registers-funding-validation-act-2022.md) | first version |  |
 
 ## What this law changed (10)
 
-- 25 May 2022: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51505de08de15571c475016f7d1d9e2b50e3cae3))
-- 25 May 2022: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71865dea5b43e6129a8137007835c03ed1d73123))
-- 25 May 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d33718131ad1e8c3c6157eb9a9273bffe2c4200c))
-- 25 May 2022: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7adef4ff06aef50a5a04fd6f1c0917d518264d1e))
-- 25 May 2022: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83c5fafcf2804adb9492ab089856431ad8ef8fef))
-- 25 May 2022: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbbe05ac97fafddf524fdea5fa0e003fceb0ac5a))
-- 25 May 2022: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1efb73a7b578d8a8cae58f760a03f53e5b9b419))
-- 25 May 2022: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99c9bd87f53450b54ceaa846d1c9c9fe99b28cac))
-- 25 May 2022: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee416b95e5dea3d91de769e2ba54c2f558c01de0))
-- 25 May 2022: [Insolvency Practitioners Regulation Act 2019](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce7f0c7f3c5baff243e60f0b8c2defd3f720a450))
+- 25 May 2022: [Building Societies Act 1965](../../../act/public/1965/22-building-societies-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fb9dea422b17d27fe5e427100e36f8263bb558e))
+- 25 May 2022: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6b96357a510a74d6522740638b97f93f8327834))
+- 25 May 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/952ac3ab3bba2a905415057b602b1ae057c4fe0d))
+- 25 May 2022: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5f9e10f983efb06b07dcdbb02d614c3567a5565))
+- 25 May 2022: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1746e5d55dc5a61ee4d5ab304fe9f537abafaadf))
+- 25 May 2022: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e395cf48e902c908c241ee542ed4dac3c0993347))
+- 25 May 2022: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f16270f3eb9c1032166da56d990c06b623dbc62))
+- 25 May 2022: [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7212327af93008def4f75c717cf46f67bb033113))
+- 25 May 2022: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caa7dab974bcf75655da746ee1220144e46a6ee8))
+- 25 May 2022: [Insolvency Practitioners Regulation Act 2019](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1f955c200ed0485d47328a8a00850e96ec880b))

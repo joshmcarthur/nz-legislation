@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 30 March 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 March 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b42577825f668c361703d0f7c020b3e6206406d/act/public/2004/10-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b42577825f668c361703d0f7c020b3e6206406d) |  |
-| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a44fc6d5a68ab266537cab1898bde724021a826/act/public/2004/10-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a713321669d76576addb7eeacaa02a044adbb704..fae25e3b0c830542d7daf927af9d2571b76537e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/444fd2df66563eee61afbce58e8ec74939d1b264/act/public/2004/10-companies-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/444fd2df66563eee61afbce58e8ec74939d1b264) |  |
+| 30 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21a63bf8bc0a57f6271ebbfc5835ba499208eb5e/act/public/2004/10-companies-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/771eb1b72fd261a0e20c6a76e02b5a4013447c8b..a4a10e186b0edaa1ac433ec787e3bc85914f7994) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8284a26eb03c047b49a71ecfdbfff2abc52f014))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df025050c1bc899f9ae2ecfd7704eb36e8d9fd97))

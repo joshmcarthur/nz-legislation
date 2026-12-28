@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b2e227a49e5658319c4698f12b5dd5533bcdbd6/secondary-legislation/pco-drafted/2000/87-community-trusts-fees-regulations-2000.md) | first version |  |
+| 2 June 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ca2980c5e721b94b43bf5b3691711639d9442b0/secondary-legislation/pco-drafted/2000/87-community-trusts-fees-regulations-2000.md) | first version |  |

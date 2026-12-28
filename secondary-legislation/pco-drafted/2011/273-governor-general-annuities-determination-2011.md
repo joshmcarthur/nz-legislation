@@ -1,6 +1,6 @@
 # Governor-General (Annuities) Determination 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16545a3fc1ec0f1570ccfb6442b905f216af4798/273-governor-general-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/273-governor-general-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/273/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/740413027e856023c5f5476f6a45e8190ceee9f0/273-governor-general-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/273-governor-general-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/273/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/273** · Ended on 1 April 2012. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16545a3fc1ec0f1570ccfb6442b905f216af4798/273-governor-general-annuities-determination-2011.md) | first version |  |
+| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/740413027e856023c5f5476f6a45e8190ceee9f0/273-governor-general-annuities-determination-2011.md) | first version |  |

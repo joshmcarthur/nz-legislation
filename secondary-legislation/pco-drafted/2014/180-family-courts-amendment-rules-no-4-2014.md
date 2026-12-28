@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f8392fb5fab26738aa6b56419266f5eefa165b8/secondary-legislation/pco-drafted/2014/180-family-courts-amendment-rules-no-4-2014.md) | first version |  |
+| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c92f46ae3426b4d2cbcac99658458b74bc645923/secondary-legislation/pco-drafted/2014/180-family-courts-amendment-rules-no-4-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eab00b58064df3e9b5d2dc92daccd3c5f34d9e5))
+- 1 July 2014: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50bd99b94f6bd9ba26cf3363273c0631aafa7bfb))

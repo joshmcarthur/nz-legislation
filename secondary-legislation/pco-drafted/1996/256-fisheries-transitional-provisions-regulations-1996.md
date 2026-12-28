@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0dafc158ab54530be0bf7794cfac479af1ddd63/secondary-legislation/pco-drafted/1996/256-fisheries-transitional-provisions-regulations-1996.md) | first version |  |
+| 20 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8705d2c9add6466862f619a80fcb2246073b836a/secondary-legislation/pco-drafted/1996/256-fisheries-transitional-provisions-regulations-1996.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 September 2004 and 6 October 2023. The changes in that time show as one.
+> There is no text between 24 September 2004 and 6 October 2023, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 2023 | [Fisheries Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7d8d2e83a5e664fce5e233ee4475adf2781322d/secondary-legislation/pco-drafted/2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7d8d2e83a5e664fce5e233ee4475adf2781322d) |  |
-| 24 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13cafdc62d41a980e9ece8939103df54643c1f23/secondary-legislation/pco-drafted/2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fee428d4ed5550dcb772d8f64ffd626cd7c39790..4e357aafb2ebcd91357252a240cf7d0cf4ea5076) |
+| 6 October 2023 | [Fisheries Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/243-fisheries-amendment-regulations-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/358e5182a5e9c5d8e92b753f86c10ca52fe487d5/secondary-legislation/pco-drafted/2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/358e5182a5e9c5d8e92b753f86c10ca52fe487d5) |  |
+| 24 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/577ddf7545836d0276f287f64731a0ded77b45d7/secondary-legislation/pco-drafted/2002/349-fisheries-declaration-of-new-stocks-subject-to-quota-management-system-notice.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7217a4fe5508042610961c60861e074e74de5b1..e5ffd6145b7af4e79a176714d8ad4ee8f6b33000) |

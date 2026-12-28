@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f1eed763821a9d07e0b9e4051dfe06c7d6b7d09/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f1eed763821a9d07e0b9e4051dfe06c7d6b7d09) |  |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21dbb40f50af973eee51d70f7d6c48244a8d483b/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b2cadb4aab2bbb1cdb4338e5d7b65be2d1ce781..66066f5de975cca1c2d95e72cb2961f6a9cbd2fb) |
+| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf09f448ce605b2fa4fc11be82ae0d9fd8b9deb/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7bf09f448ce605b2fa4fc11be82ae0d9fd8b9deb) |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94c222be7b14ed69b20e678bf319b3a7b6b0feae/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d96ea08a16754b8e4859705969bc6ce0d3d839b..495eff149b0f340821b04af4d349a5eaed4ca8aa) |
 
 ## What this law changed (1)
 
-- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b5300ffe3c464f6eb174e62566dcb408a93ac70))
+- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbd45ebdc0f065f9eae1597f39a685df7e5ecb8e))

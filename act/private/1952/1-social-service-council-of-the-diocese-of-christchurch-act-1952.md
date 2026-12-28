@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eebfb65585db3bf6a37abd636fc76bde051cde7/act/private/1952/1-social-service-council-of-the-diocese-of-christchurch-act-1952.md) | first version |  |
+| 4 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76c8467d98ace88bf4d8df310a51314c607ff09a/act/private/1952/1-social-service-council-of-the-diocese-of-christchurch-act-1952.md) | first version |  |

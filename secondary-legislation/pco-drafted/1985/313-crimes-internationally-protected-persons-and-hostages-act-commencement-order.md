@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7b61b2e7040721004776518717ae8296b721acc/secondary-legislation/pco-drafted/1985/313-crimes-internationally-protected-persons-and-hostages-act-commencement-order.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008c3dd4d55679a83c6fb9a88d4c9c644ce9755a/secondary-legislation/pco-drafted/1985/313-crimes-internationally-protected-persons-and-hostages-act-commencement-order.md) | first version |  |

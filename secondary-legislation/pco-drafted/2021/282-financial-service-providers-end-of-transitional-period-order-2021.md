@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb71574caa3209a1e6ea39e320355c5adc31241/secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49be9c5af841fe56bff85368b9c1ef7ed2b346c0/secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2021: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/233034f18f99f034edd59e50b8f5a63429e5b4b1))
+- 15 December 2021: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dc41693dc8592c476d9170b9d75873effa72110))

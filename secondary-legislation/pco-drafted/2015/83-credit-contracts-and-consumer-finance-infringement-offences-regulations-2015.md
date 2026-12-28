@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83a7b40e2cd712e7fb4829c2b85b5b9c026832ab/secondary-legislation/pco-drafted/2015/83-credit-contracts-and-consumer-finance-infringement-offences-regulations-2015.md) | first version |  |
+| 4 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f7af91a17deb25d04f590f71efea728258e557e/secondary-legislation/pco-drafted/2015/83-credit-contracts-and-consumer-finance-infringement-offences-regulations-2015.md) | first version |  |

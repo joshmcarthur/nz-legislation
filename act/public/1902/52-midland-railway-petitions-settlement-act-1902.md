@@ -1,6 +1,6 @@
 # Midland Railway Petitions Settlement Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fff7ba80e17c8a8222a549ea689935055ec2a105/52-midland-railway-petitions-settlement-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/52-midland-railway-petitions-settlement-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/59113a2310fc05251e22a180fc35bf595b5d88a0/52-midland-railway-petitions-settlement-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/52-midland-railway-petitions-settlement-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/52/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f868c1c2833bdeda8c95c25042c82931b81515f0/act/public/1902/52-midland-railway-petitions-settlement-act-1902.md) | first version |  |
+| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60268f9e62a501d8871ba0bd5ba69935012f9e56/act/public/1902/52-midland-railway-petitions-settlement-act-1902.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e013704a3c97016dea9e6dfb1108a7bd3252ce2c/secondary-legislation/pco-drafted/1997/172-fisheries-quota-operations-validation-appointed-date-order-1997.md) | first version |  |
+| 28 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3596987bb18752bf00fced8718797dab4406b1fa/secondary-legislation/pco-drafted/1997/172-fisheries-quota-operations-validation-appointed-date-order-1997.md) | first version |  |

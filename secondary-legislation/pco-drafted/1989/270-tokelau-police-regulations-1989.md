@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc0fba29675aadf67a1401f3402d25db66f8d6e9/secondary-legislation/pco-drafted/1989/270-tokelau-police-regulations-1989.md) | first version |  |
+| 23 September 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8fa22d320410fed5f5a8fb2dde54608c5b7abed/secondary-legislation/pco-drafted/1989/270-tokelau-police-regulations-1989.md) | first version |  |

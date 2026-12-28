@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fd7bf17942009471a49b999a3adaa9e48f867f2/secondary-legislation/pco-drafted/2022/13-customs-and-excise-specified-rcep-partiesmalaysia-amendment-order-2022.md) | first version |  |
+| 8 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b02fea2334fec8a7d55b627cd3bd95fbe7e9466/secondary-legislation/pco-drafted/2022/13-customs-and-excise-specified-rcep-partiesmalaysia-amendment-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 March 2022: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e6bd0cbb9f68219965eea3e33d09a356cc0344d))
+- 18 March 2022: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2da3bf0453d259fb8dcab8e5914eb830cfa5ee67))

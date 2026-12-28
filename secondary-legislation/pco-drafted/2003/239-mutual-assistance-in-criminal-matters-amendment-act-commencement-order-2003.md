@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21a80744c310edd0686050591ba8d69a4440bc4c/secondary-legislation/pco-drafted/2003/239-mutual-assistance-in-criminal-matters-amendment-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d80197a49f6b851356061ca600b292f6401927d6/secondary-legislation/pco-drafted/2003/239-mutual-assistance-in-criminal-matters-amendment-act-commencement-order-2003.md) | first version |  |

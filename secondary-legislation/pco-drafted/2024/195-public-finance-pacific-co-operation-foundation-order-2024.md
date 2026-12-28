@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff15ce87d6f6e41682d6a50a726ff0751519f452/secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md) | first version |  |
+| 23 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e7b67f20bc24ef9c0a276d77a462f0862136419/secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2024: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ef9260ada08cb2a7fbf16e7267b8e3f0cab356e))
+- 24 October 2024: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d8dd582b73dd59056f9a2d1b4742522c0a9bdf2))

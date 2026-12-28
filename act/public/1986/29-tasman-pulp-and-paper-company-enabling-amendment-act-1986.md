@@ -1,6 +1,6 @@
 # Tasman Pulp and Paper Company Enabling Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ff7e0fd68420ce070cca46785100ffd7469d8b6/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/432c9c62f7e40f78a8b210e1de3fc0c1cef0cb21/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/29/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 29** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d14e2f1c80a075442724e4faf43eb3d69acc94b6/act/public/1986/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) | first version |  |
+| 25 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95993890555b1f446e62653a5ade981d68c3e111/act/public/1986/29-tasman-pulp-and-paper-company-enabling-amendment-act-1986.md) | first version |  |

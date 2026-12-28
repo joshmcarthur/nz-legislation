@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 10 October 1908 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 October 1908 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab0555886bf71a11ef44d62fe01aabddf85c80bd/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab0555886bf71a11ef44d62fe01aabddf85c80bd) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41025549cdc7d8dcb7e225c8e661dd0d386c229c/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12711b7e1bcb15ed479a0ecee467234660a7462e..bddbb5f0efb07ac0b7f4814e477f12685e05d049) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa5e4a81f4b3d8ce73b49a86182734ded0627ee4/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa5e4a81f4b3d8ce73b49a86182734ded0627ee4) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5022b0f85d5d57a201a6c45706e56b8d9dbd3755/act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a35cb11fccfb84702e66e931dc9bfc25fc16893..8865c880279d58958eb7977557d0e2b18cdd594d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1907](../../../act/public/1907/72-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1907.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f01d80b0340c8eeaa3bf135cb71f31a586ba350d))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1907](../../../act/public/1907/72-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1907.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24ae2d590f9528188b762691abc27181eadf6abe))

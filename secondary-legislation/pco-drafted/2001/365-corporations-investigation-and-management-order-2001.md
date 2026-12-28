@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea5aaaee0942a10f2c1d2442b99310c068eb073f/secondary-legislation/pco-drafted/2001/365-corporations-investigation-and-management-order-2001.md) | first version |  |
+| 30 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76a1acacd7bbc66eb03a206333426ea3390ce620/secondary-legislation/pco-drafted/2001/365-corporations-investigation-and-management-order-2001.md) | first version |  |

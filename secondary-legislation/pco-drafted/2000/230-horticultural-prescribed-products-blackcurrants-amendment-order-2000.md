@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfa87324a806b20250952529c9cd4f005496e1b9/secondary-legislation/pco-drafted/2000/230-horticultural-prescribed-products-blackcurrants-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bee6d4113af76e61cd5fc19d5c0cbeef32d8183/secondary-legislation/pco-drafted/2000/230-horticultural-prescribed-products-blackcurrants-amendment-order-2000.md) | first version |  |

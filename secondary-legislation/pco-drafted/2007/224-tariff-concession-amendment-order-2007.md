@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c86be249ee2b68fe0b62eb5c931b0fa91dcd4c4/secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62154005c261524e4b0520182fc68883def4f068/secondary-legislation/pco-drafted/2007/224-tariff-concession-amendment-order-2007.md) | first version |  |

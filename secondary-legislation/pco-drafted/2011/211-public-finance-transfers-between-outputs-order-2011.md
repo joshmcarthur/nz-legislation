@@ -1,6 +1,6 @@
 # Public Finance (Transfers Between Outputs) Order 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35ddf534b161578201afeb6e599cb345b7203d7b/211-public-finance-transfers-between-outputs-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/211/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/355866851d829e92d85200101cac6f06c04aaff2/211-public-finance-transfers-between-outputs-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/211/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/211** · Ended on 30 June 2012. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35ddf534b161578201afeb6e599cb345b7203d7b/211-public-finance-transfers-between-outputs-order-2011.md) | first version |  |
+| 30 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/355866851d829e92d85200101cac6f06c04aaff2/211-public-finance-transfers-between-outputs-order-2011.md) | first version |  |

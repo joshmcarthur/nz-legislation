@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8d0a83140a04421635706e8b093e0c2e28c0786/act/public/2010/79-public-records-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8588fb469a37ede21b13bba0379ec5f0ad2b5bb/act/public/2010/79-public-records-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc7ac7dab89dfd4dc2407b84bce19e728c974b75))
+- 7 July 2010: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96c6bfe806678712385794426c36701337837c77))

@@ -1,6 +1,6 @@
 # Milk Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b890d2e067543976b4358110fc882510e9f1c51/41-milk-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/41-milk-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dcd11dd566aa0bc85229c6b43d77d6c1caf7e1f5/41-milk-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/41-milk-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/41/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88667c1ffdc1cbc8a32667326517c1f0f84f8df9/act/public/1982/41-milk-amendment-act-1982.md) | first version |  |
+| 11 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f44faf66b1ab2db9858de5477c37449d7833dbe/act/public/1982/41-milk-amendment-act-1982.md) | first version |  |

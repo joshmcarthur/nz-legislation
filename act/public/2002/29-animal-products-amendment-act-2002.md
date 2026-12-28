@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 25 September 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 September 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62c4ff59ed4228b302ff9999561dc771ecbbcf1a/act/public/2002/29-animal-products-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62c4ff59ed4228b302ff9999561dc771ecbbcf1a) |  |
-| 25 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f98c214994f1e821bbb8245a1911ccbc05f051c/act/public/2002/29-animal-products-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/93a9b7d303e016d0ec1de6e53407569d79ed5382..07b0b09effd6bf6018cdc77f1cb3346eef3a7997) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0e15b5a8160939a38a1ddda9ed79d65e2cbf829/act/public/2002/29-animal-products-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e0e15b5a8160939a38a1ddda9ed79d65e2cbf829) |  |
+| 25 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a43e677a0e7c7ef4e3fe916c43e9aaae9ce38df/act/public/2002/29-animal-products-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6af3ed86ade1140cb12476ddff7d434a7bcb635..65babc355e0e0b123f13cb445ec834a2dad09b6c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b256ccb98db440ace6006dfad56d93065af8c4b))
+- 3 September 2007: [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5db783a5544121373c584ee6c5f9038e38becac))

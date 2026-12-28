@@ -1,6 +1,6 @@
 # Hazardous Substances (Compressed Gases) Regulations 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce7920aa4ed5d66aff8ed905ea51759cec2130f9/43-hazardous-substances-compressed-gases-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6e10c6faa9cedca05a28af95b7652a628a2e50fa/43-hazardous-substances-compressed-gases-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/43/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/43** · Ended on 1 December 2017. Not on `main` · Ministry for the Environment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce7920aa4ed5d66aff8ed905ea51759cec2130f9/43-hazardous-substances-compressed-gases-regulations-2004.md) | first version |  |
+| 1 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e10c6faa9cedca05a28af95b7652a628a2e50fa/43-hazardous-substances-compressed-gases-regulations-2004.md) | first version |  |

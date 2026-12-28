@@ -1,6 +1,6 @@
 # City of Auckland Loans Consolidation and Auckland City Borrowing Acts Amendment Act 1901
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4c8698908b37ef24c10140e3fb298d026be51b6/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1901/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) · [Official version](https://www.legislation.govt.nz/act/local/1901/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33a519000782872a3aa4131f8bb3397b366a7242/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1901/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) · [Official version](https://www.legislation.govt.nz/act/local/1901/24/en/latest/) · [All legislation](../../../README.md)
 
 **1901 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93802f21820fabe4e283f247ed922ab8c8540b07/act/local/1901/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) | first version |  |
+| 7 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c703946ad5306c329ec6d80b32c2d0f6684afe39/act/local/1901/24-city-of-auckland-loans-consolidation-and-auckland-city-borrowing-acts-amendment.md) | first version |  |

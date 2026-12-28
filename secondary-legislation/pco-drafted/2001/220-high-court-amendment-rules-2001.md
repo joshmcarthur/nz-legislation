@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37ba94289026ae8f049985a18985423b4b9ac26b/secondary-legislation/pco-drafted/2001/220-high-court-amendment-rules-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a60be5edc8e57a767023864a99c7811a7e85b72/secondary-legislation/pco-drafted/2001/220-high-court-amendment-rules-2001.md) | first version |  |

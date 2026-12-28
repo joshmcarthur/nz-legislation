@@ -8,23 +8,23 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec6197f07b58b791f2eea1b09dc90ae0ff6f3d0/act/public/2010/130-taxation-gst-and-remedial-matters-act-2010.md) | first version |  |
+| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67fc0a6e4a9999ba26bef1fe4ec091d8f55cb519/act/public/2010/130-taxation-gst-and-remedial-matters-act-2010.md) | first version |  |
 
 ## What this law changed (16)
 
-- 21 December 2010: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/602091c7f97c43d2bcc5c637e0b314dc46307bbe))
-- 21 December 2010: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8af6d3bcfc959b91e0cdf27aaa2eb87a3371484e))
-- 21 December 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96528c810f6539986fd02a298021dc10107878cf))
-- 21 December 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/702d3412646f9f447d4d95485d09ce0f91ee457b))
-- 21 December 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/702d3412646f9f447d4d95485d09ce0f91ee457b))
-- 21 December 2010: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c27d7dc354adc0f0a45a7a87334385b1d69912e7))
-- 21 December 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48ab459ba3e10dfe77fca9c936e06b3fb0b9a2d9))
-- 21 December 2010: [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76bdc214e94f1c8ccf8d8f9dc2334ad2b4c9c88e))
-- 21 December 2010: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1285d76fca5c53cd39b8a74468d344fe933fafbd))
-- 1 April 2011: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d839e430f9f97382673883d84584f0173618a9c7))
-- 1 April 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa059e9b8763df36e25e58e0d694c96c23414b4c))
-- 1 April 2011: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb8fd844a1a7b9eb28b8718a07bcd8576d27c39d))
-- 1 April 2011: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abf28fd7554bf76ff07d0e75a1a32afa4925bf3a))
-- 1 April 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a203a6e8d71cecf58fa0bcb8a4f232a9576c7ea4))
-- 1 July 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ec6a3516172dd0e09d9249dc97355fa553ac9d1))
-- 15 July 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d48cd4b40c0601b83081463718c5bd13869a685))
+- 21 December 2010: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c52178221678b2446dd6ea5442da0058943555c))
+- 21 December 2010: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8884b20db698ae53ada446aa977ebf33ca4e57a1))
+- 21 December 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba11265be56fdb0d96ce6b43989e94df0c6fb6c2))
+- 21 December 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d4ddfadcc5fea4befe58b28ea4de2d68a3a2d8))
+- 21 December 2010: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d4ddfadcc5fea4befe58b28ea4de2d68a3a2d8))
+- 21 December 2010: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c213bfc4a8e8030a0202494e17e47bbcb91ce5c6))
+- 21 December 2010: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6acf5e892e273c8dfed60a442aa0625f9c95424a))
+- 21 December 2010: [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b9791ce374d47db928b4fa043de8360abdf749f))
+- 21 December 2010: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c78d3abfb673224e4c96b7403c56a47a8e26a0da))
+- 1 April 2011: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91fe0f411570b150a8a20440b319093049bca93d))
+- 1 April 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50bbf30202bc38f88b9e01ad46935fe35fb43f2e))
+- 1 April 2011: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca490f7264e4a03ad5a5d3f02e3cf357fac18efa))
+- 1 April 2011: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a36eaa326f08752b3c26e745a0f4201c614fa59a))
+- 1 April 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22990290ed81d59a2711bfe7df9967a62d6a16c8))
+- 1 July 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16cb5785ba81796ab8a084e98debfdc6ff5c93b9))
+- 15 July 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67cdd09ced7657815f35bfc03c5d3b83f1063f4c))

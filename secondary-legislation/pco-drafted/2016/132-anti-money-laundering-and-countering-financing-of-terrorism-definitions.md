@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1add0ef4310697121d87bede571443dc5d5aeee/secondary-legislation/pco-drafted/2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version |  |
+| 13 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6280e17fe46ddec3a2c5a5062a8c314c3617d41b/secondary-legislation/pco-drafted/2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) | first version |  |
 
 ## What this law changed (2)
 
-- 27 July 2016: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f924e1f859ab6490175bb5a9b84f26f25dc2bfb))
-- 27 July 2016: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2ba85fbd7a6e97583e15962baa56a5a3b58886))
+- 27 July 2016: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/156c7558420460ac561c66cb74bdf016c39886b9))
+- 27 July 2016: [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013](../../../secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3184157205ba2a4ad1421428d8e713d009c6998))

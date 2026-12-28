@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1911 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1911 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e27455420942a9bd77353510b540b4b314d8d91d/act/local/1911/38-tapanui-commonage-reserve-exchange-and-leasing-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e27455420942a9bd77353510b540b4b314d8d91d) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/106fbc50ce34a815a2ed4a9046936e21cb7dd771/act/local/1911/38-tapanui-commonage-reserve-exchange-and-leasing-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79557f0bc870719fb19898d568d437918dde02a0..1cf99b5725dae942834361928f1cbbfe2ae6574c) |
+| 3 September 2007 | [Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d770c0a2277d895947136e68b735632592e6eb7f/act/local/1911/38-tapanui-commonage-reserve-exchange-and-leasing-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d770c0a2277d895947136e68b735632592e6eb7f) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd9949906021723964dd406b2652796411553742/act/local/1911/38-tapanui-commonage-reserve-exchange-and-leasing-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c10fa158c2f0639f743955c8f2d43f945e76949..ad561b48dfcb9f6eafa84f15d7986200632ca104) |

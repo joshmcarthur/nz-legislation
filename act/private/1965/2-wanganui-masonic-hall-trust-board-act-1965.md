@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/232715bccc3cea6c2156cc36eba66ebc28250303/act/private/1965/2-wanganui-masonic-hall-trust-board-act-1965.md) | first version |  |
+| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4e23572027713566deaf74a1414aaafe356007b/act/private/1965/2-wanganui-masonic-hall-trust-board-act-1965.md) | first version |  |

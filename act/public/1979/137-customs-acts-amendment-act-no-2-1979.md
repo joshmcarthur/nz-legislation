@@ -1,6 +1,6 @@
 # Customs Acts Amendment Act (No. 2) 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15db1a10a62ca21f293f2a7fdf1feb94f390e1ed/137-customs-acts-amendment-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/137-customs-acts-amendment-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5b863504894e5b9307d8c1d5a9eaecc654f894a1/137-customs-acts-amendment-act-no-2-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/137-customs-acts-amendment-act-no-2-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/137/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 137** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50c70bd429b6b677042ec646e23128552e75c6c9/act/public/1979/137-customs-acts-amendment-act-no-2-1979.md) | first version |  |
+| 12 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98710d119584cbfb47f1f40a052e26bc2efffa8a/act/public/1979/137-customs-acts-amendment-act-no-2-1979.md) | first version |  |

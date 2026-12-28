@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/412e60742b26effce5ef2887a334181871a74ba4/secondary-legislation/pco-drafted/2026/145-education-and-training-western-institute-of-technology-at-taranaki-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ffb5cf58fc163abb1f5e63f1e5ffc63fe745f6e/secondary-legislation/pco-drafted/2026/145-education-and-training-western-institute-of-technology-at-taranaki-order-2026.md) | first version |  |

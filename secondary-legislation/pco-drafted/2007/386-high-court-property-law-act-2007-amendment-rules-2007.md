@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf191d2613f370d13df1024870234ba5b81796d8/secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md) | first version |  |
+| 21 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f5a9762fa803916048dddcdb24a9eebbf82e2aa/secondary-legislation/pco-drafted/2007/386-high-court-property-law-act-2007-amendment-rules-2007.md) | first version |  |

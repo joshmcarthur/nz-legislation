@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4197fa02f2cd5964ae6cf6677d9c6a2fd1bda53/secondary-legislation/pco-drafted/2018/253-court-of-appeal-civil-amendment-rules-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ca8fa96930a49848c5d1c87c9ed29b8fd1291d7/secondary-legislation/pco-drafted/2018/253-court-of-appeal-civil-amendment-rules-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2019: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae47287f910234a59c0b5d45b7e67f3ac651eccd))
+- 1 March 2019: [Court of Appeal (Civil) Rules 2005](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a69ce8086f5ec249225a2624ee23d6cbfe8278e))

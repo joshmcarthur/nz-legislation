@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 August 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 August 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d762e638bc54a4023537f8b6ff06e7eed407ace/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d762e638bc54a4023537f8b6ff06e7eed407ace) |  |
-| 12 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5b9bfe9ef0ce424e2b415aa638b630fe50ef2af/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fd42ea987e7f5d462f496ab26afe69fab8f18c59..c8cb9adb6cf9f7516f3bae0ff000245cfccc6ebf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14838b8c9d59e53cf33c5a068c48c42497f34a0b/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14838b8c9d59e53cf33c5a068c48c42497f34a0b) |  |
+| 12 August 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3c58acb49653773a8940c299143415b8751d5a/act/local/2004/2-wellington-city-council-te-aro-reclamation-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/018332b5724d56d261d6f652bcd8e2a8c9239bef..b3d9ad7494920a32a73328f0de2e79f9134ac10e) |

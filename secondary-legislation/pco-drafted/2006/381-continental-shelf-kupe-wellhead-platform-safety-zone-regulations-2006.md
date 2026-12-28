@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 15 December 2006 and 1 July 2013. The changes in that time show as one.
+> There is no text between 15 December 2006 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/93a2431628c6effd6d381366655ba2302adb40eb/secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93a2431628c6effd6d381366655ba2302adb40eb) |  |
-| 15 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b0e104cf868c0d71ccc1b41aaa96e1895181da4/secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f08be26c7e0ce89dd19fbedd19b34ce4454da5bf..e6e60421d86e04235dd678b461b9691b2c4d4eb8) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/776ff3c87da7a340cbddca657d4f5744b47a64b7/secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/776ff3c87da7a340cbddca657d4f5744b47a64b7) |  |
+| 15 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bd5fedb97f0f6fe7ad198a3318ea561bf73badd/secondary-legislation/pco-drafted/2006/381-continental-shelf-kupe-wellhead-platform-safety-zone-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83ccdc12b7498d9c3cabfce80d2dbad75041c97b..bb9bea4ff1dc60d7217af47d72583a7878d4c827) |

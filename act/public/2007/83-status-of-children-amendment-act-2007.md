@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1299bfb9a69318aff2b52ccc62b6915f20c45fb/act/public/2007/83-status-of-children-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b0dc5999b2b16ab06fb371aef078e9b8066f184/act/public/2007/83-status-of-children-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4377ed127b02fb62a093b3c686b1f0500671cb0a))
+- 20 September 2007: [Status of Children Act 1969](../../../act/public/1969/18-status-of-children-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716582d25aabddca9cb6a6053662739625a7ec07))

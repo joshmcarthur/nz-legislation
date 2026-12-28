@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 7 November 1913 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 November 1913 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [New Zealand University Amendment Act 1919](../../../act/public/1919/12-new-zealand-university-amendment-act-1919.md)<br>[Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/20360c1dfb1fe4b3d005c72051481dc766510a9b/act/local/1913/14-westport-public-parks-vesting-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/20360c1dfb1fe4b3d005c72051481dc766510a9b) |  |
-| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e842b441afd0452c989c00d1cb93339754dde7/act/local/1913/14-westport-public-parks-vesting-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ebd7b9a7e2b7eeb4927564291f52e881e7482449..8979e8822ecae7b272194df4beaf100423403ec4) |
+| 3 September 2007 | [New Zealand University Amendment Act 1919](../../../act/public/1919/12-new-zealand-university-amendment-act-1919.md)<br>[Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df9ae338cf493e4b6a3178c5290a01b1ff11450b/act/local/1913/14-westport-public-parks-vesting-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df9ae338cf493e4b6a3178c5290a01b1ff11450b) |  |
+| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9864bae3a1cd8a6e425ebfd9effe2b7210f8fa25/act/local/1913/14-westport-public-parks-vesting-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b714ff0b64c9e4b7533c57a1c5ac1f4884fb55fd..f2ac24d0ab3e96c2b89097899d75f6b03d406783) |

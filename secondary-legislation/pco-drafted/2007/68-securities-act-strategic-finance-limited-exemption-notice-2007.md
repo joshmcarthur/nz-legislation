@@ -1,6 +1,6 @@
 # Securities Act (Strategic Finance Limited) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82f075b2a4cda30aaf023c073d4ce7e1faa64a85/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6623eb6805cffb2895a2f3dd530dfa0a46f27b63/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/68/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/68** · Ended on 1 January 2013. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82f075b2a4cda30aaf023c073d4ce7e1faa64a85/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) | first version |  |
+| 1 January 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6623eb6805cffb2895a2f3dd530dfa0a46f27b63/68-securities-act-strategic-finance-limited-exemption-notice-2007.md) | first version |  |

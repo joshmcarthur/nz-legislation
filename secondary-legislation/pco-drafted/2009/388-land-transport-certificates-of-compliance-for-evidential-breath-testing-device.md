@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa535e0d11e72538552ee01fb9759a85ab2d2260/secondary-legislation/pco-drafted/2009/388-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |
+| 7 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3150c2766aadee36312c440ae1f39240bec9912c/secondary-legislation/pco-drafted/2009/388-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 8 December 1971 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 December 1971 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d352c692c7b005454c63c3b0d9ce3988a31f765a/act/public/1971/101-housing-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d352c692c7b005454c63c3b0d9ce3988a31f765a) |  |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e84d8f78952ea3225370c66ea4dbe74dce17dd13/act/public/1971/101-housing-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a115876258c7b5118d20399e5870bd821d9aa345..61bad77a311d91626b7d90d97f727c012cd72c44) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e4897ce066f0bdb7c4d6b531394064419861be/act/public/1971/101-housing-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40e4897ce066f0bdb7c4d6b531394064419861be) |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b652c8ebb1c4c89a2761cd15174c75e6c2276594/act/public/1971/101-housing-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7693a6cc6b82ac7cec11a7fad33aa84a9023cf5d..1ef87fe2ec9b4f242fb08a9ebb1595d8f6102633) |
 
 ## What this law changed (1)
 
-- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afbaa033e8784bb310b3f13d6f0c9cef0a957450))
+- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d41894c4ebd51b56c1675b3b84568ab7be19a29))

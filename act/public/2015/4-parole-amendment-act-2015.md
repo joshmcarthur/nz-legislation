@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c630f6956fc742e25b2b33a0e6d4be0191548cf/act/public/2015/4-parole-amendment-act-2015.md) | first version |  |
+| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/774eb92555cd2ca2bdd2c5576ab98d20a7f2f1ce/act/public/2015/4-parole-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 September 2015: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18a074c286b8aa10abc77c8e8dcf0a909ee4ee50))
+- 2 September 2015: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce5666e176ecccaf01242256b9c83f105135ec8f))

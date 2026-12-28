@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56ab60f57ff6f75538c0d796228b094ad5685aee/secondary-legislation/pco-drafted/2017/184-children-young-persons-and-their-families-amendment-rules-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a831aabb9d5662105228f90f91001b5e2942896/secondary-legislation/pco-drafted/2017/184-children-young-persons-and-their-families-amendment-rules-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2017: [Oranga Tamariki Rules 1989](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d95eb56c58562258542a2da1b208fe5499116c91))
+- 1 September 2017: [Oranga Tamariki Rules 1989](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee182ffdb5a03a738dea06680850ff7d9fa4650a))

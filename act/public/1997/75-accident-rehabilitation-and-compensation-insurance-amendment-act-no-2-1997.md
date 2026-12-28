@@ -1,6 +1,6 @@
 # Accident Rehabilitation and Compensation Insurance Amendment Act (No 2) 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5258f9d121b7248643f7139c34e0f69f05e84b9a/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f5b2f4d196e4e95a8d3c739c985bb617315b8ee/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/75/en/latest/) · [All legislation](../../../README.md)
 
 **1997 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ca8e98a8b1974878eddc206430cd6de4867a74e/act/public/1997/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) | first version |  |
+| 23 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01f5455f7de584538fdb8a5b71c3e7e97287ea15/act/public/1997/75-accident-rehabilitation-and-compensation-insurance-amendment-act-no-2-1997.md) | first version |  |

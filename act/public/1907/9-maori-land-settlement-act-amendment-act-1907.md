@@ -1,6 +1,6 @@
 # Maori Land Settlement Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3e6d9f48e1dfa35e7e34411e57ce7be61344fb6/9-maori-land-settlement-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/9-maori-land-settlement-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85fb5fdd7469640f28457dfeac8dd1610a1001e0/9-maori-land-settlement-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/9-maori-land-settlement-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/9/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38d9cfed9d1f201f4db74baa28f28876b541199b/act/public/1907/9-maori-land-settlement-act-amendment-act-1907.md) | first version |  |
+| 31 August 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96a36f0c1459f15cee60916a998dd56319979060/act/public/1907/9-maori-land-settlement-act-amendment-act-1907.md) | first version |  |

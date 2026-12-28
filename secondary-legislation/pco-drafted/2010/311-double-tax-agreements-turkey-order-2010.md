@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d57d47e60bc8e7c48693633e5e3ba133e1dfb749/secondary-legislation/pco-drafted/2010/311-double-tax-agreements-turkey-order-2010.md) | first version |  |
+| 13 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d124077908b869dffee733023821a00e0bb49332/secondary-legislation/pco-drafted/2010/311-double-tax-agreements-turkey-order-2010.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df490afd4bea17239122753ea68f5f0f41435248/secondary-legislation/pco-drafted/2025/84-climate-change-waitaki-district-council-exemption-order-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3832379c00d484877bb515ffa2ba6ea9cc9ca5df/secondary-legislation/pco-drafted/2025/84-climate-change-waitaki-district-council-exemption-order-2025.md) | first version |  |

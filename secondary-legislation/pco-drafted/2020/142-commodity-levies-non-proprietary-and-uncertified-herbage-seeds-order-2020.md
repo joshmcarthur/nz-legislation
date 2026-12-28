@@ -1,6 +1,6 @@
 # Commodity Levies (Non-proprietary and Uncertified Herbage Seeds) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/851bdf8b484934cadc203331fc90116198316c29/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/86a44d6434b0d62e696394a51b2f7d5b0db5f8dc/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/142/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/142** · Ended on 8 December 2026. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/851bdf8b484934cadc203331fc90116198316c29/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) | first version |  |
+| 8 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86a44d6434b0d62e696394a51b2f7d5b0db5f8dc/142-commodity-levies-non-proprietary-and-uncertified-herbage-seeds-order-2020.md) | first version |  |

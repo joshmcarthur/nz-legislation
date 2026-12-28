@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdd849174efbfb6a28c15ea8281ab13cb9a507a0/secondary-legislation/pco-drafted/2007/43-energy-efficiency-energy-using-products-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2dc76f68f31f82171f697778261552d3acc234f/secondary-legislation/pco-drafted/2007/43-energy-efficiency-energy-using-products-amendment-regulations-2007.md) | first version |  |

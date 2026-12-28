@@ -1,6 +1,6 @@
 # Local Government (Infrastructure Auckland Deed Amendment) Order 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28dc9e98c17e05bb026cf98fed28e4d3dc375d0a/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/129143ecb808e0cfceea702eb045ebb9543754f4/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/90/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/90** · Ended on 6 November 2008. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28dc9e98c17e05bb026cf98fed28e4d3dc375d0a/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/129143ecb808e0cfceea702eb045ebb9543754f4/90-local-government-infrastructure-auckland-deed-amendment-order-2002.md) | first version |  |

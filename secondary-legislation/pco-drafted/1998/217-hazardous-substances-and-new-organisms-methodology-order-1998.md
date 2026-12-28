@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 July 1998 and 1 July 2011. The changes in that time show as one.
+> There is no text between 29 July 1998 and 1 July 2011, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Environmental Protection Authority Act 2011](../../../act/public/2011/14-environmental-protection-authority-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4807c46bb0c506d78974b525b815d388e30dc5f2/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4807c46bb0c506d78974b525b815d388e30dc5f2) |  |
-| 29 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/731439c09974a1120b0159a2db6582cb9446a0f9/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4bbaea815d6e0c6f32b4a5fd914fda6911463d69..19c0a37387cf93bf6d9d6fa5c7eb23e7b6cc3bc2) |
+| 1 July 2011 | [Environmental Protection Authority Act 2011](../../../act/public/2011/14-environmental-protection-authority-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b5576a8c7662ca9fa6fbacd240d66c472acb739/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3b5576a8c7662ca9fa6fbacd240d66c472acb739) |  |
+| 29 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb51168a83774abdb66c2697b4e04f3f9c2a4ca3/secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/da9dc985262df4f0c6a1d9e2429af7805298eeef..7d2e93ced1d4b4b379160b14a7e4e46d7cee5a09) |

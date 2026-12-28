@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 July 2005 and 15 June 2018. The changes in that time show as one.
+> There is no text between 1 July 2005 and 15 June 2018, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 June 2018 | [Maritime Transport Amendment Act 2017](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a609666d0d16fd364e9eeb899eecf45e6a453d6/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a609666d0d16fd364e9eeb899eecf45e6a453d6) |  |
-| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9cfdb0b9fa52b96c5c3b5c9ef6d662ca2234718/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29b10036ac48385cc2dc12ee2c68d014d2071300..5d27fc0e5ace2cbc2fd77deca9a285022c51f7e7) |
+| 15 June 2018 | [Maritime Transport Amendment Act 2017](../../../act/public/2017/48-maritime-transport-amendment-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8908fe003ad18d224578853e2477217602de3f46/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8908fe003ad18d224578853e2477217602de3f46) |  |
+| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/296abf0434db51ab42ee09671b82c12404eebffd/secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/588c3911d2e9aff55e995c9f9aa703744b79f6fd..31bca5ce913a76e115a5dfbc5e1d89ced28d40e8) |

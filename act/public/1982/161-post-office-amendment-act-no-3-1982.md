@@ -1,6 +1,6 @@
 # Post Office Amendment Act (No 3) 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a997f1bef042046cbe5362c0718c90317379b5f/161-post-office-amendment-act-no-3-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/161-post-office-amendment-act-no-3-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/161/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b31e2018c7c62ec135947b871062b1e42ef0298/161-post-office-amendment-act-no-3-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/161-post-office-amendment-act-no-3-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/161/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 161** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f919c9d44b8ae53a789c5405795d8cea5a0b2a3/act/public/1982/161-post-office-amendment-act-no-3-1982.md) | first version |  |
+| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d3053dae07706568b7821da186fccd5132f35dd/act/public/1982/161-post-office-amendment-act-no-3-1982.md) | first version |  |

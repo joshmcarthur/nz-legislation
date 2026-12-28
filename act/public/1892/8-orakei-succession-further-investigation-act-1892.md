@@ -1,6 +1,6 @@
 # Orakei Succession Further Investigation Act 1892
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/db6e1c095b16db3093e8f2901599fdcd21b6b949/8-orakei-succession-further-investigation-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/8-orakei-succession-further-investigation-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d6eb9838978a57232203f598056482cfd7cf2aa/8-orakei-succession-further-investigation-act-1892.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1892/8-orakei-succession-further-investigation-act-1892.md) · [Official version](https://www.legislation.govt.nz/act/public/1892/8/en/latest/) · [All legislation](../../../README.md)
 
 **1892 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ec4f326e76ef80fecbe5c0e3560c40bfa89624/act/public/1892/8-orakei-succession-further-investigation-act-1892.md) | first version |  |
+| 31 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/988ab4bb450e8f5f6a10b2d4af9c62c6ce8587bd/act/public/1892/8-orakei-succession-further-investigation-act-1892.md) | first version |  |

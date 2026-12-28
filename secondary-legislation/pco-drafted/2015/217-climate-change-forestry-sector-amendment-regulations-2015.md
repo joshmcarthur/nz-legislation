@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31455bf2728ed5b164871cada14a2d2ac959b4bb/secondary-legislation/pco-drafted/2015/217-climate-change-forestry-sector-amendment-regulations-2015.md) | first version |  |
+| 21 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e8999c67ca5052a5ea742e7755fe2511e6fa734/secondary-legislation/pco-drafted/2015/217-climate-change-forestry-sector-amendment-regulations-2015.md) | first version |  |

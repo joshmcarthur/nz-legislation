@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 29 July 1995 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 July 1995 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b22c2149231a858cc7e7bed6e23e4a96b7e8a2cd/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b22c2149231a858cc7e7bed6e23e4a96b7e8a2cd) |  |
-| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5de6d9e58f4eac0589ed9a482fabaae249c2ebfc/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb4e5f3c06f57280af9ac0647bb71887d6dec1cb..45ce05e866ec67da3e7bd107310a87f6e047ebbc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d438af2a954861c7f3cafe88cbc48c22ac8e8ec/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d438af2a954861c7f3cafe88cbc48c22ac8e8ec) |  |
+| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9e72151076c759e09a9337b5e8a76fedcd9302/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fa1d22150dad1bbcf71787b20a54e436e9b5290..377ae87d0c944c98cbbc84685518483f27954cd3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c5ed8b7aad6792a29f500a6be2a82cadd78f672))
+- 3 September 2007: [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ebaa5b81d61d04b37777773baf937c181da7c06))

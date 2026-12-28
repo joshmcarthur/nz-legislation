@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c44956441cfacd6b1329516523b3cc122acbf2/secondary-legislation/pco-drafted/1993/177-health-reform-transferees-order-1993.md) | first version |  |
+| 23 June 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6ccba98050e6e163dd17cb5b682ffb6f479e6c/secondary-legislation/pco-drafted/1993/177-health-reform-transferees-order-1993.md) | first version |  |

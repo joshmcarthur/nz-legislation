@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc41b66d2a2b55cd82eae019c54fd44bf54b5131/secondary-legislation/pco-drafted/2005/100-family-proceedings-amendment-rules-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26a63eaa2f3460a385f72b57e5678cd84f599ce6/secondary-legislation/pco-drafted/2005/100-family-proceedings-amendment-rules-2005.md) | first version |  |

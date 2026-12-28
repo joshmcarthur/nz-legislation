@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2e570336e26a45347ae35c1a3fc688a57e0510c/secondary-legislation/pco-drafted/1997/72-social-welfare-reciprocity-with-canada-amendment-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28c9cc159dd7f8c73eb71b04f0e4f4e0ed35cd86/secondary-legislation/pco-drafted/1997/72-social-welfare-reciprocity-with-canada-amendment-order-1997.md) | first version |  |

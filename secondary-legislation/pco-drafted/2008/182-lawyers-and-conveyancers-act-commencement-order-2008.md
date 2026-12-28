@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20dffaa73083e130b5621875d5b02b7741b8223/secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md) | first version |  |
+| 30 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d28ead0d9ee19e05c9942ddcdae8a619c224877/secondary-legislation/pco-drafted/2008/182-lawyers-and-conveyancers-act-commencement-order-2008.md) | first version |  |

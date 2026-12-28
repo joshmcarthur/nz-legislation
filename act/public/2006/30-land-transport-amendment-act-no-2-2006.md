@@ -6,15 +6,15 @@
 
 ## 4 versions
 
-> There is no text between 27 June 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 June 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2009 | [Land Transport Amendment Act 2009](../../../act/public/2009/17-land-transport-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dddf3f0aa77519f74b3953950957e8a96605c94/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8dddf3f0aa77519f74b3953950957e8a96605c94) |  |
-| 1 August 2008 | [Land Transport Management Amendment Act 2008](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f71db5a1708cafae9392b1961f7e0d41a8f6d2c7/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f71db5a1708cafae9392b1961f7e0d41a8f6d2c7) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e68b2fc979c335d64e3de2a3f1648df7ca09d4a..68445a2e2ec17343a20dec7dfacd29f106561561) |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed501cd50c0b6f043dd60aea244a2986b12aa1be/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed501cd50c0b6f043dd60aea244a2986b12aa1be) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/311cf8253e82a8e52dc323d9f61926ee088cf0ee..68445a2e2ec17343a20dec7dfacd29f106561561) |
-| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f995db65fb346c65e9e9b03f5eda9119298a9dbd/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe05c377726e8a8bce5726f8d7b8b737b04a9c53..68445a2e2ec17343a20dec7dfacd29f106561561) |
+| 29 June 2009 | [Land Transport Amendment Act 2009](../../../act/public/2009/17-land-transport-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae9a1bc6521057b9b770731f67d7d06f0132c360/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae9a1bc6521057b9b770731f67d7d06f0132c360) |  |
+| 1 August 2008 | [Land Transport Management Amendment Act 2008](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ebde97646ebd9d568070b16b5dc3b9ea1262362/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ebde97646ebd9d568070b16b5dc3b9ea1262362) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aab0971535367fb22c090bbaef8851652dacaedb..3459f2352416345b68ec0403d256efad2bb3c01c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b61f023eb88f275ea894137cc2e85fada23c4492/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b61f023eb88f275ea894137cc2e85fada23c4492) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c14243cc69943d4467b8682127f582c30e788d5b..3459f2352416345b68ec0403d256efad2bb3c01c) |
+| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7323a2b3541c96caa41d6f704faf5bb55d772a58/act/public/2006/30-land-transport-amendment-act-no-2-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60ca974ac32f50e42d1292f06d6a77551e0c5056..3459f2352416345b68ec0403d256efad2bb3c01c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10793173dc10743490a9cf9e422c92a7146cb106))
+- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7314b163493044df6a08f4684cbdb5dd3966004b))

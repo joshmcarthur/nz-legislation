@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d27fec3b600d8103f3f2e6d742e44a244b4d7a7c/act/public/2019/26-district-court-district-court-judges-amendment-act-2019.md) | first version |  |
+| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e42138ea4e7b050609efb249cdfc83287d27d08e/act/public/2019/26-district-court-district-court-judges-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2019: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d4134a2f558edc2bf2e4757a660228fa7a6bd88))
+- 6 June 2019: [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9962305ca095a61a2b5e72e6a5eb5080c2e21f39))

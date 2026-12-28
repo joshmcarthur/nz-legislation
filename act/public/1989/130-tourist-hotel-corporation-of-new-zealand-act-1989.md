@@ -1,6 +1,6 @@
 # Tourist Hotel Corporation of New Zealand Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3b7ac2eeb1757e293533b39503c741f13f7de238/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/130/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2bc0017f9ea99806c21e136d8b54dc8deec8a040/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/130/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 130** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b7ac2eeb1757e293533b39503c741f13f7de238/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bc0017f9ea99806c21e136d8b54dc8deec8a040/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) | first version |  |
 
 ## What this law changed (5)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83dad52cb931f1a5cd31da2b3d0c517e72abcf69))
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83dad52cb931f1a5cd31da2b3d0c517e72abcf69))
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348cd8c638be5910269a627e3aaaf28100fe82cd))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))
-- 7 July 2010: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26c645528a67a136e93902386475c2002658a94f))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d095aeb88628a75b3ac03514f347453b93b7f3d4))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d095aeb88628a75b3ac03514f347453b93b7f3d4))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c813d6c2a171ad27e5c10c3b8142010f274f129))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b0a2e325207c744fab553131cc576ebd93b208))
+- 7 July 2010: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56b460928cdb78005054134e784b0d52b5c4ea0c))

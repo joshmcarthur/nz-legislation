@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8523c70c774356587bc3924a790d6cb575b431c9/act/public/2010/67-immigration-advisers-licensing-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bd8ed7ff761fb2fa0f1af6c4178b6b189321cc6/act/public/2010/67-immigration-advisers-licensing-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/059bf41ef9f2fe8142f38dca770a90ebc8ac0b6b))
+- 7 July 2010: [Immigration Advisers Licensing Act 2007](../../../act/public/2007/15-immigration-advisers-licensing-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a2394bc3006921cc6bc77275c891a57929d35ab))

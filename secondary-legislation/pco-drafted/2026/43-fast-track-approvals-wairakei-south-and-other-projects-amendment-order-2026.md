@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a7a4c049afd074b049318d4e3d21c80d405b36c/secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md) | first version |  |
+| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1e470542778b7c01e81ce251717baa3669db749/secondary-legislation/pco-drafted/2026/43-fast-track-approvals-wairakei-south-and-other-projects-amendment-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 March 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e9c6d6dd65adf94537ec4bfc989759dc8737da9))
+- 13 March 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/728ea716a1ed1d4fbf16076817ac8064746337ad))

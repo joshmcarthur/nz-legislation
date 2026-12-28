@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 October 2006 and 20 June 2008. The changes in that time show as one.
+> There is no text between 24 October 2006 and 20 June 2008, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b93a72e6ab620645adfbf08e3f159866d80210b1/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b93a72e6ab620645adfbf08e3f159866d80210b1) |  |
-| 24 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5da02376f393974aa98298b6a67da00640c80d42/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fd7d939b588104736a8e1f51e0751048b561cb8..5c08a484f036e4546dfe6b7cd9b9336dffebf7c0) |
+| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ca3619980fd2f5e98ecc88e99aa44f63fc3c347/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ca3619980fd2f5e98ecc88e99aa44f63fc3c347) |  |
+| 24 October 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8baad46e6629483361371518dd683c46643d2e8/act/private/2006/4-southland-agricultural-and-pastoral-association-empowering-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb1cd0c7c71632d1e1ca7ef028d278a244bb001b..4ec4187a46b4c9971a277f0a5faaff989fba0fe0) |

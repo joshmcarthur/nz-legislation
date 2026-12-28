@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b632c3cb88a8e213ee179404ee7c053ff1638fd3/secondary-legislation/pco-drafted/2010/478-community-work-centre-annex-road-christchurch-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7253f7dad732b6542042ade0a0f54fe7881be3f/secondary-legislation/pco-drafted/2010/478-community-work-centre-annex-road-christchurch-notice-2010.md) | first version |  |

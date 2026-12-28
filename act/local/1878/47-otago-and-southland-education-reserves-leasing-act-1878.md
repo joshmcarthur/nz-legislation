@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 November 1878 and 3 September 2007. The changes in that time show as one.
+> There is no text between 1 November 1878 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f54a8bd08ea8e8797ef2cc26a989b6aaa1cfa47/act/local/1878/47-otago-and-southland-education-reserves-leasing-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f54a8bd08ea8e8797ef2cc26a989b6aaa1cfa47) |  |
-| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5243a997ecc0130f36d8c1702f8a393bb70606a/act/local/1878/47-otago-and-southland-education-reserves-leasing-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/18ff85cdae544eb1ed0aa6027512bc27d3ebc718..a6a07378c1ece07d29394999c116e7592de4a5ca) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7568df73944dc17de318b482ecf552a184dcf584/act/local/1878/47-otago-and-southland-education-reserves-leasing-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7568df73944dc17de318b482ecf552a184dcf584) |  |
+| 1 November 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ee27e74aafced2355f8f2407d0e3aad7514a001/act/local/1878/47-otago-and-southland-education-reserves-leasing-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/375f268f20c2e48a480aef5f59868d910a9b6e87..b5d6a228bbb1d56acea7227ddd3d89a27b3972a0) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 April 2002 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07a7cddbe3440e8941ff04dc36f266719bc142ca/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) | first version |  |
+| 22 April 2002 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ead151a3ed4af185f4f30f7756fb8ef1e579c3d/secondary-legislation/pco-drafted/2002/104-extradition-republic-of-korea-order-2002.md) | first version |  |

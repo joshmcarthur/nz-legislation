@@ -1,6 +1,6 @@
 # Wanganui Gas Company’s Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9104945b825badb9b7718ae7dd6e68aa7b35d33/45-wanganui-gas-companys-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/45-wanganui-gas-companys-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d1184a24bc9d175ee13142d3182bbb4b0834b50/45-wanganui-gas-companys-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1877/45-wanganui-gas-companys-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/local/1877/45/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cff55b415e533f0cdf300f8dbe12465997cf713/act/local/1877/45-wanganui-gas-companys-act-1877.md) | first version |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0245a0a5e92f33e36cbf863c5ad3f4e313ad5531/act/local/1877/45-wanganui-gas-companys-act-1877.md) | first version |  |

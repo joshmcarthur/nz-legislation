@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65cbda341eafa172d4ef88525ea3b7e76e073f03/act/public/1970/127-queen-elizabeth-the-second-technicians-study-award-act-1970.md) | first version |  |
+| 1 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee67b940c403442f2031607ec27d27bf0f7deeb0/act/public/1970/127-queen-elizabeth-the-second-technicians-study-award-act-1970.md) | first version |  |

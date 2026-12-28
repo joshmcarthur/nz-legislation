@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4600b765bdf919eb7e065f84ca08f8b02ce455b8/act/public/2022/11-commerce-amendment-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4600b765bdf919eb7e065f84ca08f8b02ce455b8) |  |
-| 5 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4d832b2c36c51b61f2a90bc69ff14f2f53b448d/act/public/2022/11-commerce-amendment-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c6ae9637223181940fe9a430f30c10cf195f726..b2f3524fe0c2b49b89a012d97319ba426fd35155) |
+| 5 April 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00e02b82a1305aa7850a3c8d5eed7886d2a2fe04/act/public/2022/11-commerce-amendment-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00e02b82a1305aa7850a3c8d5eed7886d2a2fe04) |  |
+| 5 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/660f7498d4d7653c05483a6321d9049d1db9d7e5/act/public/2022/11-commerce-amendment-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0c1f51d9a8723e63929656d056b5362974c06d8..e551d4060aca6fcca3f031f33a442667dbaaa9bf) |
 
 ## What this law changed (7)
 
-- 6 April 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7a6565abaaff156a5c59bf08e50367ad24d7718))
-- 5 May 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b23b42d5c411a1b5ee34f5f86983cf2c5f0ba05a))
-- 5 May 2022: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c04eca059e27342bb087acc29e2f8e6d484b61a))
-- 5 May 2022: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c38e135011cc84eb074d516c5e2a1f30d4018ba))
-- 5 May 2022: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/216f0f24f060649cca06bc6ab14f0bab7a56e407))
-- 5 October 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/318c752773cffd2c7de1cb7c3a3bd5c564e0f5aa))
-- 5 April 2023: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c469aeb57e50a539c7a38c605ce1d3a2dcbf575))
+- 6 April 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b08d7bb38d0e4f8e316311282c27d3a7c05c8baa))
+- 5 May 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33a31d3a4f83346d05208926fbb8bbac480f9084))
+- 5 May 2022: [Fair Trading Act 1986](../../../act/public/1986/121-fair-trading-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d480e60ca2ffe92b248be78d19c26b9d3aae41a4))
+- 5 May 2022: [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aa0f633df21f6ef58c615923e6ff297b7456ec1))
+- 5 May 2022: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4b7a1e82598a576e929c747ead30aca93ee9266))
+- 5 October 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e1262b5327a846ce2566775a8e55263578fffa7))
+- 5 April 2023: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecbf84cb25c9c247e42e0ad4d35e4577708f268b))

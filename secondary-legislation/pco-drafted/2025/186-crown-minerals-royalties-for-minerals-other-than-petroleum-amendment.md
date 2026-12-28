@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7c84e2ee5b916ce0837ef0ad46cdff8ddbde2e5/secondary-legislation/pco-drafted/2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64dd98db83affb07d25cd5f94788a24d79bb4cd3/secondary-legislation/pco-drafted/2025/186-crown-minerals-royalties-for-minerals-other-than-petroleum-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2025: [Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a93c48c24dbcd87b10cce73900ae29aeda4c6708))
+- 25 September 2025: [Crown Minerals (Royalties for Minerals Other than Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/206-crown-minerals-royalties-for-minerals-other-than-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e46bc69a108ccfe9119315698073f2ed07d5a6f0))

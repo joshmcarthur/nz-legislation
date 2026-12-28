@@ -1,6 +1,6 @@
 # Slaughtering and Inspection Amendment Act 1930
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a9691744d2f9a3a15af95564ee98e37bd6534b1e/27-slaughtering-and-inspection-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/27-slaughtering-and-inspection-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1fd1cdc368ada20fad5f327acaf0c11cbe4b9f91/27-slaughtering-and-inspection-amendment-act-1930.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1930/27-slaughtering-and-inspection-amendment-act-1930.md) · [Official version](https://www.legislation.govt.nz/act/public/1930/27/en/latest/) · [All legislation](../../../README.md)
 
 **1930 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3038f2c00f37d4c580906dc9c597280818f029cd/act/public/1930/27-slaughtering-and-inspection-amendment-act-1930.md) | first version |  |
+| 25 October 1930 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/052913004b3eeb159f7c226b382897e9ba446e3e/act/public/1930/27-slaughtering-and-inspection-amendment-act-1930.md) | first version |  |

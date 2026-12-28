@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f341a83bca306ba950dfb66224dab6b7c0aded6/secondary-legislation/pco-drafted/2024/275-land-transfer-amendment-regulations-2024.md) | first version |  |
+| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565886ae4ee42024fafa3d2a267526a62dda209a/secondary-legislation/pco-drafted/2024/275-land-transfer-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2025: [Land Transfer Regulations 2018](../../../secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b23ef800358999fe64c4dc911386a8a4fe81b358))
+- 3 February 2025: [Land Transfer Regulations 2018](../../../secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3608ecce4e5bd9b8fe85c04176ebf08e422ad2a))

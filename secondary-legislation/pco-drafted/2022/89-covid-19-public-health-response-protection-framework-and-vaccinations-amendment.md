@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Protection Framework and Vaccinations) Amendment Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94ea5aaca7048edc078c9364913f2596daf174a6/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff28b320e1c6bd6a0f6bb9834a1646467c53bdae/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/89/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/89** · Ended on 26 September 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94ea5aaca7048edc078c9364913f2596daf174a6/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) | first version |  |
+| 26 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff28b320e1c6bd6a0f6bb9834a1646467c53bdae/89-covid-19-public-health-response-protection-framework-and-vaccinations-amendment.md) | first version |  |

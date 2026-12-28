@@ -1,6 +1,6 @@
 # Legitimation Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19e3fbc502b12792b57964fcb78a1ec0e643bf80/28-legitimation-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/28-legitimation-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58bc55b4a09ff39850ff89b4932afc937eb2e85c/28-legitimation-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/28-legitimation-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/28/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/588571e4bc8f97c8eaa1c9299ba4c20c00587b78/act/public/1894/28-legitimation-act-1894.md) | first version |  |
+| 18 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ce4bc7465371525bf0d19da4b7294e31caf3096/act/public/1894/28-legitimation-act-1894.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e6c89d5e9c28ddc9405e008c2e1db41214d2ba4/act/public/2002/53-animal-welfare-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e6c89d5e9c28ddc9405e008c2e1db41214d2ba4) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00598298a69c754e98fe2de63a5086a2c3d5fc01/act/public/2002/53-animal-welfare-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58f10255c5c427b340133ce80be0d1adb0bc3ca5..291b0a8c7a30796b1ad96a4624b9b149397cb554) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/277a33687cf910af2862db8b41f6ae1b4c35fabe/act/public/2002/53-animal-welfare-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/277a33687cf910af2862db8b41f6ae1b4c35fabe) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afc688347694f3d58a5cc020335bbf0417e3aceb/act/public/2002/53-animal-welfare-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6332bb47b6bf6219e5ae1580ef1c662b521a49c8..cfd28ac9e5d26cd6dbf3b49a13f670008d37d502) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08a8b53351b8f89667e823ef238bf1ae006e6874))
+- 3 September 2007: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244b2bf9bfb65d1ffb957aef3d3d9e1cb25201a5))

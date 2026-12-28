@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4aa456c19bc49bf884421b9639afa14edfe54a99/secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md) | first version |  |
+| 26 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67d0d9377bbc3ca4971345cdfb726a589f0ed447/secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6b44cc3f929c555688e7247b308189fdeaa347))
+- 1 July 2010: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bebc8cb7813e0c03c091d8953e606d367e8cc522))

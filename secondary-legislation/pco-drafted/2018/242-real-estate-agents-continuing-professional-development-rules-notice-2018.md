@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d51fb875f56f17414f91c4be96902fe3bf065346/secondary-legislation/pco-drafted/2018/242-real-estate-agents-continuing-professional-development-rules-notice-2018.md) | first version |  |
+| 28 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b2597c7a82b8586fbd0ef05ba0e4adffeecfe39/secondary-legislation/pco-drafted/2018/242-real-estate-agents-continuing-professional-development-rules-notice-2018.md) | first version |  |

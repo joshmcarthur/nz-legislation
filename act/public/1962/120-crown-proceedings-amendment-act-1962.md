@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 1962 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 1962 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e40412f7c09ce3ce643d08c6812726bd27e75e03/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e40412f7c09ce3ce643d08c6812726bd27e75e03) |  |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/786667f71b6a567ccbe22361be87081e877471f7/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49c7e6c6b0cb5b3ae18e0b7e35e014230800c7aa..87d60a6a82e9820ccfb144e4cb78122cd42b7d30) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72925527245a4ddef6c69bffcbcc7eeb803612a4/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72925527245a4ddef6c69bffcbcc7eeb803612a4) |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b07b3993ca418bfd9da543b0142c606ae9ea4c0/act/public/1962/120-crown-proceedings-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3cd435a1655623f0294cd826730850ebf386674e..214ee950832de424cb04bad8d452a7879e963bb3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3717188fdfbfab3c7d69e3a3b8adf13aefe9b1f9))
+- 3 September 2007: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b7b937fc5f12d1ccf5005cca65d69b5a95d3bf5))

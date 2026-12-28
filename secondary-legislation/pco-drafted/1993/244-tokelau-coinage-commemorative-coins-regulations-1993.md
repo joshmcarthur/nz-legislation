@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/001a6bb1208d7809c43916a8abedb733c8d05344/secondary-legislation/pco-drafted/1993/244-tokelau-coinage-commemorative-coins-regulations-1993.md) | first version |  |
+| 7 April 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efbb2f49fb45abc2dca86d864249b0859a6a3a60/secondary-legislation/pco-drafted/1993/244-tokelau-coinage-commemorative-coins-regulations-1993.md) | first version |  |

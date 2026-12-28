@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 November 1901 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 November 1901 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/95203cbf40333a7bc8f134a90e3a0f63ff27195b/act/public/1901/51-westland-and-nelson-coalfields-administration-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95203cbf40333a7bc8f134a90e3a0f63ff27195b) |  |
-| 8 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55a0c20af6a649ddf247435acff4a22389ccc5ae/act/public/1901/51-westland-and-nelson-coalfields-administration-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a4710f4c14c53230be1006767b9b94f802f60cc8..79e5b7b2b986dd2e2aad6ca7092908c874311e18) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cd4667a31273ddc8577934778739243b37ac83d/act/public/1901/51-westland-and-nelson-coalfields-administration-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd4667a31273ddc8577934778739243b37ac83d) |  |
+| 8 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fd1973109c1629555589cbadea1fc4a82bac4c9/act/public/1901/51-westland-and-nelson-coalfields-administration-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d06e10f8874b5724c54cf8d34502d50889e44db7..b0ed5a44b0f46746b03f9f4d886793cd6b7e0d67) |

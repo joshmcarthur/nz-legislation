@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75289302d632c12563d1c9e159124085b42e3aab/secondary-legislation/pco-drafted/1976/194-admiralty-act-commencement-order-1976.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca277c6924532b77868d730d88bf1a3b5e0fbaa/secondary-legislation/pco-drafted/1976/194-admiralty-act-commencement-order-1976.md) | first version |  |

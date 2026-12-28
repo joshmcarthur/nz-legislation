@@ -1,6 +1,6 @@
 # Patents Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1337cbe1a89cdc926c355033ae704bdfcf233354/89-patents-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/89-patents-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56ec80371405479a22bdba79906a8b71e0743b90/89-patents-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/89-patents-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/89/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ef91708509566b0642bc095045d306b22504b57/act/public/1870/89-patents-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5631518426edb5574471cc5bba7211f90c0f9720/act/public/1870/89-patents-act-1870.md) | first version |  |

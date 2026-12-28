@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b5e1325175f0e5ad47167bb3f1d1682b1889bbd/secondary-legislation/pco-drafted/2003/385-resource-management-infringement-offences-amendment-regulations-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d84d539761254285b63c2524816d9752cd066a5a/secondary-legislation/pco-drafted/2003/385-resource-management-infringement-offences-amendment-regulations-2003.md) | first version |  |

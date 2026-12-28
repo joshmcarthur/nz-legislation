@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e42589878ba383a5457e6af6204474522a32adb/act/local/1955/10-wellington-harbour-reclamation-act-1955.md) | first version |  |
+| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d6515185bfd7796919a4df216fc493023cd7749/act/local/1955/10-wellington-harbour-reclamation-act-1955.md) | first version |  |

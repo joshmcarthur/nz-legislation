@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 5 October 1956 and 13 September 2014. The changes in that time show as one.
+> There is no text between 5 October 1956 and 13 September 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2014 | [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b81ec1765796588668ae91e30f502be72ee1fd67/secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b81ec1765796588668ae91e30f502be72ee1fd67) |  |
-| 5 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/673c7bfc6b430d0d15d3991ac24bc0c40a5dcfcf/secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4eabd1355ff19bf405a7b74af6640e535a34f8c4..cc608b952af5cf2426def34550ff3d2ff1833c80) |
+| 13 September 2014 | [Patents Act 2013](../../../act/public/2013/68-patents-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6de00ef5a39dfd184fe52d24e644ad98c2b770/secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa6de00ef5a39dfd184fe52d24e644ad98c2b770) |  |
+| 5 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fc130dfb3bafb016d9b27ce8c5d887a1ebeff65/secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69bf6b98834418df38fa4364c37ea3b728ec5495..d26ba4059a669cfdc159a0bc5eadef0f5d9927a2) |

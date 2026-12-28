@@ -1,6 +1,6 @@
 # Canterbury Earthquake (Local Government Act 2002) Order 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7281ab9354ff1fb963452d606c661f8baa50d0c0/219-canterbury-earthquake-local-government-act-2002-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/219-canterbury-earthquake-local-government-act-2002-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/219/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a32580adfa16e6f876b08bda750157f535a50405/219-canterbury-earthquake-local-government-act-2002-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/219-canterbury-earthquake-local-government-act-2002-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/219/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/219** · Ended on 19 April 2016. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7281ab9354ff1fb963452d606c661f8baa50d0c0/219-canterbury-earthquake-local-government-act-2002-order-2011.md) | first version |  |
+| 19 April 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a32580adfa16e6f876b08bda750157f535a50405/219-canterbury-earthquake-local-government-act-2002-order-2011.md) | first version |  |

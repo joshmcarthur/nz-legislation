@@ -6,15 +6,15 @@
 
 ## 3 versions
 
-> There is no text between 24 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/759d914a6dc4f0af89ec0eafe05c281cb418900f/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/759d914a6dc4f0af89ec0eafe05c281cb418900f) |  |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/533b45eaa0f13ca682bfe5561e1e898ef2606d96/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/533b45eaa0f13ca682bfe5561e1e898ef2606d96) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b9312e4b099d7b3e64bf2eae754183daa208d6eb..7b1020a3924f9d44e561ee416ab9ed25d9759fec) |
-| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1f8c0c74d3eb64c14d81f236521da15545efbe/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb2ddf93f8029c7ff8489df526440298de0a60b1..7b1020a3924f9d44e561ee416ab9ed25d9759fec) |
+| 1 April 2008 | [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f39f852000a1d6be604e445303f94d9c774a56b4/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f39f852000a1d6be604e445303f94d9c774a56b4) |  |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d732536cbd055428dcc008d270f43ffebf690052/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d732536cbd055428dcc008d270f43ffebf690052) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/450940de69f67e1ee9fac9c718243d430a8db90b..25ed823c12530857dcd8dd08f2459754216afc36) |
+| 24 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a0779b9a5a08997b45eacb7a866be36e1aefe97/act/public/1999/65-state-owned-enterprises-meteorological-service-of-new-zealand-limited-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/540e1c298899bac6da7fc3ded5e8b5ad89b68edc..25ed823c12530857dcd8dd08f2459754216afc36) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3a1183906d0ebdab9306c24977c1d2daa709689))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/656d915792721c20e36a6754b2cbbb67e8ee4123))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b0a2e325207c744fab553131cc576ebd93b208))

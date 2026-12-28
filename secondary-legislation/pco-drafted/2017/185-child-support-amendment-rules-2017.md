@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdd803b0b0a8210f8b2ae3949bd9b96ede4dd6be/secondary-legislation/pco-drafted/2017/185-child-support-amendment-rules-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82e4da5db74f5696a51eb7a9b34f9aea5263fa37/secondary-legislation/pco-drafted/2017/185-child-support-amendment-rules-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2017: [Child Support Rules 1992](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca52a67119146de009e161a24fb03e9eadb60890))
+- 1 September 2017: [Child Support Rules 1992](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/087ece4b0b3dbdb5ad98f2ae3c419e164bde438d))

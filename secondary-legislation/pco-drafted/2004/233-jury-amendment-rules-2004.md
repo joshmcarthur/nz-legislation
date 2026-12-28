@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dc856e594505594ff0fc1969f2bf143b55991a8/secondary-legislation/pco-drafted/2004/233-jury-amendment-rules-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/009d3e5fa3bd3d6e35e4a303c3469715cccf740c/secondary-legislation/pco-drafted/2004/233-jury-amendment-rules-2004.md) | first version |  |

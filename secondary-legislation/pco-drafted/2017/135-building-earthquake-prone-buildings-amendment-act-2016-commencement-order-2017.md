@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51f2d7fa048ec82ed3a75c4a1ebaab566d860f31/secondary-legislation/pco-drafted/2017/135-building-earthquake-prone-buildings-amendment-act-2016-commencement-order-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41252eb1c3181d28c56cf8f25e8437cf1a9b881f/secondary-legislation/pco-drafted/2017/135-building-earthquake-prone-buildings-amendment-act-2016-commencement-order-2017.md) | first version |  |

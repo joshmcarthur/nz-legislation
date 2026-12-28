@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 17 May 1993 and 3 September 2007. The changes in that time show as one.
+> There is no text between 17 May 1993 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3630dc7af8514b29a7b73d7606b4ccdc36409829/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3630dc7af8514b29a7b73d7606b4ccdc36409829) |  |
-| 17 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b227c0f7503fa964df0936241e7860805b6a3e29/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/564896e5294a3d2225be9696f43dde678764c776..f6645a8daa35a1aab93046cf2ecf8ff5467160ed) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/542c26b9f3a68eac2fece4bff5a261f1f0b3b70b/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/542c26b9f3a68eac2fece4bff5a261f1f0b3b70b) |  |
+| 17 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d8c8c9b8bb3c859a90c8dadeddfb793896e47f2/act/public/1993/37-local-government-official-information-and-meetings-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11ba7975b72c41764a4700d429dbfdb314bbf6b8..9fff80495450bc51307606aab4821f72a54f25ae) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39c17f62be95ac4c0e1567a2858d3e83e682789f))
+- 3 September 2007: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3fb2d666eb0370bcff727cda2a50a5f305022c85))

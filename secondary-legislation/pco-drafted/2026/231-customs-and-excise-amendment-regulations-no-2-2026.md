@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/968ae93520e812033f0187511dbd50f2e897e87c/secondary-legislation/pco-drafted/2026/231-customs-and-excise-amendment-regulations-no-2-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c5c1c9973a68af3670c6bee661284f6346ec0f4/secondary-legislation/pco-drafted/2026/231-customs-and-excise-amendment-regulations-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b91c4d6ded5e132dc7fcd9f70a8dd85eb6e2796b))
+- 10 September 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/019a38f5be967d15ea5cc2d2eebb6ff431181f85))

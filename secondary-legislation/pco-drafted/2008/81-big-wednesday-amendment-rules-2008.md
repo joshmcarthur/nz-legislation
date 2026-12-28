@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81ac43c098d25784d995630e0e2254f35aa8c499/secondary-legislation/pco-drafted/2008/81-big-wednesday-amendment-rules-2008.md) | first version |  |
+| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eaa0c280ba5b4993d5ee5b9aeaee8a892f3b2ef1/secondary-legislation/pco-drafted/2008/81-big-wednesday-amendment-rules-2008.md) | first version |  |

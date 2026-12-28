@@ -1,6 +1,6 @@
 # Valuation of Land Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e0b992107f29c41a1c142926baac70b4bfc9e68/132-valuation-of-land-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/132-valuation-of-land-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/132/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1663e4294e6854b6ed8cb74fdff3301bd53b4b74/132-valuation-of-land-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/132-valuation-of-land-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/132/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 132** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80fe268c55472e9865c75c82bd1f74cc11d70c0e/act/public/1978/132-valuation-of-land-amendment-act-1978.md) | first version |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/088ce3994323e1c4e26001ea765785382594d57c/act/public/1978/132-valuation-of-land-amendment-act-1978.md) | first version |  |

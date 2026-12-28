@@ -8,16 +8,16 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/578b59480f26bfc30784cad9d58003f3f161440b/act/public/2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md) | first version |  |
+| 13 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/064ecfeca178daf3375dc28930dd075728b76a4c/act/public/2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md) | first version |  |
 
 ## What this law changed (9)
 
-- 13 May 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/635c1fb730af850be10db02aef76a8d174cd6e5e))
-- 13 May 2016: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec0b9c8c32a9cc8f03c408bca20abd6e2fdedeea))
-- 14 May 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/879c96714f088e4d35de0e94ebc31db2df3f8648))
-- 14 May 2016: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f02f1a0b02faf5aa18b8a68b599b5be8bb17384))
-- 1 July 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74596b655d9abf1a1cc41884a3f08dd3561df758))
-- 1 July 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c779468137ed3870c8139e9a74fdcbda787efc39))
-- 1 October 2016: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a50fd0efed4285390a671e9cdcba654d65ac070))
-- 1 October 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f2580f01b03065ceb0aca118c77a421129c2805))
-- 1 April 2017: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80c15f17a532491e725229e5db1851b6890238b9))
+- 13 May 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c95f651fbcbc1a782b98befa5f622eb905f7774d))
+- 13 May 2016: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2131fb6a5a3159bea629f0ed11cc8af13c248829))
+- 14 May 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bea034421e83127d4360366634eb85b9421a2f01))
+- 14 May 2016: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60c70efa6a2f987170070e11af6f02f4d1c547fb))
+- 1 July 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffe176232d6f07f954a2ad23018f13f5e834e753))
+- 1 July 2016: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f346974c5db6423302e0f257a08e33aa1b72e9f4))
+- 1 October 2016: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbe372fa7da14e1850678bab5daed20ab06d2eba))
+- 1 October 2016: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de6c2145d0b979134d55e81db6c490fedf1ba95b))
+- 1 April 2017: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f768da2264d83f917c35925c5a9369609282ca9d))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b9d9b8773acb02b5f0dee9be3a016676b0745cc/act/public/1999/32-financial-transactions-reporting-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b9d9b8773acb02b5f0dee9be3a016676b0745cc) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4121ab408cbb4547b84eb1abe5f16f72ea1ae823/act/public/1999/32-financial-transactions-reporting-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/043eec329e7d34ba5dccbaf1edd54a6df71ca316..b8d6698205417a3bfd4aeaae82246a4af3b03376) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38f630d6f085f91ac07e17b38f6f495456860c41/act/public/1999/32-financial-transactions-reporting-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/38f630d6f085f91ac07e17b38f6f495456860c41) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18e8c1bf9f1b56720abfc3fe29bdec18b14202c6/act/public/1999/32-financial-transactions-reporting-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05bdce94f30b32f98498d505b2fccd65042c9092..053658da80ef01ab906cc977411e3e1af49013de) |

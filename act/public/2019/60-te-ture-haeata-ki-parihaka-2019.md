@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b57204e6c62c7beb5bb97b70df58e12a589e3005/act/public/2019/60-te-ture-haeata-ki-parihaka-2019.md) | first version |  |
+| 30 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/503132a22c7bcc017b14a13b8052916829e9b6c1/act/public/2019/60-te-ture-haeata-ki-parihaka-2019.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a0261299d89f415a36effe0fa29bb485e7f2c72/secondary-legislation/pco-drafted/2014/245-psychoactive-substances-infringement-fees-and-form-of-notices-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c70e9f431b0867e434405b7ee2cff0020ef11e40/secondary-legislation/pco-drafted/2014/245-psychoactive-substances-infringement-fees-and-form-of-notices-regulations-2014.md) | first version |  |

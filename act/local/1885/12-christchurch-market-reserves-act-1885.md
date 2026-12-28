@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 September 1885 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 September 1885 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/79f64b6b2a34188b5690ad01779b56c9ec84add5/act/local/1885/12-christchurch-market-reserves-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79f64b6b2a34188b5690ad01779b56c9ec84add5) |  |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a4c056ab25fb8f0f11be42346b0e54b42c88d87/act/local/1885/12-christchurch-market-reserves-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3f897c32275983d533f33f9c75b767971dd58dc..7fa0cde88ab8905dfabd770368f1f605535df1da) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5aaab38321e15bf5de3db479bc99a637407028b/act/local/1885/12-christchurch-market-reserves-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e5aaab38321e15bf5de3db479bc99a637407028b) |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66885715b2d7a35ee10760410e02144c9f5858af/act/local/1885/12-christchurch-market-reserves-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/871007cadde403cf63642e8834ee66cacf19971d..0a4c918d4785b4a27026bd69957ab9c2473924a1) |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 November 1992 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 November 1992 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cbd9cbcd51a2e74c695a61b96ff0afbd5b76573/act/public/1992/104-citizenship-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cbd9cbcd51a2e74c695a61b96ff0afbd5b76573) |  |
-| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee5d63dcde525d98980d6f7cf46d7b1d1a8c98c9/act/public/1992/104-citizenship-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/420c40a1a23ffce1425087fb74e0ae713c9340a6..22fd35419a816b3b27046af79c66ad6ccf7b6098) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/118be94d7722e7630709e00ecfe022e31e30a61a/act/public/1992/104-citizenship-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/118be94d7722e7630709e00ecfe022e31e30a61a) |  |
+| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190006e66c0facf9c14c3a7aed0cc6828ef35ed0/act/public/1992/104-citizenship-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/761d31ce7ba338b914b0752cd938596f0ee0e3d0..3ced7a5aa79a7300d9b6a5bdf513a56d3581cc57) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a61c2852589edc8cf39f110063a8c7ac720137b7))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))

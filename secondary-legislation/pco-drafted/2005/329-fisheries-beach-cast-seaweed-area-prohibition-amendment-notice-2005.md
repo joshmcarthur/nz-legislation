@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13915158d0d775f30b4292360929d9ad469a7842/secondary-legislation/pco-drafted/2005/329-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a3d62905ebc015ad024a2213e7b90b68fa84c57/secondary-legislation/pco-drafted/2005/329-fisheries-beach-cast-seaweed-area-prohibition-amendment-notice-2005.md) | first version |  |

@@ -1,6 +1,6 @@
 # Legal Aid Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/87921a2d2d729024aefc57d44eecf1158cfec14e/75-legal-aid-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/75-legal-aid-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0b36fb5f5fd1cc7eaa180a78ffa967f40016cb9/75-legal-aid-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/75-legal-aid-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/75/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d3c9f31f9c11f6cf90ddf9e12becbb493736f9e/act/public/1970/75-legal-aid-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/283fbc9f00211fde83455bd30d089fb61c6c41de/act/public/1970/75-legal-aid-amendment-act-1970.md) | first version |  |

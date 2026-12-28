@@ -1,6 +1,6 @@
 # Kaiapoi Borough Corporation Vesting Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ebd67155541e4446e7432eddac50bac37c114f5/7-kaiapoi-borough-corporation-vesting-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/7-kaiapoi-borough-corporation-vesting-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d78e4b603d8b5e0ea35b8ee1f35d01e30d47a5be/7-kaiapoi-borough-corporation-vesting-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1893/7-kaiapoi-borough-corporation-vesting-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/local/1893/7/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6de7a774d4cbdc5ac395097685accf60bc239c68/act/local/1893/7-kaiapoi-borough-corporation-vesting-act-1893.md) | first version |  |
+| 14 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07de4b9d847f9c799071e1ac6f21127c0082756f/act/local/1893/7-kaiapoi-borough-corporation-vesting-act-1893.md) | first version |  |

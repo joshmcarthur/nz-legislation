@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/114fcb4a5faf447db5516999a8d5db72a4d8ad2f/secondary-legislation/pco-drafted/2005/255-medicines-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78e59e213a31df8df9a71dbc326763ed6c5a5434/secondary-legislation/pco-drafted/2005/255-medicines-amendment-regulations-2005.md) | first version |  |

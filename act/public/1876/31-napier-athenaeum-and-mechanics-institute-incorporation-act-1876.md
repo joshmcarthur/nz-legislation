@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 October 1876 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 October 1876 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bf939c6fc6cf4f393d601952a84c4e35a2c78c0/act/public/1876/31-napier-athenaeum-and-mechanics-institute-incorporation-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4bf939c6fc6cf4f393d601952a84c4e35a2c78c0) |  |
-| 14 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31d8c256b1130db08e041661cef554ee42d6072b/act/public/1876/31-napier-athenaeum-and-mechanics-institute-incorporation-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/882a4b4fa01a0bdc4758c6d1941bf00f1eca5f88..56d859f7653edcb6ebb7d310a135fbb5e5196dbe) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/411fa4a6b004d7ad4cd1eec7a390eea85a5a3485/act/public/1876/31-napier-athenaeum-and-mechanics-institute-incorporation-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/411fa4a6b004d7ad4cd1eec7a390eea85a5a3485) |  |
+| 14 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bccb0e9d108f31cf7f54e977f37ea9536a0abb3/act/public/1876/31-napier-athenaeum-and-mechanics-institute-incorporation-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1d1a0d33823ce91f9ce8ba535c71d970f1974376..605db7d56fa0fe75d18475e9ccb3caa21225de26) |

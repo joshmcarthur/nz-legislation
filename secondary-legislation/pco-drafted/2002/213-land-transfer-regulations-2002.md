@@ -1,6 +1,6 @@
 # Land Transfer Regulations 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ffcb82686089f99f6c7616c5e4efaf74bc51222a/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/547aded24648439644303a0de890c289ee7a35c2/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/213** · Ended on 12 November 2018. Not on `main` · Land Information New Zealand
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffcb82686089f99f6c7616c5e4efaf74bc51222a/213-land-transfer-regulations-2002.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/547aded24648439644303a0de890c289ee7a35c2/213-land-transfer-regulations-2002.md) | first version |  |

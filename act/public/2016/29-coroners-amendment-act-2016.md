@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fe8f7293942093d606c0c5e1c87f619f7ad6eaa/act/public/2016/29-coroners-amendment-act-2016.md) | first version |  |
+| 21 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/273721286bb2b8366f9bce36d8c4a0a2d65c699c/act/public/2016/29-coroners-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (6)
 
-- 21 July 2016: [Burial and Cremation Act 1964](../../../act/public/1964/75-burial-and-cremation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f61eea6a7cde2e3fb383e13f806deef898f4c33f))
-- 21 July 2016: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/caaea6a7f331882f75822bccf7128be12a76e7fd))
-- 21 July 2016: [Visiting Forces Act 2004](../../../act/public/2004/59-visiting-forces-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e45419c3e011d7d0a597ac62a00cb51e7f6b3e5))
-- 21 July 2016: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c050c2a039f61ce25b15a00703f3da01bd976f9))
-- 21 July 2016: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7166a7bc79f3be91866a7dddee8c40a85282465))
-- 21 July 2016: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/944ec40b88648a49a874db0db4eee4790f944cdf))
+- 21 July 2016: [Burial and Cremation Act 1964](../../../act/public/1964/75-burial-and-cremation-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6898eb722e4a471d99de5a6d567ba45bf7b28d06))
+- 21 July 2016: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f51df61f75f7e69519457006e221964038ffb23))
+- 21 July 2016: [Visiting Forces Act 2004](../../../act/public/2004/59-visiting-forces-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7ca6cfba0bfc0a69bbf68ce0bac345beab81ea4))
+- 21 July 2016: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ced14956afbada513b194f244f0bfd9e1ee38d50))
+- 21 July 2016: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bcea5fb30d03516fede5b44e31f21d008236ef7))
+- 21 July 2016: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0ca4187bf5782fadedd7f15cc4f7a0091efa6cc))

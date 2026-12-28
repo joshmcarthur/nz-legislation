@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28818c8cebcc175475b489264ba5a391da1f8e13/secondary-legislation/pco-drafted/2014/300-fisheries-reappointment-of-hokonui-runanga-tangata-tiaki-kaitiaki-notice-2014.md) | first version |  |
+| 29 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3676b23d6e72d85afa1385af6e95d74c1660a7ce/secondary-legislation/pco-drafted/2014/300-fisheries-reappointment-of-hokonui-runanga-tangata-tiaki-kaitiaki-notice-2014.md) | first version |  |

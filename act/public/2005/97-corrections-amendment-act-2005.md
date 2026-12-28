@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1147992cbaaf1b3c10aefdc1d273b16c2a8f9365/act/public/2005/97-corrections-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1147992cbaaf1b3c10aefdc1d273b16c2a8f9365) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c4d28be0489c9d7152ab386d07a2e16306392d5/act/public/2005/97-corrections-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d403ad677b191eec44a578a5e6b249375b6ddca4..8631197e3b44e8415dbce79d14a62f5b1e7f80eb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b87a772a07fa6a9c772298aa440ca7ca1f6a25/act/public/2005/97-corrections-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22b87a772a07fa6a9c772298aa440ca7ca1f6a25) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58d868051c6921acb6d799a56e5233ba98221bf9/act/public/2005/97-corrections-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71628fd91af3240f64f6ed6eca7e9844b6ba4120..5074a0e89aae578872c58581fc9356f25968d378) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0b8a99feb2054a90db64caf7d4ef4ef3a3ca7a05))
+- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae2ccf88d716c405f1c912b29364824eb4883687))

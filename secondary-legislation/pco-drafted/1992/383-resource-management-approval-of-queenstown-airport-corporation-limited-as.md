@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1992 and 5 April 2025. The changes in that time show as one.
+> There is no text between 24 December 1992 and 5 April 2025, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2025 | [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4488da1f521c057d233f6d7b08d8b9e2c2186c09/secondary-legislation/pco-drafted/1992/383-resource-management-approval-of-queenstown-airport-corporation-limited-as.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4488da1f521c057d233f6d7b08d8b9e2c2186c09) |  |
-| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9d5c2a4a1a873d305eccf497e4ea55186caa423/secondary-legislation/pco-drafted/1992/383-resource-management-approval-of-queenstown-airport-corporation-limited-as.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/684784150643b5833da69752539261e931ce5928..feb1e1215cb70c51931e55fcc2efce3b44cff2e4) |
+| 5 April 2025 | [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/67732a62cf0cceb5e5406f6350b354245ad02e22/secondary-legislation/pco-drafted/1992/383-resource-management-approval-of-queenstown-airport-corporation-limited-as.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67732a62cf0cceb5e5406f6350b354245ad02e22) |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7603415fce0b418093991505ecbd213acb76e71/secondary-legislation/pco-drafted/1992/383-resource-management-approval-of-queenstown-airport-corporation-limited-as.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fce7c38798ed9976529249317432d7c00dbfab4b..f3124f05de61c3831de5e28b5a3a6de3de3d5570) |

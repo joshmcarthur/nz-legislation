@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bd0497a11e26f1df965664b612f57bbeb9b3949/secondary-legislation/pco-drafted/2013/428-corrections-whanganui-prison-notice-2013.md) | first version |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0803cd0b12916200181c6fdd7eca4a9f1609b159/secondary-legislation/pco-drafted/2013/428-corrections-whanganui-prison-notice-2013.md) | first version |  |

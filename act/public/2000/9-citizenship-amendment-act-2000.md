@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 April 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 April 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4301116de2ca91f67ed6be9f848c53b92b7fd571/act/public/2000/9-citizenship-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4301116de2ca91f67ed6be9f848c53b92b7fd571) |  |
-| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cfcce2cc522233a62e18ea1d8c34b800da9a3fa/act/public/2000/9-citizenship-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b03adbedf82a7297aeb82391c0f13b670feadc64..cede354fcab109118c80d09cb4b77666bb2db93d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9006cd2fc7a7541e3d94162f659f592113b88b9/act/public/2000/9-citizenship-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9006cd2fc7a7541e3d94162f659f592113b88b9) |  |
+| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24751d749b9f4e4ea3aaeb3c92a6badde9b2b0b1/act/public/2000/9-citizenship-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b68527cd8e455d25fd08f931fc6cdfe044ffec90..e4d8b74bdd1f1984e47f3ca4efeae98d011618dd) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a61c2852589edc8cf39f110063a8c7ac720137b7))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))

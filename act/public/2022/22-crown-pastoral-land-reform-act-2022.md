@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0650660c2009636c3a4be250a447d2f9933cff3/act/public/2022/22-crown-pastoral-land-reform-act-2022.md) | first version |  |
+| 17 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f78ae148099d69776850efa71cadd836d3ebd189/act/public/2022/22-crown-pastoral-land-reform-act-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 18 May 2022: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcbacf0618b0a3e5c960c930e85170f9ca83d181))
-- 17 November 2022: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee4c5536e15a04677ee565f14d4220c9b1f27499))
-- 17 November 2022: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/744b2350d9f35745d725da4a8b76f9c966236023))
+- 18 May 2022: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5d7481071397f6e5319abef848cf8ed56e8c207))
+- 17 November 2022: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/322aa2cb6aa3b3b4d0e1ad2331db6276a0a1b4ee))
+- 17 November 2022: [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0199083753669305f9dbf8773869bf0c264b093e))

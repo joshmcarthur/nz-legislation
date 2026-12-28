@@ -1,6 +1,6 @@
 # Protection of certain Animals Act 1861
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1932f63910e5b1d7ab5a961757f7df5ce6706bdc/28-protection-of-certain-animals-act-1861.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1861/28-protection-of-certain-animals-act-1861.md) · [Official version](https://www.legislation.govt.nz/act/public/1861/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/532aaa13ae417a5ce7d688dd3b4d0a652cd8412c/28-protection-of-certain-animals-act-1861.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1861/28-protection-of-certain-animals-act-1861.md) · [Official version](https://www.legislation.govt.nz/act/public/1861/28/en/latest/) · [All legislation](../../../README.md)
 
 **1861 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1861 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c2b08f5b207a2af17ae743ca46eb7d9917ee972/act/public/1861/28-protection-of-certain-animals-act-1861.md) | first version |  |
+| 6 September 1861 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b34b52598bac7f529b7eece5bbe925556f99a1b3/act/public/1861/28-protection-of-certain-animals-act-1861.md) | first version |  |

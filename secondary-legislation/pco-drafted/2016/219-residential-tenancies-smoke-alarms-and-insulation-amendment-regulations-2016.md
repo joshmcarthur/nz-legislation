@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac3be3ac15a8c118570a898649d02df85627e975/secondary-legislation/pco-drafted/2016/219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md) | first version |  |
+| 26 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23167ca0feb2d64ad2689276c154e99d707a51fb/secondary-legislation/pco-drafted/2016/219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2016: [Residential Tenancies (Smoke Alarms) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a3c566312b0449d2c448b483b9044b5c10b94d7))
+- 1 October 2016: [Residential Tenancies (Smoke Alarms) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03094f79b8d886004776ea25fcf765c423d70db7))

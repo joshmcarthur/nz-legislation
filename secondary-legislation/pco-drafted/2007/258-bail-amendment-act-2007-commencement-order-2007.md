@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e00df95ddb5cc3eebe9dbf1a8f6e27b1fcbf2be/secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1ea26f918ca3d54dec76634bb8c720d3c2f9484/secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Bail Amendment Act 2007](../../../act/public/2007/26-bail-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24e5ae4449b298b7b90968b1868462113891eba4))
+- 1 October 2007: [Bail Amendment Act 2007](../../../act/public/2007/26-bail-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83ec74508e8b7cd8299664534193deec8846b498))

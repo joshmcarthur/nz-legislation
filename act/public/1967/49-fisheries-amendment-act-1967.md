@@ -1,6 +1,6 @@
 # Fisheries Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/12e718c6b499c3d6e56616f27623f6a5968376dd/49-fisheries-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/49-fisheries-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40b56ce350714d6d02564ba4949511a6598b53ec/49-fisheries-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/49-fisheries-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/49/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f4d620bf08e17e36aa380f62395031e2722b589/act/public/1967/49-fisheries-amendment-act-1967.md) | first version |  |
+| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70931312a89523ffa33dfae41512eaa008e7c33c/act/public/1967/49-fisheries-amendment-act-1967.md) | first version |  |

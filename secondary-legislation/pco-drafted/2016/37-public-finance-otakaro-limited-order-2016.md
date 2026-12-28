@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/636e7bd0f2c590504c1b6f4d58b29b39d02f1e42/secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md) | first version |  |
+| 3 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41fb74c69c21a2e4ef202b43e917f2f25ffc5132/secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 March 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39401b773a3d93436a44554e63dffaa505bc07c7))
+- 4 March 2016: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75e58a4fa628b0b08b8a20f73b4afdaeef39b32f))

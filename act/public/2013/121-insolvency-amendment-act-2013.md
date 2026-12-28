@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bae33611c8b4654b6f44cd26a011b9e9f55bf6d/act/public/2013/121-insolvency-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27dcdec2fb6a674a245e48d4a9f4f49867570c5e/act/public/2013/121-insolvency-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/afaecd1f1ea7a705cd841a47ad4c69373e302be1))
+- 5 December 2013: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/610de804aa5f6353671cf6c81bd91b9fa02abf13))

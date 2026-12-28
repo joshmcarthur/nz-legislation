@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1983270597fdb478b1f20c9952ec80897b68208/secondary-legislation/pco-drafted/2022/209-engine-fuel-specifications-amendment-regulations-2022.md) | first version |  |
+| 4 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/419876309c1a74f4db68e7fc4ab5fc18c33d9e9e/secondary-legislation/pco-drafted/2022/209-engine-fuel-specifications-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 August 2022: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/615b59a2f05af3a6a829cbe86404f5717577b6d5))
+- 26 August 2022: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/128d222ad78f9633029d7c0ac6105ca1acaded87))

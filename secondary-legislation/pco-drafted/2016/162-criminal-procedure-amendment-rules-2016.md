@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda9b0b5e3a6d47410b528dafc7169078d100079/secondary-legislation/pco-drafted/2016/162-criminal-procedure-amendment-rules-2016.md) | first version |  |
+| 11 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0532966adfebfea44c189ba2aee108d30009624e/secondary-legislation/pco-drafted/2016/162-criminal-procedure-amendment-rules-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 August 2016: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7708c4c6790ceb51c817961f89bbb78770c08396))
+- 15 August 2016: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/282439e216d112ac5cb8caacf577c2117adc84bb))

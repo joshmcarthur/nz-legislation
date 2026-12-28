@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 August 1943 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 August 1943 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d431fa16bcc040492b6c785977abc11f108844f/act/local/1943/7-lower-clutha-river-improvement-amendment-act-1943.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d431fa16bcc040492b6c785977abc11f108844f) |  |
-| 25 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4a2d912a545b5d61d31a3627006006c6736c658/act/local/1943/7-lower-clutha-river-improvement-amendment-act-1943.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61b82e79a220b39cc814a6aa78c41efc0cd367fd..d3ef6ea8228d4a96962288fabf869aca87df7b5f) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a5f6b769da0a472390280c3060e2a632b865b37/act/local/1943/7-lower-clutha-river-improvement-amendment-act-1943.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a5f6b769da0a472390280c3060e2a632b865b37) |  |
+| 25 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f9c03824b8a2f8b813af1e50f7aaa93b690f2db/act/local/1943/7-lower-clutha-river-improvement-amendment-act-1943.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fbda7428f64443a5813f8c63733e1ec31cf4a281..25e280e5ea2ccba34ff2e9b978b3a5f8d475c423) |

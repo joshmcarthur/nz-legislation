@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7725bafa3e4d3a8d635d11f3faa3e6d569a40252/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7725bafa3e4d3a8d635d11f3faa3e6d569a40252) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dc009ba7a82cf4850aaafccd56b28065f3bfea6/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a2fab4a64bdefa62e6c390d27f8a022bb6c6cc0..7a1a25b2963318e64adf4d254e4d3d1189189a77) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2758ad5de2bd770083ad6515a93c1d0ab1ceef5c/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2758ad5de2bd770083ad6515a93c1d0ab1ceef5c) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550bf2a9f55b34ed7c32be5c193326484656aec9/act/public/1999/34-government-superannuation-fund-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/132714c39cf3d2b52e009b4043bfe6046d93867f..c356b9fbb0994f69badfa72c8c7ecdc07b4b4070) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc11074ebc5272589baefbce7ac6a9b99aecdda))

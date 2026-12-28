@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c53d4fca2478857285116510c89f34a601d681f7/act/public/2001/53-antarctic-marine-living-resources-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c53d4fca2478857285116510c89f34a601d681f7) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c63c48e165c0d58f18ef6f30c7224b3775005470/act/public/2001/53-antarctic-marine-living-resources-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8f4c22218c59072786819abf670a79e5a309d95..89786d4d7b8b5a7278bf2dc31e515ad9e95f0fbf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beb33aefc3bb29df48c71773e8153fc187053059/act/public/2001/53-antarctic-marine-living-resources-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/beb33aefc3bb29df48c71773e8153fc187053059) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ff610c8276b4d331517fc667d1e1bce705a2cc7/act/public/2001/53-antarctic-marine-living-resources-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8a09c1a8767b4d9a2b2272168db91b9eb39728fe..6c0d43332d037327f9b71a371eb8a96c30a05a29) |
 
 ## What this law changed (1)
 
-- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa75909da665e94ced10b64d1894f1c78ccf12c))
+- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18f40b639baf5011a8134fbd7db7ef3d0f4335e0))

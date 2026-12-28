@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5137479649c1ade91d93c692c66f62d5f3551f64/secondary-legislation/pco-drafted/2023/103-exclusive-economic-zone-and-continental-shelf-fees-and-charges-amendment.md) | first version |  |
+| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53411469f3d7413b850b1ac1bb0ea2f1f60f4d13/secondary-legislation/pco-drafted/2023/103-exclusive-economic-zone-and-continental-shelf-fees-and-charges-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Exclusive Economic Zone and Continental Shelf (Fees and Charges) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/284-exclusive-economic-zone-and-continental-shelf-fees-and-charges-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/566a7a26ebf5fcfa2161ea081264e08b292e2b29))
+- 1 July 2023: [Exclusive Economic Zone and Continental Shelf (Fees and Charges) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/284-exclusive-economic-zone-and-continental-shelf-fees-and-charges-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4387d3f4f208badf81ae1ea8a35dc73d160fe6f6))

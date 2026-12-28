@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 May 2007 and 3 May 2024. The changes in that time show as one.
+> There is no text between 25 May 2007 and 3 May 2024, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad291e1ce78689999d299425449c3925cb35887e/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad291e1ce78689999d299425449c3925cb35887e) |  |
-| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce42b2b9ec45c24460a826f1b9f8a6c347839eb1/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9627972d3b4a9da3e992643aa2a1db2f15b929cc..ad731a6e34a0c3baac1f196bc971ef401467dc2e) |
+| 3 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c41154d3928f6b4c1099be4080dc2c59c8df2c30/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c41154d3928f6b4c1099be4080dc2c59c8df2c30) |  |
+| 25 May 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41224da5f39ec93f04205381b8ca81f041f93e12/secondary-legislation/pco-drafted/1975/200-statutes-of-the-queens-service-order.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25f7f240b1016b29a5621360c745070663bc6925..81cb848e43acdb09a1711f00effa966615fc04bc) |

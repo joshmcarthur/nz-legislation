@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6746b8a4536fcb42671fa33f8e2961efcb38c497/act/public/1972/38-local-legislation-act-1972.md) | first version |  |
+| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a278feffe4392bee0cad1d129ba517a2d14b1d8/act/public/1972/38-local-legislation-act-1972.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e7c1d6149ffb2f9c14a483c0bbb73b33915a24/secondary-legislation/pco-drafted/2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b13465671e942dc172c7fda81b4df5a0d7aff6a/secondary-legislation/pco-drafted/2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 November 2025: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c496a7e5b628bfc9c9ce5632f8cb887e683e613))
+- 27 November 2025: [Accident Compensation (Occupational Hearing Assessment Procedures) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/167-accident-insurance-occupational-hearing-assessment-procedures-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98b67c32ea1bee9746d58b4836f8e91b447a8eb3))

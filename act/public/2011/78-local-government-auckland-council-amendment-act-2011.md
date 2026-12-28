@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d53d8461f28a527627de2e69b94489de09e0de9d/act/public/2011/78-local-government-auckland-council-amendment-act-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58653cb3e239ff61173aae3fe940b556b96beb47/act/public/2011/78-local-government-auckland-council-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2011: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/89d192a3479218ec5b16e46f04649966c21039d8))
+- 20 September 2011: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0524ec89a72fbc36ee437f620be1fe6ecb6fa16))

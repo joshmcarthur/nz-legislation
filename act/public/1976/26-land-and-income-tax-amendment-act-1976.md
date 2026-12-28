@@ -1,6 +1,6 @@
 # Land and Income Tax Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f63a74b0f121cbd60f35cca2894bd43892b4d069/26-land-and-income-tax-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/26-land-and-income-tax-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bb01be39ac99de8a8635abcc685ef5a385d7a17/26-land-and-income-tax-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/26-land-and-income-tax-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/26/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a10204e8a7e8462ab06a70f22ffac26910d9053e/act/public/1976/26-land-and-income-tax-amendment-act-1976.md) | first version |  |
+| 30 September 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9382e536fe3cc080febc4b9b1baf1b9256b96e90/act/public/1976/26-land-and-income-tax-amendment-act-1976.md) | first version |  |

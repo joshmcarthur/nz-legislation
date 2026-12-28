@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64c896226a02ab2291e8c875a6bb02eef0fff72e/act/public/2005/112-receiverships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64c896226a02ab2291e8c875a6bb02eef0fff72e) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b3162779db8f5e0eb7495b97050ec81c7c46351/act/public/2005/112-receiverships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78b6268c65c546bbc645da12a0f5e4c21ac12812..334c7f1e183850777b2086b8f8c0b2970b38a424) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17500baa292d52b3a52a995761aa75403ac4d5ee/act/public/2005/112-receiverships-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17500baa292d52b3a52a995761aa75403ac4d5ee) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01205449973cc9cdc9a44798bcb459386cdb813d/act/public/2005/112-receiverships-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8bce36d74e75ae422f20744b0c6d3eae31585bf..0998b5f55bfc46e30dfbdce1c6dbd8c3ddc78661) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eafc980f91b64ef554fb9735ed9e889f63353a4a))
+- 3 September 2007: [Receiverships Act 1993](../../../act/public/1993/122-receiverships-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/862453816c3983f1dd253c9eaca1a40441344c17))

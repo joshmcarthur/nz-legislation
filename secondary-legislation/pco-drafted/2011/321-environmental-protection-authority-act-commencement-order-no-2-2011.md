@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40a38db8de36c99fea515fb4e82e009d01c47249/secondary-legislation/pco-drafted/2011/321-environmental-protection-authority-act-commencement-order-no-2-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d49dbf0d0d09313fd560ca40749dfd889d6fed11/secondary-legislation/pco-drafted/2011/321-environmental-protection-authority-act-commencement-order-no-2-2011.md) | first version |  |

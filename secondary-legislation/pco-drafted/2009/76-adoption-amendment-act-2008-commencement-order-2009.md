@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3521190fd1e29b64427f62e78144c86f283851ec/secondary-legislation/pco-drafted/2009/76-adoption-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 6 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/164362fd87e1b3a984872fa3641dee3eec820d5b/secondary-legislation/pco-drafted/2009/76-adoption-amendment-act-2008-commencement-order-2009.md) | first version |  |

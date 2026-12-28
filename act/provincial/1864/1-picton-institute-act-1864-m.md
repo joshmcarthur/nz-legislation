@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd6c7764791f4733645ae2290e92c8e7f2e6b8fb/act/provincial/1864/1-picton-institute-act-1864-m.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8883f5711537d82a71d490f5bfa43277999c0d8/act/provincial/1864/1-picton-institute-act-1864-m.md) | first version |  |

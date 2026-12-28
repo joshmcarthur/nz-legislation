@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e49cf6e263dc29a848821accffa20e7760634ba/secondary-legislation/pco-drafted/1994/235-public-finance-crown-entities-order-1994.md) | first version |  |
+| 27 October 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/207b094b0e6c5e86f039d6bd83923716ee86d0eb/secondary-legislation/pco-drafted/1994/235-public-finance-crown-entities-order-1994.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96efb34f06e1b27bc2d8d3d038fe8c3ec1181e59))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))

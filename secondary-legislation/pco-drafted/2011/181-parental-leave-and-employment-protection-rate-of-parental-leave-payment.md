@@ -1,6 +1,6 @@
 # Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/401983a1fe26dc092c740a621cf0de0910783789/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/181/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d0ac7f9ff6371dc945f3892008472c17a6be4926/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/181/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/181** · Ended on 1 July 2012. Not on `main` · Department of Labour
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/401983a1fe26dc092c740a621cf0de0910783789/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | first version |  |
+| 1 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0ac7f9ff6371dc945f3892008472c17a6be4926/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | first version |  |

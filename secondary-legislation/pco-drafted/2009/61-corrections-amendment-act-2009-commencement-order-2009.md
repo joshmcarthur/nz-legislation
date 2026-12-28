@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7baba992ee4f927168afb60889c45c7260ad861/secondary-legislation/pco-drafted/2009/61-corrections-amendment-act-2009-commencement-order-2009.md) | first version |  |
+| 30 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428ec3e8ec7dd916c869403cfc031f6c29c8b01c/secondary-legislation/pco-drafted/2009/61-corrections-amendment-act-2009-commencement-order-2009.md) | first version |  |

@@ -1,6 +1,6 @@
 # Illegal Contracts Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a938f803b88fa2861492889c104e919f7b0d0cd3/129-illegal-contracts-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/129/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/447783c01f572a2b45e95c4fd719969ca9786511/129-illegal-contracts-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/129-illegal-contracts-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/129/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 129** · Ended on 1 September 2017. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a938f803b88fa2861492889c104e919f7b0d0cd3/129-illegal-contracts-act-1970.md) | first version |  |
+| 1 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/447783c01f572a2b45e95c4fd719969ca9786511/129-illegal-contracts-act-1970.md) | first version |  |

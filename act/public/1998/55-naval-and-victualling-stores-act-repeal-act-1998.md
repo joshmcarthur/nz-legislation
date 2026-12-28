@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f78c4e9063949f102b206c04a95326b6ec12ccd/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) | first version |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2691f70927012233825dd2b6d9d72438e17feac3/act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0cbceb3a7b31d8014ebb88742d7055703d188e8))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))

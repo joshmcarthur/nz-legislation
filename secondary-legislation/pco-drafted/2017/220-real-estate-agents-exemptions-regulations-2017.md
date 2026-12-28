@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/758838727477de2a8b94ebcaba12295051d395fa/secondary-legislation/pco-drafted/2017/220-real-estate-agents-exemptions-regulations-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3023cb636bd50f8ed08261956143b2de5ae5528/secondary-legislation/pco-drafted/2017/220-real-estate-agents-exemptions-regulations-2017.md) | first version |  |

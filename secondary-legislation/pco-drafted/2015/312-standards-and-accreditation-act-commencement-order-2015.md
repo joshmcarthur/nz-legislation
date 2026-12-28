@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f97bf42f9461bd1f90409a8c7b521c56eb5562de/secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md) | first version |  |
+| 7 December 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40c3f5ae6c45d65f6f8dbab812ddaefc667de6f1/secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md) | first version |  |

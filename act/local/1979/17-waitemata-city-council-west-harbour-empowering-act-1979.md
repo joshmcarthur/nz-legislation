@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 14 December 1979 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 1979 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2010 | [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8afe0024ef9bb178b2abf57abcc8bc464bd217ba/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8afe0024ef9bb178b2abf57abcc8bc464bd217ba) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2042ddd5843154e405fbd8c91119817a63182327/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2042ddd5843154e405fbd8c91119817a63182327) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb67c757b0a370ed54884a0d5ded546f13267342..c83dc1a02a6e2e31f5cc0193f4291776a3ceca0b) |
-| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd2ac0b156f1617d1f4d5c30bdfd8443c8cf8efa/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e1e3adcb7fa53a7c6e64499a8d44f1c5d8708c4..c83dc1a02a6e2e31f5cc0193f4291776a3ceca0b) |
+| 1 November 2010 | [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/087009b718f021453292232d075e0a37e04cbfd8/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/087009b718f021453292232d075e0a37e04cbfd8) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32a4f21031e939c85164c47bdc0a2e8d4c016b27/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/32a4f21031e939c85164c47bdc0a2e8d4c016b27) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3a4fbc952ad2a1be46e500d8d7f7d6dcba4b5ef..a87c88563a547c809d2b984cc163a43daa092916) |
+| 14 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a37c32f6524e74bca98e1fd596f0212335270b6/act/local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52350b08e8e426321682aad3608565900cbd4e45..a87c88563a547c809d2b984cc163a43daa092916) |

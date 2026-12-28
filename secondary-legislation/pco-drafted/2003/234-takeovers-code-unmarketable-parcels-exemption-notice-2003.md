@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 5 September 2003 and 29 October 2018. The changes in that time show as one.
+> There is no text between 5 September 2003 and 29 October 2018, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2018 | [Takeovers Code (Class Exemptions) Amendment Notice 2018](../../../secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/344b19a92db9e1b2e856ca61565e66bc180c7380/secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/344b19a92db9e1b2e856ca61565e66bc180c7380) |  |
-| 5 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/447345dc597fa5819dcb0e12882d146e5a6ba154/secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ebfb38f9dbaef181db6859e5521e0daa9a4c0cfc..b30d42bc5c694bf1f2715fd025aa5523e813874d) |
+| 29 October 2018 | [Takeovers Code (Class Exemptions) Amendment Notice 2018](../../../secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2213273db40cb5b04b28a0b0b829fbeb47d8cbf5/secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2213273db40cb5b04b28a0b0b829fbeb47d8cbf5) |  |
+| 5 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fab7ff25931103b0b9271fedff43028cc2a0adff/secondary-legislation/pco-drafted/2003/234-takeovers-code-unmarketable-parcels-exemption-notice-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa1de715836c43f5b4738f501cfe6f06229ca2a0..4b5d89677d7a6f4bb3a1c011cb7286a87d1ef7f5) |

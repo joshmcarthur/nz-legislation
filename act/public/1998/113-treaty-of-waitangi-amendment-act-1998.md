@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 11 December 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 December 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15caf2d2dead4b9fc69e30661e45e318a94996ae/act/public/1998/113-treaty-of-waitangi-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15caf2d2dead4b9fc69e30661e45e318a94996ae) |  |
-| 11 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32cddcbbaf6d2f64fe5a245918365c4ca4607211/act/public/1998/113-treaty-of-waitangi-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a26b144ee1ea9e012742345f520fc01c1ecf499f..6ff9ff9b34f0c263293148f51f80e2d5f3e0a259) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/746fbe1f42a1d7e6810e9fa6e47b2d016d75c0a7/act/public/1998/113-treaty-of-waitangi-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/746fbe1f42a1d7e6810e9fa6e47b2d016d75c0a7) |  |
+| 11 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfcff771534fd6155bf92c63e1a3eb0362fa4cda/act/public/1998/113-treaty-of-waitangi-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f66be0f48c6dc6395f8f0f3e0b4e97cb6a88770..c0accaeaee1bd2da5de414502f8ac912dde4941f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bd4c012c1bc6c8720f219ed6cb3d51a590df11d))
+- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/861f2e916189326f4306c5d13845cdf208f2defd))

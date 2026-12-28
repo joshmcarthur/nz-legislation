@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45d0dec19478fcbaaee750fcf8e5731177de6d12/secondary-legislation/pco-drafted/2008/23-the-new-zealand-customs-service-medal.md) | first version |  |
+| 20 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ddea9a5ea9dc600f95879a1c794f6ec474fcf1/secondary-legislation/pco-drafted/2008/23-the-new-zealand-customs-service-medal.md) | first version |  |

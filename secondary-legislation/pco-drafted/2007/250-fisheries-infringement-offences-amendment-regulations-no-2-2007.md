@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4dd4884a36e3031a5b23f64dad299406272e46e/secondary-legislation/pco-drafted/2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/017a5d76ac469205985aac59fbc7e5f6db5f611c/secondary-legislation/pco-drafted/2007/250-fisheries-infringement-offences-amendment-regulations-no-2-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36e9aa20b8986cf10932b1fd515c5a834bd180c7))
+- 1 October 2007: [Fisheries (Infringement Offences) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/316-fisheries-infringement-offences-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d24f2816ae3ea0eedc8a059b5aab874800dd33a9))

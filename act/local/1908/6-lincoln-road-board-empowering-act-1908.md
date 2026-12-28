@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 25 September 1908 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 September 1908 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Elections and Polls Act 1908](../../../act/public/1908/107-local-elections-and-polls-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b240f3f99f295f804bcfcdcb0d4cb5aef1c7a144/act/local/1908/6-lincoln-road-board-empowering-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b240f3f99f295f804bcfcdcb0d4cb5aef1c7a144) |  |
-| 25 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61c614d64d7c3ee45e7688bda7d79e828e9d1db3/act/local/1908/6-lincoln-road-board-empowering-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7309dd3cedf12716a7e6b8993b63bf32832c8015..48adae76f84432d219ed2416f6d5637104e14cfb) |
+| 3 September 2007 | [Local Elections and Polls Act 1908](../../../act/public/1908/107-local-elections-and-polls-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a8123913d3834bb73959fd1968881bc87c01874/act/local/1908/6-lincoln-road-board-empowering-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a8123913d3834bb73959fd1968881bc87c01874) |  |
+| 25 September 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0e1dfb56773f8303ba639ce59d6bb90a8fbf591/act/local/1908/6-lincoln-road-board-empowering-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7fabe5eca249a256122dd2d9c494c26fd22e2ad..536ce3502b1a52d92b901ad099480a6ab20302ba) |

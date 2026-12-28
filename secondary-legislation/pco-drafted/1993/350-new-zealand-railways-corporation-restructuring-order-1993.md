@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b8dc92d8c9f51dc17a25edb8dcedfa4175374ae/secondary-legislation/pco-drafted/1993/350-new-zealand-railways-corporation-restructuring-order-1993.md) | first version |  |
+| 23 October 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4148e469ae962426641f374ae9f902216d25d44f/secondary-legislation/pco-drafted/1993/350-new-zealand-railways-corporation-restructuring-order-1993.md) | first version |  |

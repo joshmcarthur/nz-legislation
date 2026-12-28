@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eedd0eefbb67f87e6eb379cf33f1d8636a8f549c/secondary-legislation/pco-drafted/2003/171-corporations-investigation-and-management-order-no-2-2003.md) | first version |  |
+| 18 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b4e5e16b0a9f21fe55f94cf26d4bfd27727e2b0/secondary-legislation/pco-drafted/2003/171-corporations-investigation-and-management-order-no-2-2003.md) | first version |  |

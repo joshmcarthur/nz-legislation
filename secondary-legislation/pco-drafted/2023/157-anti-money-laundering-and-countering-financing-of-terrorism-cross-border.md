@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b075076fac8b0fba53651d42e7e4cdf402e412c3/secondary-legislation/pco-drafted/2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65ed99a541133ffc90e432b662d2272b0e9c160b/secondary-legislation/pco-drafted/2023/157-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 July 2023: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/402edf5a44971c978661d077b6ba6855a6c2f137))
-- 1 June 2024: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2511541da33720347bf87a148cbc324dd63a39))
+- 31 July 2023: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbf579206006dbbfc39065a4b250ecfe514c67a6))
+- 1 June 2024: [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb4afc1de8aa52a758e9fb94d91a162e4cab9a98))

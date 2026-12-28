@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 April 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 April 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aed321e2dc70a7e838882eba58ecc1c46626319d/act/public/2004/30-personal-property-securities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aed321e2dc70a7e838882eba58ecc1c46626319d) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8921cbceeeceaf406b43ca8c0c7a40fdb8227e5d/act/public/2004/30-personal-property-securities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9cbf94bf398e0fee896511a2499629c49bb77059..4fde217e868128d941e416ee91b32a4bbdad8dd7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58b4aa40b632e93ea0371010caa7840dfe430fb6/act/public/2004/30-personal-property-securities-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58b4aa40b632e93ea0371010caa7840dfe430fb6) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c4b62f02b2173374d8a57ba823299923c003c0f/act/public/2004/30-personal-property-securities-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/113cbf870f058e6c2781cf34d5feb7eba18ac52a..0f705e3b1a4493507997c5b52b7d9fa861397289) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76f3aafe6f47175a02c351a367c35f523f970fa3))
+- 3 September 2007: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/357f66d6dab7000489266c93a59060de298d38f7))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5164fd105d1a7f7447d97107ed41e8de2e94761/secondary-legislation/pco-drafted/2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfcd0ae1cd218e40c03790fb5a5b216b38b16598/secondary-legislation/pco-drafted/2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [International War Crimes Tribunals Regulations 1995](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e3b38c43ff54b55b842288dc824d1936e4a3d14))
+- 1 October 2012: [International War Crimes Tribunals Regulations 1995](../../../secondary-legislation/pco-drafted/1995/138-international-war-crimes-tribunals-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1fb20afdc1950645e3e52bf0546cfee59c321484))

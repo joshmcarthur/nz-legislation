@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d94297a8a4ef83b9212605c67bab463ff8fe433/secondary-legislation/pco-drafted/2023/97-electoral-main-rolls-closing-order-2023.md) | first version |  |
+| 22 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203b271961785e4a747411b5792a89e6d5672df5/secondary-legislation/pco-drafted/2023/97-electoral-main-rolls-closing-order-2023.md) | first version |  |

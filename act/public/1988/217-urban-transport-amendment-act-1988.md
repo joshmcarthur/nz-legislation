@@ -1,6 +1,6 @@
 # Urban Transport Amendment Act 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b299c1c4eb84b2ec77ee5eaaf8fafe24ef98b16/217-urban-transport-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/217-urban-transport-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/217/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d3e985770581cf288cc2c22f5354147c5cb1b168/217-urban-transport-amendment-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/217-urban-transport-amendment-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/217/en/latest/) · [All legislation](../../../README.md)
 
 **1988 No 217** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c7aedae9d49e9384251059c27eb46bea1ff79ae/act/public/1988/217-urban-transport-amendment-act-1988.md) | first version |  |
+| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7cd4db967d70e13eb1403eb1f999908879bc09c/act/public/1988/217-urban-transport-amendment-act-1988.md) | first version |  |

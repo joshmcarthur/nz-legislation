@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c35191f3c743cd287894fbc27e18f5cb1cc2e5d/secondary-legislation/pco-drafted/2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c875f7c7462f81115b294537bb537d660eb7d955/secondary-legislation/pco-drafted/2026/227-supreme-court-costs-and-disbursements-in-civil-appeals-amendment-rules-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2026: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0f19859b6617bea947e8d582b68a8fa80fd8765))
+- 14 September 2026: [Supreme Court Rules 2004](../../../secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d51ee4a5418be9ca3ce75ca03e743ebdbd22a812))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ec80aa8618b80e308cb236e205dc781a48d6c0b/secondary-legislation/pco-drafted/2011/341-trade-marks-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 7 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bcaeff304657847e6ded63f64de72299dec84d3/secondary-legislation/pco-drafted/2011/341-trade-marks-amendment-act-2011-commencement-order-2011.md) | first version |  |

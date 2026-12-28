@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 16 May 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 May 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7b5f692f3c6af69719440cbdd01968a677dbce3/act/public/2005/46-armed-forces-discipline-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7b5f692f3c6af69719440cbdd01968a677dbce3) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fd4961c1f441a352d358c9f195d08607124f8cc/act/public/2005/46-armed-forces-discipline-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b5a33ae4983bf9aaf2a1e5733ef52e38cca418c..a69b9b58bed7263970ea83eca30b59af38cbd8ec) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf4cb8285305880270eaff9cc69d03417b786281/act/public/2005/46-armed-forces-discipline-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf4cb8285305880270eaff9cc69d03417b786281) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fff1ec96db0a2e0bc9325688b67f7d73257d807/act/public/2005/46-armed-forces-discipline-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f11bc54b582effe86a32606586120bb5453e892d..57bcf125923e97031b72b4f2b62619f5acb66e41) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba74f73339bb9a675f8a61c7610c14668524bb96))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))

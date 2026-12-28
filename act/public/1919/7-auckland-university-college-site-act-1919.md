@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 October 1919 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 October 1919 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [University of Auckland Amendment Act 1957](../../../act/public/1957/25-university-of-auckland-amendment-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fd8e9fb73b37594f64b40bcb4cbbf76c5ea51f1/act/public/1919/7-auckland-university-college-site-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9fd8e9fb73b37594f64b40bcb4cbbf76c5ea51f1) |  |
-| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62eec34d6c8fcf6df909917ed7f73f6ec79d1654/act/public/1919/7-auckland-university-college-site-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24889fb2b4c2530b35318e1dda8e5ad7baae8b1e..9239c523d683eca0a343643f0933d6a3277dd5ea) |
+| 3 September 2007 | [University of Auckland Amendment Act 1957](../../../act/public/1957/25-university-of-auckland-amendment-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/563b6a58c16a54bbfc75c20e3bf7e87901b3b5ca/act/public/1919/7-auckland-university-college-site-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/563b6a58c16a54bbfc75c20e3bf7e87901b3b5ca) |  |
+| 24 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fd94e64719a88d57c56cf2045de1dd7947f8cfa/act/public/1919/7-auckland-university-college-site-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03d04a470c80c02fc267d1b7f0246045bc2d6e5f..135d894a3d0ce9e825f0e3827e6ba2afbc57eb5e) |

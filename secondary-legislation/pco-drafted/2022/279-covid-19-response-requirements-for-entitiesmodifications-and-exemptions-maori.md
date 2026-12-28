@@ -1,6 +1,6 @@
 # COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10f3c97fa37ddeee3cd8489edaab2f70903e7512/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/279/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/996030b7db9b6e9f1876e95ecca4164fcff03490/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/279/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/279** · Ended on 31 October 2022. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10f3c97fa37ddeee3cd8489edaab2f70903e7512/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | first version |  |
+| 31 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996030b7db9b6e9f1876e95ecca4164fcff03490/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | first version |  |

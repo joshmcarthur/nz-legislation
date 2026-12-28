@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/421361427c11c7a6f15c76c1cc3c3be72ad00369/secondary-legislation/pco-drafted/2023/165-resource-management-national-environmental-standards-for-greenhouse-gas.md) | first version |  |
+| 26 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a90fcc935e4c2fb6c9d2dfb98c7459d69901335/secondary-legislation/pco-drafted/2023/165-resource-management-national-environmental-standards-for-greenhouse-gas.md) | first version |  |

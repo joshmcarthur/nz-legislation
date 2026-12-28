@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 December 1918 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 December 1918 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/74ec81bac4bd60c87370346d01dcd2cfbe84bd7c/act/local/1918/7-dunedin-city-fish-markets-and-empowering-act-1918.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74ec81bac4bd60c87370346d01dcd2cfbe84bd7c) |  |
-| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ca8f0f1cea386bc3e4ced93d28422341307f693/act/local/1918/7-dunedin-city-fish-markets-and-empowering-act-1918.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45299ed206ae0d2f6934671f0cfd0cc0ab7565bc..4c5b0d33f7f9a5d0abf14bbd71c5e8017b6696a6) |
+| 3 September 2007 | [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md)<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb72dc77db3074e93616567f009eed60d0259db7/act/local/1918/7-dunedin-city-fish-markets-and-empowering-act-1918.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb72dc77db3074e93616567f009eed60d0259db7) |  |
+| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5a9355dc40f25c33d7468182d23967cc767c92e/act/local/1918/7-dunedin-city-fish-markets-and-empowering-act-1918.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff398c09613ac6b13ad1b10a4ece6e0c3f851987..ad9175b293d0eecfe6a0ef4fe27601023beadf03) |

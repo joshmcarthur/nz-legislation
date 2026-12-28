@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 November 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/157f26c53c1364213910379a8577d6e332ada272/act/local/1910/19-hastings-borough-loan-empowering-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/157f26c53c1364213910379a8577d6e332ada272) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f852ed6156411119bb90be602ca15e123319f81/act/local/1910/19-hastings-borough-loan-empowering-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fed3bfcf1af4d9ef2fae000e84487a96a1e8b727..c4905819433193f0cacd3db1bb945382b58caeaf) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb7ed6083f2727ca8398f58692275d1c169b0f0a/act/local/1910/19-hastings-borough-loan-empowering-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb7ed6083f2727ca8398f58692275d1c169b0f0a) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42ce4719ac96ea81a98974cc7ee08b535bbebcda/act/local/1910/19-hastings-borough-loan-empowering-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/298a213284620a16904a0a1783b14fd2be442725..133582e41560520b428e10bc027b9a1e07a8bfb8) |

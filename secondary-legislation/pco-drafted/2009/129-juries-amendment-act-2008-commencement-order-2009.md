@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c390de89c8be4c9651c3993a9008270b7a3da91/secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e927ae7bd2719f49968208a4c6e032e9ea55a9a/secondary-legislation/pco-drafted/2009/129-juries-amendment-act-2008-commencement-order-2009.md) | first version |  |

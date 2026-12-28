@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 April 1996 and 12 November 2018. The changes in that time show as one.
+> There is no text between 19 April 1996 and 12 November 2018, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/23dc12e4b4d0056c32a972c8c92618bfdc340e5f/secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23dc12e4b4d0056c32a972c8c92618bfdc340e5f) |  |
-| 19 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7af9f537e8318d43c254a0caf8425e7ee5b3792c/secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f22d14744c8fe03d40ba1c650c937122fa7b11d8..08004101780ed0c8a537ae58c63056157e082018) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1b02cdceb4d8d7502982913f717529f9f155665/secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1b02cdceb4d8d7502982913f717529f9f155665) |  |
+| 19 April 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4450f9d82b9e446e6c216e3d470f0c187a815f6/secondary-legislation/pco-drafted/1996/65-mining-tenures-registration-regulations-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c305d6aad6b985e60eee3c8a2ed41bd8b6d1e48b..a8cede6fd59672f9a9dd449ecbe3af43f2ea9639) |

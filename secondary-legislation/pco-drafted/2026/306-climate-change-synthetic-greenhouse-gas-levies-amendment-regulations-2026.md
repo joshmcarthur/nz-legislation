@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/326181d2ffd8829e15ea74a6e1dd53cf5878ccf7/secondary-legislation/pco-drafted/2026/306-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf0a0cd29a76f49c990fca2e368520a81750d302/secondary-legislation/pco-drafted/2026/306-climate-change-synthetic-greenhouse-gas-levies-amendment-regulations-2026.md) | first version |  |

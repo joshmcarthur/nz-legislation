@@ -1,6 +1,6 @@
 # Appropriation Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9bad00e7199a057641e67916a06e84f24760137/62-appropriation-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/62-appropriation-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/62/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15c705addd509639ce3d73a320f3f0ebc0559975/62-appropriation-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1902/62-appropriation-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/public/1902/62/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 62** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92142a1584368e5b23dd62ad6abc5c20419d3efc/act/public/1902/62-appropriation-act-1902.md) | first version |  |
+| 3 October 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c8a984ff27c1ae9b672778003bc95134a4ec5e1/act/public/1902/62-appropriation-act-1902.md) | first version |  |

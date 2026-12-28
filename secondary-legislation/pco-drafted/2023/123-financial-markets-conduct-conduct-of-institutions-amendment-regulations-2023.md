@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/269af333ce4c45524d269888307d48419e998a3e/secondary-legislation/pco-drafted/2023/123-financial-markets-conduct-conduct-of-institutions-amendment-regulations-2023.md) | first version |  |
+| 6 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/160906439033d2875a52c31c6bad9dc099491fea/secondary-legislation/pco-drafted/2023/123-financial-markets-conduct-conduct-of-institutions-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 March 2025: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f1bc3a54a12a55d9d9c24a659cd018eb141398a))
+- 31 March 2025: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc9c3ae4dc79ee86e856144b0a1bbb4426394207))

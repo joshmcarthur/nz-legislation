@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e99c2e64657a2a624755cf574bad6f235170fa5/11-judicature-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/11-judicature-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a91e8a9cde71cb05b18866a5e73deb423562eac/11-judicature-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/11-judicature-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/11/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57a3fa9d314a82eab58afb5b6a1ca2761a6497b7/act/public/1955/11-judicature-amendment-act-1955.md) | first version |  |
+| 12 May 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/836269fe3d525170bd09e5d5f3ad6dd8bf83b366/act/public/1955/11-judicature-amendment-act-1955.md) | first version |  |

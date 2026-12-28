@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/814ee54bbfa148228063d8a2f8324509cf7dc610/secondary-legislation/pco-drafted/2004/468-family-courts-amendment-rules-no-2-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f306922a83bcad20dc39d379a29c99d61a93e646/secondary-legislation/pco-drafted/2004/468-family-courts-amendment-rules-no-2-2004.md) | first version |  |

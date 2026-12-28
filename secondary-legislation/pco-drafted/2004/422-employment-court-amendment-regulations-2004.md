@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1efcd32e9696ec4c2f8de27e1c049e01f92adc/secondary-legislation/pco-drafted/2004/422-employment-court-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f62c17abe7c2b7f6bd29570bd0e70cb8bd905d74/secondary-legislation/pco-drafted/2004/422-employment-court-amendment-regulations-2004.md) | first version |  |

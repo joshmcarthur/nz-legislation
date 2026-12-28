@@ -1,6 +1,6 @@
 # Veterans' Support Amendment Regulations (No 3) 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e42ffcd4d507b66606bfc35780a242464b16fd7e/115-veterans-support-amendment-regulations-no-3-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/115/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/10044ba4409cd4f0b6475bc71cd819f602c4acfc/115-veterans-support-amendment-regulations-no-3-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/115/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/115** · Ended on 1 April 2017. Not on `main` · New Zealand Defence Force
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e42ffcd4d507b66606bfc35780a242464b16fd7e/115-veterans-support-amendment-regulations-no-3-2016.md) | first version |  |
+| 1 April 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10044ba4409cd4f0b6475bc71cd819f602c4acfc/115-veterans-support-amendment-regulations-no-3-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2016: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25a289721a07a644035bca1d6d8175c3d3469b3e))
+- 30 June 2016: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e4f2b9de2813a630b0370a4e2b1e5148894443f))

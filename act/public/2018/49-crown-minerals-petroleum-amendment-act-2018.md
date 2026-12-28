@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0268b2a152fa554e91ad1f2b8e7817bd40f11cd1/act/public/2018/49-crown-minerals-petroleum-amendment-act-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb932ba532bf65858fec8f45e836a7270304ec9a/act/public/2018/49-crown-minerals-petroleum-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 November 2018: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54910fd7b53fa0eb3656d6f27f85cb331d3366b4))
+- 13 November 2018: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28b9e332a034048d677aa723895d82fb3b0bbbbb))

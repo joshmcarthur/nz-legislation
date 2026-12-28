@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 April 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 April 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96914b995814087810b02d6d8e9bd1c22bca0796/act/public/2001/6-administration-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/96914b995814087810b02d6d8e9bd1c22bca0796) |  |
-| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a22576e309b256d331e3f2490f6b84a2dd1d6ab/act/public/2001/6-administration-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5f3e1716559188c01609f682018a77d78d19de0..cd18b0941f51f775e122270a1253d3fbd66f5c87) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e35c35faf4771ae6d6d22aab9e2d28dea55c3d1/act/public/2001/6-administration-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e35c35faf4771ae6d6d22aab9e2d28dea55c3d1) |  |
+| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5620e2e058acab9b8d12e6809dbecc2da3639af0/act/public/2001/6-administration-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fea35b3a8eb64ee72b9d6d2107fccb2b6348e1f7..b7423b8ee763ea61e6b7d994919276f524b5e825) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57e62950bb7a480317aa6ba401d21ed9236d93b0))
+- 3 September 2007: [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c5b43e8ba312c0e03bc9bc9c319fd7ed6f01ae8))

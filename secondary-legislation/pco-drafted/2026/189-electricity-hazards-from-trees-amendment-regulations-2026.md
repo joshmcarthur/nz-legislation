@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6ed647e1ea1dd22a0b79b9b5e15aee15bd225b9/secondary-legislation/pco-drafted/2026/189-electricity-hazards-from-trees-amendment-regulations-2026.md) | first version |  |
+| 22 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bfbbbcdc102b58ab8b740c090360e99efe1ce74/secondary-legislation/pco-drafted/2026/189-electricity-hazards-from-trees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 July 2026: [Electricity (Hazards from Trees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfac7c65ebdabc36412b4064dcdda03b937e572a))
+- 23 July 2026: [Electricity (Hazards from Trees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f13b903738d904e5b7ea623dbf57e47e684e653a))

@@ -1,6 +1,6 @@
 # Coroners (Salaries and Superannuation) Determination 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c1cd98006db5e699fd0e173a73b4ad4c4af4fce/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/796758fbbdf42c943168f032e5809c1020ba779c/15-coroners-salaries-and-superannuation-determination-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/15-coroners-salaries-and-superannuation-determination-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/15/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/15** · Ended on 24 January 2019. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 January 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1cd98006db5e699fd0e173a73b4ad4c4af4fce/15-coroners-salaries-and-superannuation-determination-2018.md) | first version |  |
+| 24 January 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/796758fbbdf42c943168f032e5809c1020ba779c/15-coroners-salaries-and-superannuation-determination-2018.md) | first version |  |

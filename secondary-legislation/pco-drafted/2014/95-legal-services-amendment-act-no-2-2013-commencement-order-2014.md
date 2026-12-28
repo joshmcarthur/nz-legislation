@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a66a9e111e1111bf52a44d42cc2cdd896ec6628c/secondary-legislation/pco-drafted/2014/95-legal-services-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8faf6ceeae78d0a976f0ca16d9339f9e7c1f678/secondary-legislation/pco-drafted/2014/95-legal-services-amendment-act-no-2-2013-commencement-order-2014.md) | first version |  |

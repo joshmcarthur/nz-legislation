@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b50c60e72e18a9bb2aca93d1896625990cb9e769/secondary-legislation/pco-drafted/2007/115-the-queens-service-order.md) | first version |  |
+| 17 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/712d9f9e03577d489f8894366cc6e8e3d1039de1/secondary-legislation/pco-drafted/2007/115-the-queens-service-order.md) | first version |  |

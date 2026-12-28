@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e8ee845d59b4c28c466a6ee3d028229e21df5eb/secondary-legislation/pco-drafted/1998/20-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2c9fed2939bee9fe51cf4b8a176b9aa6550c283/secondary-legislation/pco-drafted/1998/20-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | first version |  |

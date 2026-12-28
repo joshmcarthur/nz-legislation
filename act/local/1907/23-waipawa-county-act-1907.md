@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 November 1907 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 November 1907 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Hospitals and Charitable Institutions Act 1908](../../../act/public/1908/77-hospitals-and-charitable-institutions-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/886bd90eee7812a4de2d230def5e43e5d3c40a31/act/local/1907/23-waipawa-county-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/886bd90eee7812a4de2d230def5e43e5d3c40a31) |  |
-| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c8fad9b3df2724a2268437b87b95d1e681ba36d/act/local/1907/23-waipawa-county-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7015ade210dc75be481571089dd789cf5fad6d70..ef89fb6b5f9f8756a7b37697fb3d2e8b806b8423) |
+| 3 September 2007 | [Hospitals and Charitable Institutions Act 1908](../../../act/public/1908/77-hospitals-and-charitable-institutions-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/facbefb3a43a02a15977ef0833de1e4d1808c904/act/local/1907/23-waipawa-county-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/facbefb3a43a02a15977ef0833de1e4d1808c904) |  |
+| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00177bc314f4a8bc34115eed723b78f938cd0a54/act/local/1907/23-waipawa-county-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a1c8cce5058d98e6debe64210c06469e53db075f..4a5e3d2fb34fff1f945fe7164878935d46b07114) |

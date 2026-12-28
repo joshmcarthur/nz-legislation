@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 October 1899 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 October 1899 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5577eb4044c8670eda4d23c9f5c5d03754f4d725/act/local/1899/9-wellington-city-streets-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5577eb4044c8670eda4d23c9f5c5d03754f4d725) |  |
-| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c840618ea8fefb5a1cb4840e1e8d28bd904d2df/act/local/1899/9-wellington-city-streets-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76a796379f364908355a310a6d9e914b464298f6..ffa384032df6772fccffaa0eb26dd6d47aa6ae0f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1ddfd037be0cc37b834f98a8b3c61d13177e5b9/act/local/1899/9-wellington-city-streets-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c1ddfd037be0cc37b834f98a8b3c61d13177e5b9) |  |
+| 6 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18dbcd9238464ad4c64dddb7cbfd7207f63d3a93/act/local/1899/9-wellington-city-streets-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5943749e220b3b3c393b2341bdd531b8c180c54..1d1678052689b97ab73461955c8c6ca20de32474) |

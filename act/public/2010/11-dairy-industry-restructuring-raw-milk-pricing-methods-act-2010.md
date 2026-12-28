@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9ecac5d57301ca82bbba3bb65f24ec36363ab2f/act/public/2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md) | first version |  |
+| 8 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6d5f57682a3c3ddf5fbd4e705e7b0f96483fcf/act/public/2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2010: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07e8320f7faa99388071568f1a9edfa362e4d619))
+- 9 April 2010: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6aca96630dbbc31026435978aa0e5ac493845cd))

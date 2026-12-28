@@ -1,6 +1,6 @@
 # Biosecurity (Resource Management Act Exemption) Regulations 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cacc0f038f5c6fb303576c29063138f3bc5c49e8/331-biosecurity-resource-management-act-exemption-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/331-biosecurity-resource-management-act-exemption-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/331/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7be14a74f6b4a321210a54413c7f4dc4b1e408b3/331-biosecurity-resource-management-act-exemption-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/331-biosecurity-resource-management-act-exemption-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/331/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2005/331** · Ended on 16 December 2007. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cacc0f038f5c6fb303576c29063138f3bc5c49e8/331-biosecurity-resource-management-act-exemption-regulations-2005.md) | first version |  |
+| 16 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7be14a74f6b4a321210a54413c7f4dc4b1e408b3/331-biosecurity-resource-management-act-exemption-regulations-2005.md) | first version |  |

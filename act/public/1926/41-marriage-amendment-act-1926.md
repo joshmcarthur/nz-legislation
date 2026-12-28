@@ -1,6 +1,6 @@
 # Marriage Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f033d75a40b92ae9e5821802e9b503595aef09c9/41-marriage-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/41-marriage-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6fe4f8ca23d8e0ec67840e42927fdd73ac7a50eb/41-marriage-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/41-marriage-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/41/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cff159ac17534418b213cc2efc457235272b2fe/act/public/1926/41-marriage-amendment-act-1926.md) | first version |  |
+| 9 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c9b099da7d3a3dc4b59826e4e1d3f17441f1cec/act/public/1926/41-marriage-amendment-act-1926.md) | first version |  |

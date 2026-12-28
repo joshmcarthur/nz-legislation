@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbaecdbd747815a8c412fa76e7d36a7debf5eee6/secondary-legislation/pco-drafted/2002/363-property-relationships-specified-sum-order-2002.md) | first version |  |
+| 15 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a4e0c559ab42fed9d7c93eb4afe4b44fda1a057/secondary-legislation/pco-drafted/2002/363-property-relationships-specified-sum-order-2002.md) | first version |  |

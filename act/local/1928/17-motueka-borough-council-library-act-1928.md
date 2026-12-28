@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 October 1928 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 October 1928 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f74a91ccc82d6d9945df8c217df26c0d0d08bb8/act/local/1928/17-motueka-borough-council-library-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f74a91ccc82d6d9945df8c217df26c0d0d08bb8) |  |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b676798b4ddba58e328f1033dfb753b2ef9d8330/act/local/1928/17-motueka-borough-council-library-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/224f2748de814fb2bf75b357ebbcb2f2a49cf6e2..959423f23de5fed561908ace3cbd62037e01eb7c) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/383a4c12dc0a8b879a3426e3289c3fb5d1bb049b/act/local/1928/17-motueka-borough-council-library-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/383a4c12dc0a8b879a3426e3289c3fb5d1bb049b) |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e1295c5a9750173d8c20c60cb7c687201eaa5b8/act/local/1928/17-motueka-borough-council-library-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50819d77798dd26584f1eca828eba9429439112c..956d2a29e0a565e11c8222b647f3f0585ce094df) |

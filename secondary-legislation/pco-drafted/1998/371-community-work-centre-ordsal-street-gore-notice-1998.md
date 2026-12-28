@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93d5c1f306ef7ad8cb73edd26d10453dd663772c/secondary-legislation/pco-drafted/1998/371-community-work-centre-ordsal-street-gore-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb02b18f77321fccd4d0f121aa2c5ca4aa747fad/secondary-legislation/pco-drafted/1998/371-community-work-centre-ordsal-street-gore-notice-1998.md) | first version |  |

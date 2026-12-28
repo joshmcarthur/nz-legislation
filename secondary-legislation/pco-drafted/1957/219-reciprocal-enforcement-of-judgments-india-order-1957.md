@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88f810d4714b10c439dfea19742a52792e5bb490/secondary-legislation/pco-drafted/1957/219-reciprocal-enforcement-of-judgments-india-order-1957.md) | first version |  |
+| 11 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d0debd9b7ee02d84db74230c8288a70ef1fb6da/secondary-legislation/pco-drafted/1957/219-reciprocal-enforcement-of-judgments-india-order-1957.md) | first version |  |

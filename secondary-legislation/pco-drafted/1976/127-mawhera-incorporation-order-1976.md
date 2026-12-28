@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 May 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1d3c5e1655f9b798d865d59b62699e039225f8/secondary-legislation/pco-drafted/1976/127-mawhera-incorporation-order-1976.md) | first version |  |
+| 21 May 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e897aacfdc8da5fc762fadf818ed845877323d92/secondary-legislation/pco-drafted/1976/127-mawhera-incorporation-order-1976.md) | first version |  |

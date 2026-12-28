@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cc7c7520a356a91c9c5d060d6e97cfabead3474/secondary-legislation/pco-drafted/2005/164-community-work-centre-station-road-kaikohe-notice-2005.md) | first version |  |
+| 24 June 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8ac96fd81d4adda9b12221a7bb9a36065929d3a/secondary-legislation/pco-drafted/2005/164-community-work-centre-station-road-kaikohe-notice-2005.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2022 | [Regional Comprehensive Economic Partnership (RCEP) Legislation Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b94ec7357085dfd050d36889b3ff15b6046d3b3/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b94ec7357085dfd050d36889b3ff15b6046d3b3) |  |
-| 27 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8171e68bf51543b60594b2d857de56c01809f29/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7705af4276b7de6616a49c6c85d0f8562507612e..a7c4c15e7c5b3804e83535b396690db81a7af4f5) |
+| 1 January 2022 | [Regional Comprehensive Economic Partnership (RCEP) Legislation Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/403-regional-comprehensive-economic-partnership-rcep-legislation-act-commencement.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f99f0fbd028586baf2c9ab4442c03586024c47c/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f99f0fbd028586baf2c9ab4442c03586024c47c) |  |
+| 27 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c809ac7c8687596eb3f292bbca22a91fd9faee/act/public/2021/40-regional-comprehensive-economic-partnership-rcep-legislation-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d9b94ec5f40e67c30cae4031cd48ec38c4c50c3..b7d20f034999299fa5579380ac60cab9310dea66) |
 
 ## What this law changed (2)
 
-- 1 January 2022: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8e680d6f910909cd64385a9eb3351e427937368))
-- 1 January 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31c73ddc0bde5446bf70bb477e22504f9a9eb487))
+- 1 January 2022: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fcb2bd6cf85fcc63bfe7c687091be290b4119e46))
+- 1 January 2022: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49f4cf7a130c2b144f193cf6a51890d80e1818e5))

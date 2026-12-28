@@ -1,6 +1,6 @@
 # Medical Amendment Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd65bb6a4a276ba49824e16ca425e7beb8fdcefe/40-medical-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/40-medical-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82cc7405ae5340160200d943107162c74206eedf/40-medical-amendment-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/40-medical-amendment-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/40/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbfbd5ecd22d6c76dc76553a4e16b7e803f58f45/act/public/1954/40-medical-amendment-act-1954.md) | first version |  |
+| 28 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01d2b67b2b21b8b4efabf3a85f7179b409878f5c/act/public/1954/40-medical-amendment-act-1954.md) | first version |  |

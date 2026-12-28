@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c49594959987b7679b8afb72aba9b023aca84092/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c49594959987b7679b8afb72aba9b023aca84092) |  |
-| 27 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70890770fff6040f66f2d1de206cbd828f9aa73e/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f575805b678c87976af3ef6aba33ae7926483d7..77e635cd255479637461d1a2533e8492a6020faa) |
+| 27 November 2025 C |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54f638cca707e34e96177801ffd0c28fabf23aa3/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54f638cca707e34e96177801ffd0c28fabf23aa3) |  |
+| 27 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f642e7782962a54b0a8c81b62b4003e1d69685bb/act/public/2025/75-immigration-fiscal-sustainability-and-system-integrity-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ed4a800d79d3a61d8f3356fc7bc825da343d240..5060cf3bcdf3b38375c4b9a13eed31b3718939a5) |
 
 ## What this law changed (5)
 
-- 28 November 2025: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e7f2330892cee5dfc78a1b0162ae6b8d39b3108))
-- 28 November 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d711ca5509f59efb73f391d5108a33e8565cb37a))
-- 27 February 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33e37454398cc2831d0c57546484b10d19822b86))
-- 27 May 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf41f63ad26e71ae0bebaf500ecb925e236adb35))
-- 27 November 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1cadc58ca956af12948be796224a2fb824f7d4e))
+- 28 November 2025: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1305b5e0e9387449677044d3137ec82a4c34bf91))
+- 28 November 2025: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db5d60227bcb6287567547b9a7ffb137e9864284))
+- 27 February 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04ae30fabc7de567bd0687359252dc35fa4b7d16))
+- 27 May 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54744934166d6221ad6365d07276c26e170a4110))
+- 27 November 2026: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/614d15e5507bec6dc1e25323fa1ce173126b4706))

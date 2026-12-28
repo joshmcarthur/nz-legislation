@@ -1,6 +1,6 @@
 # Health Practitioners (Quality Assurance Activity—Taranaki DHB) Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a681e5a4bb46824de4d408f6e480f81e0f3c2c16/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/344/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/48f4cecdb47e6316492fb0775952049728f61401/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/344/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/344** · Ended on 2 November 2014. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a681e5a4bb46824de4d408f6e480f81e0f3c2c16/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) | first version |  |
+| 2 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48f4cecdb47e6316492fb0775952049728f61401/344-health-practitioners-quality-assurance-activitytaranaki-dhb-notice-2009.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b705aec67910f2e038732ad1ef8316685ac85bd/act/local/1970/12-gisborne-harbour-board-loan-and-empowering-act-1970.md) | first version |  |
+| 18 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c1843186419b30637027ce7663c7aa72e7129c4/act/local/1970/12-gisborne-harbour-board-loan-and-empowering-act-1970.md) | first version |  |

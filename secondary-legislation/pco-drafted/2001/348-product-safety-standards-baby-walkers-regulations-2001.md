@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a51b2110b8f241d89acdc073814cdd76bd7a567/secondary-legislation/pco-drafted/2001/348-product-safety-standards-baby-walkers-regulations-2001.md) | first version |  |
+| 18 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74d341ad4732a008129cf2852ff7a0d562cd1541/secondary-legislation/pco-drafted/2001/348-product-safety-standards-baby-walkers-regulations-2001.md) | first version |  |

@@ -1,6 +1,6 @@
 # Wages Protection and Contractors' Liens Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8dc8e9af2c69c9d561c92363c5cb4464389d54dc/27-wages-protection-and-contractors-liens-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/27-wages-protection-and-contractors-liens-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/99e431e1a12d523522645e552638bd9151ad07fa/27-wages-protection-and-contractors-liens-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/27-wages-protection-and-contractors-liens-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/27/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f905681a37908fbf433083b9745e24744130e318/act/public/1939/27-wages-protection-and-contractors-liens-act-1939.md) | first version |  |
+| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8fb2e24b22ecc615d33de782d2b5e335cb68815/act/public/1939/27-wages-protection-and-contractors-liens-act-1939.md) | first version |  |

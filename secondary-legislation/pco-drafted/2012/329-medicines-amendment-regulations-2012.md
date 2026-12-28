@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5c71e07b615e6613ffc0460e401df4fee0ffee1/secondary-legislation/pco-drafted/2012/329-medicines-amendment-regulations-2012.md) | first version |  |
+| 29 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4752fcda256c19c237ccd2265dafa6b96b4ab18b/secondary-legislation/pco-drafted/2012/329-medicines-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 November 2012: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eea9402c17e01176d0dd25fd3aaf26d44e4e691))
+- 29 November 2012: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19ef5dbc4d42525f16a26a8c6b766e31b9329cc5))

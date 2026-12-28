@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fc403db25cd4a436b29930f41641299142b9655/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | first version |  |
+| 6 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f667cc29225c2056f064ac24540f179c1c3a59c2/act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | first version |  |

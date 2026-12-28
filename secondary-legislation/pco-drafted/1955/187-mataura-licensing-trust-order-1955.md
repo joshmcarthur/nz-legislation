@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eaa9325ab29ec219e6ce0b3efedd66503777448/secondary-legislation/pco-drafted/1955/187-mataura-licensing-trust-order-1955.md) | first version |  |
+| 28 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/330f626217c28c227c66e98b13ffd1eaeecb0966/secondary-legislation/pco-drafted/1955/187-mataura-licensing-trust-order-1955.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 October 1908 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 October 1908 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Wellington City Empowering and Amendment Act 1924](../../../act/local/1924/19-wellington-city-empowering-and-amendment-act-1924.md)<br>Wellington City Empowering and Amendment Act 1911 (1911 No 42 (L))<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8577fc74f86cc4e6e2c2d04b5512518ed5b341d7/act/local/1908/39-wellington-city-empowering-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8577fc74f86cc4e6e2c2d04b5512518ed5b341d7) |  |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2885ba0fd5a07488995e86b4d2661c96697697b/act/local/1908/39-wellington-city-empowering-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f401faaf8f1bae411f667b745d0c6f8b5a67b98..178850be55cfdc65aa03c235679a92cb2f136b3b) |
+| 3 September 2007 | [Wellington City Empowering and Amendment Act 1924](../../../act/local/1924/19-wellington-city-empowering-and-amendment-act-1924.md)<br>Wellington City Empowering and Amendment Act 1911 (1911 No 42 (L))<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/926e8b5ffef0603824e2c8e8b2bb0b6286d83284/act/local/1908/39-wellington-city-empowering-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/926e8b5ffef0603824e2c8e8b2bb0b6286d83284) |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3951f9ee0656ab6454f97aae0b7c692bd99a33d/act/local/1908/39-wellington-city-empowering-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e630aaf8233fde426879a96f1c8ecd9fc1efcdd1..e97cc28138ddf293df69b56863b293e477b9a78d) |

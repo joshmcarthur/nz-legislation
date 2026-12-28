@@ -1,6 +1,6 @@
 # Litter Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/935e407c28ca27437b48b724fb9f148f32995dfd/185-litter-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/185-litter-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/185/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c0217dceb136184d52991d53ca785c9f9db69ac/185-litter-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/185-litter-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/185/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 185** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0b83bbfe899f81a032433d4cff38cc1b6cce3f5/act/public/1985/185-litter-amendment-act-1985.md) | first version |  |
+| 17 December 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ca9c3bf4703d19132d47dde697ca1be5b10d22e/act/public/1985/185-litter-amendment-act-1985.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9c69febd9db6365ae56919637ea6a5cde3d071))
+- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d028af2e54af06fafdae7a26b24190f487529ada))

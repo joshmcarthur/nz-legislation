@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1909 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 December 1909 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ee314deb04a16c4716e0ae845eea8e10e430757/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4ee314deb04a16c4716e0ae845eea8e10e430757) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63206431ad08cbd8b82f8124bb945712e5def2e4/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ad7f4741a7de6bb50a4adf14086d955ead61dfc..0eac244acc09137b8006fd5a4a2c603756ba0857) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edd869eef27d6277eb59f937e97bdb6c5047e52f/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edd869eef27d6277eb59f937e97bdb6c5047e52f) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f26be9292b742a1e105da17faf3d6c6bb792c621/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8ba4424682bb797b37a087aa1bee4174b6a7dca..a87d23bc9d624bef6719299c53f727c27e57b76a) |

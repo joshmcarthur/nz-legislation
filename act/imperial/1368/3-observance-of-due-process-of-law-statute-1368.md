@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f9fcfcf0001c479e940c0033de360ef1f55915f/act/imperial/1368/3-observance-of-due-process-of-law-statute-1368.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0ebeeac564d40a097ba05b97038cc66539a9498/act/imperial/1368/3-observance-of-due-process-of-law-statute-1368.md) | first version |  |

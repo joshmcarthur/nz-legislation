@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 4 June 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 4 June 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/933c113e2036e2a31715fcc8f4c49be4c674c1bb/act/public/1996/23-biosecurity-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/933c113e2036e2a31715fcc8f4c49be4c674c1bb) |  |
-| 4 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f240743d9e9eedb9dfd9fe6e4255cbd360a4924c/act/public/1996/23-biosecurity-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c4ca1108793d80745e0931e47fc4c544362cc2b2..f7f0ef9448f6a4d3466fa0b1d2c0d4ab2a289326) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a9b4c686d0b13e9d3da4f146f82518bfd64e916/act/public/1996/23-biosecurity-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a9b4c686d0b13e9d3da4f146f82518bfd64e916) |  |
+| 4 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd9b0b8d36693bee7a8d5b11e5b9c1f4801bfaa/act/public/1996/23-biosecurity-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77e15039ac0d951a3e83ef4410b2e32ab5ec09c7..eb369f86d590c872875f402aeb745483651a5a01) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59032d32fa269b6fe527a6de3a23fbb9ced1683e))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be80199dbaf2dd2cec2ebbe18b52ceb495beb7af))

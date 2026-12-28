@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fee7173fca0de102b66a71e69319e0aaa152db3/act/public/2021/58-education-and-training-amendment-act-2021.md) | first version |  |
+| 15 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f3ed3aca4e74a9adddda8067690e8e167ece249/act/public/2021/58-education-and-training-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 December 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59692e0d76c65c628e397c74101157e0e959c501))
+- 16 December 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/141f416e4863b6f88ab290fc898c2262551d06b7))

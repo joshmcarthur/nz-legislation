@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f992afcfb9be75f5c764b1d405fc273ecd5a88/act/public/1948/67-local-legislation-act-1948.md) | first version |  |
+| 1 April 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd7c21f19fa5c7855aa8552c8f85b22845ddaf14/act/public/1948/67-local-legislation-act-1948.md) | first version |  |

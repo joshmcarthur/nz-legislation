@@ -1,6 +1,6 @@
 # Industrial Relations Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/885ebc2de6861e0437943a640fcaec36759c5b8f/180-industrial-relations-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/180-industrial-relations-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/180/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c70c1e7cb5fc31f827528161e722819d96f1922/180-industrial-relations-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/180-industrial-relations-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/180/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 180** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15e806196c8df7f6c46253a3c4abcdcdb49ea896/act/public/1982/180-industrial-relations-amendment-act-1982.md) | first version |  |
+| 17 December 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f8f1dbb3adf4b5c599549784388cd08cd3ef54c/act/public/1982/180-industrial-relations-amendment-act-1982.md) | first version |  |

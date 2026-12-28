@@ -1,6 +1,6 @@
 # Native Townships Act Amendment Act 1899
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b84e625294431812749c4631a815b8941bf78b77/9-native-townships-act-amendment-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/9-native-townships-act-amendment-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d750cb3a9719f03465a16cc3527aa1c5c61a9325/9-native-townships-act-amendment-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/9-native-townships-act-amendment-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/9/en/latest/) · [All legislation](../../../README.md)
 
 **1899 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/915923afad2cea0fc694efb134dae4da4ee1e5c2/act/public/1899/9-native-townships-act-amendment-act-1899.md) | first version |  |
+| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45b997b76634ba5a4770d2ede25fac2a35a628df/act/public/1899/9-native-townships-act-amendment-act-1899.md) | first version |  |

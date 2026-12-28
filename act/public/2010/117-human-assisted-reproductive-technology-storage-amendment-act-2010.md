@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1341684dc9af278e43172062d4241894bbe91e8a/act/public/2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md) | first version |  |
+| 16 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee40b5c1deef32fe068fcd99d671a145766397f/act/public/2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md) | first version |  |

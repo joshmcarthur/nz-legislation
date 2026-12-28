@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b8f4c9b74b7212b64d850c34eaec42faf4da334/secondary-legislation/pco-drafted/2000/275-customs-and-excise-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23f9ad4eff0291a307960e45072d24cade47a679/secondary-legislation/pco-drafted/2000/275-customs-and-excise-amendment-regulations-2000.md) | first version |  |

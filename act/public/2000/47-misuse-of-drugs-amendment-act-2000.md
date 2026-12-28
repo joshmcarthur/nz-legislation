@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 14 November 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 November 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a11b99cd7e5c2cb68e22e41438ed87612a013bcc/act/public/2000/47-misuse-of-drugs-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a11b99cd7e5c2cb68e22e41438ed87612a013bcc) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18f70c117914e934db41eb96271ec654f5bd38a5/act/public/2000/47-misuse-of-drugs-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ecad9189adb15ac8efc566e7c661506c10e574fb..2b1101bfb3af0fecc58ebd8784a53d8ca029ba57) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40ab01f68527524d06875402685d9de2bfd9b22e/act/public/2000/47-misuse-of-drugs-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40ab01f68527524d06875402685d9de2bfd9b22e) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f56da6e78c0469a66d5b498d4493828300f8445/act/public/2000/47-misuse-of-drugs-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c003c8323764b221c4fa82c52596bec5aa72d54..658825070179a116a3088a413a2da8008c8be8de) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/251760fdfd037af35bf1f639f4585cc4dde3c3a7))
-- 3 September 2007: [Misuse of Drugs Amendment Act 1998](../../../act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/104ac7a88f706eade3249449e2714695b107f6df))
+- 3 September 2007: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c79567a147a5c0549f4afeb8cb1a05f217c684da))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1998](../../../act/public/1998/14-misuse-of-drugs-amendment-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63737d25b4e36eeeb893027b5974603c3569c332))

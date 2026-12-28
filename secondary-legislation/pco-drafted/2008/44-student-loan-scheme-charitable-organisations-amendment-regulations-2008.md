@@ -1,6 +1,6 @@
 # Student Loan Scheme (Charitable Organisations) Amendment Regulations 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ad9aed76b6dfe7c45784c87ea4a9591da94d937f/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9380438b57dbaa160f41c488348c95b7c27c7cb5/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/44/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/44** · Ended on 1 April 2012. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad9aed76b6dfe7c45784c87ea4a9591da94d937f/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) | first version |  |
+| 1 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9380438b57dbaa160f41c488348c95b7c27c7cb5/44-student-loan-scheme-charitable-organisations-amendment-regulations-2008.md) | first version |  |

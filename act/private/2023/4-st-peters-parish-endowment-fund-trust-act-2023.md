@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d7c0c48582dab0d53c6c8d6f44c3d49268c2894/act/private/2023/4-st-peters-parish-endowment-fund-trust-act-2023.md) | first version |  |
+| 31 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f45c640c081d94419b308bd74a771d2400ba3fe/act/private/2023/4-st-peters-parish-endowment-fund-trust-act-2023.md) | first version |  |

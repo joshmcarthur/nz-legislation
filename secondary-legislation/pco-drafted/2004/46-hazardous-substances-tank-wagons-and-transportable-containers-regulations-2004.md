@@ -1,6 +1,6 @@
 # Hazardous Substances (Tank Wagons and Transportable Containers) Regulations 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/238916f9c7b02defb26869245bfb690bfd83c86e/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b738b01c34d881bee2c8715373f7cd33b5af937e/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/46/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/46** · Ended on 1 December 2017. Not on `main` · Ministry for the Environment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238916f9c7b02defb26869245bfb690bfd83c86e/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) | first version |  |
+| 1 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b738b01c34d881bee2c8715373f7cd33b5af937e/46-hazardous-substances-tank-wagons-and-transportable-containers-regulations-2004.md) | first version |  |

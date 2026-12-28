@@ -1,6 +1,6 @@
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2017
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/db1891b0ac9836ae82f1ff5ad9f7ea9f7f4a27a4/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/786b5986f11429a355c8e6f07e91bb03f72a459f/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/71/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2017/71** · Ended on 1 July 2019. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db1891b0ac9836ae82f1ff5ad9f7ea9f7f4a27a4/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) | first version |  |
+| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/786b5986f11429a355c8e6f07e91bb03f72a459f/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) | first version |  |

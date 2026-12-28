@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41b37ffb84e34eb7ab9278b24bdcc6a5977f9b0f/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | first version |  |
+| 29 August 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98913ca37664ee5295b6a89436e7a75a32c4862c/act/private/1958/1-thomson-adoption-discharge-act-1958.md) | first version |  |

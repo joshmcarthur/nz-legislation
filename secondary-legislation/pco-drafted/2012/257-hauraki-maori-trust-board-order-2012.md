@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a723a5e8e0c34b44cfe526797d5032f3dff830ab/secondary-legislation/pco-drafted/2012/257-hauraki-maori-trust-board-order-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e16ded89f18219ef07f82e69c674d03b8cb2e41/secondary-legislation/pco-drafted/2012/257-hauraki-maori-trust-board-order-2012.md) | first version |  |

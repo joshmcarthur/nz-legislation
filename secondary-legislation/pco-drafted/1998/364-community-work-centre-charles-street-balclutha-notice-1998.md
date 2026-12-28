@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/095ee249e3d6e16569dc0e5396e6bb76b6c024ad/secondary-legislation/pco-drafted/1998/364-community-work-centre-charles-street-balclutha-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cea10d1458600aa9dd637552b626541a89700119/secondary-legislation/pco-drafted/1998/364-community-work-centre-charles-street-balclutha-notice-1998.md) | first version |  |

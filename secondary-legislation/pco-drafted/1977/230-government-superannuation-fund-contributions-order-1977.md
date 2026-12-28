@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c997d4d3dfbcdd9af0141d3cf3452e73d612437/secondary-legislation/pco-drafted/1977/230-government-superannuation-fund-contributions-order-1977.md) | first version |  |
+| 9 September 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61081c9acec74c97de796dcd537d895a6afa60de/secondary-legislation/pco-drafted/1977/230-government-superannuation-fund-contributions-order-1977.md) | first version |  |

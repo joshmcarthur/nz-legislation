@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/889ba230c434f467a57881ab6008f3e5728dcf7b/secondary-legislation/pco-drafted/2024/150-coroners-forms-amendment-regulations-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c105bce52b68e35f41b8b26c7a4f8b090ebff55/secondary-legislation/pco-drafted/2024/150-coroners-forms-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [Coroners (Forms) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81b0540634280da51513bfce99f91c59634b5d2f))
+- 1 September 2024: [Coroners (Forms) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/416-coroners-forms-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88459673acfcbb3b365b27cf5625fcc9bc91b61a))

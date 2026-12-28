@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Te Awamutu Residential Trust) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/da9d08ff8db9edd153aebb0fe46eb5f3751e4a6f/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/372/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a60054efb22a50a224e49d28f7aaafc14d2e9fa6/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/372/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/372** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da9d08ff8db9edd153aebb0fe46eb5f3751e4a6f/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a60054efb22a50a224e49d28f7aaafc14d2e9fa6/372-sleepover-wages-settlement-te-awamutu-residential-trust-order-2012.md) | first version |  |

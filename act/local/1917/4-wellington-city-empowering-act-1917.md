@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 27 October 1917 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 October 1917 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Municipal Corporations Act 1933](../../../act/public/1933/30-municipal-corporations-act-1933.md)<br>Wellington City Empowering and Amendment Act 1919 (1919 No 6(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e231b964ae50ef19cd3521e9195e280b11b7f1e/act/local/1917/4-wellington-city-empowering-act-1917.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e231b964ae50ef19cd3521e9195e280b11b7f1e) |  |
-| 27 October 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f043f6eff20b96a9ec9573c705ef21808833064/act/local/1917/4-wellington-city-empowering-act-1917.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af9a58304529e3a508f072df918f0d6ea81206b3..9c4b2e55e0c6affad3d89d0b3da5c3c9b2c0cc9a) |
+| 3 September 2007 | [Municipal Corporations Act 1933](../../../act/public/1933/30-municipal-corporations-act-1933.md)<br>Wellington City Empowering and Amendment Act 1919 (1919 No 6(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/85ad8afb7f0e2dad1f2d65bc9daa165113777c0a/act/local/1917/4-wellington-city-empowering-act-1917.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85ad8afb7f0e2dad1f2d65bc9daa165113777c0a) |  |
+| 27 October 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64cedf8fcc1aa742327f656748cf527def0cc859/act/local/1917/4-wellington-city-empowering-act-1917.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5aed2d68452abe0d909ddf9d16d464f4cb88e98..b7c38dd2fd96479a4b498a8c68e31082b517387a) |

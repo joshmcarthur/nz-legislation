@@ -1,6 +1,6 @@
 # Arms Amendment Act 1964
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e9bf31b470e4678a2c1e406146ce27854d5d1b8d/36-arms-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/36-arms-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e0c854d19418a213f230d12679fde567d1538c59/36-arms-amendment-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/36-arms-amendment-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/36/en/latest/) · [All legislation](../../../README.md)
 
 **1964 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3549f0067e9c3c06c9b31276152018fedbcbd0bb/act/public/1964/36-arms-amendment-act-1964.md) | first version |  |
+| 3 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96ede80f21939702c0c01f6b7b73392a76195d5d/act/public/1964/36-arms-amendment-act-1964.md) | first version |  |

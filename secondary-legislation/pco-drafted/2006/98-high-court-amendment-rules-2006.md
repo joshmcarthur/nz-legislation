@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6493e6d11acab3c9c022e82e9fa19eb6f1953b65/secondary-legislation/pco-drafted/2006/98-high-court-amendment-rules-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72a435bd0fcb9b0a1b80d6dda07dfc9f17c8c7cd/secondary-legislation/pco-drafted/2006/98-high-court-amendment-rules-2006.md) | first version |  |

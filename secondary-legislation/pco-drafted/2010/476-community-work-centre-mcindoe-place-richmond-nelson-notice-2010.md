@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/490bc38f49b203c212adc6f94a50dde7d3c4f58a/secondary-legislation/pco-drafted/2010/476-community-work-centre-mcindoe-place-richmond-nelson-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4f7579cd5738798217ec78e09afe14f4984cd56/secondary-legislation/pco-drafted/2010/476-community-work-centre-mcindoe-place-richmond-nelson-notice-2010.md) | first version |  |

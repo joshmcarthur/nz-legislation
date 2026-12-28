@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aded0410d9a482d95a0813fd40c1218e4e12b41e/secondary-legislation/pco-drafted/2008/9-submarine-cables-and-pipelines-protection-kupe-gas-project-order-2008.md) | first version |  |
+| 11 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef600faed2078d0b874106d7a06251cfbe72fe23/secondary-legislation/pco-drafted/2008/9-submarine-cables-and-pipelines-protection-kupe-gas-project-order-2008.md) | first version |  |

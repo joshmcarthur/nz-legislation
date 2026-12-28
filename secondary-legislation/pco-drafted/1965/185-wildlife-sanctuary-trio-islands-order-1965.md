@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71ce7d8f298aee1a654cbdab280495214d3e37f8/secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceb1fca77d87874a5ff21b08105bf0672e851749/secondary-legislation/pco-drafted/1965/185-wildlife-sanctuary-trio-islands-order-1965.md) | first version |  |

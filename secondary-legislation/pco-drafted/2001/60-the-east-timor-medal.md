@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94a983cd2a88e8d1fa0d671b630c502952795cd0/secondary-legislation/pco-drafted/2001/60-the-east-timor-medal.md) | first version |  |
+| 6 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f902ed9d00ba7f5f282cd6e2d45e47c2a46baf6/secondary-legislation/pco-drafted/2001/60-the-east-timor-medal.md) | first version |  |

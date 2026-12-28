@@ -1,6 +1,6 @@
 # Animals Protection (Docking of Tails) Regulations 1972
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f59539ccbfb510865bec3e8be00a6cdca88e9efb/45-animals-protection-docking-of-tails-regulations-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/45-animals-protection-docking-of-tails-regulations-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82f7c7b6311048538510c09d2631d182abfe3ded/45-animals-protection-docking-of-tails-regulations-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1972/45-animals-protection-docking-of-tails-regulations-1972.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1972/45/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1972/45** · Ended on 22 December 2005. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f59539ccbfb510865bec3e8be00a6cdca88e9efb/45-animals-protection-docking-of-tails-regulations-1972.md) | first version |  |
+| 22 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82f7c7b6311048538510c09d2631d182abfe3ded/45-animals-protection-docking-of-tails-regulations-1972.md) | first version |  |

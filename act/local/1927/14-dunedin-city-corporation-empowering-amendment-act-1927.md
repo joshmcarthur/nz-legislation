@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 11 November 1927 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 November 1927 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/080600b201689e97f38209bd42bcf110e2eb815f/act/local/1927/14-dunedin-city-corporation-empowering-amendment-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/080600b201689e97f38209bd42bcf110e2eb815f) |  |
-| 11 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/291fbdaf0c5563d6b67fed8c69aa3e6c58be593e/act/local/1927/14-dunedin-city-corporation-empowering-amendment-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1471f8b024b47bfb80a99750ced344959b405076..db8150eac5e7b78018bb9c1989eff0f2019b805f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf502d972366aa820094f87c0f003d173d378042/act/local/1927/14-dunedin-city-corporation-empowering-amendment-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf502d972366aa820094f87c0f003d173d378042) |  |
+| 11 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71201948f85db9ca0cac70924cc866e968433e5c/act/local/1927/14-dunedin-city-corporation-empowering-amendment-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a90aa739da753a7835227c2c411dfd18384ffb56..07e09187627d7563e735d8225626139e3b8d601f) |

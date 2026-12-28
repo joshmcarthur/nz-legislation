@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 December 1944 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 December 1944 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Christchurch Hospital Amendment Act 1979<br>Christchurch Hospital Amendment Act 1979 (1979 No 12(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f540c597c492ced4018b0992129ab4d0f60a570/act/local/1944/12-christchurch-hospital-amendment-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4f540c597c492ced4018b0992129ab4d0f60a570) |  |
-| 12 December 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ebcb79f3b92d6e715a5156ba2903957173ba0e7/act/local/1944/12-christchurch-hospital-amendment-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b0b366e2f1cb881121df249de26ec0159c2ea77..027ec62fd559d1ff833fda42db4c5cfb46fda373) |
+| 3 September 2007 | Christchurch Hospital Amendment Act 1979<br>Christchurch Hospital Amendment Act 1979 (1979 No 12(L)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9801fad28666741b5562dca1e9db766b5987f49/act/local/1944/12-christchurch-hospital-amendment-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e9801fad28666741b5562dca1e9db766b5987f49) |  |
+| 12 December 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/224975a566e4b9681cc9ba03f8094e050b41d7c6/act/local/1944/12-christchurch-hospital-amendment-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0bf3504b98453792e737f0f1a7b388b5881056a..07569d906a269b2e61ff496f20ddea2ada1a089c) |

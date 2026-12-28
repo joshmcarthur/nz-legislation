@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 August 1874 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 August 1874 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Auckland Railway-station Act 1882<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2344f3440d7b72c44e3dc5090b97965ca924e8a/act/public/1874/34-auckland-harbour-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2344f3440d7b72c44e3dc5090b97965ca924e8a) |  |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76c9db01fba9b684c8aaf558726330590685ff80/act/public/1874/34-auckland-harbour-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c7d8fb63d2b1ca338f5333ba208d1684880dcce..211a31726854957b98038e829e8065f8d69c2388) |
+| 3 September 2007 | Auckland Railway-station Act 1882<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4bdee6c836e4baa17d1fdd3ba058b86dda3ce39/act/public/1874/34-auckland-harbour-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4bdee6c836e4baa17d1fdd3ba058b86dda3ce39) |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/871c79a3c14161bbd2bfdb2d11ee0f29e7d409a5/act/public/1874/34-auckland-harbour-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/617e4709e005dec286358295813824cae1b48dd2..db8eca83e745160dfea9568b222a87f4b835ef9e) |

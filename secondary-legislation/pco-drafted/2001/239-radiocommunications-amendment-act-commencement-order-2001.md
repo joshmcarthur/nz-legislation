@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7c5f8338ba4755ad391ce51ef813f20a06e064d/secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33939661a0f9d3390e6e6be7a7fae9208a634400/secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md) | first version |  |

@@ -1,6 +1,6 @@
 # Administration Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5794d5c1f7736a318cf96cbd3c78aeb2ef4e7384/55-administration-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/55-administration-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b94cabdb2bb493e1336261419ed34cf620d7f4f0/55-administration-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/55-administration-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/55/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 55** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a591e2dbeb9dd6025e2da5c457a45053b531a98/act/public/1967/55-administration-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8ca946196d8ac05ea811207bcb349a14c78f4ef/act/public/1967/55-administration-amendment-act-1967.md) | first version |  |

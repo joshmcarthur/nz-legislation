@@ -1,6 +1,6 @@
 # Electric Power Boards Amendment Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e6a6178d6c263a7ec9552380755e40d8f3665ecc/39-electric-power-boards-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/39-electric-power-boards-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19c18700dd698d0e095b97fbf9ada95f36e714ff/39-electric-power-boards-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/39-electric-power-boards-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/39/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9be1c5f5a5dc1ea80c16098b480adff7c5705421/act/public/1953/39-electric-power-boards-amendment-act-1953.md) | first version |  |
+| 5 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76a224ad0a2a3f2796d47a30c7c25cb1e83d24e2/act/public/1953/39-electric-power-boards-amendment-act-1953.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c6189ea594964af2e624f2e2ef252c32d0e9211/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/619678bef76cc5046626434a5b5390650e423791/secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) | first version |  |

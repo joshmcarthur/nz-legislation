@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e36e046838bee90fea530f2aa4da89657baebeb0/act/public/2003/84-medicines-amendment-act-no-3-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e36e046838bee90fea530f2aa4da89657baebeb0) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07be357eac2d8a06a6b923225525164d561590fd/act/public/2003/84-medicines-amendment-act-no-3-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19e262e439c1de8ea07abba1b620dc93a890cea0..48937c99cb7ce6dcbff09631bd9954dda280b2bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcd01ac8a249c14b2c0672023b05770a1a5e098d/act/public/2003/84-medicines-amendment-act-no-3-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fcd01ac8a249c14b2c0672023b05770a1a5e098d) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bee2337a9ab0883f9b64bfee8c92f69512847fa/act/public/2003/84-medicines-amendment-act-no-3-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4039023a6366674820828a2e2e8ac90fb34e32e4..fb25615db8d8489048dd1ff54f6dcc17a39b5c57) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/789419d76cf176fb32df47afcc464c2d2abd1bff))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2191d369d089af72db77957d7ee51e9635f3e1))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/83c86ced5d391251addb6f2c3e6b634d4f3e0d91/secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/83c86ced5d391251addb6f2c3e6b634d4f3e0d91) |  |
-| 2 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e0542e0fee972e0dc59af288f99fa460da0a657/secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f6c3f3ff0f30010529e3e8dcec8b7c80ec22e0b8..afc7866bed8b4daf02dda9e7b31f976e8b4271dd) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9acd7cac2c8dd3fdb2541be2c0cb98c1a3edae6/secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9acd7cac2c8dd3fdb2541be2c0cb98c1a3edae6) |  |
+| 2 March 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a417e0c7266bd3fcb7ace50b803d0586b6c7cb6/secondary-legislation/pco-drafted/2026/36-social-security-rates-of-benefits-and-allowances-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/741e29e7e6191b91a16762375cea6c560b48b50f..cdd98a521b5c2442376bd521ed992013a7c0c05b) |
 
 ## What this law changed (2)
 
-- 1 April 2026: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba50cb1136e61f75c6a4538d1f1915cdab66a58c))
-- 1 April 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfeb8bf2940eb9a8c72b73659a79ce243e05a3c5))
+- 1 April 2026: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/183c6dc17c9239435d83e9f20be13cff077df7ef))
+- 1 April 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67c5d4b27a1dc6d560845d252f8722b66c865b08))

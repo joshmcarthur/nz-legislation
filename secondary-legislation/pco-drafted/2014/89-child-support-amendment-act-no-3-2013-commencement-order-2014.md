@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/359c04ef0cae304e1164e9cb73d57b5146aad333/secondary-legislation/pco-drafted/2014/89-child-support-amendment-act-no-3-2013-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ac021194f9da56208f8370a8b730a5e5fdf6c58/secondary-legislation/pco-drafted/2014/89-child-support-amendment-act-no-3-2013-commencement-order-2014.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 7 September 1905 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 September 1905 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserves and Other Lands Disposal Act 1968](../../../act/public/1968/130-reserves-and-other-lands-disposal-act-1968.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a3be2436ab889009852cae967652fb8239ba554/act/local/1905/7-havelock-commonage-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3a3be2436ab889009852cae967652fb8239ba554) |  |
-| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a681215d9bd23c2565b322069d1f4cb9a7689d/act/local/1905/7-havelock-commonage-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/271da92437b2b759030c2662caa8d8ea4afe617e..dbc4765a0ef9c8ac6ca08e1ada5485222a84007c) |
+| 3 September 2007 | [Reserves and Other Lands Disposal Act 1968](../../../act/public/1968/130-reserves-and-other-lands-disposal-act-1968.md)<br>[Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2142a64230f7abece4ce4d25037be207c538ab95/act/local/1905/7-havelock-commonage-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2142a64230f7abece4ce4d25037be207c538ab95) |  |
+| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/014e99b1ec1e3aebe6c464824149b88443577e31/act/local/1905/7-havelock-commonage-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c7be380719d8b4e925755805fe20922262238b3..3f6b1853fcc45b7c55ee2e013e08933a22116261) |

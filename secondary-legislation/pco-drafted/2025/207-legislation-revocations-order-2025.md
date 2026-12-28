@@ -1,6 +1,6 @@
 # Legislation (Revocations) Order 2025
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f394ffef5cd73d90aab93079a9d785db300780f/207-legislation-revocations-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/207-legislation-revocations-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/207/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f25e997be76c86af3cb95aae8a9450ea2fc56752/207-legislation-revocations-order-2025.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2025/207-legislation-revocations-order-2025.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/207/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2025/207** · Ended on 28 April 2026. Not on `main` · Parliamentary Counsel Office
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f394ffef5cd73d90aab93079a9d785db300780f/207-legislation-revocations-order-2025.md) | first version |  |
+| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f25e997be76c86af3cb95aae8a9450ea2fc56752/207-legislation-revocations-order-2025.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a98233555193c01ce03ba3975ecf4f80fb78ce1/secondary-legislation/pco-drafted/2011/88-the-new-zealand-defence-service-medal.md) | first version |  |
+| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2524f3a2b2119b6115d68583d2d6886d31a0b09/secondary-legislation/pco-drafted/2011/88-the-new-zealand-defence-service-medal.md) | first version |  |

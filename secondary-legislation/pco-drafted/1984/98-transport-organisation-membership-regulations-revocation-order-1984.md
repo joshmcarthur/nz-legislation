@@ -1,6 +1,6 @@
 # Transport Organisation Membership Regulations Revocation Order 1984
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/337d271acbe0624eead3ca708fa34a1353a7d554/98-transport-organisation-membership-regulations-revocation-order-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/98-transport-organisation-membership-regulations-revocation-order-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/98/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/defa7ff49ee5fd3b6016100d8e7a4b9ad29b1c8c/98-transport-organisation-membership-regulations-revocation-order-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/98-transport-organisation-membership-regulations-revocation-order-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/98/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1984/98** · Ended on 6 November 2008. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/337d271acbe0624eead3ca708fa34a1353a7d554/98-transport-organisation-membership-regulations-revocation-order-1984.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/defa7ff49ee5fd3b6016100d8e7a4b9ad29b1c8c/98-transport-organisation-membership-regulations-revocation-order-1984.md) | first version |  |

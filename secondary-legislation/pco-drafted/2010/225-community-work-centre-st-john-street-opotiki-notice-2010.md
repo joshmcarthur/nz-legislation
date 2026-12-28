@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02494bf8d459d56884c128b7d103f86e2ac6f682/secondary-legislation/pco-drafted/2010/225-community-work-centre-st-john-street-opotiki-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d652065868f835551cefe0c933c11c08d3d954e/secondary-legislation/pco-drafted/2010/225-community-work-centre-st-john-street-opotiki-notice-2010.md) | first version |  |

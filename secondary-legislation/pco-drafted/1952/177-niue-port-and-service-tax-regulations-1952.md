@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/676ad56fe33223ca15420602566ca8db19a04e21/secondary-legislation/pco-drafted/1952/177-niue-port-and-service-tax-regulations-1952.md) | first version |  |
+| 3 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef117488ab6a7e2a9ce0b5846277f47092e1821d/secondary-legislation/pco-drafted/1952/177-niue-port-and-service-tax-regulations-1952.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 September 1893 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 September 1893 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Dunedin Garrison Hall Trustees Empowering Act 1893 Amendment Act 1896 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b2981f6869d67c85d69ba4f597c22c51f04a9a3/act/local/1893/8-dunedin-garrison-hall-trustees-empowering-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6b2981f6869d67c85d69ba4f597c22c51f04a9a3) |  |
-| 14 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1d8c79ded941754047a840494beafb90972408c/act/local/1893/8-dunedin-garrison-hall-trustees-empowering-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d3275093429d9682b467d77bc769e04bd8700b8..cb3dc8e1a86a0a008a9ca2e544fd99b10b078d83) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Dunedin Garrison Hall Trustees Empowering Act 1893 Amendment Act 1896 | [text](https://github.com/joshmcarthur/nz-legislation/blob/82cb0223c32b72309a12e09fd6009aeb86329149/act/local/1893/8-dunedin-garrison-hall-trustees-empowering-act-1893.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82cb0223c32b72309a12e09fd6009aeb86329149) |  |
+| 14 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07b1d967cd63efdc80cae02b387b7dbf20b0c6ef/act/local/1893/8-dunedin-garrison-hall-trustees-empowering-act-1893.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06cef07f816b1ed59e5726cac0d7567e886fd26d..c4af5716644cb441cc4029d447a2647d9719b20a) |

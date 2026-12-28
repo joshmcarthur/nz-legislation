@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 September 1996 and 21 February 2014. The changes in that time show as one.
+> There is no text between 20 September 1996 and 21 February 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2014 | [Fisheries (Maketu Taiapure) Amendment Order 2014](../../../secondary-legislation/pco-drafted/2014/18-fisheries-maketu-taiapure-amendment-order-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/378d60963be93b2163dd9be8849021ed39249424/secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/378d60963be93b2163dd9be8849021ed39249424) |  |
-| 20 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f53c45ccd5b524025435ec641625c7fea98166e/secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/913041e269930c45a68ff1db750799359b677da2..3d4497c7ae6c607af642b55476f174fc302de926) |
+| 21 February 2014 | [Fisheries (Maketu Taiapure) Amendment Order 2014](../../../secondary-legislation/pco-drafted/2014/18-fisheries-maketu-taiapure-amendment-order-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc88f22266f0b9fde4b8e176f8177fdf67144d4c/secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dc88f22266f0b9fde4b8e176f8177fdf67144d4c) |  |
+| 20 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c7a750e44b6b9c6adcccccc3d52911d1861d591/secondary-legislation/pco-drafted/1996/257-fisheries-maketu-taiapure-order-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/063616d1907e42b7cf2cf355fc278ce1f965e5a5..780989a4b3460fd1659ddd6fd03c100b0dcc39d8) |

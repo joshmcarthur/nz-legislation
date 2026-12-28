@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35ab8f16df1e6de747fcd82d275e15d456818949/secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e380125fd8d51eb1b79710042b807f92cdff855/secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md) | first version |  |

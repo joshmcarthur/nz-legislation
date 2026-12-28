@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 6 August 1965 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 August 1965 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a0c9db5bfebf51a353b711d5a7af64f6e540f32/act/local/1965/3-napier-harbour-board-and-napier-city-enabling-amendment-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a0c9db5bfebf51a353b711d5a7af64f6e540f32) |  |
-| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4088a52b2611a9ee06b3cd4dbedeadd69f4ac89c/act/local/1965/3-napier-harbour-board-and-napier-city-enabling-amendment-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/83fe12882ac8c49d7273305359e750fb0a5e5c47..8436a573e5ef84a955f23e09198cd7d4c8703fb9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c39f93964b968187c1bbcd7669139cc34d43bf37/act/local/1965/3-napier-harbour-board-and-napier-city-enabling-amendment-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c39f93964b968187c1bbcd7669139cc34d43bf37) |  |
+| 6 August 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f4f0cbe342b17c56b5c844217c402dfb5867870/act/local/1965/3-napier-harbour-board-and-napier-city-enabling-amendment-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7768934a71eed462ce252589439bcf06ec457cd2..e1f3a418f2fc9ca665798f8811efc8d0adea53d3) |

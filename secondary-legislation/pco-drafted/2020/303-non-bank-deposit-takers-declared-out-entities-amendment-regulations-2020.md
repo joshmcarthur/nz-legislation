@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/794f339de34ab829d47e45cd360186db9ba4a79e/secondary-legislation/pco-drafted/2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e335cf3337841329baf270651fa9d1f52445b0a1/secondary-legislation/pco-drafted/2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Non-bank Deposit Takers (Declared-out Entities) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50d81d57ffd36e5ea5aba91870ae2d3885fb5cca))
+- 15 March 2021: [Non-bank Deposit Takers (Declared-out Entities) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77b9d21bed3af6ed8d9ec490e40e2469bc524c57))

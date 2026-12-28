@@ -1,6 +1,6 @@
 # Foxton Reserves Act 1878
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe686ba6e82a96e4cd4903203fdfaf249e76b0f4/41-foxton-reserves-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/41-foxton-reserves-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/17386012cc961b985c47749adb637c3382aa1234/41-foxton-reserves-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/41-foxton-reserves-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/41/en/latest/) · [All legislation](../../../README.md)
 
 **1878 No 41** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d941cb10ad9b2acfeee27456f7c19f73e1d860ac/act/local/1878/41-foxton-reserves-act-1878.md) | first version |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a249d47e8f4c08751b0e4fd868c22f7cccc838f/act/local/1878/41-foxton-reserves-act-1878.md) | first version |  |

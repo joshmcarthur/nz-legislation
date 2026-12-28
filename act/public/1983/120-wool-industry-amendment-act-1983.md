@@ -1,6 +1,6 @@
 # Wool Industry Amendment Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/25ea70b589f56ecb10cb3cf6e6715a5c73af2ebb/120-wool-industry-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/120-wool-industry-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/120/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/77b7aa7ffd7dfb28185e9f5bf3f426d12d0c5343/120-wool-industry-amendment-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/120-wool-industry-amendment-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/120/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 120** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b143cee00c6b05c472deff312f67d782a4d8f728/act/public/1983/120-wool-industry-amendment-act-1983.md) | first version |  |
+| 16 December 1983 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3d14cab467bb06b8c52c768126659b22e14829b/act/public/1983/120-wool-industry-amendment-act-1983.md) | first version |  |

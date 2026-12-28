@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 March 1998 and 1 December 2014. The changes in that time show as one.
+> There is no text between 26 March 1998 and 1 December 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e01c472ec5f7f5f66dfb08c03edb5d11750660/secondary-legislation/pco-drafted/1997/102-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/37e01c472ec5f7f5f66dfb08c03edb5d11750660) |  |
-| 26 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca08d19fce7be0df89010266014ef5384d43563a/secondary-legislation/pco-drafted/1997/102-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcc4f3fea7c3c28f7acd84b38d531a4b94963218..68ad02d85cdf9006ba304bf99466ec2300deca40) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd5a3a7d0a00786605eeb84c0a82731352df4fe7/secondary-legislation/pco-drafted/1997/102-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd5a3a7d0a00786605eeb84c0a82731352df4fe7) |  |
+| 26 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6dd0421bcd9bc3c8301ce1c55970863538b0577/secondary-legislation/pco-drafted/1997/102-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/64e5d22e227bb60cb89f0db611254b7cbe76b450..003267bfe1b5ccf5b69fa29e3c8bf7ac5467634e) |

@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (Rescare Management Limited) Order 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94e0a4a2aa36b1fb4f9a617aa8c0316f230fa03f/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/79/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4dbb2be5eb9a03d1035baea5247ee8aa11e40553/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/79/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/79** · Ended on 19 October 2016. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94e0a4a2aa36b1fb4f9a617aa8c0316f230fa03f/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dbb2be5eb9a03d1035baea5247ee8aa11e40553/79-sleepover-wages-settlement-rescare-management-limited-order-2013.md) | first version |  |

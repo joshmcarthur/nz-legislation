@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c11b9fb31fc0f0109968a95fe5b7605c47a13702/secondary-legislation/pco-drafted/2021/288-climate-change-forestry-sector-amendment-regulations-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/327ffe0af6f1a13898024c29e47361f1fc88a35b/secondary-legislation/pco-drafted/2021/288-climate-change-forestry-sector-amendment-regulations-2021.md) | first version |  |

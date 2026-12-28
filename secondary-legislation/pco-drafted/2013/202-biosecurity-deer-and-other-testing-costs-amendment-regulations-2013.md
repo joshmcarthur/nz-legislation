@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16a9f9836c13906e2cb2e048496d24318a98b77b/secondary-legislation/pco-drafted/2013/202-biosecurity-deer-and-other-testing-costs-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b974ecc813d707eb383456fdef0540941626977a/secondary-legislation/pco-drafted/2013/202-biosecurity-deer-and-other-testing-costs-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2512797ac8531f2990586c23363d5a8d556a62fb))
+- 1 July 2013: [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18cb3ea701f751f0343d3a80e476b561a2c48a72))

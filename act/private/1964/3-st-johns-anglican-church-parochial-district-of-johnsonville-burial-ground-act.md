@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26f28f9e73099685907e8f8829f90da6667e76c6/act/private/1964/3-st-johns-anglican-church-parochial-district-of-johnsonville-burial-ground-act.md) | first version |  |
+| 14 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f430d15d5fcecad31aa1bbcf3ed530d3f9b55798/act/private/1964/3-st-johns-anglican-church-parochial-district-of-johnsonville-burial-ground-act.md) | first version |  |

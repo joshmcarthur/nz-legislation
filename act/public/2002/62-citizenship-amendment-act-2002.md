@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 18 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/582e4b3c86171b199cb3248664f3a5b07a31abd1/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/582e4b3c86171b199cb3248664f3a5b07a31abd1) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/295b82e8da213b0d85c2825c86fa6b6a49401070/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c3a55215b93335e36598e57b3746d5145368f31d..be0db06142b7088a2e090bf1493db38695b96d3b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/267398aa2d81acd6fb615535b46613aea5d919ba/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/267398aa2d81acd6fb615535b46613aea5d919ba) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/761dac91bd049cd8b5698704e1f24f1e9f1251dc/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edf2a1d86204169e3488eafa755a5cdb039a7cdd..7b6a5860ab77bbbe0913b067a31b40fcebecb9af) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a61c2852589edc8cf39f110063a8c7ac720137b7))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))

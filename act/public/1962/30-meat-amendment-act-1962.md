@@ -1,6 +1,6 @@
 # Meat Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df3ded95b243d566ec0fa33d329d78d309a0cfdc/30-meat-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/30-meat-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2fb895ac7a532b7e47124e7781eace92ba09abad/30-meat-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/30-meat-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/30/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42aa35dd3b49d11629c75a7350b59660d8f346cd/act/public/1962/30-meat-amendment-act-1962.md) | first version |  |
+| 28 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/518d72eac9f800deb755d7c44e6f1492b1a9a679/act/public/1962/30-meat-amendment-act-1962.md) | first version |  |

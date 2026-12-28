@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ad76806c7716e0b8ebad21c67f1584404e4230e/secondary-legislation/pco-drafted/1974/286-niue-constitution-act-commencement-order-1974.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b9b1ad8132186360b80801c83b77e1b553f8db/secondary-legislation/pco-drafted/1974/286-niue-constitution-act-commencement-order-1974.md) | first version |  |

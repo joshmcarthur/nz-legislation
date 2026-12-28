@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89f471db25f34bfa61e9c24634218676e6dcb9bd/act/public/1979/136-maori-purposes-act-1979.md) | first version |  |
+| 22 October 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6abc6fb9dbbd73b9edd2aaf2d36dfbc00da7f4d/act/public/1979/136-maori-purposes-act-1979.md) | first version |  |
 
 ## What this law changed (5)
 
-- 14 December 1979: [Rotorua City Empowering (Ohinemutu Streets) Act 1974](../../../act/local/1974/14-rotorua-city-empowering-ohinemutu-streets-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef866eb6d330bb93ee8dbc23664071a6b6f30de9))
-- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9de272d60dbc1ee16bf94c0a26c8e52ee4817c41))
-- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/115a3695b20edb48d0c1b605ca773718655a6af9))
-- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9de680450bb16a024b25121d9fc6c3005db7650e))
-- 3 September 2007: [Maori Purposes Act 1974](../../../act/public/1974/144-maori-purposes-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/171d961c600213fce5272fbb4e04486494823323))
+- 14 December 1979: [Rotorua City Empowering (Ohinemutu Streets) Act 1974](../../../act/local/1974/14-rotorua-city-empowering-ohinemutu-streets-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaf17b76e45f6d27f87cfd5243a6c944c734cd7d))
+- 1 July 2001: [Maori Purposes Fund Act 1934–35](../../../act/public/1934/45-maori-purposes-fund-act-193435.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f565ee9bbdd6085877fb6ae0ef639fb95c7514e5))
+- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e813f2288f76121ae655a433c1145f638fbb66fb))
+- 3 September 2007: [Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adfd60ba05e7bc99617ef3a7ae933c6afe13a381))
+- 3 September 2007: [Maori Purposes Act 1974](../../../act/public/1974/144-maori-purposes-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38373b3b9298875f803698d6de2f3b5592946039))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a1b9f04a55744d4482874ac9dbee98a4f6c96c0/act/local/1938/13-nelson-city-empowering-act-1938.md) | first version |  |
+| 17 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4fdc6792874b810d2de2b1d940c27ce5a102da/act/local/1938/13-nelson-city-empowering-act-1938.md) | first version |  |

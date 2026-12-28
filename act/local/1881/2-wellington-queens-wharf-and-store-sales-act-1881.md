@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 27 August 1881 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 August 1881 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f5a450d630040d1e871cac9c58c541c1526f60d/act/local/1881/2-wellington-queens-wharf-and-store-sales-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f5a450d630040d1e871cac9c58c541c1526f60d) |  |
-| 27 August 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37b712c60638b5f7979dbaabc732eb9131879cba/act/local/1881/2-wellington-queens-wharf-and-store-sales-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dbaafa64a5272d5ca4c2a2d85f12167c700ca5c9..4e5cb94d7f41867c52d8286b6f5f126f0de4abb7) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md)<br>[Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e48ac05ecfdb4085021b0088e26acbf6581db0f2/act/local/1881/2-wellington-queens-wharf-and-store-sales-act-1881.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e48ac05ecfdb4085021b0088e26acbf6581db0f2) |  |
+| 27 August 1881 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70d664d15d63a144d507ae32b2f74fc10b6bbacc/act/local/1881/2-wellington-queens-wharf-and-store-sales-act-1881.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f840199c252508ea23b366ac44ec37d9eb4cd7d1..308734f335bedb30a427b09765e9c267087f1c29) |

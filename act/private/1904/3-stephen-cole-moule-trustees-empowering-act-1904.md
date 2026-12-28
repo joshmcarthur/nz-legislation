@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 September 1904 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 1904 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8736221b87b6287ea485b339f5c05e69eff9be55/act/private/1904/3-stephen-cole-moule-trustees-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8736221b87b6287ea485b339f5c05e69eff9be55) |  |
-| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44718e3347a1c27682751dad07044bf9a3f84677/act/private/1904/3-stephen-cole-moule-trustees-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dc953ac822dc28fc56ef92689d60732951bb18e7..33d91eddffb19d7a9e8da234acd891b5c5b0f4d5) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e719a11306a9816c005d613f35775a9b001f61ce/act/private/1904/3-stephen-cole-moule-trustees-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e719a11306a9816c005d613f35775a9b001f61ce) |  |
+| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac64ffb5557bc9caedfd77c2ca3bfdbcdde38bc6/act/private/1904/3-stephen-cole-moule-trustees-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/450a84af619f97b9abd0276a577a86d39e7b2392..c458a88cf1caed36e582a77a7ec05b57d40a6744) |

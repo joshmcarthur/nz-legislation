@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 10 December 1918 and 3 September 2007. The changes in that time show as one.
+> There is no text between 10 December 1918 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Rating Amendment Act 1970](../../../act/public/1970/119-rating-amendment-act-1970.md)<br>Auckland Harbour Board Loan and Empowering Act 1919 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6374528f24b2d9b4dbb03aa77a9c5a3d7a86d49a/act/local/1918/13-auckland-harbour-board-devonport-borough-council-and-devonport-domain-board.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6374528f24b2d9b4dbb03aa77a9c5a3d7a86d49a) |  |
-| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59725a3dec084f6bd8d8f406bb20ba8caa34821e/act/local/1918/13-auckland-harbour-board-devonport-borough-council-and-devonport-domain-board.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fb2d61705663b61b3d197e3e20647d5f3ffc95f0..30c7f5e1c942bf8f1aa677ef866f9e9eccc9630b) |
+| 3 September 2007 | [Rating Amendment Act 1970](../../../act/public/1970/119-rating-amendment-act-1970.md)<br>Auckland Harbour Board Loan and Empowering Act 1919 | [text](https://github.com/joshmcarthur/nz-legislation/blob/684214dc72be815ed734c715f024e6aa21f8e39c/act/local/1918/13-auckland-harbour-board-devonport-borough-council-and-devonport-domain-board.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/684214dc72be815ed734c715f024e6aa21f8e39c) |  |
+| 10 December 1918 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/208e62f2d9738ec50618bf58bb9d64c536f4880c/act/local/1918/13-auckland-harbour-board-devonport-borough-council-and-devonport-domain-board.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f045f8fa88b7958a8e9178d759311c90920a2f75..728079ab574b98f76e48d22fa43a97d31fb73085) |

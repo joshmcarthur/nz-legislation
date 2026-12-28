@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c4ac6af91cb827bb135cbf7fbf4b7645ea33165/secondary-legislation/pco-drafted/2016/86-sale-and-supply-of-alcohol-vesting-of-undertaking-of-masterton-licensing-trust.md) | first version |  |
+| 9 May 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa5120567b6678b704aa0f89a4e9b09fa3c4b9b/secondary-legislation/pco-drafted/2016/86-sale-and-supply-of-alcohol-vesting-of-undertaking-of-masterton-licensing-trust.md) | first version |  |

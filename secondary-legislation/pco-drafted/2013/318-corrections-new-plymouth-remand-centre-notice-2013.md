@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd79d8bbd0692907032fd3bf89e3d2004dd54261/secondary-legislation/pco-drafted/2013/318-corrections-new-plymouth-remand-centre-notice-2013.md) | first version |  |
+| 19 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d131810a1aa88505270b82f1ccc30c24e43154f0/secondary-legislation/pco-drafted/2013/318-corrections-new-plymouth-remand-centre-notice-2013.md) | first version |  |

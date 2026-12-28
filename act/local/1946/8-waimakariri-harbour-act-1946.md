@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d352dc00079ebd56573a5f8eab140396f5c11569/act/local/1946/8-waimakariri-harbour-act-1946.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19840e56c199c0a94077755fba4eaf4b391bfb95/act/local/1946/8-waimakariri-harbour-act-1946.md) | first version |  |

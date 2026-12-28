@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2001 and 29 October 2018. The changes in that time show as one.
+> There is no text between 14 December 2001 and 29 October 2018, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2018 | [Takeovers Code (Class Exemptions) Amendment Notice 2018](../../../secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b3a1419ce316dbfde18d5ad2632addd16783cd7/secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b3a1419ce316dbfde18d5ad2632addd16783cd7) |  |
-| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23ea341652288e126e02a735a0d763ab8078ce56/secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b6644da44ce7ea2fe3dde5d62bdbccd8876ea3f..8a390abb3114d90d7c96e0259c4d40943b2c0735) |
+| 29 October 2018 | [Takeovers Code (Class Exemptions) Amendment Notice 2018](../../../secondary-legislation/pco-drafted/2018/210-takeovers-code-class-exemptions-amendment-notice-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f415fc8918582b31f013d07c44db86631d20a4e0/secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f415fc8918582b31f013d07c44db86631d20a4e0) |  |
+| 14 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c57787cebf730d21704a0cfed3d292f983b72e7/secondary-legislation/pco-drafted/2001/397-takeovers-code-trustee-corporations-exemption-notice-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a8abd95e1eecd9fe32c6c0a41a57c2470f7694e..f2de36133dc82dac6069735a995c3d78365d33fb) |

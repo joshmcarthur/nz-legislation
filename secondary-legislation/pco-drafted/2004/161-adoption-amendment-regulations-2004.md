@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77b177cffcc938cf4d4282f3ce1c809bfe517267/secondary-legislation/pco-drafted/2004/161-adoption-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf1dc6b8223cc20fff52c17f8868e0afb9c23ab4/secondary-legislation/pco-drafted/2004/161-adoption-amendment-regulations-2004.md) | first version |  |

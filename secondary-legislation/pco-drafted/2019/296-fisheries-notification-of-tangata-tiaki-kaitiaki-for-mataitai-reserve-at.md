@@ -1,6 +1,6 @@
 # Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Mātaitai Reserve at Kaihoka Point and Anatori) Notice 2019
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/86fd42126800c222d38ef8a0fdc55802daba8834/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/296/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/96c4ffd7aae7a031d7cd019c215e9a6e22af4cf2/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/296/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2019/296** · Ended on 6 April 2024. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86fd42126800c222d38ef8a0fdc55802daba8834/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | first version |  |
+| 6 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96c4ffd7aae7a031d7cd019c215e9a6e22af4cf2/296-fisheries-notification-of-tangata-tiaki-kaitiaki-for-mataitai-reserve-at.md) | first version |  |

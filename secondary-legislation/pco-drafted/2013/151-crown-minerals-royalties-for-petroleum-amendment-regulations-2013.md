@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/587b5b57ab557296f1c56e7427cc1c43c93640ee/secondary-legislation/pco-drafted/2013/151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3701672bac2bd913b3002a38e904e2431a7d6c2/secondary-legislation/pco-drafted/2013/151-crown-minerals-royalties-for-petroleum-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 May 2013: [Crown Minerals (Royalties for Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac48f9aef0468a9fb43838fc5d7261ab7aac0541))
+- 23 May 2013: [Crown Minerals (Royalties for Petroleum) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/126-crown-minerals-royalties-for-petroleum-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a44b9fc8299d457c1bb7d7bbe5ee36c9b0d19093))

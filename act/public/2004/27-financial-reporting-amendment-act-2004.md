@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 April 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 April 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c662e9ef65ce097249091c0a43a20e4673ead008/act/public/2004/27-financial-reporting-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c662e9ef65ce097249091c0a43a20e4673ead008) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a776ccbc7eea266ce14cbc172b97c5ce2e1fe8a/act/public/2004/27-financial-reporting-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4dfd76b1560bfe94ae45db25c9c7d0c1e6f7c313..f6c75acf373b0bed7eeae9c37253c59f13a46f78) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a29c82e64b74772fc42652b6ba3de426ae93a9/act/public/2004/27-financial-reporting-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/63a29c82e64b74772fc42652b6ba3de426ae93a9) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db82fd8d5fedcd7235fcf8ea913de9de1e83c666/act/public/2004/27-financial-reporting-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3358d591c3654abed5fa08596d665484b7c410ef..21061ba0e0a45af59a8b10974c1fbd3a0d1140ae) |

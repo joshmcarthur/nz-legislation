@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b970f760f584d63e4c51d33a21780ecba18a24dc/act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md) | first version |  |
+| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0faf9bacb3f9b9d226ef96536f811f0951d443ab/act/public/2025/70-education-and-training-early-childhood-education-reform-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (3)
 
-- 23 February 2026: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/711538919e0dd00221b4cdd2d0c7452a26b0ed4d))
-- 23 February 2026: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c479b7caa73300aeb76b6316028e58229de09ce))
-- 23 February 2026: [Education (Playgroups) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e0d095a40dc35a4ef7b3dca40ac91ebaa49574a))
+- 23 February 2026: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a120571b1e8e026325273e36ff6ad32869982bf))
+- 23 February 2026: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff0b0c306ec7b5629acaceee5a76c69d2091e115))
+- 23 February 2026: [Education (Playgroups) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/205-education-playgroups-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b7cc13ad7d3affb6bf781234479050a4ccd381b))

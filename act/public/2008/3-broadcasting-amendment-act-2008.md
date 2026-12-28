@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af27ed6129f3b8c6ec4bab543859f45886a5f867/act/public/2008/3-broadcasting-amendment-act-2008.md) | first version |  |
+| 13 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c41ca0e698233e8a2ec63d8d867cec25b79e141f/act/public/2008/3-broadcasting-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 14 March 2008: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d2277ec51b7bbf9e3b3920d910599f33e890c03))
-- 14 March 2008: [Television New Zealand Act 2003](../../../act/public/2003/1-television-new-zealand-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3912bfc38b2c1c3a08f620faf08f54612e4cd8e7))
+- 14 March 2008: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/195f81c4fa4b94bd075af07918f018e7c70e81a3))
+- 14 March 2008: [Television New Zealand Act 2003](../../../act/public/2003/1-television-new-zealand-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b25072fc6e5a1b095e9feca65d2636cc9ca2c6e8))

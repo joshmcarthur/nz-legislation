@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 October 1996 and 6 May 2022. The changes in that time show as one.
+> There is no text between 1 October 1996 and 6 May 2022, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 2022 | [Films, Videos, and Publications Classification (Fees) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/102-films-videos-and-publications-classification-fees-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bafeb1aea54846b1b501601a58b91b4add2ab8c/secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3bafeb1aea54846b1b501601a58b91b4add2ab8c) |  |
-| 1 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a22717c753521d9d2ba5f80ed473ade62e615ef/secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2337a0be811c6304a59a81ef78c04471a36563b..a68510fe9a30b68a6f4761c30497a10527fb85ef) |
+| 6 May 2022 | [Films, Videos, and Publications Classification (Fees) Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/102-films-videos-and-publications-classification-fees-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9847274ccb6de9d32c0bd4ad21ef2a162f48d08f/secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9847274ccb6de9d32c0bd4ad21ef2a162f48d08f) |  |
+| 1 October 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e563f16f20e2ccfdca06ce2bc5f6e7e41e1a575/secondary-legislation/pco-drafted/1994/190-films-videos-and-publications-classification-fees-regulations-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fff70230e027333f136618ccb1baefde0f6f871d..4fdc74ab7da9c18de9ea3082822c519296ef2445) |

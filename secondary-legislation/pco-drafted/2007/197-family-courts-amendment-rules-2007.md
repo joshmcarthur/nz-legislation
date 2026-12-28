@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e307b6a11cbe0c2759b503219b1553a6151b4a9c/secondary-legislation/pco-drafted/2007/197-family-courts-amendment-rules-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18bb0cba3362dbd091888746d69bf5fd527e5d06/secondary-legislation/pco-drafted/2007/197-family-courts-amendment-rules-2007.md) | first version |  |

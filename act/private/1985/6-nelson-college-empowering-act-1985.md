@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aca4b0782b30dce10cebeb3da3c9682a5a3c4225/act/private/1985/6-nelson-college-empowering-act-1985.md) | first version |  |
+| 19 November 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/419eb11b6c297b034c49f86b033a5d56a5747a07/act/private/1985/6-nelson-college-empowering-act-1985.md) | first version |  |

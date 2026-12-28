@@ -1,6 +1,6 @@
 # Post Office Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c599e23170f715c881963c4a8c51837d5d494648/106-post-office-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/106-post-office-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c02e6aa4fb07834880d7430646c1b4191d78117/106-post-office-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/106-post-office-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/106/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 106** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b6ca3b56f818090c4901a2c825d015c2bf9fa18/act/public/1960/106-post-office-amendment-act-1960.md) | first version |  |
+| 25 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09fbcb4141bd72747e7fa74ea7d5b99da2c6fc19/act/public/1960/106-post-office-amendment-act-1960.md) | first version |  |

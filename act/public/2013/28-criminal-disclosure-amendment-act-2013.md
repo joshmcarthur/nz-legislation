@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07f9df2bd510268faf35395de92108d54a3e0a22/act/public/2013/28-criminal-disclosure-amendment-act-2013.md) | first version |  |
+| 6 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c2ba716f695b6db53b3e81ac294706e7a2498c4/act/public/2013/28-criminal-disclosure-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ca9fa3bae4964903b0d42a3f0600e3c69433615))
+- 1 July 2013: [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c92e9f6fe7a954826ef0ab3fe697592ac6e53afe))

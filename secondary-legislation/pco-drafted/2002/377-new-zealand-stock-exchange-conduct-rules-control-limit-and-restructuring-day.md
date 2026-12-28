@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8adb596c491ca78dc69c2c943c166190209474ee/secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md) | first version |  |
+| 22 November 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/977fb6852e5e68efe9248c3d1e20f8fc98320788/secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md) | first version |  |

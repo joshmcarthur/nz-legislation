@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b2b893ad1ecc997938656e43b607e54b7709c8e/secondary-legislation/pco-drafted/2014/97-protection-of-personal-and-property-rights-amendment-act-2013-commencement.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57c104fed4422ec5b35ddd7ed86b2532f1b3d66f/secondary-legislation/pco-drafted/2014/97-protection-of-personal-and-property-rights-amendment-act-2013-commencement.md) | first version |  |

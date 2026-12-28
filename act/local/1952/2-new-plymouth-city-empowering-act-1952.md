@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d6e9ad1c27d6f65403c6340fbaf983e70164978/act/local/1952/2-new-plymouth-city-empowering-act-1952.md) | first version |  |
+| 30 August 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a91cd7e7e2d96aa03ac26f3281d176d177d79bfe/act/local/1952/2-new-plymouth-city-empowering-act-1952.md) | first version |  |

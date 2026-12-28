@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5e88157e030008fc39b92db78cea10765e987a0/act/public/2017/2-wildlife-powers-amendment-act-2017.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ca7bedbbc897e69a3e429d724ab7f060667af79/act/public/2017/2-wildlife-powers-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (3)
 
-- 13 March 2017: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94870e399a05e75c90fb6c1105e59b7e0143151d))
-- 13 March 2017: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0b865153aa8079fc63054eb2095a1329d8136bd))
-- 13 March 2017: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d1e20413bcf7d27b03285a6ff314db23948a946))
+- 13 March 2017: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b046a7beccf6ad805d4cd5ebb406d89d60790d3))
+- 13 March 2017: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bed54a38654f1794e0c824cf6130476623cc52bd))
+- 13 March 2017: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fd433f628621c99098fe54b8ef9c0c4e8bd0d00))

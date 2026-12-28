@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 November 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb3ebeae47ba77f76376f9a372a76a850184e138/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb3ebeae47ba77f76376f9a372a76a850184e138) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05304effb859c31b7164b381af0e136828e14a7c/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3cc5461abc4ddf8d37d88cd73fd008be73689266..e38b698c01e77b57edf6007fa6e56133070cc3f1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d58df8c1c1c087d1165e730083484480913f2bb4/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d58df8c1c1c087d1165e730083484480913f2bb4) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb5f4f6dc95ff441fa382e9545ebcf774406328b/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0ad5bee19247a22624a6521b00e7031ebd5ceb2..a3330e2b85008a79bf337e62d07edfb2e7d5c780) |

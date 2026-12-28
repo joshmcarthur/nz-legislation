@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/051d775a81a878a79c3440b27fc9cd7b69f42b44/secondary-legislation/pco-drafted/2005/349-fisheries-stocks-determined-not-to-be-subject-to-quota-management-system-notice.md) | first version |  |
+| 23 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50e4e4ce3db4ac44083646efaa51ef048e4409b5/secondary-legislation/pco-drafted/2005/349-fisheries-stocks-determined-not-to-be-subject-to-quota-management-system-notice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77a386cef82082a955343db86512666faefa71f4))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd342beb9e1fba7d787a278696e9537297bcf551))

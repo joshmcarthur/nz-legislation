@@ -1,6 +1,6 @@
 # Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2015
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e414a6456c49a1211c66df21e4f920dc2d63e8cd/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/293/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aea737c53925d8946295e6b3e46de7f8c84756a2/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/293/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2015/293** · Ended on 31 March 2026. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e414a6456c49a1211c66df21e4f920dc2d63e8cd/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) | first version |  |
+| 31 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aea737c53925d8946295e6b3e46de7f8c84756a2/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) | first version |  |

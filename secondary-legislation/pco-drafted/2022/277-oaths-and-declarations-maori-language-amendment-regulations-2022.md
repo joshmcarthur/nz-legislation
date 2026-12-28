@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bafee560ec2d4c6d627c4bb3be9bce719ed1417/secondary-legislation/pco-drafted/2022/277-oaths-and-declarations-maori-language-amendment-regulations-2022.md) | first version |  |
+| 17 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7bef166dffad7b9dcb70a6c0f16b41efe30c69/secondary-legislation/pco-drafted/2022/277-oaths-and-declarations-maori-language-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 October 2022: [Oaths and Declarations (Māori Language) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/182-oaths-and-declarations-maori-language-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48b6d782e1e0110437967c6ec8567f474aaf186b))
+- 21 October 2022: [Oaths and Declarations (Māori Language) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/182-oaths-and-declarations-maori-language-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e7889e46d0e734c88841e36fda1bbb529a8527e))

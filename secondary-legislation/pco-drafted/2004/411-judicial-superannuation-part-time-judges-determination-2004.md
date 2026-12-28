@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6187db9fc4aba93df7e7935d7919b8c684e42d8e/secondary-legislation/pco-drafted/2004/411-judicial-superannuation-part-time-judges-determination-2004.md) | first version |  |
+| 3 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfa21e54074637293ec915125894e4e72ec19956/secondary-legislation/pco-drafted/2004/411-judicial-superannuation-part-time-judges-determination-2004.md) | first version |  |

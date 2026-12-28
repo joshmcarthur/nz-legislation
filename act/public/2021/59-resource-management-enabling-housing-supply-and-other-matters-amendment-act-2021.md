@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fd4d365d03e5ee91e5b645e9f30681c31e49ff8/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fd4d365d03e5ee91e5b645e9f30681c31e49ff8) |  |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b19ae02aa8ab794061c4c10dcfe136e1f9500b44/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d93239fa2a8b8580ef12d85fc25df486b469970..8e52ebea67272526bd80d02b8b6cbc2cf7b79008) |
+| 20 December 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41a326168a9514537b906c3923848eda8e710002/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41a326168a9514537b906c3923848eda8e710002) |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dda3ca3bad79a0af172d7d72d9d88a9e8640f0ec/act/public/2021/59-resource-management-enabling-housing-supply-and-other-matters-amendment-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c557f171c94317a593ee0ca4cb5075fe5560834b..9b5de6ef4326265e02011611f20e638228a6554a) |
 
 ## What this law changed (1)
 
-- 21 December 2021: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f3b852d7805c03035b9774645bd03745ea4d134))
+- 21 December 2021: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92e5802c98b42705dcdc15e4ea7c5d66f146aaec))

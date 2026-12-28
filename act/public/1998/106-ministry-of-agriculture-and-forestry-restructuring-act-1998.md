@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 11 November 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 November 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2007 | [State-Owned Enterprises (AsureQuality Limited) Order 2007](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/534d0d2bdf75cc755c8dd2640093ff43f27eb5fa/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/534d0d2bdf75cc755c8dd2640093ff43f27eb5fa) |  |
-| 3 September 2007 | [State-Owned Enterprises (AgriQuality Limited) Order 2004](../../../secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0502a85df0a21c190358a545493d2a3ed7357827/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0502a85df0a21c190358a545493d2a3ed7357827) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/027769456c41e23852c89b4c5d1683049d9672d6..df817f1b422521b1421b86075ff65172ed7686eb) |
-| 11 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/223c65cad04c89421cf039d4a313188228448db7/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f533d7fa5c3e17fc6b6507f7628a2e3b141b31f5..df817f1b422521b1421b86075ff65172ed7686eb) |
+| 29 November 2007 | [State-Owned Enterprises (AsureQuality Limited) Order 2007](../../../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e188958d5c3c72edba47e9c25a3a4264b651da23/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e188958d5c3c72edba47e9c25a3a4264b651da23) |  |
+| 3 September 2007 | [State-Owned Enterprises (AgriQuality Limited) Order 2004](../../../secondary-legislation/pco-drafted/2004/87-state-owned-enterprises-agriquality-limited-order-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2464dbc9b3d7f1ed2905abc0bfb28404156aa754/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2464dbc9b3d7f1ed2905abc0bfb28404156aa754) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db43c458b1744410dcbe91a7c2b72f2fe41b5650..479fedda8eb362b61ac743aec615059ef3d4a791) |
+| 11 November 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26a408b6ac80f7f58b2cc74209b395860867c0a3/act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0a6ac71606ea076149b57175ee4c5f7a2fc32d1..479fedda8eb362b61ac743aec615059ef3d4a791) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa8e3b8c86800e0e2f50c5ae480d1fc730a012dc))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac091db4b6df57d9afbadc813c630750a46d24ec))

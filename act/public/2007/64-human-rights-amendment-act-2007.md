@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6f0dba4e4c78b2dd1a1f6bfc32f4781549acc6a/act/public/2007/64-human-rights-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/053b0926d0ad07a52f84fd3787c1a69e0767b57a/act/public/2007/64-human-rights-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/910c2a1539c9d28635ce3fe76d7dcc120f9b444b))
+- 20 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30ddff2d686be98179ff3bfeba281202c05a0454))

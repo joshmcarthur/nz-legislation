@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 February 2003 and 1 December 2015. The changes in that time show as one.
+> There is no text between 28 February 2003 and 1 December 2015, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2015 | [Construction Contracts Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/256-construction-contracts-amendment-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb58f626a953c1cb737f368046f6d12f9bb886c6/secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb58f626a953c1cb737f368046f6d12f9bb886c6) |  |
-| 28 February 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b743a29889c9495a52b5effb5eeefd8a52ad732/secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23d2807880088cc9dd3e51f7d752df680f24b690..67c4dd624264177771b804019ed82d8505dccd39) |
+| 1 December 2015 | [Construction Contracts Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/256-construction-contracts-amendment-regulations-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/883bf872ced7fd477260b28cc955469d88b3a3a4/secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/883bf872ced7fd477260b28cc955469d88b3a3a4) |  |
+| 28 February 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4d24d2903833584a8cb047739d79da65d551d94/secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4819ee46f1a1f68add9b11577299fd3f42d5848..1e35be8828a78a7c5630c63850a13b977d142642) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d19d07b20cd49b9941abaffa715a9ee8c3878c5a/secondary-legislation/pco-drafted/2019/230-family-court-amendment-rules-2019.md) | first version |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/303b86be97bbc60d00c6aa19bf0a018e6e49b965/secondary-legislation/pco-drafted/2019/230-family-court-amendment-rules-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 October 2019: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b55ad135f0fdb19a418aed061af1e4877c9fdf2e))
+- 29 October 2019: [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68a93200a4c470097b46d4ba98f0bed808f7f67e))

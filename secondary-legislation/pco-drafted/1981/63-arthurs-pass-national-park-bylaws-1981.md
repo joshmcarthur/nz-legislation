@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 January 1997 and 1 July 2013. The changes in that time show as one.
+> There is no text between 2 January 1997 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/35e20f16ace281765c3005edf0e599b5459e529b/secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/35e20f16ace281765c3005edf0e599b5459e529b) |  |
-| 2 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b32ea1c52e2ba21c6560431cf81f46659c00f3f2/secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42ee035aaaa0ea274d51b5d63c0d2f73c9221049..ae1594431cdb601042ab4bdc98b26269045d1f0d) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae681eb3a0bd9876c0c1e96aee0dc947ea04a51e/secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae681eb3a0bd9876c0c1e96aee0dc947ea04a51e) |  |
+| 2 January 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bde881b1434057915c496196107dba023ba2bd21/secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac4395163c7764d6f4dfea0b423e3217e1f4ed72..85166809a05ab15a34ed12baeb333f1a136e027d) |

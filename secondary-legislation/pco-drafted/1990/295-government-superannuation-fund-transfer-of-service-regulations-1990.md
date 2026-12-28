@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3016e9a9a892eeee910b6f3201e61e09b9ba1593/secondary-legislation/pco-drafted/1990/295-government-superannuation-fund-transfer-of-service-regulations-1990.md) | first version |  |
+| 19 October 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f6ba2c47078c37a28a9ff46323321ca890d08f1/secondary-legislation/pco-drafted/1990/295-government-superannuation-fund-transfer-of-service-regulations-1990.md) | first version |  |

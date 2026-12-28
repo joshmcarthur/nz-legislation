@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72272765d460cc5b0f8273d7a17b52a9cc2b2adf/secondary-legislation/pco-drafted/2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57983a3b5f5fd244be067fd2f337078a860aade4/secondary-legislation/pco-drafted/2007/158-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2007.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 9 August 1886 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 August 1886 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c6472eadc3d36a72b45611cf04ac8f25027dec7/act/private/1886/3-wellington-and-manawatu-railway-companys-additional-capital-and-debentures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c6472eadc3d36a72b45611cf04ac8f25027dec7) |  |
-| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b6b8b462b10f6acadbddc1af5e651ead067c885/act/private/1886/3-wellington-and-manawatu-railway-companys-additional-capital-and-debentures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a726243c610e38452212b6090584cf9fd17822a6..f45cc355b1cdb963a70d1c4d578c6a6d6d6ec247) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d977a8891f7fa0f003c68e59d217aa0ef2e7489/act/private/1886/3-wellington-and-manawatu-railway-companys-additional-capital-and-debentures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d977a8891f7fa0f003c68e59d217aa0ef2e7489) |  |
+| 9 August 1886 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06e947a44b773f6d752b4aeb10551cfcde1daa76/act/private/1886/3-wellington-and-manawatu-railway-companys-additional-capital-and-debentures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81d5910c0c5ea530d3ac26c51702dde8b9618794..62f152ded63cd494f7e93ee39c5781c419c97ff1) |

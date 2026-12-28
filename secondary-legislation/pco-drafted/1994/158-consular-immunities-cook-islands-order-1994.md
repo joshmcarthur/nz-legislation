@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab89819d62d55dfdc98738856b222a3d66daa9c/secondary-legislation/pco-drafted/1994/158-consular-immunities-cook-islands-order-1994.md) | first version |  |
+| 12 August 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16c2ae270467022985ec8b247ca825096d220db2/secondary-legislation/pco-drafted/1994/158-consular-immunities-cook-islands-order-1994.md) | first version |  |

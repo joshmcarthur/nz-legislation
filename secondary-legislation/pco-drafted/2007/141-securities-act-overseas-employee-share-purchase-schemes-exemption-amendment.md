@@ -1,6 +1,6 @@
 # Securities Act (Overseas Employee Share Purchase Schemes) Exemption Amendment Notice (No 2) 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/24699fadf4539a4c020240fe20a1aed247bccf0a/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/141/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4eda2bc53f3273b69f577ba469da180395af9e39/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/141/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/141** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24699fadf4539a4c020240fe20a1aed247bccf0a/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eda2bc53f3273b69f577ba469da180395af9e39/141-securities-act-overseas-employee-share-purchase-schemes-exemption-amendment.md) | first version |  |

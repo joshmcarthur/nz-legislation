@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 November 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7371688c26908fbc9794233a6bf6692716d54d7f/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7371688c26908fbc9794233a6bf6692716d54d7f) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16ef211cf4b0ebe25ecfe7e7ee6b047e97d4b868/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e150d19bfaf66c58ffc55712296c39ae4f66b173..79a1b14f81fae8b2c7a51afa74a11ffa9488f587) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49ab94a90d4581191d07fb1dd8d68a0d54236d83/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/49ab94a90d4581191d07fb1dd8d68a0d54236d83) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a54838b1148281ca71cb99cda8cb00e4140e1fd/act/local/1910/22-templeton-domain-alteration-of-boundaries-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c0fcca1bd9c9496d090a5dded5d32cd384bef2f..7176272ca71dc97167e081b789c4a31b8daff0fe) |

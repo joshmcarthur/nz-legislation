@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be5eef5bed0f3cd221e5df46fcc7c47fd772d7f6/secondary-legislation/pco-drafted/2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/444b6fa1562a47c948ae4455370a70cadcaa2dd3/secondary-legislation/pco-drafted/2026/313-social-security-exemption-from-stand-downparental-income-requirement-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 November 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c2b3d106eaec5f0cb6a2a71ebaa25d7de34bc61))
+- 2 November 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/195059a5bdbca35ed89981cad828f68ba7f5c74b))

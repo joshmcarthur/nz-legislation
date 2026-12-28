@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c763498cd87396a870e3ac62958d08119cab703/secondary-legislation/pco-drafted/2016/227-harmful-digital-communications-rules-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a0d36e307e7e5e0cb56558f453d31410be6fe9/secondary-legislation/pco-drafted/2016/227-harmful-digital-communications-rules-2016.md) | first version |  |

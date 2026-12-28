@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 15 September 1882 and 3 September 2007. The changes in that time show as one.
+> There is no text between 15 September 1882 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/82e7602e02ebb02c1b9602d699becb28f961fa2f/act/private/1882/5-orakei-native-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82e7602e02ebb02c1b9602d699becb28f961fa2f) |  |
-| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4bec4a85c2f054307e6450b4b82487401f1c91b/act/private/1882/5-orakei-native-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f02e9349c9c41373986ea297fc0bafd933e05462..5ae01810d9c89e388aec967970e226843440911f) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccee90a8345b3707b3678fc46b96e49b3a037fed/act/private/1882/5-orakei-native-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccee90a8345b3707b3678fc46b96e49b3a037fed) |  |
+| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1be9ad39ec923ebf6d40f46d23602918db62f5e/act/private/1882/5-orakei-native-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ab6404cd65672028bdd3ecd01487f2df508dfa7..8095cdb4922169bb16144fe5a4f8f321dfbd3776) |

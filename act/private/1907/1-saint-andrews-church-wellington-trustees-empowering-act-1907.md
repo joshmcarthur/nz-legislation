@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 August 1907 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 August 1907 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c6c6fd11e83474674bfb99bbc088ac30baa5957/act/private/1907/1-saint-andrews-church-wellington-trustees-empowering-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c6c6fd11e83474674bfb99bbc088ac30baa5957) |  |
-| 31 August 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9880eb19da6d5a6c9a06cfad34501f2e29f8eb50/act/private/1907/1-saint-andrews-church-wellington-trustees-empowering-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5faaf09b386b07db91a66d48655e38e10557345..def883dc6bff71452fb1620ebb6c13a1595a5527) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf5af3b2560f4e14f30fe6b72b05c8c94aad4463/act/private/1907/1-saint-andrews-church-wellington-trustees-empowering-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf5af3b2560f4e14f30fe6b72b05c8c94aad4463) |  |
+| 31 August 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2365f9c72af8470205394cf86a489db680ac883/act/private/1907/1-saint-andrews-church-wellington-trustees-empowering-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/54666e0796ce442ce8f5aa5b9c6f846b01cad455..0dd2c1e7c7268044d8333ff70f9017857947e021) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/229ecc6288e31f7291d2bd8306ffc46d458a9db9/secondary-legislation/pco-drafted/2025/162-resource-management-infringement-offences-amendment-regulations-2025.md) | first version |  |
+| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1c9198e93ac2b8b136f59c07e052eb006e1b867/secondary-legislation/pco-drafted/2025/162-resource-management-infringement-offences-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 September 2025: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d39737b9e46f4088b4065baaa0739d3eaf74edac))
+- 4 September 2025: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ecc26d857a472980a3cd7ee94e10a73264047d7d))

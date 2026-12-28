@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 October 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 October 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Wanganui Church Acre Amendment 1917 (1917 No 1(P))<br>Wanganui Church Acre Amendment Act 1917 (1917 No 1(P))<br>Wanganui Church Acre Amendment Act 1917 (1917 No 1 (P)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dac86ee3adc46bf22a6f19a90bd63a26c87729e/act/local/1910/6-wanganui-church-acre-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9dac86ee3adc46bf22a6f19a90bd63a26c87729e) |  |
-| 14 October 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79412dd019f6206e11b978e09485c7b3d6184547/act/local/1910/6-wanganui-church-acre-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f87d0da270a688127d9922b0962bb70e3634365d..d4fadd52988c519daff1df0ecb532232b9e78558) |
+| 3 September 2007 | Wanganui Church Acre Amendment 1917 (1917 No 1(P))<br>Wanganui Church Acre Amendment Act 1917 (1917 No 1(P))<br>Wanganui Church Acre Amendment Act 1917 (1917 No 1 (P)) | [text](https://github.com/joshmcarthur/nz-legislation/blob/73199b3d0c4a51065749f5c929095dae86234d8a/act/local/1910/6-wanganui-church-acre-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73199b3d0c4a51065749f5c929095dae86234d8a) |  |
+| 14 October 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5172543d5194f7f857e150c8842f6767a5072b72/act/local/1910/6-wanganui-church-acre-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/69b0134920d991510369d7fd4b97c5b2efb69ab7..ab6529c8c4c673a73c10cc02b2a6989da949a122) |

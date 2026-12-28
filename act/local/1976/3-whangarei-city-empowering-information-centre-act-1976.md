@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94b7c17cb7bc04339a02df1bb877582a9de3d93c/act/local/1976/3-whangarei-city-empowering-information-centre-act-1976.md) | first version |  |
+| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30ef81263aaee12972337784378d5252cf3fbde3/act/local/1976/3-whangarei-city-empowering-information-centre-act-1976.md) | first version |  |

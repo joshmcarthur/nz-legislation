@@ -1,6 +1,6 @@
 # Gold Fields Officers' Salaries Act 1869
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1aefb2fdc85753c8082ada371b0072062fe9e6f4/49-gold-fields-officers-salaries-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/49-gold-fields-officers-salaries-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/49/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/90996f02bb3a19fd6498f132b32c3c7d093e6a8e/49-gold-fields-officers-salaries-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/49-gold-fields-officers-salaries-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/49/en/latest/) · [All legislation](../../../README.md)
 
 **1869 No 49** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ef21766c1c65b9349a89e2a623e3f491213fcfc/act/public/1869/49-gold-fields-officers-salaries-act-1869.md) | first version |  |
+| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bddf55b5b5ed4376e2e1ae213fbb15787bb4cc2/act/public/1869/49-gold-fields-officers-salaries-act-1869.md) | first version |  |

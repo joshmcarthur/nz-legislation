@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 14 September 1885 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 September 1885 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb5df886fdcfebbafe94328b74402993ec79e800/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cb5df886fdcfebbafe94328b74402993ec79e800) |  |
-| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a0cfa8c20e3ec8a29648890b3e77796a10c9349/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3debb6321d0def01d4b3da171350c78f163b2a74..86386b47109ef0033165142f46d780b17662aa56) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebf2ee7f60c8535cf1fd8d22e91fa57092698f97/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebf2ee7f60c8535cf1fd8d22e91fa57092698f97) |  |
+| 14 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/550805e58ed67589b964e0a007b864c68662f4d4/act/local/1885/9-wellington-corporation-leaseholds-act-1885.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be1c9ffe140af55cb34bc21e06dd34630c7779cd..296034a5ec7ef542bef6ed991050e75da42c4ff8) |

@@ -1,6 +1,6 @@
 # Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3c293d69deaa4d09b3fe7b80f63df690b981a61/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/183/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/377d289e70c149eedc263c99887cba5fa70de845/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/183/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/183** · Ended on 1 August 2016. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3c293d69deaa4d09b3fe7b80f63df690b981a61/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) | first version |  |
+| 1 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/377d289e70c149eedc263c99887cba5fa70de845/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) | first version |  |

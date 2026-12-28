@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bce42af97f6df43b688de69830f9f70f5a6023e5/secondary-legislation/pco-drafted/2012/217-corrections-prison-auckland-region-womens-corrections-facility-notice-2012.md) | first version |  |
+| 13 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c866494a25ece2230257783e956faea0cd411937/secondary-legislation/pco-drafted/2012/217-corrections-prison-auckland-region-womens-corrections-facility-notice-2012.md) | first version |  |

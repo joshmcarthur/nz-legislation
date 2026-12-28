@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 1 September 2006 and 1 November 2014. The changes in that time show as one.
+> There is no text between 1 September 2006 and 1 November 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2014 | [Instant Kiwi (Instant Game) Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2014/317-instant-kiwi-instant-game-amendment-rules-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43590c31d89d2f0f706ad3e8ab43e3272a3e5f4/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b43590c31d89d2f0f706ad3e8ab43e3272a3e5f4) |  |
-| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc6441224dbf3380796c5dc56ed8ae7648ffccc8/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e730abf24a150de466a2e75f8b6bbe45d550895..db231f0aa4679e63eec4bb62fb5d08e44ef1be2a) |
+| 1 November 2014 | [Instant Kiwi (Instant Game) Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2014/317-instant-kiwi-instant-game-amendment-rules-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d30f9ab5f52552b00543a836957365be613e5983/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d30f9ab5f52552b00543a836957365be613e5983) |  |
+| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49bf8dc67f100680e9811f72bc9980c01d05627e/secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50375424acc1235e5d2c48ad9e711d23c409f789..2f517764aceb0d2bb0d2e80ea3aac8d7669b774b) |

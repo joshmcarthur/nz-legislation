@@ -1,6 +1,6 @@
 # Gisborne Land Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9105fb8c244f7f585e6664e7ad23fbbe1ed61cd6/61-gisborne-land-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/61-gisborne-land-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eab64990e69b52262cc43584fcd92fe80a0af81f/61-gisborne-land-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/61-gisborne-land-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/61/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1a7fa3fe8cc934afaafb733cc9b6878b761c396/act/public/1870/61-gisborne-land-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f85e7c0079e65e9d44c8b61c428a3e915a807cc1/act/public/1870/61-gisborne-land-act-1870.md) | first version |  |

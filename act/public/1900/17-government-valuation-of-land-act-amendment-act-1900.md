@@ -1,6 +1,6 @@
 # Government Valuation of Land Act Amendment Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c5c665a14f78af7360ef67c825f4c8ae24f28af/17-government-valuation-of-land-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/17-government-valuation-of-land-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ae00c4cc56d1447e51e98d179fadddca5049bebb/17-government-valuation-of-land-act-amendment-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/17-government-valuation-of-land-act-amendment-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/17/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bdef1d8ba1b94b79afecce329bd1f886db07917/act/public/1900/17-government-valuation-of-land-act-amendment-act-1900.md) | first version |  |
+| 25 September 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b089b6a45315f001f85ef6c5a025ca1eafb827e5/act/public/1900/17-government-valuation-of-land-act-amendment-act-1900.md) | first version |  |

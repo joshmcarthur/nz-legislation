@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c75d49ce3a426d298b61828359056ae6ecd4b4b2/act/public/2025/17-social-workers-registration-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c75d49ce3a426d298b61828359056ae6ecd4b4b2) |  |
-| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e2aaabc90304bad90a53156ee09915b1979142/act/public/2025/17-social-workers-registration-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e2d9355dd26351c403c9dce6ec34ab27e9732e14..e1a2671795988070a7461e60da621f873ecc1c5e) |
+| 29 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b074ada672927def290271c1991a49b2d48055af/act/public/2025/17-social-workers-registration-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b074ada672927def290271c1991a49b2d48055af) |  |
+| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ee56e6d351e52f70c3fc48a0be028c79f629f7b/act/public/2025/17-social-workers-registration-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dab1654395bad0dbaa3ba12354333fa429c297b0..9974d51586dcb7f4c3716c000fea389099991954) |
 
 ## What this law changed (2)
 
-- 30 March 2025: [Social Workers Registration Act 2003](../../../act/public/2003/17-social-workers-registration-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3afbbe5c77c5410a133ba67882056f16e9ea5772))
-- 1 July 2025: [Social Workers Registration Act 2003](../../../act/public/2003/17-social-workers-registration-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4c6a833f429e105e20a48c9eb3bffdd66e1ee1e))
+- 30 March 2025: [Social Workers Registration Act 2003](../../../act/public/2003/17-social-workers-registration-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42284333fab709987f9e47d27bc1a38cf946e73d))
+- 1 July 2025: [Social Workers Registration Act 2003](../../../act/public/2003/17-social-workers-registration-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5163fad23e997c46c4dbe109b34b56d5bbb1a5bb))

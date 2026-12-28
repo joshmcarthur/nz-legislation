@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b65daa39dd3d7c75ad6c415f38654128ea38c76e/secondary-legislation/pco-drafted/2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md) | first version |  |
+| 25 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e77040e73bc22ab17a3303292aa424475f2bee05/secondary-legislation/pco-drafted/2012/313-takeovers-code-amp-nz-office-limited-exemption-amendment-notice-2012.md) | first version |  |

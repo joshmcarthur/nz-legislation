@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 12 September 2003 and 10 May 2011. The changes in that time show as one.
+> There is no text between 12 September 2003 and 10 May 2011, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 2011 | [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d456449c92815056fc1f8ffd5589030a38f5056/secondary-legislation/pco-drafted/2000/167-product-safety-standards-pedal-bicycles-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d456449c92815056fc1f8ffd5589030a38f5056) |  |
-| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3815cfe6d173be642748e9434c1c9503fd405501/secondary-legislation/pco-drafted/2000/167-product-safety-standards-pedal-bicycles-regulations-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7be651b90b4a3c387134ec7fe3aa4c650c8ed598..124eaed29de84c6c54b5df1720788d4d913ccb2d) |
+| 10 May 2011 | [Land Transport (Road Safety and Other Matters) Amendment Act 2011](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f91fcdd356815d7ae3808c0b3fcc0a48730f671a/secondary-legislation/pco-drafted/2000/167-product-safety-standards-pedal-bicycles-regulations-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f91fcdd356815d7ae3808c0b3fcc0a48730f671a) |  |
+| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/679cf92ff1af6037ee3ac476b7690b83bb92c184/secondary-legislation/pco-drafted/2000/167-product-safety-standards-pedal-bicycles-regulations-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2815cc88926ae5be2eb0c2b87ed03d5d3847c4cf..fcbf9fcbb907a7fdad0383c96daf925313a61c18) |

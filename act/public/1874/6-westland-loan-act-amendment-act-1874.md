@@ -1,6 +1,6 @@
 # Westland Loan Act Amendment Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ee8620fecc98cbb996c51061c2ade4636693dd9e/6-westland-loan-act-amendment-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/6-westland-loan-act-amendment-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ae8ef3415e38f0b98874ff72c28a7af1dd9d67bb/6-westland-loan-act-amendment-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/6-westland-loan-act-amendment-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/6/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebb664c68b3d8f862ff611f6cc05b2cd1a50b7e0/act/public/1874/6-westland-loan-act-amendment-act-1874.md) | first version |  |
+| 13 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e31b41e0bc5847862beae9db6f684175df2e2ea8/act/public/1874/6-westland-loan-act-amendment-act-1874.md) | first version |  |

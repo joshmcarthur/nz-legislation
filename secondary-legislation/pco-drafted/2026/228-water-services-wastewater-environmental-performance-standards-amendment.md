@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e05c0ec7270d536587081a9c30fe852348e30db0/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e05c0ec7270d536587081a9c30fe852348e30db0) |  |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fe8eb7e1a1d4145ac3b81ffb0b384e8147bee7c/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/269adfd7e496a747e2dcf36401ea7aff1ba2a9ad..c5ee79e22f2aa93de943298f64e6b69bf21dc03c) |
+| 10 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/497a1d52998e4f62def1e178f823ad33b2b70823/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/497a1d52998e4f62def1e178f823ad33b2b70823) |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81694a85a3d826cb65c6898ba13ddfd5487f5ec1/secondary-legislation/pco-drafted/2026/228-water-services-wastewater-environmental-performance-standards-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/757c34df9fea1738a4dfdbb87003e7bc669c944c..88c99faceb12f3f21bc7570720bc6f4e725be78c) |
 
 ## What this law changed (1)
 
-- 14 August 2026: [Water Services (Wastewater Environmental Performance Standards) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d77c7f74bfa0bb4573cea7fcff5af4a99c7df19d))
+- 14 August 2026: [Water Services (Wastewater Environmental Performance Standards) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/258-water-services-wastewater-environmental-performance-standards-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26a5d8574c6d082d78df432c6654aa32ca679a99))

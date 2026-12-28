@@ -1,6 +1,6 @@
 # National Roads Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e67333858775d423aa6c3404e63776982f1b15cd/9-national-roads-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/9-national-roads-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82aeee02e465409001f84f9b406eb5ff54541383/9-national-roads-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/9-national-roads-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/9/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/222d3086deb97b209c87d36de741cc817c758f1f/act/public/1973/9-national-roads-amendment-act-1973.md) | first version |  |
+| 3 August 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a39a3d8fc4651b50966df4819a04c1305d71832/act/public/1973/9-national-roads-amendment-act-1973.md) | first version |  |

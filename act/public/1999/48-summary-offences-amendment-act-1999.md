@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 May 1999 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 May 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c65f95b89f2d74419dc62e386f8f5090b67a730/act/public/1999/48-summary-offences-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0c65f95b89f2d74419dc62e386f8f5090b67a730) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c61e6fd7f793eb0f41ae09381e98f2615239f1ab/act/public/1999/48-summary-offences-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c33f417f0cafac303f5f5eb5afef05cb298081c3..b9f9b99ef78fa6a6dfc501ac4799df386a03221d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/104ebd137f7d160f4d39a14f0a4fd067b003c0b3/act/public/1999/48-summary-offences-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/104ebd137f7d160f4d39a14f0a4fd067b003c0b3) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4b967a3070fe218035cf572350191ee5a0a6235/act/public/1999/48-summary-offences-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7d93e05d069e9bd4b40b21dc77372ea1423ec044..b1daab836673c9af507b81a2e6da0fc4f2a4be75) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffa29b706399d374e95acb017d42284a99bfecc5))
+- 3 September 2007: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfbb46dfbf91b2a38242ec20246c287d7cad10f))

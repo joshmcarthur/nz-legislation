@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1e16c2d50b838ead93e8b0f739f1b36174b7409/secondary-legislation/pco-drafted/2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md) | first version |  |
+| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f47d2d549bfa9d11bbfab95dd1d7b1c140185b8/secondary-legislation/pco-drafted/2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2010: [Climate Change (Liquid Fossil Fuels) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7968a7f3e982315f8c44308e7f9a89048356ac6a))
+- 1 January 2010: [Climate Change (Liquid Fossil Fuels) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cd969f0106f5c53341d036879b644002987be7c))

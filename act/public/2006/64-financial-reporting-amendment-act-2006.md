@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 21 November 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | [Financial Reporting Amendment Act 2011](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/16c4939f9f22aa22481067cab39b4a78a4319b52/act/public/2006/64-financial-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16c4939f9f22aa22481067cab39b4a78a4319b52) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4faf1038b1e43d98ef288957193691504b128923/act/public/2006/64-financial-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4faf1038b1e43d98ef288957193691504b128923) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0f36f2b968d89f2cb3c6c518a3270a109a3defc7..d2203207b0cd69449e1097af554a5832ab0d37b3) |
-| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eed533bcafea2adf918cd6d5a9ec4800e20791ed/act/public/2006/64-financial-reporting-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56d1514af3466ba7af519c10c0c43b7c8c7354d6..d2203207b0cd69449e1097af554a5832ab0d37b3) |
+| 1 July 2011 | [Financial Reporting Amendment Act 2011](../../../act/public/2011/22-financial-reporting-amendment-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/66944903f411e9f91be02a5eac88a68b68e898eb/act/public/2006/64-financial-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66944903f411e9f91be02a5eac88a68b68e898eb) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/000fd12a100d91608cf41a62a47abe54849b48dc/act/public/2006/64-financial-reporting-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/000fd12a100d91608cf41a62a47abe54849b48dc) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f94e7f9762d9dbea4ec0df1ff0957f2638ccecba..2e972c1ff5733ef6dece269329eb2bb7531725e9) |
+| 21 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecae4cbbca181de321459444cd1567a35f626e5b/act/public/2006/64-financial-reporting-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b5d4cade9e551391e348b44d09a0ad0aae79085..2e972c1ff5733ef6dece269329eb2bb7531725e9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dda7bced0a8c9210bca84084d1b449ad25ff4ee/act/local/1996/7-tararua-district-council-rates-validation-and-empowering-act-1996.md) | first version |  |
+| 3 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63fe4a5ac48b9b3766e0d30c432e0784561b8979/act/local/1996/7-tararua-district-council-rates-validation-and-empowering-act-1996.md) | first version |  |

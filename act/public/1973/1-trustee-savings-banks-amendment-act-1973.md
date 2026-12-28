@@ -1,6 +1,6 @@
 # Trustee Savings Banks Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f347eac1b237823dd75383caec1577de64b835d1/1-trustee-savings-banks-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/1-trustee-savings-banks-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/833b190b57c861a43230b7d71554fa3cbadc0b54/1-trustee-savings-banks-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/1-trustee-savings-banks-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/1/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a67fc5bebfc998f3de21e705dc074b784f26c716/act/public/1973/1-trustee-savings-banks-amendment-act-1973.md) | first version |  |
+| 22 March 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3d7434d2e236adf741eb5713a6c0de8cea1c558/act/public/1973/1-trustee-savings-banks-amendment-act-1973.md) | first version |  |

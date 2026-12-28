@@ -1,6 +1,6 @@
 # Public Revenues Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1bcae39ecadb13010643286d09dddde7f1c30eee/107-public-revenues-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/107-public-revenues-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/107/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ff90de967824b06b9ecc28229c4b2f17cd67a98/107-public-revenues-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/107-public-revenues-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/107/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 107** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d52eebf5613a156a3bf4303fa0dfff2b0a6c769d/act/public/1965/107-public-revenues-amendment-act-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a71bb31548d0f6a684167b1e8304e34a1dd773da/act/public/1965/107-public-revenues-amendment-act-1965.md) | first version |  |

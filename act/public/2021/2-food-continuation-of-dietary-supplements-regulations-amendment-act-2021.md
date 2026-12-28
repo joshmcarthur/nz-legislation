@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dadd3e360581dd124aa274aeee4597548913b9e/act/public/2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d4ceaf31cdf78427f314261d0b46bb6441bc65e/act/public/2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 February 2021: [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91135a065b8a412174f7704e077bf16b02f99841))
+- 23 February 2021: [Food Act 2014](../../../act/public/2014/32-food-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ecd438b8e3e41a6cfa5c91ccdb11cf797038080))

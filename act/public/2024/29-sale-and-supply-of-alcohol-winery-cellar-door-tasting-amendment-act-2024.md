@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6618b172a2fc5b682401b6fc48dc9322a12465a3/act/public/2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md) | first version |  |
+| 1 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a522dc9f9d822318b917bda75cc21a3d7dc40ee/act/public/2024/29-sale-and-supply-of-alcohol-winery-cellar-door-tasting-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 August 2024: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aeb5ceff9ec31c4ef9ec303c27c4f5db0172662c))
+- 2 August 2024: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d21fa652b4e1665bb77fc5c008cb5ebd89858cb9))

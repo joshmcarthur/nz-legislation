@@ -1,6 +1,6 @@
 # Parliamentary Service Amendment Act 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a8a1a3319a7addab4ae4faaa464a4b1993a19484/138-parliamentary-service-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/138/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/66b014411d56e0fcebcda7b55b1c84a02979301a/138-parliamentary-service-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/138-parliamentary-service-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/138/en/latest/) · [All legislation](../../../README.md)
 
 **2010 No 138** · Ended on 13 November 2025. Not on `main` · Parliamentary Service
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8a1a3319a7addab4ae4faaa464a4b1993a19484/138-parliamentary-service-amendment-act-2010.md) | first version |  |
+| 13 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66b014411d56e0fcebcda7b55b1c84a02979301a/138-parliamentary-service-amendment-act-2010.md) | first version |  |

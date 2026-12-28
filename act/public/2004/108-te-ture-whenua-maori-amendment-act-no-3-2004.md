@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 December 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 December 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da676b6848da8c16d7e7346e4738be27811ef86a/act/public/2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da676b6848da8c16d7e7346e4738be27811ef86a) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb48594c51eab54af150f8fe6422401d1518d94a/act/public/2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e4012e08e3ddc9c837c5495d2098bb3e7694e8f1..0592966d083e9674b88b05492d96c9658359296a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd0dc72122af1a181d25991eb8bbca3d388b05bb/act/public/2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd0dc72122af1a181d25991eb8bbca3d388b05bb) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0f2aca188dc91a6bc33f5d6453990f08be321aa/act/public/2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/573c5abe5abab838f86d11d9ddcde25bdb15a470..315fe94ea300782683eb4eba57f9eceea9411133) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c2a9c31abf431f89120630ac75d089aeb98e211))
+- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47a8d2ddda56056de95c9873be723b7bca0cda20))

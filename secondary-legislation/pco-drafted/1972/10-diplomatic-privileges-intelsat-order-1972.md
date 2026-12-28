@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74fd2d03c4bef8c7beeb5c10c1717395e6abbfa6/secondary-legislation/pco-drafted/1972/10-diplomatic-privileges-intelsat-order-1972.md) | first version |  |
+| 18 February 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57b5220d9ab45520d539f4b39fb5b1ce5d12e860/secondary-legislation/pco-drafted/1972/10-diplomatic-privileges-intelsat-order-1972.md) | first version |  |

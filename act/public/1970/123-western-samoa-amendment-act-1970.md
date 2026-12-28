@@ -1,6 +1,6 @@
 # Western Samoa Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec1f0ffc40e6f15262f3154f2462877523166813/123-western-samoa-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/123-western-samoa-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/123/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8b8eee31952702287158bff16a388ad86afad26e/123-western-samoa-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/123-western-samoa-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/123/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 123** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d25fc1052264e80440d035a89745aa11fb0bc43/act/public/1970/123-western-samoa-amendment-act-1970.md) | first version |  |
+| 27 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c7c1cf866823d6de76820b1be6c3c45ce9445dd/act/public/1970/123-western-samoa-amendment-act-1970.md) | first version |  |

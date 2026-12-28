@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 January 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/805d5654cd1c96825bb7a42f88fc42962db37aa9/secondary-legislation/pco-drafted/2015/15-takeovers-code-trustees-of-family-trusts-exemption-amendment-notice-2015.md) | first version |  |
+| 27 January 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8a512abe0fbc9e2d542299bc7ac02e973304eea/secondary-legislation/pco-drafted/2015/15-takeovers-code-trustees-of-family-trusts-exemption-amendment-notice-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 February 2015: [Takeovers Code (Trustees of Family Trusts) Exemption Notice 2012](../../../secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5739aa74fca5e000de6b6188f165267823a53dde))
+- 6 February 2015: [Takeovers Code (Trustees of Family Trusts) Exemption Notice 2012](../../../secondary-legislation/pco-drafted/2012/226-takeovers-code-trustees-of-family-trusts-exemption-notice-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/825848b8becd59d88554f29b7ba4043325266760))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/672829eb905cc8ceda3e0b8be967b0baebdf3b4e/act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7abdd63f641f6252763048b5590b90cb18f7df4/act/public/2023/30-health-and-safety-at-work-health-and-safety-representatives-and-committees.md) | first version |  |
 
 ## What this law changed (2)
 
-- 13 June 2023: [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f3fd6fcb48b2732aaf1e1b1df22dd5bcfdc8eca))
-- 13 June 2023: [Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78f2c3151bd192337d235ca3d031159e7064e4bd))
+- 13 June 2023: [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9c32fcf204f95cc101e34a513b44a4d27da1a3b))
+- 13 June 2023: [Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70e649eaf9658083967c4defb5afc15f50e4eb93))

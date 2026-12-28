@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2dfc3ffb40ac6e29e3c15139de94978f49bf2f4/secondary-legislation/pco-drafted/2003/212-copyright-border-protection-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df6a609faae02bb8ba60a78fdd39b40bfe2d3a28/secondary-legislation/pco-drafted/2003/212-copyright-border-protection-amendment-regulations-2003.md) | first version |  |

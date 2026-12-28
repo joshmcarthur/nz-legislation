@@ -1,6 +1,6 @@
 # United Nations Sanctions (Sierra Leone) Amendment Regulations 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d3354eec408198b80fa59f3150b629796249c99/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/396/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e153c31d76e2cfdb430f0af8ba7975f0e8718e45/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/396/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/396** · Ended on 22 November 2012. Not on `main` · Ministry of Foreign Affairs and Trade
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d3354eec408198b80fa59f3150b629796249c99/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) | first version |  |
+| 22 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e153c31d76e2cfdb430f0af8ba7975f0e8718e45/396-united-nations-sanctions-sierra-leone-amendment-regulations-2008.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7654493f4461d47a48bc6c74ec0b1558c6aad7db/secondary-legislation/pco-drafted/2004/355-fisheries-order-of-transactions-amendment-regulations-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/957ff501b53149dfef89c7e4fe6c0ce763bbaabc/secondary-legislation/pco-drafted/2004/355-fisheries-order-of-transactions-amendment-regulations-2004.md) | first version |  |

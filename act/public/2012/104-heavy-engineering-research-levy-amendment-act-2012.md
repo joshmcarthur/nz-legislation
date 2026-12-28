@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489b9ae85f43452e25308e095c39fd098a546feb/act/public/2012/104-heavy-engineering-research-levy-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96259118a126edb5b99f72ad31fa22b47fb8be62/act/public/2012/104-heavy-engineering-research-levy-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc19b9b087f67e7f2615a6eeb42bb7ff6e552d07))
+- 12 December 2012: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd794b8ac173f9b9fed8952966dd8e24f35266ae))

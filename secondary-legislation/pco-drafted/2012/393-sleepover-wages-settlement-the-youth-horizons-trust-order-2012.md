@@ -1,6 +1,6 @@
 # Sleepover Wages (Settlement) (The Youth Horizons Trust) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4bdd42c9894d9302e31ce1a2c9ec7601c884224a/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/393/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d28e4896a0be334a623a7683eb6c04f21a3f8e6/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/393/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/393** · Ended on 19 October 2016. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bdd42c9894d9302e31ce1a2c9ec7601c884224a/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) | first version |  |
+| 19 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d28e4896a0be334a623a7683eb6c04f21a3f8e6/393-sleepover-wages-settlement-the-youth-horizons-trust-order-2012.md) | first version |  |

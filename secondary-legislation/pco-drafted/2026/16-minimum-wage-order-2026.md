@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12b31f1d1fd9f57af7eb65e5b0780e39044b8b35/secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9f87b00e83a0ff6a6c542d3cc84e72427ba7567/secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f48fa8a375864fcdae1f984dc4941ff0b9e0a7b5/secondary-legislation/pco-drafted/2006/196-airport-authorities-omarama-airfield-limited-order-2006.md) | first version |  |
+| 28 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/083b9c36b2f3a66aae2bea5f260b53a99aa0d674/secondary-legislation/pco-drafted/2006/196-airport-authorities-omarama-airfield-limited-order-2006.md) | first version |  |

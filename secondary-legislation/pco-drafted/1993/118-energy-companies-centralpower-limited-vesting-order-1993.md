@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28dd6a937175f751320a125ca5765fdec11a79b6/secondary-legislation/pco-drafted/1993/118-energy-companies-centralpower-limited-vesting-order-1993.md) | first version |  |
+| 17 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7c6267092d88f7d4523709ef85130ad111e826a/secondary-legislation/pco-drafted/1993/118-energy-companies-centralpower-limited-vesting-order-1993.md) | first version |  |

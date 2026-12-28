@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 April 2005 and 1 July 2013. The changes in that time show as one.
+> There is no text between 26 April 2005 and 1 July 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bc8f995625729f67e4d225776b86d6ab0dc0bcc/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6bc8f995625729f67e4d225776b86d6ab0dc0bcc) |  |
-| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c853acb9fc2af073f430bba69735a2173088cd5f/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3fc1fbff21ae546c2628146698525f0a91bc4b81..51b44c8bfb62d37c39903603666439b4e28d5296) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/749b484f387de1a3323d5734d1a2e94fd043d0dc/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/749b484f387de1a3323d5734d1a2e94fd043d0dc) |  |
+| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eee0640306c9737317ea668f64be93fe7df9647f/secondary-legislation/pco-drafted/1963/87-maori-community-development-regulations-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec6852f967823496d4fc85a54f2c338d81580602..ce060caa73b4ce768e00477971a47fe75702cf44) |

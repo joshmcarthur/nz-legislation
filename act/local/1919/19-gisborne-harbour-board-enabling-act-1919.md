@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 4 November 1919 and 3 September 2007. The changes in that time show as one.
+> There is no text between 4 November 1919 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md)<br>[Local Elections and Polls Act 1925](../../../act/public/1925/35-local-elections-and-polls-act-1925.md)<br>Gisborne Harbour Board Amendment Act 1920<br>Gisborne Harbour Board Enabling Amendment Act 1922<br>and 3 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/23af9dc961dfe37518027b83079adadb79bf50d4/act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23af9dc961dfe37518027b83079adadb79bf50d4) |  |
-| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/346297b00fb8d7f5986eb2cc8c7ef517dccb9da4/act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5f985b137ec2501593d69b42b0dcc11ccec8eac..4ad6234a842033b9673ee2430c815a523fd514e1) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Harbours Act 1923](../../../act/public/1923/40-harbours-act-1923.md)<br>[Local Elections and Polls Act 1925](../../../act/public/1925/35-local-elections-and-polls-act-1925.md)<br>Gisborne Harbour Board Amendment Act 1920<br>Gisborne Harbour Board Enabling Amendment Act 1922<br>and 3 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/b26e2254e1fcc8be0fdf4f9932589922cd0a611c/act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b26e2254e1fcc8be0fdf4f9932589922cd0a611c) |  |
+| 4 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b57289225e5819f019135aca0499c485c8772a67/act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/810a57c06a32648df0f431ef39716a0c5550aaed..cbdb77aad56186b54dfe2c7fae8e2167c31cb895) |

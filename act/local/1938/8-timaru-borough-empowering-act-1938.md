@@ -1,6 +1,6 @@
 # Timaru Borough Empowering Act 1938
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/42ae7735095207103d8cb3cc1b56397d310f4e19/8-timaru-borough-empowering-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1938/8-timaru-borough-empowering-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/local/1938/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/83af7785ac2a700a3de55d6d6ab22815ded97730/8-timaru-borough-empowering-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1938/8-timaru-borough-empowering-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/local/1938/8/en/latest/) · [All legislation](../../../README.md)
 
 **1938 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7c7ec32dbf98c48d535ec8cd4dbd82aec91ec3b/act/local/1938/8-timaru-borough-empowering-act-1938.md) | first version |  |
+| 14 September 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4872498c249a44be0762693d33d0b4dcd8d0016a/act/local/1938/8-timaru-borough-empowering-act-1938.md) | first version |  |

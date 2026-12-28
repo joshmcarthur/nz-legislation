@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d432e15f0d195752a9a345d9d9012b4ef5f9be9/act/local/1982/1-lower-hutt-city-council-hutt-park-act-1982.md) | first version |  |
+| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4327fcdc6e4a8fb8671ea190d498fc3e0609f38/act/local/1982/1-lower-hutt-city-council-hutt-park-act-1982.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and Other Lands Disposal Act 1930](../../../act/public/1930/24-reserves-and-other-lands-disposal-act-1930.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9126b8baf1dcc7b7c60ff003be1fb9c48b32c29))
+- 3 September 2007: [Reserves and Other Lands Disposal Act 1930](../../../act/public/1930/24-reserves-and-other-lands-disposal-act-1930.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b33577711e1d13198e23457cad49073ef3befa85))

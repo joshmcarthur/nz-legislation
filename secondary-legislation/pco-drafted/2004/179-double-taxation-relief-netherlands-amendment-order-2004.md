@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92f457ab080fe5db2949893054ba5d4ac6f01f71/secondary-legislation/pco-drafted/2004/179-double-taxation-relief-netherlands-amendment-order-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36d638a97f43eb8306d9f1b6255c14f11fa5b50f/secondary-legislation/pco-drafted/2004/179-double-taxation-relief-netherlands-amendment-order-2004.md) | first version |  |

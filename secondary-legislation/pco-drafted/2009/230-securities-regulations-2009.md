@@ -1,6 +1,6 @@
 # Securities Regulations 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e403ee5737fd211c1dd0fca25c093bd1546a26e/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b7ecc7f54697e58f16710e9299d8d9e405a5d558/230-securities-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/230/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/230** · Ended on 1 December 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e403ee5737fd211c1dd0fca25c093bd1546a26e/230-securities-regulations-2009.md) | first version |  |
+| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7ecc7f54697e58f16710e9299d8d9e405a5d558/230-securities-regulations-2009.md) | first version |  |

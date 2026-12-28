@@ -6,15 +6,15 @@
 
 ## 3 versions
 
-> There is no text between 19 December 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 December 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 | [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/940fd955754679482cbd1dabc8ce39340b5525e3/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/940fd955754679482cbd1dabc8ce39340b5525e3) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dabe89d2eee20d0a8c7df881fa63911072421b3b/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dabe89d2eee20d0a8c7df881fa63911072421b3b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1fa54976614d06f19208d982e29fc056dd5c5af7..64d5e770c6e9fbe1ca03112b5769aaa7c3b9cf04) |
-| 19 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bd475c656127ea8dbe440ecd9dbad82816b2fab/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d2c8493c6682ac0731913ddb1cdf65729928843..64d5e770c6e9fbe1ca03112b5769aaa7c3b9cf04) |
+| 1 August 2012 | [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7487e7a44b26566685f66b36c411e8b02f956cb/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a7487e7a44b26566685f66b36c411e8b02f956cb) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c68b2fb8fef9d046e92fe5d727018400d9d92d1/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5c68b2fb8fef9d046e92fe5d727018400d9d92d1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d794ed5c7af83229f192086bf41e2ec0fb405ff2..d0779ad90c7dae05a5c9481c086245445c7409d9) |
+| 19 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efe8c62f22b5197ed44d07df2b973214bd3c3dfa/act/public/2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdf72f824a05dc5009125a27bf94904c052ac8dd..d0779ad90c7dae05a5c9481c086245445c7409d9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8ee5017292feae37ee5d618818c0adc48eed97f))
-- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10793173dc10743490a9cf9e422c92a7146cb106))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
+- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7314b163493044df6a08f4684cbdb5dd3966004b))

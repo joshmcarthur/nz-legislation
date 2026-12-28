@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78d7b38a1b5b61f455204418832ab71561bdf970/secondary-legislation/pco-drafted/2011/124-residential-tenancies-amendment-rules-2011.md) | first version |  |
+| 9 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/375da8fe624f89419e41963e7f8bfe9f93c5878c/secondary-legislation/pco-drafted/2011/124-residential-tenancies-amendment-rules-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 June 2011: [Residential Tenancies Rules 2010](../../../secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a2d369933ced8829ebd85fcbfd744cd23359d5c))
+- 20 June 2011: [Residential Tenancies Rules 2010](../../../secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8579c6c891ab55aa92debf4724395c1e84c4670e))

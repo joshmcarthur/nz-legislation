@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a7087f1922c33686dc4ddc42541f90bdcdf9c3e/secondary-legislation/pco-drafted/2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md) | first version |  |
+| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dede1adeb344e88e27dbd921581bf3239731d67b/secondary-legislation/pco-drafted/2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2019: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b7e4601ec2a63ea9c6b42099683223a7f42ee49))
-- 1 October 2019: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2c1fabaa4bf811b7936694c2ac6c964cb5104a5))
+- 1 July 2019: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43cf943cba74e9c8943e82dc156e891b5c0d8214))
+- 1 October 2019: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9950c4734548cd524c262b34e3c76e62db0836d))

@@ -1,6 +1,6 @@
 # Privacy Amendment Act 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7af724c3d1059f88779046e1b5732e06b45ab185/76-privacy-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/76-privacy-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4f271f3953005c208548d236681ac6120a13f23/76-privacy-amendment-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/76-privacy-amendment-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/76/en/latest/) · [All legislation](../../../README.md)
 
 **2000 No 76** · Ended on 1 December 2020. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7af724c3d1059f88779046e1b5732e06b45ab185/76-privacy-amendment-act-2000.md) | first version |  |
+| 1 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4f271f3953005c208548d236681ac6120a13f23/76-privacy-amendment-act-2000.md) | first version |  |

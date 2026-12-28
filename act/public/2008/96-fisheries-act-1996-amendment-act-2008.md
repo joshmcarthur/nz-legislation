@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7445adfb3647c94939177179e18cb36c7b89c74/act/public/2008/96-fisheries-act-1996-amendment-act-2008.md) | first version |  |
+| 27 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5872f53437c533660056ef4795f8d7f059325103/act/public/2008/96-fisheries-act-1996-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2008: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/214d20e9e945fc549829d3d0d2c70fb9b00fd515))
+- 28 September 2008: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d54dbba002e99d463b91e219b4c72cb35ed18a2e))

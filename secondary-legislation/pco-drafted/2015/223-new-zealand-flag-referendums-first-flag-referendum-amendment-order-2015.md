@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/969beb59fb9864d7df3b8abfe5a091f92ac92f56/secondary-legislation/pco-drafted/2015/223-new-zealand-flag-referendums-first-flag-referendum-amendment-order-2015.md) | first version |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3eb6d76e517d8b8083f5a9f291c05f80ca5fb9f2/secondary-legislation/pco-drafted/2015/223-new-zealand-flag-referendums-first-flag-referendum-amendment-order-2015.md) | first version |  |

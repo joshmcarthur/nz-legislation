@@ -6,14 +6,14 @@
 
 ## 3 versions
 
-> There is no text between 16 September 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 September 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2026 | [Legislation Amendment Act 2026](../../../act/public/2026/7-legislation-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/98e03e62fe5d6fd6fa26f3243b1a467f26ef720c/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/98e03e62fe5d6fd6fa26f3243b1a467f26ef720c) |  |
-| 3 September 2007 | [Resource Management (Waitaki Catchment) Order 2005](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md)<br>[Resource Management (Waitaki Catchment) Order 2006](../../../secondary-legislation/pco-drafted/2006/185-resource-management-waitaki-catchment-order-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/84123fbf6f2027b70748a6ae5c9d687f5267e785/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/84123fbf6f2027b70748a6ae5c9d687f5267e785) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4de07a339a6a6fb832155ff29747cd24ba8caf22..77b17671ca84d4e9f7405f66095ded0aa603b56f) |
-| 16 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8e821571233bff45732891f6da0c7460fa287d8/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31d5db48339ed79bbd83a4f8035ceb714dd11834..77b17671ca84d4e9f7405f66095ded0aa603b56f) |
+| 2 November 2026 | [Legislation Amendment Act 2026](../../../act/public/2026/7-legislation-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/efc838a12c0710b0fdb42d59e3e9b7c9407bc2b2/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/efc838a12c0710b0fdb42d59e3e9b7c9407bc2b2) |  |
+| 3 September 2007 | [Resource Management (Waitaki Catchment) Order 2005](../../../secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md)<br>[Resource Management (Waitaki Catchment) Order 2006](../../../secondary-legislation/pco-drafted/2006/185-resource-management-waitaki-catchment-order-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/17fa3526120d18b9664654e00f5fe6f2c89c808e/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17fa3526120d18b9664654e00f5fe6f2c89c808e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f1d43f66e847e565907ebc599afd27a54bce646..f921c98d9d74fef35be63de39df281f5a1ed32ef) |
+| 16 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a98dd8e06fea53502057e99346c16bed68f0c0de/act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2838b0bb733b4338ecb37bcb6cde9572e95ec774..f921c98d9d74fef35be63de39df281f5a1ed32ef) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/348cd8c638be5910269a627e3aaaf28100fe82cd))
+- 3 September 2007: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c813d6c2a171ad27e5c10c3b8142010f274f129))

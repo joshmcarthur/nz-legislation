@@ -1,6 +1,6 @@
 # Manual and Technical Instruction Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f280f51651f7e53c4aeb9dca102916a55fcc652/39-manual-and-technical-instruction-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/39-manual-and-technical-instruction-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6dd45bc8cda73f3887d68057f42daa781646d3ca/39-manual-and-technical-instruction-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/39-manual-and-technical-instruction-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/39/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bda99d5a49f9a5862dd6b5e6b3bd8e1489a87fb/act/public/1900/39-manual-and-technical-instruction-act-1900.md) | first version |  |
+| 13 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d37fe6a1a7ef92ae378c12b852705024032d170/act/public/1900/39-manual-and-technical-instruction-act-1900.md) | first version |  |

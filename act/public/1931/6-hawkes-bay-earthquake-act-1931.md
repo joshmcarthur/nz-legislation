@@ -1,6 +1,6 @@
 # Hawke's Bay Earthquake Act 1931
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0c4dd8a9a51861c181dd103e2ce4dda1a8a6155e/6-hawkes-bay-earthquake-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd75630234ed7b1c797a571c4bb767df72add223/6-hawkes-bay-earthquake-act-1931.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1931/6-hawkes-bay-earthquake-act-1931.md) · [Official version](https://www.legislation.govt.nz/act/public/1931/6/en/latest/) · [All legislation](../../../README.md)
 
 **1931 No 6** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c4dd8a9a51861c181dd103e2ce4dda1a8a6155e/6-hawkes-bay-earthquake-act-1931.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd75630234ed7b1c797a571c4bb767df72add223/6-hawkes-bay-earthquake-act-1931.md) | first version |  |

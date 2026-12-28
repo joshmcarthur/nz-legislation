@@ -1,6 +1,6 @@
 # Criminal Proceedings (Search of Court Records) Amendment Rules 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/99f695bff3f6fbfa2b37db848907e7cd05fb1f55/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69497ce8a6b38322019a471582986a29a759c8f8/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/30/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/30** · Ended on 12 June 2009. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99f695bff3f6fbfa2b37db848907e7cd05fb1f55/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) | first version |  |
+| 12 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69497ce8a6b38322019a471582986a29a759c8f8/30-criminal-proceedings-search-of-court-records-amendment-rules-2004.md) | first version |  |

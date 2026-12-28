@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d53028baa6bfc73a0ecf44a62af63e06ff4cabe/secondary-legislation/pco-drafted/2011/91-community-work-centre-austen-place-pukekohe-notice-2011.md) | first version |  |
+| 6 April 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d8edc321bc1a69b7d63ba10c252f001a7098293/secondary-legislation/pco-drafted/2011/91-community-work-centre-austen-place-pukekohe-notice-2011.md) | first version |  |

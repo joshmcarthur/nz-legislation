@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/41559384388b3b5a9b119eb952cdcc6c80c94c41/act/public/2018/34-artificial-limb-service-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/41559384388b3b5a9b119eb952cdcc6c80c94c41) |  |
-| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d81eb8cc282ab6cd97409010929e504427fc4d7/act/public/2018/34-artificial-limb-service-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8142b25534f592364f3b2ee5336dc13a85a8dbf..acc55ab7452534c42f7091915ce275b58a24503c) |
+| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c07114a0f7a65e48054e36db38908e286788f4ce/act/public/2018/34-artificial-limb-service-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c07114a0f7a65e48054e36db38908e286788f4ce) |  |
+| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58d220280a3f4c0a724e2b6d0858d2adc30a7f42/act/public/2018/34-artificial-limb-service-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d04d7028770f9c9f25a38bb5ab315dabe425233..ce1d456d7692a32fdcfea9fd463acf383a0869ce) |
 
 ## What this law changed (1)
 
-- 26 November 2018: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a873af4f0483317fc223ca6784ca05ffa48a49e7))
+- 26 November 2018: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f28a5517fd91266149c67de1a9dc1c47b607f793))

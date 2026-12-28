@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/238f2864bdf0e6eb7f50c7689852eda7c07db947/act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/238f2864bdf0e6eb7f50c7689852eda7c07db947) |  |
-| 26 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3a5d4cafb9b3b4987f6c77dbf2560630ab82295/act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/785e4f370d66bc6b079422aec7ef86909abf18f8..b4043e3ef733e2b58cd44d5370b384ce1c6b77a7) |
+| 30 November 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3393e0483a6e9318f3593e929b3f11f00cb178c5/act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3393e0483a6e9318f3593e929b3f11f00cb178c5) |  |
+| 26 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea46abacbf5bb5ded5867113d10c839febcf59e/act/public/2012/51-dairy-industry-restructuring-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d7938d491e52a46d65d23606fc2b3b2cb89b7100..8839908d57e2033a627e25f043d00f91aaa5a6d0) |
 
 ## What this law changed (3)
 
-- 27 July 2012: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8041aedb9240b92f11d397282da1d88762951ba3))
-- 30 November 2012: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5770a7dcec169aefcc40a0812dcb35e25b14cae4))
-- 1 July 2013: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7316377e719d3353cdda4be4eb65c17f40bf0728))
+- 27 July 2012: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bc58a56a242b5e68077b13d972ea9344d77dd41))
+- 30 November 2012: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a7f2f93f486227a82ea7f312852ae62e5769201))
+- 1 July 2013: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37ef2b8071346788743fea33f5d00034d5569126))

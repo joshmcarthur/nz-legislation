@@ -1,6 +1,6 @@
 # Armed Forces Discipline Rules of Procedure Amendment Rules 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d55f8a77d13b0164c082939d01ab83909f0762a9/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e2635cf159d79b2af0e1173fc2651ac06bc5afe2/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/27/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/27** · Ended on 1 July 2009. Not on `main` · New Zealand Defence Force
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d55f8a77d13b0164c082939d01ab83909f0762a9/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) | first version |  |
+| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2635cf159d79b2af0e1173fc2651ac06bc5afe2/27-armed-forces-discipline-rules-of-procedure-amendment-rules-2004.md) | first version |  |

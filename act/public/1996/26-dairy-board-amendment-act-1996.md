@@ -1,6 +1,6 @@
 # Dairy Board Amendment Act 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a2b0c9d5c4fe4d7f7644d32a3fd356ff09f8643/26-dairy-board-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/26-dairy-board-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af60d1795d971ed7d58d3a57802a82aec6e3f901/26-dairy-board-amendment-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/26-dairy-board-amendment-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/26/en/latest/) · [All legislation](../../../README.md)
 
 **1996 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78d2d831dc148aa2b40515df71af5a153f8b031c/act/public/1996/26-dairy-board-amendment-act-1996.md) | first version |  |
+| 4 June 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9330cb6f6ded8d91a652c3c688e61e2fb17ff86/act/public/1996/26-dairy-board-amendment-act-1996.md) | first version |  |

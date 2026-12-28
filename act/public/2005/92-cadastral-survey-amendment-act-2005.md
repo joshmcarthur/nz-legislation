@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 December 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 December 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa05ba3c0754d9bafcf857a57e5a2f4db44e7eb2/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aa05ba3c0754d9bafcf857a57e5a2f4db44e7eb2) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7f2053579a4247e5fb962c360fed5e0808f55a5/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c28382458a780e48e60e28e04d3de87071110e88..610ff3bb89020b9f9e4997a400f9fecd238afd48) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23494e8becc2e9b61c021d91ec152b15bec5c439/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23494e8becc2e9b61c021d91ec152b15bec5c439) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031ccb7de31167854bb81686cde63172d1470a31/act/public/2005/92-cadastral-survey-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/742e4862ae18c57fe639581a6bb5cc747c39f516..6e4ed231aa7c6dae184cb97176fffed38fb752e1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fccf9d6c31c98ee390fba61d228752b7263e98a))
+- 3 September 2007: [Cadastral Survey Act 2002](../../../act/public/2002/12-cadastral-survey-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a711333817dad0ed88361a623e75ba839b92073))

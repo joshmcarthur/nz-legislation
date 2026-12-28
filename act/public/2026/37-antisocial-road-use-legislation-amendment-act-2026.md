@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f50021670968cc0fd7249a3f4e839b85ca09f8d8/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) | first version |  |
+| 26 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e710b40768ce3ea610b3a8eb257c83a9bd010dc8/act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) | first version |  |

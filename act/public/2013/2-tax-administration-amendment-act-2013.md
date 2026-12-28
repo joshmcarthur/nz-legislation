@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4df57a4b3720262a2ca6a24d048d971a25a3d676/act/public/2013/2-tax-administration-amendment-act-2013.md) | first version |  |
+| 26 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cf06c34dadec702e44b7ce966bf96f4ca37cbdb/act/public/2013/2-tax-administration-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 February 2013: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9d0b1d4d4d3b0aa86baa83061cf7915b7b790a1))
+- 27 February 2013: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6628b372c87157b1facfa9699caf970df81057d4))

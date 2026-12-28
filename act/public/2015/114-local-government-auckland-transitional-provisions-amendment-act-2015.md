@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54313b9a10b7dde1c648583ee3a164a98cb3d874/act/public/2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md) | first version |  |
+| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c868b5d4fdb154f2f670c80135e45a94c18d08ce/act/public/2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 November 2015: [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/978a8d7d6854f1f10e5c290dc5b4cd5d4150b533))
+- 24 November 2015: [Local Government (Auckland Transitional Provisions) Act 2010](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be14fab8bf392eb3b5a0f1f06b7d1ad77785ae8))

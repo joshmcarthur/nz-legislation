@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2022 | [Corrections Amendment Regulations 2022 Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/569d1c37f383cdfab32ea908e194c32ea17ebce3/secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/569d1c37f383cdfab32ea908e194c32ea17ebce3) |  |
-| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79e5c59c6aa1c1269a33155fd77b9357bcae3d53/secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be067afe72ce98ef33a45a2da38d1f3675d16b8f..ec4ae670bbf0d93682a3b24539163a37248ef461) |
+| 25 March 2022 | [Corrections Amendment Regulations 2022 Amendment Regulations 2022](../../../secondary-legislation/pco-drafted/2022/79-corrections-amendment-regulations-2022-amendment-regulations-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff9a725cec8e12d8353216b689df5ef3f67d8308/secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff9a725cec8e12d8353216b689df5ef3f67d8308) |  |
+| 21 February 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25f399ca8e28e846a31253a357a9eb0ce10beeb4/secondary-legislation/pco-drafted/2022/23-corrections-amendment-regulations-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8eb7e9a23c6fa9721988cd1429d59f882bf92fe3..da6f95680984ca5007d3e3e342ab9f32f4d55123) |
 
 ## What this law changed (1)
 
-- 1 April 2022: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2dc3de91cf8db178a1fe74c47c2429fb4db0ddf))
+- 1 April 2022: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98ec3ccbcfb7765ffd21bcc577cb444c42cda200))

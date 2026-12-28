@@ -1,8 +1,8 @@
 # Guide to New Zealand legislation in git
 
-[Read me first](https://github.com/joshmcarthur/nz-legislation#readme) · This branch is generated. Do not edit it.
+[How to use this repository](https://github.com/joshmcarthur/nz-legislation#readme) · A program writes this branch, so don't edit it by hand.
 
-29,351 works, 45,266 versions, 11,404 works on `main`. Newest version: 16 December 2026.
+29,351 works, 45,266 versions, 9,838 works on `main`. Newest version: 16 December 2026.
 
 ## By title
 

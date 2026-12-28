@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9235844cb4dfb004f1b3812c163e12b142a761bf/secondary-legislation/pco-drafted/2001/296-penal-institutions-station-street-napier-police-jail-notice-2001.md) | first version |  |
+| 28 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1621158783283fcc80b5173c7fece6c0b8e16a/secondary-legislation/pco-drafted/2001/296-penal-institutions-station-street-napier-police-jail-notice-2001.md) | first version |  |

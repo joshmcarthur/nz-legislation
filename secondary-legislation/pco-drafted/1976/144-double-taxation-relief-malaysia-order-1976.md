@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 3 November 1994 and 1 November 2013. The changes in that time show as one.
+> There is no text between 3 November 1994 and 1 November 2013, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2013 | [Double Taxation Relief (Malaysia) Amendment Order 2013](../../../secondary-legislation/pco-drafted/2013/426-double-taxation-relief-malaysia-amendment-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c2f42d2f6cb01a2bbf658c1231d64aeb22e2912/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c2f42d2f6cb01a2bbf658c1231d64aeb22e2912) |  |
-| 3 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9339b02bbdd7879e9818408bb1c0c1c9ac23767/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/42577e009dd2b6f806bd185a3116a968e5027f7e..43d97cbaaf838b0259e4baf3e292425b7d5ba3af) |
+| 1 November 2013 | [Double Taxation Relief (Malaysia) Amendment Order 2013](../../../secondary-legislation/pco-drafted/2013/426-double-taxation-relief-malaysia-amendment-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdfd5c1f70b09564dffd37a5af6e1416b2d4db6c/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cdfd5c1f70b09564dffd37a5af6e1416b2d4db6c) |  |
+| 3 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f18742a787fdd435ce4fbaab9759def26447739/secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b409733d2af77575e987c38f4504edd7f5aff75b..63a8eccabf838372d252fdcf8694830feba8d524) |

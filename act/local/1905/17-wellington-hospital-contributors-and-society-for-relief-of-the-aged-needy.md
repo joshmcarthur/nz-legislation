@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 September 1905 and 3 September 2007. The changes in that time show as one.
+> There is no text between 23 September 1905 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b837a25b8492b2d5fade21ff43a4828f1e624374/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b837a25b8492b2d5fade21ff43a4828f1e624374) |  |
-| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa87c857127d0b28cd69a124771fcdfff86d9c5b/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4a20f2b7f9b36db2566d784ff4e0719934ce88a..a5bc9858532f87fb9f3934ece86ec9059074778a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/844cbd0a2b77743059ccad2868793e0b839fe0f6/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/844cbd0a2b77743059ccad2868793e0b839fe0f6) |  |
+| 23 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b56acac719c176c0dd5324821e8a54282be6b51c/act/local/1905/17-wellington-hospital-contributors-and-society-for-relief-of-the-aged-needy.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50c1c82ccba11144e0f7f7935870d7324e47bd9d..5713cd006373cf9a68428493dc8ff4c3db4b1cd9) |

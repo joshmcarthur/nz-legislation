@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a12843937d31e8fef84cf9176c29eabd293d7fe0/act/public/1962/117-local-legislation-act-1962.md) | first version |  |
+| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdab0f591cb9eac79f3e7f32914d28a27b4f22d8/act/public/1962/117-local-legislation-act-1962.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Legislation Act 1961](../../../act/public/1961/127-local-legislation-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a7ae1a0d8ef66d452aa4cf6b19caee810be80f5))
+- 3 September 2007: [Local Legislation Act 1961](../../../act/public/1961/127-local-legislation-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/757b9f1af82c58c57f7fe83e16dc235c1ae61260))

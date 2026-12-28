@@ -1,6 +1,6 @@
 # Law Practitioners Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb3dbef7db2626acd96f0326322db3bb077cd61b/51-law-practitioners-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/51-law-practitioners-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/013fec4ffdd761783479bb2b0cdc69da715706e4/51-law-practitioners-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/51-law-practitioners-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/51/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 51** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7fd8e6625ebcce596a5c07b0c4aa996ed94d14c/act/public/1968/51-law-practitioners-amendment-act-1968.md) | first version |  |
+| 11 December 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9e031212854df959eb9df5b82c9cd084c3fc032/act/public/1968/51-law-practitioners-amendment-act-1968.md) | first version |  |

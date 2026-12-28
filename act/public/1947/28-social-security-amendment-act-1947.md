@@ -1,6 +1,6 @@
 # Social Security Amendment Act 1947
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e8acafb1c52b067711a6f849c4e40dd0a1fb0d7/28-social-security-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/28-social-security-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6b80087a17a3fabb88955f087127bd397355ab77/28-social-security-amendment-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/28-social-security-amendment-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/28/en/latest/) · [All legislation](../../../README.md)
 
 **1947 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d3659fad670fc59233450af2f10206b1196d5e9/act/public/1947/28-social-security-amendment-act-1947.md) | first version |  |
+| 11 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8157a776ac14496f234ec2e2a2151d0f20986ca/act/public/1947/28-social-security-amendment-act-1947.md) | first version |  |

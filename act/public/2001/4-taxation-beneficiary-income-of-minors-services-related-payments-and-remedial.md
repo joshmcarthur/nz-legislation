@@ -6,17 +6,17 @@
 
 ## 2 versions
 
-> There is no text between 27 March 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 27 March 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md)<br>[Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001](../../../act/public/2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94c001eb1487032ad9714eb6e2072030828aaab/act/public/2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d94c001eb1487032ad9714eb6e2072030828aaab) |  |
-| 27 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09a5d9fb95aa16cebe3d387e318bd28166ef1110/act/public/2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fda25ab9b5c994bc5da582260b0c9c38b718353b..34fc0499d4f26d3ac06381fb19bebf94d9fe964a) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md)<br>[Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001](../../../act/public/2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b248876750acbb1ab7d283db90879e5c6a741fed/act/public/2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b248876750acbb1ab7d283db90879e5c6a741fed) |  |
+| 27 March 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f2796479b26e1bd2bfd1e8594851e7a926a282b/act/public/2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1cd863adf719264c98a51b82bb80df2938ec6ec9..92a07213462f66d6b1d9f005a5c5195446f1a841) |
 
 ## What this law changed (5)
 
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a558a8db03117df1b78cd39f60235880c6d28a59))
-- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c8c419e8ffd7c341a0c1dc4e5ab64abcce7da60))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/604cb27ce21db66106528a9387ad9f595e715976))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4246f5c6f47df83666dde076623bed7c2c0d22e))
+- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244b065edd4c97d2db0d7b99752d3a41b8ddca9c))

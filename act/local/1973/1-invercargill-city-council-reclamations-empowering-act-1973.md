@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc61261100ddad595f4007bf62b6aa83e7377283/act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) | first version |  |
+| 1 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c9191c7f01a2e208e826935edeb5813708829f3/act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) | first version |  |

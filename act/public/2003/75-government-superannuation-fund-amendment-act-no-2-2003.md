@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53e58edc8718bc93002f4bc5c3ea8b07e4959652/act/public/2003/75-government-superannuation-fund-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53e58edc8718bc93002f4bc5c3ea8b07e4959652) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97bbf4b585a6fb4f30bd806893e0035660d1ba02/act/public/2003/75-government-superannuation-fund-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50e474075fa5eeffe479ba332c740445b9dcc72b..fda3bf761bbd7a599d2110a67738437d083ad417) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/563a02f0954c13a7b06de1756b0c59bbedf6c922/act/public/2003/75-government-superannuation-fund-amendment-act-no-2-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/563a02f0954c13a7b06de1756b0c59bbedf6c922) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71bf0e69139cc37bed654cbfbb4f884a44aeb92e/act/public/2003/75-government-superannuation-fund-amendment-act-no-2-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a974b6776d1dd1832b8f736737bdbcf204e18342..3e10866f1f1eb6101dc94bbc003eb2555a6272e2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8f7ee51459f84e2a0a802767571cd8bf72ce882))
+- 3 September 2007: [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc11074ebc5272589baefbce7ac6a9b99aecdda))

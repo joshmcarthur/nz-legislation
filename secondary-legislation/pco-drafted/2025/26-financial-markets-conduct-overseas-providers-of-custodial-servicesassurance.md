@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c9808a742a8c8a3727e0766ee352a62f3a8d0a1/secondary-legislation/pco-drafted/2025/26-financial-markets-conduct-overseas-providers-of-custodial-servicesassurance.md) | first version |  |
+| 4 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7668325ed87a6d90a0672604701bfc789086e5ea/secondary-legislation/pco-drafted/2025/26-financial-markets-conduct-overseas-providers-of-custodial-servicesassurance.md) | first version |  |

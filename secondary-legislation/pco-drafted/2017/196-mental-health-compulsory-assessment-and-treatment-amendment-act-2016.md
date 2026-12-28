@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e532b1260a4b9595ba89901cbffc33cbb52c3c0f/secondary-legislation/pco-drafted/2017/196-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e521a9bb3dfb27b0c27fe4487a44e7f5888eb17/secondary-legislation/pco-drafted/2017/196-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 January 2018: [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016](../../../act/public/2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55cc46de1dc6c19c2604eeb76a54bb545a86bfe))
+- 31 January 2018: [Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016](../../../act/public/2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0f2527288d0fe4f8a398150db170705d5748048))

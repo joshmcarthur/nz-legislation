@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb245d7aaf8bd5c9bcdd0e9dc95082ec4b7183f4/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb245d7aaf8bd5c9bcdd0e9dc95082ec4b7183f4) |  |
-| 1 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e3783f3905bdefe286347809cbd611146a02aa2/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4659e88f87d1be34c7957660cb42f18c102caa35..8b210f8862c84324dd857f47c98cd75f126f5039) |
+| 1 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c812ae2fe58bb3407cbe0ccb9c2ce311dacb6c6/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c812ae2fe58bb3407cbe0ccb9c2ce311dacb6c6) |  |
+| 1 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d305248fd4e0ceae174d4c38782df1cf365b4139/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b2ad5886ccddb337d981e396ae4ef384b1f6af5..9af0294ffcf4a6be6f8053cdc0c518367c61e907) |
 
 ## What this law changed (1)
 
-- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cec265376df65f808a789f67f4a6ffd8523d12e1))
+- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da467657b135797ab35796171a53a91aff287ef3))

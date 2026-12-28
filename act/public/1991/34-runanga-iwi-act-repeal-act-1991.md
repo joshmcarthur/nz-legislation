@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05ebc214ace523a265bdd7d7e121afdd39c0599e/act/public/1991/34-runanga-iwi-act-repeal-act-1991.md) | first version |  |
+| 14 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48e0beb8039ac2ec86262aa5b515cdd76e31ad61/act/public/1991/34-runanga-iwi-act-repeal-act-1991.md) | first version |  |

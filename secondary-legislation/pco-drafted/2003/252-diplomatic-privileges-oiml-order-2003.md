@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 September 2003 and 26 November 2009. The changes in that time show as one.
+> There is no text between 19 September 2003 and 26 November 2009, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2009 | [Diplomatic Privileges (OIML) Amendment Order 2009](../../../secondary-legislation/pco-drafted/2009/332-diplomatic-privileges-oiml-amendment-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc9aa06dc862886e059c6da555808d0f02337d35/secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc9aa06dc862886e059c6da555808d0f02337d35) |  |
-| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/907d0431f7cf26e4ae46aaa5c9f0d767085dc095/secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3edf600f30040af1b869e73e94c898d0a5e4ea23..ca6e82fc705f97d8b65026208e167e0c82e4fee2) |
+| 26 November 2009 | [Diplomatic Privileges (OIML) Amendment Order 2009](../../../secondary-legislation/pco-drafted/2009/332-diplomatic-privileges-oiml-amendment-order-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fa2a7c4776d2c74c62646ecbe0399b922153900/secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3fa2a7c4776d2c74c62646ecbe0399b922153900) |  |
+| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/942404cd6e6d2df54a975d87470b60da62324329/secondary-legislation/pco-drafted/2003/252-diplomatic-privileges-oiml-order-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df22b8892f65b82f9dfaa16f7e0744cf264110de..bb4bc948f2a759761594a4ee86b8ff643c1a9514) |

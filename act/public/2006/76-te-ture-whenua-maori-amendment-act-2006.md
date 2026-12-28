@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 12 December 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 December 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/843d5d51e4097da56ef2f17baef9e2c4e154c98e/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/843d5d51e4097da56ef2f17baef9e2c4e154c98e) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/556fe54424cc5936d9fcefdbc84991fb6778d50f/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00aaa2040f9d51af7eccbec4dac18129c4237b60..2ba14f07f6ba322309fecb9c0e2a33642e2c5d26) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4f1a230e0e87be8074762bcadd46b3964ebf035/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4f1a230e0e87be8074762bcadd46b3964ebf035) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3028d9a9470fc951115c0ae59ce3cbea08432120/act/public/2006/76-te-ture-whenua-maori-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10fffceddec4ad6d8bd999dd044940b7b3557ec5..1a72f722934daa3d522ca8399c44e9ccbb020abb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c2a9c31abf431f89120630ac75d089aeb98e211))
+- 3 September 2007: [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47a8d2ddda56056de95c9873be723b7bca0cda20))

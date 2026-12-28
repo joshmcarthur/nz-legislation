@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2021 | [Subordinate Legislation Confirmation Act 2021](../../../act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dd7093d281bc201d2d496d81ea2915919f27ca1/secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4dd7093d281bc201d2d496d81ea2915919f27ca1) |  |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2676d699bf58c2472bd7c630357d5450072a64c3/secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/85caf73439d4dc0dd9f5696e95163751ef1ba589..26dc3085245c950e9e8e9ef5d3e7e20a8e79049a) |
+| 14 December 2021 | [Subordinate Legislation Confirmation Act 2021](../../../act/public/2021/56-subordinate-legislation-confirmation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd1144cd7cfdf105db459d7c8ec1a239e350093/secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cd1144cd7cfdf105db459d7c8ec1a239e350093) |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/823834e20e0278aec2cde941e7edb76ead4682b4/secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/176f63865c64035b33d19c12e0e61670808e5f1a..913aeb95ed30af9923bafdf784fe22ac21e46787) |
 
 ## What this law changed (1)
 
-- 1 April 2021: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/888ebeb63bdb0b0d0c7a1170f03a13732b56189f))
+- 1 April 2021: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9858e9fabf0e5a1360f5cc23cb1d2576cbd033ef))

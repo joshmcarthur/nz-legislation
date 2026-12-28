@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b27aebf4e1bfa1c68be1b24c80194e5726d23500/secondary-legislation/pco-drafted/2010/66-biosecurity-forms-amendment-regulations-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1c72d305ba933866a3b732d5944e967f109fcde/secondary-legislation/pco-drafted/2010/66-biosecurity-forms-amendment-regulations-2010.md) | first version |  |

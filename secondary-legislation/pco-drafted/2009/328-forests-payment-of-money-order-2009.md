@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d5f1847b0de8ae232b80b30a3bb6f54596d67aa/secondary-legislation/pco-drafted/2009/328-forests-payment-of-money-order-2009.md) | first version |  |
+| 27 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4be0ac80c1bca30fa3a23ceb66e46c7266820ebc/secondary-legislation/pco-drafted/2009/328-forests-payment-of-money-order-2009.md) | first version |  |

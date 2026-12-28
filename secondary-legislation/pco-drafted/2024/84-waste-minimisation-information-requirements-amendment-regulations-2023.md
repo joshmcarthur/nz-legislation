@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e04745e47d1a24b116bd7e662c5797abfd5cf447/secondary-legislation/pco-drafted/2024/84-waste-minimisation-information-requirements-amendment-regulations-2023.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3ad4626aa6704f01930a7111a8703b4498a2759/secondary-legislation/pco-drafted/2024/84-waste-minimisation-information-requirements-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Waste Minimisation (Information Requirements) Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef8572b3fbd4806e74fda47174dd0a3d4d75ba69))
+- 1 July 2024: [Waste Minimisation (Information Requirements) Amendment Regulations 2023](../../../secondary-legislation/pco-drafted/2023/262-waste-minimisation-information-requirements-amendment-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf76d2caebc6884a07eeec5fc7b5a424d81ede4a))

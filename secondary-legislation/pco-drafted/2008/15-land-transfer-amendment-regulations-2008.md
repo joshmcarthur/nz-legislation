@@ -1,6 +1,6 @@
 # Land Transfer Amendment Regulations 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a321131671b37b0ead9e6e392c3b895899ba521/15-land-transfer-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb8cce4ccdc538f0f385bd1665347e2f3d20421a/15-land-transfer-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/15/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/15** · Ended on 12 November 2018. Not on `main` · Land Information New Zealand
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a321131671b37b0ead9e6e392c3b895899ba521/15-land-transfer-amendment-regulations-2008.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb8cce4ccdc538f0f385bd1665347e2f3d20421a/15-land-transfer-amendment-regulations-2008.md) | first version |  |

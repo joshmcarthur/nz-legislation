@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ff0712a47df3624c0d34cda7f330f27fa78bb31/act/public/1968/131-local-legislation-act-1968.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef6771df298f2da7293e4c602a565ff380d6c2fa/act/public/1968/131-local-legislation-act-1968.md) | first version |  |

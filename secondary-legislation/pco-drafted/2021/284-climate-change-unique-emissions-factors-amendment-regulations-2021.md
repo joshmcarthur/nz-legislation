@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59925d926edce45d182a300f86516e37d25c95d8/secondary-legislation/pco-drafted/2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bceb8951f868ab5cbef80da5265f9c516933b228/secondary-legislation/pco-drafted/2021/284-climate-change-unique-emissions-factors-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2022: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73834e0334a5774edf633118eb93f8ca9eb6821f))
+- 1 February 2022: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5513c64d3f578bac567f5b51163ca937c6d67fc4))

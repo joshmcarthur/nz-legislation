@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31136cb235d8ec5577669035bec7154fafeb3192/secondary-legislation/pco-drafted/1990/92-telecommunications-network-operator-kiwi-cable-company-limited-order-1990.md) | first version |  |
+| 4 May 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e11cc18a0174dbb8803a7976191e669fbd34240/secondary-legislation/pco-drafted/1990/92-telecommunications-network-operator-kiwi-cable-company-limited-order-1990.md) | first version |  |

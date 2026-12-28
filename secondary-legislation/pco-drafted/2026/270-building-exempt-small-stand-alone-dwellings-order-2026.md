@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34bf3c38b5eb62ced1334ecba9e32ce7ff3fa48c/secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a6071760f4394ec14a6bc471e6afe04cf1a0c5/secondary-legislation/pco-drafted/2026/270-building-exempt-small-stand-alone-dwellings-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 October 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16bc93d8caa1031554a35d3126b8f2432849040e))
+- 8 October 2026: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a23bda76c8eb3d2043513756a4bdcd05df7d1909))

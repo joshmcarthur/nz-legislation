@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d91f5021bec944eaae071f652a208d7680de27d/secondary-legislation/pco-drafted/2010/223-community-work-centre-eye-street-invercargill-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7df52891f9eb326019539b8ec2ca9bc749c23eaa/secondary-legislation/pco-drafted/2010/223-community-work-centre-eye-street-invercargill-notice-2010.md) | first version |  |

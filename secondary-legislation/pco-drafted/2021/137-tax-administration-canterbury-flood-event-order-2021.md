@@ -1,6 +1,6 @@
 # Tax Administration (Canterbury Flood Event) Order 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d55015510d01fabade1d0ce4e6739abbf7b96013/137-tax-administration-canterbury-flood-event-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/137-tax-administration-canterbury-flood-event-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/137/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2b639e349f452a393529a68d3a8d8d03c5c374f/137-tax-administration-canterbury-flood-event-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/137-tax-administration-canterbury-flood-event-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/137/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/137** · Ended on 1 September 2021. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d55015510d01fabade1d0ce4e6739abbf7b96013/137-tax-administration-canterbury-flood-event-order-2021.md) | first version |  |
+| 1 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2b639e349f452a393529a68d3a8d8d03c5c374f/137-tax-administration-canterbury-flood-event-order-2021.md) | first version |  |

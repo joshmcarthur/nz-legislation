@@ -1,6 +1,6 @@
 # Invercargill Licensing Trust Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91889d962ee1b52e7a303fa37c7e150a5a9e6d86/33-invercargill-licensing-trust-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/33-invercargill-licensing-trust-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e958fc7052a1126062ddc1729cf4fd27b9c087a7/33-invercargill-licensing-trust-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/33-invercargill-licensing-trust-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/33/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9f606dccefdd8adec9391b94e06f654648c9e92/act/public/1950/33-invercargill-licensing-trust-act-1950.md) | first version |  |
+| 6 October 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cdafd781459e0dda4d5df09a8ac175969f359ab/act/public/1950/33-invercargill-licensing-trust-act-1950.md) | first version |  |

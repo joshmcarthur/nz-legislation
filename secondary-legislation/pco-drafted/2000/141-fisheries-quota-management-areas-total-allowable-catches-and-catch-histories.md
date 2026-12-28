@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eec61751b5240efcf9038f397d5b4e07315303b0/secondary-legislation/pco-drafted/2000/141-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |
+| 27 July 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2a7929eb0022595f50ecc97efc8094811aac604/secondary-legislation/pco-drafted/2000/141-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |

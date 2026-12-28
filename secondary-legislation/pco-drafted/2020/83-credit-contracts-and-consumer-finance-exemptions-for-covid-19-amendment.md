@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d612a413bec64060a78553914abbdf84ed19a285/secondary-legislation/pco-drafted/2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md) | first version |  |
+| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db8201c5e7a3df602f1b2bf93ff5de56189f9813/secondary-legislation/pco-drafted/2020/83-credit-contracts-and-consumer-finance-exemptions-for-covid-19-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 May 2020: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54ad9bf425fe0deaf8ba5d8464778dd899505aba))
+- 13 May 2020: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b07a32ce907b77374173d762f1b25229a1672f1a))

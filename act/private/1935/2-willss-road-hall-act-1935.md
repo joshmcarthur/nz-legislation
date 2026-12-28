@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/508be4e5e748e655d34d04eed8fc775201c7d429/act/private/1935/2-willss-road-hall-act-1935.md) | first version |  |
+| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c52de8c7d2c30bd1fa5da19c088e60f5d0c8f8b4/act/private/1935/2-willss-road-hall-act-1935.md) | first version |  |

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1076cb7f59325a222b587c09b9c09afbf13f00/act/public/2001/57-broadcasting-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c1076cb7f59325a222b587c09b9c09afbf13f00) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489835ec1214e1cf7627a989f2400f8fff175bb6/act/public/2001/57-broadcasting-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edd51b8bedff513c0fbcec67ea31ce067dd104c9..204d0af3d2f5aec98643da0952957df0f64c3df7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06b11b603f0e5f515b8036a06e7d4a66a4e6cb7b/act/public/2001/57-broadcasting-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/06b11b603f0e5f515b8036a06e7d4a66a4e6cb7b) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/505bf4ac43255e649cba05118b931517799bb677/act/public/2001/57-broadcasting-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ae6b1a7c74f8d853319de94183cf845fb157b52..6bc5c53072df40237cdd89664586e31d52161d18) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dcea8a4abd36f3804adea2322b1d7beae58f300))
+- 3 September 2007: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ec0ed8c659d691019e04eddb3d835b82aefdc58))

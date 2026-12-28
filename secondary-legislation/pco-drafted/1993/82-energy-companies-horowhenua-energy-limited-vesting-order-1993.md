@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d08a7c7847614782c276e372ae9e23b589bde2f4/secondary-legislation/pco-drafted/1993/82-energy-companies-horowhenua-energy-limited-vesting-order-1993.md) | first version |  |
+| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b0ed4b3e17dd4b93675376b868028d1efe6d5f8/secondary-legislation/pco-drafted/1993/82-energy-companies-horowhenua-energy-limited-vesting-order-1993.md) | first version |  |

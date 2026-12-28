@@ -1,6 +1,6 @@
 # Poultry Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45f0fd5450e78d36e0af9e071b56bc13e9b24a19/36-poultry-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/36-poultry-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/30d7ca7548b5fad7941e4891aba9d7ae221f9c55/36-poultry-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/36-poultry-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/36/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 36** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d898c89ef8f0b6e41ac699946f36b9c7b6663a5a/act/public/1961/36-poultry-amendment-act-1961.md) | first version |  |
+| 18 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acd824889de7e61f120c4de45afb6d5c58bfac6f/act/public/1961/36-poultry-amendment-act-1961.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fc9bd9e576f5f815be925881e00da4effc787a1/act/public/1945/29-local-legislation-act-1945.md) | first version |  |
+| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e0bf95273f40c1b0824102f20f1fb41d3436d1/act/public/1945/29-local-legislation-act-1945.md) | first version |  |

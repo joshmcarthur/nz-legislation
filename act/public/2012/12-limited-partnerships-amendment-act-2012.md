@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97216e81770b082e072b0372f8d061ed13ac861e/act/public/2012/12-limited-partnerships-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ab103c12453445d12fcb3dd53c3d68533bc8d64/act/public/2012/12-limited-partnerships-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40179ea11404cb6ec3beaa17ddc86e5aedcb8f2d))
+- 25 February 2012: [Limited Partnerships Act 2008](../../../act/public/2008/1-limited-partnerships-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06462ddc25f4e2e45d1ceb3e22860ff9d0043cbb))

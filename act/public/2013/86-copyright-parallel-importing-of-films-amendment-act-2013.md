@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5cfc62b4f342567507f04b66936efbd18f06baf6/act/public/2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md) | first version |  |
+| 22 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f6c5458207209f45b7105af6dd50b26ea043b39/act/public/2013/86-copyright-parallel-importing-of-films-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 October 2013: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d7dbb07b8e2b81288c3ed74e29cf1f390196ca09))
+- 31 October 2013: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a6c7d98fa54355595f603e4fbf50acffecabf3e))

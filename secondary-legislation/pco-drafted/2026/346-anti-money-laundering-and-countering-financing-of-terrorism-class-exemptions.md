@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f41c0ababaa03b62706de95f3f2d141d5487de0/secondary-legislation/pco-drafted/2026/346-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) | first version |  |
+| 30 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ff5105194f6b5b60f327161bf56bbe65c37565d/secondary-legislation/pco-drafted/2026/346-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) | first version |  |

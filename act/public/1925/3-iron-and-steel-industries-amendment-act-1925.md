@@ -1,6 +1,6 @@
 # Iron and Steel Industries Amendment Act 1925
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2499620dd0261a9bb8157d2d3ce3a8263c83c8dc/3-iron-and-steel-industries-amendment-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/3-iron-and-steel-industries-amendment-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/040f84fc028bad2a4a9faa3f28a344e8557d22ac/3-iron-and-steel-industries-amendment-act-1925.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1925/3-iron-and-steel-industries-amendment-act-1925.md) · [Official version](https://www.legislation.govt.nz/act/public/1925/3/en/latest/) · [All legislation](../../../README.md)
 
 **1925 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26389181da382c072024b7baa7878c14d8401d5b/act/public/1925/3-iron-and-steel-industries-amendment-act-1925.md) | first version |  |
+| 31 July 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8074b784e7d0692ea04ef5d4f839b55c5ecad1b2/act/public/1925/3-iron-and-steel-industries-amendment-act-1925.md) | first version |  |

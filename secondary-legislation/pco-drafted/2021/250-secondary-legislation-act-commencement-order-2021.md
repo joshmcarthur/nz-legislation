@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4fb005643cdbdb77066112aa45ed84a84582ee2/secondary-legislation/pco-drafted/2021/250-secondary-legislation-act-commencement-order-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dbe80e8e0c1c77574639de8be28ccaba7d83f0a/secondary-legislation/pco-drafted/2021/250-secondary-legislation-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 October 2021: [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08f3c0c1011dfb2a49e8422cb1e45c25fb3eee26))
+- 28 October 2021: [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4c440719441f15a1c090e0887e38eeee52e6bace))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/520f25dec3476d1f07010c5f40b85b2653496cea/act/public/2008/80-family-protection-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/520f25dec3476d1f07010c5f40b85b2653496cea) |  |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df0321883855645b6c4da3efd7799e1f2ce46252/act/public/2008/80-family-protection-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/637de698508b2a89d7aec72f94ab3e33b7e7ae4d..74a64319306049587e31002cf7696fe4fd5cee11) |
+| 18 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6784b7961499606b4cb4fa19f48e5632c74b039/act/public/2008/80-family-protection-amendment-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6784b7961499606b4cb4fa19f48e5632c74b039) |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e769054a14c069c96d2874cd5940255ba8ee9320/act/public/2008/80-family-protection-amendment-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a63eeefad98f7efa3fc16b09f14eeb1ffcb9118c..97e64dff072434f555dc7b4f75121565b41d7cca) |
 
 ## What this law changed (1)
 
-- 18 May 2009: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45a8e27d91dbcba519dca179f1d658ddfbef840b))
+- 18 May 2009: [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13eecd2d0e5d64a1c545f99b55d7e5aacfb9617b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61cf7216eb14b7be8cda4a467b52bd0aa16e51f0/secondary-legislation/pco-drafted/2007/145-takeovers-code-pike-river-coal-limited-exemption-notice-2007.md) | first version |  |
+| 1 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ae6c1fb71bd7b8cafb0e7bed243c4d9dcfdd418/secondary-legislation/pco-drafted/2007/145-takeovers-code-pike-river-coal-limited-exemption-notice-2007.md) | first version |  |

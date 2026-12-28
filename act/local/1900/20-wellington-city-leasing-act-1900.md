@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 October 1900 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 October 1900 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46343ecdaca7862435145175426d4307fb39c2a4/act/local/1900/20-wellington-city-leasing-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/46343ecdaca7862435145175426d4307fb39c2a4) |  |
-| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6483924a09d65b82bf05776eb6a7970e551bb163/act/local/1900/20-wellington-city-leasing-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f4b81f81e2b88c4d9cc5713cd4de564e8b41187..913bbf47bf2b9623899540967e66e2f91bb9830d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d8db2be494ba0c8fa45056880124c860ab2d32b/act/local/1900/20-wellington-city-leasing-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8db2be494ba0c8fa45056880124c860ab2d32b) |  |
+| 20 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce1684ff1e9b1753bfa1b53ace9abd6b2243b3a0/act/local/1900/20-wellington-city-leasing-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e95c913605329095d5a7f4a86668e2c2c7ac9b2..73e9ebf3e529eccf857a8d04ca42ee01ffa23fa5) |

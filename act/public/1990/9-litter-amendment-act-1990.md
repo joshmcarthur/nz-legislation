@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 19 March 1990 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 March 1990 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5184fe979a7d070970f8f37813c5b7a6295746b8/act/public/1990/9-litter-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5184fe979a7d070970f8f37813c5b7a6295746b8) |  |
-| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75e639d3a4d5b9eef3616bb42a6777d49be221ca/act/public/1990/9-litter-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c97e9f093c94532253509797f453ad16e5bd3da..7052ebe3658a2f80969b9da246ba9d2b053feb71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6f3ce28a9719f37eb12b2941cee62471d62aa42/act/public/1990/9-litter-amendment-act-1990.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6f3ce28a9719f37eb12b2941cee62471d62aa42) |  |
+| 19 March 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/629755ff9383121b43f93d4b686433a035451f84/act/public/1990/9-litter-amendment-act-1990.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/275387856110d90b92fc9a9b18408a931b609e39..59168dbfe5b41cd90c921e68352cc2668955ebc5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9c69febd9db6365ae56919637ea6a5cde3d071))
+- 3 September 2007: [Litter Act 1979](../../../act/public/1979/41-litter-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d028af2e54af06fafdae7a26b24190f487529ada))

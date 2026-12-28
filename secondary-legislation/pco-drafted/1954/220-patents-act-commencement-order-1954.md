@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b1917deb02b820129adc9932478c96d7d0296b1/secondary-legislation/pco-drafted/1954/220-patents-act-commencement-order-1954.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bca824e8de9a96f119e532698c3f1e8ef3115a7/secondary-legislation/pco-drafted/1954/220-patents-act-commencement-order-1954.md) | first version |  |

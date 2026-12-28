@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c41f941476981276321043162510c20822437350/act/private/2023/2-thomas-cawthron-trust-amendment-act-2023.md) | first version |  |
+| 5 July 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489c88e9d0f6f1050563abc613286d315c6abbad/act/private/2023/2-thomas-cawthron-trust-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 July 2023: [Thomas Cawthron Trust Act 1924](../../../act/private/1924/6-thomas-cawthron-trust-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7e3f2acbce4718b4460653b3cba9ed4a7cf0fd0))
+- 6 July 2023: [Thomas Cawthron Trust Act 1924](../../../act/private/1924/6-thomas-cawthron-trust-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca016faf1bb7bdf72090d586c90400ac74a94238))

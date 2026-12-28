@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28d05adb119821283415c23727deb71efe43d06b/secondary-legislation/pco-drafted/1997/185-bingo-amendment-rules-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0c5e438d231a0bd62b160fdf2f5293317300846/secondary-legislation/pco-drafted/1997/185-bingo-amendment-rules-1997.md) | first version |  |

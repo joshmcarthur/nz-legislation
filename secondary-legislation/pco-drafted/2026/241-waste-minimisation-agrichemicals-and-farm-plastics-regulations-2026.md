@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c441c8182235f739903490d0040c8708cc2a8f16/secondary-legislation/pco-drafted/2026/241-waste-minimisation-agrichemicals-and-farm-plastics-regulations-2026.md) | first version |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83e8d06d8f51fd9abee25af976c4329983f97d1a/secondary-legislation/pco-drafted/2026/241-waste-minimisation-agrichemicals-and-farm-plastics-regulations-2026.md) | first version |  |

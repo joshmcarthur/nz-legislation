@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e14af1c4426de1825230f63c8847a510b0743811/secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md) | first version |  |
+| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc0a2e86c07c6a3177f6a85d9619d082bc5f66f/secondary-legislation/pco-drafted/2022/227-public-service-digital-executive-board-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 September 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50f8cb687626c4b1d6c6d70127f5e6544692220e))
+- 8 September 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f272c70330429e93fd0b54346eee24c6af059ec))

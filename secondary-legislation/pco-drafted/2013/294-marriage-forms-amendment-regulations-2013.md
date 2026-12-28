@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4049c6ec6003421a0bdc9998a0519902d082a063/secondary-legislation/pco-drafted/2013/294-marriage-forms-amendment-regulations-2013.md) | first version |  |
+| 8 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72edd71e5fa4e69ef605b8823d704e56af05eec6/secondary-legislation/pco-drafted/2013/294-marriage-forms-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 August 2013: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/140ece23c2e249e13454cc328eb14004939f6ec4))
+- 16 August 2013: [Marriage (Prescribed Information and Forms) Regulations 1995](../../../secondary-legislation/pco-drafted/1995/184-marriage-forms-regulations-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80f3c04820a0b3ee896ef03b3de8607f5485d066))

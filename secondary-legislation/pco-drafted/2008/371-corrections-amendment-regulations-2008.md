@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f19982ec906b0386b445aca8ac90a85628787c8/secondary-legislation/pco-drafted/2008/371-corrections-amendment-regulations-2008.md) | first version |  |
+| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffc660a9b0a121e790998f9520ed66e5033466b5/secondary-legislation/pco-drafted/2008/371-corrections-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2008: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbb1c849d9ac0cb376301bf3c2e165ea21fbdc7b))
+- 1 December 2008: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e3a175afce173864c190e7dd0660368d5511b889))

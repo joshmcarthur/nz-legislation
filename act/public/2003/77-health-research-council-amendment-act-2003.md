@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d512f9307e745d3c932b211e527b8bd14a40c784/act/public/2003/77-health-research-council-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d512f9307e745d3c932b211e527b8bd14a40c784) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99a81d65a834c7b22f1c4824d74fd23f80783072/act/public/2003/77-health-research-council-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d50a6de8e376a1702cb72c003b53613d7b5a618a..1d400876c065be570be4bdfd863a852faf4fa01e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5b76bac6a6e008f3791089803b055dff7189fde/act/public/2003/77-health-research-council-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5b76bac6a6e008f3791089803b055dff7189fde) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46a862946f45c7ba49037bfbbaa93e6ab9230666/act/public/2003/77-health-research-council-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b0f8ec04835a424ae7a76d99489d460e08a45e0..fbdfb0e2b33887fb1a3c196c75c5ea794041d8ef) |

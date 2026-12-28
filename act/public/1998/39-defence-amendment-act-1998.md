@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 June 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 June 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b58c6f738389498b4f76e47cc91d02c4c20d72b/act/public/1998/39-defence-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8b58c6f738389498b4f76e47cc91d02c4c20d72b) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/073b92ae7b6e1b497d302ad974f9f0de0183d037/act/public/1998/39-defence-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55ab09dfe53c2961dfb1b45c45681cd8249484ff..f35e9618e7fd100a16600a57dcb99dfc716cecba) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/380ca414b9efe400090c34fdffb1e91bf82276b1/act/public/1998/39-defence-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/380ca414b9efe400090c34fdffb1e91bf82276b1) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ee1a68d44f8168a6431ffaa8b1d8161e69e6f8f/act/public/1998/39-defence-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11578e6709abaa07a80a249700e5304deb1ae7fd..4885c04f4e0c7181b00e07ca7bf49e88adfb65ba) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0cbceb3a7b31d8014ebb88742d7055703d188e8))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))

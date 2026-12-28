@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43a4a023366f223b23f36dedf9bfcfcb48b2ad8b/secondary-legislation/pco-drafted/2024/51-the-kings-service-order.md) | first version |  |
+| 29 April 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ecd518222c588b2958842b875b915512a8bd847/secondary-legislation/pco-drafted/2024/51-the-kings-service-order.md) | first version |  |

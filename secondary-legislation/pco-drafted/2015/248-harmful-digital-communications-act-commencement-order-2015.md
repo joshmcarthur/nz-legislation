@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b3765224d0bf519c5514236a2e3019269d62e34/secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md) | first version |  |
+| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43ed593ffcfd84fc75299bc2d524115af5b71712/secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md) | first version |  |

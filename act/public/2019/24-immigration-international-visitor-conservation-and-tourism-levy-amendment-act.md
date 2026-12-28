@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3c97ec2e465f75fcdd4c60dd8019b770f10a836/act/public/2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md) | first version |  |
+| 5 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0c7bf9e0e577d9f1cd2d5ee82c3498d7ccabc84/act/public/2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e66a7aa7447b66cbe10de370c977d54addcbafd9))
+- 1 July 2019: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b0a9e8d8e3ebc23c09a55470fca6768eeacc29d))

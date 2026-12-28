@@ -1,6 +1,6 @@
 # Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Puna-wai-Tōriki (Hays Gap) Mātaitai Reserve) Notice 2018
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/baa848924b2e3bfafda3e5bd562463bc4c4ef5f0/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/122/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbc8c6f0125347f971550b4633477fd6b4a747b4/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/122/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2018/122** · Ended on 3 April 2023. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baa848924b2e3bfafda3e5bd562463bc4c4ef5f0/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) | first version |  |
+| 3 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbc8c6f0125347f971550b4633477fd6b4a747b4/122-fisheries-notification-of-tangata-tiaki-kaitiaki-for-puna-wai-toriki-hays-gap.md) | first version |  |

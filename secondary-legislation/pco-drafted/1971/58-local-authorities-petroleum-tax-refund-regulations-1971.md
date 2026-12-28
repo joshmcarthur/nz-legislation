@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32c37cb058b1b7a3db7208353b8cc9bea7f68dd7/secondary-legislation/pco-drafted/1971/58-local-authorities-petroleum-tax-refund-regulations-1971.md) | first version |  |
+| 1 April 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0044c9908f7fc0f6891e91552638f5c26de32653/secondary-legislation/pco-drafted/1971/58-local-authorities-petroleum-tax-refund-regulations-1971.md) | first version |  |

@@ -8,16 +8,16 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47bd018d6926aed96d39b173c15bfde2aa831b3a/act/public/2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md) | first version |  |
+| 17 October 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c17deaac8984f40a6d2bebe77e2cc5dce0068620/act/public/2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md) | first version |  |
 
 ## What this law changed (9)
 
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94223710b25a35a23294f176496b337525dadfd8))
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
-- 3 September 2007: [Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001](../../../act/public/2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/473ff472bb12f3a96f45ff3b91dc5ef4fc0f2a0a))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
-- 1 April 2008: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/754222451ae8a67266d65974428b4b07eecbc885))
-- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a558a8db03117df1b78cd39f60235880c6d28a59))
-- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38de6d7c7e0e06132327ee20b58318ae717543d4))
-- 8 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e839d208f69645a1ebf58ec1d9c29e90c514ef6d))
-- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c8c419e8ffd7c341a0c1dc4e5ab64abcce7da60))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/168a46aab944931f90a5411bdf9d50126cb94a1c))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
+- 3 September 2007: [Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001](../../../act/public/2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/404085d6449cce07f447342729552ad2610da833))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))
+- 1 April 2008: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c30e2ad1bd0716d1558c533f4ca04a61c8758dd2))
+- 6 October 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4246f5c6f47df83666dde076623bed7c2c0d22e))
+- 1 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/444be4c86cd21ad6a8a48f7c2b62c064ab3a178e))
+- 8 December 2009: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/480cfc5eaa76b07b6557ae4a92422e6f38845a9f))
+- 1 April 2010: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244b065edd4c97d2db0d7b99752d3a41b8ddca9c))

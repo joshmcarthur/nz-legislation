@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/903f3495629062a699071161b4ac22a747bf9778/secondary-legislation/pco-drafted/2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md) | first version |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b52314e2c202b9511307a7c92b237482e745e9bd/secondary-legislation/pco-drafted/2008/358-building-building-code-backcountry-huts-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 October 2008: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f6f0b62dc15db5bb5a59238ae7eb43ecd4ee2a1))
+- 31 October 2008: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f434fb6a29b64d45ca823ddbbd22785b5d006f64))

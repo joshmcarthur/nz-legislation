@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a249223d31e6b30046323f78318c5985de2e2ced/act/local/1962/11-timaru-harbour-board-and-timaru-city-council-empowering-act-1962.md) | first version |  |
+| 27 October 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c301e0e0134f0f7b9153c410e66f64626da58a3b/act/local/1962/11-timaru-harbour-board-and-timaru-city-council-empowering-act-1962.md) | first version |  |

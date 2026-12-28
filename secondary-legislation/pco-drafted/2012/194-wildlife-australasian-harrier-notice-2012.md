@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e5d37d1ef997340ffbd814848c9adda383f1c6a/secondary-legislation/pco-drafted/2012/194-wildlife-australasian-harrier-notice-2012.md) | first version |  |
+| 17 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c20adae371209cbe87ca783149213792c6d8984f/secondary-legislation/pco-drafted/2012/194-wildlife-australasian-harrier-notice-2012.md) | first version |  |

@@ -1,6 +1,6 @@
 # Union Funds Distribution
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9b6f416b353209be1e60d068c1c8f18b7c6c1ebf/20-union-funds-distribution.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/20-union-funds-distribution.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9917f725b5643f548272ab08efdc7c26c0de0d81/20-union-funds-distribution.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/20-union-funds-distribution.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/20/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a4acfa312b2e7fda6746f2a35783b6d7d68dc71/act/public/1951/20-union-funds-distribution.md) | first version |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b67d95ff166bb4fca40e4c4923a547e83cb921bf/act/public/1951/20-union-funds-distribution.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49774914503d5d57eeb37df7c468e0a32b56587e/secondary-legislation/pco-drafted/1985/212-minimum-wage-act-commencement-order-1985.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55c6e16080dde105050b321601b3be68e87e79e0/secondary-legislation/pco-drafted/1985/212-minimum-wage-act-commencement-order-1985.md) | first version |  |

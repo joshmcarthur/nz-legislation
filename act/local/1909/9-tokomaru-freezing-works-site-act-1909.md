@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 3 December 1909 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 December 1909 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/adc4cb706f7f67eb5aaeec0c3d7e7da845a49fee/act/local/1909/9-tokomaru-freezing-works-site-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adc4cb706f7f67eb5aaeec0c3d7e7da845a49fee) |  |
-| 3 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10010186b96e065c71f12208d8085d697d84c181/act/local/1909/9-tokomaru-freezing-works-site-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88bd69f5770727cfbea8ac0323bf8cb511259d90..b08a4231dc99c8f36a702097658080044a45c9ab) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ab9856abc989f48cba25ba788212daad9a41815/act/local/1909/9-tokomaru-freezing-works-site-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab9856abc989f48cba25ba788212daad9a41815) |  |
+| 3 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fcd31f4eeb58a131af1d1720cc3cd08f6286398/act/local/1909/9-tokomaru-freezing-works-site-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7bce3f87c9584a9700ff18d6b6b8c39b69d93c6..cea8b9aa6bb752b709c77d8b967f5b9790bd1e88) |

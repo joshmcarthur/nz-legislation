@@ -1,6 +1,6 @@
 # Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2011–12 Income Year) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/189cba5d24977abb89ebd8fc1079b8bd02607424/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/154/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40bd2f999ca586fb1b5247ad02c6cc94ee6be007/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/154/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/154** · Ended on 30 August 2013. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/189cba5d24977abb89ebd8fc1079b8bd02607424/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 30 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40bd2f999ca586fb1b5247ad02c6cc94ee6be007/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |

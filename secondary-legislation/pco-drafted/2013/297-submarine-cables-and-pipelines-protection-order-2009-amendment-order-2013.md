@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bff745e77863e141b7e34ecbeb530bdf94983945/secondary-legislation/pco-drafted/2013/297-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d08ac9ca7f1834f9e08fb1291d098f9eb688d073/secondary-legislation/pco-drafted/2013/297-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2013: [Submarine Cables and Pipelines Protection Order 2009](../../../secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/475f787504d8109b97e2a9ecfb0dbe0896824193))
+- 1 September 2013: [Submarine Cables and Pipelines Protection Order 2009](../../../secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ff410d34b35919fd3f473caeb16158955341cc3))

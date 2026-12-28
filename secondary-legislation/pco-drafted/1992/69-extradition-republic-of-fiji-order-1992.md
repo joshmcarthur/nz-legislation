@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83497172641e05c1e0c2854d369efd474ab18ff5/secondary-legislation/pco-drafted/1992/69-extradition-republic-of-fiji-order-1992.md) | first version |  |
+| 10 April 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5a0052833affbc9b1af446991126791d2a3ec80/secondary-legislation/pco-drafted/1992/69-extradition-republic-of-fiji-order-1992.md) | first version |  |

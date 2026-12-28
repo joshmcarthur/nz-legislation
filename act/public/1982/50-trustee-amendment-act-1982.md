@@ -1,6 +1,6 @@
 # Trustee Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d97b76f03c714da08f239573a6a67946654e1239/50-trustee-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/50-trustee-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/52ee6c310447a70cf5bd7929883b7db4420103c8/50-trustee-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/50-trustee-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/50/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e8ad7d08a05d740f1a2a38bc1be6ee33f3eac34/act/public/1982/50-trustee-amendment-act-1982.md) | first version |  |
+| 13 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f030d42cd0519da392cdb262f485523d5ebc94fa/act/public/1982/50-trustee-amendment-act-1982.md) | first version |  |

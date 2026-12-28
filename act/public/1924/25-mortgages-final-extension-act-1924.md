@@ -1,6 +1,6 @@
 # Mortgages Final Extension Act 1924
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/01305576f34e47cbd9546ed59b6bf183a7115963/25-mortgages-final-extension-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/25-mortgages-final-extension-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7ad2a3821ac49b43725ecb9a1f5ae57a9e8406d0/25-mortgages-final-extension-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1924/25-mortgages-final-extension-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/public/1924/25/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008b12f6f86e5c6dbf105af0f7b234a8d2ab9379/act/public/1924/25-mortgages-final-extension-act-1924.md) | first version |  |
+| 24 October 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea0f32c36963dc55ffb1a6744c8fe1b8a66b3b53/act/public/1924/25-mortgages-final-extension-act-1924.md) | first version |  |

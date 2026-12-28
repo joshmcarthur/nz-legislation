@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31f8ecb58655264b1f63ba63587d05b4aa31fcba/secondary-legislation/pco-drafted/2000/226-horticultural-prescribed-products-peaches-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da67f6355ac0b4501561a831957fa36fa75566a2/secondary-legislation/pco-drafted/2000/226-horticultural-prescribed-products-peaches-amendment-order-2000.md) | first version |  |

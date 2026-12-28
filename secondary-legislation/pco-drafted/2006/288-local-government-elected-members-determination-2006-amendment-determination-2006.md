@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/201b1558bddc016c4f70cdd4baa6949b16cd7d2b/secondary-legislation/pco-drafted/2006/288-local-government-elected-members-determination-2006-amendment-determination-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e0afa540b325af41fa112e51886d0d875df9e9b/secondary-legislation/pco-drafted/2006/288-local-government-elected-members-determination-2006-amendment-determination-2006.md) | first version |  |

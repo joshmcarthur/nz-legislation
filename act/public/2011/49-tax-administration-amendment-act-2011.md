@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c97788670bec824441c3775322a724e0b006896b/act/public/2011/49-tax-administration-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c97788670bec824441c3775322a724e0b006896b) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cee61b419e82242afdb2050a6bb332f20d002187/act/public/2011/49-tax-administration-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f10dfcb72ca62273394d0ac06a12f2acbd93063c..3b828d53158c76025e43cd64704c1820ab803773) |
+| 13 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a666199a8aef567ee8306388f7a65ccd9caa9082/act/public/2011/49-tax-administration-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a666199a8aef567ee8306388f7a65ccd9caa9082) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb00c108d785d2961aeb19f01caa60a34407470e/act/public/2011/49-tax-administration-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/719d8d12f9931750057c1629ff54bdfd3c5103b0..c7f35998c321f1cc3793822bc97cdb49154ba6e3) |
 
 ## What this law changed (2)
 
-- 23 July 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78e1c9b9bd9ea3a60527f659e1f347a3afbaf3b0))
-- 13 February 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55329843a597c3a588d2d357cb794603baddb895))
+- 23 July 2011: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/842291741daedac809aa2f9d2b8f8d2bf0f4ee54))
+- 13 February 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/655a3f3e016c8f7137cf56c0171ec85adb59d57a))

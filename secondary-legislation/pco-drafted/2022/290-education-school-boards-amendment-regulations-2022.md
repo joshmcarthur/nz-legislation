@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aee7a5e193cadc9e4fb03881c78ff3b7a3254620/secondary-legislation/pco-drafted/2022/290-education-school-boards-amendment-regulations-2022.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f59768f5a5f4e7b204fb053f3795445accc8f24/secondary-legislation/pco-drafted/2022/290-education-school-boards-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 January 2023: [Education (School Boards) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/651d4494bbe706526bab9f38d2b8488ab5b3dc48))
-- 18 January 2024: [Education (School Boards) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07010547423878d72cc89353aedd571d21791570))
+- 1 January 2023: [Education (School Boards) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9535a55f68eb07d866564e182719f60c6f3639eb))
+- 18 January 2024: [Education (School Boards) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b667653aae1e2e1fd1b695f08f2578035a42e5fd))

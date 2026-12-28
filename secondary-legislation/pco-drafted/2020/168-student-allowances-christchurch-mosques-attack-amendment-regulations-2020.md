@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b00cdce69868248533dd1fd936a03db16c653865/secondary-legislation/pco-drafted/2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md) | first version |  |
+| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64991ae3874d21319fd4d8461113214ad5362616/secondary-legislation/pco-drafted/2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 September 2020: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deaa8005c5898ef64f8a1ca27a35420ba33cdac6))
+- 21 September 2020: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf4cb081d7a673e1846e1c153bcbd467eecf7bda))

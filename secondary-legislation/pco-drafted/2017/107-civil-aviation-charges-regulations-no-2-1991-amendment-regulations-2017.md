@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03c152000df8ad9df6cad17e65ec5dd6066efaa9/secondary-legislation/pco-drafted/2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md) | first version |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7286d5d4f96a5241a7f8f7449edca0c797f8d004/secondary-legislation/pco-drafted/2017/107-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a966668bb088d9b75dd2d62c7ef5a6f522176125))
+- 1 July 2017: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d122103ab08c4557160da77903529f1ec91b9624))

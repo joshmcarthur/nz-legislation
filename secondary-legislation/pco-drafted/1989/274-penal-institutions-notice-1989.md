@@ -1,6 +1,6 @@
 # Penal Institutions Notice 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb9d2dc05d2a578cf7658f7d696e57ad9909a39c/274-penal-institutions-notice-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/274-penal-institutions-notice-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/274/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d99887578386f07bfeb3a85d102ec9e5fff19ea0/274-penal-institutions-notice-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/274-penal-institutions-notice-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/274/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1989/274** · Ended on 14 November 1996. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb9d2dc05d2a578cf7658f7d696e57ad9909a39c/274-penal-institutions-notice-1989.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d99887578386f07bfeb3a85d102ec9e5fff19ea0/274-penal-institutions-notice-1989.md) | first version |  |

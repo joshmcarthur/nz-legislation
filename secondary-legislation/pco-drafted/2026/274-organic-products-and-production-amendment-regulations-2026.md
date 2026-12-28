@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fc786142f2f406613ea2692170413ef84f6dd56/secondary-legislation/pco-drafted/2026/274-organic-products-and-production-amendment-regulations-2026.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/292ebd969bcfb9bf2421ce17e52c33a509db42cf/secondary-legislation/pco-drafted/2026/274-organic-products-and-production-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 October 2026: [Organic Products and Production Regulations 2025](../../../secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50730e62690601161ccff2dc8a70d14ab1990a3b))
+- 8 October 2026: [Organic Products and Production Regulations 2025](../../../secondary-legislation/pco-drafted/2025/196-organic-products-and-production-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68a5993a07258eede199f0812cd963ef9fcbbc8c))

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3867c19480c94fe1f164c7f679813bcedb26a776/secondary-legislation/pco-drafted/2022/252-animal-products-amendment-regulations-2022.md) | first version |  |
+| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b79c8748d14fa1c75ca6c496f597e9897b961c9b/secondary-legislation/pco-drafted/2022/252-animal-products-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (3)
 
-- 6 October 2022: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab8a775ba9e4e25b6136c7eece05cc5d4b7c12b))
-- 6 October 2022: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22d2a56435aca4ff5a93173fe3793729f5fc3c06))
-- 1 November 2023: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e66aed9949d66a2f3c3e4837aba358a110358c90))
+- 6 October 2022: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b872b33655de14311dd0882a516b7d2bec1a1346))
+- 6 October 2022: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c305a503b2ada1740274f82ff92cc9dc39eecae))
+- 1 November 2023: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8f9b49d48eb0d0bdff76d28d0b359946ef0935))

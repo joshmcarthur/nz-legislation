@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c0bc3c46d0d8495c6347fd9e5dafe5888e405fa/secondary-legislation/pco-drafted/2015/273-immigration-amendment-act-2015-commencement-order-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c4c92cd5cddb38d1ce52592ad038da86af7504d/secondary-legislation/pco-drafted/2015/273-immigration-amendment-act-2015-commencement-order-2015.md) | first version |  |

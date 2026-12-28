@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da697a0445282850b08a6b40d46332c139d57db3/secondary-legislation/pco-drafted/2001/315-local-electoral-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f621e0e1f206d4b832224ac57120e1d95f9540e/secondary-legislation/pco-drafted/2001/315-local-electoral-amendment-regulations-2001.md) | first version |  |

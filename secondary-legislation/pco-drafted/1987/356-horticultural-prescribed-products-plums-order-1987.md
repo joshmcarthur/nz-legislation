@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73aeb2e4fa4fddd4d3389f1cfd6c48779b88371e/secondary-legislation/pco-drafted/1987/356-horticultural-prescribed-products-plums-order-1987.md) | first version |  |
+| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81b7da93f7d5f9a746d47aa3705575519622b1ee/secondary-legislation/pco-drafted/1987/356-horticultural-prescribed-products-plums-order-1987.md) | first version |  |

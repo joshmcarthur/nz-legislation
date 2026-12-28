@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 June 1998 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 June 1998 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be155b219702caffe6a564a81dbe1606523fb65d/act/public/1998/26-arbitration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be155b219702caffe6a564a81dbe1606523fb65d) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dc94e267535f27127cac60c07d7f982080fed2e/act/public/1998/26-arbitration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/403db07a1db74b1104335f0c80a3db90c0d97971..a5f9406990e74e802f50885a23bc8f589b90ab0c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7c32e83f82ea71050c331e1c2672b2d8ebcee00/act/public/1998/26-arbitration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7c32e83f82ea71050c331e1c2672b2d8ebcee00) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a22ceb32b491449a84170ede884b3b8a3d77f700/act/public/1998/26-arbitration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db118cca3a751306342d7980defb7ea88b7473ac..7a7ef57a9be6999faa24ae31893547f453ce0ea7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56e5eda632f094817894217fd0b4c9f494d48e0f))
+- 3 September 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d4429bae30d170299f21ba0891960cfd758ce9a))

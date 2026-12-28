@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19f23ad02517165dcda7dce10761f20c154543d7/act/public/2003/100-trade-marks-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/19f23ad02517165dcda7dce10761f20c154543d7) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a24f550385fcf9deaf71d9ba4f91ceb90ea0de47/act/public/2003/100-trade-marks-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f03e163287dc962ee946bec7011716bcd1a0160d..1c850b5f859a3f6f9bf026e0f0c9d62adaff599a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ea4288ed210b370cc978e8e992d8621af4d0b03/act/public/2003/100-trade-marks-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ea4288ed210b370cc978e8e992d8621af4d0b03) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9764f3055b19fe1cf46762893f7f5f264e8e66bb/act/public/2003/100-trade-marks-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71d96dd5cbe010cead36860710533b95f278cfc3..76f7f43f46a10fd739e5932b73d0c41cd776b9c1) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77998e0cc1f7e9c43ed8132ab2f9810c456acd8c))
+- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfd1eb64f965baad474692361f82cbf6ffd16a04))

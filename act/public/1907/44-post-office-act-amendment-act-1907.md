@@ -1,6 +1,6 @@
 # Post Office Act Amendment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d2a46a99a3d350001791bcdf4835d2d5bcb94f16/44-post-office-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/44-post-office-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cbdcebea4165ba37a4621eed6a878fd9e97af2e7/44-post-office-act-amendment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/44-post-office-act-amendment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/44/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b3de2aad031dbf1b11682e11b401287b3db90db/act/public/1907/44-post-office-act-amendment-act-1907.md) | first version |  |
+| 19 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af925adb4469ed99187b1effbcdae8537d4cacf4/act/public/1907/44-post-office-act-amendment-act-1907.md) | first version |  |

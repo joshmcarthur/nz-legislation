@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 July 1985 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 July 1985 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db4291cb3d857336a8f475952dd5a1e4fce2909b/act/private/1985/4-college-house-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db4291cb3d857336a8f475952dd5a1e4fce2909b) |  |
-| 8 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8658af27e55f4fbcacade1376ef1b4d7dbe376bc/act/private/1985/4-college-house-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa6b685a190adba87ee0842ac27520c4edc06f34..78102a0744ceb57bf4808bc0e735598935321bc4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6452c9ab03e7f4994d0b406163067cfe95f72ac/act/private/1985/4-college-house-act-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6452c9ab03e7f4994d0b406163067cfe95f72ac) |  |
+| 8 July 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d54383cec79e5c14fbce5e310797a4531900b71b/act/private/1985/4-college-house-act-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/892ee207cabb735e752a31a32483168ac14284e2..0e44ba0db693e63793b62731b04be78469b168f6) |

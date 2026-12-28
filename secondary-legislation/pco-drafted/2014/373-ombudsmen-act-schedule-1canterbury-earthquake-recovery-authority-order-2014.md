@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b90843b580ba2d773f88f8b81bb0ab72513b896/secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59b920f6ce0a17e3e10e2b7ec91c556e8ad03643/secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md) | first version |  |

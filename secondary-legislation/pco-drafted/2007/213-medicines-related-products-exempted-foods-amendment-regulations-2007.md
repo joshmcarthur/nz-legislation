@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67e6bac8512357190abbbd68468a5db42fd82c8a/secondary-legislation/pco-drafted/2007/213-medicines-related-products-exempted-foods-amendment-regulations-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20fcf3ef5dae39db70bdcff5cdd09e1fc4bb673f/secondary-legislation/pco-drafted/2007/213-medicines-related-products-exempted-foods-amendment-regulations-2007.md) | first version |  |

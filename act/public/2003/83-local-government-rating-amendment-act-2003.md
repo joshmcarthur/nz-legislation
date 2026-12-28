@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9d04701522ba2ac02936eeac8d42939e282b9c1/act/public/2003/83-local-government-rating-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9d04701522ba2ac02936eeac8d42939e282b9c1) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b433d38ce030d7c50fc35164d2e12bb01879dc80/act/public/2003/83-local-government-rating-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb53a8eabadb1f34df0996b51bc15a5a0a2d997f..518843523070ff85adde330d781efa33558dc0bb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cb30c873f273dfc85aa39eb3c305c3d0da33d33/act/public/2003/83-local-government-rating-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6cb30c873f273dfc85aa39eb3c305c3d0da33d33) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77f10183492e1b83e7fbcf016cb27c73222054c8/act/public/2003/83-local-government-rating-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0eca9268b7ca291ee93ac962a0de32182b47295a..7407a145d6c28adefd989dc4701b6d82eeae15d2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09495865d0565981acc06c96fb5a4a4772b69f5c))
+- 3 September 2007: [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2671a4cd66ee26490395b206e83dc829bbfc5bcf))

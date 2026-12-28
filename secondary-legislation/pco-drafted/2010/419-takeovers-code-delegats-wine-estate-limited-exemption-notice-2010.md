@@ -1,6 +1,6 @@
 # Takeovers Code (Delegat’s Wine Estate Limited) Exemption Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/601b37446cbf4ad6d68e17d61404624dcaafd3bf/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/419/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/787036af306d0f4a88cfe6e6360c82ea36c008ef/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/419/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/419** · Ended on 1 July 2011. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/601b37446cbf4ad6d68e17d61404624dcaafd3bf/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) | first version |  |
+| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/787036af306d0f4a88cfe6e6360c82ea36c008ef/419-takeovers-code-delegats-wine-estate-limited-exemption-notice-2010.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa1b9f6ded07abeea4e0d7bf7a090a770981d12b/secondary-legislation/pco-drafted/2009/164-airport-authorities-hawkes-bay-airport-limited-order-2009.md) | first version |  |
+| 8 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5318d8b00fc0eeb51f79a0fe645340711cc3fca/secondary-legislation/pco-drafted/2009/164-airport-authorities-hawkes-bay-airport-limited-order-2009.md) | first version |  |

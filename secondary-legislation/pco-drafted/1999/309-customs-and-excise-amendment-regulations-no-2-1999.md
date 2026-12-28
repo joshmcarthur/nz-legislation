@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32cceb89c274d85e4eb3f399b99c930e8622a26d/secondary-legislation/pco-drafted/1999/309-customs-and-excise-amendment-regulations-no-2-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbcbed43a7dee3a67c8aec0f3f447a9615c59875/secondary-legislation/pco-drafted/1999/309-customs-and-excise-amendment-regulations-no-2-1999.md) | first version |  |

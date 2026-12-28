@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cfa26f43736cd0635f488261d37709c76fd44a4/secondary-legislation/pco-drafted/2010/438-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | first version |  |
+| 18 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ef7948d43c398c399e0831dd420b7e30c07d3db/secondary-legislation/pco-drafted/2010/438-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | first version |  |

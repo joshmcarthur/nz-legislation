@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 23 March 2007 and 29 August 2024. The changes in that time show as one.
+> There is no text between 23 March 2007 and 29 August 2024, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2024 | [Double Taxation Relief (Austria) Amendment Order 2024](../../../secondary-legislation/pco-drafted/2024/153-double-taxation-relief-austria-amendment-order-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6955d4461632fd8d921350c819241fcb2e974547/secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6955d4461632fd8d921350c819241fcb2e974547) |  |
-| 23 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/675e0748c3f5f5bd1cd8d37d2a0e6c28942a7168/secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f803a1c0fee7904c56c85e6d2cf82d66a98fd3ad..288e5ace9e641f337f8e57181c84dc374bab8bfd) |
+| 29 August 2024 | [Double Taxation Relief (Austria) Amendment Order 2024](../../../secondary-legislation/pco-drafted/2024/153-double-taxation-relief-austria-amendment-order-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/479ec25dbe990702ea37a99f730c131ce132309a/secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/479ec25dbe990702ea37a99f730c131ce132309a) |  |
+| 23 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42028cc17980d0837b2969bca7ec3a306bdf8d16/secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/757ca8b21c6f4138916219398ce85e98300899a9..c9be1092f6b7e6e22d5514ef2d38dbdecea04539) |

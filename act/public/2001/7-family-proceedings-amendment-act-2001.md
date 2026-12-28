@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 April 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 April 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/720f1c3793fa92b3463d0cb71d13aa990d55cd0a/act/public/2001/7-family-proceedings-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/720f1c3793fa92b3463d0cb71d13aa990d55cd0a) |  |
-| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02d2c3511d846ceaf55d68b187fee8edae777fb6/act/public/2001/7-family-proceedings-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c63a3248b857cc16b1d7bdfd91aaaa455c751bda..0f0552aa60b2f0d719f220410c0b07b1d506e385) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d724034d152d8319bd312693ea367af4e0509e8c/act/public/2001/7-family-proceedings-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d724034d152d8319bd312693ea367af4e0509e8c) |  |
+| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ed56b22646eab14019c6daf2517ae6941bae123/act/public/2001/7-family-proceedings-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/477c0b7873a0c971898f03550883e690fe15cd13..627192d27a873ec5a110f5f1bdf154ee1fe9cde9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e33ac25dba90b83e3de43ad27fd7041f8bfd104))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))

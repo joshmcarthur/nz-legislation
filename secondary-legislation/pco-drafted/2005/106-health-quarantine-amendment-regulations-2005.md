@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1d4c83dcc1c9ce60dc2d54e1237f7c12c1755e9/secondary-legislation/pco-drafted/2005/106-health-quarantine-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/862b11c42d5ac7baab194f45ac9730ed612156d0/secondary-legislation/pco-drafted/2005/106-health-quarantine-amendment-regulations-2005.md) | first version |  |

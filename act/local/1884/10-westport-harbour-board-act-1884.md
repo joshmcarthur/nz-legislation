@@ -1,6 +1,6 @@
 # Westport Harbour Board Act 1884
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f2b4cd2d873cb0352ceeecb6af2deb58034961c/10-westport-harbour-board-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1884/10-westport-harbour-board-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/local/1884/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b627a1813124f77602aa394484d8c18db1be1b14/10-westport-harbour-board-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1884/10-westport-harbour-board-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/local/1884/10/en/latest/) · [All legislation](../../../README.md)
 
 **1884 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16b484caaf1b2e65a8c071fe1470d09e0b910af/act/local/1884/10-westport-harbour-board-act-1884.md) | first version |  |
+| 6 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c2021bfc4390ff0bd83570289b2e7fb28f686e7/act/local/1884/10-westport-harbour-board-act-1884.md) | first version |  |

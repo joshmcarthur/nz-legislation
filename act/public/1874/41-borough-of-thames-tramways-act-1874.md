@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 August 1874 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 August 1874 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcde01752810fc96d704a98a13827571eaa6f2e2/act/public/1874/41-borough-of-thames-tramways-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcde01752810fc96d704a98a13827571eaa6f2e2) |  |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa2a738f6537e96dff3d6c4d2e645877260afa1d/act/public/1874/41-borough-of-thames-tramways-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0ed0497da9f72c453924c3a44a9854bb9f424dde..a71c75fe3a2aa9bd8076b621aeb468ecc6fa5e61) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/502fad4c78f414cf0c4b705576d235f00959c6ed/act/public/1874/41-borough-of-thames-tramways-act-1874.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/502fad4c78f414cf0c4b705576d235f00959c6ed) |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a40220fb7ffc4ff829d732bf011a51d94dd6fa7e/act/public/1874/41-borough-of-thames-tramways-act-1874.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40fb18fbbc2b311c637ad9d728258049bd89607f..b89f9fea0946c14afcb2e0b5636f3c5e9be0c178) |

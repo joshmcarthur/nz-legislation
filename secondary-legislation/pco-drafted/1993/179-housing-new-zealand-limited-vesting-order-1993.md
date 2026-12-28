@@ -1,6 +1,6 @@
 # Housing New Zealand Limited Vesting Order 1993
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3cc134e63c7216c891939473676d55969c206f9c/179-housing-new-zealand-limited-vesting-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/179-housing-new-zealand-limited-vesting-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/179/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7dfdd23203dd150366a06b36d666a338967c557b/179-housing-new-zealand-limited-vesting-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/179-housing-new-zealand-limited-vesting-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/179/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1993/179** · Ended on 1 October 2019. Not on `main` · Ministry of Housing and Urban Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cc134e63c7216c891939473676d55969c206f9c/179-housing-new-zealand-limited-vesting-order-1993.md) | first version |  |
+| 1 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dfdd23203dd150366a06b36d666a338967c557b/179-housing-new-zealand-limited-vesting-order-1993.md) | first version |  |

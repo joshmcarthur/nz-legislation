@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ffbb06b03404eeb6511d453d6531bfdad64c94d/secondary-legislation/pco-drafted/2025/292-education-and-training-eastern-institute-of-technology-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ad8aed6320855b6d77283be23491816236dd262/secondary-legislation/pco-drafted/2025/292-education-and-training-eastern-institute-of-technology-order-2025.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72488c6d06f8a4ccfef5e9ab6c1c2ae679baa0ae/secondary-legislation/pco-drafted/2020/194-privacy-regulations-2020.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1fc2ae372787228f18c1a1784011ce54445a48f/secondary-legislation/pco-drafted/2020/194-privacy-regulations-2020.md) | first version |  |

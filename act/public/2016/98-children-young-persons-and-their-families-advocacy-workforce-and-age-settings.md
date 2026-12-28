@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45a278be53b9f64bc2793cead87ed259102126ee/act/public/2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md) | first version |  |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b852ddb39a3025284718c71fcdf824ce22d501ce/act/public/2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 April 2017: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/156d12c53921a74cf2e2e8f91b392e182280bf7a))
-- 1 April 2017: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba844959cd812d42e2e99bde891d4b74abcac565))
-- 1 April 2017: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71313df14588925579e95984fcc5b2063520de4d))
-- 1 April 2017: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32d50f86fcf482b026e4c3757c840f6683382a62))
+- 1 April 2017: [Crown Proceedings Act 1950](../../../act/public/1950/54-crown-proceedings-act-1950.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9604308643c5df83eb2562ad422a5bc0bfa5dcc))
+- 1 April 2017: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95b6241c6d0030a79f521220ab91a866dc7676b2))
+- 1 April 2017: [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/227bb510e103c9ce8c686101996fbf8df8993faa))
+- 1 April 2017: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce91b971ea7a07fdcf84fe358f3acdb498d1cad1))

@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 16 May 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 May 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3ef580a1dcb65339ae9f9f8d3d01a18fdad4bf5/act/public/2005/62-national-parks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3ef580a1dcb65339ae9f9f8d3d01a18fdad4bf5) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b7faf93636f27d3fbe6792ec7ff92d523438b84/act/public/2005/62-national-parks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/882b034b59453935bd559b37d8f8e42e06966c69..7cc0fc4408c07125506c82e4e15168141d04fd0f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d58d46c238c442d194d98e29d4764f3db8926e16/act/public/2005/62-national-parks-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d58d46c238c442d194d98e29d4764f3db8926e16) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7cd4b912903114f9cf7d99c1f2cba04772938f1/act/public/2005/62-national-parks-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e025cac17c89692178696ec762632c4c638c15dc..36356bbea77f9c1f99b95b08cd914ec42496e0b6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83dad52cb931f1a5cd31da2b3d0c517e72abcf69))
+- 3 September 2007: [National Parks Act 1980](../../../act/public/1980/66-national-parks-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d095aeb88628a75b3ac03514f347453b93b7f3d4))

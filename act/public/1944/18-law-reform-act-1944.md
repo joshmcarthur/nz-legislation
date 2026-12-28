@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3724cba297caf8395e7edc9255a3e34aeb5ee01e/act/public/1944/18-law-reform-act-1944.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02d486fa8bb1cea7664a29ec7c479894fd154fe9/act/public/1944/18-law-reform-act-1944.md) | first version |  |

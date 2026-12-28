@@ -1,6 +1,6 @@
 # Banking Act 1894
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ff2efaa3a11137f85c706673e2d39e9fb5d134a3/64-banking-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/64-banking-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/64/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c22b5a8c9d46ee7964cd3cef327b1458d8b7f35/64-banking-act-1894.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1894/64-banking-act-1894.md) · [Official version](https://www.legislation.govt.nz/act/public/1894/64/en/latest/) · [All legislation](../../../README.md)
 
 **1894 No 64** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/625e8d12c5846ab3995a9848ccae728bbd435803/act/public/1894/64-banking-act-1894.md) | first version |  |
+| 23 October 1894 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abda1be899a239cb32ebfa2ce4e0c665250332ed/act/public/1894/64-banking-act-1894.md) | first version |  |

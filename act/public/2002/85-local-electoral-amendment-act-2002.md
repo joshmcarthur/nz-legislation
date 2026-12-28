@@ -6,20 +6,20 @@
 
 ## 2 versions
 
-> There is no text between 24 December 2002 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 December 2002 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Masterton Trust Lands Act 2003](../../../act/local/2003/1-masterton-trust-lands-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f381f561a92cc75490bf259b594f7b92c08cbb/act/public/2002/85-local-electoral-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78f381f561a92cc75490bf259b594f7b92c08cbb) |  |
-| 24 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85969910bac8ec8e3cd5cc37d09996e2d82c8730/act/public/2002/85-local-electoral-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb00cc23de4315d853b99d71d0aaa1b125706d1c..0aae208711dcee483457e51ccf5f6de225602734) |
+| 3 September 2007 | [Masterton Trust Lands Act 2003](../../../act/local/2003/1-masterton-trust-lands-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ab98f9cc030706581d853b58efd35d687363008/act/public/2002/85-local-electoral-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ab98f9cc030706581d853b58efd35d687363008) |  |
+| 24 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2f0d4d94885a5dd2c32c2a3f820a8940076da3f/act/public/2002/85-local-electoral-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc7bf18ed8fa301926a50ac5edc37cfc260c0530..2f6e3a15207f6cf5af6ecbee659cd03c93bf6131) |
 
 ## What this law changed (8)
 
-- 25 December 2002: [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../../act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/705a1905138864bed5fa7db2510a76ce8e22687f))
-- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb47f20abb3f687de691336a483ca22cec20ed6))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88038883b7fbad421ead4a8bb65c9dc80a864bb8))
-- 3 September 2007: [Greytown District Trust Lands Amendment Act 1993](../../../act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20d4c8191391e89c57e65e7d6a6aa24d8ddee1c4))
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ee3368ebae6acf7567e4061db01abc3b5c4b6af))
-- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f2474907ceb9e177ff97060ee22f526f58c3507))
-- 3 September 2007: [Electoral Amendment Act 2002](../../../act/public/2002/1-electoral-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/560b3bd1ff745478aa44754f422d7f49415e64b5))
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccfa796218425a8eba683f5c268930bcd58a483b))
+- 25 December 2002: [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../../act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f8c1fda9b622922e767a8a6ede2b1528af7d29d))
+- 1 July 2003: [Greytown District Trust Lands Act 1979](../../../act/local/1979/4-greytown-trust-lands-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b606a5d28aa73433b98d40fd875f28885cea1548))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 3 September 2007: [Greytown District Trust Lands Amendment Act 1993](../../../act/local/1993/7-greytown-district-trust-lands-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d183acc2a16a60b99e2ab768327d1526081558e0))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2e1b4f34cdf58a72ab3d37a810b0030052edf3))
+- 3 September 2007: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d44f40d240d9c1a7b3727385ef6a62c398c73a9))
+- 3 September 2007: [Electoral Amendment Act 2002](../../../act/public/2002/1-electoral-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa38f256beefef0eca500747dd1ac68dd8541995))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed310afae494e36cb0928ff376f8768f4f7f2449))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d927cedb480c4c60bead28764d3d25900f5f5a53/secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/223e5739a542b711cb13ef618259bc09a58797c7/secondary-legislation/pco-drafted/2022/147-public-service-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d405e8b9c70d9496d84e07b301832caf3aee39be))
+- 1 July 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a75a91686cf4a6b4b00872d17170a4ea51595475))

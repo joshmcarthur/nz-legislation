@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a18b29839f19a49ab6e3d79a3872c8012dbc7bab/secondary-legislation/pco-drafted/1980/112-double-taxation-relief-federal-republic-of-germany-order-1980.md) | first version |  |
+| 30 May 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3a6900bc93181c2b3e67b8c9bd2a8a1cca25b80/secondary-legislation/pco-drafted/1980/112-double-taxation-relief-federal-republic-of-germany-order-1980.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb7fdcd49b0971883976a53bfb49b59439c4921a/secondary-legislation/pco-drafted/1999/282-criminal-justice-amendment-act-1999-commencement-order-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17a7792c1a5f7630057571c7e854a1483ac77aa5/secondary-legislation/pco-drafted/1999/282-criminal-justice-amendment-act-1999-commencement-order-1999.md) | first version |  |

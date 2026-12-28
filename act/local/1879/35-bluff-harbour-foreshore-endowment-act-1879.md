@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 December 1879 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 December 1879 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31756853199b6df93b0f81aad7db8435c0e0263/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c31756853199b6df93b0f81aad7db8435c0e0263) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a48f62f6ec26abaee4ff3584f2ee6889393de0a/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f98d9ff992ab8093e2fa672627b189e945b74812..dbe0de978edeeb47b4692f408ce87b8744ab219f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe3bf2057ad9706822405e2695ac683edaedb53a/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe3bf2057ad9706822405e2695ac683edaedb53a) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9200ff3144dfdb1c03354ae749c073ade28c41d3/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6205514a621e8e2df3cfe0c09f823f6d9cd556c..ddc269b613e840cd0f908e19537682bd21339189) |

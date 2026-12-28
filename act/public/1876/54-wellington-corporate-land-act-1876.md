@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 October 1876 and 3 September 2007. The changes in that time show as one.
+> There is no text between 31 October 1876 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7506b6544fbd8a5b36a6d2d606acef90489171a9/act/public/1876/54-wellington-corporate-land-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7506b6544fbd8a5b36a6d2d606acef90489171a9) |  |
-| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/557b6f7b4bae5062ec2094c50f85e462d62f7930/act/public/1876/54-wellington-corporate-land-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d72bcb5935dd8c597ac3fd11060f8edbd12fc6d4..921088247eb8a72df4e5488e2054ed0d04346f37) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55d4d5d5c45f33fa6bace64a959686c1da0bee35/act/public/1876/54-wellington-corporate-land-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55d4d5d5c45f33fa6bace64a959686c1da0bee35) |  |
+| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d110b8529a9e825e651b9cf15e6d2873bea4fb10/act/public/1876/54-wellington-corporate-land-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe3e430ec35a654f32dea8cdec713fb81f35af7d..dc88c492c1e53b978a1d6d9f573e528178886a50) |

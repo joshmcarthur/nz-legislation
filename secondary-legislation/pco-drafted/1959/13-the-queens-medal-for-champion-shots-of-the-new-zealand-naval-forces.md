@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbf6f4a782b38797585d25c485ce9633861114bd/secondary-legislation/pco-drafted/1959/13-the-queens-medal-for-champion-shots-of-the-new-zealand-naval-forces.md) | first version |  |
+| 20 February 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39fb926ac24a8314a8d00a55b46c7ac104371ac/secondary-legislation/pco-drafted/1959/13-the-queens-medal-for-champion-shots-of-the-new-zealand-naval-forces.md) | first version |  |

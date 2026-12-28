@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ec98dfc459c471a550bd5a7f4747f8d55de6c93/act/public/2016/53-arbitration-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4735f5a1882ec6f726dd352608e3ddbb988a499/act/public/2016/53-arbitration-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f27cfb9817e12aff383b2dcdbfc427ad7312067b))
+- 1 March 2017: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40f1315548d4508fa609a730c426699fd5c341d4))

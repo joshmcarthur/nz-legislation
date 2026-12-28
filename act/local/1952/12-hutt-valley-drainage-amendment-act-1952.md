@@ -1,6 +1,6 @@
 # Hutt Valley Drainage Amendment Act 1952
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/effde3eb986122bb4e66a43d0f61eec6abe0f71d/12-hutt-valley-drainage-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1952/12-hutt-valley-drainage-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/local/1952/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c8b913827978efad0d69682a474635654588dc2/12-hutt-valley-drainage-amendment-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1952/12-hutt-valley-drainage-amendment-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/local/1952/12/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffc4713016581c0fef5ad5fcad4fd08b5f272aae/act/local/1952/12-hutt-valley-drainage-amendment-act-1952.md) | first version |  |
+| 26 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4822b3a42f9cabfda6d6e91051272a9085c426c/act/local/1952/12-hutt-valley-drainage-amendment-act-1952.md) | first version |  |

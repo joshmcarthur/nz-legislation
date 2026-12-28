@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73a0af36c95dfbb8b42bc274d40c72c8935851c7/secondary-legislation/pco-drafted/2023/194-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) | first version |  |
+| 7 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e576c0831103ffb70a4cb4a1342e15d6b979828/secondary-legislation/pco-drafted/2023/194-fisheries-transfer-of-functions-duties-and-powers-to-commercial-fisheries.md) | first version |  |

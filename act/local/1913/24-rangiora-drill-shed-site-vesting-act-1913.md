@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 11 December 1913 and 3 September 2007. The changes in that time show as one.
+> There is no text between 11 December 1913 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/865c1afccec83d2e52eac67df982fb1efdae673b/act/local/1913/24-rangiora-drill-shed-site-vesting-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/865c1afccec83d2e52eac67df982fb1efdae673b) |  |
-| 11 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ffe1b25fce2c4d473a8f3b0f4a89fb668b0459c/act/local/1913/24-rangiora-drill-shed-site-vesting-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/692c33a2f98139cd435046aeee97322353dbd830..2bb3e3ca63fa3cb5e7ebafd78acdafbebeacd08f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0eff961e53ecc763e6093bc7e4d7f80502f727fb/act/local/1913/24-rangiora-drill-shed-site-vesting-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0eff961e53ecc763e6093bc7e4d7f80502f727fb) |  |
+| 11 December 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36c3190ea613efa4c57e26e49e0475808bc0690e/act/local/1913/24-rangiora-drill-shed-site-vesting-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bcd57279a0a0a4e1dc7ce24c0d9521c6f4b7b414..20c4b29f482e4cb8f7d516e08fc6f7ca43a221ac) |

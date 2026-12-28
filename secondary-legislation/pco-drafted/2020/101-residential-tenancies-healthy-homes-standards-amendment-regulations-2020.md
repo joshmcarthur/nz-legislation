@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34211969414d3155c435f78659fb170abee6c18a/secondary-legislation/pco-drafted/2020/101-residential-tenancies-healthy-homes-standards-amendment-regulations-2020.md) | first version |  |
+| 2 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e5785a96c07cf90001633dd1089bcfb02bd4733/secondary-legislation/pco-drafted/2020/101-residential-tenancies-healthy-homes-standards-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2020: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b21f06678a11b00030a235c05e8b8ba8c17062e8))
+- 30 June 2020: [Residential Tenancies (Healthy Homes Standards) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5494e5c6aa2df0dacf6e86b272536598c1f3ae3))

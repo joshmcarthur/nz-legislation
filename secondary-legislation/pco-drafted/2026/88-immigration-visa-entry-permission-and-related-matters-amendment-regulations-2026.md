@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4b86ece1ac4763072bb42a13903c3b21c2f7523/secondary-legislation/pco-drafted/2026/88-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2026.md) | first version |  |
+| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57da52da17033a76b1b9af5bdf06bab05b280ae2/secondary-legislation/pco-drafted/2026/88-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 June 2026: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97a2fb2e7ccd9279a10fb5ee48eaac965c00719c))
+- 1 June 2026: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fc45e1950eec77b0c8800ac0c5465eda0e8e2ab))

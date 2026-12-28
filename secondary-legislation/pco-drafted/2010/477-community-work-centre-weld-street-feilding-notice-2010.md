@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f258308dec0a34e0036c82e89ecc33d51a9622/secondary-legislation/pco-drafted/2010/477-community-work-centre-weld-street-feilding-notice-2010.md) | first version |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d39ecc93f16af734ee20abdbc2d49c4326d3e8/secondary-legislation/pco-drafted/2010/477-community-work-centre-weld-street-feilding-notice-2010.md) | first version |  |

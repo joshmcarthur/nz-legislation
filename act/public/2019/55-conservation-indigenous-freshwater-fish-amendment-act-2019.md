@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afc6d45b836b3ed8539224ea79a0272171fbaa41/act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md) | first version |  |
+| 21 October 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eea5307d76750c36918be29d06363bc5094daf83/act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 22 October 2019: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8daee648915188b11aa20a6b3c5dd019bdbb66a5))
-- 22 October 2019: [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fbc670a2cbc6005939dd3ee3a80b78402719aa1))
+- 22 October 2019: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/041324b1f2705b3077b7ddfd1d48d51587c93214))
+- 22 October 2019: [Freshwater Fisheries Regulations 1983](../../../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4894425827dab9adc145ae29c64263ea945e7856))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8708cbed07dab2ec85bcbc98477d756cf77bd7c5/secondary-legislation/pco-drafted/2014/10-community-work-centre-anchor-place-tokoroa-notice-2014.md) | first version |  |
+| 28 January 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad04bcf95dfe993ff336175152a5d45518cbf33e/secondary-legislation/pco-drafted/2014/10-community-work-centre-anchor-place-tokoroa-notice-2014.md) | first version |  |

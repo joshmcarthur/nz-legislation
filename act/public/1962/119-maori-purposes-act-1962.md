@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6afe994bf408677708c1a93b82d02d4b64450191/act/public/1962/119-maori-purposes-act-1962.md) | first version |  |
+| 1 April 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0b9066706df6c64446a91b3d9ed68cb02f898e3/act/public/1962/119-maori-purposes-act-1962.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716bf7684cb3ea451160e2992e856f527fd99dac))
+- 3 September 2007: [Maori Soldiers Trust Act 1957](../../../act/public/1957/29-maori-soldiers-trust-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23475da2da0ae693a69049f6c631fe1e4fbd0f6b))

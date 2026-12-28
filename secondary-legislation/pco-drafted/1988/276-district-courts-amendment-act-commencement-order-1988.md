@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a364700703d25b4e2f9f7b0256cc47449e12a85/secondary-legislation/pco-drafted/1988/276-district-courts-amendment-act-commencement-order-1988.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f63e0c2d11b5dc60a58e3dc1f6830556c761560c/secondary-legislation/pco-drafted/1988/276-district-courts-amendment-act-commencement-order-1988.md) | first version |  |

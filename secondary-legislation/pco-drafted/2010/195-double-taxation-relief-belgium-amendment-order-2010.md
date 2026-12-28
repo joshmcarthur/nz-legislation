@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f066a27368aae08b9be73d643f7a830f024922e0/secondary-legislation/pco-drafted/2010/195-double-taxation-relief-belgium-amendment-order-2010.md) | first version |  |
+| 5 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdffdfe364cf4c042efa5af8ad2c81bdf0beaa34/secondary-legislation/pco-drafted/2010/195-double-taxation-relief-belgium-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 August 2010: [Double Taxation Relief (Belgium) Order 1983](../../../secondary-legislation/pco-drafted/1983/207-double-taxation-relief-belgium-order-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b086b23ad2f1d34e7acba28955919aedd62046f0))
+- 5 August 2010: [Double Taxation Relief (Belgium) Order 1983](../../../secondary-legislation/pco-drafted/1983/207-double-taxation-relief-belgium-order-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a7413b79184305f35c82bbed756f008fe710c822))

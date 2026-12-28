@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57dab56419e374271bf35eb17802c57b94a94cb7/secondary-legislation/pco-drafted/1996/146-crimes-amendment-act-commencement-order-no-2-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ac652f3f3c26f6650b0fdb175fb66087c561d33/secondary-legislation/pco-drafted/1996/146-crimes-amendment-act-commencement-order-no-2-1996.md) | first version |  |

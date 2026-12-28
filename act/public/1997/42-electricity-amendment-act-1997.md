@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 28 July 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 July 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a104b0d47c23e4c13a7ee964c223f39d8cf2532/act/public/1997/42-electricity-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a104b0d47c23e4c13a7ee964c223f39d8cf2532) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ac0138f1bdef68fbe677b5720fc2cba2d44d0b3/act/public/1997/42-electricity-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e9a66e6c7caaa00db2428665e071090b12ef83e7..aba275c3026f9924132d22a3ba37dda7750095c4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b84713eeb779b4833a4d786b7d1975d0cee0c521/act/public/1997/42-electricity-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b84713eeb779b4833a4d786b7d1975d0cee0c521) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c449cf2b53dd391d245a62e04867bda214a573f5/act/public/1997/42-electricity-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20d7b114f52e9bca37d1db03bdab76d791bd008b..5f3b2de6629e777533585089b5952593315b445b) |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccfa796218425a8eba683f5c268930bcd58a483b))
+- 20 September 2007: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed310afae494e36cb0928ff376f8768f4f7f2449))

@@ -1,6 +1,6 @@
 # Securities Act (Australian Registered Managed Investment Schemes) Exemption Amendment Notice 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2c05b94761b8af9365254ad0093863434fff6644/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/277/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a0692ab3d800653af0b93f4f06736575beb5581/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/277/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/277** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c05b94761b8af9365254ad0093863434fff6644/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) | first version |  |
+| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a0692ab3d800653af0b93f4f06736575beb5581/277-securities-act-australian-registered-managed-investment-schemes-exemption.md) | first version |  |

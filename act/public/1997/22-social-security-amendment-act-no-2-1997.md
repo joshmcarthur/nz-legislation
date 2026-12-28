@@ -1,6 +1,6 @@
 # Social Security Amendment Act (No 2) 1997
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/542e5dc6f0d59cbc1194ad3b2bd69cb4c3dfb45c/22-social-security-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/22-social-security-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46165c03a23c2063d11392eef731872900842778/22-social-security-amendment-act-no-2-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/22-social-security-amendment-act-no-2-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/22/en/latest/) · [All legislation](../../../README.md)
 
 **1997 No 22** · Ended on 26 November 2018. Not on `main` · Ministry of Social Development
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/542e5dc6f0d59cbc1194ad3b2bd69cb4c3dfb45c/22-social-security-amendment-act-no-2-1997.md) | first version |  |
+| 26 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46165c03a23c2063d11392eef731872900842778/22-social-security-amendment-act-no-2-1997.md) | first version |  |

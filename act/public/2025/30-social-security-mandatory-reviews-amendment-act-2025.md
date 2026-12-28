@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73ccb3556c34dd902ec71343b792bed4a9ed20f0/act/public/2025/30-social-security-mandatory-reviews-amendment-act-2025.md) | first version |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdf124f32c0a45b5f2ce767ef5cbbe5ad6cf8a87/act/public/2025/30-social-security-mandatory-reviews-amendment-act-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a616328b561501d9e7db9e135f5dd8d1097c2a3))
+- 2 March 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bb86f26453f7bdb4c75df51320c950bf6607abc))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 September 1925 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 September 1925 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebf6b3826b1a4def5b6fef70c1be44317bf2e55f/act/private/1925/2-marine-and-power-engineers-institute-incorporation-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebf6b3826b1a4def5b6fef70c1be44317bf2e55f) |  |
-| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d16f89dea5c5721c6f121a697b9e10bdbaf17d2/act/private/1925/2-marine-and-power-engineers-institute-incorporation-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00aacdeea97df5b64b4c50acaa25088c00fefc67..d54b6bade1d732c6f3360c1e78be2c50062f025e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56699f808d584b9c56cfd236c9f835ba6bf3d795/act/private/1925/2-marine-and-power-engineers-institute-incorporation-act-1925.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56699f808d584b9c56cfd236c9f835ba6bf3d795) |  |
+| 29 September 1925 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad63b3967a1fdec6a7fec2abab2d3f1356992f45/act/private/1925/2-marine-and-power-engineers-institute-incorporation-act-1925.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/556db8a50e3529d027a81cfec3bf22d32354648a..dde13ce2fa759516bd8d028dc17ea0d02fa5363d) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/864ec0fe773b24d6d4d083818dd0e2d10ad4c7c6/act/public/2008/42-victims-rights-amendment-act-2008.md) | first version |  |
+| 25 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1da1c17ec0e914cdb728a67ae8a5914b706c1a2c/act/public/2008/42-victims-rights-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 June 2008: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16a48da835b754ebb1fc0fc14e4194f6b14750ac))
+- 26 June 2008: [Victims' Rights Act 2002](../../../act/public/2002/39-victims-rights-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/477b3607cc9fd9a2eb3fd74c1a49d112a3d041e3))

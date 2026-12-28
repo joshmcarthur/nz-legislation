@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f171f6fe9c5cf86acd51918662b977c8a8279746/secondary-legislation/pco-drafted/2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31f9d98b4beaa182caa9e8eba7f12edc99e7e9dd/secondary-legislation/pco-drafted/2025/34-fisheries-kaimoana-customary-fishing-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2025: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a1565da27496893d4dc2376f6faabc3fc26543d))
+- 10 April 2025: [Fisheries (Kaimoana Customary Fishing) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/434-fisheries-kaimoana-customary-fishing-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75751bdf0662f5fb1a50aef8ed8b33c63fc0e7d8))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7692c690355b45877c4b5751dd30902857a8768/act/public/2012/60-companies-amendment-act-no-2-2012.md) | first version |  |
+| 30 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f37e6f66b99aed55634374729ce5fe753f8e114/act/public/2012/60-companies-amendment-act-no-2-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 31 August 2012: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7103ad75f9d1a0fcefddb3650f914435d8f37af7))
-- 31 August 2012: [Companies (Voluntary Administration) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20e46d2b054417ab229e4dab612fd50c67bd6fcf))
+- 31 August 2012: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee611f8eeb2a3c2f25092ed8415cefdc55120c62))
+- 31 August 2012: [Companies (Voluntary Administration) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/296-companies-voluntary-administration-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af63394daafcf0be66cb798faf4029fc81aa80bf))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af594add665f786fec51b2793fd84e76ebfcce98/secondary-legislation/pco-drafted/2014/390-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5dc0c17b287957a0960c52fe3e9475d77cdabdf/secondary-legislation/pco-drafted/2014/390-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 January 2015: [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014](../../../secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a9785c777e2722d715f0cc9d9c841ce38d12dae))
+- 9 January 2015: [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014](../../../secondary-legislation/pco-drafted/2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46c5c508d9d777bde55721dca954a0d575e0b4c7))

@@ -1,6 +1,6 @@
 # Immigration Restriction Amendment Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/beca7aa46625257cf9b3bb8d75752caf38e3163a/230-immigration-restriction-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/230-immigration-restriction-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/230/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f73eff2085ac9ba5b16415a25da9f4e7c5f01821/230-immigration-restriction-amendment-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/230-immigration-restriction-amendment-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/230/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 230** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/011d44c7dede1dda2927001820e5d40ad7a3f3fb/act/public/1908/230-immigration-restriction-amendment-act-1908.md) | first version |  |
+| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6bceb40433eb4cb42d461560b7cc3e0358a07f9/act/public/1908/230-immigration-restriction-amendment-act-1908.md) | first version |  |

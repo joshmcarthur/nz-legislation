@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8ce9bc33d4788a4ad0bb3507d7926f390a130a5/secondary-legislation/pco-drafted/1944/19-cook-islands-import-control-regulations-1944.md) | first version |  |
+| 18 February 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c261063853169ecf445d46be207846755209c256/secondary-legislation/pco-drafted/1944/19-cook-islands-import-control-regulations-1944.md) | first version |  |

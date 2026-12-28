@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7d8b84eb440be3ea4d3877f4073dc0caac390c/secondary-legislation/pco-drafted/2024/22-framework-for-the-accredited-employers-programme-amendment-2024.md) | first version |  |
+| 19 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/200c6948323bcdb6eab919d1906dc810cf213835/secondary-legislation/pco-drafted/2024/22-framework-for-the-accredited-employers-programme-amendment-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2025: [Framework for the Accredited Employers Programme](../../../secondary-legislation/pco-drafted/2000/111-framework-for-the-accredited-employers-programme-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/770a3ea57b1da1c93b3639e4acd15dbe076cbbe2))
+- 1 April 2025: [Framework for the Accredited Employers Programme](../../../secondary-legislation/pco-drafted/2000/111-framework-for-the-accredited-employers-programme-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3dc609d10a24190b5e4dc76fc7f0b73c52f1afa7))

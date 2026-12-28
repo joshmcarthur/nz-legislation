@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e53fcd94b9004ad06a7cb44a949bbf0e4462b78d/secondary-legislation/pco-drafted/2005/84-marriage-forms-amendment-regulations-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1904c94a7c052546b1f9da0a29735a10cf8f40c0/secondary-legislation/pco-drafted/2005/84-marriage-forms-amendment-regulations-2005.md) | first version |  |

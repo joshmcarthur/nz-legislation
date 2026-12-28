@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 30 October 1876 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 October 1876 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Napier Borough Endowments Amendment Act 1999](../../../act/local/1999/3-napier-borough-endowments-amendment-act-1999.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/87349d9ac19f242531a478e45a23692551be8a94/act/public/1876/79-napier-borough-endowments-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87349d9ac19f242531a478e45a23692551be8a94) |  |
-| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e28b94a1414227304afe60ea217261f9f222e93/act/public/1876/79-napier-borough-endowments-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c4cf06a380a65351dae5206640d6323a96532bb..67894854afe0f4439cbb88801572409cc8e8d013) |
+| 3 September 2007 | [Napier Borough Endowments Amendment Act 1999](../../../act/local/1999/3-napier-borough-endowments-amendment-act-1999.md)<br>[Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cea501829b0fbe805ebf8a8b6559416c34b2e08f/act/public/1876/79-napier-borough-endowments-act-1876.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cea501829b0fbe805ebf8a8b6559416c34b2e08f) |  |
+| 30 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8fb94bdaa65728eeaea94ec7263eda12e09d0a2/act/public/1876/79-napier-borough-endowments-act-1876.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/452583a7a0befe90987414763863be031a2b5b4d..81d57b10914e6b627f25ab16e59ff5fc61bc3245) |

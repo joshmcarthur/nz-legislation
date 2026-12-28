@@ -1,6 +1,6 @@
 # Fire Service Levy Order 1993
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c8e39bbadb0ce33a782d6c2f5caaed8a493e613/330-fire-service-levy-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/330-fire-service-levy-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/330/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6529035b7f7feabdfdf6d1e61c69e5c7db6a3d28/330-fire-service-levy-order-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/330-fire-service-levy-order-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/330/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1993/330** · Ended on 1 July 2017. Not on `main` · Department of Internal Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c8e39bbadb0ce33a782d6c2f5caaed8a493e613/330-fire-service-levy-order-1993.md) | first version |  |
+| 1 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6529035b7f7feabdfdf6d1e61c69e5c7db6a3d28/330-fire-service-levy-order-1993.md) | first version |  |

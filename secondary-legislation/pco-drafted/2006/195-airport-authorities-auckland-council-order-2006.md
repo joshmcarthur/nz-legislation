@@ -1,6 +1,6 @@
 # Airport Authorities (Auckland Council) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8cccee5330c9f23e47df0866a05f4544448128cf/195-airport-authorities-auckland-council-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/195-airport-authorities-auckland-council-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/195/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/78d66e7b3ccf31f1604c3b4273837b4163ec1f33/195-airport-authorities-auckland-council-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/195-airport-authorities-auckland-council-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/195/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/195** · Ended on 1 April 2020. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cccee5330c9f23e47df0866a05f4544448128cf/195-airport-authorities-auckland-council-order-2006.md) | first version |  |
+| 1 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78d66e7b3ccf31f1604c3b4273837b4163ec1f33/195-airport-authorities-auckland-council-order-2006.md) | first version |  |

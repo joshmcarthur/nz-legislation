@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/746e29e1b865e818792eb5300571af10a8421ebd/secondary-legislation/pco-drafted/2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md) | first version |  |
+| 10 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea9974c92d391e210db7f19544e7eb3048638c7/secondary-legislation/pco-drafted/2018/260-fisheries-geospatial-position-reporting-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 January 2019: [Fisheries (Geospatial Position Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e097dadb18518f72975fd6fc7358d5d637170e2))
+- 10 January 2019: [Fisheries (Geospatial Position Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/155-fisheries-geospatial-position-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f8d9c5a21902a079a7e52bc85124804919bcd62))

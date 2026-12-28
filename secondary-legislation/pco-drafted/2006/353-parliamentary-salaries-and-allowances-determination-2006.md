@@ -1,6 +1,6 @@
 # Parliamentary Salaries and Allowances Determination 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b1c3479a1b160ec36798d29b14f31ea568b09adb/353-parliamentary-salaries-and-allowances-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/353-parliamentary-salaries-and-allowances-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/353/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/995d964549df3519a4089d253a90dc8604b7eff2/353-parliamentary-salaries-and-allowances-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/353-parliamentary-salaries-and-allowances-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/353/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/353** · Ended on 30 June 2007. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1c3479a1b160ec36798d29b14f31ea568b09adb/353-parliamentary-salaries-and-allowances-determination-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/995d964549df3519a4089d253a90dc8604b7eff2/353-parliamentary-salaries-and-allowances-determination-2006.md) | first version |  |

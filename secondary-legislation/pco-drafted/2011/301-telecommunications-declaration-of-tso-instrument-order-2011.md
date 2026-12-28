@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6aedd090c6c28b75a33d5c03cd7fbdea2192f9b/secondary-legislation/pco-drafted/2011/301-telecommunications-declaration-of-tso-instrument-order-2011.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c6ae4a220ef2ac146d3dda969e05a9b069c0dd4/secondary-legislation/pco-drafted/2011/301-telecommunications-declaration-of-tso-instrument-order-2011.md) | first version |  |

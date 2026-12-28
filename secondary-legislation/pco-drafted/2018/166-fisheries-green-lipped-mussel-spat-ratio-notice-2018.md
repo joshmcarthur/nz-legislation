@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f678fbf6ad2517643c8ef0843871488d2b43ca9/secondary-legislation/pco-drafted/2018/166-fisheries-green-lipped-mussel-spat-ratio-notice-2018.md) | first version |  |
+| 10 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30ebaba4633f44dd5e3b462d2efa3f588fb43395/secondary-legislation/pco-drafted/2018/166-fisheries-green-lipped-mussel-spat-ratio-notice-2018.md) | first version |  |

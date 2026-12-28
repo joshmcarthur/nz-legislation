@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fd1a996da1568431c3a641a0028e65602922920/secondary-legislation/pco-drafted/1996/196-fisheries-expiry-of-southern-scallop-levy-provisions-order-1996.md) | first version |  |
+| 18 July 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57affd448317dd2821a96ef02c9ab1b886922bc4/secondary-legislation/pco-drafted/1996/196-fisheries-expiry-of-southern-scallop-levy-provisions-order-1996.md) | first version |  |

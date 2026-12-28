@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 30 June 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 June 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efcd81cacba3917b6939f81edec24bf6d4f8668f/act/public/1997/29-companies-reregistration-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/efcd81cacba3917b6939f81edec24bf6d4f8668f) |  |
-| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cce9e93650a8b34ba4b65b1b775eabbedaa3c839/act/public/1997/29-companies-reregistration-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/10c78e773ba4dc308b7c684d00fcf6f6bfae6b6c..d2a478b578f42b487a2695c2ff88054c3dc67db3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01d88298feed6524dd76edcfd4e17c158a3f301e/act/public/1997/29-companies-reregistration-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/01d88298feed6524dd76edcfd4e17c158a3f301e) |  |
+| 30 June 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f86f9206665b06f5be66a3b91ad68dfc4cff7a85/act/public/1997/29-companies-reregistration-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/695690d378cdf93e9d53364ef6f25b20ab6c03e6..c281030460ea337f3f87cf556ac7622cc197be22) |

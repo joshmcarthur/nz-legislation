@@ -1,6 +1,6 @@
 # Fisheries Amendment (No 2) Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6259fb53b0ea9ca29bb9fe6b40a59518c3cdd3de/57-fisheries-amendment-no-2-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/57-fisheries-amendment-no-2-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6af760f730bde2ca671fbed64dcf9875ebe8100c/57-fisheries-amendment-no-2-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/57-fisheries-amendment-no-2-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/57/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7419411c7e81f710c7897d9d81cd23d4980d9fc5/act/public/1969/57-fisheries-amendment-no-2-act-1969.md) | first version |  |
+| 17 October 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e09c9f4eeec6fd3005818fe863131ca511d5ebac/act/public/1969/57-fisheries-amendment-no-2-act-1969.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc045c96d51865b9ee449c90ccba5fc807dffc91/secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md) | first version |  |
+| 20 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddbdab57eac8c382b68e71047b0ad3572b0c8368/secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 September 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0578174791bb6980eb6a57ebb1323071ec11ebda))
+- 27 September 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02bec9a41a51b41dec06e9c1d2446ef34ee1b4be))

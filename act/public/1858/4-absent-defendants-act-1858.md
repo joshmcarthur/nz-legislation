@@ -1,6 +1,6 @@
 # Absent Defendants Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/47c96ce0bbdd397059964a7014c9785c8a7cac94/4-absent-defendants-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/4-absent-defendants-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6bb9df78d02196a18cd2ea5d3d1d2ce22909ba16/4-absent-defendants-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/4-absent-defendants-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/4/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10532276eb206b9097cc4456cd2a28a954efe49e/act/public/1858/4-absent-defendants-act-1858.md) | first version |  |
+| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31045145f1fe929fcea8f7a4d12ae8ffba8d5613/act/public/1858/4-absent-defendants-act-1858.md) | first version |  |

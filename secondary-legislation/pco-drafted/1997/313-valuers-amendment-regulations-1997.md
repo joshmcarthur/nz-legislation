@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d749b3477d991322293fbdbca17d93d0a00c24e/secondary-legislation/pco-drafted/1997/313-valuers-amendment-regulations-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b5cdd73bc723e9461ead1341bb3057d77a34cbb/secondary-legislation/pco-drafted/1997/313-valuers-amendment-regulations-1997.md) | first version |  |

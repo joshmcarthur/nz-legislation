@@ -1,6 +1,6 @@
 # Securities Act (Mercer Investment Nominees (NZ) Limited) Exemption Notice 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bcf249623fd9341e35eb799f3446ee919a5365e0/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/148/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94f0a9c3f5fbc89d6e8154257d3fb34602200bb0/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/148/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/148** · Ended on 1 September 2008. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcf249623fd9341e35eb799f3446ee919a5365e0/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) | first version |  |
+| 1 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94f0a9c3f5fbc89d6e8154257d3fb34602200bb0/148-securities-act-mercer-investment-nominees-nz-limited-exemption-notice-2008.md) | first version |  |

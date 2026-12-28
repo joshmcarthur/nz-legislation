@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c3312279bd07b4d288e9d7202903ed83d576f13/secondary-legislation/pco-drafted/2018/276-new-zealand-general-service-medal-afghanistan-primary-operational-area.md) | first version |  |
+| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a1bfd1841e4c8419ac14c4252cd23b7ff6205ee/secondary-legislation/pco-drafted/2018/276-new-zealand-general-service-medal-afghanistan-primary-operational-area.md) | first version |  |

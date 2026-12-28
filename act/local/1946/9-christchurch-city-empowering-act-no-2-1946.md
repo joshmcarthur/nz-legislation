@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27b47f4a53bd09f71bde11aefd3de9a86fd4dde4/act/local/1946/9-christchurch-city-empowering-act-no-2-1946.md) | first version |  |
+| 26 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/254cb3e56b07139d9cb46d63bd9968684e140412/act/local/1946/9-christchurch-city-empowering-act-no-2-1946.md) | first version |  |

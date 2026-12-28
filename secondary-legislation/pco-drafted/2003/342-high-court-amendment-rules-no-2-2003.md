@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff39eee152ca32f1f6eb0595bd0d8ed4fa4f844d/secondary-legislation/pco-drafted/2003/342-high-court-amendment-rules-no-2-2003.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f143aa643a414605389e215459e05786ce78c0e/secondary-legislation/pco-drafted/2003/342-high-court-amendment-rules-no-2-2003.md) | first version |  |

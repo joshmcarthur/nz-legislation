@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84227dca0b84a2ba7ed7ee69311c9c857c8272b0/secondary-legislation/pco-drafted/2016/195-resource-management-network-utility-operations-regulations-2016.md) | first version |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a9750b48e3b5619572b1d14b62d6b8e35a05aa0/secondary-legislation/pco-drafted/2016/195-resource-management-network-utility-operations-regulations-2016.md) | first version |  |

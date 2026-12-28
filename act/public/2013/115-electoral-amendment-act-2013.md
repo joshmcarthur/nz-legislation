@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7856b8636b29b9154c2b75d68441896638014c25/act/public/2013/115-electoral-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6901e62f46be5ea6d9599f4bd5fdd4711b9e32fc/act/public/2013/115-electoral-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e38a2260486976cc9d1b7f4ba798e77c93a52784))
+- 5 December 2013: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67ea7238878d4f5f2e594c256298ba8f0f63f959))

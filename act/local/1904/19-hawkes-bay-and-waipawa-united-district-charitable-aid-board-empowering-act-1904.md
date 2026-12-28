@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 5 November 1904 and 3 September 2007. The changes in that time show as one.
+> There is no text between 5 November 1904 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/803f81edfc9388bcf4777bf71e165a47f2af61aa/act/local/1904/19-hawkes-bay-and-waipawa-united-district-charitable-aid-board-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/803f81edfc9388bcf4777bf71e165a47f2af61aa) |  |
-| 5 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8d89f7ee750f7b3e74a8b72b96c2470cc11f14e/act/local/1904/19-hawkes-bay-and-waipawa-united-district-charitable-aid-board-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e01e2da1f1fd24b7d77ba4d50f648bbdefe36fe6..8634cfa8adaf1093e89404c5cce49a8c9c243992) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ff0e4ea31b7aa3f3759cb3fe0cb33a5ecd53faa/act/local/1904/19-hawkes-bay-and-waipawa-united-district-charitable-aid-board-empowering-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4ff0e4ea31b7aa3f3759cb3fe0cb33a5ecd53faa) |  |
+| 5 November 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae6e9d8c469d81aa3ff4320b57d6766e40e924af/act/local/1904/19-hawkes-bay-and-waipawa-united-district-charitable-aid-board-empowering-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e7dcc23f23b71646db836e51370d61530f4cad4..39fbb222dbc16a7e8cdc1ef598abb0eaaa84a6a2) |

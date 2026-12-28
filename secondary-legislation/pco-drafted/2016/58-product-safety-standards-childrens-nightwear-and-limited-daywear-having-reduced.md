@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/063bb500e8640165eea46183db416e5993237cfa/secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | first version |  |
+| 14 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf382d3e97f998bdc8c59fbd7e3c6a9214e4947e/secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | first version |  |

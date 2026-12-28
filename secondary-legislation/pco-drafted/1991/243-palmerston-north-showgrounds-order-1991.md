@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c43749f664ea9cfdaa8582ba04861ba8142400e/secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d07aead5b8cf399850e0b7f32f3e25f949b63f2b/secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | first version |  |

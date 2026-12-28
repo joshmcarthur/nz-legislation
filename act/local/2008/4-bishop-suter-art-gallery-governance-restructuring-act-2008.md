@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad9e4297bf61d2ec376d6333751347ebd9d18982/act/local/2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md) | first version |  |
+| 7 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b41a7e0125d69815e4d58ee480e4606a8bc89a53/act/local/2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md) | first version |  |

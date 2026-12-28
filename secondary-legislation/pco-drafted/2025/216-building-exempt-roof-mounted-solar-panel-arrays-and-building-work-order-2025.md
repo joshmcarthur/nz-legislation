@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a08d1d6e2e694f2de8474afb945354719f274234/secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md) | first version |  |
+| 22 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24a2ce5b382b8f8592fcd158472130dcd3312b53/secondary-legislation/pco-drafted/2025/216-building-exempt-roof-mounted-solar-panel-arrays-and-building-work-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 October 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54dce07bcf89002fc4e90b9619011cfcb7138de5))
+- 23 October 2025: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cbebc3b30043e102f00443ee51a237ce7ce5718))

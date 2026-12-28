@@ -1,6 +1,6 @@
 # Christchurch Rifle-range Act 1888
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0f0dd68af9c5f521e409e1add445bc5c65e6baba/14-christchurch-rifle-range-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/14-christchurch-rifle-range-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a235f9659b367a023fb39b2140b522f2f4084737/14-christchurch-rifle-range-act-1888.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1888/14-christchurch-rifle-range-act-1888.md) · [Official version](https://www.legislation.govt.nz/act/local/1888/14/en/latest/) · [All legislation](../../../README.md)
 
 **1888 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa8841cb8b14606432ffe79f65909084a4c183d5/act/local/1888/14-christchurch-rifle-range-act-1888.md) | first version |  |
+| 30 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9df24be4e906d9170107f35b77b371fbb6fa460/act/local/1888/14-christchurch-rifle-range-act-1888.md) | first version |  |

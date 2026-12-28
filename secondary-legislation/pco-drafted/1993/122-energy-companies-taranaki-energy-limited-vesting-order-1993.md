@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb0068c4ac7b4bd4ad38a822ca669631861acb97/secondary-legislation/pco-drafted/1993/122-energy-companies-taranaki-energy-limited-vesting-order-1993.md) | first version |  |
+| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad19f0309ee60b1607a4a9b46aa29edc2c56792a/secondary-legislation/pco-drafted/1993/122-energy-companies-taranaki-energy-limited-vesting-order-1993.md) | first version |  |

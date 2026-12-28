@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fae4dd70fce2557bfc7b7bcd7094b1f4e381f688/secondary-legislation/pco-drafted/2024/219-severe-weather-emergency-recovery-auckland-flood-resilience-works-order-2024.md) | first version |  |
+| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72ebca0f96a421b5617e808b175e8c91244e6500/secondary-legislation/pco-drafted/2024/219-severe-weather-emergency-recovery-auckland-flood-resilience-works-order-2024.md) | first version |  |

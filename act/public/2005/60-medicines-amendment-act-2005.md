@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 16 May 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 May 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc3642c6baf40e58763fc675058cf650108b4e2a/act/public/2005/60-medicines-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc3642c6baf40e58763fc675058cf650108b4e2a) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b8592a9b0da409445c14a98916eec68196010a3/act/public/2005/60-medicines-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c3d6d4c3d26f6e5d3413760753e8ab21f450713..f63422ef227165a96f7135332676f8850a3ec35f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07b06a4034d096d48d707d79b36112e01b9b0d0e/act/public/2005/60-medicines-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07b06a4034d096d48d707d79b36112e01b9b0d0e) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1654a2319cc68c769bdc3771f45392fd556d258/act/public/2005/60-medicines-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e97c5e2ad218a27779f9374aff755008aa4f2e0..c3b1f1c31a293efd1e62a5188e62d9f44c72c740) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/789419d76cf176fb32df47afcc464c2d2abd1bff))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2191d369d089af72db77957d7ee51e9635f3e1))

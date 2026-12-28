@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7eb77db77a5356ac7bebe17586de16ca5882efb/act/local/1979/5-hamilton-domain-endowment-act-1979.md) | first version |  |
+| 26 August 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2432ac59e4cc8d817bf9834f2265731f1ad148d6/act/local/1979/5-hamilton-domain-endowment-act-1979.md) | first version |  |

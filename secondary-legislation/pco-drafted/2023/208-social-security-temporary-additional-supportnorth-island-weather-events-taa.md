@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e3eb674365fbe1886fc54e55b98ee37d2bb2c55/secondary-legislation/pco-drafted/2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96f923f748aaab0e0801fc2d085f959cb9281908/secondary-legislation/pco-drafted/2023/208-social-security-temporary-additional-supportnorth-island-weather-events-taa.md) | first version |  |
 
 ## What this law changed (2)
 
-- 4 September 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/629d37cb1a597acf01c3cf5788c52b0c55880dba))
-- 2 March 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71ebc803c4c6b739c230dd162ff31d04cc6995c6))
+- 4 September 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc682992e48fab6c40f7b03b510eddbd8f1cabc7))
+- 2 March 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ebaf9f7b664c3b80115c4da93c5cd0cb93b7c04))

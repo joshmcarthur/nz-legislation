@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0e332c0dc1667db9ae9d86bd655f40d1602e7bf/secondary-legislation/pco-drafted/2014/276-maritime-transport-amendment-act-2013-commencement-order-2014.md) | first version |  |
+| 22 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fda74d04aebcd3392c4d95473bd9a07a2138d4f/secondary-legislation/pco-drafted/2014/276-maritime-transport-amendment-act-2013-commencement-order-2014.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86b910651fa0b7e64ce7650ed31778098d021806/secondary-legislation/pco-drafted/2001/269-fisheries-south-island-customary-fishing-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ded1b97ab6b640b34753e5d35f1701e2957901e8/secondary-legislation/pco-drafted/2001/269-fisheries-south-island-customary-fishing-amendment-regulations-2001.md) | first version |  |

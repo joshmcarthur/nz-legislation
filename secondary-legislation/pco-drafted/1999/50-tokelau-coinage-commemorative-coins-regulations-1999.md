@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e15f4315701bfe535f3fe7f9d7a021d904d820e1/secondary-legislation/pco-drafted/1999/50-tokelau-coinage-commemorative-coins-regulations-1999.md) | first version |  |
+| 5 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6c1e7e3ed960bb204110a5ec5d3cfada3e59ed3/secondary-legislation/pco-drafted/1999/50-tokelau-coinage-commemorative-coins-regulations-1999.md) | first version |  |

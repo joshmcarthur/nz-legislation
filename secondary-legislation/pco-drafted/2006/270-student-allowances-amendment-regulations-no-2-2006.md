@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9135759e507f58549da40b99632a6832cf5c6a48/secondary-legislation/pco-drafted/2006/270-student-allowances-amendment-regulations-no-2-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa12d3cfe062a13e6b58e27f6b1285a25a4cd22d/secondary-legislation/pco-drafted/2006/270-student-allowances-amendment-regulations-no-2-2006.md) | first version |  |

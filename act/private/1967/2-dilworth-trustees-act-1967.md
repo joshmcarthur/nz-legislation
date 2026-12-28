@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb14c739231f88105f39caeb646d4067667a83dc/act/private/1967/2-dilworth-trustees-act-1967.md) | first version |  |
+| 1 April 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d94954ac511320da1a244675e4839aebf43eca7/act/private/1967/2-dilworth-trustees-act-1967.md) | first version |  |

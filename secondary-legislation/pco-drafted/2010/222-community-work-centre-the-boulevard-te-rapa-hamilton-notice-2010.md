@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26f99a93bdc36270537214b302b113ecb5d93f00/secondary-legislation/pco-drafted/2010/222-community-work-centre-the-boulevard-te-rapa-hamilton-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87f02c7af405f426c7b2251d434ffc55f3073a7b/secondary-legislation/pco-drafted/2010/222-community-work-centre-the-boulevard-te-rapa-hamilton-notice-2010.md) | first version |  |

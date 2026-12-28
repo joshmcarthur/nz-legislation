@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1909 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 December 1909 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d31763f093015e7336746f5d062cd8ca6d701b/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64d31763f093015e7336746f5d062cd8ca6d701b) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d1979bdedcc571fa4d2d19d68a84918d8f742fe/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fd48e0ca8536934f40c6d38b903f37db57a4c174..ec72bca2dbfa30d8eb8bc1e2a1fec688d86dd720) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c7030ab639800100a58401d7e52feff55baeb8a/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1c7030ab639800100a58401d7e52feff55baeb8a) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/598d4a9caa580c408e789da9a3e8c3cb6c9bbd1f/act/local/1909/14-taranaki-agricultural-society-empowering-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62c489d55ef9b822ed15f8249ccb71dcb2e74f7a..a541c9b03663c657740d0f01f01873f438892cbc) |

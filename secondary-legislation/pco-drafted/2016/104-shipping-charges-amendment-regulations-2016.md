@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ff07bf36dfc3cac00fff9b91e33e15551b71eea/secondary-legislation/pco-drafted/2016/104-shipping-charges-amendment-regulations-2016.md) | first version |  |
+| 2 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9f980651981ce7a43f2a4eeb30eddb90b0d2c5b/secondary-legislation/pco-drafted/2016/104-shipping-charges-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2016: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6b9473df2328d61d5edca4d3db2cbda6d6d4948))
+- 1 July 2016: [Maritime (Charges) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84d03b96ee885431e14bcf67a9b2c7396565c851))

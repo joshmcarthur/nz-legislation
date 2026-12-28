@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d493332c45b6a5aca9099cb009de6118dd2b698c/secondary-legislation/pco-drafted/2007/371-fair-trading-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d0311a2ad7fd94b6c0bdfc8ce977cdc1bf1c13e/secondary-legislation/pco-drafted/2007/371-fair-trading-amendment-act-2006-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 February 2008: [Fair Trading Amendment Act 2006](../../../act/public/2006/49-fair-trading-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/976d4a8e49c7b9db1ceb24abc30073115de6ee93))
+- 29 February 2008: [Fair Trading Amendment Act 2006](../../../act/public/2006/49-fair-trading-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a6315c5b07cd7baa323f548006d2c3dec9639e9))

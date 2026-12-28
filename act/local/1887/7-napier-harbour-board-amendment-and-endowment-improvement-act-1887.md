@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 December 1887 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 December 1887 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Napier Harbour Board Amendment and Further Empowering Act 1889<br>[Napier Harbour Board Amendment and Endowment Improvement Act 1899](../../../act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d009fd029aae72ad6517cfb8c342b46c5d7c8882/act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d009fd029aae72ad6517cfb8c342b46c5d7c8882) |  |
-| 19 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09d0c446a097ca0b202e2971dd2d9bcf0266caf9/act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a71e5a3edc4eab97efe1358114047287734df4e8..257fc3dbe543a966b4c82ec628f5ca724c6e349c) |
+| 3 September 2007 | Napier Harbour Board Amendment and Further Empowering Act 1889<br>[Napier Harbour Board Amendment and Endowment Improvement Act 1899](../../../act/local/1899/3-napier-harbour-board-amendment-and-endowment-improvement-act-1899.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fcc9ae404c48b7ee1ac04c1d1bc489a80b3c97f/act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fcc9ae404c48b7ee1ac04c1d1bc489a80b3c97f) |  |
+| 19 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/967621b63a247b72656774feb6d86fc7ce841690/act/local/1887/7-napier-harbour-board-amendment-and-endowment-improvement-act-1887.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5128c97d90672f6790d98a802d054c562b93673b..4673ed6845e4dd92085f529dddcce5808bea1be5) |

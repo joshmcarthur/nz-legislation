@@ -1,6 +1,6 @@
 # Cook Islands Amendment Act 1946
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e3333414f7892ecc0937ab11db49603fbce7b3ed/30-cook-islands-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/30-cook-islands-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b77a077412e9748533f8a11d891173e51005bbd/30-cook-islands-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/30-cook-islands-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/30/en/latest/) · [All legislation](../../../README.md)
 
 **1946 No 30** · Ended on 20 September 2007. Not on `main` · Ministry of Foreign Affairs and Trade
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3333414f7892ecc0937ab11db49603fbce7b3ed/30-cook-islands-amendment-act-1946.md) | first version |  |
+| 20 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b77a077412e9748533f8a11d891173e51005bbd/30-cook-islands-amendment-act-1946.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Cook Islands Act 1915](../../../act/public/1915/40-cook-islands-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e38b3e9c507208bb7c449384699b2f51711dfb0))
+- 3 September 2007: [Cook Islands Act 1915](../../../act/public/1915/40-cook-islands-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86c4dd489e92a44483accb198b973820b2e5a1bf))

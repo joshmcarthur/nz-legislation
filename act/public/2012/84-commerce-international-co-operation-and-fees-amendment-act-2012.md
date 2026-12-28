@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff868348f24e0a74a6973500466030f4bb434416/act/public/2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a79457412620b1075cc451b135c31a6716062529/act/public/2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 October 2012: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd144a105616844d16301e8be05be8d4915dd5d6))
+- 24 October 2012: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14363afe220bf635627083298bc9b397f6ec8f72))

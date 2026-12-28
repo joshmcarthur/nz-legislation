@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44dfefbc5d2341514287edc03c21719de8959667/secondary-legislation/pco-drafted/1997/167-double-taxation-relief-republic-of-korea-amendment-order-1997.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4619a0479d6334947f2cd784fb56d65d643aac80/secondary-legislation/pco-drafted/1997/167-double-taxation-relief-republic-of-korea-amendment-order-1997.md) | first version |  |

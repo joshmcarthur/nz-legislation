@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef7a1f25fea96fb5fd822a8b61a81fbdd3aa93a3/secondary-legislation/pco-drafted/2022/289-gas-governance-compliance-amendment-regulations-2022.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a8c8afbae780a0637215d30fcfec9537396c77/secondary-legislation/pco-drafted/2022/289-gas-governance-compliance-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2023: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c1e6bc921038144d877a6c858dad7e73533a071))
+- 1 April 2023: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67d98048e97b1ece11e48ef9de9566acc8d68997))

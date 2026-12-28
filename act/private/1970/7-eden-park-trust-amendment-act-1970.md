@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 December 1970 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 December 1970 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8a5259357114d906731c6da40db16adc980bf71/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8a5259357114d906731c6da40db16adc980bf71) |  |
-| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c15d3a06333525e469c1f61ae20dff359b50ecb9/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8108258daac21eb4874de3cb1606c3b3d90c119..da2eb63f70d55f5552cc92d7f041956937010556) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/648eed2a60876d4c1f3dbc9a97b130d314a2e829/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/648eed2a60876d4c1f3dbc9a97b130d314a2e829) |  |
+| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b33ed495593c373b244d8300f9815c06a33de69/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a9e42a2d6eb94b56c0d7ee9f31be58bb337c6dc..b927af9e788304575b4fd327bc54ff155df8a887) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/775e7e117e3bd2d18259b1c32eabf7c549040adb))
+- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0e6ba7426b88047ecc534bf50535df3728d752a))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 30 September 1948 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 September 1948 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7a6ba2884612af834c0740575c2082c1a2f3405/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7a6ba2884612af834c0740575c2082c1a2f3405) |  |
-| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a05876b63319627cf0abcf6aff4e379d95e64401/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f1ad83d33798ad4556cdc08b75fbd2027c7f571f..4a5e07480fdcc9e85c7edfa1337bf2b02f8b75cd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa6bdf848d816e142c56925d4baecd50ee028e2e/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa6bdf848d816e142c56925d4baecd50ee028e2e) |  |
+| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83b8397a797c524b9ebbf4a521a836e43066325b/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de33fb5a2659aef56bbb174b918a2998f19d61e0..fe9a4a0301792d48fd6fd16b10e66724c2afb1ea) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6abc14e59af876bcef91dedc43d2eb99616b8c0/secondary-legislation/pco-drafted/2017/141-financial-service-providers-fees-amendment-regulations-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cec930707fe90f5741532bc4d869da37da48a7fb/secondary-legislation/pco-drafted/2017/141-financial-service-providers-fees-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2017: [Financial Service Providers (Fees) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeb9efe5e2d359e4e794a03176c43f42de70ee97))
+- 1 July 2017: [Financial Service Providers (Fees) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/236-financial-service-providers-fees-and-levy-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc59f0035b56c3a43a0c90b0dc1ac54b7d34e404))

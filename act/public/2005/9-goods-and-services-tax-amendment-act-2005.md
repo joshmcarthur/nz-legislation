@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31960eb0f68c852a560edfc8707826b491216a40/act/public/2005/9-goods-and-services-tax-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31960eb0f68c852a560edfc8707826b491216a40) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79bae8d7024896976f330cb0d6ce11c10de52cb6/act/public/2005/9-goods-and-services-tax-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ab1304f06732516c28434f68a00b90957a44c8e9..0c77c7d87a793a1d198e4adc1be14b6dc14b03bb) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da99f5c4a6ce69cd08162e81db44378471edc89a/act/public/2005/9-goods-and-services-tax-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da99f5c4a6ce69cd08162e81db44378471edc89a) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6153f03bbca00f78d0b4604759ed8ed4d07c853/act/public/2005/9-goods-and-services-tax-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/713b9bdf31f0c1461cf5b3cde5ed7715ad828ecd..99de0e84b1c4682dfd50f0de37ee6016de2bdaf0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))

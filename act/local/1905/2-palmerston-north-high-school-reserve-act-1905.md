@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 7 September 1905 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 September 1905 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cded69d859bb606ed3dc3ac3a288836942b6295/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cded69d859bb606ed3dc3ac3a288836942b6295) |  |
-| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e74088abcbaf329efc5b2d151525bfc0269c0bd/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57a64b2c1cab846e3ebc536586eaf50e01698bf1..530693b13f3268625cb0065c6f904eab4d68649f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78db5766e30d2e2d40d57c6d0ef544bed7c5ab09/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78db5766e30d2e2d40d57c6d0ef544bed7c5ab09) |  |
+| 7 September 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfd32784ad694e3ce4c7e8c69e9c296605c3f86d/act/local/1905/2-palmerston-north-high-school-reserve-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df3e7e1faf15ace4fe71ed12aa3b59b4c7b021fa..d52b10199d7ab30f91c67614f869abc489a28363) |

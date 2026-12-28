@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1dc2f18d1779240ef63c097334e1724832a9347/secondary-legislation/pco-drafted/2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ea5b869f77019609fd3da214fe76816c69e01f4/secondary-legislation/pco-drafted/2012/124-friendly-societies-and-credit-unions-fees-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Friendly Societies and Credit Unions (Fees) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97eb3b3cc697ac7cb813ea50d49fcce4f9527412))
+- 1 August 2012: [Friendly Societies and Credit Unions (Fees) Regulations 1992](../../../secondary-legislation/pco-drafted/1992/283-friendly-societies-and-credit-unions-fees-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13351f8193cd3097689b55cbb511ba51e5b5cbe0))

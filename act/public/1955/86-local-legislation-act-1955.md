@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a4614fd60fdf6b9eaaad35eb4fded08d193f45a/act/public/1955/86-local-legislation-act-1955.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f408ee5ae5ca65404e5fca4a07f647ed4ff52bd2/act/public/1955/86-local-legislation-act-1955.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland City Empowering Act 1932–33](../../../act/local/1932/8-auckland-city-empowering-act-193233.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9e6db258a781206ae5db23ace2624ef1812a4d4))
+- 3 September 2007: [Auckland City Empowering Act 1932–33](../../../act/local/1932/8-auckland-city-empowering-act-193233.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1187f7380d0bcfbc45cd6617ae99dc945124c2b1))

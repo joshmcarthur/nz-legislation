@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 November 1914 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 November 1914 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9125072d8e9eb02c55ac6316b45426201601d2fa/act/local/1914/13-eltham-drainage-board-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9125072d8e9eb02c55ac6316b45426201601d2fa) |  |
-| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6adcef7973349c72bd4ae71df9e77620b72caa06/act/local/1914/13-eltham-drainage-board-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb20f2b0334d657c1294337ef8575d33d3aed78e..32df5412c8c408d0b8dc814dd12407b61a2744e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/090e9f6f185e0a1d7ed01b0ac1b330df72c1930c/act/local/1914/13-eltham-drainage-board-act-1914.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/090e9f6f185e0a1d7ed01b0ac1b330df72c1930c) |  |
+| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8baab1e34456595b7c019694372d54ba7362cb03/act/local/1914/13-eltham-drainage-board-act-1914.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35261a82ab5ed1fc104c1c9042179d04bc7fbcf6..5f7cf382c4f22879f253fdd3a4d3ca61334578c1) |

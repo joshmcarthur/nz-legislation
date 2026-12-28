@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca8f1e5210a99826b9905c1442cf628df5b3adc8/secondary-legislation/pco-drafted/2017/209-double-tax-agreements-san-marino-order-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db460ca9ec414f1b014268b80e1c048a228a5a0d/secondary-legislation/pco-drafted/2017/209-double-tax-agreements-san-marino-order-2017.md) | first version |  |

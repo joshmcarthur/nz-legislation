@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bd3cfec75a405488d6260d8db9f4dc1c4e62470/secondary-legislation/pco-drafted/2011/343-anthrax-prevention-regulations-revocation-order-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71d10fb97ccab4aa4497b3d34271c3cca9c15bc0/secondary-legislation/pco-drafted/2011/343-anthrax-prevention-regulations-revocation-order-2011.md) | first version |  |

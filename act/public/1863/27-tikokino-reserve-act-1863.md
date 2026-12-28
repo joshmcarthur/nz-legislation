@@ -1,6 +1,6 @@
 # Tikokino Reserve Act 1863
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c56630ee562162d7a1f6ae42ee94be4ab64b819c/27-tikokino-reserve-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/27-tikokino-reserve-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1caa122a6241c4fb0b443c4d4a74f03870328ee5/27-tikokino-reserve-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/27-tikokino-reserve-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/27/en/latest/) · [All legislation](../../../README.md)
 
 **1863 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37d93e225bdfbbcd2a01a761e8f99756fca1bafb/act/public/1863/27-tikokino-reserve-act-1863.md) | first version |  |
+| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3adbff2f52724bcbcd8b446e789e83ea3f175c4c/act/public/1863/27-tikokino-reserve-act-1863.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7b5cc7f2c163d69fd25f9758e5e53f9bb81112e/secondary-legislation/pco-drafted/2014/335-financial-markets-supervisors-regulations-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d617ebfb46460671ccd01cf5502d1981e917df29/secondary-legislation/pco-drafted/2014/335-financial-markets-supervisors-regulations-2014.md) | first version |  |

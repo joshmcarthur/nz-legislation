@@ -1,6 +1,6 @@
 # Public Works Appropriation Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1353e3aa0f89e5778ea7355ae25f1529488b1347/62-public-works-appropriation-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/62-public-works-appropriation-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/62/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9413f8270521dc39e6cc1477f5f101894caf01d4/62-public-works-appropriation-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/62-public-works-appropriation-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/62/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 62** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3c1fb5f5068796f94feab77a4263a6908de9f90/act/public/1896/62-public-works-appropriation-act-1896.md) | first version |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69e92005886e7dff312fe772fab3590dbc8f5afe/act/public/1896/62-public-works-appropriation-act-1896.md) | first version |  |

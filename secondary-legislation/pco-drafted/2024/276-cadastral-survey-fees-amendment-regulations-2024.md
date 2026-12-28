@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56667c773bb41a3beb5f217b3f025e870b2fc9bb/secondary-legislation/pco-drafted/2024/276-cadastral-survey-fees-amendment-regulations-2024.md) | first version |  |
+| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5ef73c6b5cacbfd23ebc03243411179e4d2c6c5/secondary-legislation/pco-drafted/2024/276-cadastral-survey-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2025: [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71f738176a50a4cb8de6d172148efc46c06c73d1))
+- 3 February 2025: [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60e3e3e022a0fec35209853dac4f03c3987a4918))

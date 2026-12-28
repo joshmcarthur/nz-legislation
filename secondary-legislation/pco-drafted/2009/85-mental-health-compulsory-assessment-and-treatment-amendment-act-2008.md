@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/947c4a641394cd7b15404b592d4779d764fe7b93/secondary-legislation/pco-drafted/2009/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | first version |  |
+| 10 April 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ab6bfa5de9f82d21d9c78bea07b5415c06fe51/secondary-legislation/pco-drafted/2009/85-mental-health-compulsory-assessment-and-treatment-amendment-act-2008.md) | first version |  |

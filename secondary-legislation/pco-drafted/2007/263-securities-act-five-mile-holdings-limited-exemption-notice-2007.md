@@ -1,6 +1,6 @@
 # Securities Act (Five Mile Holdings Limited) Exemption Notice 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/83ea73a19fcf1826cc843b1992b460adb3db70f7/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/263/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0a63f999e55b9353d14885f67f856ac3fa302895/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/263/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/263** · Ended on 1 September 2012. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83ea73a19fcf1826cc843b1992b460adb3db70f7/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) | first version |  |
+| 1 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a63f999e55b9353d14885f67f856ac3fa302895/263-securities-act-five-mile-holdings-limited-exemption-notice-2007.md) | first version |  |

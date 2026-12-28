@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 31 December 2002 and 1 December 2014. The changes in that time show as one.
+> There is no text between 31 December 2002 and 1 December 2014, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/925c00ec5e609d6fc6f628f3c51e900605b9a5cd/secondary-legislation/pco-drafted/2001/238-securities-transfer-approval-of-faster-system-order-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/925c00ec5e609d6fc6f628f3c51e900605b9a5cd) |  |
-| 31 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c136e6553dd571a849f81fe88d3163e6d0bf09df/secondary-legislation/pco-drafted/2001/238-securities-transfer-approval-of-faster-system-order-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9258645d760c31666f3665087e64dd64f8a51206..28b8f9f13e81f565862579296f4eb6e5e8fee0cb) |
+| 1 December 2014 | [Financial Markets (Repeals and Amendments) Act 2013](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/856b706b7852da9244db9e4526001a94d4434536/secondary-legislation/pco-drafted/2001/238-securities-transfer-approval-of-faster-system-order-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/856b706b7852da9244db9e4526001a94d4434536) |  |
+| 31 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41854ad457fa662219d033a76a6b827d67f1d116/secondary-legislation/pco-drafted/2001/238-securities-transfer-approval-of-faster-system-order-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76ff3f62928e79ba07e0bafaac85c9fbfa95e226..c6ea253f7e79bba2ffa85a1c817acdae5208f8ac) |

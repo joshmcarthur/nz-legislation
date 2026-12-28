@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9015befebba1ee565d5a2355151a1f7fc22ea385/secondary-legislation/pco-drafted/2024/32-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |
+| 25 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fc7500abb300dff2fe067383e2214b9f9b86ac5/secondary-legislation/pco-drafted/2024/32-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) | first version |  |

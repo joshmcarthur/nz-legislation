@@ -1,6 +1,6 @@
 # Agriculture (Emergency Regulations Confirmation) Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e09e1751ae7f2f7fd1bcb9e4ad476f209e803227/139-agriculture-emergency-regulations-confirmation-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/139-agriculture-emergency-regulations-confirmation-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/139/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a8240e04aa43ea8f6c98010993e2d24791150d1b/139-agriculture-emergency-regulations-confirmation-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/139-agriculture-emergency-regulations-confirmation-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/139/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 139** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea1db76edc6da0bc43949091b8bad30643dcbbe/act/public/1967/139-agriculture-emergency-regulations-confirmation-act-1967.md) | first version |  |
+| 24 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dd2cb5d3f3984874dd38e41b6b0ea6061a16407/act/public/1967/139-agriculture-emergency-regulations-confirmation-act-1967.md) | first version |  |

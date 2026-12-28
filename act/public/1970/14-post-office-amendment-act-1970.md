@@ -1,6 +1,6 @@
 # Post Office Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecb93e92aa6d4f3547eef9139131b1d1912ba951/14-post-office-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/14-post-office-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d00d2ed009b73e91fce5fb826982e42f08659f0/14-post-office-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/14-post-office-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/14/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbe63fb5ae0d57b4908f30b8ba7e6a21f8c4c94f/act/public/1970/14-post-office-amendment-act-1970.md) | first version |  |
+| 17 July 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e7b3918083b047e17f01747d4e2b1c5ec2d53b0/act/public/1970/14-post-office-amendment-act-1970.md) | first version |  |

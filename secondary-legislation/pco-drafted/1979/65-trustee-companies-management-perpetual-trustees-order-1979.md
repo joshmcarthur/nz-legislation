@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a4384385563fc8b5be7e9d33923a75467353ff/secondary-legislation/pco-drafted/1979/65-trustee-companies-management-perpetual-trustees-order-1979.md) | first version |  |
+| 28 September 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/679a7314cb2abf4438239c87b3067d004e2deecc/secondary-legislation/pco-drafted/1979/65-trustee-companies-management-perpetual-trustees-order-1979.md) | first version |  |

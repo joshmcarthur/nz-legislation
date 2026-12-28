@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24eb859990fdd93a697e8b7205bfea09bfee0838/act/private/1972/8-anglican-trustees-investment-auckland-act-1972.md) | first version |  |
+| 21 October 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78b24ec99159e00f29f97f695b7a8b721fb6ec8c/act/private/1972/8-anglican-trustees-investment-auckland-act-1972.md) | first version |  |

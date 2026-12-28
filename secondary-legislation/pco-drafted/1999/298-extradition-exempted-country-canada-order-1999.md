@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/518f3e59dce820a515a3f1db3af2dcbcc7b9bc39/secondary-legislation/pco-drafted/1999/298-extradition-exempted-country-canada-order-1999.md) | first version |  |
+| 10 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14940b23b264129130f644516a355b22f00493e7/secondary-legislation/pco-drafted/1999/298-extradition-exempted-country-canada-order-1999.md) | first version |  |

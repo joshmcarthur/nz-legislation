@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb1a1e86a091ee3a395fd880d562090c846d6355/secondary-legislation/pco-drafted/1994/74-new-zealand-general-service-medal-peshawar-regulations-1994.md) | first version |  |
+| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32f49b150362baa24bacab845e5e82f4e9676414/secondary-legislation/pco-drafted/1994/74-new-zealand-general-service-medal-peshawar-regulations-1994.md) | first version |  |

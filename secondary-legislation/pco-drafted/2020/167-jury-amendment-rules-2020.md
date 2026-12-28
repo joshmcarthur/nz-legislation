@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df3c9012aac5734496591842a31efa6388af42fd/secondary-legislation/pco-drafted/2020/167-jury-amendment-rules-2020.md) | first version |  |
+| 27 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0674509e731ac4a2aa2e8c3f792cf4fffeedd43/secondary-legislation/pco-drafted/2020/167-jury-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 July 2020: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d527bd68768e6ac284d2b9e654e899f482e6309))
+- 31 July 2020: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36de97cd3fd6bf12aad4a7eb3df41ce0ad19e13d))

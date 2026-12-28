@@ -1,6 +1,6 @@
 # New Zealand Horticulture Export Authority (Nashi/Asian Pear) Amendment Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e8d71be9907986852f341dfe44118832c0355459/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/64/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9226ba8909ab90cadb65394d28498e2df1b21321/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/64/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/64** · Ended on 30 September 2016. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8d71be9907986852f341dfe44118832c0355459/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) | first version |  |
+| 30 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9226ba8909ab90cadb65394d28498e2df1b21321/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) | first version |  |

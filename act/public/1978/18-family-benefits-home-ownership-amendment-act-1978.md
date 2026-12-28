@@ -1,6 +1,6 @@
 # Family Benefits (Home Ownership) Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/59b185dae8f508e3cc7220efb117a57b670f7aee/18-family-benefits-home-ownership-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/18-family-benefits-home-ownership-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/efcf010495250f0afb2b01504b22e8ae410e7657/18-family-benefits-home-ownership-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/18-family-benefits-home-ownership-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/18/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01c099d6c1a7e53bf0b8d92203347f1dba3641c1/act/public/1978/18-family-benefits-home-ownership-amendment-act-1978.md) | first version |  |
+| 25 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77cae09c6d866c55bfba3399c2951b97fa21a9be/act/public/1978/18-family-benefits-home-ownership-amendment-act-1978.md) | first version |  |

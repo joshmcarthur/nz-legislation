@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e640901a1214dad30f375d467e31e583ba916004/secondary-legislation/pco-drafted/2001/191-fisheries-order-of-transactions-regulations-2001.md) | first version |  |
+| 11 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f699c05ebf44b61f9bb5fbc5f9caa3a87c96a999/secondary-legislation/pco-drafted/2001/191-fisheries-order-of-transactions-regulations-2001.md) | first version |  |

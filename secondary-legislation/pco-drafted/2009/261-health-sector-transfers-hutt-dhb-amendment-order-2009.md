@@ -1,6 +1,6 @@
 # Health Sector Transfers (Hutt DHB) Amendment Order 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c74561848905d0dd524dbbab6f838ef16d7ebdf3/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/261/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/35139d0c74dc65afd21cda12d5955d7d42bb5e6c/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/261/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/261** · Ended on 1 July 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c74561848905d0dd524dbbab6f838ef16d7ebdf3/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35139d0c74dc65afd21cda12d5955d7d42bb5e6c/261-health-sector-transfers-hutt-dhb-amendment-order-2009.md) | first version |  |

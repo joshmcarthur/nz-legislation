@@ -1,6 +1,6 @@
 # Alcoholism and Drug Addiction Act Commencement Order 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd83bee99598010cfd3242a250185ca9e47c6de6/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/210/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2b01ef61fc66924748ab3b1dfc71ad0a4e75a74c/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/210/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1968/210** · Ended on 21 February 2018. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd83bee99598010cfd3242a250185ca9e47c6de6/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) | first version |  |
+| 21 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b01ef61fc66924748ab3b1dfc71ad0a4e75a74c/210-alcoholism-and-drug-addiction-act-commencement-order-1968.md) | first version |  |

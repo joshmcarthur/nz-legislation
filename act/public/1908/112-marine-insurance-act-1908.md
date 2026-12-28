@@ -6,10 +6,10 @@
 
 ## 3 versions
 
-> There is no text between 4 August 1908 and 3 September 2007. The changes in that time show as one.
+> There is no text between 4 August 1908 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eabdb38347d2134926c48baa1f852e7c4b7c31a1/act/public/1908/112-marine-insurance-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eabdb38347d2134926c48baa1f852e7c4b7c31a1) |  |
-| 3 September 2007 | Marine Insurance Amendment Act 1975<br>Stamp Duties Amendment Act 1960 | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7d95334c66015550fda0a6e3524273db8dc180e/act/public/1908/112-marine-insurance-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b7d95334c66015550fda0a6e3524273db8dc180e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/468d75c00427e74611cd98396094b17a17547e5f..41dbd7072f03b5fa4549ab6a8d4ee5920c62c86b) |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8899dc8908e80d375a603378429ce9e0c52a9363/act/public/1908/112-marine-insurance-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/99f24b0286ad26f38e2ed03bf35f549103d256f3..41dbd7072f03b5fa4549ab6a8d4ee5920c62c86b) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/da2b2d18dc239377e755473cd133254a80da31b2/act/public/1908/112-marine-insurance-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da2b2d18dc239377e755473cd133254a80da31b2) |  |
+| 3 September 2007 | Marine Insurance Amendment Act 1975<br>Stamp Duties Amendment Act 1960 | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdfddf8fe9c84df9710efcc48052df5a0aa5db33/act/public/1908/112-marine-insurance-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fdfddf8fe9c84df9710efcc48052df5a0aa5db33) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95f9a07b7ecf7ef80bf048cbe5404c4905d2a902..6d80cf85da949a64194b46510560bac63fbefa97) |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a3adc63155a0efb15c8f86c2c962f80b47880d8/act/public/1908/112-marine-insurance-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35f235fc14a57299952a111256f11c89016b84f4..6d80cf85da949a64194b46510560bac63fbefa97) |

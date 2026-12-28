@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a736a11a7a14c86deb6b01be35cfe58ce444b30f/secondary-legislation/pco-drafted/2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ae9b204efdecbc5e9dc7f43bf39cd8cb0af799/secondary-legislation/pco-drafted/2017/14-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2017: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7dc633209866d9c1edeace97354b333a4dcfbd4))
-- 1 July 2017: [Building (Registration of Building Consent Authorities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a85334bf05f58f7f678322bea4f8543c38bd40da))
+- 1 July 2017: [Building (Accreditation of Building Consent Authorities) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/399-building-accreditation-of-building-consent-authorities-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df29f12873fcd13b060bc400be3054254531661f))
+- 1 July 2017: [Building (Registration of Building Consent Authorities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cab2fd4cf439772e148eb8b40c1ce0538f1f062c))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8fd5acce31f789703929e6c5feacfc508dc2a5/secondary-legislation/pco-drafted/2015/158-electricity-industry-enforcement-amendment-regulations-2015.md) | first version |  |
+| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7200bbb5ac9e739020425e30f16fa52992c864a/secondary-legislation/pco-drafted/2015/158-electricity-industry-enforcement-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2015: [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cbced694ab1f006d2643dda6a2b2887443f3687))
+- 1 August 2015: [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a62f6a5856ee334deffb8bf0fca5b2207cd34a4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a03f67ac80efb732f722c3b94c81f2ae0c3491b/act/public/1940/16-local-legislation-act-1940.md) | first version |  |
+| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f58f09c153e3a6f1be7317f53a67d8bab61d9649/act/public/1940/16-local-legislation-act-1940.md) | first version |  |

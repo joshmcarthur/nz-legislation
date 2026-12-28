@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 October 1878 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1878 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a47965f871de11ffd35aec6ca5c9408a9d7d14c9/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a47965f871de11ffd35aec6ca5c9408a9d7d14c9) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/025fba537c5aba5695cd310521aede68b6821d0a/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84fd88afb07765b4f0c45179d1a61f4b27a38f98..99444f883e9dfa77b9aa93e063544726a14e9d2e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71b04998fd94625f3386f0c9eae9d689fdb31604/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71b04998fd94625f3386f0c9eae9d689fdb31604) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25b092fc966af0c19222df91e1212c6b23ce787e/act/local/1878/31-timaru-harbour-board-endowment-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ead235ee338c56553cfa02f30e974698d05afa9e..07900c02219d8590adf48a2b8093b84899c0242a) |

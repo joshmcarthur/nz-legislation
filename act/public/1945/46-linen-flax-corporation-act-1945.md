@@ -1,6 +1,6 @@
 # Linen Flax Corporation Act 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2f3d6e52cabf33f9befde85ef78e2eb9d7938e0d/46-linen-flax-corporation-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/46-linen-flax-corporation-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79f8e94c15c627cb83645bb2ded0833f809d9fb7/46-linen-flax-corporation-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/46-linen-flax-corporation-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/46/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2c83a34cb5a6232ef06db13f67db64b0b09d88b/act/public/1945/46-linen-flax-corporation-act-1945.md) | first version |  |
+| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76682537f3409d458d79f05ca3aaf91d1cd62589/act/public/1945/46-linen-flax-corporation-act-1945.md) | first version |  |

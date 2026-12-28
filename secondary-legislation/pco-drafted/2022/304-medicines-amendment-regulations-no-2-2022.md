@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5819bc012499d73530a25855bccaba078c0a0ed/secondary-legislation/pco-drafted/2022/304-medicines-amendment-regulations-no-2-2022.md) | first version |  |
+| 21 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20880d2f4e75074cb3f3c592fe50a8b3e54992ef/secondary-legislation/pco-drafted/2022/304-medicines-amendment-regulations-no-2-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 December 2022: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4073c50b0decc9d7b6251c8a78aafd87e5ac5118))
+- 22 December 2022: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d7cc3754738fa8eb40ad10fe51d0684f5f8d9f2))

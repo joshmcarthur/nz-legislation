@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 17 March 1989 and 1 May 2023. The changes in that time show as one.
+> There is no text between 17 March 1989 and 1 May 2023, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2023 | [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/697babc19028893f5caa8f07b58ae78f42ef212d/secondary-legislation/pco-drafted/1989/64-ombudsmen-rules-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/697babc19028893f5caa8f07b58ae78f42ef212d) |  |
-| 17 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c908caf3b2fcd39479042badb1764b750d4b724/secondary-legislation/pco-drafted/1989/64-ombudsmen-rules-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5c3b40b15402e8cf5910ff941337bcaca2eea9fe..6e6c27b90dca177c4afc876a9e4e30c7f79a373c) |
+| 1 May 2023 | [Oversight of Oranga Tamariki System Act 2022](../../../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fb4e5d92f763ca8902feee14762724e52340a43/secondary-legislation/pco-drafted/1989/64-ombudsmen-rules-1989.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8fb4e5d92f763ca8902feee14762724e52340a43) |  |
+| 17 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26f5af9ecc2469d7d88b9b444269a3611154f269/secondary-legislation/pco-drafted/1989/64-ombudsmen-rules-1989.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25afa6bdfbd5befb0aa5166fd000f1cc7073b7f0..635624bb1827699c1399cfead76b5184f2782f4c) |

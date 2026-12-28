@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96476adc0174d4f1a9526ceb86179856cb27738f/act/private/1960/1-wanganui-orphanage-trust-extension-act-1960.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3d603249a8ad0c6deb5ec0858668d02f5b3226e/act/private/1960/1-wanganui-orphanage-trust-extension-act-1960.md) | first version |  |

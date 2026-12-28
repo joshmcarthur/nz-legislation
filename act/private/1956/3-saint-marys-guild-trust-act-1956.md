@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/783491909f8441d7dd956bdf5ead0361f129d5cf/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | first version |  |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df428f046a977286b1a34760683f1734d3fe6039/act/private/1956/3-saint-marys-guild-trust-act-1956.md) | first version |  |

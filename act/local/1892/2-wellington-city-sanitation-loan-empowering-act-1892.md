@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 8 August 1892 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 August 1892 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f0413216a63895d8cad646ccc5a13b9af8fb871/act/local/1892/2-wellington-city-sanitation-loan-empowering-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f0413216a63895d8cad646ccc5a13b9af8fb871) |  |
-| 8 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d98f4f06789ac7c9d14b0298813a2d35267ba3c3/act/local/1892/2-wellington-city-sanitation-loan-empowering-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0733a263a6a2000a92879342743cfbd1c887286..f5e0c86ea83330678248c089719df88484328b4f) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/345a811e337877ca089fc36ff230e6181eb99285/act/local/1892/2-wellington-city-sanitation-loan-empowering-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/345a811e337877ca089fc36ff230e6181eb99285) |  |
+| 8 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffbd0c56bf1525a152068ac436d63f5badee4e4d/act/local/1892/2-wellington-city-sanitation-loan-empowering-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f30336cbfc033f3e5b427c0a7caf9e3a202e4c0..0f7ee43dbc4db444c2306a80cc1b6ee2195bc964) |

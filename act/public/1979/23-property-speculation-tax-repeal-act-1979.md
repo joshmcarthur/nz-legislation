@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2487842652046c8a2105f0005e745a8c57a5ef74/act/public/1979/23-property-speculation-tax-repeal-act-1979.md) | first version |  |
+| 1 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7772b7941382d860bbb8604a6ab35654b6d93f30/act/public/1979/23-property-speculation-tax-repeal-act-1979.md) | first version |  |

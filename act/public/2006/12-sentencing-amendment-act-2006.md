@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 9 April 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 9 April 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b8f6d7e5d9d93b0aa4c6f91325273f6addf63a0/act/public/2006/12-sentencing-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5b8f6d7e5d9d93b0aa4c6f91325273f6addf63a0) |  |
-| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb16658c4a08869ad44386841029d164e70fdb40/act/public/2006/12-sentencing-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/653fcd9abe06f34c365b0b016661531bd8a85214..a6c61b9e4d5713c4aebbb65f920f9e318729efb0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2d7f1d30a24c2a421365d735ddc2921e9a40477/act/public/2006/12-sentencing-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2d7f1d30a24c2a421365d735ddc2921e9a40477) |  |
+| 9 April 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/967d21464b0389134c046a76bdbe35e15b19745a/act/public/2006/12-sentencing-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa77cbbeda8389ae0b7f263f173284e7b2a892fd..2c4f430e7bcb8aeb8fe2cd51999e8700f83b5463) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1960088398f6b86a366f92b357aa42d65ad8acea))
+- 3 September 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f361cbc36c53bc0eaa9bd27a95f3177c42672d1))

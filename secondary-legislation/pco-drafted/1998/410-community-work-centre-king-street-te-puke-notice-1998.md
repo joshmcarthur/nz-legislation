@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1bad937e5ea30347bc8a2623597e82f241ff48b/secondary-legislation/pco-drafted/1998/410-community-work-centre-king-street-te-puke-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f35bff670891e1b1aee93f8ab99961f55a73bb69/secondary-legislation/pco-drafted/1998/410-community-work-centre-king-street-te-puke-notice-1998.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3a00bcc96ebe0325e4231e791690f9c230aa08a/secondary-legislation/pco-drafted/1995/288-high-court-amendment-rules-no-3-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2a62488ea465a66d2bedfdedeece7b6e0b4064a/secondary-legislation/pco-drafted/1995/288-high-court-amendment-rules-no-3-1995.md) | first version |  |

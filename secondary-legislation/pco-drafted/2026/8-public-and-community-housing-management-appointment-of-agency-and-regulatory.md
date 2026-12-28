@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09b30050b30cf6abf9a51cdbf95b5bac5087c457/secondary-legislation/pco-drafted/2026/8-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0dd2091ee955270b165aba65c1d903488c949a8/secondary-legislation/pco-drafted/2026/8-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | first version |  |

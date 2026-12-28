@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99645ef8ff7a3a093b1e3e44d2db383b236f89b5/secondary-legislation/pco-drafted/1993/108-energy-companies-tasman-energy-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18180cdccb35e52b6538cf6c777e285a57e9b508/secondary-legislation/pco-drafted/1993/108-energy-companies-tasman-energy-limited-vesting-order-1993.md) | first version |  |

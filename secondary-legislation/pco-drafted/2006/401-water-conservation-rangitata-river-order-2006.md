@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c754edc4f1f7f15b05667810ae5060480e553bc/secondary-legislation/pco-drafted/2006/401-water-conservation-rangitata-river-order-2006.md) | first version |  |
+| 19 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b148fb279b80f6ca3c4dafe07642440727d5e409/secondary-legislation/pco-drafted/2006/401-water-conservation-rangitata-river-order-2006.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/961602b09b83798b620ced5fc7756b217a164197/secondary-legislation/pco-drafted/2007/144-registered-architects-amendment-rules-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4e02e0aa323e0cab1c7b5804488611e5c53d8a8/secondary-legislation/pco-drafted/2007/144-registered-architects-amendment-rules-2007.md) | first version |  |

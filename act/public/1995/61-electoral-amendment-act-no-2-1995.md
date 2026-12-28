@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 6 December 1995 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 December 1995 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fddb2dac1a771fccb0c8550e966a4bbbcf83b6c4/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fddb2dac1a771fccb0c8550e966a4bbbcf83b6c4) |  |
-| 6 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e3c69fa4fca68c80a1a60c35b6b0be227862b3e/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b390c7971d8bf4b2c21a0cea916866851bd13346..cb0e1ccb3db0a45c514add8a1e8da82978ee469a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d65213eb0f57e079efa95aaa8698dbb020ade1e/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d65213eb0f57e079efa95aaa8698dbb020ade1e) |  |
+| 6 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee91a2fd6b79e6a7012bc6720e03d1da77bc3ae1/act/public/1995/61-electoral-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bacb9a40547c275629bd1e3d87d29e89db04555..db91c57538a83fe56937de406456f09a4c271522) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ee3368ebae6acf7567e4061db01abc3b5c4b6af))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2e1b4f34cdf58a72ab3d37a810b0030052edf3))

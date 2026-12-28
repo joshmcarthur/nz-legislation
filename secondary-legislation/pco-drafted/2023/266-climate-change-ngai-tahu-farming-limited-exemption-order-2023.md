@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55cf8bf7b9504cd7b08083fc0f1c6c3ab4fde847/secondary-legislation/pco-drafted/2023/266-climate-change-ngai-tahu-farming-limited-exemption-order-2023.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eede2ab63cbd0ac9b3ba5d022643b2809b39888/secondary-legislation/pco-drafted/2023/266-climate-change-ngai-tahu-farming-limited-exemption-order-2023.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c02cda78823aebc433c37e4789ef99bac3430f40/secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md) | first version |  |
+| 29 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11ce519459fcf50a03a7c7f6dc1d31a412c2b459/secondary-legislation/pco-drafted/2010/446-insurance-prudential-supervision-act-commencement-order-no-2-2010.md) | first version |  |

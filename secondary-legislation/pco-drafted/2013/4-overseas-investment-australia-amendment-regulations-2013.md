@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4817b143a789b4107320ff9964a38eab368e8c2c/secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md) | first version |  |
+| 4 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/980073f05ea084ee4be9d7dc484bf9775bb51692/secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2013: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1643d93d56adf4cf7f9fa72d4f1ba3f30036858))
+- 1 March 2013: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/360fc73f1f85e14e1bc8c9a4ea9caeb2633d1f68))

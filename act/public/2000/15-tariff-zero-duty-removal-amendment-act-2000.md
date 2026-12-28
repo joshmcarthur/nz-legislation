@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 May 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 May 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2fa85c3d39060e95a25b7de97f603a0aed5dd68/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e2fa85c3d39060e95a25b7de97f603a0aed5dd68) |  |
-| 24 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9f53999d6001c5318819f2f5cabe43ba6eaad2/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6400cf19cc5e1042cf28fe45abb4d83768d96db9..f1946f00e21f6b2dc420fe338ca6a73751423f1a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80fd45a3c7058c5055220d027ea8f368f0084ef6/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80fd45a3c7058c5055220d027ea8f368f0084ef6) |  |
+| 24 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24efc7f865037b7553d19ad8162a2c85a1371d44/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77de7f037ccdf519e53311797bb09ea801bdfe69..b111ef69cd5b6476c31af138f36810f2dbc3477d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7665de7078a3c5147d497c9a1baab0e0257d83a7))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/588024afe29ef29cd8514d722841722ee1fd76c8))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2291c9f1b628944e4a951b80e645ab5aecdf81c2/secondary-legislation/pco-drafted/2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md) | first version |  |
+| 27 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0a9363990271b0de6d55cc0fb979d1691525623/secondary-legislation/pco-drafted/2011/233-land-transport-offences-and-penalties-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2011: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d94fa509f22adbd84e44168515f087f8794fd03))
+- 1 August 2011: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8d56f73cca62345041c2a5aaac2eaafaccd9034))

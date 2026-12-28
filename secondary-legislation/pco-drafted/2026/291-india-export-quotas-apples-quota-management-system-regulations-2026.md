@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1461879c9480d697b2bb57a856327107008b7996/secondary-legislation/pco-drafted/2026/291-india-export-quotas-apples-quota-management-system-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b550a8113b227918962787925a5c21cc69172b62/secondary-legislation/pco-drafted/2026/291-india-export-quotas-apples-quota-management-system-regulations-2026.md) | first version |  |

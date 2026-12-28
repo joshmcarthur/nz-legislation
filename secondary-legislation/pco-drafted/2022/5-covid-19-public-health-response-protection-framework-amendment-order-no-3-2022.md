@@ -1,6 +1,6 @@
 # COVID-19 Public Health Response (Protection Framework) Amendment Order (No 3) 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/85c71d60f78b625ab603855c5ad1badc3c15fe65/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8fdec9f111b2e519f045bd9f8a04d80191b8823e/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/5/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/5** · Ended on 12 September 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85c71d60f78b625ab603855c5ad1badc3c15fe65/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) | first version |  |
+| 12 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fdec9f111b2e519f045bd9f8a04d80191b8823e/5-covid-19-public-health-response-protection-framework-amendment-order-no-3-2022.md) | first version |  |

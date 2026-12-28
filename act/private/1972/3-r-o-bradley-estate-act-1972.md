@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b06a34d97ff40118952becde4f04f1141e635094/act/private/1972/3-r-o-bradley-estate-act-1972.md) | first version |  |
+| 1 January 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/236440829c39b597fc99fe8369f7a3eb97869559/act/private/1972/3-r-o-bradley-estate-act-1972.md) | first version |  |

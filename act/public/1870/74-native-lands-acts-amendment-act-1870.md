@@ -1,6 +1,6 @@
 # Native Lands Acts Amendment Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a672ca88625342f5fb9b004a5ce5f3606b308aa7/74-native-lands-acts-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/74-native-lands-acts-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1d449592a33b65d1823c3b1e339127978a0d639f/74-native-lands-acts-amendment-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/74-native-lands-acts-amendment-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/74/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bed3bc91743779b12ac9e931437c6fb6251e839/act/public/1870/74-native-lands-acts-amendment-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d35aaead56bf247c672a5a3618eecd329000bfa/act/public/1870/74-native-lands-acts-amendment-act-1870.md) | first version |  |

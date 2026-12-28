@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1f8380ff310ca5564c898b518284eff53d22c98/secondary-legislation/pco-drafted/2012/118-building-societies-amendment-regulations-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e94d7939ed6be2f4a5321134ff426306c7d16258/secondary-legislation/pco-drafted/2012/118-building-societies-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Building Societies Regulations 1989](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77e0e034960994b69fd96fa1394d2145aceb9ced))
+- 1 August 2012: [Building Societies Regulations 1989](../../../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37c8a2f052d41141b3a6a4ddaf6524eaa4507511))

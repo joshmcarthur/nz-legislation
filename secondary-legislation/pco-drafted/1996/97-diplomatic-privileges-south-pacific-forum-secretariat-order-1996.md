@@ -1,6 +1,6 @@
 # Diplomatic Privileges (South Pacific Forum Secretariat) Order 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/493511a177410fb6fc1f4a0ff648f5feda4b4c82/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/633109bbf14349735b2a10e78a664d161173b261/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/97/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1996/97** · Ended on 15 November 2007. Not on `main` · Ministry of Foreign Affairs
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/493511a177410fb6fc1f4a0ff648f5feda4b4c82/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) | first version |  |
+| 15 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/633109bbf14349735b2a10e78a664d161173b261/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) | first version |  |

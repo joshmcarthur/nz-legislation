@@ -1,6 +1,6 @@
 # Electricity Operators Act 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/efd430a19e3f3f84af3aed2d8025b898162c4ba0/109-electricity-operators-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/109-electricity-operators-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/109/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1768be2a616035af439c41f9c6d85b5b4cc1704f/109-electricity-operators-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/109-electricity-operators-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/109/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 109** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77ff5d87dc5962dba1f23b09db82e8ebfca16110/act/public/1987/109-electricity-operators-act-1987.md) | first version |  |
+| 29 June 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c037b785254875b642e82c0830f572642cbb189b/act/public/1987/109-electricity-operators-act-1987.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Manapouri - Te Anau Development Act 1963](../../../act/public/1963/23-manapouri-te-anau-development-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/854793e4db5c996623d8a54188e900cf12d1a082))
+- 25 January 2005: [Manapouri - Te Anau Development Act 1963](../../../act/public/1963/23-manapouri-te-anau-development-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/931cb7dd5aa633e3813bdbd4c69fcdf0fc2610c9))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97cec444f9d5ba394bc8b6ed40fe3097c6213f0c/secondary-legislation/pco-drafted/2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md) | first version |  |
+| 15 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98e8122e6c4cb42ada3cf9d0ee6d6585db5011e3/secondary-legislation/pco-drafted/2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 September 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c9d0f64e2ed503e147ae780569d5ac77dbecace))
-- 1 September 2011: [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006](../../../secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8b00b046789774f5757d238ac79d28538dfa736))
+- 1 September 2011: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd8f6dea04959cdde0a881e0837dfdf06121bef9))
+- 1 September 2011: [Customs and Excise (Rules of Origin for Australian Goods) Amendment Regulations 2006](../../../secondary-legislation/pco-drafted/2006/397-customs-and-excise-rules-of-origin-for-australian-goods-amendment-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a095351dfcff2c01698cae4106ecaab597b2d305))

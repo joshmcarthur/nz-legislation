@@ -1,6 +1,6 @@
 # Provincial Lawsuits Act 1868
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/20ab19c857cef9ab30d219844e5273742f87fd5c/31-provincial-lawsuits-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/31-provincial-lawsuits-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e6ce7434690dce68b24ffa36ee6a25a445a97d7/31-provincial-lawsuits-act-1868.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1868/31-provincial-lawsuits-act-1868.md) · [Official version](https://www.legislation.govt.nz/act/public/1868/31/en/latest/) · [All legislation](../../../README.md)
 
 **1868 No 31** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8740b2a140aabd9dca98d932805b945ab8a833a/act/public/1868/31-provincial-lawsuits-act-1868.md) | first version |  |
+| 16 October 1868 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a11a8076239f4cf15d94ccb72d89eae8674945d6/act/public/1868/31-provincial-lawsuits-act-1868.md) | first version |  |

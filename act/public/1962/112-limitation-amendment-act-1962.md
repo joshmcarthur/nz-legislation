@@ -1,6 +1,6 @@
 # Limitation Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f97d89d1d34e70d215489d9d6dfddb48c41571b1/112-limitation-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/112-limitation-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/112/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd632109aa6b2604009f9653918b28f4f92a90b5/112-limitation-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/112-limitation-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/112/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 112** · Ended on 1 January 2011. Not on `main` · Department of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f97d89d1d34e70d215489d9d6dfddb48c41571b1/112-limitation-amendment-act-1962.md) | first version |  |
+| 1 January 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd632109aa6b2604009f9653918b28f4f92a90b5/112-limitation-amendment-act-1962.md) | first version |  |

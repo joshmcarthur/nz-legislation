@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e28e6c61efbb81b6c48f98234be5508d361bde5/secondary-legislation/pco-drafted/2004/186-injury-prevention-rehabilitation-and-compensation-indexation-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b73796300c6a12a5b2360dd4885e3f1e5b24d80d/secondary-legislation/pco-drafted/2004/186-injury-prevention-rehabilitation-and-compensation-indexation-amendment.md) | first version |  |

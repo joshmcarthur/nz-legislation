@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93c7cf333e7d9eba67d381210b227e48451af1ba/secondary-legislation/pco-drafted/2010/168-reserve-bank-of-new-zealand-amendment-act-2008-commencement-order-2010.md) | first version |  |
+| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/364a485e7ee0230f7fe5919dc55d7c82cc014e44/secondary-legislation/pco-drafted/2010/168-reserve-bank-of-new-zealand-amendment-act-2008-commencement-order-2010.md) | first version |  |

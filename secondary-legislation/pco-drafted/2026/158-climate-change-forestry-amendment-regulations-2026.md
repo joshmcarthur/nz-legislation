@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e498e5316c952355d7da328c99dbee1acd2344a/secondary-legislation/pco-drafted/2026/158-climate-change-forestry-amendment-regulations-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adb0ff93e3f512d290bc49cc0fac6b0cd7b7c89a/secondary-legislation/pco-drafted/2026/158-climate-change-forestry-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Climate Change (Forestry) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c80bf25e814b7e6a15e7aade1588bc320533a7c7))
+- 1 July 2026: [Climate Change (Forestry) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/266-climate-change-forestry-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/189d71a91ce4cb7bb13c567aa17f342e23113d1e))

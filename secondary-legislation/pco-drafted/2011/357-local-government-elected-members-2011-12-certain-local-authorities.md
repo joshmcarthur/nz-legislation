@@ -1,6 +1,6 @@
 # Local Government Elected Members (2011/12) (Certain Local Authorities) Determination 2011 Amendment Determination 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40798c52a25e0c3de4017c316bae5cff4d947901/357-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/357/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3dfd38581385a47d02574f7fbca165104532c74f/357-local-government-elected-members-2011-12-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/357-local-government-elected-members-2011-12-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/357/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/357** · Ended on 1 July 2012. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40798c52a25e0c3de4017c316bae5cff4d947901/357-local-government-elected-members-2011-12-certain-local-authorities.md) | first version |  |
+| 1 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dfd38581385a47d02574f7fbca165104532c74f/357-local-government-elected-members-2011-12-certain-local-authorities.md) | first version |  |

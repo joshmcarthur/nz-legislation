@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ee11068d6efc499b70670136439bf7fc57c8d20/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | first version |  |
+| 5 March 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eacc78e8c238bc8a0888c4ce1cae2b826ab305e/act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | first version |  |

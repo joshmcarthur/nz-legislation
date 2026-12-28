@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11ef9413050ac91064fb64e197988203e48b86e2/secondary-legislation/pco-drafted/2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2139819872ace426141f39e634d0d503faa5c1d2/secondary-legislation/pco-drafted/2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md) | first version |  |

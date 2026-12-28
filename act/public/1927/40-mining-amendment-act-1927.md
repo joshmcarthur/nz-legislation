@@ -1,6 +1,6 @@
 # Mining Amendment Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ccf07d27e7708377dfe7a7287ec561beb4bf4f10/40-mining-amendment-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/40-mining-amendment-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e824e59974fecf5f73bf219f00289ddd49ceb90d/40-mining-amendment-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1927/40-mining-amendment-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/public/1927/40/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 40** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3569339bf0a32fc7f0e122b6308cecec281f8a49/act/public/1927/40-mining-amendment-act-1927.md) | first version |  |
+| 11 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19dea61ab6c5b8ef1580eab023e0ef61c0e93eda/act/public/1927/40-mining-amendment-act-1927.md) | first version |  |

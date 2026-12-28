@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6f834ba0c342795c68540dc80c27bb04b2e2d86/act/local/1966/16-timaru-harbour-board-loan-and-empowering-act-1966.md) | first version |  |
+| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ae1d852a399d24a561f3e41b1f2a37c7ae222e/act/local/1966/16-timaru-harbour-board-loan-and-empowering-act-1966.md) | first version |  |

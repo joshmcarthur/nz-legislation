@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5561379807ca65dcd55e618c9e2914ca7e05469/act/private/1990/3-a-e-thorpe-limited-act-1990.md) | first version |  |
+| 8 September 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3291bf16860490337be90041a529cbc48908a5bf/act/private/1990/3-a-e-thorpe-limited-act-1990.md) | first version |  |

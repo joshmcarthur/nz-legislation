@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1609028b1e38abd07654cf280ea57e0a3c1ee7b7/secondary-legislation/pco-drafted/2014/232-fisheries-notification-of-motupohue-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |
+| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7379f28b9207f746c21528fe4c2d3a4232e3d0a/secondary-legislation/pco-drafted/2014/232-fisheries-notification-of-motupohue-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |

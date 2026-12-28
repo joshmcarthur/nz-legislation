@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b310ac72be1a2f2d1a09060f550f30292e22ef4/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | first version |  |
+| 1 March 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81053121d03cf4f05061120879c0825f77a0d9b2/act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/698472c16d54a1e5761ad5a8065f2f1bbec389d3))
+- 3 September 2007: [Trustee Companies Act 1967](../../../act/public/1967/35-trustee-companies-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c22022b5d034bf54c1ad666e63577b3dec7d8dc2))

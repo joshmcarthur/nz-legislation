@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e801c4f8f46ce2124f228ee8e9d6bd7d7de0936/secondary-legislation/pco-drafted/2011/385-customs-and-excise-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cb0cfc5de6c03d75c27c5bb378cb8d722f0858f/secondary-legislation/pco-drafted/2011/385-customs-and-excise-amendment-act-2011-commencement-order-2011.md) | first version |  |

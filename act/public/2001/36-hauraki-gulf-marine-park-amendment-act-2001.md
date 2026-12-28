@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 15 June 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 15 June 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd320fabb65390f23269d2878072c91051016d3e/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd320fabb65390f23269d2878072c91051016d3e) |  |
-| 15 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d177299ea4444b3d3408b3d291ae482033708212/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f7c9afa9554300593e072dfc157f190f1186e5a1..460ff4a57e616a1220d7c7500151dff3a2aed3f0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/734ea85e0fe07bb7946b631a7797c02800bb9c41/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/734ea85e0fe07bb7946b631a7797c02800bb9c41) |  |
+| 15 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bef0526021a1ec30c8125470280082502f0007a4/act/public/2001/36-hauraki-gulf-marine-park-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/893659b7818d328af25156efdb74ecc8a016b818..c87c7264fc887c54ee9c842439e10ce8d0a28dbc) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8dbe6b9877b4b83134da87847af7a124adf48c3a))
+- 3 September 2007: [Hauraki Gulf Marine Park Act 2000](../../../act/public/2000/1-hauraki-gulf-marine-park-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6057a561416f567b601452d93e315eb6dba122ed))

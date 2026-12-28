@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/457aa6b08871fbfac0189f1d5333f17a3486d575/secondary-legislation/pco-drafted/2016/140-medicines-designated-prescriberregistered-nurses-regulations-2016.md) | first version |  |
+| 20 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4eba9af7b2bdfe7e33f5a41f81056ef594466385/secondary-legislation/pco-drafted/2016/140-medicines-designated-prescriberregistered-nurses-regulations-2016.md) | first version |  |

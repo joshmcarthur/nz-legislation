@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 August 1875 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 August 1875 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f0839e3a70852d1571b2bd9ef6f50931b1e48a5/act/public/1875/7-otago-university-site-exchange-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f0839e3a70852d1571b2bd9ef6f50931b1e48a5) |  |
-| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89bb32b936b82364f13595b4b8f8d4326f6427b3/act/public/1875/7-otago-university-site-exchange-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bb8e55686825f095365623eb8af3e6546ab7b3a8..65dcc585957a35addaf044cc0af9efa1fee28456) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1317b3ae99e6a78bb57571a45d1d7e285a2e1de7/act/public/1875/7-otago-university-site-exchange-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1317b3ae99e6a78bb57571a45d1d7e285a2e1de7) |  |
+| 28 August 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd962d264342cda4243c624b086e6fb5c0335aab/act/public/1875/7-otago-university-site-exchange-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3988780a4fbb663425da6b2d59088fa179395c36..c190052f4d594ba8bf617da53a00bbb2c0ab3de2) |

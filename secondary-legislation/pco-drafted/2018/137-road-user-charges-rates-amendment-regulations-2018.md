@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd305371be57faad0132f8cc9a91dae84b3c6033/secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd305371be57faad0132f8cc9a91dae84b3c6033) |  |
-| 16 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b981c8743157554823722aadd9c68609e37faf60/secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6aca4b757bb120ba182e6323300f9b1cccd98a5f..64174e3abe98e4bf81045567b30bdfc15515cce0) |
+| 20 December 2019 | [Subordinate Legislation Confirmation Act 2019](../../../act/public/2019/82-subordinate-legislation-confirmation-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8626bc387a07e3cce0c91e78b2ca03755fe4cac7/secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8626bc387a07e3cce0c91e78b2ca03755fe4cac7) |  |
+| 16 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06bcfc013706cbc6a3b6fd2d84fc197468590a58/secondary-legislation/pco-drafted/2018/137-road-user-charges-rates-amendment-regulations-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e63bc2b034a026f47a80f26f632e09773906a516..8162e600717fa60df1beb646964ecab791ae2a23) |
 
 ## What this law changed (1)
 
-- 1 October 2018: [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8bb2622e6adb98e9a8060b5e4ce3847da0be648))
+- 1 October 2018: [Road User Charges (Rates) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3af74a005e66e8edd595f5a3fa283b94a094093f))

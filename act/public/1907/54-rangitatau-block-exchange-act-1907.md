@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 November 1907 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 November 1907 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Land Act 1948](../../../act/public/1948/64-land-act-1948.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cb92071803f1016d3098f9d6314e96613f8722c/act/public/1907/54-rangitatau-block-exchange-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9cb92071803f1016d3098f9d6314e96613f8722c) |  |
-| 20 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e86596344ad7580ca03da7e0fb902573356d768/act/public/1907/54-rangitatau-block-exchange-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/325f682ad63b3f327b028998a6841e65c9e700fa..7497c68b9f1303b7fed502e18696a0b4ecb825f3) |
+| 3 September 2007 | [Land Act 1948](../../../act/public/1948/64-land-act-1948.md)<br>[Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb7e178778e970fde34bc8cdebea87f92f6e0ee/act/public/1907/54-rangitatau-block-exchange-act-1907.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bcb7e178778e970fde34bc8cdebea87f92f6e0ee) |  |
+| 20 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa234d67ea2aca8c3e2cf67dd43b19ea95112216/act/public/1907/54-rangitatau-block-exchange-act-1907.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29407d7bf49d31f210a96f9c72eed1f7cebc6246..308d0ba1efece752cfc93abb079c7acaf5132113) |

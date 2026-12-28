@@ -1,6 +1,6 @@
 # Napier Harbour Board Loans Enabling Act 1918 Extension Act 1927
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4acaa1e9cab35760917039a3bf160fd10e9f40c3/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/db6377a7596a7fed0bca7f654e1982f416626b9f/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1927/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) · [Official version](https://www.legislation.govt.nz/act/local/1927/8/en/latest/) · [All legislation](../../../README.md)
 
 **1927 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76767f611774a41b714e04398a12bb1c801f0818/act/local/1927/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) | first version |  |
+| 21 October 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1994c220861fee35b79b1d5be150606e107b43b6/act/local/1927/8-napier-harbour-board-loans-enabling-act-1918-extension-act-1927.md) | first version |  |

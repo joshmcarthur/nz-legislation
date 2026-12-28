@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93ccf8ce0ce369c6ac0fb2cd5f0569a61926a453/secondary-legislation/pco-drafted/2025/143-health-hairdressers-regulations-revocation-order-2025.md) | first version |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c99bb2411e3519d9dba6049c5a386ab4f6b365d/secondary-legislation/pco-drafted/2025/143-health-hairdressers-regulations-revocation-order-2025.md) | first version |  |

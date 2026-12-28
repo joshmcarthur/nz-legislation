@@ -1,6 +1,6 @@
 # Medicines (Deferral of Expiry of Part 7A) Order 2006
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/352ab1c79a16ebefcf7ea01290a49cb2d913479c/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/348/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6d10d4509f974022cbc7f41d2c59f2c8524be3d4/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/348/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2006/348** · Ended on 16 October 2008. Not on `main` · Ministry of Health
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/352ab1c79a16ebefcf7ea01290a49cb2d913479c/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) | first version |  |
+| 16 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d10d4509f974022cbc7f41d2c59f2c8524be3d4/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/789419d76cf176fb32df47afcc464c2d2abd1bff))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2191d369d089af72db77957d7ee51e9635f3e1))

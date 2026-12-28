@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/422ed4fceb196028cf377eb1d70142e9c7f63755/secondary-legislation/pco-drafted/2018/201-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
+| 15 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58c46fd98d1aea2bd13ee97b48bff4ccdf4cf850/secondary-legislation/pco-drafted/2018/201-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 November 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0881a39972c0d5877ed5c54a242346ab2f42b7f0))
-- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eabb14511b0cf70533c98b7c9ae0f4936aef8fed))
+- 15 November 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c5778db298aa37713dd58acfc1cdf6a964714f4))
+- 1 August 2019: [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf88a68afd61d2b518476086273c446c43b3e20))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6e6f10b8946cab0e17ed3be9484f90905f904cb/secondary-legislation/pco-drafted/1995/187-status-of-children-fees-regulations-1995.md) | first version |  |
+| 3 October 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/498abdd08b4632f61225f9f90c867c931c89e6dc/secondary-legislation/pco-drafted/1995/187-status-of-children-fees-regulations-1995.md) | first version |  |

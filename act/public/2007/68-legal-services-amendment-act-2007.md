@@ -1,6 +1,6 @@
 # Legal Services Amendment Act 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d2e28491610d8817d16eea5faf0b5642815b3fd5/68-legal-services-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/68-legal-services-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/88bdf3a138c85fd90d5db708ff01d5127d315cf8/68-legal-services-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/68-legal-services-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/68/en/latest/) · [All legislation](../../../README.md)
 
 **2007 No 68** · Ended on 1 July 2011. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2e28491610d8817d16eea5faf0b5642815b3fd5/68-legal-services-amendment-act-2007.md) | first version |  |
+| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88bdf3a138c85fd90d5db708ff01d5127d315cf8/68-legal-services-amendment-act-2007.md) | first version |  |

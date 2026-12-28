@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3445d7853ee163a057b466400eeed2c0700a1ce/secondary-legislation/pco-drafted/1988/215-reciprocal-enforcement-of-judgments-tonga-order-1988.md) | first version |  |
+| 23 September 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/540ff3d5f2f1a90dc47ff0dba1be13082ab5527f/secondary-legislation/pco-drafted/1988/215-reciprocal-enforcement-of-judgments-tonga-order-1988.md) | first version |  |

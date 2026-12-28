@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 13 November 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 13 November 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/138d4cccc8a71f09447ac26a248e1bcd419e3474/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/138d4cccc8a71f09447ac26a248e1bcd419e3474) |  |
-| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ed20a317168c344741a3c3ca78b627bb753cf2d/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1e9574abec46f9cfbbabdca57cee836a8139e45e..414526a2582490f469c59176ccf9437ce4e5861c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2fbf14a37194a04552bb123df06c18bb3218d85/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d2fbf14a37194a04552bb123df06c18bb3218d85) |  |
+| 13 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700e4356c5ea9962c602699a9ead9fa4a838b282/act/public/2001/91-employment-relations-validation-of-union-registration-and-other-matters.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0d7b6fc8b1e231c92703fa9fd1b1e5b674d1001e..f05b376292b7f4cc6b2df4f3909de2375da3ebad) |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fab1560a2faae669b538e4979d3445753e4599f))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))

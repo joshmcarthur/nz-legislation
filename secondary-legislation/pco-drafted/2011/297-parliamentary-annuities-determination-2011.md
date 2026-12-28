@@ -1,6 +1,6 @@
 # Parliamentary Annuities Determination 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62640b3cfff6cb7f7d967753578714d26524e2b4/297-parliamentary-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/297/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/22cfd9c5b8181179072a201839cf86fd276a671f/297-parliamentary-annuities-determination-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/297/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/297** · Ended on 4 May 2012. Not on `main` · Remuneration Authority
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62640b3cfff6cb7f7d967753578714d26524e2b4/297-parliamentary-annuities-determination-2011.md) | first version |  |
+| 4 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22cfd9c5b8181179072a201839cf86fd276a671f/297-parliamentary-annuities-determination-2011.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 January 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aed92631d38afe06ad9ce34e7ebe4301531ef1f2/secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md) | first version |  |
+| 28 January 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4e4deb9561ffac2e417c1d4f440e51a929f6130/secondary-legislation/pco-drafted/2020/1-infectious-and-notifiable-diseases-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 January 2020: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5f5c4cec05b15870b97484f42b93ebf6bfc33b9))
+- 30 January 2020: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9427405701e245b347e9da217b0eb1b1e5449f24))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86e41289e995766c98590f0b13d31c8fc36506de/secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md) | first version |  |
+| 8 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a9f16e45eeb287691dd53f0d782329e67e8dfa3/secondary-legislation/pco-drafted/2021/177-public-finance-crown-regional-holdings-limited-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 August 2021: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6285af0a934bb8a4a2602b33c85453e5327fc21c))
+- 5 August 2021: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba32c733f4723b1a485405812f246ecbe907d752))

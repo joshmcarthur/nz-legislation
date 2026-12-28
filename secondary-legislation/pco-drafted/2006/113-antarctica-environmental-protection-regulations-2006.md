@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77bbb364f2ef7780c1aecf854899884f58969a5f/secondary-legislation/pco-drafted/2006/113-antarctica-environmental-protection-regulations-2006.md) | first version |  |
+| 20 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5604d8b0e333197fa30971ea9b9a2813a447d376/secondary-legislation/pco-drafted/2006/113-antarctica-environmental-protection-regulations-2006.md) | first version |  |

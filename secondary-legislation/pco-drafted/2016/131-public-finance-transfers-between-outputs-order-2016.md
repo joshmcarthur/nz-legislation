@@ -1,6 +1,6 @@
 # Public Finance (Transfers Between Outputs) Order 2016
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/49772bf1020f1d36802dfcf7ffecce9cf52a2ae3/131-public-finance-transfers-between-outputs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/131/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c5db3dab56ad1a06632a02ce5e9bd7e82f457c21/131-public-finance-transfers-between-outputs-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/131/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2016/131** · Ended on 30 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49772bf1020f1d36802dfcf7ffecce9cf52a2ae3/131-public-finance-transfers-between-outputs-order-2016.md) | first version |  |
+| 30 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5db3dab56ad1a06632a02ce5e9bd7e82f457c21/131-public-finance-transfers-between-outputs-order-2016.md) | first version |  |

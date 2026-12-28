@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02a6d7ad6586e584730b537da772e7e2d7b2d0d5/act/public/2022/21-retail-payment-system-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02a6d7ad6586e584730b537da772e7e2d7b2d0d5) |  |
-| 13 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87be4cb92032146bfe4e95501c2c54417e7c09db/act/public/2022/21-retail-payment-system-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/134932bdfab4558bbcd247a5e97a8419acb17ae9..3901ddb1233bf1003a9c0b6ab5c3e30d34be27c8) |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25cc925eb87e9eff6724526f2de9ea87075e8fd2/act/public/2022/21-retail-payment-system-act-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/25cc925eb87e9eff6724526f2de9ea87075e8fd2) |  |
+| 13 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9929709a106948cc80ac47a083bd5c7afe056653/act/public/2022/21-retail-payment-system-act-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c62b2b1a5a1c4bac22439610aed2ba3416170cc..0d103f838c6f48b355ce1d7e18e53afe15c39a53) |

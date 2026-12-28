@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ddae7851bbb573967786538a41553c08ea53c92/secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md) | first version |  |
+| 29 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e0ef2fe17dce44fb7bc684d84d2408b98dd4a5f/secondary-legislation/pco-drafted/1994/309-copyright-border-protection-regulations-1994.md) | first version |  |

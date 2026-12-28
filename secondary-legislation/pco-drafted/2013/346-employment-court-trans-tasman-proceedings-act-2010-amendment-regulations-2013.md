@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/515f7dece55f9b5b27a076bf93c31eac517b901d/secondary-legislation/pco-drafted/2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1366dc17b6df3f93be69c89784d33fc1945e872e/secondary-legislation/pco-drafted/2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 October 2013: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/141f4bcbba4217a9960a073fce84049d5eef3e10))
+- 11 October 2013: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebe4a1a120841c83e59b1c3830312dfafc84dc5e))

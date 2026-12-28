@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 14 April 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 April 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2706eb84b02a2c68fff9ccb17696ce039b39dcaa/act/public/2005/31-building-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2706eb84b02a2c68fff9ccb17696ce039b39dcaa) |  |
-| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac7b2022663d9a2343790f7d3de783bd69358d98/act/public/2005/31-building-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ada297195098c16f0a38b2a70d2026ce9c040d0..e4bcd16796e53da7919dc7fe944df55326038554) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc539b4cbf16a3bc68b91cbb27f32c77313441d/act/public/2005/31-building-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cfc539b4cbf16a3bc68b91cbb27f32c77313441d) |  |
+| 14 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04302f6a4e9060bb70ac83bb586d3ce244dcc867/act/public/2005/31-building-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba3e29617bb3cef07cb7c0898732218ceec841de..3485307a05c40f49d965149b1b7c3279dc1b5013) |
 
 ## What this law changed (2)
 
-- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e9aad0d3b3d7ac4faf4c85382790f48cddb6cf80))
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc4bfc69c2deffde4d8ef689ef14eb32107c4dee))
+- 29 August 2007: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8b1ea4bb089974bfc2cb10868495e483fd520c53))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))

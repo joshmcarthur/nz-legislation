@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/808651ffa474bcc9c42236dcff733e9df79dcafc/secondary-legislation/pco-drafted/2011/320-climate-change-response-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1e9f6412479951a94259c3cca79a4d6291e69dc/secondary-legislation/pco-drafted/2011/320-climate-change-response-amendment-act-2011-commencement-order-2011.md) | first version |  |

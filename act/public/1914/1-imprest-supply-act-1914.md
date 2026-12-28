@@ -1,6 +1,6 @@
 # Imprest Supply Act 1914
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6cf3b90d22ec49a93f03924fc326895d06394d3/1-imprest-supply-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/1-imprest-supply-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3ad32adca970c028858973446d0461f06eae4c7/1-imprest-supply-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/1-imprest-supply-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/1/en/latest/) · [All legislation](../../../README.md)
 
 **1914 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6531f5870999cdbff82894789f62a0cc40700a29/act/public/1914/1-imprest-supply-act-1914.md) | first version |  |
+| 27 June 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d96332d6db0b0f4a6ed6194107ff4ac7dc8dc8e/act/public/1914/1-imprest-supply-act-1914.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5883aaa87dd8a19446f27486b7ad17e7c64200e/act/public/1965/120-reserves-and-other-lands-disposal-act-1965.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5c55e40848b10ebe772ab8e0a4965aed11788ee/act/public/1965/120-reserves-and-other-lands-disposal-act-1965.md) | first version |  |

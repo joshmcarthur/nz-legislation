@@ -1,6 +1,6 @@
 # COVID-19 Resurgence Support Payments Scheme (July 2021) Order 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4d5046644dcb5affb164f9865aedc60a83f48e5f/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/166/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f7ff18552633d95a5ae5bc5817012fb4902a6d1c/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/166/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/166** · Ended on 29 March 2024. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d5046644dcb5affb164f9865aedc60a83f48e5f/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) | first version |  |
+| 29 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7ff18552633d95a5ae5bc5817012fb4902a6d1c/166-covid-19-resurgence-support-payments-scheme-july-2021-order-2021.md) | first version |  |

@@ -1,6 +1,6 @@
 # Fisheries (Reporting) Amendment Regulations (No 4) 2007
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b9a8294aecf4d39a29c586a2bfc56cb51500aaec/247-fisheries-reporting-amendment-regulations-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/247/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e894ded6f60bdfda1da5a76d4bbc46d746616700/247-fisheries-reporting-amendment-regulations-no-4-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/247-fisheries-reporting-amendment-regulations-no-4-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/247/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2007/247** · Ended on 1 October 2017. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a8294aecf4d39a29c586a2bfc56cb51500aaec/247-fisheries-reporting-amendment-regulations-no-4-2007.md) | first version |  |
+| 1 October 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e894ded6f60bdfda1da5a76d4bbc46d746616700/247-fisheries-reporting-amendment-regulations-no-4-2007.md) | first version |  |

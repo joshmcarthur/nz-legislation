@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5144109ff0df49ca880cbad2c64417ccbda67ee6/secondary-legislation/pco-drafted/2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md) | first version |  |
+| 21 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47e560e0d1b142fbbbd2d41412df735d7261e69b/secondary-legislation/pco-drafted/2016/272-health-infectious-and-notifiable-diseases-regulations-2016.md) | first version |  |

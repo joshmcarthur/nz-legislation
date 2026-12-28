@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/817f1b495376e88a7648e6e10fc84e6ead9ec33b/secondary-legislation/pco-drafted/2011/158-court-of-appeal-fees-amendment-regulations-2011.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86152791a18f32673e8318fe4d184835cb4e9c3e/secondary-legislation/pco-drafted/2011/158-court-of-appeal-fees-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2011: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6b715613c99386f9f0a878e523a79da7ed943b5))
-- 1 July 2011: [Court of Appeal Fees Amendment Regulations 2004](../../../secondary-legislation/pco-drafted/2004/162-court-of-appeal-fees-amendment-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb2005ff75884f12c969ff48c405de112721b75f))
+- 1 July 2011: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de9db0e2c7e7d00df720ea1f01ce0b8b951245ae))
+- 1 July 2011: [Court of Appeal Fees Amendment Regulations 2004](../../../secondary-legislation/pco-drafted/2004/162-court-of-appeal-fees-amendment-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad76c6ac3dafd4d02710e422ecad514a7820f646))

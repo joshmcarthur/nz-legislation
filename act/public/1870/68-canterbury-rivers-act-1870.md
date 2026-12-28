@@ -1,6 +1,6 @@
 # Canterbury Rivers Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/282c853e5372b3505ed7ddf22ef8f1cf49725681/68-canterbury-rivers-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/68-canterbury-rivers-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/68/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ab11477fc11ced79d92efa9c011fd74c5c0a709/68-canterbury-rivers-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/68-canterbury-rivers-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/68/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 68** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef865fce25e9a47dadd5645b5a3989da8472b016/act/public/1870/68-canterbury-rivers-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c2f60b3f44bab9eed854e5a28bd945fa37d44cc/act/public/1870/68-canterbury-rivers-act-1870.md) | first version |  |

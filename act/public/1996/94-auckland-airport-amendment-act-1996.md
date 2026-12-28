@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 13 August 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 13 August 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6327b172bf9ba7404410af1c6418c8d9ee7010b0/act/public/1996/94-auckland-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6327b172bf9ba7404410af1c6418c8d9ee7010b0) |  |
-| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d1eb024ff26a1c5b4040bed9c33e92525cb7af3/act/public/1996/94-auckland-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8fdaea5a1780af456023422f0bea00d83b7737fe..e5754bd75e64240b89c07526defb525bde024911) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ea7ec930e21066db11d0f6e6f289061ae79f18e/act/public/1996/94-auckland-airport-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ea7ec930e21066db11d0f6e6f289061ae79f18e) |  |
+| 13 August 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13c32d2789dc6d1e505f7b62ed7ade23a8dcf94d/act/public/1996/94-auckland-airport-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15e19bc8e09952b805c6b5da5efe9e964da6c224..0e1dd5220d8e7d94bec0d575f36792e731f86ae1) |
 
 ## What this law changed (1)
 
-- 1 July 2003: [Auckland Airport Act 1987](../../../act/public/1987/195-auckland-airport-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98568c505924e19d4d96f7da6e0242aea961e751))
+- 1 July 2003: [Auckland Airport Act 1987](../../../act/public/1987/195-auckland-airport-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25d747d6de8b5ba01f22da4569e848d4d1799e81))

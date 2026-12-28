@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3521809d9d24a3cd196b518aa946fb172820091/act/public/2026/14-online-casino-gambling-act-2026.md) | first version |  |
+| 28 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59ef5f53b69575ea1799a85861f0a2597f21f586/act/public/2026/14-online-casino-gambling-act-2026.md) | first version |  |
 
 ## What this law changed (5)
 
-- 1 May 2026: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a69863976a3a8ded3dd3ffe9894257d06e2d1817))
-- 1 May 2026: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b254d3bcb0062cc465124e07cb8d2be52fcfec11))
-- 1 May 2026: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d40cc707412d7c946911442cff7ac87bcc41a65))
-- 1 May 2026: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/961cbc8b868a429c2104dede2c4662048753c6b0))
-- 1 May 2026: [Gambling (Problem Gambling Levy) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0333b3e812686d8b7e924ac95cc65b6e157e862))
+- 1 May 2026: [Gaming Duties Act 1971](../../../act/public/1971/34-gaming-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32d4910966fae86f89a796b69a6b9bd1ea1efb63))
+- 1 May 2026: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/976947eb32d8c223f1df20fa21bd66bdd50c84e9))
+- 1 May 2026: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d53f30dee985f26fbfbe48caa8c8d3684bbce0a))
+- 1 May 2026: [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f7636cfa6f22ea0264dcc205c81cebea431cfd4))
+- 1 May 2026: [Gambling (Problem Gambling Levy) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d35978656a4e327a0cac95990b1255996f4d538f))

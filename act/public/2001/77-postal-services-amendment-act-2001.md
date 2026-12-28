@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0553bf5bf95b01d8326f604d85c84c4d4958f0d6/act/public/2001/77-postal-services-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0553bf5bf95b01d8326f604d85c84c4d4958f0d6) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1378e2067296f950d3dd62f87dd2cc056afe0a5e/act/public/2001/77-postal-services-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8586fa67e8f9d052fedfa131cf29038ab6283a1e..aad33c002aeb7a905f7359491b74db9311b4bc59) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dfa89c0f1631dc5655d34afba7686df603fbb60/act/public/2001/77-postal-services-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6dfa89c0f1631dc5655d34afba7686df603fbb60) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c879f4cf6ebb93ccc5db0c89818e901201a54124/act/public/2001/77-postal-services-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c860d903b4b307da4981e7b5d67678b8ed5f451a..583d294c05158fdbd9aa61ebdaabafbe0a81f5be) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6503aa75307a7a17a37942af4b154f8326682e9))
+- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ce5b0fa581fba617987405ea89a81242d6529dd))

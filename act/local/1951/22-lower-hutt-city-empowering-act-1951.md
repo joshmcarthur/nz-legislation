@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86fa6f53fe5246a0c5974acae1990cc937830639/act/local/1951/22-lower-hutt-city-empowering-act-1951.md) | first version |  |
+| 7 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/031a9d2b06851652a85dd9c0945bff2b6cde1e94/act/local/1951/22-lower-hutt-city-empowering-act-1951.md) | first version |  |

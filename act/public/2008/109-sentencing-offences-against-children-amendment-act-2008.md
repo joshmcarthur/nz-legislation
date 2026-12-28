@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8058cb0643af67a8371b046feebf3c1c2e3670ef/act/public/2008/109-sentencing-offences-against-children-amendment-act-2008.md) | first version |  |
+| 16 December 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdc85b7dfded96a5f0a8824fb826ebe34101a1a2/act/public/2008/109-sentencing-offences-against-children-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 December 2008: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f033f284728296ed0c2eace9ea3fbd6a2ac3c056))
+- 17 December 2008: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd64f656869ceffaccf355670032718f560bdc3c))

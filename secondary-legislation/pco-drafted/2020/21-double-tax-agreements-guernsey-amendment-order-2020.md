@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce0c8a9537d81be29959a778899f78de06d367ee/secondary-legislation/pco-drafted/2020/21-double-tax-agreements-guernsey-amendment-order-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f9e35ad053754e6bfd2df73ca3a10bdee8d82b0/secondary-legislation/pco-drafted/2020/21-double-tax-agreements-guernsey-amendment-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2020: [Double Tax Agreements (Guernsey) Order 2010](../../../secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2947dc74dab292817c7907c65bd96899db116100))
+- 26 March 2020: [Double Tax Agreements (Guernsey) Order 2010](../../../secondary-legislation/pco-drafted/2010/151-double-tax-agreements-guernsey-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dd49aecc8c2cb3c4ced5e3813381f64080c9886))

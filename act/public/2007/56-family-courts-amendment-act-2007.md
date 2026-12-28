@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a999ab801e8243ae7ef887e55f75cd5ce418f35/act/public/2007/56-family-courts-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd62097a6c637c29f12dd134f8c18e189e0a4cc7/act/public/2007/56-family-courts-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0c0775f4a527b4b5a2137806c293e011a56f90a))
+- 20 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/879633982291acac1e7421a601106ac5b77e1dc9))

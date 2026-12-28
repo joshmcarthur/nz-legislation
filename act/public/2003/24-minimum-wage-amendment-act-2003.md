@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 16 June 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 June 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2d53015840a7aa4b93ba1649063b32a2d11a4af/act/public/2003/24-minimum-wage-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2d53015840a7aa4b93ba1649063b32a2d11a4af) |  |
-| 16 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/080ecf8fa473f9960dc14b01993b6020b468569f/act/public/2003/24-minimum-wage-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/531408b91f4c88ffc03a820b550ccf870d30f8e4..35f2e083b0c08a68f43d0060f3fd53dadb0e7b4c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c82d1b7019fd4d73e59caf50502e9f0e2e5766e1/act/public/2003/24-minimum-wage-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c82d1b7019fd4d73e59caf50502e9f0e2e5766e1) |  |
+| 16 June 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da9c2bec976cbeb8e423a4243f13169747a72492/act/public/2003/24-minimum-wage-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f40958061cba30d90247507ec210cef69ea5e7e0..926bbbff1d49e371e236328a1fd9eed270c530e3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d47b4edeafa3ffdafe82003169f478e370d3828e))
+- 3 September 2007: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b229d79073c56aea1bc7ea5e35cab9f0f7b2d07))

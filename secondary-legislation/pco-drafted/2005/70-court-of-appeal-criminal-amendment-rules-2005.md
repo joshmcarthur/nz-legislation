@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1c0c1d1db6e23a6087500f0cb4e2dac1e0e316b/secondary-legislation/pco-drafted/2005/70-court-of-appeal-criminal-amendment-rules-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32b71a9835bd5febca4af00f882d8a7a459ed2c9/secondary-legislation/pco-drafted/2005/70-court-of-appeal-criminal-amendment-rules-2005.md) | first version |  |

@@ -1,6 +1,6 @@
 # Fisheries (Cost Recovery Levies for Conservation Services) Order 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dc09ef751f63feacd993d6200620215d541882fc/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/223/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2ee4aaaf10879b7190395351e457de2bdee1123d/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/223/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/223** · Ended on 1 October 2024. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc09ef751f63feacd993d6200620215d541882fc/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) | first version |  |
+| 1 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ee4aaaf10879b7190395351e457de2bdee1123d/223-fisheries-cost-recovery-levies-for-conservation-services-order-2023.md) | first version |  |

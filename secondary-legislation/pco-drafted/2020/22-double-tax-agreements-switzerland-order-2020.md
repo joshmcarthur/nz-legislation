@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8f1a4c0213cc371c47c8604b85acb9c653fbea5/secondary-legislation/pco-drafted/2020/22-double-tax-agreements-switzerland-order-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9d8e217e2a8e87646abc6e0090bd2ce7be6f2e4/secondary-legislation/pco-drafted/2020/22-double-tax-agreements-switzerland-order-2020.md) | first version |  |

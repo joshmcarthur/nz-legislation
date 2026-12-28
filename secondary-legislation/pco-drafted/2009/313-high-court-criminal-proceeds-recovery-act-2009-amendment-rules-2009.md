@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d71156eb7d3ff45f57c69e4c3c813c77f8a1bda/secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) | first version |  |
+| 19 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/991a585c9d2651489dd5c3a04e19c31d03d27a6d/secondary-legislation/pco-drafted/2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) | first version |  |

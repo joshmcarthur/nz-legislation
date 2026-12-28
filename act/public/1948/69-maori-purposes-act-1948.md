@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c49b16b3f1e82ea485a5142a44d41453d18de49a/act/public/1948/69-maori-purposes-act-1948.md) | first version |  |
+| 11 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84e31a36617c6884e73520f77e2fd4c861cd9787/act/public/1948/69-maori-purposes-act-1948.md) | first version |  |

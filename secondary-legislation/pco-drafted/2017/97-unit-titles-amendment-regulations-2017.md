@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2683472c56ded7e2df9a93bfeb55e9bb9153e4f3/secondary-legislation/pco-drafted/2017/97-unit-titles-amendment-regulations-2017.md) | first version |  |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46a3812500ed5b79d08cb78e36c6890f1edfe0e4/secondary-legislation/pco-drafted/2017/97-unit-titles-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 May 2017: [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/217afd577cb6d8aa48cf9ac934e66a452106f7f2))
+- 30 May 2017: [Unit Titles Regulations 2011](../../../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f8a022b8244448247bcbdcf768569332518d06b))

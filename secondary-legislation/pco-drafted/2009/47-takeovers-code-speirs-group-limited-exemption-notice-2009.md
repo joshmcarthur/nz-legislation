@@ -1,6 +1,6 @@
 # Takeovers Code (Speirs Group Limited) Exemption Notice 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5d19ac02a566408c9c2865ea996d51865951ec1/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9af3de8ab4d1687cb229f26f5bb60786bac9f446/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/47/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/47** · Ended on 1 July 2009. Not on `main` · Takeovers Panel
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5d19ac02a566408c9c2865ea996d51865951ec1/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) | first version |  |
+| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9af3de8ab4d1687cb229f26f5bb60786bac9f446/47-takeovers-code-speirs-group-limited-exemption-notice-2009.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/888fb013fcd1fd7f4032f37095df210dbc2a37f4/secondary-legislation/pco-drafted/2012/175-community-work-centre-bairds-road-otara-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ad05560ca8c7a2f4124a07465ef2c637c35cf3d/secondary-legislation/pco-drafted/2012/175-community-work-centre-bairds-road-otara-notice-2012.md) | first version |  |

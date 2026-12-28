@@ -1,6 +1,6 @@
 # Maintenance Orders (Facilities for Enforcement) Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9848513f9131c2d568f6ebca5b00f86f1eadcaee/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d032adc6fc0e0cca28e31228eb8888ab7e11c9c8/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/74/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c2fe2509eafed2abdb739de067b4358b251f8d5/act/public/1959/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/453b218b1d93cdc16264ea8b5dfb86c16698513d/act/public/1959/74-maintenance-orders-facilities-for-enforcement-amendment-act-1959.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52ba7aea038e72f284ceccd3a577b551244df5a8/secondary-legislation/pco-drafted/2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |
+| 20 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed07f3e29488c64bfc1965649efbc81b84059a7a/secondary-legislation/pco-drafted/2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 September 2011: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb10566b0dfb93b56bb4d5f831f2a380f484c30a))
-- 30 September 2012: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8962b24ac16e11b267a0a6a29ba2032f330c8888))
+- 30 September 2011: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9a9c9bd4fe0c778ccf6ae6789dc5e6e341936fd))
+- 30 September 2012: [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../../../secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1133c04077e11886d4f2cf7f938320549fae6b3a))

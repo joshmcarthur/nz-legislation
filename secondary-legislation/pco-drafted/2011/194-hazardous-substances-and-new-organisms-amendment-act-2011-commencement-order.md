@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bbf37a4e242564e5e4e03341defbf19c02800d2/secondary-legislation/pco-drafted/2011/194-hazardous-substances-and-new-organisms-amendment-act-2011-commencement-order.md) | first version |  |
+| 30 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc48e49ea9c7e96fba3af294bf8959fb9dc01cfc/secondary-legislation/pco-drafted/2011/194-hazardous-substances-and-new-organisms-amendment-act-2011-commencement-order.md) | first version |  |

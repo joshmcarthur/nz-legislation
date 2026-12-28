@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/674f05313c0d8280dd194269ff19afc1ca2d9769/act/public/2015/12-forests-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0c48e58a9db6afcbbdcc9e17878a74e003d3041/act/public/2015/12-forests-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/514f99ae6a0e63ee6be4a98218b09a7dcda3d5ad))
+- 26 March 2015: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a892a05558a662ecb3dd8cdb6370f04d4ebd6bf))

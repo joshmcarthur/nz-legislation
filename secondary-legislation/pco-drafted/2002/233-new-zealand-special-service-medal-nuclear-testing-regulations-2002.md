@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/165c0ebfddd89012c9afa1241a329d756029e13f/secondary-legislation/pco-drafted/2002/233-new-zealand-special-service-medal-nuclear-testing-regulations-2002.md) | first version |  |
+| 2 August 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a5bfba11f77c16acf3a0191f518958eb47ba4a7/secondary-legislation/pco-drafted/2002/233-new-zealand-special-service-medal-nuclear-testing-regulations-2002.md) | first version |  |

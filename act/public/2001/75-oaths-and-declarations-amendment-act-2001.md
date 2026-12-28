@@ -6,15 +6,15 @@
 
 ## 2 versions
 
-> There is no text between 26 September 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6af3ef60ca18bc22a713926087135c07eee81f25/act/public/2001/75-oaths-and-declarations-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6af3ef60ca18bc22a713926087135c07eee81f25) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b01cb67b13b1bc8b5f23cb4dd5f769dc6f21f52/act/public/2001/75-oaths-and-declarations-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/139d194973614b517e4ec54a6dd04cf6efc094be..07364fe4ffadf2517f37f94aa13f873ddaa4573c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7b57d671fa58a14155ee9abefff2503b6463ab7/act/public/2001/75-oaths-and-declarations-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7b57d671fa58a14155ee9abefff2503b6463ab7) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bbe2e24b847fa40c8d9dac60187c6cd7690abcd/act/public/2001/75-oaths-and-declarations-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca1212303e531694028faa91780fffe84601d7ec..fbb9fd31cd0fd00082a6ccbc7de7fc335de11e86) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02b5ea4c4b0f2efa487187b1a82f16368d54b610))
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))
-- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6503aa75307a7a17a37942af4b154f8326682e9))
+- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6139dd00966ca65d81479036d4efaa3b236699c0))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b0a2e325207c744fab553131cc576ebd93b208))
+- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ce5b0fa581fba617987405ea89a81242d6529dd))

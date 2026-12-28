@@ -1,6 +1,6 @@
 # Infant Life Protection Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/651154f693aa3c554dc1827d6cd521c3a4f95e39/23-infant-life-protection-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/23-infant-life-protection-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e00f5a0e8b89e3c523e0e7517c27786fdbd2404b/23-infant-life-protection-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1896/23-infant-life-protection-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/public/1896/23/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 23** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/022d87aa3c5940004848c4494d516ac655fc0f9c/act/public/1896/23-infant-life-protection-act-1896.md) | first version |  |
+| 12 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb1bc549f311ab8879399f688df6747a165bada1/act/public/1896/23-infant-life-protection-act-1896.md) | first version |  |

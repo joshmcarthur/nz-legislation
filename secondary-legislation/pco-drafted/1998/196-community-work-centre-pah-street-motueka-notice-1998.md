@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/347eedfe028b1728df260c4bb820dffc1f3bc2ab/secondary-legislation/pco-drafted/1998/196-community-work-centre-pah-street-motueka-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d382889f4a81acde13e035dace0beebbca5c2bd3/secondary-legislation/pco-drafted/1998/196-community-work-centre-pah-street-motueka-notice-1998.md) | first version |  |

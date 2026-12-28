@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eac2e4125391529fc36890b587ae044aa405ddad/secondary-legislation/pco-drafted/1966/12-united-nations-educational-scientific-and-cultural-organisation-name-and-emblem.md) | first version |  |
+| 25 February 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4580a5c33530861682614628947ebbfd198db553/secondary-legislation/pco-drafted/1966/12-united-nations-educational-scientific-and-cultural-organisation-name-and-emblem.md) | first version |  |

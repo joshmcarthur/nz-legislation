@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61fd404f3df1c0598fd087019241827d2e2a9bb6/secondary-legislation/pco-drafted/2011/243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md) | first version |  |
+| 5 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b9e8f900fffbfaf066e6022b9fb509481f1414/secondary-legislation/pco-drafted/2011/243-local-government-elected-members-2010-11-certain-local-authorities-amendment.md) | first version |  |

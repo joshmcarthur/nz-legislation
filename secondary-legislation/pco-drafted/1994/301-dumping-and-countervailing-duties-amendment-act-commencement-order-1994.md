@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0a32c81dcd6d72f226edf0fea3db67c28b3d725/secondary-legislation/pco-drafted/1994/301-dumping-and-countervailing-duties-amendment-act-commencement-order-1994.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88ee86ecbe46f6ffce2df84ae856381aba7a53bb/secondary-legislation/pco-drafted/1994/301-dumping-and-countervailing-duties-amendment-act-commencement-order-1994.md) | first version |  |

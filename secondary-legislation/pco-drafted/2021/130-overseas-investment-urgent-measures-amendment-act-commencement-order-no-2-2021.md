@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dd6054600508347e97db1bf2becfc81c05c29e6/secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11953b333f18c263030fede8de2da929f9bd3286/secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 June 2021: [Overseas Investment (Urgent Measures) Amendment Act 2020](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09456d1260d8c59c87e20bde1c9e75814f3ae599))
+- 7 June 2021: [Overseas Investment (Urgent Measures) Amendment Act 2020](../../../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/281d17eb12f73aedad635bb1bbf4d534a6801ea0))

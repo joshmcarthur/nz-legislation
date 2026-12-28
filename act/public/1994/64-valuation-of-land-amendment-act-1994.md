@@ -1,6 +1,6 @@
 # Valuation of Land Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5018656de51dfa230060bba87b6e79a441f7224a/64-valuation-of-land-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/64-valuation-of-land-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/64/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b714fd59af0abef1a2fbd587cfbecdf848b63247/64-valuation-of-land-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/64-valuation-of-land-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/64/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 64** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32a3b826e159f751ecac8fa8baf8bf19ea758aad/act/public/1994/64-valuation-of-land-amendment-act-1994.md) | first version |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a57051af39f10c089f4955729edc12fffe378420/act/public/1994/64-valuation-of-land-amendment-act-1994.md) | first version |  |

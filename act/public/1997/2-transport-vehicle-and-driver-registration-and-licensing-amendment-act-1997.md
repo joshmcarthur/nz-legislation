@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 30 April 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 April 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccac416ebcdd52c2954fd7635e69cf5d841139a4/act/public/1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccac416ebcdd52c2954fd7635e69cf5d841139a4) |  |
-| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/450e738c9bdc879c030577cadd3599dd41ce3b9f/act/public/1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b17d8927c96e7da4f3a53a4b3138961c40732c86..453abe85394dfbaa11b516be9c78079328919026) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f535d16a0a1fb8f65ce121f117c0d9b5537b0c2/act/public/1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f535d16a0a1fb8f65ce121f117c0d9b5537b0c2) |  |
+| 30 April 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e00c907dfb09b87262cad94372d771c3cfcbf09c/act/public/1997/2-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f30d1e4d45f709afd99ec019393f0d620d04594e..bd17af1b3ce76f4139fd0cd0962af0b0f5f3dcab) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/145716a1ee258afb12c94e43e6b42a5a718f9889))
+- 3 September 2007: [State-Owned Enterprises Act 1986](../../../act/public/1986/124-state-owned-enterprises-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2b0a2e325207c744fab553131cc576ebd93b208))

@@ -1,6 +1,6 @@
 # Animal Products (Exemptions and Inclusions) Amendment Order 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/854ff89ea2631008f5b2fe44715a6efcaa845997/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/293/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe563cb9e7d830c3c16c4df75a026ecd414f889d/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/293/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/293** · Ended on 1 July 2022. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/854ff89ea2631008f5b2fe44715a6efcaa845997/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe563cb9e7d830c3c16c4df75a026ecd414f889d/293-animal-products-exemptions-and-inclusions-amendment-order-2009.md) | first version |  |

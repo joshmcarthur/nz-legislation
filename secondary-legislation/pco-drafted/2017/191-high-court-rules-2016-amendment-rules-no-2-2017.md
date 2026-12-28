@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31647ba84a83193f80cc9a74b2804c5de9adfd3f/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/31647ba84a83193f80cc9a74b2804c5de9adfd3f) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01eff20294a1848f6853f3efa6ef23117e558a4b/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6f90b635b9a772ce114c7a8baed64e785f0eecf4..c63b3544058d00c822d229da0692725fb33a85b1) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ee20a8f27bd55ca48d013395f66d0922faa1c5b/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ee20a8f27bd55ca48d013395f66d0922faa1c5b) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b81732c6396ffa2e3666eabbcfef4068f6aef57/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/08c4b64d656dde9395c7ffb4d0c169616034c067..3ccbacfb177c82cf97555381cbe5cbf0d6bc1790) |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce6115fa8325f3cf24bee41c0dec741dd4d54302))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e41bf69dde2109c65ff64159909c702f1b83a13))

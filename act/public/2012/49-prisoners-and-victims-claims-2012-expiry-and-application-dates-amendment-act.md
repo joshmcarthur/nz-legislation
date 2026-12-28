@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7cc36ba2b13a16628b831d0243826b053a1985e/act/public/2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md) | first version |  |
+| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3e2f95e3f19c3bc1c6a70e15bdbfff934557d0c/act/public/2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 June 2012: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68086db515b701f1238787ce5f453d082f7f36a0))
-- 30 June 2012: [Prisoners' and Victims' Claims Amendment Act 2007](../../../act/public/2007/29-prisoners-and-victims-claims-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd6cae484a65d5bd85521acf2299a85e359fca14))
+- 30 June 2012: [Prisoners' and Victims' Claims Act 2005](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffab372500f1ca90e7e365c1b946027523a309f9))
+- 30 June 2012: [Prisoners' and Victims' Claims Amendment Act 2007](../../../act/public/2007/29-prisoners-and-victims-claims-amendment-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee587f7caa2c4c80abb1fb8eafc78541130cace8))

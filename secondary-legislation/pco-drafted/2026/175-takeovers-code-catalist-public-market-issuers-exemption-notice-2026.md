@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44a6e17a8f862c8a9da813a36d47d8518424f108/secondary-legislation/pco-drafted/2026/175-takeovers-code-catalist-public-market-issuers-exemption-notice-2026.md) | first version |  |
+| 29 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ee7c171ae80a77bd947643ba355c116ecaf6e1f/secondary-legislation/pco-drafted/2026/175-takeovers-code-catalist-public-market-issuers-exemption-notice-2026.md) | first version |  |

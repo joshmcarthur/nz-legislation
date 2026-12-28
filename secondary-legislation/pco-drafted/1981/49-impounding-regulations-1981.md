@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95ebda5fe420a9d1f9d42e2bee49c0ac738f534b/secondary-legislation/pco-drafted/1981/49-impounding-regulations-1981.md) | first version |  |
+| 13 March 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93f2668cbea3389c4b05c92ca614b0924482cafb/secondary-legislation/pco-drafted/1981/49-impounding-regulations-1981.md) | first version |  |

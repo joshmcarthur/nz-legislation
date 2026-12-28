@@ -1,6 +1,6 @@
 # Indemnity Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/da40360aeec80d28e43ecf6cd1d9e00134e638e7/39-indemnity-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/39-indemnity-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19685a1ce40f619a5f3ff9a62fcd485e19c78595/39-indemnity-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/39-indemnity-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/39/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20f85439b11e6d47a7bc1fca5e372cf5db90bb1/act/public/1867/39-indemnity-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10363dfc771c0fb06402342146e73af2ec48bf38/act/public/1867/39-indemnity-act-1867.md) | first version |  |

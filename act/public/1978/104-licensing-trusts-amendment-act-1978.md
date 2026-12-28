@@ -1,6 +1,6 @@
 # Licensing Trusts Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d240adba9f9939cf05d0b9e0a57ada5fe5bf4be/104-licensing-trusts-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/104-licensing-trusts-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/104/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b0c51b88229931b6562c3ecbcdde1e10a61f684c/104-licensing-trusts-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/104-licensing-trusts-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/104/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 104** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/301e7050fc6c20e14da103d9d5d27607fcb90461/act/public/1978/104-licensing-trusts-amendment-act-1978.md) | first version |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5716907a1587fe9897cf3dcf5b8f1cbd8012aed8/act/public/1978/104-licensing-trusts-amendment-act-1978.md) | first version |  |

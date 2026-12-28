@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d2c52baa9bc6346bdb934332dbeff0291fe5f23/secondary-legislation/pco-drafted/2022/152-ombudsmen-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/133a27f2db5b9caf0dbafc0875109a62252d0c2a/secondary-legislation/pco-drafted/2022/152-ombudsmen-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eee8421a2112f92595d42392801608bbd9e00589))
+- 1 July 2022: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d108cfc781c7e10f79cca1004e4bc6729e9b550))

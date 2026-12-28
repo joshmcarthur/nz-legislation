@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75c8caa8b6d22224fa0da8be50ae7641cd262f2f/secondary-legislation/pco-drafted/2024/228-tariff-specified-cptpp-partiesunited-kingdom-amendment-order-2024.md) | first version |  |
+| 11 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99aaa3e1bd634a9d12745d38fa78cd16255f112e/secondary-legislation/pco-drafted/2024/228-tariff-specified-cptpp-partiesunited-kingdom-amendment-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2024: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a467bdcde52dbdb2cc495aaa5580c2c7d5c5c651))
+- 15 December 2024: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a021acb707bf609efc1ea417c82d63e9137836b))

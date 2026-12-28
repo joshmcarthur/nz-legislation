@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 1988 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 1988 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad0b7d04d01aa4c6602645b9ec2f0853546b2e6e/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0b7d04d01aa4c6602645b9ec2f0853546b2e6e) |  |
-| 24 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82aa78c86be3e4236e38daba984f9374ca25fa6b/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57865e93199fd54054431c5e8a8956958e1e9195..3cf81ea6a2bc250f2168c4d2c83d93288bcc2a71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fe18fe4fd1feaa623defea0056b34933c3377be/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fe18fe4fd1feaa623defea0056b34933c3377be) |  |
+| 24 March 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3229eadeb5799d022243e278c5cdfa496cf40644/act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a5ae4738e157f2aa55fffd3f8618bcb33272909..12fc52257665cf8bce5e21a53154fc02e14003ff) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3caaafa6dcac481314b6875ce35f99f63d2bf42d))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))

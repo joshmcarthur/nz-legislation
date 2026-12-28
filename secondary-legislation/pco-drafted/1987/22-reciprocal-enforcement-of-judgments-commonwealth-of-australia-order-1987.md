@@ -1,6 +1,6 @@
 # Reciprocal Enforcement of Judgments (Commonwealth of Australia) Order 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2a02c98080cf1d0963a9f444635d70eaaf5fcdac/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a843ca56c8bac2ef41680d0ca60722a6fb7ff3a0/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1987/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1987/22/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1987/22** · Ended on 11 October 2013. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a02c98080cf1d0963a9f444635d70eaaf5fcdac/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) | first version |  |
+| 11 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a843ca56c8bac2ef41680d0ca60722a6fb7ff3a0/22-reciprocal-enforcement-of-judgments-commonwealth-of-australia-order-1987.md) | first version |  |

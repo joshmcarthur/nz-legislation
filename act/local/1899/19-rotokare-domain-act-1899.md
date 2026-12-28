@@ -1,6 +1,6 @@
 # Rotokare Domain Act 1899
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/483ee0cda90f6e134a67ac40e743155a53de313b/19-rotokare-domain-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1899/19-rotokare-domain-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/local/1899/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd6bff193eb62da937a6f01cf6559eeda2df3f8e/19-rotokare-domain-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1899/19-rotokare-domain-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/local/1899/19/en/latest/) · [All legislation](../../../README.md)
 
 **1899 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c9e3830fc23da67375b257eb91294707a62708/act/local/1899/19-rotokare-domain-act-1899.md) | first version |  |
+| 13 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/896013c92e8339967148e8cd1efad19e7df99b13/act/local/1899/19-rotokare-domain-act-1899.md) | first version |  |

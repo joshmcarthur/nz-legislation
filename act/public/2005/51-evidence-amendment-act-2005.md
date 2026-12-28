@@ -1,6 +1,6 @@
 # Evidence Amendment Act 2005
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/597c5062cea46b300909fa4a49ab8f72547b1682/51-evidence-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/51-evidence-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/51/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80c0bc1482b155f5db80a6aab39127bd6b99c24b/51-evidence-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/51-evidence-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/51/en/latest/) · [All legislation](../../../README.md)
 
 **2005 No 51** · Ended on 1 August 2007. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/597c5062cea46b300909fa4a49ab8f72547b1682/51-evidence-amendment-act-2005.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80c0bc1482b155f5db80a6aab39127bd6b99c24b/51-evidence-amendment-act-2005.md) | first version |  |

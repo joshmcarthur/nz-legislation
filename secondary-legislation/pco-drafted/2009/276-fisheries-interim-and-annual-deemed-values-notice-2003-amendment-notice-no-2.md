@@ -1,6 +1,6 @@
 # Fisheries (Interim and Annual Deemed Values) Notice 2003 Amendment Notice (No 2) 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f8b976a63f5c84d416e17c3975059010bb29baa8/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/276/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ca15801234a4f87b529db19cbe791116431175aa/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/276/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/276** · Ended on 29 September 2015. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8b976a63f5c84d416e17c3975059010bb29baa8/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) | first version |  |
+| 29 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca15801234a4f87b529db19cbe791116431175aa/276-fisheries-interim-and-annual-deemed-values-notice-2003-amendment-notice-no-2.md) | first version |  |

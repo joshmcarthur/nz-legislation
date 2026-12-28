@@ -1,6 +1,6 @@
 # Census Act 1877
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e06b14990196ea12d6bce4abf7c917a92f48d73b/9-census-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1877/9-census-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/public/1877/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6e416493c355967a8858e49fb082112a0ff8081e/9-census-act-1877.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1877/9-census-act-1877.md) · [Official version](https://www.legislation.govt.nz/act/public/1877/9/en/latest/) · [All legislation](../../../README.md)
 
 **1877 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50b4488a359e1fb62bbe43656bdfa7d6a3e089d9/act/public/1877/9-census-act-1877.md) | first version |  |
+| 9 October 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ea02e02c5ba8674d3a384be7ff1846436d27db6/act/public/1877/9-census-act-1877.md) | first version |  |

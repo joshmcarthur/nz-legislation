@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 2 September 1996 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 September 1996 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bba2f47291184ee624b2334d860c667736a29ba8/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bba2f47291184ee624b2334d860c667736a29ba8) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cb616e9bef40cde7c2dd597735bcdde6b32573b/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7096135090202ddcbdbd0dfe11a2bfb7d3f3968e..3c23982bf642ac9e0d791d486cdab3320185b5e9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd9b7ee378acdd40ecbd498d77bb648006bc5f89/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd9b7ee378acdd40ecbd498d77bb648006bc5f89) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90e2be2df5d27ca0a976584d563feb523880aacb/act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/36a2f6f27e8c304b2eec99e99dad95f7afb8b9d1..8952991e9788de3f0afc63432dd983de6ee1c57b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a94c2830f7725bf1c37d42e03880eec4d5f2e295))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6121c294103c38549a21916b48ce8b7211bb081f))

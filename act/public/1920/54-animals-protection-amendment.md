@@ -1,6 +1,6 @@
 # Animals Protection Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/26db9f6e22d345c3b0e046c56a1463cd7158e79d/54-animals-protection-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/54-animals-protection-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/54/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/99fd26e28002d211a748712819973546ad83fa64/54-animals-protection-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/54-animals-protection-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/54/en/latest/) · [All legislation](../../../README.md)
 
 **1920 No 54** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a44f2f45139ff9b1c1de57375e5b9437f066876/act/public/1920/54-animals-protection-amendment.md) | first version |  |
+| 5 November 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2e59646b45aa9bd77a3edc4d530b4e9ac8bc460/act/public/1920/54-animals-protection-amendment.md) | first version |  |

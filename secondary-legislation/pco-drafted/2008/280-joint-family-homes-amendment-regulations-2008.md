@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08aa40dce48f6f417275a35de5e84761592f282b/secondary-legislation/pco-drafted/2008/280-joint-family-homes-amendment-regulations-2008.md) | first version |  |
+| 25 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b1ef4cd9a87789d12724537024f43585e8609ca/secondary-legislation/pco-drafted/2008/280-joint-family-homes-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2008: [Joint Family Homes Regulations 1965](../../../secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/309b3101f50ed2d9d12616a04d76c6dcd3e7019d))
+- 29 September 2008: [Joint Family Homes Regulations 1965](../../../secondary-legislation/pco-drafted/1965/65-joint-family-homes-regulations-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08f5b1e11efd0984e834a1ed4b9a6919f950201c))

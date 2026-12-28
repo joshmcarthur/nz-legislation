@@ -1,6 +1,6 @@
 # Appropriation Act 1849
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6d4d9ba65f6e8416d9f442e3a554d2e9551c3809/8-appropriation-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/8-appropriation-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/764b405bee9909826a5675df76d4bdd6b29f4687/8-appropriation-act-1849.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1849/8-appropriation-act-1849.md) · [Official version](https://www.legislation.govt.nz/act/public/1849/8/en/latest/) · [All legislation](../../../README.md)
 
 **1849 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e1242fa31b84151d1f63b96c77ad64e20a4c719/act/public/1849/8-appropriation-act-1849.md) | first version |  |
+| 2 October 1849 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6690c7e25f355f6100be61f97a1cdd7f00844bf1/act/public/1849/8-appropriation-act-1849.md) | first version |  |

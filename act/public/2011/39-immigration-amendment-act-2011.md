@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2012 | Immigration Amendment Act 2011 Commencement Order 2011 (SR 2011/387). | [text](https://github.com/joshmcarthur/nz-legislation/blob/014f0f49c25d9332842e179266a29cc1956f40e7/act/public/2011/39-immigration-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/014f0f49c25d9332842e179266a29cc1956f40e7) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d18f67a11834ab9cd0819572b3e7cb7d2a1001e/act/public/2011/39-immigration-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5cc410a60bc63996c170dfb8b2577a0cb2ad4326..e838f01aa8159ed9b7c00ed56d56214536ba34df) |
+| 13 February 2012 | Immigration Amendment Act 2011 Commencement Order 2011 (SR 2011/387). | [text](https://github.com/joshmcarthur/nz-legislation/blob/95dea6d324a01a87c42d5493b966455b9fb33185/act/public/2011/39-immigration-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/95dea6d324a01a87c42d5493b966455b9fb33185) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a85f1c9846f0caa9bdb56d696ceef245ff4d8071/act/public/2011/39-immigration-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a4c67863c680b4dde7df4546e947cfd25d9c04b1..5542f4557a78cedbe25e2d2a0c863fc8fc80025a) |
 
 ## What this law changed (1)
 
-- 13 February 2012: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa9d7e64996afbf4f7caf06447ac218ae03347b1))
+- 13 February 2012: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fa58af080fd5a98d24eba0628508c2bf5414fa7f))

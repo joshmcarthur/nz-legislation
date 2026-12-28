@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fe82a77280b7b28be7d6934f36288217220a7df/secondary-legislation/pco-drafted/2021/436-customs-and-excise-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md) | first version |  |
+| 20 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8870d428445e64a1f4afb550cfed9e293c597e57/secondary-legislation/pco-drafted/2021/436-customs-and-excise-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2022: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd8044d66e370344c4a8ae9a360fdba068a56692))
+- 1 February 2022: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e13190567098b44f44215874e2e6c691c0584b0d))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 16 September 1889 and 3 September 2007. The changes in that time show as one.
+> There is no text between 16 September 1889 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87aeaca91aaeeea733035881f5ac449c9911a316/act/local/1889/22-timaru-harbour-board-land-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87aeaca91aaeeea733035881f5ac449c9911a316) |  |
-| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/267486400a571feb3d3a5348068bed3ceeee7f4e/act/local/1889/22-timaru-harbour-board-land-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0321374e56e4364f1f86b69b00765511c8c4b69f..39f99cea2da848ddc1bf7f03fd8d204ce6ad4ffe) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93112e18b204a0a9a4c870477aa1dc5f92e0499a/act/local/1889/22-timaru-harbour-board-land-act-1889.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93112e18b204a0a9a4c870477aa1dc5f92e0499a) |  |
+| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84ae6fc5ffb07623a140a24b399f8dae7bc5ffcc/act/local/1889/22-timaru-harbour-board-land-act-1889.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3e114b7720735ec3aafa5da447c098e8a8963f42..deac8afe9f7a14e27be845d2c10f38a7772513d4) |

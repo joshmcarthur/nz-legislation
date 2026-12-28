@@ -1,6 +1,6 @@
 # Education (Community, Health, Education, and Social Services Workforce Development Council) Order 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a715cc802c1841f0de61d49fe6bbd32df72db69f/100-education-community-health-education-and-social-services-workforce-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/100-education-community-health-education-and-social-services-workforce-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/100/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e80a9b923effd89796c34ac212d1b81198575ae7/100-education-community-health-education-and-social-services-workforce-development.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/100-education-community-health-education-and-social-services-workforce-development.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/100/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/100** · Ended on 1 January 2026. Not on `main` · Ministry of Education
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a715cc802c1841f0de61d49fe6bbd32df72db69f/100-education-community-health-education-and-social-services-workforce-development.md) | first version |  |
+| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e80a9b923effd89796c34ac212d1b81198575ae7/100-education-community-health-education-and-social-services-workforce-development.md) | first version |  |

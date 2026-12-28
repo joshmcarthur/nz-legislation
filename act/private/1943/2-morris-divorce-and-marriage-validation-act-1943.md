@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/688c6cd7faada1d9bf9073bdd1d56050f1609e1b/act/private/1943/2-morris-divorce-and-marriage-validation-act-1943.md) | first version |  |
+| 27 August 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e1a9f9d41478b786eacbc3736af3e9d2a10944d/act/private/1943/2-morris-divorce-and-marriage-validation-act-1943.md) | first version |  |

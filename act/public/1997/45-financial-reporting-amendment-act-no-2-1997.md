@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 July 1997 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 July 1997 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d6564286694dfe2ba492096e6c886ab2077e8aa/act/public/1997/45-financial-reporting-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5d6564286694dfe2ba492096e6c886ab2077e8aa) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68522c20cb21efec9207bc1e9d71f6dcbb08c708/act/public/1997/45-financial-reporting-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f07aaf42dafe157f7e370e285413c12516ff0fb4..10d1ada7fdc4a1d9b51038b2f1714c82a3c860b2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebc0b29d47db55378b5ea2c6eb6ec6df5d662c93/act/public/1997/45-financial-reporting-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ebc0b29d47db55378b5ea2c6eb6ec6df5d662c93) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/942fe046d2fdb4841c8627c40b17d833c7f9ef1d/act/public/1997/45-financial-reporting-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e6d508741ac4ccb30bbabbda01801e48ff2db49e..98c3cedc865d548f175edaaec34a6badf42f83a2) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da8c05b3e520cd80b8f824d0f3804149bf5c1074/act/public/2008/6-biosecurity-amendment-act-2008.md) | first version |  |
+| 26 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e7e038a2b11a5667ac6ade7c5b41b7076977ab2/act/public/2008/6-biosecurity-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 March 2008: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d52404b3855fe2b4534b94c6d050d1715489058f))
+- 27 March 2008: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b2b2a819ef30bec3e736751d2d24e562ae7e5fd))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be7bdc91f01ee5567550aef0f864c6695aaa67a/secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd31c0e474c52bfbc3e45a5c289f8345d5d30aee/secondary-legislation/pco-drafted/2013/342-trans-tasman-proceedings-act-commencement-order-2013.md) | first version |  |

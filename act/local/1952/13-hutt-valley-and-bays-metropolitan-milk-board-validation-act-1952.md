@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ba11d5225027d71b35164a18703e99a853d9215/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | first version |  |
+| 27 September 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6dbf6fd2f57f99442cf290cd9f8a3f70f79c1b9/act/local/1952/13-hutt-valley-and-bays-metropolitan-milk-board-validation-act-1952.md) | first version |  |

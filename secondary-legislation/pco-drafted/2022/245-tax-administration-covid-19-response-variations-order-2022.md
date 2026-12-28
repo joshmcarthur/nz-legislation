@@ -1,6 +1,6 @@
 # Tax Administration (COVID-19 Response Variations) Order 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d70866ce0051598950f6002d6247fc0f93bd22b/245-tax-administration-covid-19-response-variations-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/245/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/033e1348c745267928f0186299940590439f2907/245-tax-administration-covid-19-response-variations-order-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2022/245-tax-administration-covid-19-response-variations-order-2022.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2022/245/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2022/245** · Ended on 1 October 2023. Not on `main` · Inland Revenue Department
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d70866ce0051598950f6002d6247fc0f93bd22b/245-tax-administration-covid-19-response-variations-order-2022.md) | first version |  |
+| 1 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/033e1348c745267928f0186299940590439f2907/245-tax-administration-covid-19-response-variations-order-2022.md) | first version |  |

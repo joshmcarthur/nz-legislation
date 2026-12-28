@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d16e164148a721fc777d581a2943df35b72f626f/secondary-legislation/pco-drafted/2017/95-marine-and-coastal-area-takutai-moana-wardens-regulations-2017.md) | first version |  |
+| 15 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9417e8bbe70362e6be1b2d4d19383e3801a8c403/secondary-legislation/pco-drafted/2017/95-marine-and-coastal-area-takutai-moana-wardens-regulations-2017.md) | first version |  |

@@ -1,6 +1,6 @@
 # Post Office Acts Amendment Act 1893
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/11cb6353b141020900624b4d09c6d456623f18a5/19-post-office-acts-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/19-post-office-acts-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/19/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a957b4fee22613874e37b32a0c37bd093d19ab5/19-post-office-acts-amendment-act-1893.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1893/19-post-office-acts-amendment-act-1893.md) · [Official version](https://www.legislation.govt.nz/act/public/1893/19/en/latest/) · [All legislation](../../../README.md)
 
 **1893 No 19** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98d0e1e6a10ab6e4a2445d6d2e0236e1ebebf676/act/public/1893/19-post-office-acts-amendment-act-1893.md) | first version |  |
+| 19 September 1893 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/899e8a81cd290939dacd16c56a4673f9a75f9676/act/public/1893/19-post-office-acts-amendment-act-1893.md) | first version |  |

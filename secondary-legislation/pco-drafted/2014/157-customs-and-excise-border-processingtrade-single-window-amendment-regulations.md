@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/387adc870cb34a57daacf828ea06fd9a481a7442/secondary-legislation/pco-drafted/2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md) | first version |  |
+| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/688cd6cb5925f7794f77b3d05cd3bb98420a2d55/secondary-legislation/pco-drafted/2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 June 2014: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb664e7f26ccf7dbee44aeafcb898784067e791f))
+- 24 June 2014: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66257397f1348264c5816c6145592dee46149914))

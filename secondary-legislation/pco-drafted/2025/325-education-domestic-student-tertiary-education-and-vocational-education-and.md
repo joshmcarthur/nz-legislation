@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c2fe77832c69d00b56645cf3f7cb51043ee5efb/secondary-legislation/pco-drafted/2025/325-education-domestic-student-tertiary-education-and-vocational-education-and.md) | first version |  |
+| 10 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46bf71cf8a00d6c0620c17069fa08d67c591b4c4/secondary-legislation/pco-drafted/2025/325-education-domestic-student-tertiary-education-and-vocational-education-and.md) | first version |  |

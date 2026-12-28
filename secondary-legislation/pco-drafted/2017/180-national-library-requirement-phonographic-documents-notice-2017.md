@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b05f8c3559b9b1b16dcc19a6d0596f8ad2b8cdd/secondary-legislation/pco-drafted/2017/180-national-library-requirement-phonographic-documents-notice-2017.md) | first version |  |
+| 24 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d5c5ef928562ce048def5b64d2652ad320d971b/secondary-legislation/pco-drafted/2017/180-national-library-requirement-phonographic-documents-notice-2017.md) | first version |  |

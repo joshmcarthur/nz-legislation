@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 3 April 2001 and 3 September 2007. The changes in that time show as one.
+> There is no text between 3 April 2001 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/585a25c779fd9059fa6b4c149ea3e25341788294/act/public/2001/9-crimes-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/585a25c779fd9059fa6b4c149ea3e25341788294) |  |
-| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d514471e3daa7a544df8da1e8a925ba519f6910f/act/public/2001/9-crimes-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4da37668719a274c4769ea92378af86f9da2a9cb..ec0408471c136f2371e44661a70c74d71822add4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5d9abeeba2e3fa79f2a80d04ec9640b3d46474c/act/public/2001/9-crimes-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5d9abeeba2e3fa79f2a80d04ec9640b3d46474c) |  |
+| 3 April 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/467559b54b5fd32bbb2bde257e7165fe83c332b1/act/public/2001/9-crimes-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/71d8b3bbf2732d82b61579a1f5213f077b4d14f9..6ba5f9775491ce5dbc58eb5f59520b9645558d26) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9e289be0b5c931892f13e8ee340d8762a0cd36))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))

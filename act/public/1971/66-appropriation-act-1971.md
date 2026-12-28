@@ -1,6 +1,6 @@
 # Appropriation Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9c6d83021e0dd887730da896b8d392e453515269/66-appropriation-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/66-appropriation-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/66/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40ea12d4e9ea90b6bcea0524ac97f6c8bb00b1bc/66-appropriation-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/66-appropriation-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/66/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 66** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/415096a06a4591e4a16021eed08aba3f9ee71628/act/public/1971/66-appropriation-act-1971.md) | first version |  |
+| 27 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3cfdb8eb6bd4f2caaf7004f12dcec814982c6ff/act/public/1971/66-appropriation-act-1971.md) | first version |  |

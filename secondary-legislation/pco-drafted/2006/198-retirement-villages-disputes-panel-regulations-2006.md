@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 July 2006 and 1 May 2023. The changes in that time show as one.
+> There is no text between 28 July 2006 and 1 May 2023, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2023 | [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../../../secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9e939f520239a640b7cf4b108d10332f9e1ff6a/secondary-legislation/pco-drafted/2006/198-retirement-villages-disputes-panel-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e939f520239a640b7cf4b108d10332f9e1ff6a) |  |
-| 28 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f5ad94387685b465e15cf36ab2911c6a4bb8b8e/secondary-legislation/pco-drafted/2006/198-retirement-villages-disputes-panel-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/efa0ac71c04f47fa4b91d74f87ec0b3699f535d8..851a67984f4666244005df4d4fc823ea7a188f20) |
+| 1 May 2023 | [Witnesses and Interpreters Fees, Allowances, and Expenses Regulations 2023](../../../secondary-legislation/pco-drafted/2023/18-witnesses-and-interpreters-fees-allowances-and-expenses-regulations-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a1182fa877677b4dbf7f86c7527d33981cc7dd/secondary-legislation/pco-drafted/2006/198-retirement-villages-disputes-panel-regulations-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48a1182fa877677b4dbf7f86c7527d33981cc7dd) |  |
+| 28 July 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e3769fe7fc1a0619944e5a0bd314a3d87e77d40/secondary-legislation/pco-drafted/2006/198-retirement-villages-disputes-panel-regulations-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11e23a9e88471b64ee1e6ccea4acceb1d5f0be59..ef2809063a21f60db5004dee54a6da28856e75aa) |

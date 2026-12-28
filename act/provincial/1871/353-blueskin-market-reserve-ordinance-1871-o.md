@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b225b69de60e37f8f1be046e63e02de661c2ae/act/provincial/1871/353-blueskin-market-reserve-ordinance-1871-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10801abd9b47926c9567fe46e57e76e86e20ede9/act/provincial/1871/353-blueskin-market-reserve-ordinance-1871-o.md) | first version |  |

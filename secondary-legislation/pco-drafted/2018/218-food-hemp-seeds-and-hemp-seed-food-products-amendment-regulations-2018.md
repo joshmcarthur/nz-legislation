@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cfae4f34dabfb19f33532a267e24f5a4ef01b52/secondary-legislation/pco-drafted/2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md) | first version |  |
+| 5 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b79aa051131a6cf14d588370de6bd39e6e33fedf/secondary-legislation/pco-drafted/2018/218-food-hemp-seeds-and-hemp-seed-food-products-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 November 2018: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd2c82702d2c810a8c3411c9004de0a3a4ed8ad0))
+- 12 November 2018: [Food Regulations 2015](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be5647f1433664fe751abc5e9ae6412b1bf7a6da))

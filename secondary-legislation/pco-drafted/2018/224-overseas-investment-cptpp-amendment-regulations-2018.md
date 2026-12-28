@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6313c9119642de17f34f09ee70f4775de0502ec9/secondary-legislation/pco-drafted/2018/224-overseas-investment-cptpp-amendment-regulations-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25383cd1314cb1c635626992fc9783604ba17e8f/secondary-legislation/pco-drafted/2018/224-overseas-investment-cptpp-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2018: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d898fdb9ec19220e4c66524b926fa098ad3d60e))
+- 30 December 2018: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6499ed6271c0c2bfbd466730ef9c5727a12488ae))

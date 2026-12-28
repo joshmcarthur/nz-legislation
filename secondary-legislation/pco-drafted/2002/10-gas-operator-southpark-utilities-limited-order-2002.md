@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84d8e5afd1f7d24121932859ac069e41e86ac377/secondary-legislation/pco-drafted/2002/10-gas-operator-southpark-utilities-limited-order-2002.md) | first version |  |
+| 8 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00e639fca295282600442b9a22d476bb614ffec2/secondary-legislation/pco-drafted/2002/10-gas-operator-southpark-utilities-limited-order-2002.md) | first version |  |

@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87ce0bc5c23bc1580472301dbae06effc4128893/act/public/2007/99-court-martial-appeals-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/87ce0bc5c23bc1580472301dbae06effc4128893) |  |
-| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/341abdf31ecd556f640ae2c24b5d07eadc83c332/act/public/2007/99-court-martial-appeals-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba8f8d54e5133cce86155128462c140dc55ffa9a..d835536ef57d9e2b5cd95121fa13ca66068865a4) |
+| 1 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc52e0104b4a1710413d40e0009fd6215441418a/act/public/2007/99-court-martial-appeals-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc52e0104b4a1710413d40e0009fd6215441418a) |  |
+| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df88c213491c3c0f9ff3f0b5d1084833a0bd67a2/act/public/2007/99-court-martial-appeals-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00f18d9c84a8e05248dfca9225a97f85d7e8dad9..8f9e0df22be9b17d5cf38aa20d6acf5f559c09ec) |
 
 ## What this law changed (6)
 
-- 1 July 2009: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/236e532bce6a314c5222b1d160fa7d0e8b7ffa1b))
-- 1 July 2009: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c12f238929facb629f9f8b08b09461364ecf63f5))
-- 1 July 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e06dad6702a57b927d10dcb592de04290f56a9c))
-- 1 July 2009: [Courts Security Act 1999](../../../act/public/1999/115-courts-security-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41b86fc82895fa31d2705c49d0746d7005d49f21))
-- 1 July 2009: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1241f3a3b09567eb3cc589e0e5a1acfb477cb870))
-- 1 July 2009: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6af20f025029d2cd7405b71eb8486127a51fe29e))
+- 1 July 2009: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19763ffc7704715fee639582b445ecbdabe5bc3a))
+- 1 July 2009: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63c6709b83a09005f3b41846409711d2ef5cde5d))
+- 1 July 2009: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56a1e0075e95c089a47848385a776094add4b48f))
+- 1 July 2009: [Courts Security Act 1999](../../../act/public/1999/115-courts-security-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b805832030665ed276e1b64eb815835d2ad07f1))
+- 1 July 2009: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a71fb949f55f03ef2d75fad6baf6ebc415b8ecbb))
+- 1 July 2009: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aab7541a70239aed25815ffb87330d34612d76ee))

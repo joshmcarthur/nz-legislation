@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92a50319ad44f9a717db67bb90276964260bf010/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) | first version |  |
+| 4 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceffba248dbc32a2759055fe14fe4105e34cddd2/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) | first version |  |

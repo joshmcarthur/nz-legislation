@@ -1,6 +1,6 @@
 # Revocation of the Securities Act (Post Office Investment Society Limited) Exemption Notice 1984
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c459c84f95245707e15edd552d66ed2bc626def2/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/226/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/13941e835243bc2fbd6801f4261606b7ea992f17/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/226/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1993/226** · Ended on 6 November 2008. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c459c84f95245707e15edd552d66ed2bc626def2/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13941e835243bc2fbd6801f4261606b7ea992f17/226-revocation-of-the-securities-act-post-office-investment-society-limited.md) | first version |  |

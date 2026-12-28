@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c34a6eca444dc3da94a92031c33d5a5d342c0d1f/act/local/1966/15-otago-harbour-board-empowering-act-1966.md) | first version |  |
+| 3 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27c585e860975943208fef0a74a91cf2f9a58cb4/act/local/1966/15-otago-harbour-board-empowering-act-1966.md) | first version |  |

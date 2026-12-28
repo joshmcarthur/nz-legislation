@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92afb901e9f09a6e6cf7359b5c03bb369e1b7193/act/private/1961/1-whakatane-board-mills-limited-water-supply-act-1961.md) | first version |  |
+| 19 October 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40ec862a28bba61a618492a47223377451b8dfb4/act/private/1961/1-whakatane-board-mills-limited-water-supply-act-1961.md) | first version |  |

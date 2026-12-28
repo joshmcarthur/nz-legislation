@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a1392415f3b3c0afa4df24b3d1ccfc5959ada0f/act/public/2009/47-crimes-amendment-act-2009.md) | first version |  |
+| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/889ac478779e32a8a6f555e30fcf97b4be1fcc6a/act/public/2009/47-crimes-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0f641035feda7546d54e5cf847c7b77a34fcf8b))
+- 1 December 2009: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96948fdcf2875fa9e4783f9d94c0219e5f1b2f55))

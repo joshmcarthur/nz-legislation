@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42f1a250170c67820d1c6f419b301004776fb7de/secondary-legislation/pco-drafted/2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba8b8a587b0930cb65c210ae8a87ce13b987c95f/secondary-legislation/pco-drafted/2010/254-customs-and-excise-revenue-collection-threshold-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c08ec818d886e06a37615261340f90cdfc6af2c))
+- 1 October 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a7b4b6b231b840116600b15cc22d7e14cf9f6e4))

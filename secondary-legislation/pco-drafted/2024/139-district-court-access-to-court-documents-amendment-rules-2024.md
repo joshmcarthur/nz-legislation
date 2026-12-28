@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee95261dfaab5e1ece6dfa719778e9cc5212dbb7/secondary-legislation/pco-drafted/2024/139-district-court-access-to-court-documents-amendment-rules-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57193f2fd837cdfb4caa5f224db48bd68c1dae62/secondary-legislation/pco-drafted/2024/139-district-court-access-to-court-documents-amendment-rules-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2024: [District Court (Access to Court Documents) Rules 2017](../../../secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19c2a89db0aa717655e9315d28b0969d016a7245))
+- 1 September 2024: [District Court (Access to Court Documents) Rules 2017](../../../secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28efa2abafd2db334763826cbfd63880ede4575b))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ed8b6e0dd4e394e9137ae7deec0b6f2ff284735/secondary-legislation/pco-drafted/2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md) | first version |  |
+| 8 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4584b6459ff9daa8ab172ce048e1b2f1e2b0acb7/secondary-legislation/pco-drafted/2025/305-resale-right-for-visual-artists-reciprocating-countries-amendment-order-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 8 January 2026: [Resale Right for Visual Artists (Reciprocating Countries) Order 2024](../../../secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b3649fc67e4deb65d9a48093eb607ecb94a4f2b))
-- 30 June 2026: [Resale Right for Visual Artists (Reciprocating Countries) Order 2024](../../../secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffdd42321d658edfb47f64595376990ccded3987))
+- 8 January 2026: [Resale Right for Visual Artists (Reciprocating Countries) Order 2024](../../../secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b8d6038f8d24accb8ee89e01fdb2e5c44c16f77))
+- 30 June 2026: [Resale Right for Visual Artists (Reciprocating Countries) Order 2024](../../../secondary-legislation/pco-drafted/2024/156-resale-right-for-visual-artists-reciprocating-countries-order-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/def2a34f6e1703e013538e5a0427ef469e200f62))

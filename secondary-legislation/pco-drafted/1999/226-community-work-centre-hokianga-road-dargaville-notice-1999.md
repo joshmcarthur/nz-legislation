@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b480a2fb15dffff88524727b8e64e81263914e3e/secondary-legislation/pco-drafted/1999/226-community-work-centre-hokianga-road-dargaville-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3d6338b5e88d026a5ef8831ef04f54499bf1237/secondary-legislation/pco-drafted/1999/226-community-work-centre-hokianga-road-dargaville-notice-1999.md) | first version |  |

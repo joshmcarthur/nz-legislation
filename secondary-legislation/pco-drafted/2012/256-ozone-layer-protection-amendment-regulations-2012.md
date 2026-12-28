@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7491c4ecb354b2bed18324d1a226174df15ca99c/secondary-legislation/pco-drafted/2012/256-ozone-layer-protection-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fa06a30362f910ec15e16d5a4acc62a49ae4b97/secondary-legislation/pco-drafted/2012/256-ozone-layer-protection-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ac156e61b2913bc74a80cb8dffc253f003e6014))
+- 1 October 2012: [Ozone Layer Protection Regulations 1996](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c52b709995175f44b322b7cb4e558c9783f55835))

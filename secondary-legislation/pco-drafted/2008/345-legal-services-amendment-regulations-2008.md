@@ -1,6 +1,6 @@
 # Legal Services Amendment Regulations 2008
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4309645aab0bd1adc6873b149ca1aff3f3909cda/345-legal-services-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/345-legal-services-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/345/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d7ba343c8feb34cfdca8b93a593eeaec5fb6f95/345-legal-services-amendment-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/345-legal-services-amendment-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/345/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2008/345** · Ended on 1 July 2011. Not on `main` · Ministry of Justice
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4309645aab0bd1adc6873b149ca1aff3f3909cda/345-legal-services-amendment-regulations-2008.md) | first version |  |
+| 1 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d7ba343c8feb34cfdca8b93a593eeaec5fb6f95/345-legal-services-amendment-regulations-2008.md) | first version |  |

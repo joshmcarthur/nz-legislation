@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb35e148c3adc7dbc46a016264d6479d19685458/act/public/1983/148-reserves-and-other-lands-disposal-act-1983.md) | first version |  |
+| 19 July 1990 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c9f776e3e9f2cf6e0ea6c85a4c5e0de3b27e09b/act/public/1983/148-reserves-and-other-lands-disposal-act-1983.md) | first version |  |

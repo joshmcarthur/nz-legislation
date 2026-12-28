@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4a84bd8ebbd6e400d907a7bdd0ea88e36c7a2d2/secondary-legislation/pco-drafted/2011/381-corrections-immigration-information-disclosure-regulations-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/107d4b258270db7a59aaccd9e9d491547705c644/secondary-legislation/pco-drafted/2011/381-corrections-immigration-information-disclosure-regulations-2011.md) | first version |  |

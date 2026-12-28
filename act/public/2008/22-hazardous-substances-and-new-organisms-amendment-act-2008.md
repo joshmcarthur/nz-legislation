@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/caa0d457a4a71d92e2416b9d296c3b2ff82dea77/act/public/2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md) | first version |  |
+| 8 April 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d5d6cfc9338458777fecb8ef0dc1ac1afb38e4/act/public/2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2008: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea34369a361be6d178be516d5b499a5860964790))
+- 9 April 2008: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73b201fed4879276992936023542964cb9a56cdc))

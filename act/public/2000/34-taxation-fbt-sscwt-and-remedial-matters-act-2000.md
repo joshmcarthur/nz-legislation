@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 25 September 2000 and 3 September 2007. The changes in that time show as one.
+> There is no text between 25 September 2000 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a1f66ea777a1335da866264b055f46b28390dd8/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a1f66ea777a1335da866264b055f46b28390dd8) |  |
-| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb7bf4328366a05ba99ddaad77fabe8fce15a0be/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f7228521f27282c04f38161733c57ee5d73bae1e..433c1c890074824cbbab4f2451f544693891250a) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5dd3988fef409acfa6ec9659a6601a57c96365f/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5dd3988fef409acfa6ec9659a6601a57c96365f) |  |
+| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16f9965af70bd67d51707555b20ad23edb6e90c/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/570e9dbe3de5b7fb33e1a11cb71925d1369fbb2d..31c30eb52d623443819eaba16938bed10fbbd73d) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf5ef7f048a630679dfb2a598f5caddece63c91))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8c2f4c11efe73617de9f239a667b9be9ed3f577/secondary-legislation/pco-drafted/2025/298-education-and-training-otago-polytechnic-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b249d5966ce796b9d53655ea954bd92892d95743/secondary-legislation/pco-drafted/2025/298-education-and-training-otago-polytechnic-order-2025.md) | first version |  |

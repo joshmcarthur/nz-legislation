@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 19 August 1891 and 3 September 2007. The changes in that time show as one.
+> There is no text between 19 August 1891 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/739f3b9588bef39ab58e98bc2465a2f0c95051c9/act/local/1891/3-canterbury-society-of-arts-reserve-act-1889-extension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/739f3b9588bef39ab58e98bc2465a2f0c95051c9) |  |
-| 19 August 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75eb194e3eb79a9905e285443b44c2f49611defd/act/local/1891/3-canterbury-society-of-arts-reserve-act-1889-extension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/144c9d8d47c6c4f094bef30f71a72693bccfa257..2dc97a83f83361c7e6de361da4d5ba893f638061) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff356e741816194e80385e7a4db212e7f501933c/act/local/1891/3-canterbury-society-of-arts-reserve-act-1889-extension-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff356e741816194e80385e7a4db212e7f501933c) |  |
+| 19 August 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30e73dc0e7a85a4de6a65a430901a4f8d3685f76/act/local/1891/3-canterbury-society-of-arts-reserve-act-1889-extension-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4c16929f84c84471acf77e3e94228a0e82d34cb..ab8278b99b4e2b976ff35c53e06d7957d8fe8a3a) |

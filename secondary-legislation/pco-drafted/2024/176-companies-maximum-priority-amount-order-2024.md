@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17d6d7d5d81700548cdebd17a623114341d8ae4b/secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md) | first version |  |
+| 26 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e3f2a9f1c5e758e302c6285950b41d902a68e1b/secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2024: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27019d03e6a93c453c1dd6e5d71d3ab612213952))
+- 30 September 2024: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57a5ac74b66d42f04c91369827b0ab9021046ea4))

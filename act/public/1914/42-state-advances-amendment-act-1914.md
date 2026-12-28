@@ -1,6 +1,6 @@
 # State Advances Amendment Act 1914
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/298610b31354b16d379bd27d00e05ebfec2506d3/42-state-advances-amendment-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/42-state-advances-amendment-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6ca94ad9de75a8d8a88ca165af4e9e86ec0fe4f8/42-state-advances-amendment-act-1914.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1914/42-state-advances-amendment-act-1914.md) · [Official version](https://www.legislation.govt.nz/act/public/1914/42/en/latest/) · [All legislation](../../../README.md)
 
 **1914 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa5f15685b71b56ab169500690647e93f40627c8/act/public/1914/42-state-advances-amendment-act-1914.md) | first version |  |
+| 2 November 1914 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27ffabd0890ef2f1d84833193bea3535e8d8e0fa/act/public/1914/42-state-advances-amendment-act-1914.md) | first version |  |

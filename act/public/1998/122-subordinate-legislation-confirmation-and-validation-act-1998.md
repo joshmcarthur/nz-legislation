@@ -1,6 +1,6 @@
 # Subordinate Legislation (Confirmation and Validation) Act 1998
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c5f9099bdd9fe058bc5e8f3ea77609a9aab12490/122-subordinate-legislation-confirmation-and-validation-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/122-subordinate-legislation-confirmation-and-validation-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/122/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70623a09e0db12a593f9177b1d15248547df07fb/122-subordinate-legislation-confirmation-and-validation-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/122-subordinate-legislation-confirmation-and-validation-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/122/en/latest/) · [All legislation](../../../README.md)
 
 **1998 No 122** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f45aae12e5f0dbd39f688d70ef54fdf5d780975e/act/public/1998/122-subordinate-legislation-confirmation-and-validation-act-1998.md) | first version |  |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69d750ee93621d58522fb7c8c38ecdc1259c8ec0/act/public/1998/122-subordinate-legislation-confirmation-and-validation-act-1998.md) | first version |  |

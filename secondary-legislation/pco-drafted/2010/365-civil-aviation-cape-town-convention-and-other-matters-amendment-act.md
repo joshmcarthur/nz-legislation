@@ -1,6 +1,6 @@
 # Civil Aviation (Cape Town Convention and Other Matters) Amendment Act Commencement Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/691f6ff88bcd49b42fb32ef0091202da6873c053/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/365/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6ea9a54e320eb74e22605ebf82e4b370ad40695/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/365/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/365** · Ended on 5 April 2025. Not on `main` · Ministry of Transport
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/691f6ff88bcd49b42fb32ef0091202da6873c053/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) | first version |  |
+| 5 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6ea9a54e320eb74e22605ebf82e4b370ad40695/365-civil-aviation-cape-town-convention-and-other-matters-amendment-act.md) | first version |  |

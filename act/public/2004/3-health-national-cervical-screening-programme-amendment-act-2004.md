@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 7 March 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 7 March 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203777b12bd847e4b4e62a1de18d180597fd42b9/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/203777b12bd847e4b4e62a1de18d180597fd42b9) |  |
-| 7 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d4f06f94e289c20d722a836d7e713a5a7f084ba/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f29cd14f02f7b925da84951717fcbb441721a853..d0faa7e79adcb7a5b98b464ba8d20f2b3a0095ad) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/502965afdc007d18f1707bdb3db18f50d62eb5be/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/502965afdc007d18f1707bdb3db18f50d62eb5be) |  |
+| 7 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9cefd0463a60ccbd4938dc5c73cc1114789126a5/act/public/2004/3-health-national-cervical-screening-programme-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a69edbe6aa08d722e00647c31bbd9cd3f8f70d1..1d40e0efc56a70ed96ba6480750688152fac86a7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32586da9e9a4a473962edceaec7318ddc9ad9a42))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))

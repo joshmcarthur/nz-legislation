@@ -1,6 +1,6 @@
 # Mining Companies Acts Amendment Act 1898
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2196c99f6f568c3f757bf72cecd27fc88fa13714/27-mining-companies-acts-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/27-mining-companies-acts-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fae8bfb87bf3bd3c02abdbc5117f205c7dfd49bd/27-mining-companies-acts-amendment-act-1898.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1898/27-mining-companies-acts-amendment-act-1898.md) · [Official version](https://www.legislation.govt.nz/act/public/1898/27/en/latest/) · [All legislation](../../../README.md)
 
 **1898 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/399a44a4073ed42a361f663b225055f4ef021f69/act/public/1898/27-mining-companies-acts-amendment-act-1898.md) | first version |  |
+| 5 November 1898 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60fc716f25b916cbe3c1303066f48278ffc3b803/act/public/1898/27-mining-companies-acts-amendment-act-1898.md) | first version |  |

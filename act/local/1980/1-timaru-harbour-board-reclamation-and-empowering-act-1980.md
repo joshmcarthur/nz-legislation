@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 August 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cf8379a2d750562c1870eb338230f55afce079c/act/local/1980/1-timaru-harbour-board-reclamation-and-empowering-act-1980.md) | first version |  |
+| 17 August 1980 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf0e92ee0a2e83742b4e02dbc39a7493e0d31a5d/act/local/1980/1-timaru-harbour-board-reclamation-and-empowering-act-1980.md) | first version |  |

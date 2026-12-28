@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4043182d4d95419fb594bee1cbe28a86c5d2ab9/secondary-legislation/pco-drafted/2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be49a255128bbbf8b99cf700a90004de1a46cd5b/secondary-legislation/pco-drafted/2025/35-fisheries-licensed-fish-receivers-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2025: [Fisheries (Licensed Fish Receivers) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77894aac45ad7a1d9dce2b92a39ed41e8bf37efd))
+- 10 April 2025: [Fisheries (Licensed Fish Receivers) Regulations 1997](../../../secondary-legislation/pco-drafted/1997/291-fisheries-licensed-fish-receivers-regulations-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/452426ede234e3df3a02c10f903da3af69e025d8))

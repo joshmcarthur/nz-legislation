@@ -1,6 +1,6 @@
 # Health Sector Transfers (Provider Arrangements) Order 2003
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/937eb3f6d027bcd85d89654b721188d8b9355e38/219-health-sector-transfers-provider-arrangements-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/219/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1fc351b6c0d7b105506e1d601b6158e824ddcfb5/219-health-sector-transfers-provider-arrangements-order-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/219-health-sector-transfers-provider-arrangements-order-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/219/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2003/219** · Ended on 1 July 2022. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/937eb3f6d027bcd85d89654b721188d8b9355e38/219-health-sector-transfers-provider-arrangements-order-2003.md) | first version |  |
+| 1 July 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fc351b6c0d7b105506e1d601b6158e824ddcfb5/219-health-sector-transfers-provider-arrangements-order-2003.md) | first version |  |

@@ -1,6 +1,6 @@
 # Commodity Levies (Passionfruit) Order 2002
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a71974d69670117c8600a07d2f65c51996c4d16f/366-commodity-levies-passionfruit-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/366-commodity-levies-passionfruit-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/366/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/66ebd9b66d8de565d020aaaf8ea9cfdf695ac685/366-commodity-levies-passionfruit-order-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/366-commodity-levies-passionfruit-order-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/366/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2002/366** · Ended on 30 October 2008. Not on `main` · Ministry of Agriculture and Forestry
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a71974d69670117c8600a07d2f65c51996c4d16f/366-commodity-levies-passionfruit-order-2002.md) | first version |  |
+| 30 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ebd9b66d8de565d020aaaf8ea9cfdf695ac685/366-commodity-levies-passionfruit-order-2002.md) | first version |  |

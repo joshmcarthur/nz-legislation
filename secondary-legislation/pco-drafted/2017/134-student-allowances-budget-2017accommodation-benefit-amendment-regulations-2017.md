@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/735504941dc294ad68befb24e9d14aa433a61a1f/secondary-legislation/pco-drafted/2017/134-student-allowances-budget-2017accommodation-benefit-amendment-regulations-2017.md) | first version |  |
+| 26 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72935bc4c28d03c36debcd6339e88fbc0a5658df/secondary-legislation/pco-drafted/2017/134-student-allowances-budget-2017accommodation-benefit-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b8d4a542f2bb1da1910b454eeadb2d4e97e851f))
+- 1 April 2018: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e532187f32006902bd3e423b1659ac2fe828ca56))

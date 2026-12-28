@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4a68982a7fa5e62ffc72ad30c808ba75e0d84db/secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md) | first version |  |
+| 25 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3256a6844d4baa3eeb90bc162e3cd51b18b8ce1/secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 June 2015: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c11bc531f824d389de76c83e27751797ca507df))
+- 8 June 2015: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/376150e12c20c12fc6cf2b5a92ad894062701238))

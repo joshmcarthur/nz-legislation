@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13206e92d93a87bb847e68d81a9a34df68874d1b/secondary-legislation/pco-drafted/2008/233-court-martial-act-commencement-order-2008.md) | first version |  |
+| 4 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b70236890db2bf3011516210478ef6ebf9a2de2/secondary-legislation/pco-drafted/2008/233-court-martial-act-commencement-order-2008.md) | first version |  |

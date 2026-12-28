@@ -1,6 +1,6 @@
 # Local Authorities Superannuation Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5dc7bfd3fc1b0581a9290103786005902c64626/244-local-authorities-superannuation-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/244-local-authorities-superannuation-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/244/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1eebb2a9c631f17e2c1fc5135c2d08faad31706/244-local-authorities-superannuation-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/244-local-authorities-superannuation-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/244/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 244** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c208325d7884a7b3082d0a621f449989fc90bdca/act/public/1908/244-local-authorities-superannuation-act-1908.md) | first version |  |
+| 10 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d6287d3825dce9134e4abdef320d6b9203b9fb0/act/public/1908/244-local-authorities-superannuation-act-1908.md) | first version |  |

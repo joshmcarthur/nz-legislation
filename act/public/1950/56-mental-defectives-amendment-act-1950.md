@@ -1,6 +1,6 @@
 # Mental Defectives Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b2313a444a52578453ba0d5ddd104eeb7a4c2ac2/56-mental-defectives-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/56-mental-defectives-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/291e061967874907dcb7a3badbd7a31fe1b3f4ee/56-mental-defectives-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/56-mental-defectives-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/56/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb60ef95987b3ded19b1e0fcd9570202318b08a0/act/public/1950/56-mental-defectives-amendment-act-1950.md) | first version |  |
+| 23 November 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a94108a380c11bd7dea83d58c08b8a940b926083/act/public/1950/56-mental-defectives-amendment-act-1950.md) | first version |  |

@@ -1,6 +1,6 @@
 # Apple Transitional Export Quota Act 2022
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6a86f53ee09a58b9dbde7f6e41feee8989bc757/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/678ae55960819014cf77c1d953a1f004102b7acb/60-apple-transitional-export-quota-act-2022.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2022/60-apple-transitional-export-quota-act-2022.md) · [Official version](https://www.legislation.govt.nz/act/public/2022/60/en/latest/) · [All legislation](../../../README.md)
 
 **2022 No 60** · Ended on 1 January 2026. Not on `main` · Ministry for Primary Industries
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6a86f53ee09a58b9dbde7f6e41feee8989bc757/60-apple-transitional-export-quota-act-2022.md) | first version |  |
+| 1 January 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/678ae55960819014cf77c1d953a1f004102b7acb/60-apple-transitional-export-quota-act-2022.md) | first version |  |

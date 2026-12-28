@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 October 1878 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1878 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Waitaki High School Amendment Act 1963](../../../act/public/1963/18-waitaki-high-school-amendment-act-1963.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/30a3fe5a6b914aff3f8cc9f68656b8672c1cea29/act/local/1878/18-waitaki-high-school-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/30a3fe5a6b914aff3f8cc9f68656b8672c1cea29) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/179160ba7d3d857c1d81b26ec93420a12648e46b/act/local/1878/18-waitaki-high-school-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/06100364a8f3f2328d4f0afff8efa1104c999f29..2267b96225709cb3afd2f1a495062d0e93949105) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Waitaki High School Amendment Act 1963](../../../act/public/1963/18-waitaki-high-school-amendment-act-1963.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/42663811fc89e1ecbfcc26d894bdc6a090df86f9/act/local/1878/18-waitaki-high-school-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42663811fc89e1ecbfcc26d894bdc6a090df86f9) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b25fd94c06b79be83025e30537c51a3a94723ce5/act/local/1878/18-waitaki-high-school-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e22759509b351999a6898b2240295eccd9e3f49..59aaac1a15bfb7eb771ce9c9b6edd01ad2712a12) |

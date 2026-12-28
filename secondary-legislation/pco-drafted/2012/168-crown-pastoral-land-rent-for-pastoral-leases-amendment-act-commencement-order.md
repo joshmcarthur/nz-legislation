@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d2cf7b61119e2b2916fa5031fbf292f1442facd/secondary-legislation/pco-drafted/2012/168-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-commencement-order.md) | first version |  |
+| 2 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18543767cf5c4fe652bd99dc9b47242ed6d9a1d0/secondary-legislation/pco-drafted/2012/168-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-commencement-order.md) | first version |  |

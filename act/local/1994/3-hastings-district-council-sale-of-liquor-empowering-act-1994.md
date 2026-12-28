@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79d52599b4ddcef121a32ffbf8d0ce99a051f30e/act/local/1994/3-hastings-district-council-sale-of-liquor-empowering-act-1994.md) | first version |  |
+| 17 September 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9025c4fb6edece6023d0d5fff85e0aa5ba49639/act/local/1994/3-hastings-district-council-sale-of-liquor-empowering-act-1994.md) | first version |  |

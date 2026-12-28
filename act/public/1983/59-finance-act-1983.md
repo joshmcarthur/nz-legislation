@@ -1,6 +1,6 @@
 # Finance Act 1983
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/97f19980386ee3ceb686f714f01c5c58edc2c74d/59-finance-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/59-finance-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/035cfcbce86a140a41af71d9879c0d2a5f7bb49b/59-finance-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/59-finance-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/59/en/latest/) · [All legislation](../../../README.md)
 
 **1983 No 59** · Ended on 3 June 2017. Not on `main` · Treasury
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97f19980386ee3ceb686f714f01c5c58edc2c74d/59-finance-act-1983.md) | first version |  |
+| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/035cfcbce86a140a41af71d9879c0d2a5f7bb49b/59-finance-act-1983.md) | first version |  |

@@ -1,6 +1,6 @@
 # Consumer Information Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/737cb7465a20d057dc1d4a635456278f4cb599ab/12-consumer-information-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/12-consumer-information-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d3139408b4e32c227d627b6d7f24ae561bc5a3aa/12-consumer-information-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/12-consumer-information-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/12/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcb90b94e665e657edb170bb3c8f1af3ec4ea29f/act/public/1969/12-consumer-information-act-1969.md) | first version |  |
+| 22 August 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4b4d8c72e11b40a9d2d56e818d0fc021f1c3e57/act/public/1969/12-consumer-information-act-1969.md) | first version |  |

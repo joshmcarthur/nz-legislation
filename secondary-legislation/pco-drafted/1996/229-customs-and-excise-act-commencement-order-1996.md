@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba402f5b653fc83660ffa5ebfd0c12c42cbc8864/secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6895e5c94db5698db8f1e2e4a5852d8c02648486/secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0efee224a4671b90a12ff934bda04813f8c1ca6/secondary-legislation/pco-drafted/2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) | first version |  |
+| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/454a24e6e85c9c9e329826010c7adeb97813de61/secondary-legislation/pco-drafted/2022/234-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 September 2022: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a035624c157c88de34d0e447acde22a4807ca34))
+- 19 September 2022: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/598f710787f5357990b1c2159a68bdab3c03778f))

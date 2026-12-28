@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee663f72b57d8250fc01b762e36ab80bbca6638e/secondary-legislation/pco-drafted/2026/45-radiocommunications-fees-amendment-regulations-2026.md) | first version |  |
+| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47eddbfa0f0c0d050589d84dc60773e0982a225a/secondary-legislation/pco-drafted/2026/45-radiocommunications-fees-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/037c9b04072e606b53f63b44e791defa3456b832))
+- 1 July 2026: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d73aa1d3dc6c031a3337ef10af846e2a6c161a0d))

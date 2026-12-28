@@ -6,14 +6,14 @@
 
 ## 2 versions
 
-> There is no text between 8 November 1974 and 3 September 2007. The changes in that time show as one.
+> There is no text between 8 November 1974 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Government Superannuation Fund Amendment Act 1985](../../../act/public/1985/62-government-superannuation-fund-amendment-act-1985.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/64146c3d54de76f9a6a68f1d96728cf196dcca7a/act/public/1974/138-superannuation-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64146c3d54de76f9a6a68f1d96728cf196dcca7a) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0a82d1cd42bc1589b9720d348151c269e13c76c/act/public/1974/138-superannuation-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e9dca2a6a17506c772db341b69c4ea4586cb4f1..bf96505a8a348b51663f105c510d96afda927e10) |
+| 3 September 2007 | [Government Superannuation Fund Amendment Act 1985](../../../act/public/1985/62-government-superannuation-fund-amendment-act-1985.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc5aa8d80411087ea7dda1f3423e9bf930b01811/act/public/1974/138-superannuation-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cc5aa8d80411087ea7dda1f3423e9bf930b01811) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f17ef65610ae77c21a6110983fe024dda7585b2/act/public/1974/138-superannuation-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88f871584e3eff5b8be297518f47482d531057e3..a2a2dba6233e76a00949c9acd11981ac0bb29d3d) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8de495e3e822e6ca7d8d9c2526d3f7934b68bc3c))
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))
+- 3 September 2007: [Government Superannuation Fund Amendment Act 1969](../../../act/public/1969/38-superannuation-amendment-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4622a14cefbfd0ee8a1d56495e4512c4044f16f7))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/604cb27ce21db66106528a9387ad9f595e715976))

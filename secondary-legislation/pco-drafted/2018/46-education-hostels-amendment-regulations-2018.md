@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3983737749df58adeac995814a69594cc389d1a2/secondary-legislation/pco-drafted/2018/46-education-hostels-amendment-regulations-2018.md) | first version |  |
+| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e459a03f1acff37d0de5fc6a0aa87a2241ee1474/secondary-legislation/pco-drafted/2018/46-education-hostels-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b5d37ed9d009845abdcec7fb78f65b69a194744a))
+- 1 July 2019: [Education (Hostels) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/332-education-hostels-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/568078ef479bde725610b47e3845f40399b0e716))

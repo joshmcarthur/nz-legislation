@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 18 October 1884 and 3 September 2007. The changes in that time show as one.
+> There is no text between 18 October 1884 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1083f875d5cf73057caa8e960a0d8b2bb111fbe0/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1083f875d5cf73057caa8e960a0d8b2bb111fbe0) |  |
-| 18 October 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/965c71397bdd834da6a2254d6fca069952468afa/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76fefd09899afddc0243710de2d128a0b14a799c..929d6d3fbdc4dad5b2cfefabb38484eb296d1c94) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b5e5c6b2602ca0a7499d80ef9050f8c76484bf2/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0b5e5c6b2602ca0a7499d80ef9050f8c76484bf2) |  |
+| 18 October 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9c4565ba63a898c8095060b421f68e136e35824/act/local/1884/19-otago-harbour-board-empowering-act-1875-amendment-act-1884.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe69fbceb2f6bd118b0c55d5737efe2b3949e6bb..a5a823b2e27d18b730f7e086866c4322991af41c) |

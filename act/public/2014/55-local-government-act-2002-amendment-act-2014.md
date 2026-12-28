@@ -8,16 +8,16 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0e667a3cc082d2486e7bad73d5eaf448f09bc66/act/public/2014/55-local-government-act-2002-amendment-act-2014.md) | first version |  |
+| 7 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b74b24c1fdac1ab3e4b7866c4bbdc807916f549/act/public/2014/55-local-government-act-2002-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (9)
 
-- 7 August 2014: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91f316167f8103fc1920c808b43a09515b09aaaa))
-- 8 August 2014: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f06b7d29e9381cd8f468868ac9449f56bd40b491))
-- 8 August 2014: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f79d5e829ee0118676e9db5cb099217f968d6675))
-- 8 August 2014: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d144293a2a4ccebc781b40124f00040c5d08996))
-- 8 August 2014: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6bf17166c94c84c26d1c13714cee56a4b99dd78c))
-- 8 August 2014: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3fecb451749103cf80db2a37a9422101407452c9))
-- 8 August 2014: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b0a8842fc28d9bc38a8e1ebfd5ceb98e904fc74))
-- 8 August 2014: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c34c2d734848d44275744f30b6ce5087f20d54c5))
-- 8 August 2014: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b08d0373f79a33c30d350c77e0b1a43fe7fabf5))
+- 7 August 2014: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c018a563428da336ae7dcab464ed0fb86f68df30))
+- 8 August 2014: [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0c3533a194f48b9812bfff2e7872c671d4069154))
+- 8 August 2014: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bda83693e862d2e081f2972b68bef3deea0231f7))
+- 8 August 2014: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de240154586e380cce8db1c81ea5c184c217c7de))
+- 8 August 2014: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c1fe656f967381c87bd8cd961a5d6e80f7bdc6e))
+- 8 August 2014: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bef55d6b14e62f6cb028d5b1177ecae36b4125aa))
+- 8 August 2014: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1977b6aa4aeeb68f9bf0260a82cee618e976d7f8))
+- 8 August 2014: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a80ddfd97bb1839b064511153fb51c0a54ff835))
+- 8 August 2014: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f456980d4d0e1aef2a22c27d8e6eab289bc720be))

@@ -1,6 +1,6 @@
 # War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62fc28a1e5441922e9f0c00b5113fb791915f7f1/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cd59594a0d827e611e23fdb6887d270010667a48/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/26/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/26** · Ended on 1 April 2013. Not on `main` · New Zealand Defence Force
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62fc28a1e5441922e9f0c00b5113fb791915f7f1/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) | first version |  |
+| 1 April 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd59594a0d827e611e23fdb6887d270010667a48/26-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2012.md) | first version |  |

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 29 October 1906 and 3 September 2007. The changes in that time show as one.
+> There is no text between 29 October 1906 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md)<br>Napier Harbour Board Loan Act 1909 | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ae7608444f70d1116a128120cdf148aaebc800e/act/local/1906/37-napier-harbour-board-loan-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ae7608444f70d1116a128120cdf148aaebc800e) |  |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7bc3339439d74eda595cdb7548e67482347a5b4/act/local/1906/37-napier-harbour-board-loan-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbfae3567c724f2200508298f3dc21ad342476df..9bd5163391307766d43d2812aa99936cd2e9794a) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>[Harbours Act 1908](../../../act/public/1908/75-harbours-act-1908.md)<br>Napier Harbour Board Loan Act 1909 | [text](https://github.com/joshmcarthur/nz-legislation/blob/69728472c157823e84c5e12c4906412659ec0e24/act/local/1906/37-napier-harbour-board-loan-act-1906.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69728472c157823e84c5e12c4906412659ec0e24) |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ec7b74c08ba824534a3904085af0e5a0ac6987a/act/local/1906/37-napier-harbour-board-loan-act-1906.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c8133e5ca90c1b2d7c740a8eac3f8d048230260..3522a65280c4514c70712c717e5a20667e92d281) |

@@ -1,6 +1,6 @@
 # New Zealand Law Society's Act 1869
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/177e194bb9d861408c475571899df7b961cadb59/63-new-zealand-law-societys-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/63-new-zealand-law-societys-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/741f048e966fe451046cd997bf1c4d65a2699417/63-new-zealand-law-societys-act-1869.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1869/63-new-zealand-law-societys-act-1869.md) · [Official version](https://www.legislation.govt.nz/act/public/1869/63/en/latest/) · [All legislation](../../../README.md)
 
 **1869 No 63** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae76274e3e4e12722036c610c82af2b56631785/act/public/1869/63-new-zealand-law-societys-act-1869.md) | first version |  |
+| 3 September 1869 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce21a0dadff8daa44a4e416465798a8460b9a2ce/act/public/1869/63-new-zealand-law-societys-act-1869.md) | first version |  |

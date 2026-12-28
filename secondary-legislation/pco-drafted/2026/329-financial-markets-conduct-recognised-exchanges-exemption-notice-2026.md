@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd1e48a3f511c0a843f9883f3d975fa36d49380/secondary-legislation/pco-drafted/2026/329-financial-markets-conduct-recognised-exchanges-exemption-notice-2026.md) | first version |  |
+| 19 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edcc127670dfb5e57b41f52122cb0f3a55023933/secondary-legislation/pco-drafted/2026/329-financial-markets-conduct-recognised-exchanges-exemption-notice-2026.md) | first version |  |

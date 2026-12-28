@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/327d34f85cd7eb2bbbfd29d83479f79905f61148/secondary-legislation/pco-drafted/2003/253-extradition-exempted-country-czech-republic-order-2003.md) | first version |  |
+| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cf70d58e241d2353b1c4e75cc5974371970b977/secondary-legislation/pco-drafted/2003/253-extradition-exempted-country-czech-republic-order-2003.md) | first version |  |

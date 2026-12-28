@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ef219e4f80164b9a5fcf6d8dcb16a5fbf533a58/act/private/2026/1-carter-trust-amendment-act-2026.md) | first version |  |
+| 6 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09ae40764e6419be852399cd085638e16c26d631/act/private/2026/1-carter-trust-amendment-act-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 May 2026: [Carter Trust Act 1961](../../../act/private/1961/4-carter-trust-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27a0afa304e13834ca24463a7b04015029564154))
-- 6 November 2026: [Carter Trust Act 1961](../../../act/private/1961/4-carter-trust-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5629f16b3077cfb2a7c00888c128b677e57286a8))
+- 7 May 2026: [Carter Trust Act 1961](../../../act/private/1961/4-carter-trust-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aaad6fa3de83430c029fb109ea4b4552f6587021))
+- 6 November 2026: [Carter Trust Act 1961](../../../act/private/1961/4-carter-trust-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4789a72de628a251bd27f8a089652abc77e3033a))

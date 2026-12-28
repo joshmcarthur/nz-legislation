@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/886cac64e9ce4932f61b57dea553781714248c69/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/886cac64e9ce4932f61b57dea553781714248c69) |  |
-| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d1491fc1265dccc1baf1c4e1123d4fc698627e/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a77c57885ad67b93b8b9df30c715777720a981cb..970027fda37eab0cad9b1ea374de647735f0b783) |
+| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8851b54e28ed4af3de7bbf1f8575bde4a4efdeef/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8851b54e28ed4af3de7bbf1f8575bde4a4efdeef) |  |
+| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae81034116e544898b2b66603722320e9e47884/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51b9e58324304a0f8adeec87869e1714a8b9354e..dc40b4d06fdbca6208b58277898bc8c61efac272) |
 
 ## What this law changed (1)
 
-- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f6afc6c643a125f0252cb00a05ffeb9983b9015))
+- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd008e8da8596f23b59127f72442298aaf89403b))

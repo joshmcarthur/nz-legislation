@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad0c2fe28fce5fd7b89f57fe85ff3d8cd40d3890/secondary-legislation/pco-drafted/2013/384-climate-change-waste-amendment-regulations-2013.md) | first version |  |
+| 9 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56b773d805edc03b613438798176a576c0ddbd03/secondary-legislation/pco-drafted/2013/384-climate-change-waste-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2013: [Climate Change (Waste) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8011abd23ad9d428efdfa6e8fcd4c3abe05b382c))
+- 12 December 2013: [Climate Change (Waste) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/641366b1a2adca9d3af3e0e7fe796ec82819d331))

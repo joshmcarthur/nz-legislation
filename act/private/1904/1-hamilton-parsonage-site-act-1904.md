@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 September 1904 and 3 September 2007. The changes in that time show as one.
+> There is no text between 26 September 1904 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../../../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md)<br>Hamilton Parsonage Site Amendment Act 1937<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Hamilton Parsonage Site Amendment Act 1994 | [text](https://github.com/joshmcarthur/nz-legislation/blob/40be65dbb8f7b755527cee005c8e867b16419e60/act/private/1904/1-hamilton-parsonage-site-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40be65dbb8f7b755527cee005c8e867b16419e60) |  |
-| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90aa1e92a0f86db78b5d2af1f8ad7c58ceca8d5f/act/private/1904/1-hamilton-parsonage-site-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d3cb4abe7de6e425ee2b100f0e6c986249114e4..78b565b377955fda52cc8f8863ddd42f2b991403) |
+| 3 September 2007 | [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../../../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md)<br>Hamilton Parsonage Site Amendment Act 1937<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md)<br>Hamilton Parsonage Site Amendment Act 1994 | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed2a6da99ea466956dcc8b588665c236a60860b7/act/private/1904/1-hamilton-parsonage-site-act-1904.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed2a6da99ea466956dcc8b588665c236a60860b7) |  |
+| 26 September 1904 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba2f4a23d15dc4e19cb4c47fcdab616e261e8827/act/private/1904/1-hamilton-parsonage-site-act-1904.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae406fd4662c4ff8a51669a62d731d3e2596c59d..e317a1fa3d68249ebeb654c786b94c038c025360) |

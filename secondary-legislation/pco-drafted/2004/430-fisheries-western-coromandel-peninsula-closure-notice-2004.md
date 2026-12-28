@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7b620687e3e69ef7c6c8afbed528b9f46ead106/secondary-legislation/pco-drafted/2004/430-fisheries-western-coromandel-peninsula-closure-notice-2004.md) | first version |  |
+| 17 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc2a6b62865fe45d229a0e10cf7817a73decc0d3/secondary-legislation/pco-drafted/2004/430-fisheries-western-coromandel-peninsula-closure-notice-2004.md) | first version |  |

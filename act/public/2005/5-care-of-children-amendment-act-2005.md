@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 24 March 2005 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 March 2005 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6de4cb8fd5e7cf99bf4512934d7b800932182585/act/public/2005/5-care-of-children-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6de4cb8fd5e7cf99bf4512934d7b800932182585) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fe4a2f16a2dadaa601365ed799fd8cb7f3e5ce9/act/public/2005/5-care-of-children-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80afa1fbf8a99117bbe009ca103b77c57e47e558..0ea195fbe0a39c62e7d4fa89cca5455f5b701cf4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d2538595a0c0d2b586e30c24fd47029159c3ec/act/public/2005/5-care-of-children-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64d2538595a0c0d2b586e30c24fd47029159c3ec) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/985680fdc8b50a7c504b256176c05370cf1b67fb/act/public/2005/5-care-of-children-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52d0232831967d5b86a42be86982c3f2e9dd57f4..c78d87711870cf94fb2e8c605e8b4619cfa1dc61) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f76cbcc4726eabf2455d428dd2f1406a0a72cd20))
+- 3 September 2007: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a30f0bd2e7229d1699b11bd4760c66d249a45e48))

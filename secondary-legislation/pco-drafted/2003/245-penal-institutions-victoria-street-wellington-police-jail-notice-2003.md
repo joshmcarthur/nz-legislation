@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f8c1e83d785f3f05983f7842db5b03ba7cd9f2d/secondary-legislation/pco-drafted/2003/245-penal-institutions-victoria-street-wellington-police-jail-notice-2003.md) | first version |  |
+| 12 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddb2e9aeb2bf07e7176d3d8bb9c36158c215f100/secondary-legislation/pco-drafted/2003/245-penal-institutions-victoria-street-wellington-police-jail-notice-2003.md) | first version |  |

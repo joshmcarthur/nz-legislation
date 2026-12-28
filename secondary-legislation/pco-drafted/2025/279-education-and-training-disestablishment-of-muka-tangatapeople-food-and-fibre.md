@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d903f3e7f67c147b72676d99fcf4cc14562ec64d/secondary-legislation/pco-drafted/2025/279-education-and-training-disestablishment-of-muka-tangatapeople-food-and-fibre.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0d63e5d7ae5091f7cb52b8fb20e67157f5bde6e7/secondary-legislation/pco-drafted/2025/279-education-and-training-disestablishment-of-muka-tangatapeople-food-and-fibre.md) | first version |  |

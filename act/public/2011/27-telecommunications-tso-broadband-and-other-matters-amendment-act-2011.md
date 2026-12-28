@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a359ba131c2a2338fc13c00f04b242e3d850f5d1/act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a359ba131c2a2338fc13c00f04b242e3d850f5d1) |  |
-| 30 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45bc7fbda6efc45a466f6527bc36d13ae85b8e25/act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/abd48cdaa273e3940c059267143fb38e19aad6ce..18dae6ea90b6a41a3a52e05e9be8e089a2488002) |
+| 30 November 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/825de4b8da91908f3ac8714a4617426a80e728fa/act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/825de4b8da91908f3ac8714a4617426a80e728fa) |  |
+| 30 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af63c0a031904646f7cdbb3896d81dac18255249/act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c2c13cf8291009103e9fbf3bb23c59d6e5c50deb..bcc860188c7b682bbec9f5e55d3c64418de52a19) |
 
 ## What this law changed (3)
 
-- 1 July 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8820c10df501407aa48e8eb69cc96996d28ee98))
-- 1 July 2011: [Telecommunications Amendment Act (No 2) 2006](../../../act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e8f4826210372f3739bd7e207fcd7a79ac42818))
-- 30 November 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/326aa3b64298147f71ed61102b8c7df5e682d66d))
+- 1 July 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ade5f6755946e23185325180cb28e16a551dbdb))
+- 1 July 2011: [Telecommunications Amendment Act (No 2) 2006](../../../act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e1efccec30c059ea8475ee094e839a446d3e8f))
+- 30 November 2011: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/577cccf193d39f40b40250b525c2de89bf4447cf))

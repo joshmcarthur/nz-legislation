@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab1c916347032acc13d436e2c0d5b32a0ef3a91b/act/public/2012/113-residential-tenancies-amendment-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98e9b44f6b0a6d1970084d05dda17602fef1d916/act/public/2012/113-residential-tenancies-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18e14de622bdd2b338ede8b3ce105cc1a9edffdc))
+- 12 December 2012: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ee0b5c1a0f5a672cc53bd2886cc1b95b20644b7))

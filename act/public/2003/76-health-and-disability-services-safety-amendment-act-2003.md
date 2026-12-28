@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 21 October 2003 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 October 2003 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73bd5ed33f56b57222d2b1e15c67b2ba36232d9d/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73bd5ed33f56b57222d2b1e15c67b2ba36232d9d) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf26b894fc8e3041a56ee209d836d272a2b7f51f/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/235d01c748c60e5411591840812adc8d1d9f9da7..2adcca4735c2cd51db028c4657eb552ac033f816) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ce02e18e3935566a71f53b1555921a0a305a4ce/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ce02e18e3935566a71f53b1555921a0a305a4ce) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fbd8d7bf3693a45ed02e16b7599878e8f62f9b1/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1deabc9b237d39759822ee990464ca75561689c8..7e98716aad1db9e1cf90f6469a2f8ff547a83aa7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d47f184bd7c468d686659281753351fd62f0845))
+- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d8d36d2a0a8e0f89a91ebbdf709ef66267725d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/583295f843e001d64e7696cf8833a178196003d2/secondary-legislation/pco-drafted/2026/345-new-zealand-special-service-medal-support-to-ukraine-regulations-2026.md) | first version |  |
+| 21 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09bc608d466a63bd058a02419d4fb9312fcf5772/secondary-legislation/pco-drafted/2026/345-new-zealand-special-service-medal-support-to-ukraine-regulations-2026.md) | first version |  |

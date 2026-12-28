@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f899f75fcedb4d1dd5d6d692a5ad38345c15048b/secondary-legislation/pco-drafted/1959/57-diplomatic-privileges-unesco-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b79043ee07e9df002fb24fc47a5ab0a6e33486e0/secondary-legislation/pco-drafted/1959/57-diplomatic-privileges-unesco-order-1959.md) | first version |  |

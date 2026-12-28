@@ -1,6 +1,6 @@
 # Waipawa Borough Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ae05b1bcc80f4fb9776c8609a1efe908abc4e42a/26-waipawa-borough-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1907/26-waipawa-borough-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/local/1907/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/350805a5bbb068ff6c0c4a33c46f1e56b7f05384/26-waipawa-borough-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1907/26-waipawa-borough-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/local/1907/26/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43411a36e3b2b2396a76407261f2d170de61107f/act/local/1907/26-waipawa-borough-act-1907.md) | first version |  |
+| 23 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/539bfe0f1a45f2da159e91625db609117d1b8274/act/local/1907/26-waipawa-borough-act-1907.md) | first version |  |

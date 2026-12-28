@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 January 2017 | Evidence Amendment Act 2016 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/28043712683c4b36abb3cdc1ca0dcb300d49b696/act/public/2016/44-evidence-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/28043712683c4b36abb3cdc1ca0dcb300d49b696) |  |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/943f0cfb2102fccbe2c80ef5235623306f50144d/act/public/2016/44-evidence-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45e006f7116004091e761606e2f241ff14a8c830..8d960f4ec05f6970c0fa0cd71b7bf0761d3409b6) |
+| 8 January 2017 | Evidence Amendment Act 2016 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/8090691880fdf7eb4eace4d6553cba41619cfd76/act/public/2016/44-evidence-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8090691880fdf7eb4eace4d6553cba41619cfd76) |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10a2ad1bf018708d766e89d1d20857ee2222c0e2/act/public/2016/44-evidence-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7133b20086fa3c12b5421e572fa4b3fd23814c3..708990299cf98f2b444df657c8244b068dd14564) |
 
 ## What this law changed (2)
 
-- 8 January 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a0cb676bcd7c4c6a8b8ada7975f04032e2f4094))
-- 8 January 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccfc873a2591532facb0a30eb51ea2fc5f81825d))
+- 8 January 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2119873e81dda8ec24de715fd726767520f53569))
+- 8 January 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d829cfea92fceadcefba3169c080b5d74a2994b0))

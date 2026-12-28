@@ -1,6 +1,6 @@
 # Masterton Trust Lands Exchange Act 1909
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2d3db0a5fbff7cbdc595770fff7ed430ef1b7fec/29-masterton-trust-lands-exchange-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/29-masterton-trust-lands-exchange-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91b84759b0acda92abc0f07a660825d62cb6e602/29-masterton-trust-lands-exchange-act-1909.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1909/29-masterton-trust-lands-exchange-act-1909.md) · [Official version](https://www.legislation.govt.nz/act/local/1909/29/en/latest/) · [All legislation](../../../README.md)
 
 **1909 No 29** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f49286cedd05633007b348b56050da49d632d5de/act/local/1909/29-masterton-trust-lands-exchange-act-1909.md) | first version |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc62ffdbffc91249f4b0c1f957b95c3b2b7f641a/act/local/1909/29-masterton-trust-lands-exchange-act-1909.md) | first version |  |

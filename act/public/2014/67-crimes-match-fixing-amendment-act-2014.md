@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e1255e4a22ccaee69f722f4e53766b567662f83/act/public/2014/67-crimes-match-fixing-amendment-act-2014.md) | first version |  |
+| 11 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d68cdf83eada89ac90a3f2c85f884980b6325897/act/public/2014/67-crimes-match-fixing-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 December 2014: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5de218c50e37c30967b807d6b0e7af3d71a64e30))
+- 15 December 2014: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/123631f4b36fa40e225acc50d7549d03d9ee9d8a))

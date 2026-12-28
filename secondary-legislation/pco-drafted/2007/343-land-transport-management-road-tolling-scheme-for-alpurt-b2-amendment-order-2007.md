@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5aff1a4bf36ea163cade0b71071d78eea81fab1b/secondary-legislation/pco-drafted/2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md) | first version |  |
+| 23 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/350df091453e2772d661100ecf3fe86c740ffca8/secondary-legislation/pco-drafted/2007/343-land-transport-management-road-tolling-scheme-for-alpurt-b2-amendment-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2007: [Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005](../../../secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b60061fa4637a3281940de75869cd2f6c967f83e))
+- 13 December 2007: [Land Transport Management (Road Tolling Scheme for Northern Gateway) Order 2005](../../../secondary-legislation/pco-drafted/2005/92-land-transport-management-road-tolling-scheme-for-alpurt-b2-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76728e3ed53388edc5b18598756efd0d7749227a))

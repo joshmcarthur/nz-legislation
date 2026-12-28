@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 28 October 1922 and 3 September 2007. The changes in that time show as one.
+> There is no text between 28 October 1922 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | Wellington City Trading Departments' Reserve and Renewal Funds Amendment Act 1950<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c13e16b2e2552c06035ddf05daba5a26dd01793e/act/local/1922/18-wellington-city-empowering-and-amendment-act-1922.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c13e16b2e2552c06035ddf05daba5a26dd01793e) |  |
-| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f9bb379121b965b6247305ea85c9e1050e9ccf2/act/local/1922/18-wellington-city-empowering-and-amendment-act-1922.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/650890762b6d5d60664d6c019f7d6d19fb225cbc..5ccf55ce8bac11150b35ecc7dd3c86078a16f3ef) |
+| 3 September 2007 | Wellington City Trading Departments' Reserve and Renewal Funds Amendment Act 1950<br>[Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28bcd5c7a45dd6fb9c41ceb60e95b336793d318/act/local/1922/18-wellington-city-empowering-and-amendment-act-1922.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f28bcd5c7a45dd6fb9c41ceb60e95b336793d318) |  |
+| 28 October 1922 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29408fdb99af3e2ea1132d482b0b17ef29ed6c4d/act/local/1922/18-wellington-city-empowering-and-amendment-act-1922.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/90b5a2874726b5df319f7c4a87964634a86d08ad..5074f58d4c6abafb804ec1bc1eeed7f9a51640d5) |

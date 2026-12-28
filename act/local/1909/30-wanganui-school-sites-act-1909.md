@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 24 December 1909 and 3 September 2007. The changes in that time show as one.
+> There is no text between 24 December 1909 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adaad735bbef870878a188a1d385498b7c1f8647/act/local/1909/30-wanganui-school-sites-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adaad735bbef870878a188a1d385498b7c1f8647) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e807168f78338cfaf9616bd4e92096f57351da3/act/local/1909/30-wanganui-school-sites-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a19a6285c282747273d8c8477fca650fc6f0cb7..309563277c37154e2a4025688c3be589294e3125) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26b3c7c5757d1617be7dfe354968ee084fd90e6b/act/local/1909/30-wanganui-school-sites-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/26b3c7c5757d1617be7dfe354968ee084fd90e6b) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1c35543f46ca1e813676db7c0fb3c63d6c57419/act/local/1909/30-wanganui-school-sites-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/246021c9016a621641cd734e00b73c29297e7bc3..4624aa26445f87a206e8f0d2cea452854768b18e) |

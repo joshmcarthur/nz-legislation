@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1378336fe19cffee77183dff236229cbe1870ef7/secondary-legislation/pco-drafted/2010/68-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2010.md) | first version |  |
+| 22 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed0080a7be964e8c1e88ccd2ea433f3ee168f0ff/secondary-legislation/pco-drafted/2010/68-civil-aviation-charges-regulations-no-2-1991-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2010: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0286d560b475c5e8b875cd39a095f6a38a3a48c9))
+- 1 April 2010: [Civil Aviation Charges Regulations (No 2) 1991](../../../secondary-legislation/pco-drafted/1991/143-civil-aviation-charges-regulations-no-2-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9dd8fda55849b3a9adad1cc68779bd1673e02a2))

@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 21 November 1910 and 3 September 2007. The changes in that time show as one.
+> There is no text between 21 November 1910 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc1fa8f9b2e320a80e2948690bbad999470e4503/act/local/1910/20-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cc1fa8f9b2e320a80e2948690bbad999470e4503) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ec76359918e972604d37c9b73a7bbdadffcbf14/act/local/1910/20-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fafcfd858ffb77eeed83e077b5d2e6f418f2261..a9bfbee24e94c1a00849d8d0f81b2f0ba3bff488) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e46727a07c79b4f166f528d2afd9094f9e68bb59/act/local/1910/20-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e46727a07c79b4f166f528d2afd9094f9e68bb59) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbc9c63a34b85499e090af45d46e3bb80734179b/act/local/1910/20-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f4316d5b19747105808ccb676b6a46bea6bebf0..069906f44ea86f308ea7e5359f454c4cdf185ca1) |

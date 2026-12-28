@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8608c32811c42168d763dc1ed7d6137a96c68454/secondary-legislation/pco-drafted/2026/226-criminal-procedure-amendment-rules-no-2-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da8cd3ee4359408591b79d453f95dcd42ae04ce9/secondary-legislation/pco-drafted/2026/226-criminal-procedure-amendment-rules-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2026: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0dcb80924c6afdf1e684e5318d9a4bf1582b20d0))
+- 14 September 2026: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/192a3852e5071168d4cfba8d80bab735f40d0953))

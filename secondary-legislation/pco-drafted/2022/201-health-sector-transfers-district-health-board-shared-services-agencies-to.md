@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e7e5a90b42c453c3cb2bb1d987cd5381924d4fd/secondary-legislation/pco-drafted/2022/201-health-sector-transfers-district-health-board-shared-services-agencies-to.md) | first version |  |
+| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49a226f85bdfda177c678fc8b80a5b4a1cf37fcb/secondary-legislation/pco-drafted/2022/201-health-sector-transfers-district-health-board-shared-services-agencies-to.md) | first version |  |

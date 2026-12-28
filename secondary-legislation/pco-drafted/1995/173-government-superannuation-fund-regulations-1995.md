@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 26 April 2005 and 1 May 2011. The changes in that time show as one.
+> There is no text between 26 April 2005 and 1 May 2011, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2011 | [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/64a0cb6ca489945329e74e5ad6e0b1522ece5881/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64a0cb6ca489945329e74e5ad6e0b1522ece5881) |  |
-| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a6d089085d4f58d9e8c6a40a48d6608cd3ef480/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/581459fe22472c5974a700497a3e0f599c31041f..9f5bf9ea5a8312a1e938ade5dade811b94e025ed) |
+| 1 May 2011 | [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddebc008c0ad9de48e3fc04d0eef1d5a92753f1d/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddebc008c0ad9de48e3fc04d0eef1d5a92753f1d) |  |
+| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9f2c1c7d2164f0f780d92e4373483845c51159/secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f7bea3c5fb1db096f565e3dbd840c47874bf9f1..092d1cc56d22297a5f5d7c2ed784aa84481cdd78) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/65c80c0a652438a098ee596f9dbde0499b816a72/secondary-legislation/pco-drafted/2017/244-fisheries-kaimoana-customary-fishing-notice-no-5-2008-amendment-notice-2017.md) | first version |  |
+| 11 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f06724f7fd478a4c8b0cfc84b807fe542b0abc2/secondary-legislation/pco-drafted/2017/244-fisheries-kaimoana-customary-fishing-notice-no-5-2008-amendment-notice-2017.md) | first version |  |

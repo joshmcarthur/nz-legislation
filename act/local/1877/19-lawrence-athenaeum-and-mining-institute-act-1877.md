@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 20 November 1877 and 3 September 2007. The changes in that time show as one.
+> There is no text between 20 November 1877 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c841421e11345f7caf0ef7d065748074c15712d6/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c841421e11345f7caf0ef7d065748074c15712d6) |  |
-| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/785ccc5864e66b27ed31f6a659107c71dd631307/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0198c825509f1b2dd110fcd074fb917555ca6659..d6d4755662df2b9ed97c3e9fc1301d5c764c732d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1546187fc8cfc3562e96c96268da43ec5fed99fa/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1546187fc8cfc3562e96c96268da43ec5fed99fa) |  |
+| 20 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996f316e656d6ab67a52d62f6fd388908f2cbcb4/act/local/1877/19-lawrence-athenaeum-and-mining-institute-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/be4686a9be3a59058a4889c0e6ce45a0dc89fa98..cfd6bc7ca29e13e17fd6fc87750de7532d8f8585) |

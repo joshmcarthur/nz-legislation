@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 6 August 1982 and 3 September 2007. The changes in that time show as one.
+> There is no text between 6 August 1982 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Stamp and Cheque Duties Amendment Act (No 2) 1988](../../../act/public/1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bdf804ad51af5010e6e650d947e5e3de098530b/act/public/1982/8-stamp-and-cheque-duties-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bdf804ad51af5010e6e650d947e5e3de098530b) |  |
-| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08122b36c8e7be2a98368c9ea5ca57a27876f9e7/act/public/1982/8-stamp-and-cheque-duties-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e52e1ad773afdc509b0ff50023af8b418ef96aee..d8f7fd015e430091efe0b1257538c0b95280cd42) |
+| 3 September 2007 | [Stamp and Cheque Duties Amendment Act (No 2) 1988](../../../act/public/1988/16-stamp-and-cheque-duties-amendment-act-no-2-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6783d04cacd958961b905cff3388707129187048/act/public/1982/8-stamp-and-cheque-duties-amendment-act-1982.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6783d04cacd958961b905cff3388707129187048) |  |
+| 6 August 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b7470107ddd1c46507008ca9a714a65a96f5671/act/public/1982/8-stamp-and-cheque-duties-amendment-act-1982.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/11c63f3ac1b40c0a05e39af9c424df2083e37cee..59489eab2863e0e051a3001846423861c30cda91) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61eb8c04b19c9f35dd5be3ad987a686096047d07))
+- 3 September 2007: [Stamp and Cheque Duties Act 1971](../../../act/public/1971/51-stamp-and-cheque-duties-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/604cb27ce21db66106528a9387ad9f595e715976))

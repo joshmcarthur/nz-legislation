@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 12 December 2006 and 3 September 2007. The changes in that time show as one.
+> There is no text between 12 December 2006 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd1df4f2e7f0843e6290057f10759f25e8292ef0/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dd1df4f2e7f0843e6290057f10759f25e8292ef0) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50dbe2fdda5935c862f2efe5eb3d5eb69994c967/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bab8cdf764285e2d1c474d8e9d53563ffd3726df..b644bf656f474a6cfc63a60fd9566b5c0606d1b8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0aebd6a6c9bc7b7c488390af8cbd68aef2d9d98b/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0aebd6a6c9bc7b7c488390af8cbd68aef2d9d98b) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a19fc849f68d6916cb335b7d7c6a8b57f29c07c/act/public/2006/79-maori-commercial-aquaculture-claims-settlement-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/093e13635b61198e8f576f1baae907e43089a538..ed64957e88266dd78f34d38171ce03422e98cb13) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/835fe8c1dca27cae483586c5009b5fbaf6ffa7fb))
+- 3 September 2007: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca2e858c9f8db8f43651a88b056024ecfe83e808))

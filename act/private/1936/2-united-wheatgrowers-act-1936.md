@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7c7447c13547c9a4bfcdc0359afd61bc290f176/act/private/1936/2-united-wheatgrowers-act-1936.md) | first version |  |
+| 2 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fb8c0f5a28280fb07cca330e02f7451217b9a3a/act/private/1936/2-united-wheatgrowers-act-1936.md) | first version |  |

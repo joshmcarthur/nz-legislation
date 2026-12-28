@@ -1,6 +1,6 @@
 # Auckland and Onehunga Native Hostelries Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1fc70a1e1c7c953af2222ac696629c7e8edc1d01/42-auckland-and-onehunga-native-hostelries-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/42-auckland-and-onehunga-native-hostelries-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c536b8ddff1c08ea80fc7fc80aa247ca385712ba/42-auckland-and-onehunga-native-hostelries-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/42-auckland-and-onehunga-native-hostelries-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/42/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e08d5d3faba3bfce19d8efa7bbd1a2e697761ad9/act/public/1867/42-auckland-and-onehunga-native-hostelries-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff87d457363c926f748d3a0bd496f8b3099c2bb8/act/public/1867/42-auckland-and-onehunga-native-hostelries-act-1867.md) | first version |  |

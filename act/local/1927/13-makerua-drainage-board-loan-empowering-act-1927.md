@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 2 November 1927 and 3 September 2007. The changes in that time show as one.
+> There is no text between 2 November 1927 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/081975b684fbd0188f30c541f15921bc3f6a894e/act/local/1927/13-makerua-drainage-board-loan-empowering-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/081975b684fbd0188f30c541f15921bc3f6a894e) |  |
-| 2 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b3254d71991e8b05ac9caab0ba702ccde6777b/act/local/1927/13-makerua-drainage-board-loan-empowering-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e7f4f9da3d4ea4ee777d970758fbf6f76c06b6e..c8feb1532afd5a6b8e2e6f09db574fe790cc8803) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8863f432e38a378ecb1394137b1a07fd9730f7da/act/local/1927/13-makerua-drainage-board-loan-empowering-act-1927.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8863f432e38a378ecb1394137b1a07fd9730f7da) |  |
+| 2 November 1927 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bb8d89334be07e2b223adbb16c730630ec7026c/act/local/1927/13-makerua-drainage-board-loan-empowering-act-1927.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e3c549eba899c63d4c8467d917882923451f1d9..081f910bce233029ffcb14e0f5f03ea12e0d8f01) |

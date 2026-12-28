@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bb954e758707b6ae182a0c15283b0658f778b6c/secondary-legislation/pco-drafted/2019/235-climate-change-general-exemptions-amendment-order-2019.md) | first version |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5da2e6af0939ca076a75fe9e80c9e4421b1df532/secondary-legislation/pco-drafted/2019/235-climate-change-general-exemptions-amendment-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09b49a3ff248f672018ee910ba5d3f0348e73dc7))
+- 1 January 2020: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7e425181fdfb2e7a8a196864ef9a851cd96ef54))

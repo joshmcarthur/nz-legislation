@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/650450eecb55924b5e779baeb2e0b645117e64e7/act/local/1966/23-napier-foreshore-extension-act-1966.md) | first version |  |
+| 14 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a542b3da47feda5e0e46c0151103c4b5b52c43/act/local/1966/23-napier-foreshore-extension-act-1966.md) | first version |  |

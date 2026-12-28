@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70bc80259e4be2143f0a8b939c3131885829e199/secondary-legislation/pco-drafted/2017/234-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90f6c7aaa2bb6f3d9b1f541fb32c04f1a69b927f/secondary-legislation/pco-drafted/2017/234-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2017: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a47d4e29c0f4b4a07f1e6a8c7c2a994b79e69d16))
+- 1 December 2017: [Exclusive Economic Zone and Continental Shelf (Environmental Effects—Discharge and Dumping) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/228-exclusive-economic-zone-and-continental-shelf-environmental-effectsdischarge.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ce66b879bcded7b6f78482cca71a615c7d3b65f))

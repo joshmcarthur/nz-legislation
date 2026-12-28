@@ -6,13 +6,13 @@
 
 ## 2 versions
 
-> There is no text between 14 April 2004 and 3 September 2007. The changes in that time show as one.
+> There is no text between 14 April 2004 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69bbc17e9e944fa3cf3cef3d55f6d4f1c851099c/act/public/2004/23-commerce-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69bbc17e9e944fa3cf3cef3d55f6d4f1c851099c) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6a4d17c85b8292bde2093a82de07f5b5ab37321/act/public/2004/23-commerce-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fec1d5ae969bd776c5a3faafd96d8e3547e0c056..07ef8a13abdd1926466d5cce51ce6d161a391cf7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1961b04dbe235394f1e27e1003fffe536f04160c/act/public/2004/23-commerce-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1961b04dbe235394f1e27e1003fffe536f04160c) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a1bf0005e8d98dfefa65141a7f3991916433e0/act/public/2004/23-commerce-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20426c54b93b49978be678476f26ed9e18af86d1..d3d31c3b27d8e8e1324960f4e4fee13d784a709f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c1da6aa5041a6c806fbb1d24cfc1aecc71ddafdd))
+- 3 September 2007: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e589f9266336feaa853aa403f3ec2f4467696dbb))

@@ -1,6 +1,6 @@
 # Dentists Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5c8fffbd21d96a93e5dd59d9c0bd536424e2891/72-dentists-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/72-dentists-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7fc6a6baf6e21f7885d19b1ceffbfdd84efcaca9/72-dentists-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/72-dentists-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/72/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50e0316739fbd43a2de2a39e7c2bbfa7c9603abc/act/public/1910/72-dentists-amendment-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/203b9845052f7b319f3690ad0dedd0bc8b04e12b/act/public/1910/72-dentists-amendment-act-1910.md) | first version |  |

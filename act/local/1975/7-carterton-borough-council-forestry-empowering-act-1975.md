@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ac9ccaf6cc36f10e5c45830428dfc50cd4a0501/act/local/1975/7-carterton-borough-council-forestry-empowering-act-1975.md) | first version |  |
+| 1 July 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f3b32eee812347537f11e34a7271fd9e89f41c2/act/local/1975/7-carterton-borough-council-forestry-empowering-act-1975.md) | first version |  |

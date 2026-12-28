@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1adf1436cc0ed5d135aeb9f1d6116f88bbf21325/secondary-legislation/pco-drafted/2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9a0f41955a11d5a07d5742842a35eb95da5f955/secondary-legislation/pco-drafted/2012/236-films-videos-and-publications-classification-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Films, Videos, and Publications Classification Regulations 1994](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/191f57cdd2f2c7c91a9fdf743c4223062407524b))
+- 1 October 2012: [Films, Videos, and Publications Classification Regulations 1994](../../../secondary-legislation/pco-drafted/1994/189-films-videos-and-publications-classification-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35475aa312d4dce7f4c48c3257c524423a445911))

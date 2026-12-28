@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59fc1ca013dcd46844926b122ee34476d2c14b8e/secondary-legislation/pco-drafted/2019/99-social-security-family-violence-amendment-regulations-2019.md) | first version |  |
+| 13 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c687cf0db2e3a494a1bea8ceb88baf9398702d31/secondary-legislation/pco-drafted/2019/99-social-security-family-violence-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bacd52ab5d32a326b668b1616cc2d434b3cf6839))
+- 1 July 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbe3396e2bf3ed808eb53984b9c1b32d9ae0bd69))

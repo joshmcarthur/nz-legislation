@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/412d4e3d1b6076ba8c04f54f8e51637e4f03bbd2/secondary-legislation/pco-drafted/2013/165-evidence-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6a4a961fba24ca259ef1fbc77e997b77c556b95/secondary-legislation/pco-drafted/2013/165-evidence-amendment-act-2011-commencement-order-2013.md) | first version |  |

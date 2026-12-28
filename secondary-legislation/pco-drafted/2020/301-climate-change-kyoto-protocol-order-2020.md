@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/866f475810774813f168488767dd23956e7c6279/secondary-legislation/pco-drafted/2020/301-climate-change-kyoto-protocol-order-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceecf8ae100458db344226b0c5442f88191eb085/secondary-legislation/pco-drafted/2020/301-climate-change-kyoto-protocol-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 December 2020: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21c3d7157a2f4d7e5201dc3d884dbbd95ad49ced))
+- 31 December 2020: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90f94e9ce920e047574d85ac6c42ce91ed57b2b5))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606b0523d22e830fa339bd7a77bbfc65b799a342/act/public/2012/107-local-government-act-2002-amendment-act-no-2-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0743a780675c16a006460a1dbbdd8736902e59a/act/public/2012/107-local-government-act-2002-amendment-act-no-2-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 December 2012: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7adef7e84d41121051fdbb5f9b27d76c445ae826))
+- 12 December 2012: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4787aa0205d6fd664fcdb8522c8cf71de99ad3b4))

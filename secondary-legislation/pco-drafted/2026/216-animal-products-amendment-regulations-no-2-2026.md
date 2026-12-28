@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a0ce3a0e809d9d794908606d6c1c1aa8e8f264e/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a0ce3a0e809d9d794908606d6c1c1aa8e8f264e) |  |
-| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eebd780a8797ba18bc9b7258799b1b4ea24e62e1/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3367e8dce21bd865ecafb855433af39e08e82ac..4ea2ee78e9eac4b864c10c51d543ab799a6204d4) |
+| 5 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9841a87679403fe270ecd625547269905c56e20/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9841a87679403fe270ecd625547269905c56e20) |  |
+| 5 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c61d72005f759aef3327fa0e19910f6d98d8502/secondary-legislation/pco-drafted/2026/216-animal-products-amendment-regulations-no-2-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac49a8d6c0d748d7e8375f155135f148f37e26c9..299322ada6a4b4b8b4dc2913cffb79b144525f53) |
 
 ## What this law changed (1)
 
-- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff1e399c2446959db17ddb4cfedd6b38bd948876))
+- 27 August 2026: [Animal Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/400-animal-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a98d9ebf0ddff918e072af9077af4e912853e941))

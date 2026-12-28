@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8effcc3a0d1db81cd82554f21cbbcc0ab950d7d/act/private/1969/1-st-josephs-roman-catholic-church-upper-hutt-burial-ground-act-1969.md) | first version |  |
+| 25 August 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc9249b69a1bac7e82de5efe73a0d4023987e87b/act/private/1969/1-st-josephs-roman-catholic-church-upper-hutt-burial-ground-act-1969.md) | first version |  |

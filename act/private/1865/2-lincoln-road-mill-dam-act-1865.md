@@ -6,9 +6,9 @@
 
 ## 2 versions
 
-> There is no text between 30 October 1865 and 3 September 2007. The changes in that time show as one.
+> There is no text between 30 October 1865 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/700c340d376d7c6cc8bd40f7551754dc130a6b29/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/700c340d376d7c6cc8bd40f7551754dc130a6b29) |  |
-| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd4b5683f83639989e7a20ef1ddd12396adcdde1/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dff75216f1a8680c16e16983a79c47c7074b2856..519b380a7f0913ce82870da81b67c260029a09f2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56584073dfcb804c47891e1cfeb006a5ce04ac36/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56584073dfcb804c47891e1cfeb006a5ce04ac36) |  |
+| 30 October 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61472c9b79bfb804c88fb643988c183c15ba69f3/act/private/1865/2-lincoln-road-mill-dam-act-1865.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ffd4ea1444a493d27b8284ae405f13783d5afea..504ff5968e43805eaf6f4455e975df1d75b86316) |

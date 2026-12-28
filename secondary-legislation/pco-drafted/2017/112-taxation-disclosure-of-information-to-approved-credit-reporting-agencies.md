@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 March 2021 | [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ebf57ab9f6d7de7447225a3a82cd86037ce9b38/secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ebf57ab9f6d7de7447225a3a82cd86037ce9b38) |  |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f0f6507dcd63961ed33e6b4643ce4c0bceeb3d0/secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1e164f99705b17aa0b06a8122a2ce864f8eb6af..5ba74feba2fd00e731a2a6ad343982a63156854c) |
+| 30 March 2021 | [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/919c81d7b46f14ce3e5195fecf1925dbc31d8de1/secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/919c81d7b46f14ce3e5195fecf1925dbc31d8de1) |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9963acafd3e7ee39d570ff432346a32ac0f2947a/secondary-legislation/pco-drafted/2017/112-taxation-disclosure-of-information-to-approved-credit-reporting-agencies.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8cfc2dbd3066bfd01e193203e9df6c744b4a86a..f456f96ef29d823e5c11bac1bddd2d7d56f57925) |
 
 ## What this law changed (1)
 
-- 29 June 2017: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d5e72721d0d65e1bd9ceb1779ac7295803ae9da))
+- 29 June 2017: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93ab4f6dc8bf60ac20ea13964490b6f37bd8ab44))

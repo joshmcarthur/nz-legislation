@@ -1,6 +1,6 @@
 # Alcoholism and Drug Addiction (Forms) Regulations 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/98b83c337110e5a1fa62749659182aeb70aaf467/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/211/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/34f6d7e1b0d9e2375212ab7b552897a6ca062c72/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1968/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1968/211/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1968/211** · Ended on 21 February 2018. Not on `main` · Ministry of Health
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98b83c337110e5a1fa62749659182aeb70aaf467/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) | first version |  |
+| 21 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34f6d7e1b0d9e2375212ab7b552897a6ca062c72/211-alcoholism-and-drug-addiction-forms-regulations-1968.md) | first version |  |

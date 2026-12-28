@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/149d837e6d13fc754f12f583f6b612c2634ad610/secondary-legislation/pco-drafted/2007/375-titi-muttonbird-islands-amendment-regulations-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3392fe3058493cfe5eaa9ae433acb75125a7306/secondary-legislation/pco-drafted/2007/375-titi-muttonbird-islands-amendment-regulations-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 January 2008: [Titi (Muttonbird) Islands Regulations 1978](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfe2187fe5897970463ef95078e9d11e48e8cf8d))
+- 3 January 2008: [Titi (Muttonbird) Islands Regulations 1978](../../../secondary-legislation/pco-drafted/1978/59-titi-muttonbird-islands-regulations-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfdf12c955fbb574bbc4fd520bca40d0f71a4f48))

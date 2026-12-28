@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f64e1bb1d65bbdb72a9325257cab698f9d9e8599/secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85383f498a00a3251ed12560dc3657b46daf9895/secondary-legislation/pco-drafted/1973/274-lakes-orakai-tutira-and-waikopiro-wildlife-refuge-order-1973.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe79adf7d2414bbb6f96e4db4fb8a9b1d76cf53b/secondary-legislation/pco-drafted/2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b2c25ccb8da49661b67344c6da92a7ae420fdfa/secondary-legislation/pco-drafted/2024/92-financial-markets-conduct-asia-region-funds-passport-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2024: [Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6603ed9fdfdd4ae43bddd066cf633366cfa087c3))
+- 30 June 2024: [Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019](../../../secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf6d0436e7ffa7ea3bc87518fbfe63d24015f0c7))
