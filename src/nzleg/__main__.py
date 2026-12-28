@@ -1,22 +1,37 @@
-"""python -m nzleg fetch --repo DIR"""
+"""python -m nzleg {fetch,build,update} --repo DIR"""
 
 import argparse
 from pathlib import Path
 
 from .fetch import fetch
+from .guide import Guide
+from .history import build
 from .repo import Repo
+
+URL = "https://github.com/joshmcarthur/nz-legislation"
 
 
 def main():
     parser = argparse.ArgumentParser(description="Keeps New Zealand legislation as git history.")
-    commands = parser.add_subparsers(dest="command", required=True)
-    one = commands.add_parser("fetch", help="download new versions to the xml branch")
-    one.add_argument("--repo", type=Path, required=True)
-    one.add_argument(
-        "--recheck", type=int, default=0, help="also look for late versions of this many works"
+    parser.add_argument(
+        "command",
+        choices=("fetch", "build", "update"),
+        help="fetch: XML to the xml branch. build: main and guide from it. update: both.",
+    )
+    parser.add_argument("--repo", type=Path, required=True)
+    parser.add_argument("--url", default=URL, help="the repository's web address, for links")
+    parser.add_argument("--rebuild", action="store_true", help="make main again from nothing")
+    parser.add_argument(
+        "--recheck", type=int, default=0, help="look for late versions of this many works"
     )
     args = parser.parse_args()
-    fetch(Repo(args.repo), args.recheck)
+    repo = Repo(args.repo)
+    if args.command != "build":
+        fetch(repo, args.recheck)
+    if args.command != "fetch":
+        count = build(repo, args.url.rstrip("/"), args.rebuild)
+        if count or not repo.tip("refs/heads/guide"):
+            print(f"{Guide(repo, args.url.rstrip('/')).run()} guide pages")
 
 
 if __name__ == "__main__":

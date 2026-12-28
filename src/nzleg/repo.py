@@ -28,18 +28,19 @@ class Repo:
         return done.stdout if done.returncode == 0 else None
 
     def xml_versions(self):
-        """{version id: blob id} for every version on the `xml` branch."""
+        """{version id: (blob id, commit id)} for every version on the `xml` branch."""
         if not self.tip("refs/heads/xml"):
             return {}
         log = self.git(
-            "log", "--no-renames", "--raw", "--no-abbrev", "--format=%x00%s", "refs/heads/xml"
+            "log", "--no-renames", "--raw", "--no-abbrev", "--format=%x00%H %s", "refs/heads/xml"
         ).decode()
         found = {}
         for commit in log.split("\0")[1:]:
             subject, _, changes = commit.partition("\n")
+            commit_id, _, version = subject.partition(" ")
             for line in changes.splitlines():
                 if line.startswith(":") and line.endswith(".xml"):
-                    found.setdefault(subject, line.split()[3])
+                    found.setdefault(version, (line.split()[3], commit_id))
         return found
 
 
