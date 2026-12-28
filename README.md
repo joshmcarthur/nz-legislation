@@ -35,58 +35,64 @@ If the site doesn't have an image, the text shows `[Image: …]` in its place. E
 
 ## The scheduled job
 
-The container does one update, pushes it and exits, so any scheduler can start it. These steps are for a Linux host with Docker. Run them as root, because they put the secrets in `/etc/nzleg`.
+The container does one update, pushes it and exits, so any scheduler can start it. The steps below are for a Linux host with Docker, and they need root because the secrets go in `/etc/nzleg`.
 
-Push the repository to GitHub first. If the job finds an empty one, it starts the whole download again, which takes days.
+Push the repository to GitHub before you start. If the job finds an empty one, it begins the whole download again, which takes days.
 
-**1. Make a deploy key.** It works for this repository only.
+1. Make a deploy key, which gives access to this repository only.
 
-```bash
-install -d -m 755 /etc/nzleg
-ssh-keygen -t ed25519 -N '' -C nzleg -f /etc/nzleg/deploy_key
-chown 1000 /etc/nzleg/deploy_key
-```
+   ```bash
+   install -d -m 755 /etc/nzleg
+   ssh-keygen -t ed25519 -N '' -C nzleg -f /etc/nzleg/deploy_key
+   chown 1000 /etc/nzleg/deploy_key
+   ```
 
-Add the contents of `/etc/nzleg/deploy_key.pub` on GitHub under Settings → Deploy keys, and tick "Allow write access". The program runs as user 1000 in the container, so that user has to own the private key.
+   The `chown` is there because the program runs as user 1000 in the container, and SSH needs that user to own the private key. On GitHub, add the contents of `/etc/nzleg/deploy_key.pub` under Settings → Deploy keys and tick "Allow write access".
 
-**2. Write the settings** to `/etc/nzleg/env`, and run `chmod 600` on it.
+2. Put these settings in `/etc/nzleg/env`, then run `chmod 600` on it.
 
-```
-LEGISLATION_API_KEY=your-key
-REMOTE=git@github.com:joshmcarthur/nz-legislation.git
-```
+   ```
+   LEGISLATION_API_KEY=your-key
+   REMOTE=git@github.com:joshmcarthur/nz-legislation.git
+   ```
 
-**3. Build the image** from a checkout of this branch. Do this again whenever the program changes, because the job doesn't update itself.
+3. Build the image from a checkout of this branch. The job doesn't update itself, so you'll need to do this again whenever the program changes.
 
-```bash
-docker build --build-arg CODE_COMMIT="$(git rev-parse HEAD)" -t nzleg .
-```
+   ```bash
+   docker build --build-arg CODE_COMMIT="$(git rev-parse HEAD)" -t nzleg .
+   ```
 
-**4. Run it once** and check that it ends without an error. The first run clones the repository to the `nzleg` volume, and later runs only fetch what changed.
+4. Run it once by hand and check that it ends without an error. This first run clones the repository to the `nzleg` volume (allow a few gigabytes), and later runs only fetch what changed.
 
-```bash
-docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg
-```
+   ```bash
+   docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg
+   ```
 
-**5. Run it each day** from `/etc/cron.d/nzleg`. Cron uses the host's time zone. The fixed `--name` stops a second job from starting while one is running.
+5. Add a daily run in `/etc/cron.d/nzleg`. The time is in the host's time zone, and the fixed `--name` stops a second job from starting while one is still running.
 
-```
-23 5 * * * root docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg >> /var/log/nzleg.log 2>&1 && curl -fsS -o /dev/null https://monitor.example/your-check
-```
+   ```
+   23 5 * * * root docker run --rm --name nzleg --env-file /etc/nzleg/env -v /etc/nzleg/deploy_key:/run/deploy_key:ro -v nzleg:/data nzleg >> /var/log/nzleg.log 2>&1 && curl -fsS -o /dev/null https://monitor.example/your-check
+   ```
 
-The `curl` at the end is optional. It tells a monitoring service that the run worked, and the service can warn you when the requests stop. A missed day loses nothing, since the next run collects every version it missed.
+The `curl` at the end is optional. It tells a monitoring service that the run worked, so the service can warn you when the requests stop. You don't lose anything if the host is off for a few days, because the next run collects every version it missed.
 
-In a trial with two cores, a run took under three minutes and 1.5 GB of memory. Allow a few gigabytes of disk for the volume.
+In a trial with two cores, a run took under three minutes and 1.5 GB of memory.
 
-You can use a token in place of the key: set `REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git` and leave out the `deploy_key` mount. The token needs write access to this repository's contents and nothing else.
+If you'd rather use a token than a deploy key, set `REMOTE=https://TOKEN@github.com/joshmcarthur/nz-legislation.git` and leave out the `deploy_key` mount. Give the token write access to this repository's contents and nothing else.
 
 ### If the site blocks the job
 
-The website is behind a firewall that turns away some cloud addresses. On 29 December 2026 it challenged every request from GitHub Actions, so the job can't run there. The API accepted the same machines, but it only links to the XML on the website. Try a new host before you rely on it: `curl -sSI https://www.legislation.govt.nz/act/public/1977/61/en/2026-06-06.xml` should answer 200, not 202 or 403.
+The website is behind a firewall that turns away some cloud addresses. On 29 December 2026 it challenged every request from GitHub Actions, so the job can't run there. The API did accept the same machines, but it only links to the XML on the website. Before you rely on a new host, run this on it:
 
-The job treats two 403 or 429 answers to the same request, five minutes apart, as a block, and a challenge page as a block straight away. The API's own 429 means the daily calls have run out, which isn't an error.
+```bash
+curl -sSI https://www.legislation.govt.nz/act/public/1977/61/en/2026-06-06.xml
+```
 
-After a block the job pushes what it has on `xml`, leaves `main` and `guide` alone, and fails with exit code 75. If only some files failed, it builds and pushes as usual and then fails with the same code. Files that the site lists but doesn't have (404) don't count as failures.
+The answer should be 200. A 202 or 403 means that the firewall has blocked the host.
+
+The job counts itself as blocked if it gets a challenge page, or if the same request is refused twice (403 or 429), five minutes apart. A 429 from the API is different: it means the day's calls have run out, which isn't an error.
+
+When it's blocked, the job pushes what it has on `xml`, leaves `main` and `guide` alone, and fails with exit code 75. If only some files failed, it builds and pushes as usual before it fails with the same code. Files that the site lists but doesn't have (404) don't count as failures.
 
 ## Test it
 
