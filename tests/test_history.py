@@ -6,7 +6,7 @@ import pytest
 from nzleg import history
 from nzleg.guide import Guide
 from nzleg.images import fetch_images
-from nzleg.repo import Importer, Repo
+from nzleg.repo import Blobs, Importer, Repo
 
 URL = "https://example.test/law"
 NOW = "t <t@example.invalid> 1 +0000"
@@ -129,6 +129,14 @@ def test_new_and_late_versions_are_added_on_top(repo):
     times = [int(when) for when in log(repo, "%ct")]
     assert times == sorted(times)
     assert history.build(repo, URL) == 0
+
+
+def test_a_reader_ends_its_git_process(repo):
+    blobs = Blobs(repo)
+    process = blobs.process
+    del blobs
+    # A build starts hundreds. Left open, they used all the memory of a small computer.
+    assert process.returncode is not None
 
 
 class Site:

@@ -76,6 +76,12 @@ class Blobs:
         self.process.stdout.read(1)
         return data
 
+    def __del__(self):
+        # Popen keeps a process that still runs, and its pipes, so end it here.
+        self.process.stdin.close()
+        self.process.stdout.close()
+        self.process.wait()
+
 
 class Importer:
     """Writes commits through one `git fast-import` process."""
