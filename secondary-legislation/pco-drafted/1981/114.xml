@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM75221" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="1988" date.as.at="1988-01-13" date.first.valid="1981-05-21" gazette-only="no" imperial="no" date.gazetted="1981-05-07" date.signed="1981-05-04" sr.no="114" stage="in-force" year="1981" sr.type="order">
+<cover id="DLM75222">
+<title xml:lang="en-NZ">Misuse of Drugs Order 1981</title>
+<gg>David Beattie, Governor-General</gg>
+<made>
+<heading>Order in Council</heading>
+<made.at>At the Government House at Wellington this 4th day of May
+1981</made.at>
+<made.present>Present:<brk/>His Excellency the Governor-General in
+Council</made.present>
+</made></cover>
+<front id="DLM75223" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>PURSUANT to <citation jurisdiction="nz">section <extref href="DLM436192">4</extref> of the <leg-title href="DLM436100">Misuse of Drugs Act 1975</leg-title></citation>, His Excellency
+the Governor-General, acting by and with the advice and consent of
+the Executive Council, hereby makes the following order.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM75224" prov-type="clause" xml:lang="en-NZ">
+<heading>Order</heading>
+<prov id="DLM75225" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title and commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>This order
+may be cited as the Misuse of Drugs Order 1981.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>This order
+shall come into force on the 14th day after the date of its notification
+in the <emphasis style="italic">Gazette</emphasis>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM75226" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Schedule 1 of Act amended</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Schedule 1 of
+the Misuse of Drugs Act 1975 is hereby amended by inserting in <citation jurisdiction="nz"><extref href="DLM436577">clause 1</extref></citation>, in their appropriate alphabetical order, the following names of
+substances:</text>
+<amend quote="1"><para quote="1" xml:lang="en-NZ"><text>PCE (N-ethyl-1-phenylcyclohexylamine).</text>
+</para><para quote="1" xml:lang="en-NZ"><text>PCPY}</text></para><para quote="1" xml:lang="en-NZ"><text>PHP} (1-(1-phenylcyclohexyl) pyrrolidine).</text>
+</para><para quote="1" xml:lang="en-NZ"><text>TCP (1-[1-(2-thienyl)
+cyclohexyl] piperidine).</text></para></amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM75227" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Schedule 2 of Act amended</heading>
+<prov.body>
+<subprov deletion-status="revoked" skeleton="no" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><para><text/>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>Part 3 of
+Schedule 2 of the Misuse of Drugs Act 1975 is hereby amended by inserting
+in <citation jurisdiction="nz"><extref href="DLM436717">clause 1</extref></citation>,in their appropriate alphabetical order, the names of the following
+substances:</text>
+<amend quote="1"><para quote="1" xml:lang="en-NZ"><text>MECLOQUALONE
+(3-(2-chlorophenyl)-2-methyl-4(3H)-quinazolinone).</text></para><para quote="1" xml:lang="en-NZ"><text>SUFENTANIL-(N-[4 (methoxymethyl)-1-[2-(2-thienyl)
+ethyl]-4-piperidyl] propionanilide).</text></para><para quote="1" xml:lang="en-NZ"><text>TILIDINE ((±)-ethyl <emphasis style="italic">trans</emphasis>-2-(dimethylamino)-1-phenyl-3-cyclohexene-1-carboxylate).</text>
+</para></amend></para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM75228"><amended-provision>Regulation 3(1)</amended-provision>: <amending-operation>revoked</amending-operation>, on <amendment-date>13 January 1988</amendment-date>, by section 9(4) of the <amending-leg>Misuse of Drugs Amendment Act (No 2) 1987</amending-leg> (1987
+No 193).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM75229" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Schedule 3 of Act amended</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz">Part 1 of Schedule 3 of the Misuse of Drugs Act
+1975</citation> is hereby amended by inserting in <citation jurisdiction="nz"><extref href="DLM436724">clause 1</extref></citation>, in its appropriate
+alphabetical order, the name of the substance <amend.in quote="1">Catha edulis plant</amend.in>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<end id="DLM75230" xml:lang="en-NZ"><signature-block>
+<sig.officer align="right">P G Millen,<brk/>Clerk of the Executive
+Council.</sig.officer>
+</signature-block><explnote id="DLM75231" in.amend="false" irdnumbering="no" rule-after="yes" rule-before="yes" xml:lang="en-NZ" date.as.at="1988-01-13" date.first.valid="1981-05-21" gazette-only="no" imperial="no" date.gazetted="1981-05-07" date.signed="1981-05-04" sr.no="114" stage="in-force" year="1981" sr.type="order">
+<heading xml:lang="en-NZ">Explanatory note</heading>
+<para xml:lang="en-NZ"><text><emphasis style="italic">This note is
+not part of the order, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This order is made pursuant
+to <citation jurisdiction="nz"><extref href="DLM436192">section 4</extref> of the Misuse of Drugs Act
+1975</citation>. It effects a number of amendments to certain Schedules
+to that Act, most of which are in line with changes agreed to by the
+United Nations Commission on Narcotic Drugs.</text></para></explnote>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz">Regulations Act 1936</citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 7 May 1981.</gazette-date>
+<admin-office>This order is administered by the <ministry>Department
+of Health</ministry>.</admin-office>
+</promulgation>
+</end>
+</regulation>
