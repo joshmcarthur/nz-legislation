@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<act id="DLM248228" in.amend="false" instructing.office="Social Development" irdnumbering="no" xml:lang="en-NZ" year.imprint="1991" act.no="80" act.type="public" date.as.at="1991-08-01" date.assent="1991-08-01" date.first.valid="1991-08-01" stage="in-force" year="1991">
+<cover id="DLM248229">
+<title xml:lang="en-NZ">Rehabilitation Act Repeal Act 1991</title>
+<assent>1991-08-01</assent>
+<commencement>1 August 1991</commencement>
+</cover>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<front id="DLM248230" xml:lang="en-NZ">
+<long-title id="DLM248231" toc="yes" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>An Act to repeal the <citation jurisdiction="nz">Rehabilitation Act 1941</citation> and to make provision incidental
+thereto</text></para></long-title>
+<enactment>BE IT ENACTED by the Parliament of New Zealand as follows:</enactment>
+</front>
+<body id="DLM248232" prov-type="section" xml:lang="en-NZ">
+<prov id="DLM248233" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Short Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This Act may
+be cited as the Rehabilitation Act Repeal Act 1991.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM248234" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Repeal of Rehabilitation Act 1941, etc</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>The enactments
+specified in <citation jurisdiction="nz"><intref href="DLM248238">Part 1</intref> of the Schedule</citation> are
+hereby repealed.</text>
+</para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text>The regulations
+and orders specified in <citation jurisdiction="nz"><intref href="DLM248239">Part 2</intref> of the Schedule</citation> are
+hereby revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM248235" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Savings</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>If, immediately
+before the commencement of this section, a person was in receipt of
+assistance under any of the Acts, regulations, or orders repealed
+or revoked by <citation jurisdiction="nz"><intref href="DLM248234">section 2</intref></citation>, that person shall
+continue to be entitled to receive that assistance as if those Acts
+or those regulations or orders had not been repealed or revoked for
+such period as the <insertwords>Secretary for War Pensions</insertwords> considers that the assistance is required.</text>
+</para></subprov>
+</prov.body>
+<notes><history>
+<history-note id="DLM248236"><amended-provision>Section 3</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>1 July 1999</amendment-date>, by <amending-provision href="DLM30880">section 8</amending-provision> of the <amending-leg>Veteran’s
+Affairs Act 1999</amending-leg> (1999 No 76).</history-note>
+</history></notes>
+</prov>
+</body>
+
+<schedule.group xml:lang="en-NZ">
+<schedule id="DLM248237" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="80" act.type="public" date.as.at="1991-08-01" date.assent="1991-08-01" date.first.valid="1991-08-01" stage="in-force" year="1991"><label auto.number="no" denominator="yes"/><empowering-prov><citation jurisdiction="nz"><intref href="DLM248234">s 2</intref></citation></empowering-prov>
+<schedule.misc>
+<head1 id="DLM248238" toc="yes" type="part" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">Part 1</label>
+<empowering-prov><citation jurisdiction="nz"><intref href="DLM248234">s 2(1)</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Acts repealed</heading>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz">1941, No
+25—The Rehabilitation Act 1941. (RS Vol 10, p 729.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1943, No 20—The <leg-title href="DLM236420">Statutes Amendment Act 1943</leg-title></citation>: <citation jurisdiction="nz">Section <extref href="DLM236455">26</extref>. (RS Vol 10, p 746.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1944, No 24—The Rehabilitation Amendment Act 1944. (RS Vol
+10, p 746.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1945, No 40—The <leg-title href="DLM238797">Statutes Amendment Act 1945</leg-title></citation>: <citation jurisdiction="nz">Sections <extref href="DLM239181">70 to 72</extref>. (RS Vol 10, p 751.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1946, No 40—The <leg-title href="DLM242153">Statutes Amendment Act 1946</leg-title></citation>: <citation jurisdiction="nz">Sections <extref href="DLM242429">68 to 70</extref>. (RS Vol 10, p 753.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1947, No 49—The Rehabilitation Amendment Act 1947. (RS Vol
+10, p 754.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1949, No 46—The <leg-title href="DLM259724">Maori Purposes Act 1949</leg-title></citation>: <citation jurisdiction="nz">Part <extref href="DLM259730">1</extref>. (RS Vol 10, p 756.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1950, No 93—The Finance Act 1950</citation>: <citation jurisdiction="nz">Section 9. (RS Vol 10, p 761.)</citation></text>
+</para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1951,
+No 79—The <leg-title href="DLM264952">Fees and Travelling Allowances Act 1951</leg-title></citation>: So much of the <citation jurisdiction="nz"><extref href="DLM264983">First</extref> Schedule</citation> as relates
+to the National Rehabilitation Council and to the Rehabilitation Board
+and so much of <citation jurisdiction="nz">Schedule <extref href="DLM265254">2</extref> as relates to the <leg-title href="DLM264952">Rehabilitation Act 1941</leg-title>. (RS Vol 6, p 403.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1953, No 3—The Emergency Forces Rehabilitation Act 1953. (RS
+Vol 6, p 313.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1959, No 79—The Rehabilitation
+Amendment Act 1959 .(RS Vol 10, p 762.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1969, No 58—The
+Rehabilitation Amendment Act 1969. (RS Vol 10, p 762.)</citation></text>
+</para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1971,
+No 51—The <leg-title href="DLM399728">Stamp and Cheque Duties Act 1971</leg-title></citation>: <citation jurisdiction="nz">Section <extref href="DLM401040">101(2)(b)</extref> and <extref href="DLM401040">(c)</extref></citation> and so much of <citation jurisdiction="nz">Schedule <extref href="DLM401047">2</extref> as relates to the <leg-title href="DLM399728">Rehabilitation Act 1941</leg-title>. (RS Vol 23, pp 830 and 832.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1971, No 97—The Emergency Forces Rehabilitation Amendment
+Act 1971. (RS Vol 6, p 315.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1974, No 19—The <leg-title href="DLM411832">Housing Corporation Act 1974</leg-title></citation>: So much of <citation jurisdiction="nz">Schedule <extref href="DLM412723">1</extref> as relates to the <leg-title href="DLM411832">Rehabilitation Act 1941</leg-title>. (RS Vol 24, p 309.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1977, No 15—The <leg-title href="DLM442565">Land Valuation Proceedings Amendment Act 1977</leg-title></citation>: So much of <citation jurisdiction="nz">Part <extref href="DLM442577">6</extref> of the Schedule</citation> as
+relates to the <citation jurisdiction="nz"><leg-title href="DLM259724">Maori Purposes Act 1949</leg-title>. (RS Vol 17, p 276.)</citation></text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1986, No 64—The Rehabilitation Amendment Act 1986</citation>.</text></para><para xml:lang="en-NZ"><text><citation jurisdiction="nz">1988, No 156—The <leg-title href="DLM137545">Trade and Industry Repeal Act 1988</leg-title></citation>: So much of <citation jurisdiction="nz">Schedule <extref href="DLM137558">1</extref></citation> as relates to the <citation jurisdiction="nz">Rehabilitation Act 1941</citation>.</text></para>
+<para xml:lang="en-NZ"><text><citation jurisdiction="nz">1989, No
+143—The <leg-title href="DLM195534">Regulations (Disallowance) Act 1989</leg-title></citation>: So much of the
+Schedule as relates to the <citation jurisdiction="nz">Rehabilitation
+Act 1941</citation>.</text></para></head1>
+<head1 id="DLM248239" toc="yes" type="part" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">Part 2</label>
+<empowering-prov><citation jurisdiction="nz"><intref href="DLM248234">s 2(2)</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Regulations and orders revoked</heading>
+<para xml:lang="en-NZ">
+<table align="center" fontsize="11.5" frame="topbot" id="DLM248240" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="2" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="3.70in"/>
+<colspec colname="col2" colnum="2" colwidth="1.50in"/>
+<thead>
+<row>
+<entry align="center" colsep="1" rowsep="1" valign="top">Title</entry>
+<entry align="center" colsep="1" rowsep="1" valign="top">Statutory
+Regulations Serial Numbers</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation (Stamp
+Duties and Registration Fees) Regulations 1944</citation></entry>
+<entry align="center" colsep="1">1944/82</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation Act
+Extension Order 1945</citation></entry>
+<entry align="center" colsep="1">1945/71</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation (Plumbers)
+Regulations 1945</citation></entry>
+<entry align="center" colsep="1">1945/120</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation (Psychiatric
+Nurses) Regulations 1946</citation></entry>
+<entry align="center" colsep="1">1946/137</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation Act
+Extension Order 1951</citation></entry>
+<entry align="center" colsep="1">1951/96</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Emergency Forces
+Occupational Re-establishment Regulations 1951</citation></entry>
+<entry align="center" colsep="1">1951/160</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Rehabilitation (Stamp
+Duties and Registration Fees) Regulations 1944, Amendment No 1</citation></entry>
+<entry align="center" colsep="1">1952/25</entry>
+</row>
+<row>
+<entry colsep="1" valign="top">The <citation jurisdiction="nz">Emergency
+Forces Rehabilitation Regulations 1953</citation></entry>
+<entry align="center" colsep="1" valign="top">1953/149</entry>
+</row>
+<row>
+<entry colsep="1" valign="top">The <citation jurisdiction="nz">Rehabilitation
+Electrical Trainees Regulations 1955</citation></entry>
+<entry align="center" colsep="1" valign="top">1955/3</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Emergency Forces
+Rehabilitation Regulations 1953, Amendment No 1</citation></entry>
+<entry align="center" colsep="1">1955/4</entry>
+</row>
+<row>
+<entry colsep="1">The <citation jurisdiction="nz">Emergency Forces
+Rehabilitation Regulations 1953, Amendment No 6</citation></entry>
+<entry align="center" colsep="1">1974/184</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+</para></head1>
+</schedule.misc>
+</schedule>
+</schedule.group>
+<end id="DLM2226448">
+<admin-office>This Act is administered by the <ministry>Ministry of
+Social Development</ministry>.</admin-office>
+</end>
+</act>
