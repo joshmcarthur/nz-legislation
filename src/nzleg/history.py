@@ -37,6 +37,7 @@ ANCHORED = re.compile(
 ISO_DATE = re.compile(r"\d{4}-\d\d-\d\d")
 BATCH_BYTES = 60_000_000
 FIRST_YEAR_TAG = 2007
+WORKFLOW = ".github/workflows/update.yml"
 
 
 def split_version(version):
@@ -448,12 +449,18 @@ class Writer:
         self.repo.git("pack-refs", "--all")
 
     def own_files(self):
-        """The README and settings, which are the only files that are not law."""
+        """The README, settings and workflow, which are the only files that are not law."""
         folder = files("nzleg") / "main"
-        for name, source in ((".gitattributes", "gitattributes"), ("README.md", "README.md")):
+        for name, source in (
+            (".gitattributes", "gitattributes"),
+            ("README.md", "README.md"),
+            (WORKFLOW, "update.yml"),
+        ):
             content = (folder / source).read_text().replace("{{url}}", shared["url"]).encode()
             old = self.repo.read(MAIN, name) if self.present else None
-            if old == content:
+            # GitHub refuses a push from a workflow that changes a workflow, so a
+            # person makes later changes to that file on main.
+            if old == content or old and name == WORKFLOW:
                 continue
             when = int(datetime.now(UTC).timestamp()) if self.present else 0
             mark = self.commit(MAIN, when, f"{'Update' if old else 'Add'} {name}\n", self.parent)

@@ -1,0 +1,43 @@
+# Checks for new versions of the law each day and adds them to this repository.
+# The program is on the `code` branch. This file only starts it.
+name: Update
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+      timezone: Pacific/Auckland
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: code
+          persist-credentials: false
+
+      - name: Build the program
+        run: docker build --build-arg CODE_COMMIT="$(git rev-parse HEAD)" -t nzleg .
+
+      - name: Get new versions and push them
+        env:
+          LEGISLATION_API_KEY: ${{ secrets.LEGISLATION_API_KEY }}
+          REMOTE: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git
+        run: docker run --rm -e LEGISLATION_API_KEY -e REMOTE nzleg
+
+      # Optional. A monitor that gets no ping can tell you that the schedule has stopped.
+      - name: Tell the monitor that this worked
+        env:
+          HEARTBEAT_URL: ${{ secrets.HEARTBEAT_URL }}
+        run: |
+          if [ -n "$HEARTBEAT_URL" ]; then
+            curl -fsS --retry 3 -o /dev/null "$HEARTBEAT_URL"
+          fi

@@ -12,6 +12,7 @@ URL = "https://example.test/law"
 NOW = "t <t@example.invalid> 1 +0000"
 CRIMES = "act_public_1961_43"
 AMENDS = "act_public_2020_5"
+OWN = [".gitattributes", history.WORKFLOW, "README.md"]
 
 
 def xml(version, title, text, ended="", notes=""):
@@ -82,6 +83,7 @@ def test_history_is_in_date_order_and_main_holds_the_law_in_force(repo):
     assert log(repo) == [
         "1970-01-01 Add .gitattributes",
         "1970-01-01 Add README.md",
+        "1970-01-01 Add .github/workflows/update.yml",
         "1970-01-01 Dead Act 1950: enacted 1 November 1950",
         "1970-01-01 Crimes Act 1961: enacted 1 November 1961",
         "2007-09-03 Crimes Act 1961: as at 3 September 2007",
@@ -90,7 +92,7 @@ def test_history_is_in_date_order_and_main_holds_the_law_in_force(repo):
         "2020-11-01 Crimes Act 1961: as at 1 November 2020",
         "2021-03-01 Change Act 2020: repealed 1 March 2021",
     ]
-    assert names(repo) == [".gitattributes", "README.md", "act/public/1961/43-crimes-act-1961.md"]
+    assert names(repo) == [*OWN, "act/public/1961/43-crimes-act-1961.md"]
     changed = "%(trailers:key=Amended-By,valueonly)"
     assert log(repo, changed) == ["Old Act 1990", "act/public/2020/5 Change Act 2020"]
     repo.git("fsck", "--strict")
@@ -118,6 +120,12 @@ def test_new_and_late_versions_are_added_on_top(repo):
     newest = f"{AMENDS}_en_2021-03-01"
     add(repo, [version for version in VERSIONS if version not in (late, newest)])
     history.build(repo, URL)
+    importer = Importer(repo)
+    january = "t <t@example.invalid> 1610000000 +0000"
+    importer.commit("refs/heads/main", january, january, "A person's change\n", repo.tip("main"))
+    importer.write(f"M 100644 inline {history.WORKFLOW}\n")
+    importer.data("edited")
+    importer.close()
     published = repo.tip("main")
     add(repo, [late, newest])
     history.build(repo, URL)
@@ -126,6 +134,7 @@ def test_new_and_late_versions_are_added_on_top(repo):
     assert "2007-09-03 Crimes Act 1961: as at 3 September 2007" in log(repo)
     assert b"new" in repo.read("main", "act/public/1961/43-crimes-act-1961.md")
     assert "act/public/2020/5-change-act-2020.md" not in names(repo)
+    assert repo.read("main", history.WORKFLOW) == b"edited"  # GitHub would refuse the push
     times = [int(when) for when in log(repo, "%ct")]
     assert times == sorted(times)
     assert history.build(repo, URL) == 0
@@ -168,7 +177,7 @@ def test_images_are_beside_the_law_while_it_uses_them(repo, monkeypatch):
     page, image = "act/public/1961/43-crimes-act-1961.md", "act/public/1961/43-crimes-act-1961/map(1).jpg"
     added = repo.git("log", "--format=", "--name-status", "main", "--", image).decode().split()
     assert added == ["D", image, "A", image]
-    assert names(repo) == [".gitattributes", "README.md", page]  # the 2020 version has no image
+    assert names(repo) == [*OWN, page]  # the 2020 version has no image
     first = repo.git("rev-list", "--max-parents=0", "refs/works/act/public/1961/43").decode().strip()
     assert repo.read(first, "43-crimes-act-1961/map(1).jpg") == b"\xff\xd8\xff map"
     assert b"](43-crimes-act-1961/map%281%29.jpg)" in repo.read(first, "43-crimes-act-1961.md")

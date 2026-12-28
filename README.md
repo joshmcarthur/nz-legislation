@@ -49,7 +49,26 @@ In cron, a daily run at 5 am looks like `0 5 * * * docker run --rm …`.
 
 `REMOTE` needs write access to this repository only. A deploy key works too, if you mount it and use an SSH address. Don't let two jobs run at once.
 
-GitHub Actions only runs schedules from the default branch, so if you use it, the workflow file has to be on `main`.
+### On GitHub Actions
+
+GitHub only runs schedules from the default branch, so the build puts [`update.yml`](src/nzleg/main/update.yml) on `main`. It runs this container at 5:23 am New Zealand time each day, and you can also start it from the Actions tab. It needs two repository secrets:
+
+| Secret | Value |
+| --- | --- |
+| `LEGISLATION_API_KEY` | The developer API key |
+| `HEARTBEAT_URL` | Optional. An address from a monitoring service, which gets a request after each run that works. |
+
+GitHub turns off schedules in a public repository after 60 days without activity, and a schedule that has stopped can't report that itself. The monitor can, because the requests stop. A pause loses nothing, since the next run collects every version it missed.
+
+The build only adds `update.yml` if `main` doesn't have one, because GitHub refuses a push from a workflow that changes a workflow. To change it later, commit to `main` yourself and copy the change here.
+
+### If the site blocks the job
+
+The website and the API are behind a firewall, and cloud addresses such as GitHub's are more likely to be blocked. The job treats two 403 or 429 answers to the same request, five minutes apart, as a block, and a challenge page as a block straight away. The API's own 429 means the daily calls have run out, which isn't an error.
+
+After a block the job pushes what it has on `xml`, leaves `main` and `guide` alone, and fails with exit code 75. If only some files failed, it builds and pushes as usual and then fails with the same code. Files that the site lists but doesn't have (404) don't count as failures.
+
+If GitHub stays blocked, run the same container somewhere else. It still pushes here.
 
 ## Test it
 

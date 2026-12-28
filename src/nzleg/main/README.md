@@ -276,7 +276,7 @@ GitHub may show a very large law, such as the Income Tax Act 2007, as plain text
 
 ## Updates
 
-A program checks for new versions on a schedule. It only ever adds commits, so links to old ones keep working.
+A [scheduled job]({{url}}/actions) checks for new versions each day. It only ever adds commits, so links to old ones keep working.
 
 ## Copyright and source
 
