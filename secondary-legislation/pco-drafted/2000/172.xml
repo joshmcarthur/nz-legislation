@@ -1,3 +1,304 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<regulation id="DLM7317" in.amend="false" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-09-12" sr.no="172" stage="reprint" year="2000" sr.type="notice"><cover id="DLM7318"><title xml:lang="en-NZ">Fisheries (Total Allowable Catches) Notice 2000</title><cover.reprint-note><para xml:lang="en-NZ"></para><admin-office>This notice is administered in the <ministry>Ministry of Fisheries</ministry>.</admin-office></cover.reprint-note></cover><front id="DLM7319" xml:lang="en-NZ"><pursuant><para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz">section <atidlm:link atidlm:key="7639" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 13" atidlm:xmlId="DLM454530" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>13</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="extref" atidlm:isIncludeOrRef="1" atidlm:seqNum="7356" atidlm:sourceXmlId="DLM454530" atidlm:targetKey="2115816" atidlm:targetXmlId="DLM395507" atidlm:targetName="prov 13" atidlm:sourceName="DLM454530" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM395396.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM7317.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM7317" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="172" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Fisheries (Total Allowable Catches) Notice 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link> of the <atidlm:link atidlm:key="7640" atidlm:branchLabel="_NOVERSION_" atidlm:name="Fisheries Act 1996" atidlm:xmlId="DLM454531" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Fisheries Act 1996</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="7357" atidlm:sourceXmlId="DLM454531" atidlm:targetKey="2111006" atidlm:targetXmlId="DLM394191" atidlm:targetName="Fisheries Act 1996" atidlm:sourceName="DLM454531" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM394191.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM7317.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/front[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="front" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM7317" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="172" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Fisheries (Total Allowable Catches) Notice 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>, the Minister of Fisheries gives the following notice.</text></para></pursuant></front><contents><heading xml:lang="en-NZ">Contents</heading><toc></toc></contents><body id="DLM7320" prov-type="clause" xml:lang="en-NZ"><prov id="DLM7321" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>This notice is the Fisheries (Total Allowable Catches) Notice 2000.</text></para></subprov></prov.body></prov><prov id="DLM7322" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>This notice comes into force on 1 October 2000.</text></para></subprov></prov.body></prov><prov id="DLM7323" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>In this notice, unless the context otherwise requires,—</text><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label><para xml:lang="en-NZ"><text>the quota management areas referred to by reference number in the Schedule are the quota management areas described in <citation jurisdiction="nz">Schedule 2 of the Fisheries (Quota Management Areas, Total Allowable Catches and Catch Histories) Notice 1986</citation><footnote id="DLM7324" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>SR 1986/267</text></para></footnote>, and where 2 or more quota management areas are shown as combined in respect of any species, the combined areas together comprise 1 quota management area for that species:</text></para></label-para><label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label><para xml:lang="en-NZ"><text>references to fishstock codes are references to the fishstock codes specified in <citation jurisdiction="nz">table 1 of Schedule 2 of the Fisheries (Reporting) Regulations 1990</citation><footnote id="DLM7325" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>SR 1990/214</text></para></footnote>.</text></para></label-para></para></subprov></prov.body></prov><prov id="DLM7326" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ"><label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Total allowable catches</heading><prov.body><subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"></label><para xml:lang="en-NZ"><text>The total allowable catch for each quota management area in respect of each species specified in the Schedule is that stated in the final column of the Schedule against the relevant quota management area and species.</text></para></subprov></prov.body></prov></body><schedule.group xml:lang="en-NZ"><schedule id="DLM7327" in.amend="false" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" irdnumbering="no" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-09-12" sr.no="172" stage="reprint" year="2000" sr.type="notice"><label auto.number="no" denominator="no">Schedule</label><empowering-prov><citation jurisdiction="nz">cl <atidlm:link atidlm:key="7642" atidlm:branchLabel="_NOVERSION_" atidlm:name="prov 4" atidlm:parentFolderId="/NZ/NZReg/F/Fisheries (Total Allowable Catches) Notice 2000" atidlm:xmlId="DLM454533" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>4</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="intref" atidlm:isIncludeOrRef="1" atidlm:seqNum="7800" atidlm:sourceXmlId="DLM454533" atidlm:targetKey="2837207" atidlm:targetXmlId="DLM7326" atidlm:targetName="prov 4" atidlm:sourceName="DLM454533" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM7317.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM7327.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="schedule" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/schedule.group[1]/schedule[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="schedule" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="Total allowable catches" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="Schedule" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM7317" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="172" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Fisheries (Total Allowable Catches) Notice 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation></empowering-prov><heading xml:lang="en-NZ">Total allowable catches</heading><schedule.misc><para xml:lang="en-NZ"><table align="center" fontsize="11.5" frame="topbot" id="DLM7328" leading="13.5" xml:lang="en-NZ"><tgroup cols="4" colsep="0" rowsep="0"><colspec colname="col1" colnum="1" colwidth="1.32*"></colspec><colspec colname="col2" colnum="2" colwidth="1.37*"></colspec><colspec colname="col3" colnum="3" colwidth="1.35*"></colspec><colspec colname="col4" colnum="4" colwidth="1.51*"></colspec><thead><row><entry rowsep="1" valign="top"><emphasis style="bold">Species</emphasis></entry><entry rowsep="1" valign="top"><emphasis style="bold">Quota management area</emphasis></entry><entry rowsep="1" valign="top"><emphasis style="bold">Fishstock code</emphasis></entry><entry rowsep="1" valign="top"><emphasis style="bold">Total allowable catch (greenweight tonnes)</emphasis></entry></row></thead><tbody><row><entry>Bluenose</entry><entry>1</entry><entry>BNS1</entry><entry>1023</entry></row><row><entry>Bluenose</entry><entry>3</entry><entry>BNS3</entry><entry>392.5</entry></row><row><entry>Bluenose</entry><entry>7</entry><entry>BNS7</entry><entry>155</entry></row><row><entry>Bluenose</entry><entry>8</entry><entry>BNS8</entry><entry>103</entry></row><row><entry>Elephant fish</entry><entry>3</entry><entry>ELE3</entry><entry>835</entry></row><row><entry>Ling</entry><entry>3</entry><entry>LIN3</entry><entry>2060</entry></row><row><entry>Ling</entry><entry>4</entry><entry>LIN4</entry><entry>4200</entry></row><row><entry>Orange roughy</entry><entry>1</entry><entry>ORH1</entry><entry>800</entry></row><row><entry>Orange roughy</entry><entry>2A</entry><entry>ORH2A</entry><entry>1158</entry></row><row><entry>Orange roughy</entry><entry>2B</entry><entry>ORH2B</entry><entry>194</entry></row><row><entry>Orange roughy</entry><entry>3A</entry><entry>ORH3A</entry><entry>436</entry></row><row><entry>Orange roughy</entry><entry>7A</entry><entry>ORH7A</entry><entry>1</entry></row><row><entry>Oreo dories</entry><entry>3A</entry><entry>OEO3A</entry><entry>4400</entry></row><row><entry>Paua</entry><entry>5B</entry><entry>PAU5B</entry><entry>124.187</entry></row><row><entry>Red gurnard</entry><entry>3</entry><entry>GUR3</entry><entry>906</entry></row><row><entry>Rig</entry><entry>3</entry><entry>SPO3</entry><entry>680</entry></row><row><entry>Rig</entry><entry>7</entry><entry>SPO7</entry><entry>403</entry></row><row><entry>Stargazer</entry><entry>3</entry><entry>STA3</entry><entry>904.6</entry></row><row><entry>Stargazer</entry><entry>7</entry><entry>STA7</entry><entry>704.7</entry></row></tbody></tgroup></table></para></schedule.misc></schedule></schedule.group><end id="DLM7329" xml:lang="en-NZ"><signature-block><para xml:lang="en-NZ"><text>Dated at Wellington this 11th day of September 2000.</text></para><para xml:lang="en-NZ"><text>Pete Hodgson,</text></para><para xml:lang="en-NZ"><text>Minister of Fisheries.</text></para></signature-block><explnote id="DLM7330" in.amend="false" xml:lang="en-NZ" irdnumbering="no" rule-before="yes" rule-after="yes" date.as.at="2007-09-03" date.first.valid="2007-09-03" gazette-only="no" imperial="no" date.gazetted="2000-09-12" sr.no="172" stage="reprint" year="2000" sr.type="notice"><heading xml:lang="en-NZ">Explanatory note</heading><para xml:lang="en-NZ"><text><emphasis style="italic">This note is not part of the notice, but is intended to indicate its general effect.</emphasis></text></para><para xml:lang="en-NZ"><text>This notice, which comes into force on 1 October 2000, sets total allowable catches for the following fishstocks:</text><list xml:lang="en-NZ"><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>bluenose in areas 1, 3, 7, and 8</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>elephant fish in area 3</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>ling in areas 3 and 4</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>orange roughy in areas 1, 2A, 2B, 3A, and 7A</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>oreo dories in area 3A</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>paua in area 5B</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>red gurnard in area 3</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>rig in areas 3 and 7</text></para></item><item><label auto.number="yes" denominator="yes">•</label><para xml:lang="en-NZ"><text>stargazer in areas 3 and 7.</text></para></item></list></para></explnote><promulgation><issue-authority>Issued under the authority of the <citation jurisdiction="nz"><atidlm:link atidlm:key="7641" atidlm:branchLabel="_NOVERSION_" atidlm:name="Acts and Regulations Publication Act 1989" atidlm:xmlId="DLM454532" atidlm:state="UNCHANGED" xmlns:atidlm="http://www.arbortext.com/namespace/atidlm"><atidlm:linkcontent>Acts and Regulations Publication Act 1989</atidlm:linkcontent><atidlm:resourcepair atidlm:markupType="leg-title" atidlm:isIncludeOrRef="1" atidlm:seqNum="7358" atidlm:sourceXmlId="DLM454532" atidlm:targetKey="1045212" atidlm:targetXmlId="DLM195097" atidlm:targetName="Acts and Regulations Publication Act 1989" atidlm:sourceName="DLM454532" atidlm:targetLocator="file:///C:/epicuser/Doctypes/NZAct/fragxyxz_DLM195097.xml" atidlm:sourceLocator="file:///C:/epicuser/Doctypes/NZReg/fragxyxz_DLM7317.xml" atidlm:state="UNCHANGED"><atidlm:metadata atidlm:name="Name" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Amend" atidlm:value="false" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Context" atidlm:value="/regulation[1]/end[1]" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Element_Type" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Heading" atidlm:value="end" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Label" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Id" atidlm:value="DLM7317" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Number" atidlm:value="172" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Title" atidlm:value="Fisheries (Total Allowable Catches) Notice 2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Legislation_Year" atidlm:value="2000" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata><atidlm:metadata atidlm:name="Revision_Number" atidlm:value="" atidlm:locale="xx_XX" atidlm:state="UNCHANGED"></atidlm:metadata></atidlm:resourcepair></atidlm:link></citation>.</issue-authority><gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 12 September 2000.</gazette-date></promulgation></end></regulation>
+<?xml version="1.0" encoding="UTF-8"?>
+<regulation id="DLM7317" in.amend="false" irdnumbering="no" xml:lang="en-NZ" year.imprint="2010" date.as.at="2007-09-30" date.first.valid="2000-10-01" gazette-only="no" imperial="no" date.gazetted="2000-09-12" date.signed="2000-09-11" sr.no="172" stage="reprint" year="2000" sr.type="notice">
+<cover id="DLM7318">
+<reprint-date>2007-09-30</reprint-date>
+<title xml:lang="en-NZ">Fisheries (Total Allowable Catches) Notice
+2000</title>
+<cover.reprint-note><para xml:lang="en-NZ"><text>Changes authorised
+by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989 have
+been made in this reprint.</text></para><para><text>A general outline
+of these changes is set out in the notes at the end of this reprint,
+together with other explanatory material about this reprint.</text>
+</para>
+<admin-office>This notice is administered by the <ministry>Ministry
+of Fisheries</ministry>.</admin-office>
+</cover.reprint-note>
+</cover>
+<front id="DLM7319" xml:lang="en-NZ">
+<pursuant>
+<para xml:lang="en-NZ"><text>Pursuant to <citation jurisdiction="nz"><extref href="DLM395507">section 13</extref> of the Fisheries Act 1996</citation>, the Minister of Fisheries gives the following notice.</text></para>
+</pursuant>
+</front>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<body id="DLM7320" prov-type="clause" xml:lang="en-NZ">
+<heading>Notice</heading>
+<prov id="DLM7321" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+is the Fisheries (Total Allowable Catches) Notice 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM7322" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Commencement</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This notice
+comes into force on 1 October 2000.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM7323" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Interpretation</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>In this notice,
+unless the context otherwise requires,—</text>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">a</label>
+<para xml:lang="en-NZ"><text>the quota management areas referred to
+by reference number in the <citation jurisdiction="nz"><intref href="DLM7327">Schedule</intref></citation> are the quota management
+areas described in <citation jurisdiction="nz">Schedule 2 of the Fisheries
+(Quota Management Areas, Total Allowable Catches and Catch Histories)
+Notice 1986</citation> (SR 1986/267), and where 2 or more quota management
+areas are shown as combined in respect of any species, the combined
+areas together comprise 1 quota management area for that species:</text>
+</para></label-para>
+<label-para skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">b</label>
+<para xml:lang="en-NZ"><text>references to fishstock codes are references
+to the fishstock codes specified in <citation jurisdiction="nz">table
+1 of Schedule 2 of the Fisheries (Reporting) Regulations 1990</citation> (SR 1990/214).</text></para></label-para>
+</para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM7326" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Total allowable catches</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The total allowable
+catch for each quota management area in respect of each species specified
+in the <citation jurisdiction="nz"><intref href="DLM7327">Schedule</intref></citation> is that stated in
+the final column of the Schedule against the relevant quota management
+area and species.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</body>
+<schedule.group xml:lang="en-NZ">
+<schedule id="DLM7327" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" date.as.at="2007-09-30" date.first.valid="2000-10-01" gazette-only="no" imperial="no" date.gazetted="2000-09-12" date.signed="2000-09-11" sr.no="172" stage="reprint" year="2000" sr.type="notice"><label auto.number="no" denominator="yes"/><empowering-prov><citation jurisdiction="nz"><intref href="DLM7326">cl 4</intref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Total allowable catches</heading>
+<schedule.misc><para xml:lang="en-NZ">
+<table align="left" fontsize="10.5" frame="none" id="DLM7328" leading="11.5" xml:lang="en-NZ">
+<tgroup cols="4" colsep="0" rowsep="0">
 
+<colspec colname="col1" colnum="1" colwidth="1.32*"/>
+<colspec colname="col2" colnum="2" colwidth="1.37*"/>
+<colspec colname="col3" colnum="3" colwidth="1.35*"/>
+<colspec colname="col4" colnum="4" colwidth="1.51*"/>
+<thead>
+<row valign="bottom">
+<entry><emphasis style="bold">Species</emphasis></entry>
+<entry><emphasis style="bold">Quota management area</emphasis></entry>
+<entry><emphasis style="bold">Fishstock code</emphasis></entry>
+<entry align="right"><emphasis style="bold">Total allowable catch
+(greenweight tonnes)</emphasis></entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry>Bluenose</entry>
+<entry>1</entry>
+<entry>BNS1</entry>
+<entry align="right">1023.0</entry>
+</row>
+<row>
+<entry>Bluenose</entry>
+<entry>7</entry>
+<entry>BNS7</entry>
+<entry align="right">155.0</entry>
+</row>
+<row>
+<entry>Bluenose</entry>
+<entry>8</entry>
+<entry>BNS8</entry>
+<entry align="right">103.0</entry>
+</row>
+<row>
+<entry>Ling</entry>
+<entry>3</entry>
+<entry>LIN3</entry>
+<entry align="right">2060.0</entry>
+</row>
+<row>
+<entry>Ling</entry>
+<entry>4</entry>
+<entry>LIN4</entry>
+<entry align="right">4200.0</entry>
+</row>
+<row>
+<entry>Orange roughy</entry>
+<entry>7A</entry>
+<entry>ORH7A</entry>
+<entry align="right">1.0</entry>
+</row>
+<row valign="top">
+<entry>Stargazer</entry>
+<entry>3</entry>
+<entry>STA3</entry>
+<entry align="right">904.6</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+<notes><history>
+<history-note id="DLM1039140"><amended-provision>Schedule</amended-provision>: <amending-operation>amended</amending-operation>, on <amendment-date>30 September 2007</amendment-date>, by <amending-provision href="DLM973168">clause 3(4)</amending-provision> of the <amending-leg>Fisheries
+(Total Allowable Catches) Notices Amendment Notice 2007</amending-leg> (SR 2007/280).</history-note>
+</history></notes>
+</para></schedule.misc>
+</schedule>
+</schedule.group>
+<end id="DLM7329" xml:lang="en-NZ"><signature-block>
+<sig.para align="left">Dated at Wellington this 11th day of September
+2000.</sig.para>
+<sig.officer align="right">Pete Hodgson,<brk/>Minister of Fisheries.</sig.officer>
+</signature-block>
+<promulgation>
+<issue-authority>Issued under the authority of the <citation jurisdiction="nz"><leg-title href="DLM195097">Acts and Regulations Publication Act 1989</leg-title></citation>.</issue-authority>
+<gazette-date>Date of notification in <emphasis style="italic">Gazette</emphasis>: 12 September 2000.</gazette-date>
+</promulgation>
+<end.reprint-note id="DLM2729900">
+<reprint.index>
+<heading>Contents</heading>
+<para>
+<list>
+<item>
+<label auto.number="no" denominator="no">1</label><para><text>General</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">2</label><para><text>Status
+of reprints</text></para></item>
+<item>
+<label auto.number="no" denominator="no">3</label><para><text>How
+reprints are prepared</text></para></item>
+<item>
+<label auto.number="no" denominator="no">4</label><para><text>Changes
+made under section 17C of the Acts and Regulations Publication Act
+1989</text></para></item>
+<item>
+<label auto.number="no" denominator="no">5</label><para><text>List
+of amendments incorporated in this reprint (most recent first)</text>
+</para></item>
+</list>
+</para></reprint.index>
+<reprint.notes>
+<heading>Notes</heading>
+<reprint.note><label auto.number="yes" denominator="yes">1</label>
+<heading>General</heading>
+<para><text>This is a reprint of the Fisheries (Total Allowable Catches)
+Notice 2000. The reprint incorporates all the amendments to the notice
+as at 30 September 2007, as specified in the list of amendments
+at the end of these notes.</text></para>
+<para><text>Relevant provisions of any amending enactments that have
+yet to come into force or that contain relevant transitional or savings
+provisions are also included, after the principal enactment, in chronological
+order.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">2</label>
+<heading>Status of reprints</heading>
+<para><text>Under <citation jurisdiction="nz"><extref href="DLM195439">section 16D</extref></citation> of the Acts and Regulations Publication
+Act 1989, reprints are presumed to correctly state, as at the date
+of the reprint, the law enacted by the principal enactment and by
+the amendments to that enactment. This presumption applies even though
+editorial changes authorised by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations
+Publication Act 1989 have been made in the reprint.</text></para>
+<para><text>This presumption may be rebutted by producing the official
+volumes of statutes or statutory regulations in which the principal
+enactment and its amendments are contained.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">3</label>
+<heading>How reprints are prepared</heading>
+<para><text>A number of editorial conventions are followed in the
+preparation of reprints. For example, the enacting words are not included
+in Acts, and provisions that are repealed or revoked are omitted.
+For a detailed list of the editorial conventions, <emphasis style="italic">see</emphasis> http://www.pco.parliament.govt.nz/editorial-conventions/
+or Part 8 of the <emphasis style="italic">Tables of New Zealand Acts
+and Ordinances and Statutory Regulations and Deemed Regulations in
+Force</emphasis>.</text></para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">4</label>
+<heading>Changes made under section 17C of the Acts and Regulations
+Publication Act 1989</heading>
+<para><text><citation jurisdiction="nz"><extref href="DLM195466">Section
+17C</extref></citation> of the Acts and Regulations Publication Act
+1989 authorises the making of editorial changes in a reprint as set
+out in <citation jurisdiction="nz"><extref href="DLM195468">sections
+17D</extref></citation> and <citation jurisdiction="nz"><extref href="DLM195470">17E</extref></citation> of that Act so that, to the
+extent permitted, the format and style of the reprinted enactment
+is consistent with current legislative drafting practice. Changes
+that would alter the effect of the legislation are not permitted.</text>
+</para>
+<para><text>A new format of legislation was introduced on 1 January
+2000. Changes to legislative drafting style have also been made since
+1997, and are ongoing. To the extent permitted by <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication Act 1989, all legislation
+reprinted after 1 January 2000 is in the new format for legislation
+and reflects current drafting practice at the time of the reprint.</text>
+</para>
+<para><text>In outline, the editorial changes made in reprints under
+the authority of <citation jurisdiction="nz"><extref href="DLM195466">section 17C</extref></citation> of the Acts and Regulations Publication
+Act 1989 are set out below, and they have been applied, where relevant,
+in the preparation of this reprint:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>omission of unnecessary referential words (such as <quote.in quote="1">of this section</quote.in> and <quote.in quote="1">of this Act</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>typeface and type size (Times Roman, generally in 11.5 point)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>layout of provisions, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>indentation</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of section headings (eg, the number and heading now appear
+above the section)</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of definitions (eg, the defined term now appears in bold type,
+without quotation marks)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of dates (eg, a date formerly expressed as <quote.in quote="1">the 1st day of January 1999</quote.in> is now expressed as <quote.in quote="1">1 January 1999</quote.in>)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>position of the date of assent (it now appears on the front page
+of each Act)</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>punctuation (eg, colons are not used after definitions)</text></para>
+</item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>Parts numbered with roman numerals are replaced with arabic numerals,
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>case and appearance of letters and words, including:</text>
+<list>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of headings (eg, headings where each word formerly appeared
+with an initial capital letter followed by small capital letters are
+amended so that the heading appears in bold, with only the first word
+(and any proper nouns) appearing with an initial capital letter)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>small capital letters in section and subsection references are now
+capital letters</text></para></item>
+</list>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>schedules are renumbered (eg, Schedule 1 replaces First Schedule),
+and all cross-references are changed accordingly</text></para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>running heads (the information that appears at the top of each page)</text>
+</para></item>
+<item>
+<label auto.number="no" denominator="no">•</label><para><text>format of two-column schedules of consequential amendments, and schedules
+of repeals (eg, they are rearranged into alphabetical order, rather
+than chronological).</text></para></item>
+</list>
+</para>
+</reprint.note>
+<reprint.note><label auto.number="yes" denominator="yes">5</label>
+<heading>List of amendments incorporated in this reprint<brk/>(most
+recent first)</heading>
+<reprint.amend><citation jurisdiction="nz">Fisheries (Total Allowable
+Catches) Notices Amendment Notice 2007 (SR 2007/280): <extref href="DLM973168">clause 3(4)</extref></citation></reprint.amend>
+</reprint.note>
+</reprint.notes></end.reprint-note>
+</end>
+</regulation>
