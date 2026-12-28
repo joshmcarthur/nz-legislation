@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<act id="DLM405515" in.amend="false" instructing.office="Te Puni Kōkiri" irdnumbering="no" xml:lang="en-NZ" year.imprint="1993" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" date.first.valid="1971-12-17" stage="in-force" year="1971">
+<cover id="DLM405516">
+<title xml:lang="en-NZ">Maori Purposes Act 1971</title>
+<assent>1971-12-17</assent>
+</cover>
+<contents>
+<heading xml:lang="en-NZ">Contents</heading>
+<toc/></contents>
+<front id="DLM405517" xml:lang="en-NZ">
+<long-title id="DLM405518" toc="yes" xml:lang="en-NZ"><para xml:lang="en-NZ"><text>An Act to amend the law relating to Maoris
+and Maori Land, and for other purposes</text></para></long-title>
+<enactment>BE IT ENACTED by the General Assembly of New Zealand in
+Parliament assembled, and by the authority of the same, as follows:</enactment>
+</front>
+<body id="DLM405519" prov-type="section" xml:lang="en-NZ">
+<prov id="DLM405520" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">1</label><heading xml:lang="en-NZ">Short Title</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>This Act may
+be cited as the Maori Purposes Act 1971.</text>
+</para></subprov>
+</prov.body>
+</prov>
+<part id="DLM405521" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="1971-12-17" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" stage="in-force" year="1971">
+<heading xml:lang="en-NZ">Amendments to Maori Affairs Act 1953</heading>
+<prov deletion-status="repealed" id="DLM405522" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">2</label><heading xml:lang="en-NZ">Appointment of general agent by transferee of shares
+in Maori incorporation</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM405523">Section <amended-provision>2</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>1 July 1993</amendment-date>, by section <amending-provision href="DLM293026">362(2)</amending-provision> <amending-leg>Te Ture Whenua
+Maori/Maori Land Act 1993</amending-leg> (1993 No 4).</history-note>
+</history></notes>
+</prov>
+<prov deletion-status="repealed" id="DLM405524" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">3</label><heading xml:lang="en-NZ">Status of Maori incorporation land on winding up</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM405525">Section <amended-provision>3</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>10 October 1975</amendment-date>, by section 17(4) <amending-leg>Maori Purposes Act 1975</amending-leg> (1975 No 151).</history-note>
+</history></notes>
+</prov>
+</part>
+<part id="DLM405526" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="1971-12-17" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" stage="in-force" year="1971">
+<heading xml:lang="en-NZ">Amendment to Maori Reserved Land Act 1955</heading>
+<prov id="DLM405527" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">4</label><heading xml:lang="en-NZ">Trust for Auckland and Onehunga Hostels Endowment</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM290467">Section 89</extref> of the Maori Reserved Land
+Act 1955</citation> is hereby amended by adding to subsection (1)
+the following paragraph:</text>
+<amend increment="2" quote="1">
+<label-para quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">d</label>
+<para xml:lang="en-NZ"><text>the making of grants towards the provision
+and maintenance (including the payment of existing debts) of any marae,
+community centre, sports ground, or cultural centre, or other centre
+of a similar nature, which in the Maori Trustee’s opinion is
+or will be principally or substantially used by Maoris or the descendants
+of Maoris.</text></para></label-para>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</part>
+<part id="DLM405528" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="1971-12-17" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" stage="in-force" year="1971">
+<heading xml:lang="en-NZ">Amendments to Maori Trustee Act 1953</heading>
+<prov deletion-status="repealed" id="DLM405529" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">5</label><heading xml:lang="en-NZ">Payment by Maori Trustee to New Zealand Maori Council</heading>
+<prov.body/>
+<notes><history>
+<history-note id="DLM405530">Section <amended-provision>5</amended-provision> was <amending-operation>repealed</amending-operation>, as from <amendment-date>24 June 1996</amendment-date>, by section 3(2)(c) <amending-leg>Maori
+Trustee Amendment Act 1996</amending-leg> (1996 No 34).</history-note>
+</history></notes>
+</prov>
+<prov id="DLM405531" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">6</label><heading xml:lang="en-NZ">Maori Trustee may bar small claims</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Maori Trustee
+Act 1953 is hereby amended by inserting, after <citation jurisdiction="nz"><extref href="DLM282952">section 48</extref></citation>, the following section:</text>
+<amend quote="1">
+<prov id="DLM405532" irdnumbering="no" quote="1" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes" quote="1">48A</label>
+<prov.body>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>Where any
+person claims, or the Maori Trustee believes a person may claim, to
+recover from the Maori Trustee any money, chattels, or things under
+$1,000 in value, as estimated by the Maori Trustee, and the Maori
+Trustee rejects the claim or desires to reject the claim, the Maori
+Trustee may serve upon the person by whom or on whose behalf the claim
+is made, or may be made, a notice in writing calling up such person
+to take legal proceedings within a period of 3 months to establish
+or enforce the claim and also to prosecute the proceedings with all
+due diligence.</text>
+</para></subprov>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">2</label><para xml:lang="en-NZ"><text>If the proceedings are not commenced by such person within the said
+period, the claim shall thereupon be barred, and the money, chattels,
+or things shall become irrecoverable, and the Maori Trustee may proceed
+to administer and distribute the estate disregarding the claim.</text>
+</para></subprov>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">3</label><para xml:lang="en-NZ"><text>This section shall apply to every such claim, whether arising or
+made before or after the commencement of this section, and whether
+the claim is or may be made by any person as creditor or next of kin
+or beneficiary or otherwise.</text>
+</para></subprov>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">4</label><para xml:lang="en-NZ"><text>The powers given by this section shall be in addition to the powers
+conferred by <citation jurisdiction="nz">section 75 of the Trustee
+Act 1956</citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM405533" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">7</label><heading xml:lang="en-NZ">Miscellaneous amendments to Maori Trustee Act 1953</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The <citation jurisdiction="nz"><leg-title href="DLM282037">Maori Trustee Act 1953</leg-title></citation> (as amended by <citation jurisdiction="nz"><extref href="DLM351265">section 7(1)</extref> of the Decimal Currency Act
+1964</citation>) is hereby amended in the manner indicated in the <citation jurisdiction="nz"><intref href="DLM405542">Schedule</intref></citation>.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</part>
+<part id="DLM405534" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="1971-12-17" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" stage="in-force" year="1971">
+<heading xml:lang="en-NZ">Amendment to Maori Trust Boards Act 1955</heading>
+<prov id="DLM405535" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">8</label><heading xml:lang="en-NZ">Maori Trust Board may accept trusts</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Maori Trust
+Boards Act 1955 is hereby amended by inserting, after <citation jurisdiction="nz"><extref href="DLM289520">section 24B</extref></citation> (as inserted by <citation jurisdiction="nz">section 3 of the Maori Trust Boards Amendment Act
+1962</citation>), the following section:</text>
+<amend quote="1">
+<prov id="DLM405536" irdnumbering="no" quote="1" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes" quote="1">24C</label>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>Notwithstanding
+anything in any other provision of this Act, a Board may accept and
+hold or otherwise deal with any property upon trust for the benefit
+of the Board’s beneficiaries or any of them or for the benefit
+of any group of persons which includes any such beneficiaries. Any
+property held by a Board pursuant to this section shall be dealt with
+in accordance with the terms of the trust and shall not constitute
+an asset of the Board for the general purposes of this Act.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</part>
+<part id="DLM405537" in.amend="false" irdnumbering="no" toc="yes" xml:lang="en-NZ" date.first.valid="1971-12-17" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" stage="in-force" year="1971">
+<heading xml:lang="en-NZ">Amendments to Maori Welfare Act 1962</heading>
+<prov id="DLM405538" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">9</label><heading xml:lang="en-NZ">Direct representation of Maori Committee on District
+Maori Council</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text>The Maori Welfare
+Act 1962 is hereby amended by inserting, after <citation jurisdiction="nz"><extref href="DLM341099">section 10</extref></citation>, the following section:</text>
+<amend quote="1">
+<prov id="DLM405539" irdnumbering="no" quote="1" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes" quote="1">10A</label>
+<prov.body>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text>A District
+Maori Council may at any time, by resolution, determine that a designated
+Maori Committee shall have direct representation to the District Maori
+Council and shall, in such case, fix the manner and extent of the
+representation. Any such Maori Committee shall thereupon be subject
+in all things to the control of the District Maori Council as if the
+Council were a Maori Executive Committee, and the Council shall have
+such of the powers of a Maori Executive Committee as the Council determines.</text>
+</para></subprov>
+<subprov quote="1" skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">2</label><para xml:lang="en-NZ"><text>A determination under subsection (1) may at any time in like manner
+be varied or revoked.</text>
+</para></subprov>
+</prov.body>
+</prov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM405540" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">10</label><heading xml:lang="en-NZ">Maori Council Districts</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">1</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM341108">Section 14</extref> of the Maori Welfare Act 1962</citation> is hereby amended by repealing subsection (1), and substituting
+the following subsection:</text>
+<amend quote="1">
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">1</label><para xml:lang="en-NZ"><text>The New Zealand Maori Council may at any time by resolution declare
+any specified part of New Zealand to be a Maori Council District for
+the purposes of this Act and may assign a name by which the District
+shall be known.</text>
+</para></subprov>
+</amend></para></subprov>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes">2</label><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM341108">Section 14</extref> of the Maori Welfare Act 1962</citation> is hereby further amended by repealing subsection (4), and substituting
+the following subsection:</text>
+<amend quote="1">
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">4</label><para xml:lang="en-NZ"><text>The New Zealand Maori Council may at any time by resolution alter
+the boundaries of any Maori Council district or amalgamate two or
+more districts or constitute a new district over part of an existing
+district, and may at the same time amend the name of any district
+or assign a new name thereto.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+<prov id="DLM405541" irdnumbering="no" skeleton="no" toc="yes" xml:lang="en-NZ">
+<label auto.number="no" denominator="yes">11</label><heading xml:lang="en-NZ">Election of Maori Committees</heading>
+<prov.body>
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="no"/><para xml:lang="en-NZ"><text><citation jurisdiction="nz"><extref href="DLM341122">Section 19</extref> of the Maori Welfare Act 1962</citation> is hereby amended by adding the following subsection:</text>
+<amend quote="1">
+<subprov skeleton="no" xml:lang="en-NZ"><label auto.number="no" denominator="yes" quote="1">6</label><para xml:lang="en-NZ"><text>Notwithstanding any other provision of this Act or of any regulations
+made under this Act, where the members of any Maori Committee (being
+a committee revived after being in recess) will have been in office
+for less than 6 months on the date fixed by this section for the election
+of Maori Committees, no election of members of that Committee shall
+be held on that date if the District Maori Council concerned has by
+resolution determined that no such election be held and, in such case,
+the members of that committee in office on that date shall continue
+in office as if they had been elected on that date.</text>
+</para></subprov>
+</amend></para></subprov>
+</prov.body>
+</prov>
+</part>
+</body>
+<schedule.group xml:lang="en-NZ">
+
+<schedule id="DLM405542" in.amend="false" irdnumbering="no" prov-type="clause" schedule.heading.continue="no" toc="yes" type="schedule" xml:lang="en-NZ" act.no="151" act.type="public" date.as.at="1996-06-24" date.assent="1971-12-17" date.first.valid="1971-12-17" stage="in-force" year="1971"><label auto.number="no" denominator="yes"/><empowering-prov><citation jurisdiction="nz"><extref href="DLM282055">s 7</extref></citation></empowering-prov>
+<heading xml:lang="en-NZ">Amendments to Maori Trustee Act 1953</heading>
+<schedule.misc><para xml:lang="en-NZ">
+<table align="center" fontsize="11.5" frame="topbot" id="DLM405543" leading="13.5" xml:lang="en-NZ">
+<tgroup cols="2" colsep="0" rowsep="0">
+<colspec colname="col1" colnum="1" colwidth="2.03*"/>
+<colspec colname="col2" colnum="2" colwidth="3.52*"/>
+<thead>
+<row>
+<entry align="center" colsep="1" rowsep="1">Section Amended</entry>
+<entry align="center" colsep="1" rowsep="1">Amendment</entry>
+</row>
+</thead>
+<tbody>
+<row>
+<entry colsep="1"><citation jurisdiction="nz"><extref href="DLM282065">Section 12A</extref></citation><leader fill="dot"/></entry>
+<entry colsep="1"><para xml:lang="en-NZ"><text>By omitting from subsection
+(1) the expression <amend.in quote="1">$2,000</amend.in>, and substituting
+the expression <amend.in quote="1">$7,500</amend.in>.</text></para><para xml:lang="en-NZ"><text>By omitting from subsection (6) the
+expression <amend.in quote="1">$3,000</amend.in>, and substituting
+the expression <amend.in quote="1">$10,000</amend.in>.</text></para></entry>
+</row>
+<row>
+<entry colsep="1"><citation jurisdiction="nz"><extref href="DLM282072">Section 12B</extref></citation><leader fill="dot"/></entry>
+<entry colsep="1"><para xml:lang="en-NZ"><text>By omitting from subsection
+(1) the expression <amend.in quote="1">$2,000</amend.in>, and substituting
+the expression <amend.in quote="1">$7,500</amend.in>.</text></para><para xml:lang="en-NZ"><text>By omitting from subsection (3) the
+expression <amend.in quote="1">$3,000</amend.in>, and substituting
+the expression <amend.in quote="1">$10,000</amend.in>.</text></para></entry>
+</row>
+<row>
+<entry colsep="1"><citation jurisdiction="nz"><extref href="DLM282785">Section 33</extref></citation><leader fill="dot"/></entry>
+<entry colsep="1">By omitting from subsection (2A) the expression <amend.in quote="1">$500</amend.in>, and substituting the expression <amend.in quote="1">$2,500</amend.in>.</entry>
+</row>
+<row>
+<entry colsep="1"><citation jurisdiction="nz"><extref href="DLM282903">Section 38</extref></citation><leader fill="dot"/></entry>
+<entry colsep="1">By omitting from the proviso to subsection (1) the
+expression <amend.in quote="1">$500</amend.in> and substituting the
+expression <amend.in quote="1">$2,000</amend.in>.</entry>
+</row>
+</tbody>
+</tgroup>
+</table>
+<notes><history>
+<history-note id="DLM405544">An item relating to section 35 was <amending-operation>repealed</amending-operation>, as from <amendment-date>5 July 1979</amendment-date>, by section 2(2) <amending-leg>Maori Trustee Amendment Act 1979</amending-leg> (1979 No 4).</history-note>
+</history></notes>
+</para></schedule.misc>
+</schedule>
+</schedule.group>
+</act>
