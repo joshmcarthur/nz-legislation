@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d34bf59c544b56de0c88d5acbb6818bedbcca16/secondary-legislation/pco-drafted/2003/233-takeovers-code-revocation-of-guinness-peat-group-plc-exemption-notice-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3097295807a463f51b8a53b9b2c275879c902f59/secondary-legislation/pco-drafted/2003/233-takeovers-code-revocation-of-guinness-peat-group-plc-exemption-notice-2003.md) | first version |  |

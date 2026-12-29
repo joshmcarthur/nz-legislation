@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11ae65ec420b1d8f6c49bf1f8259e4e2a3a5d733/secondary-legislation/pco-drafted/2020/215-the-new-zealand-efficiency-medal.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e42c29100fca765500e536c9d2302034e4f1a368/secondary-legislation/pco-drafted/2020/215-the-new-zealand-efficiency-medal.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3f36d360971121fefcf4b5b0be4145f2fd1649b/secondary-legislation/pco-drafted/2020/235-new-zealand-public-service-medal-amendment-regulations-2020.md) | first version |  |
+| 28 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8f906bd9a87a7488ad90e1c1682ecb009ced7c/secondary-legislation/pco-drafted/2020/235-new-zealand-public-service-medal-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 September 2020: [New Zealand Public Service Medal Regulations 2018](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36eb466c8e4233798395ffae354af523488f5e43))
+- 29 September 2020: [New Zealand Public Service Medal Regulations 2018](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd8d17eaf20ab7ac1a74a75df3c8c9fb4c10e4c2))

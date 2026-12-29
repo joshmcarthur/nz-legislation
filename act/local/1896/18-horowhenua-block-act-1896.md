@@ -1,6 +1,6 @@
 # Horowhenua Block Act 1896
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4cc615836000ad87bbacf4173c9b3483adc43b10/18-horowhenua-block-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1896/18-horowhenua-block-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/local/1896/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94f99782414015760504c16c27cf5c08d567d82f/18-horowhenua-block-act-1896.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1896/18-horowhenua-block-act-1896.md) · [Official version](https://www.legislation.govt.nz/act/local/1896/18/en/latest/) · [All legislation](../../../README.md)
 
 **1896 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fcfc9cebcf1da17201fd9f38e34db959e360689/act/local/1896/18-horowhenua-block-act-1896.md) | first version |  |
+| 17 October 1896 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/489e3084601332b82ea7c575221910b5dce37fa3/act/local/1896/18-horowhenua-block-act-1896.md) | first version |  |

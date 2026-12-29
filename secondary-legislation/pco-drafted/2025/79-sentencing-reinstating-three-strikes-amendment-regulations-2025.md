@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3da8ff27632cc6a90888e676f99c528ddca7bf0b/secondary-legislation/pco-drafted/2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa89e03ced3c13c5e9944b5ed3153f0120455536/secondary-legislation/pco-drafted/2025/79-sentencing-reinstating-three-strikes-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 June 2025: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11f2866d049cb52a97ca19c3d28bcffcaac73b7a))
+- 17 June 2025: [Sentencing Regulations 2002](../../../secondary-legislation/pco-drafted/2002/178-sentencing-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e47d27650c5d7a02b8d8bbd0f98ca367a7cb1511))

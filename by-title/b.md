@@ -17,15 +17,15 @@
 | [Bail Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/411-bail-amendment-act-2011-commencement-order-2011.md) | SR 2011/411 | 1 | 2011-11-14 | yes |
 | [Bail Amendment Act 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/157-bail-amendment-act-2011-commencement-order-2013.md) | SR 2013/157 | 1 | 2013-05-20 | yes |
 | [Bail Amendment Act 2013](../act/public/2013/66-bail-amendment-act-2013.md) | 2013 No 66 | 1 | 2013-09-03 | yes |
-| [Bail Rules 2000](../secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) | SR 2000/248 | 1 | 2013-09-04 |  |
+| [Bail Rules 2000](../secondary-legislation/pco-drafted/2000/248-bail-rules-2000.md) | SR 2000/248 | 3 | 2013-09-04 |  |
 | [Bailments of Stock and Chattels Registration Act 1869](../act/public/1869/34-bailments-of-stock-and-chattels-registration-act-1869.md) | 1869 No 34 | 1 | 1869-09-03 |  |
 | [Bailors of Sheep and Cattle Protection Act 1865](../act/public/1865/50-bailors-of-sheep-and-cattle-protection-act-1865.md) | 1865 No 50 | 1 | 1865-10-30 |  |
 | [Bakers and Millers Act 1871](../act/public/1871/52-bakers-and-millers-act-1871.md) | 1871 No 52 | 1 | 1871-11-14 |  |
 | [Balclutha Athenæum Act 1877](../act/local/1877/80-balclutha-athenum-act-1877.md) | 1877 No 80 | 1 | 1877-12-08 |  |
-| [Balclutha Borough (Forestry) Empowering Act 1954](../act/local/1954/13-balclutha-borough-forestry-empowering-act-1954.md) | 1954 No 13 | 1 | 1968-12-19 | yes |
+| [Balclutha Borough (Forestry) Empowering Act 1954](../act/local/1954/13-balclutha-borough-forestry-empowering-act-1954.md) | 1954 No 13 | 2 | 1968-12-19 | yes |
 | [Balclutha Borough Council Empowering Act 1949](../act/local/1949/12-balclutha-borough-council-empowering-act-1949.md) | 1949 No 12 | 1 | 1949-10-20 |  |
-| [Balclutha Borough Vesting and Empowering Act 1950](../act/local/1950/12-balclutha-borough-vesting-and-empowering-act-1950.md) | 1950 No 12 | 1 | 1950-11-18 | yes |
-| [Balclutha Housing Act 1945](../act/local/1945/1-balclutha-housing-act-1945.md) | 1945 No 1 | 1 | 1948-11-26 | yes |
+| [Balclutha Borough Vesting and Empowering Act 1950](../act/local/1950/12-balclutha-borough-vesting-and-empowering-act-1950.md) | 1950 No 12 | 2 | 1950-11-18 | yes |
+| [Balclutha Housing Act 1945](../act/local/1945/1-balclutha-housing-act-1945.md) | 1945 No 1 | 2 | 1948-11-26 | yes |
 | [Balclutha Reserves and Empowering Act 1902](../act/local/1902/9-balclutha-reserves-and-empowering-act-1902.md) | 1902 No 9 | 1 | 1902-09-26 |  |
 | [Balneavis Remission Act 1861](../act/public/1861/12-balneavis-remission-act-1861.md) | 1861 No 12 | 1 | 1861-08-29 |  |
 | [Bank Charters Act 1851](../act/public/1851/13-bank-charters-act-1851.md) | 1851 No 13 | 1 | 1851-07-30 |  |
@@ -37,7 +37,7 @@
 | [Bank of Auckland Act 1864](../act/local/1864/3-bank-of-auckland-act-1864.md) | 1864 No 3 | 1 | 1864-12-13 |  |
 | [Bank of New South Wales Act 1861](../act/local/1861/2-bank-of-new-south-wales-act-1861.md) | 1861 No 2 | 1 | 1861-07-29 |  |
 | [Bank of New South Wales Amendment Act 1951](../act/private/1951/1-bank-of-new-south-wales-amendment-act-1951.md) | 1951 No 1 | 1 | 1951-07-13 |  |
-| [Bank of New Zealand (Increase in Capital) Order 1982](../secondary-legislation/pco-drafted/1982/44-bank-of-new-zealand-increase-in-capital-order-1982.md) | SR 1982/44 | 1 | 2008-11-06 |  |
+| [Bank of New Zealand (Increase in Capital) Order 1982](../secondary-legislation/pco-drafted/1982/44-bank-of-new-zealand-increase-in-capital-order-1982.md) | SR 1982/44 | 2 | 2008-11-06 |  |
 | [Bank of New Zealand Act 1903](../act/public/1903/83-bank-of-new-zealand-act-1903.md) | 1903 No 83 | 1 | 1903-11-24 |  |
 | [Bank of New Zealand Act 1904](../act/public/1904/2-bank-of-new-zealand-act-1904.md) | 1904 No 2 | 1 | 1904-07-18 |  |
 | [Bank of New Zealand Act 1913](../act/public/1913/29-bank-of-new-zealand-act-1913.md) | 1913 No 29 | 1 | 1913-11-27 |  |
@@ -56,7 +56,7 @@
 | [Bank of New Zealand Officers’ Guarantee and Provident Association Act 1900](../act/private/1900/3-bank-of-new-zealand-officers-guarantee-and-provident-association-act-1900.md) | 1900 No 3 | 1 | 1900-09-25 |  |
 | [Bank of New Zealand Officers’ Provident Association Amendment Act 1957](../act/private/1957/5-bank-of-new-zealand-officers-provident-association-amendment-act-1957.md) | 1957 No 5 | 1 | 1957-09-11 |  |
 | [Bank of New Zealand Order 1989](../secondary-legislation/pco-drafted/1989/59-bank-of-new-zealand-order-1989.md) | SR 1989/59 | 1 | 1989-03-15 | yes |
-| [Bank of New Zealand Savings Bank Limited (Transfer of Undertaking) Order 1992](../secondary-legislation/pco-drafted/1992/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) | SR 1992/376 | 1 | 2012-08-31 |  |
+| [Bank of New Zealand Savings Bank Limited (Transfer of Undertaking) Order 1992](../secondary-legislation/pco-drafted/1992/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) | SR 1992/376 | 2 | 2012-08-31 |  |
 | [Bank of New Zealand Share Guarantee Act 1894](../act/public/1894/2-bank-of-new-zealand-share-guarantee-act-1894.md) | 1894 No 2 | 1 | 1894-06-30 |  |
 | [Bank of New Zealand Share Guarantee Act 1894 Amendment Act 1894](../act/public/1894/5-bank-of-new-zealand-share-guarantee-act-1894-amendment-act-1894.md) | 1894 No 5 | 1 | 1894-07-20 |  |
 | [Bank of Otago (Limited) Act 1863](../act/local/1863/4-bank-of-otago-limited-act-1863.md) | 1863 No 4 | 1 | 1863-12-14 |  |
@@ -73,7 +73,7 @@
 | [Banking Act 1894](../act/public/1894/64-banking-act-1894.md) | 1894 No 64 | 1 | 1894-10-23 |  |
 | [Banking Act 1908](../act/public/1908/11-banking-act-1908.md) | 1908 No 11 | 1 | 1908-08-04 |  |
 | [Banking Act 1982](../act/public/1982/144-banking-act-1982.md) | 1982 No 144 | 1 | 1982-12-16 |  |
-| [Banking Act Repeal Act 1995](../act/public/1995/32-banking-act-repeal-act-1995.md) | 1995 No 32 | 1 | 2012-08-31 |  |
+| [Banking Act Repeal Act 1995](../act/public/1995/32-banking-act-repeal-act-1995.md) | 1995 No 32 | 3 | 2012-08-31 |  |
 | [Banking Amendment Act 1914](../act/public/1914/4-banking-amendment-act-1914.md) | 1914 No 4 | 1 | 1914-08-05 |  |
 | [Banking Amendment Act 1914 (No 2)](../act/public/1914/5-banking-amendment-act-1914-no-2.md) | 1914 No 5 | 1 | 1914-08-07 |  |
 | [Banking Amendment Act 1921](../act/public/1921/23-banking-amendment-act-1921.md) | 1921 No 23 | 1 | 1921-12-22 |  |
@@ -97,7 +97,7 @@
 | [Banks and Bankers Act Amendment Act 1893](../act/public/1893/15-banks-and-bankers-act-amendment-act-1893.md) | 1893 No 15 | 1 | 1893-09-14 |  |
 | [Banks Indemnity (Exchange) Act 1932–33](../act/public/1932/32-banks-indemnity-exchange-act-193233.md) | 1932 No 32 | 1 | 1933-03-01 |  |
 | [Banks Peninsula District Council (Rates Validation, Empowering, and Trust Removal) Act 1994](../act/local/1994/2-banks-peninsula-district-council-rates-validation-empowering-and-trust-removal.md) | 1994 No 2 | 3 | 2014-05-20 | yes |
-| [Baptist Union Incorporation Act 1923](../act/private/1923/2-baptist-union-incorporation-act-1923.md) | 1923 No 2 | 1 | 1970-12-01 | yes |
+| [Baptist Union Incorporation Act 1923](../act/private/1923/2-baptist-union-incorporation-act-1923.md) | 1923 No 2 | 2 | 1970-12-01 | yes |
 | [Baptist Union Incorporation Amendment Act 1970](../act/private/1970/5-baptist-union-incorporation-amendment-act-1970.md) | 1970 No 5 | 1 | 1970-12-01 |  |
 | [Barmaids Registration Act 1912](../act/public/1912/38-barmaids-registration-act-1912.md) | 1912 No 38 | 1 | 1912-11-07 |  |
 | [Barristers and Solicitors Admission Act 1860](../act/public/1860/18-barristers-and-solicitors-admission-act-1860.md) | 1860 No 18 | 1 | 1860-10-27 |  |
@@ -118,10 +118,10 @@
 | [Bay of Islands Settlement Act 1871](../act/public/1871/17-bay-of-islands-settlement-act-1871.md) | 1871 No 17 | 1 | 1871-11-14 |  |
 | [Bay of Islands’ Settlement Act 1858](../act/public/1858/79-bay-of-islands-settlement-act-1858.md) | 1858 No 79 | 1 | 1858-08-19 |  |
 | [Bay of Plenty Catchment Commission and Regional Water Board Administrative Expenses Recovery Act 1977](../act/local/1977/12-bay-of-plenty-catchment-commission-and-regional-water-board-administrative.md) | 1977 No 12 | 1 | 1977-12-01 |  |
-| [Bay of Plenty Harbour Board (Sulphur Point) Vesting and Empowering Act 1981](../act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | 1981 No 8 | 1 | 1981-10-21 | yes |
+| [Bay of Plenty Harbour Board (Sulphur Point) Vesting and Empowering Act 1981](../act/local/1981/8-bay-of-plenty-harbour-board-sulphur-point-vesting-and-empowering-act-1981.md) | 1981 No 8 | 2 | 1981-10-21 | yes |
 | [Bay of Plenty Harbour Board Act 1970](../act/local/1970/5-bay-of-plenty-harbour-board-act-1970.md) | 1970 No 5 | 1 | 1970-08-24 |  |
 | [Bay of Plenty Harbour Board Empowering Act 1977](../act/local/1977/8-bay-of-plenty-harbour-board-empowering-act-1977.md) | 1977 No 8 | 1 | 1977-09-29 |  |
-| [Bay of Plenty Harbour Board Order 1966](../secondary-legislation/pco-drafted/1966/121-bay-of-plenty-harbour-board-order-1966.md) | SR 1966/121 | 1 | 2025-10-28 |  |
+| [Bay of Plenty Harbour Board Order 1966](../secondary-legislation/pco-drafted/1966/121-bay-of-plenty-harbour-board-order-1966.md) | SR 1966/121 | 2 | 2025-10-28 |  |
 | [Bay of Plenty Licensing Committee Enabling Act 1933](../act/local/1933/5-bay-of-plenty-licensing-committee-enabling-act-1933.md) | 1933 No 5 | 1 | 1933-12-15 |  |
 | [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../act/local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md) | 2001 No 1 | 5 | 2023-08-31 | yes |
 | [Bay of Plenty Regional Council (Rates Validation) Act 1995](../act/local/1995/1-bay-of-plenty-regional-council-rates-validation-act-1995.md) | 1995 No 1 | 1 | 1995-03-16 |  |
@@ -133,24 +133,24 @@
 | [Beer Duty Act 1977](../act/public/1977/71-beer-duty-act-1977.md) | 1977 No 71 | 1 | 1977-11-25 |  |
 | [Beer Duty Act Amendment Act 1907](../act/public/1907/49-beer-duty-act-amendment-act-1907.md) | 1907 No 49 | 1 | 1907-11-19 |  |
 | [Beer Duty Amendment Act 1913](../act/public/1913/23-beer-duty-amendment-act-1913.md) | 1913 No 23 | 1 | 1913-11-11 |  |
-| [Beer Duty Refunds (Inter-Governmental Agreements) Order 1978](../secondary-legislation/pco-drafted/1978/91-beer-duty-refunds-inter-governmental-agreements-order-1978.md) | SR 1978/91 | 1 | 2008-11-06 |  |
-| [Beer Duty Regulations 1978](../secondary-legislation/pco-drafted/1978/92-beer-duty-regulations-1978.md) | SR 1978/92 | 1 | 2008-11-06 |  |
+| [Beer Duty Refunds (Inter-Governmental Agreements) Order 1978](../secondary-legislation/pco-drafted/1978/91-beer-duty-refunds-inter-governmental-agreements-order-1978.md) | SR 1978/91 | 2 | 2008-11-06 |  |
+| [Beer Duty Regulations 1978](../secondary-legislation/pco-drafted/1978/92-beer-duty-regulations-1978.md) | SR 1978/92 | 2 | 2008-11-06 |  |
 | [Beet-root Sugar Act 1884](../act/public/1884/39-beet-root-sugar-act-1884.md) | 1884 No 39 | 1 | 1884-11-08 |  |
 | [Beet-root Sugar Act 1908](../act/public/1908/14-beet-root-sugar-act-1908.md) | 1908 No 14 | 1 | 1908-08-04 |  |
 | [Berryfruit Levy Act 1967](../act/public/1967/47-berryfruit-levy-act-1967.md) | 1967 No 47 | 1 | 1967-11-15 |  |
-| [Berryfruit Levy Act Extension Order 1974](../secondary-legislation/pco-drafted/1974/237-berryfruit-levy-act-extension-order-1974.md) | SR 1974/237 | 1 | 2008-11-06 |  |
+| [Berryfruit Levy Act Extension Order 1974](../secondary-legislation/pco-drafted/1974/237-berryfruit-levy-act-extension-order-1974.md) | SR 1974/237 | 2 | 2008-11-06 |  |
 | [Berryfruit Levy Amendment Act 1970](../act/public/1970/21-berryfruit-levy-amendment-act-1970.md) | 1970 No 21 | 1 | 1970-09-17 |  |
 | [Berryfruit Levy Amendment Act 1974](../act/public/1974/77-berryfruit-levy-amendment-act-1974.md) | 1974 No 77 | 1 | 1974-11-08 |  |
 | [Berryfruit Levy Amendment Act 1983](../act/public/1983/13-berryfruit-levy-amendment-act-1983.md) | 1983 No 13 | 1 | 1983-09-23 |  |
 | [Berryfruit Levy Amendment Act 1988](../act/public/1988/223-berryfruit-levy-amendment-act-1988.md) | 1988 No 223 | 1 | 1988-12-16 |  |
 | [Berryfruit Marketing Licensing Authority (Dissolution) Regulations 1990](../secondary-legislation/pco-drafted/1990/189-berryfruit-marketing-licensing-authority-dissolution-regulations-1990.md) | SR 1990/189 | 1 | 1990-09-07 |  |
-| [Berryfruit Marketing Licensing Authority (Dissolution) Regulations 1991](../secondary-legislation/pco-drafted/1991/2-berryfruit-marketing-licensing-authority-dissolution-regulations-1991.md) | SR 1991/2 | 1 | 2008-11-06 |  |
-| [Berryfruit Marketing Licensing Regulations 1983](../secondary-legislation/pco-drafted/1983/135-berryfruit-marketing-licensing-regulations-1983.md) | SR 1983/135 | 1 | 2008-11-06 |  |
+| [Berryfruit Marketing Licensing Authority (Dissolution) Regulations 1991](../secondary-legislation/pco-drafted/1991/2-berryfruit-marketing-licensing-authority-dissolution-regulations-1991.md) | SR 1991/2 | 2 | 2008-11-06 |  |
+| [Berryfruit Marketing Licensing Regulations 1983](../secondary-legislation/pco-drafted/1983/135-berryfruit-marketing-licensing-regulations-1983.md) | SR 1983/135 | 2 | 2008-11-06 |  |
 | [Big Wednesday Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/81-big-wednesday-amendment-rules-2008.md) | SR 2008/81 | 1 | 2008-03-13 | yes |
 | [Big Wednesday Amendment Rules 2010](../secondary-legislation/pco-drafted/2010/274-big-wednesday-amendment-rules-2010.md) | SR 2010/274 | 1 | 2010-08-19 | yes |
 | [Big Wednesday Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/258-big-wednesday-amendment-rules-2011.md) | SR 2011/258 | 1 | 2011-07-06 | yes |
 | [Big Wednesday Amendment Rules 2014](../secondary-legislation/pco-drafted/2015/3-big-wednesday-amendment-rules-2014.md) | LI 2015/3 | 1 | 2014-12-22 | yes |
-| [Big Wednesday Rules 2005](../secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) | SR 2005/273 | 1 | 2015-10-04 |  |
+| [Big Wednesday Rules 2005](../secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) | SR 2005/273 | 6 | 2015-10-04 |  |
 | [Bill of Rights 1688](../act/imperial/1688/2-bill-of-rights-1688.md) | 1688 No 2 | 2 | 2015-03-26 | yes |
 | [Bills of Exchange Act 1883](../act/public/1883/8-bills-of-exchange-act-1883.md) | 1883 No 8 | 1 | 1883-08-20 |  |
 | [Bills of Exchange Act 1883 Amendment Act 1884](../act/public/1884/28-bills-of-exchange-act-1883-amendment-act-1884.md) | 1884 No 28 | 1 | 1884-11-06 |  |
@@ -172,7 +172,7 @@
 | [Bingo Amendment Rules 1997](../secondary-legislation/pco-drafted/1997/185-bingo-amendment-rules-1997.md) | SR 1997/185 | 1 | 2007-09-03 | yes |
 | [Bingo Rules 1996](../secondary-legislation/pco-drafted/1996/179-bingo-rules-1996.md) | SR 1996/179 | 1 | 1997-09-04 | yes |
 | [Bingo Rules 1996, Amendment No 1](../secondary-legislation/pco-drafted/1997/1-bingo-rules-1996-amendment-no-1.md) | SR 1997/1 | 1 | 1997-09-04 | yes |
-| [Biofuel Obligation (Exempt Persons and Energy Content Values) Order 2008](../secondary-legislation/pco-drafted/2008/336-biofuel-obligation-exempt-persons-and-energy-content-values-order-2008.md) | SR 2008/336 | 1 | 2008-12-23 |  |
+| [Biofuel Obligation (Exempt Persons and Energy Content Values) Order 2008](../secondary-legislation/pco-drafted/2008/336-biofuel-obligation-exempt-persons-and-energy-content-values-order-2008.md) | SR 2008/336 | 2 | 2008-12-23 |  |
 | [Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020](../secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md) | LI 2020/155 | 2 | 2021-12-14 | yes |
 | [Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020](../secondary-legislation/pco-drafted/2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md) | LI 2020/43 | 2 | 2020-12-12 | yes |
 | [Biosecurity (American Foulbrood—Beekeeper Levy) Order 2003](../secondary-legislation/pco-drafted/2003/283-biosecurity-american-foulbrood-apiary-and-beekeeper-levy-order-2003.md) | SR 2003/283 | 5 | 2020-07-10 | yes |
@@ -180,24 +180,24 @@
 | [Biosecurity (Animal Identification Systems) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/308-biosecurity-animal-identification-systems-amendment-regulations-2001.md) | SR 2001/308 | 1 | 2007-09-03 | yes |
 | [Biosecurity (Animal Identification Systems) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/199-biosecurity-animal-identification-systems-amendment-regulations-2013.md) | SR 2013/199 | 1 | 2013-05-20 | yes |
 | [Biosecurity (Animal Identification Systems) Regulations 1999](../secondary-legislation/pco-drafted/1999/125-biosecurity-animal-identification-systems-regulations-1999.md) | SR 1999/125 | 2 | 2013-07-01 | yes |
-| [Biosecurity (Auckland Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/137-biosecurity-auckland-regional-plant-pest-management-strategy-crown-obligations.md) | SR 1998/137 | 1 | 2008-11-06 |  |
+| [Biosecurity (Auckland Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/137-biosecurity-auckland-regional-plant-pest-management-strategy-crown-obligations.md) | SR 1998/137 | 2 | 2008-11-06 |  |
 | [Biosecurity (Avian Biosecurity Control Programme Standards—H5N1) Regulations 2026](../secondary-legislation/pco-drafted/2026/341-biosecurity-avian-biosecurity-control-programme-standardsh5n1-regulations-2026.md) | SL 2026/341 | 1 | 2026-10-27 | yes |
-| [Biosecurity (Bay of Plenty Regional Animal Pest Management Strategy) Crown Obligations Order 1999](../secondary-legislation/pco-drafted/1999/209-biosecurity-bay-of-plenty-regional-animal-pest-management-strategy-crown.md) | SR 1999/209 | 1 | 2008-11-06 |  |
-| [Biosecurity (Bay of Plenty Regional Plant Pest Management Strategy) Crown Obligations Order 1999](../secondary-legislation/pco-drafted/1999/208-biosecurity-bay-of-plenty-regional-plant-pest-management-strategy-crown.md) | SR 1999/208 | 1 | 2008-11-06 |  |
+| [Biosecurity (Bay of Plenty Regional Animal Pest Management Strategy) Crown Obligations Order 1999](../secondary-legislation/pco-drafted/1999/209-biosecurity-bay-of-plenty-regional-animal-pest-management-strategy-crown.md) | SR 1999/209 | 2 | 2008-11-06 |  |
+| [Biosecurity (Bay of Plenty Regional Plant Pest Management Strategy) Crown Obligations Order 1999](../secondary-legislation/pco-drafted/1999/208-biosecurity-bay-of-plenty-regional-plant-pest-management-strategy-crown.md) | SR 1999/208 | 2 | 2008-11-06 |  |
 | [Biosecurity (Border Processing Levy) Amendment Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/338-biosecurity-border-processing-levy-amendment-order-no-2-2021.md) | LI 2021/338 | 1 | 2021-10-26 | yes |
 | [Biosecurity (Border Processing Levy) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/89-biosecurity-border-processing-levy-amendment-order-2018.md) | LI 2018/89 | 1 | 2018-05-28 | yes |
 | [Biosecurity (Border Processing Levy) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/45-biosecurity-border-processing-levy-amendment-order-2021.md) | LI 2021/45 | 1 | 2021-03-15 | yes |
 | [Biosecurity (Border Processing Levy) Order 2015](../secondary-legislation/pco-drafted/2015/259-biosecurity-border-processing-levy-order-2015.md) | LI 2015/259 | 6 | 2025-04-05 | yes |
 | [Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014](../act/public/2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md) | 2014 No 11 | 2 | 2016-03-01 | yes |
-| [Biosecurity (Bovine Tuberculosis Cattle Levy) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) | SR 2004/266 | 1 | 2016-08-01 |  |
-| [Biosecurity (Bovine Tuberculosis–Otago Land Levy) Order 1998](../secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) | SR 1998/442 | 1 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis Cattle Levy) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/266-biosecurity-bovine-tuberculosis-cattle-levy-amendment-order-2004.md) | SR 2004/266 | 2 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis–Otago Land Levy) Order 1998](../secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) | SR 1998/442 | 4 | 2016-08-01 |  |
 | [Biosecurity (Bovine Tuberculosis—Cattle and Deer Levy) Order 2016](../secondary-legislation/pco-drafted/2016/111-biosecurity-bovine-tuberculosiscattle-and-deer-levy-order-2016.md) | LI 2016/111 | 2 | 2016-12-17 | yes |
-| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/199-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2001.md) | SR 2001/199 | 1 | 2016-08-01 |  |
-| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) | SR 2013/200 | 1 | 2016-08-01 |  |
-| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](../secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) | SR 1998/457 | 1 | 2016-08-01 |  |
-| [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2004.md) | SR 2004/183 | 1 | 2016-08-01 |  |
-| [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) | SR 2013/201 | 1 | 2016-08-01 |  |
-| [Biosecurity (Canterbury Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/149-biosecurity-canterbury-regional-pest-management-strategy-crown-obligations.md) | SR 1998/149 | 1 | 2008-11-06 |  |
+| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/199-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2001.md) | SR 2001/199 | 2 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/200-biosecurity-bovine-tuberculosiscattle-levy-amendment-order-2013.md) | SR 2013/200 | 3 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](../secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) | SR 1998/457 | 4 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) | SR 2004/183 | 2 | 2016-08-01 |  |
+| [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/201-biosecurity-bovine-tuberculosisotago-land-levy-amendment-order-2013.md) | SR 2013/201 | 3 | 2016-08-01 |  |
+| [Biosecurity (Canterbury Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/149-biosecurity-canterbury-regional-pest-management-strategy-crown-obligations.md) | SR 1998/149 | 2 | 2008-11-06 |  |
 | [Biosecurity (Costs) Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/193-biosecurity-costs-amendment-regulations-no-2-2015.md) | LI 2015/193 | 1 | 2015-08-17 | yes |
 | [Biosecurity (Costs) Amendment Regulations (No 2) 2023](../secondary-legislation/pco-drafted/2023/225-biosecurity-costs-amendment-regulations-no-2-2023.md) | SL 2023/225 | 1 | 2023-08-28 | yes |
 | [Biosecurity (Costs) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/90-biosecurity-costs-amendment-regulations-2015.md) | LI 2015/90 | 1 | 2015-05-11 | yes |
@@ -206,20 +206,20 @@
 | [Biosecurity (Costs) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/90-biosecurity-costs-amendment-regulations-2024.md) | SL 2024/90 | 1 | 2024-05-27 | yes |
 | [Biosecurity (Costs) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/126-biosecurity-costs-amendment-regulations-2025.md) | SL 2025/126 | 1 | 2025-05-26 | yes |
 | [Biosecurity (Costs) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/155-biosecurity-costs-amendment-regulations-2026.md) | SL 2026/155 | 1 | 2026-06-02 | yes |
-| [Biosecurity (Costs) Regulations 2006](../secondary-legislation/pco-drafted/2006/216-biosecurity-costs-regulations-2006.md) | SR 2006/216 | 1 | 2010-07-01 |  |
+| [Biosecurity (Costs) Regulations 2006](../secondary-legislation/pco-drafted/2006/216-biosecurity-costs-regulations-2006.md) | SR 2006/216 | 2 | 2010-07-01 |  |
 | [Biosecurity (Costs) Regulations 2010](../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) | SR 2010/135 | 12 | 2026-07-01 | yes |
 | [Biosecurity (Deer and Other Testing Costs) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/202-biosecurity-deer-and-other-testing-costs-amendment-regulations-2013.md) | SR 2013/202 | 1 | 2013-05-20 | yes |
 | [Biosecurity (Deer and Other Testing Costs) Regulations 1998](../secondary-legislation/pco-drafted/1998/458-biosecurity-deer-and-other-testing-costs-regulations-1998.md) | SR 1998/458 | 3 | 2013-07-01 | yes |
-| [Biosecurity (Form of Search Warrant) Regulations 2012](../secondary-legislation/pco-drafted/2012/277-biosecurity-form-of-search-warrant-regulations-2012.md) | SR 2012/277 | 1 | 2026-07-10 |  |
+| [Biosecurity (Form of Search Warrant) Regulations 2012](../secondary-legislation/pco-drafted/2012/277-biosecurity-form-of-search-warrant-regulations-2012.md) | SR 2012/277 | 2 | 2026-07-10 |  |
 | [Biosecurity (Forms) Amendment Regulations 1998](../secondary-legislation/pco-drafted/1998/350-biosecurity-forms-amendment-regulations-1998.md) | SR 1998/350 | 1 | 2007-09-03 | yes |
-| [Biosecurity (Forms) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) | SR 1999/368 | 1 | 2012-10-01 |  |
+| [Biosecurity (Forms) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/368-biosecurity-forms-amendment-regulations-1999.md) | SR 1999/368 | 2 | 2012-10-01 |  |
 | [Biosecurity (Forms) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/233-biosecurity-forms-amendment-regulations-2006.md) | SR 2006/233 | 1 | 2007-09-04 | yes |
 | [Biosecurity (Forms) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/66-biosecurity-forms-amendment-regulations-2010.md) | SR 2010/66 | 1 | 2010-03-22 | yes |
-| [Biosecurity (Forms) Regulations 1995](../secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) | SR 1995/129 | 1 | 2012-10-01 |  |
-| [Biosecurity (Gisborne District Plant and Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/141-biosecurity-gisborne-district-plant-and-animal-pest-management-strategy-crown.md) | SR 1998/141 | 1 | 2008-11-06 |  |
-| [Biosecurity (Gypsy Moth Levy) Order 2004](../secondary-legislation/pco-drafted/2004/352-biosecurity-gypsy-moth-levy-order-2004.md) | SR 2004/352 | 1 | 2010-07-01 |  |
-| [Biosecurity (Hawkes Bay Regional Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/139-biosecurity-hawkes-bay-regional-animal-pest-management-strategy-crown.md) | SR 1998/139 | 1 | 2008-11-06 |  |
-| [Biosecurity (Hawkes Bay Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/140-biosecurity-hawkes-bay-regional-plant-pest-management-strategy-crown.md) | SR 1998/140 | 1 | 2008-11-06 |  |
+| [Biosecurity (Forms) Regulations 1995](../secondary-legislation/pco-drafted/1995/129-biosecurity-forms-regulations-1995.md) | SR 1995/129 | 4 | 2012-10-01 |  |
+| [Biosecurity (Gisborne District Plant and Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/141-biosecurity-gisborne-district-plant-and-animal-pest-management-strategy-crown.md) | SR 1998/141 | 2 | 2008-11-06 |  |
+| [Biosecurity (Gypsy Moth Levy) Order 2004](../secondary-legislation/pco-drafted/2004/352-biosecurity-gypsy-moth-levy-order-2004.md) | SR 2004/352 | 2 | 2010-07-01 |  |
+| [Biosecurity (Hawkes Bay Regional Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/139-biosecurity-hawkes-bay-regional-animal-pest-management-strategy-crown.md) | SR 1998/139 | 2 | 2008-11-06 |  |
+| [Biosecurity (Hawkes Bay Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/140-biosecurity-hawkes-bay-regional-plant-pest-management-strategy-crown.md) | SR 1998/140 | 2 | 2008-11-06 |  |
 | [Biosecurity (Import Levies and Commercial Vessel Levy) Order 2026](../secondary-legislation/pco-drafted/2026/32-biosecurity-import-levies-and-commercial-vessel-levy-order-2026.md) | SL 2026/32 | 2 | 2026-10-01 | yes |
 | [Biosecurity (Imported Animals, Embryos, and Semen Information) Regulations 1999](../secondary-legislation/pco-drafted/1999/367-biosecurity-imported-animals-embryos-and-semen-information-regulations-1999.md) | SR 1999/367 | 2 | 2013-07-01 | yes |
 | [Biosecurity (Information for Incoming Passengers) Amendment Act 2022](../act/public/2022/55-biosecurity-information-for-incoming-passengers-amendment-act-2022.md) | 2022 No 55 | 1 | 2022-10-21 | yes |
@@ -228,13 +228,13 @@
 | [Biosecurity (Infringement Offences) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/40-biosecurity-infringement-offences-amendment-regulations-2022.md) | SL 2022/40 | 1 | 2022-02-21 | yes |
 | [Biosecurity (Infringement Offences) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/257-biosecurity-infringement-offences-amendment-regulations-2023.md) | SL 2023/257 | 1 | 2023-09-18 | yes |
 | [Biosecurity (Infringement Offences) Regulations 2010](../secondary-legislation/pco-drafted/2010/67-biosecurity-infringement-offences-regulations-2010.md) | SR 2010/67 | 6 | 2023-10-21 | yes |
-| [Biosecurity (Manawatu-Wanganui Regional Council Regional Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/143-biosecurity-manawatu-wanganui-regional-council-regional-animal-pest-management.md) | SR 1998/143 | 1 | 2008-11-06 |  |
-| [Biosecurity (Manawatu-Wanganui Regional Council Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/142-biosecurity-manawatu-wanganui-regional-council-regional-plant-pest-management.md) | SR 1998/142 | 1 | 2008-11-06 |  |
-| [Biosecurity (Marlborough Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/147-biosecurity-marlborough-regional-plant-pest-management-strategy-crown.md) | SR 1998/147 | 1 | 2008-11-06 |  |
-| [Biosecurity (Marlborough Regional Rabbit Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/148-biosecurity-marlborough-regional-rabbit-pest-management-strategy-crown.md) | SR 1998/148 | 1 | 2008-11-06 |  |
+| [Biosecurity (Manawatu-Wanganui Regional Council Regional Animal Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/143-biosecurity-manawatu-wanganui-regional-council-regional-animal-pest-management.md) | SR 1998/143 | 2 | 2008-11-06 |  |
+| [Biosecurity (Manawatu-Wanganui Regional Council Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/142-biosecurity-manawatu-wanganui-regional-council-regional-plant-pest-management.md) | SR 1998/142 | 2 | 2008-11-06 |  |
+| [Biosecurity (Marlborough Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/147-biosecurity-marlborough-regional-plant-pest-management-strategy-crown.md) | SR 1998/147 | 2 | 2008-11-06 |  |
+| [Biosecurity (Marlborough Regional Rabbit Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/148-biosecurity-marlborough-regional-rabbit-pest-management-strategy-crown.md) | SR 1998/148 | 2 | 2008-11-06 |  |
 | [Biosecurity (Meat and Food Waste for Pigs) Regulations 2005](../secondary-legislation/pco-drafted/2005/150-biosecurity-meat-and-food-waste-for-pigs-regulations-2005.md) | SR 2005/150 | 4 | 2016-03-01 | yes |
 | [Biosecurity (Mycoplasma Bovis—Cattle Levy) Order 2024](../secondary-legislation/pco-drafted/2024/248-biosecurity-mycoplasma-boviscattle-levy-order-2024.md) | SL 2024/248 | 2 | 2025-12-20 | yes |
-| [Biosecurity (National (South Island) Varroa Pest Management Strategy) Order 2005](../secondary-legislation/pco-drafted/2005/17-biosecurity-national-south-island-varroa-pest-management-strategy-order-2005.md) | SR 2005/17 | 1 | 2012-09-18 |  |
+| [Biosecurity (National (South Island) Varroa Pest Management Strategy) Order 2005](../secondary-legislation/pco-drafted/2005/17-biosecurity-national-south-island-varroa-pest-management-strategy-order-2005.md) | SR 2005/17 | 2 | 2012-09-18 |  |
 | [Biosecurity (National American Foulbrood Pest Management Plan) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/311-biosecurity-national-american-foulbrood-pest-management-plan-amendment-order.md) | SR 2013/311 | 1 | 2013-08-05 | yes |
 | [Biosecurity (National American Foulbrood Pest Management Plan) Order 1998](../secondary-legislation/pco-drafted/1998/260-biosecurity-national-american-foulbrood-pest-management-strategy-order-1998.md) | SR 1998/260 | 4 | 2018-03-02 | yes |
 | [Biosecurity (National American Foulbrood Pest Management Strategy) Amendment Order 2003](../secondary-legislation/pco-drafted/2003/284-biosecurity-national-american-foulbrood-pest-management-strategy-amendment.md) | SR 2003/284 | 1 | 2007-09-03 | yes |
@@ -250,15 +250,15 @@
 | [Biosecurity (National Mycoplasma Bovis Pest Management Plan) Order 2024](../secondary-legislation/pco-drafted/2024/247-biosecurity-national-mycoplasma-bovis-pest-management-plan-order-2024.md) | SL 2024/247 | 1 | 2024-11-25 | yes |
 | [Biosecurity (National PA Pest Management Plan) Order 2022](../secondary-legislation/pco-drafted/2022/208-biosecurity-national-pa-pest-management-plan-order-2022.md) | SL 2022/208 | 4 | 2026-10-01 | yes |
 | [Biosecurity (National Psa-V Pest Management Plan) Order 2013](../secondary-legislation/pco-drafted/2013/139-biosecurity-national-psa-v-pest-management-plan-order-2013.md) | SR 2013/139 | 2 | 2013-05-13 | yes |
-| [Biosecurity (Northland Regional Pest Management Strategies) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/136-biosecurity-northland-regional-pest-management-strategies-crown-obligations.md) | SR 1998/136 | 1 | 2008-11-06 |  |
+| [Biosecurity (Northland Regional Pest Management Strategies) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/136-biosecurity-northland-regional-pest-management-strategies-crown-obligations.md) | SR 1998/136 | 2 | 2008-11-06 |  |
 | [Biosecurity (Notifiable Organisms) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/131-biosecurity-notifiable-organisms-amendment-order-2018.md) | LI 2018/131 | 1 | 2018-08-06 | yes |
 | [Biosecurity (Notifiable Organisms) Amendment Order 2022](../secondary-legislation/pco-drafted/2022/57-biosecurity-notifiable-organisms-amendment-order-2022.md) | SL 2022/57 | 1 | 2022-03-07 | yes |
 | [Biosecurity (Notifiable Organisms) Amendment Order 2025](../secondary-legislation/pco-drafted/2025/265-biosecurity-notifiable-organisms-amendment-order-2025.md) | SL 2025/265 | 1 | 2025-11-17 | yes |
-| [Biosecurity (Notifiable Organisms) Order 2006](../secondary-legislation/pco-drafted/2006/320-biosecurity-notifiable-organisms-order-2006.md) | SR 2006/320 | 1 | 2010-09-23 |  |
-| [Biosecurity (Notifiable Organisms) Order 2010](../secondary-legislation/pco-drafted/2010/265-biosecurity-notifiable-organisms-order-2010.md) | SR 2010/265 | 1 | 2016-05-05 |  |
+| [Biosecurity (Notifiable Organisms) Order 2006](../secondary-legislation/pco-drafted/2006/320-biosecurity-notifiable-organisms-order-2006.md) | SR 2006/320 | 3 | 2010-09-23 |  |
+| [Biosecurity (Notifiable Organisms) Order 2010](../secondary-legislation/pco-drafted/2010/265-biosecurity-notifiable-organisms-order-2010.md) | SR 2010/265 | 2 | 2016-05-05 |  |
 | [Biosecurity (Notifiable Organisms) Order 2016](../secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) | LI 2016/73 | 4 | 2025-12-18 | yes |
-| [Biosecurity (Otago Regional Pest Plant Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/151-biosecurity-otago-regional-pest-plant-management-strategy-crown-obligations.md) | SR 1998/151 | 1 | 2008-11-06 |  |
-| [Biosecurity (Otago Regional Rabbit Pest Management Strategy (Including Hares and Chinchillas)) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/150-biosecurity-otago-regional-rabbit-pest-management-strategy-including-hares-and.md) | SR 1998/150 | 1 | 2008-11-06 |  |
+| [Biosecurity (Otago Regional Pest Plant Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/151-biosecurity-otago-regional-pest-plant-management-strategy-crown-obligations.md) | SR 1998/151 | 2 | 2008-11-06 |  |
+| [Biosecurity (Otago Regional Rabbit Pest Management Strategy (Including Hares and Chinchillas)) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/150-biosecurity-otago-regional-rabbit-pest-management-strategy-including-hares-and.md) | SR 1998/150 | 2 | 2008-11-06 |  |
 | [Biosecurity (Process for Assignment of Responsibility for Decision on Harmful Organism or Pathway) Regulations 2016](../secondary-legislation/pco-drafted/2016/74-biosecurity-process-for-assignment-of-responsibility-for-decision-on-harmful.md) | LI 2016/74 | 1 | 2016-04-04 | yes |
 | [Biosecurity (Psa-V—Kiwifruit Levy) Order 2013](../secondary-legislation/pco-drafted/2013/140-biosecurity-psa-vkiwifruit-levy-order-2013.md) | SR 2013/140 | 2 | 2013-12-18 | yes |
 | [Biosecurity (Rabbit Calicivirus) Amendment Act 1998](../act/public/1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md) | 1998 No 12 | 2 | 2007-09-03 | yes |
@@ -271,12 +271,12 @@
 | [Biosecurity (Readiness and Response—Meat Levy) Order 2019](../secondary-legislation/pco-drafted/2019/323-biosecurity-readiness-and-responsemeat-levy-order-2019.md) | LI 2019/323 | 2 | 2020-12-12 | yes |
 | [Biosecurity (Readiness and Response—Process Vegetables Levy) Order 2020](../secondary-legislation/pco-drafted/2020/153-biosecurity-readiness-and-responseprocess-vegetables-levy-order-2020.md) | LI 2020/153 | 2 | 2021-12-14 | yes |
 | [Biosecurity (Readiness and Response—Summerfruit Levy) Order 2019](../secondary-legislation/pco-drafted/2019/243-biosecurity-readiness-and-responsesummerfruit-levy-order-2019.md) | LI 2019/243 | 2 | 2020-12-12 | yes |
-| [Biosecurity (Resource Management Act Exemption) Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/194-biosecurity-resource-management-act-exemption-regulations-no-2-2006.md) | SR 2006/194 | 1 | 2008-07-28 |  |
-| [Biosecurity (Resource Management Act Exemption) Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/200-biosecurity-resource-management-act-exemption-regulations-no-2-2008.md) | SR 2008/200 | 1 | 2010-07-12 |  |
-| [Biosecurity (Resource Management Act Exemption) Regulations (No 3) 2008](../secondary-legislation/pco-drafted/2008/201-biosecurity-resource-management-act-exemption-regulations-no-3-2008.md) | SR 2008/201 | 1 | 2010-08-23 |  |
-| [Biosecurity (Resource Management Act Exemption) Regulations 2005](../secondary-legislation/pco-drafted/2005/331-biosecurity-resource-management-act-exemption-regulations-2005.md) | SR 2005/331 | 1 | 2007-12-16 |  |
-| [Biosecurity (Resource Management Act Exemption) Regulations 2006](../secondary-legislation/pco-drafted/2006/145-biosecurity-resource-management-act-exemption-regulations-2006.md) | SR 2006/145 | 1 | 2008-06-15 |  |
-| [Biosecurity (Resource Management Act Exemption) Regulations 2008](../secondary-legislation/pco-drafted/2008/7-biosecurity-resource-management-act-exemption-regulations-2008.md) | SR 2008/7 | 1 | 2010-02-13 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/194-biosecurity-resource-management-act-exemption-regulations-no-2-2006.md) | SR 2006/194 | 2 | 2008-07-28 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/200-biosecurity-resource-management-act-exemption-regulations-no-2-2008.md) | SR 2008/200 | 2 | 2010-07-12 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations (No 3) 2008](../secondary-legislation/pco-drafted/2008/201-biosecurity-resource-management-act-exemption-regulations-no-3-2008.md) | SR 2008/201 | 2 | 2010-08-23 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations 2005](../secondary-legislation/pco-drafted/2005/331-biosecurity-resource-management-act-exemption-regulations-2005.md) | SR 2005/331 | 2 | 2007-12-16 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations 2006](../secondary-legislation/pco-drafted/2006/145-biosecurity-resource-management-act-exemption-regulations-2006.md) | SR 2006/145 | 2 | 2008-06-15 |  |
+| [Biosecurity (Resource Management Act Exemption) Regulations 2008](../secondary-legislation/pco-drafted/2008/7-biosecurity-resource-management-act-exemption-regulations-2008.md) | SR 2008/7 | 2 | 2010-02-13 |  |
 | [Biosecurity (Response—Apples and Pears Levy) Amendment Order 2020](../secondary-legislation/pco-drafted/2020/229-biosecurity-responseapples-and-pears-levy-amendment-order-2020.md) | LI 2020/229 | 2 | 2021-12-14 | yes |
 | [Biosecurity (Response—Apples and Pears Levy) Order 2020](../secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) | LI 2020/154 | 3 | 2021-12-14 | yes |
 | [Biosecurity (Response—Arable Crops Levy) Order 2023](../secondary-legislation/pco-drafted/2023/78-biosecurity-responsearable-crops-levy-order-2023.md) | SL 2023/78 | 2 | 2023-12-23 | yes |
@@ -286,27 +286,27 @@
 | [Biosecurity (Response—Pigs Levy) Order 2025](../secondary-legislation/pco-drafted/2025/145-biosecurity-responsepigs-levy-order-2025.md) | SL 2025/145 | 2 | 2025-12-20 | yes |
 | [Biosecurity (Response—Plantation Forestry Levy) Order 2019](../secondary-legislation/pco-drafted/2019/244-biosecurity-responseplantation-forestry-levy-order-2019.md) | LI 2019/244 | 2 | 2020-12-12 | yes |
 | [Biosecurity (Response—Winegrapes and Grape Wine Levy) Order 2020](../secondary-legislation/pco-drafted/2020/202-biosecurity-responsewinegrapes-and-grape-wine-levy-order-2020.md) | LI 2020/202 | 2 | 2021-12-14 | yes |
-| [Biosecurity (Risk Screening Levy) Order 2006](../secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) | SR 2006/217 | 1 | 2010-07-01 |  |
+| [Biosecurity (Risk Screening Levy) Order 2006](../secondary-legislation/pco-drafted/2006/217-biosecurity-risk-screening-levy-order-2006.md) | SR 2006/217 | 2 | 2010-07-01 |  |
 | [Biosecurity (Ruminant Protein) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/301-biosecurity-ruminant-protein-amendment-regulations-2004.md) | SR 2004/301 | 1 | 2007-09-04 | yes |
 | [Biosecurity (Ruminant Protein) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/136-biosecurity-ruminant-protein-amendment-regulations-2010.md) | SR 2010/136 | 1 | 2010-05-31 | yes |
 | [Biosecurity (Ruminant Protein) Regulations 1999](../secondary-legislation/pco-drafted/1999/410-biosecurity-ruminant-protein-regulations-1999.md) | SR 1999/410 | 3 | 2013-07-01 | yes |
-| [Biosecurity (Shipping Container Levy) Order 2006](../secondary-legislation/pco-drafted/2006/218-biosecurity-shipping-container-levy-order-2006.md) | SR 2006/218 | 1 | 2010-07-01 |  |
+| [Biosecurity (Shipping Container Levy) Order 2006](../secondary-legislation/pco-drafted/2006/218-biosecurity-shipping-container-levy-order-2006.md) | SR 2006/218 | 3 | 2010-07-01 |  |
 | [Biosecurity (Small Scale Organism Management) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/215-biosecurity-small-scale-organism-management-amendment-order-2009.md) | SR 2009/215 | 1 | 2009-08-10 | yes |
 | [Biosecurity (Small Scale Organism Management) Order 1993](../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) | SR 1993/324 | 3 | 2012-09-18 | yes |
-| [Biosecurity (Southland Regional Pest Plants Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/152-biosecurity-southland-regional-pest-plants-management-strategy-crown.md) | SR 1998/152 | 1 | 2008-11-06 |  |
-| [Biosecurity (Southland Regional Rabbit Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/153-biosecurity-southland-regional-rabbit-pest-management-strategy-crown.md) | SR 1998/153 | 1 | 2008-11-06 |  |
+| [Biosecurity (Southland Regional Pest Plants Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/152-biosecurity-southland-regional-pest-plants-management-strategy-crown.md) | SR 1998/152 | 2 | 2008-11-06 |  |
+| [Biosecurity (Southland Regional Rabbit Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/153-biosecurity-southland-regional-rabbit-pest-management-strategy-crown.md) | SR 1998/153 | 2 | 2008-11-06 |  |
 | [Biosecurity (Status of Specified Ports) Amendment Act 2005](../act/public/2005/124-biosecurity-status-of-specified-ports-amendment-act-2005.md) | 2005 No 124 | 2 | 2007-09-03 | yes |
-| [Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) | LI 2014/156 | 1 | 2026-04-01 |  |
-| [Biosecurity (System Entry Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) | SR 2013/273 | 1 | 2026-04-01 |  |
-| [Biosecurity (System Entry Levy) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) | LI 2015/91 | 1 | 2026-04-01 |  |
-| [Biosecurity (System Entry Levy) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) | LI 2018/91 | 1 | 2026-04-01 |  |
-| [Biosecurity (System Entry Levy) Amendment Order 2023](../secondary-legislation/pco-drafted/2023/98-biosecurity-system-entry-levy-amendment-order-2023.md) | SL 2023/98 | 1 | 2026-04-01 |  |
-| [Biosecurity (System Entry Levy) Order 2010](../secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) | SR 2010/137 | 1 | 2026-04-01 |  |
-| [Biosecurity (Taranaki Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/144-biosecurity-taranaki-regional-plant-pest-management-strategy-crown-obligations.md) | SR 1998/144 | 1 | 2008-11-06 |  |
-| [Biosecurity (Tasman-Nelson Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/146-biosecurity-tasman-nelson-regional-pest-management-strategy-crown-obligations.md) | SR 1998/146 | 1 | 2008-11-06 |  |
-| [Biosecurity (Varroa (South Island) Beekeeper Levy) Order 2005](../secondary-legislation/pco-drafted/2005/49-biosecurity-varroa-south-island-beekeeper-levy-order-2005.md) | SR 2005/49 | 1 | 2012-09-18 |  |
-| [Biosecurity (Waikato Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/138-biosecurity-waikato-regional-pest-management-strategy-crown-obligations-order.md) | SR 1998/138 | 1 | 2008-11-06 |  |
-| [Biosecurity (Wellington Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) | SR 1998/145 | 1 | 2008-11-06 |  |
+| [Biosecurity (System Entry Levy) (Border Processing—Trade Single Window) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/156-biosecurity-system-entry-levy-border-processingtrade-single-window-amendment.md) | LI 2014/156 | 3 | 2026-04-01 |  |
+| [Biosecurity (System Entry Levy) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/273-biosecurity-system-entry-levy-amendment-order-2013.md) | SR 2013/273 | 3 | 2026-04-01 |  |
+| [Biosecurity (System Entry Levy) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/91-biosecurity-system-entry-levy-amendment-order-2015.md) | LI 2015/91 | 3 | 2026-04-01 |  |
+| [Biosecurity (System Entry Levy) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/91-biosecurity-system-entry-levy-amendment-order-2018.md) | LI 2018/91 | 3 | 2026-04-01 |  |
+| [Biosecurity (System Entry Levy) Amendment Order 2023](../secondary-legislation/pco-drafted/2023/98-biosecurity-system-entry-levy-amendment-order-2023.md) | SL 2023/98 | 3 | 2026-04-01 |  |
+| [Biosecurity (System Entry Levy) Order 2010](../secondary-legislation/pco-drafted/2010/137-biosecurity-system-entry-levy-order-2010.md) | SR 2010/137 | 9 | 2026-04-01 |  |
+| [Biosecurity (Taranaki Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/144-biosecurity-taranaki-regional-plant-pest-management-strategy-crown-obligations.md) | SR 1998/144 | 2 | 2008-11-06 |  |
+| [Biosecurity (Tasman-Nelson Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/146-biosecurity-tasman-nelson-regional-pest-management-strategy-crown-obligations.md) | SR 1998/146 | 2 | 2008-11-06 |  |
+| [Biosecurity (Varroa (South Island) Beekeeper Levy) Order 2005](../secondary-legislation/pco-drafted/2005/49-biosecurity-varroa-south-island-beekeeper-levy-order-2005.md) | SR 2005/49 | 2 | 2012-09-18 |  |
+| [Biosecurity (Waikato Regional Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/138-biosecurity-waikato-regional-pest-management-strategy-crown-obligations-order.md) | SR 1998/138 | 2 | 2008-11-06 |  |
+| [Biosecurity (Wellington Regional Plant Pest Management Strategy) Crown Obligations Order 1998](../secondary-legislation/pco-drafted/1998/145-biosecurity-wellington-regional-plant-pest-management-strategy-crown.md) | SR 1998/145 | 2 | 2008-11-06 |  |
 | [Biosecurity Act 1993](../act/public/1993/95-biosecurity-act-1993.md) | 1993 No 95 | 52 | 2026-11-02 | yes |
 | [Biosecurity Amendment Act (No 2) 2003](../act/public/2003/57-biosecurity-amendment-act-no-2-2003.md) | 2003 No 57 | 2 | 2007-09-03 | yes |
 | [Biosecurity Amendment Act (No 2) 2008](../act/public/2008/21-biosecurity-amendment-act-no-2-2008.md) | 2008 No 21 | 1 | 2008-04-08 | yes |
@@ -328,11 +328,11 @@
 | [Biosecurity Amendment Act 2015](../act/public/2015/8-biosecurity-amendment-act-2015.md) | 2015 No 8 | 1 | 2015-03-25 | yes |
 | [Biosecurity Law Reform Act 2012](../act/public/2012/73-biosecurity-law-reform-act-2012.md) | 2012 No 73 | 3 | 2021-10-28 | yes |
 | [Biosecurity Law Reform Act 2012 Commencement Order 2017](../secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md) | LI 2017/173 | 1 | 2017-07-31 | yes |
-| [Birdlings Flat Land Titles Act 1993](../act/private/1993/1-birdlings-flat-land-titles-act-1993.md) | 1993 No 1 | 1 | 2018-11-14 |  |
+| [Birdlings Flat Land Titles Act 1993](../act/private/1993/1-birdlings-flat-land-titles-act-1993.md) | 1993 No 1 | 3 | 2018-11-14 |  |
 | [Birds Nuisance Act 1891](../act/public/1891/37-birds-nuisance-act-1891.md) | 1891 No 37 | 1 | 1891-09-24 |  |
 | [Birds Nuisance Act 1902](../act/public/1902/25-birds-nuisance-act-1902.md) | 1902 No 25 | 1 | 1902-10-01 |  |
 | [Birds Protection Act 1862](../act/public/1862/9-birds-protection-act-1862.md) | 1862 No 9 | 1 | 1862-09-09 |  |
-| [Births and Deaths Registration (Forms) Regulations 1953](../secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) | SR 1953/69 | 1 | 2009-01-24 |  |
+| [Births and Deaths Registration (Forms) Regulations 1953](../secondary-legislation/pco-drafted/1953/69-births-and-deaths-registration-forms-regulations-1953.md) | SR 1953/69 | 2 | 2009-01-24 |  |
 | [Births and Deaths Registration Act 1908](../act/public/1908/16-births-and-deaths-registration-act-1908.md) | 1908 No 16 | 1 | 1908-08-04 |  |
 | [Births and Deaths Registration Act 1924](../act/public/1924/13-births-and-deaths-registration-act-1924.md) | 1924 No 13 | 1 | 1924-10-06 |  |
 | [Births and Deaths Registration Act 1951](../act/public/1951/22-births-and-deaths-registration-act-1951.md) | 1951 No 22 | 1 | 1951-12-01 |  |
@@ -361,11 +361,11 @@
 | [Births, Deaths, and Marriages Registration (Fees) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/329-births-deaths-and-marriages-registration-fees-amendment-regulations-2006.md) | SR 2006/329 | 1 | 2007-09-04 | yes |
 | [Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/298-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) | SR 2005/298 | 1 | 2007-09-04 | yes |
 | [Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/82-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) | SR 2005/82 | 1 | 2007-09-04 | yes |
-| [Births, Deaths, and Marriages Registration Amendment Act 1997](../act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) | 1997 No 35 | 1 | 2023-06-15 |  |
-| [Births, Deaths, and Marriages Registration Amendment Act 2000](../act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) | 2000 No 54 | 1 | 2023-06-15 |  |
-| [Births, Deaths, and Marriages Registration Amendment Act 2001](../act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) | 2001 No 56 | 1 | 2023-06-15 |  |
-| [Births, Deaths, and Marriages Registration Amendment Act 2002](../act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) | 2002 No 59 | 1 | 2023-06-15 |  |
-| [Births, Deaths, and Marriages Registration Amendment Act 2003](../act/public/2003/61-births-deaths-and-marriages-registration-amendment-act-2003.md) | 2003 No 61 | 1 | 2023-06-15 |  |
+| [Births, Deaths, and Marriages Registration Amendment Act 1997](../act/public/1997/35-births-deaths-and-marriages-registration-amendment-act-1997.md) | 1997 No 35 | 4 | 2023-06-15 |  |
+| [Births, Deaths, and Marriages Registration Amendment Act 2000](../act/public/2000/54-births-deaths-and-marriages-registration-amendment-act-2000.md) | 2000 No 54 | 3 | 2023-06-15 |  |
+| [Births, Deaths, and Marriages Registration Amendment Act 2001](../act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) | 2001 No 56 | 3 | 2023-06-15 |  |
+| [Births, Deaths, and Marriages Registration Amendment Act 2002](../act/public/2002/59-births-deaths-and-marriages-registration-amendment-act-2002.md) | 2002 No 59 | 3 | 2023-06-15 |  |
+| [Births, Deaths, and Marriages Registration Amendment Act 2003](../act/public/2003/61-births-deaths-and-marriages-registration-amendment-act-2003.md) | 2003 No 61 | 3 | 2023-06-15 |  |
 | [Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/413-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | SR 2008/413 | 1 | 2008-10-20 | yes |
 | [Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/78-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | LI 2017/78 | 1 | 2017-04-18 | yes |
 | [Births, Deaths, Marriages, and Relationships Registration (Fees) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/137-births-deaths-marriages-and-relationships-registration-fees-amendment.md) | SL 2023/137 | 1 | 2023-06-12 | yes |
@@ -380,17 +380,17 @@
 | [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/229-births-deaths-marriages-and-relationships-registration-prescribed-information.md) | SL 2024/229 | 1 | 2024-11-11 | yes |
 | [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995](../secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) | SR 1995/183 | 12 | 2024-12-15 | yes |
 | [Births, Deaths, Marriages, and Relationships Registration (Registering Nominated Sex) Regulations 2023](../secondary-legislation/pco-drafted/2023/121-births-deaths-marriages-and-relationships-registration-registering-nominated.md) | SL 2023/121 | 1 | 2023-06-06 | yes |
-| [Births, Deaths, Marriages, and Relationships Registration Act 1995](../act/public/1995/16-births-deaths-marriages-and-relationships-registration-act-1995.md) | 1995 No 16 | 1 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Act 1995](../act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) | 1995 No 16 | 32 | 2023-06-15 |  |
 | [Births, Deaths, Marriages, and Relationships Registration Act 2021](../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) | 2021 No 57 | 6 | 2026-06-06 | yes |
-| [Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013](../act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) | 2013 No 109 | 1 | 2023-06-15 |  |
-| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](../act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) | 2008 No 48 | 1 | 2023-06-15 |  |
-| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](../act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) | 2010 No 49 | 1 | 2023-06-15 |  |
-| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](../act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) | 2013 No 3 | 1 | 2023-06-15 |  |
-| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015](../act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) | 2015 No 9 | 1 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Amendment Act (No 2) 2013](../act/public/2013/109-births-deaths-marriages-and-relationships-registration-amendment-act-no-2-2013.md) | 2013 No 109 | 2 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](../act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) | 2008 No 48 | 2 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2010](../act/public/2010/49-births-deaths-marriages-and-relationships-registration-amendment-act-2010.md) | 2010 No 49 | 2 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013](../act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) | 2013 No 3 | 2 | 2023-06-15 |  |
+| [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2015](../act/public/2015/9-births-deaths-marriages-and-relationships-registration-amendment-act-2015.md) | 2015 No 9 | 2 | 2023-06-15 |  |
 | [Bishop of New Zealand Trusts Act 1858](../act/public/1858/17-bishop-of-new-zealand-trusts-act-1858.md) | 1858 No 17 | 1 | 1858-07-03 |  |
 | [Bishop of New Zealand Trusts Act 1868](../act/public/1868/7-bishop-of-new-zealand-trusts-act-1868.md) | 1868 No 7 | 1 | 1868-09-30 |  |
 | [Bishop Suter Art Gallery Governance Restructuring Act 2008](../act/local/2008/4-bishop-suter-art-gallery-governance-restructuring-act-2008.md) | 2008 No 4 | 1 | 2008-07-07 | yes |
-| [Bishop Suter Art Gallery Trustees Act 1896](../act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) | 1896 No 12 | 1 | 2008-08-07 |  |
+| [Bishop Suter Art Gallery Trustees Act 1896](../act/local/1896/12-bishop-suter-art-gallery-trustees-act-1896.md) | 1896 No 12 | 3 | 2008-08-07 |  |
 | [Bishops in New Zealand Trusts Act 1871](../act/public/1871/33-bishops-in-new-zealand-trusts-act-1871.md) | 1871 No 33 | 1 | 1871-11-14 |  |
 | [Blenheim Borough Special Rates Consolidation Act 1959](../act/local/1959/3-blenheim-borough-special-rates-consolidation-act-1959.md) | 1959 No 3 | 1 | 1959-09-02 |  |
 | [Blueskin Athenæum Reserve Act 1876](../act/public/1876/32-blueskin-athenum-reserve-act-1876.md) | 1876 No 32 | 1 | 1876-10-14 |  |
@@ -419,7 +419,7 @@
 | [Bluff Harbour Improvement (Grant of Reclaimed Land) Order 2003](../secondary-legislation/pco-drafted/2003/143-bluff-harbour-improvement-grant-of-reclaimed-land-order-2003.md) | SR 2003/143 | 1 | 2003-07-01 |  |
 | [Bluff Harbour Improvements Act 1915](../act/local/1915/10-bluff-harbour-improvements-act-1915.md) | 1915 No 10 | 1 | 1915-10-01 |  |
 | [Bluff Harbour Reclamation and Leasing and Empowering Act 1929](../act/local/1929/7-bluff-harbour-reclamation-and-leasing-and-empowering-act-1929.md) | 1929 No 7 | 1 | 1929-11-01 |  |
-| [Bluff Water Supply Act 1958](../act/local/1958/7-bluff-water-supply-act-1958.md) | 1958 No 7 | 1 | 1958-08-30 | yes |
+| [Bluff Water Supply Act 1958](../act/local/1958/7-bluff-water-supply-act-1958.md) | 1958 No 7 | 2 | 1958-08-30 | yes |
 | [Board of Agriculture Act 1913](../act/public/1913/32-board-of-agriculture-act-1913.md) | 1913 No 32 | 1 | 1913-12-04 |  |
 | [Board of Native Affairs Act 1934-35](../act/public/1934/44-board-of-native-affairs-act-1934-35.md) | 1934 No 44 | 1 | 1935-04-05 |  |
 | [Board of Trade Act 1919](../act/public/1919/15-board-of-trade-act-1919.md) | 1919 No 15 | 1 | 1919-11-04 |  |
@@ -533,11 +533,11 @@
 | [Broadcasting Corporation Amendment Act 1971](../act/public/1971/19-broadcasting-corporation-amendment-act-1971.md) | 1971 No 19 | 1 | 1971-09-20 |  |
 | [Brokering (Weapons and Related Items) Controls Act 2018](../act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) | 2018 No 9 | 4 | 2025-04-05 | yes |
 | [Broughton Land Grant Act 1873](../act/public/1873/22-broughton-land-grant-act-1873.md) | 1873 No 22 | 1 | 1873-09-22 |  |
-| [Bruce County Empowering (Community Centres) Act 1970](../act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | 1970 No 9 | 1 | 1970-10-02 | yes |
+| [Bruce County Empowering (Community Centres) Act 1970](../act/local/1970/9-bruce-county-empowering-community-centres-act-1970.md) | 1970 No 9 | 2 | 1970-10-02 | yes |
 | [Brunner Borough Abolition Act 1925](../act/local/1925/13-brunner-borough-abolition-act-1925.md) | 1925 No 13 | 1 | 1925-10-01 |  |
-| [Bryant House Trust Board Enabling Act 1948](../act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | 1948 No 2 | 1 | 1948-10-23 | yes |
-| [Bryant House Trust Board Enabling Act 1960](../act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | 1960 No 3 | 1 | 1960-10-08 | yes |
-| [Bryant Nursery Trust Board Enabling Act 1968](../act/private/1968/2-bryant-nursery-trust-board-enabling-act-1968.md) | 1968 No 2 | 1 | 1968-09-18 | yes |
+| [Bryant House Trust Board Enabling Act 1948](../act/private/1948/2-bryant-house-trust-board-enabling-act-1948.md) | 1948 No 2 | 2 | 1948-10-23 | yes |
+| [Bryant House Trust Board Enabling Act 1960](../act/private/1960/3-bryant-house-trust-board-enabling-act-1960.md) | 1960 No 3 | 2 | 1960-10-08 | yes |
+| [Bryant Nursery Trust Board Enabling Act 1968](../act/private/1968/2-bryant-nursery-trust-board-enabling-act-1968.md) | 1968 No 2 | 2 | 1968-09-18 | yes |
 | [Bubonic Plague Prevention Act 1900](../act/public/1900/1-bubonic-plague-prevention-act-1900.md) | 1900 No 1 | 1 | 1900-06-28 |  |
 | [Budapest Convention and Related Matters Legislation Amendment Act 2025](../act/public/2025/39-budapest-convention-and-related-matters-legislation-amendment-act-2025.md) | 2025 No 39 | 2 | 2025-07-30 | yes |
 | [Building (Accreditation of Building Consent Authorities) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/456-building-accreditation-of-building-consent-authorities-amendment-regulations.md) | SR 2013/456 | 1 | 2013-11-18 | yes |
@@ -554,15 +554,15 @@
 | [Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021](../act/public/2021/21-building-building-products-and-methods-modular-components-and-other-matters.md) | 2021 No 21 | 1 | 2021-06-07 | yes |
 | [Building (Code of Ethics for Licensed Building Practitioners) Order 2021](../secondary-legislation/pco-drafted/2021/335-building-code-of-ethics-for-licensed-building-practitioners-order-2021.md) | LI 2021/335 | 1 | 2021-10-26 | yes |
 | [Building (Consent Authorities) Amendment Act 2007](../act/public/2007/34-building-consent-authorities-amendment-act-2007.md) | 2007 No 34 | 1 | 2007-11-05 | yes |
-| [Building (Consent Authority Accreditation Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) | SR 2007/102 | 1 | 2017-07-01 |  |
-| [Building (Dam Safety) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/175-building-dam-safety-amendment-regulations-2010.md) | SR 2010/175 | 1 | 2012-06-01 |  |
-| [Building (Dam Safety) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) | SR 2012/71 | 1 | 2015-06-30 |  |
-| [Building (Dam Safety) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/200-building-dam-safety-amendment-regulations-2014.md) | LI 2014/200 | 1 | 2015-06-30 |  |
+| [Building (Consent Authority Accreditation Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) | SR 2007/102 | 2 | 2017-07-01 |  |
+| [Building (Dam Safety) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/175-building-dam-safety-amendment-regulations-2010.md) | SR 2010/175 | 2 | 2012-06-01 |  |
+| [Building (Dam Safety) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) | SR 2012/71 | 2 | 2015-06-30 |  |
+| [Building (Dam Safety) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/200-building-dam-safety-amendment-regulations-2014.md) | LI 2014/200 | 2 | 2015-06-30 |  |
 | [Building (Dam Safety) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/198-building-dam-safety-amendment-regulations-2023.md) | SL 2023/198 | 1 | 2023-08-21 | yes |
 | [Building (Dam Safety) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/58-building-dam-safety-amendment-regulations-2024.md) | SL 2024/58 | 1 | 2024-05-07 | yes |
-| [Building (Dam Safety) Regulations 2008](../secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) | SR 2008/208 | 1 | 2015-06-30 |  |
+| [Building (Dam Safety) Regulations 2008](../secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) | SR 2008/208 | 6 | 2015-06-30 |  |
 | [Building (Dam Safety) Regulations 2022](../secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) | SL 2022/133 | 4 | 2026-09-04 | yes |
-| [Building (Dam Safety) Regulations Revocation Order 2015](../secondary-legislation/pco-drafted/2015/150-building-dam-safety-regulations-revocation-order-2015.md) | LI 2015/150 | 1 | 2015-07-31 |  |
+| [Building (Dam Safety) Regulations Revocation Order 2015](../secondary-legislation/pco-drafted/2015/150-building-dam-safety-regulations-revocation-order-2015.md) | LI 2015/150 | 2 | 2015-07-31 |  |
 | [Building (Definition of Restricted Building Work) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md) | LI 2014/341 | 1 | 2014-11-03 | yes |
 | [Building (Definition of Restricted Building Work) Order 2011](../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) | SR 2011/317 | 4 | 2026-01-15 | yes |
 | [Building (Design Work Declared to be Building Work) Order 2007](../secondary-legislation/pco-drafted/2007/125-building-design-work-declared-to-be-building-work-order-2007.md) | SR 2007/125 | 1 | 2007-05-24 | yes |
@@ -603,16 +603,16 @@
 | [Building (Minor Variations) Regulations 2009](../secondary-legislation/pco-drafted/2009/408-building-minor-variations-regulations-2009.md) | SR 2009/408 | 2 | 2024-09-30 | yes |
 | [Building (Modular Component Manufacturer Scheme) Regulations 2022](../secondary-legislation/pco-drafted/2022/171-building-modular-component-manufacturer-scheme-regulations-2022.md) | SL 2022/171 | 1 | 2022-06-07 | yes |
 | [Building (National Multiple-use Approval) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/251-building-national-multiple-use-approval-amendment-regulations-2025.md) | SL 2025/251 | 1 | 2025-11-10 | yes |
-| [Building (National Multiple-use Approval) Regulations 2009](../secondary-legislation/pco-drafted/2009/409-building-national-multiple-use-approval-regulations-2009.md) | SR 2009/409 | 1 | 2011-05-19 |  |
+| [Building (National Multiple-use Approval) Regulations 2009](../secondary-legislation/pco-drafted/2009/409-building-national-multiple-use-approval-regulations-2009.md) | SR 2009/409 | 2 | 2011-05-19 |  |
 | [Building (National Multiple-use Approval) Regulations 2011](../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md) | SR 2011/139 | 2 | 2025-12-14 | yes |
 | [Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025](../act/public/2025/19-building-overseas-building-products-standards-and-certification-schemes.md) | 2025 No 19 | 2 | 2025-04-07 | yes |
 | [Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 Commencement Order 2025](../secondary-legislation/pco-drafted/2025/167-building-overseas-building-products-standards-and-certification-schemes.md) | SL 2025/167 | 1 | 2025-08-04 | yes |
 | [Building (Pools) Amendment Act 2016](../act/public/2016/71-building-pools-amendment-act-2016.md) | 2016 No 71 | 1 | 2016-10-28 | yes |
 | [Building (Pools) Regulations 2016](../secondary-legislation/pco-drafted/2016/304-building-pools-regulations-2016.md) | LI 2016/304 | 1 | 2016-12-12 | yes |
-| [Building (Product Certification) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) | LI 2019/218 | 1 | 2022-09-07 |  |
+| [Building (Product Certification) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) | LI 2019/218 | 3 | 2022-09-07 |  |
 | [Building (Product Certification) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/253-building-product-certification-amendment-regulations-2021.md) | LI 2021/253 | 1 | 2021-09-13 | yes |
 | [Building (Product Certification) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/168-building-product-certification-amendment-regulations-2025.md) | SL 2025/168 | 1 | 2025-08-04 | yes |
-| [Building (Product Certification) Regulations 2008](../secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) | SR 2008/360 | 1 | 2022-09-07 |  |
+| [Building (Product Certification) Regulations 2008](../secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) | SR 2008/360 | 5 | 2022-09-07 |  |
 | [Building (Product Certification) Regulations 2022](../secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) | SL 2022/172 | 2 | 2025-08-08 | yes |
 | [Building (Registration of Building Consent Authorities) Regulations 2007](../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) | SR 2007/300 | 2 | 2017-07-01 | yes |
 | [Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md) | SL 2022/174 | 1 | 2022-06-09 | yes |
@@ -652,16 +652,16 @@
 | [Building Emergency Regulations Amendment Act 1954](../act/public/1954/86-building-emergency-regulations-amendment-act-1954.md) | 1954 No 86 | 1 | 1954-10-01 |  |
 | [Building Emergency Regulations Amendment Act 1955](../act/public/1955/58-building-emergency-regulations-amendment-act-1955.md) | 1955 No 58 | 1 | 1955-10-21 |  |
 | [Building Emergency Regulations Amendment Act 1956](../act/public/1956/30-building-emergency-regulations-amendment-act-1956.md) | 1956 No 30 | 1 | 1956-10-25 |  |
-| [Building Levy Order 2005](../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) | SR 2005/33 | 1 | 2020-01-10 |  |
+| [Building Levy Order 2005](../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) | SR 2005/33 | 2 | 2020-01-10 |  |
 | [Building Performance Guarantee Corporation Act 1977](../act/public/1977/44-building-performance-guarantee-corporation-act-1977.md) | 1977 No 44 | 1 | 1977-10-19 |  |
 | [Building Practitioners (Complaints and Disciplinary Procedures) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/220-building-practitioners-complaints-and-disciplinary-procedures-amendment.md) | LI 2014/220 | 1 | 2014-06-30 | yes |
 | [Building Practitioners (Complaints and Disciplinary Procedures) Regulations 2008](../secondary-legislation/pco-drafted/2008/304-building-practitioners-complaints-and-disciplinary-procedures-regulations-2008.md) | SR 2008/304 | 2 | 2014-07-03 | yes |
 | [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | SR 2008/359 | 1 | 2008-09-29 | yes |
 | [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/249-building-practitioners-licensing-fees-and-levy-amendment-regulations-2018.md) | LI 2018/249 | 1 | 2018-12-03 | yes |
-| [Building Practitioners (Licensing Fees and Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) | SR 2007/299 | 1 | 2010-02-15 |  |
-| [Building Practitioners (Licensing Fees and Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/410-building-practitioners-licensing-fees-and-levy-regulations-2009.md) | SR 2009/410 | 1 | 2010-04-01 |  |
+| [Building Practitioners (Licensing Fees and Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/299-building-practitioners-licensing-fees-and-levy-regulations-2007.md) | SR 2007/299 | 3 | 2010-02-15 |  |
+| [Building Practitioners (Licensing Fees and Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/410-building-practitioners-licensing-fees-and-levy-regulations-2009.md) | SR 2009/410 | 2 | 2010-04-01 |  |
 | [Building Practitioners (Licensing Fees and Levy) Regulations 2010](../secondary-legislation/pco-drafted/2010/44-building-practitioners-licensing-fees-and-levy-regulations-2010.md) | SR 2010/44 | 2 | 2019-01-21 | yes |
-| [Building Practitioners (Register of Licensed Building Practitioners) Regulations 2008](../secondary-legislation/pco-drafted/2008/98-building-practitioners-register-of-licensed-building-practitioners-regulations.md) | SR 2008/98 | 1 | 2010-04-01 |  |
+| [Building Practitioners (Register of Licensed Building Practitioners) Regulations 2008](../secondary-legislation/pco-drafted/2008/98-building-practitioners-register-of-licensed-building-practitioners-regulations.md) | SR 2008/98 | 2 | 2010-04-01 |  |
 | [Building Practitioners (Register of Licensed Building Practitioners) Regulations 2010](../secondary-legislation/pco-drafted/2010/45-building-practitioners-register-of-licensed-building-practitioners-regulations.md) | SR 2010/45 | 1 | 2010-03-01 | yes |
 | [Building Regulations 1992](../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) | SR 1992/150 | 13 | 2026-01-15 | yes |
 | [Building Research Levy Act 1969](../act/public/1969/23-building-research-levy-act-1969.md) | 1969 No 23 | 8 | 2026-04-05 | yes |
@@ -721,16 +721,16 @@
 | [Bush Workers Amendment Act 1983](../act/public/1983/64-bush-workers-amendment-act-1983.md) | 1983 No 64 | 1 | 1983-12-12 |  |
 | [Business Development Boards (Dissolution) Order 2003](../secondary-legislation/pco-drafted/2003/206-business-development-boards-dissolution-order-2003.md) | SR 2003/206 | 1 | 2003-10-22 |  |
 | [Business Development Boards Act 1991](../act/public/1991/108-business-development-boards-act-1991.md) | 1991 No 108 | 1 | 1991-10-22 |  |
-| [Business Development Boards Act Repeal Act 2003](../act/public/2003/64-business-development-boards-act-repeal-act-2003.md) | 2003 No 64 | 1 | 2012-08-31 |  |
+| [Business Development Boards Act Repeal Act 2003](../act/public/2003/64-business-development-boards-act-repeal-act-2003.md) | 2003 No 64 | 3 | 2012-08-31 |  |
 | [Business Development Boards Amendment Act 1996](../act/public/1996/109-business-development-boards-amendment-act-1996.md) | 1996 No 109 | 1 | 1996-09-02 |  |
 | [Business Development Boards Amendment Act 1997](../act/public/1997/37-business-development-boards-amendment-act-1997.md) | 1997 No 37 | 1 | 1997-07-28 |  |
-| [Business Payment Practices Act 2023](../act/public/2023/40-business-payment-practices-act-2023.md) | 2023 No 40 | 1 | 2024-03-08 |  |
-| [Business Payment Practices Act Repeal Act 2024](../act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) | 2024 No 8 | 1 | 2024-04-06 |  |
-| [Business Payment Practices Regulations 2023](../secondary-legislation/pco-drafted/2023/218-business-payment-practices-regulations-2023.md) | SL 2023/218 | 1 | 2024-03-08 |  |
+| [Business Payment Practices Act 2023](../act/public/2023/40-business-payment-practices-act-2023.md) | 2023 No 40 | 2 | 2024-03-08 |  |
+| [Business Payment Practices Act Repeal Act 2024](../act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) | 2024 No 8 | 2 | 2024-04-06 |  |
+| [Business Payment Practices Regulations 2023](../secondary-legislation/pco-drafted/2023/218-business-payment-practices-regulations-2023.md) | SL 2023/218 | 2 | 2024-03-08 |  |
 | [Butter Export Act 1907](../act/public/1907/37-butter-export-act-1907.md) | 1907 No 37 | 1 | 1907-11-19 |  |
 | [By-elections Postponement Act 1943](../act/public/1943/7-by-elections-postponement-act-1943.md) | 1943 No 7 | 1 | 1943-06-11 |  |
 | [By-elections Postponement Act 1969](../act/public/1969/35-by-elections-postponement-act-1969.md) | 1969 No 35 | 1 | 1969-09-18 |  |
 | [Bylaws Act 1910](../act/public/1910/28-by-laws-act-1910.md) | 1910 No 28 | 4 | 2026-04-05 | yes |
 | [Bylaws Amendment Act 1976](../act/public/1976/78-bylaws-amendment-act-1976.md) | 1976 No 78 | 1 | 1976-12-10 |  |
 | [Bylaws Amendment Act 1998](../act/public/1998/29-bylaws-amendment-act-1998.md) | 1998 No 29 | 2 | 2007-09-03 | yes |
-| [Bylaws Regulations 1968](../secondary-legislation/pco-drafted/1968/57-bylaws-regulations-1968.md) | SR 1968/57 | 1 | 2008-11-06 |  |
+| [Bylaws Regulations 1968](../secondary-legislation/pco-drafted/1968/57-bylaws-regulations-1968.md) | SR 1968/57 | 2 | 2008-11-06 |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e70348dffabe7574be683c0bbd2218c16f2cdde/secondary-legislation/pco-drafted/2025/154-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) | first version |  |
+| 23 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2f9d6bde4e4291e0253001d391fd80651ebfd60/secondary-legislation/pco-drafted/2025/154-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2025: [Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Notice 2025](../../../secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbc949fdc92022cee387e318cb7a1beab4ea27b0))
+- 30 July 2025: [Financial Markets Conduct (Overseas Custodians of Scheme Property—Assurance Engagement) Exemption Notice 2025](../../../secondary-legislation/pco-drafted/2025/146-financial-markets-conduct-overseas-custodians-of-scheme-propertyassurance.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2afb42721135efc8a6c0cb2390a3b7da490c840))

@@ -1,6 +1,6 @@
 # Railways Authorization Act 1884
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecd2e3356e99e0c7d7662f0167182ceae649b87d/50-railways-authorization-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/50-railways-authorization-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/50/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e31403a7722e9ab0305e151fa86abfbd49619035/50-railways-authorization-act-1884.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1884/50-railways-authorization-act-1884.md) · [Official version](https://www.legislation.govt.nz/act/public/1884/50/en/latest/) · [All legislation](../../../README.md)
 
 **1884 No 50** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/028de64afbe208943b0d38f06d61667302920b27/act/public/1884/50-railways-authorization-act-1884.md) | first version |  |
+| 10 November 1884 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffe25729d5efe03841765a57571468ce2e3be86b/act/public/1884/50-railways-authorization-act-1884.md) | first version |  |

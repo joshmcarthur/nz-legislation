@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/173b35daabba0663f46c338d1e391edc190ced04/act/public/2000/57-crimes-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/173b35daabba0663f46c338d1e391edc190ced04) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2894e3e621503e6c73e350f71ac82f3ffc27782/act/public/2000/57-crimes-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44351a55ea834bc1172cb49eede75443a0779b31..319110accacae251e448e4e1d50eeaf48886190a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ba1e0fcbf7a6bfff540c0834283712f0665518/act/public/2000/57-crimes-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66ba1e0fcbf7a6bfff540c0834283712f0665518) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b9dec451014bcb0750c68a786423594fbccb466/act/public/2000/57-crimes-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26e8460dd0843aa81afdbaa0f9cd67dbd5f034d8..3d2ad2dda9bd69524293b91d9c70c60540572cee) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8cfcdf0f0c9f1c32bbad3efc7a4b0889d23d33))

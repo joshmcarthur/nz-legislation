@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce6ba41e98e3ed5b43fe4d8f025a2113b7279cde/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ce6ba41e98e3ed5b43fe4d8f025a2113b7279cde) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3efea82325970c7fda791c7e10c9cfa941a7a790/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ebe9bc742c4fb0a363220e972938e9b26611e28c..6127b84b9e0551f2ced2843288e369b617704897) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cfe21358e9f3a9dec1cb944cf5b7b10201e9d40/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfe21358e9f3a9dec1cb944cf5b7b10201e9d40) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38676440344980ce81d36c21f748cd494b1af74e/act/public/1997/52-protection-of-personal-and-property-rights-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c1c2f5ed4f0baa834c78c7830d8195274d66153..e10e4f22f26161185be24a4e618c39b61073c1c9) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ce0b79d27bc800500720fdcd00b919d642d7c30))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00f4dbc2837a54b4cfa0b04a6f2b9e2877723e84))

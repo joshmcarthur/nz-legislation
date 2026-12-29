@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a17ebc07bb8c5f25d789b096b0edb85d0ba0e51/secondary-legislation/pco-drafted/2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md) | first version |  |
+| 28 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e06176978b4a8d9e53e4d254dd2ad07558ace4e/secondary-legislation/pco-drafted/2025/156-residential-care-and-disability-support-services-exempt-assetslake-alice.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2025: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/684e994d3b7f7f5a23d7fea9df3ebfb0e3c08725))
+- 1 August 2025: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95a7fe2de869fc6bfdb6026a4f8746bc8b194f4b))

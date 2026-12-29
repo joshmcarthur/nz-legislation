@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9079819329ec166ec8e609ae849f2b52b589811/secondary-legislation/pco-drafted/2012/192-student-loan-scheme-repayment-percentage-regulations-2012.md) | first version |  |
+| 23 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbac305f0c5eeea25aa97237ac1516213582ab8b/secondary-legislation/pco-drafted/2012/192-student-loan-scheme-repayment-percentage-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2013: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddd7fb17c9e0e089208b17ffdd6cec7b8ddccfb8))
+- 1 April 2013: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec49161d143c77493da1d125e5d836349919e392))

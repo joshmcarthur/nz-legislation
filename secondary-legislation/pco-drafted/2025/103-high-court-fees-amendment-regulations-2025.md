@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/528da16f4694a44a94470e9282b468566276692c/secondary-legislation/pco-drafted/2025/103-high-court-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7629d8c4179d0335e26f2387fb19069b05779379/secondary-legislation/pco-drafted/2025/103-high-court-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5739487d9d251efa2708559878103c926e87dbcc))
+- 1 July 2025: [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5624828717027c60f73b7c021620677d8f2b952a))

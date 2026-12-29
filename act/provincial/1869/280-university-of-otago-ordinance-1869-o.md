@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ada674f57d7358f772c26b49fb61712497f17482/act/provincial/1869/280-university-of-otago-ordinance-1869-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6022b86aea8c56f8e06d7634bf0800fa2ce9fdff/act/provincial/1869/280-university-of-otago-ordinance-1869-o.md) | first version |  |

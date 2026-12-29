@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a0bffdb85c0eed715271627c197400d52070c99/secondary-legislation/pco-drafted/1993/123-energy-companies-waitomo-energy-services-limited-vesting-order-1993.md) | first version |  |
+| 7 May 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d3c62549ee4bce240aaf5472a53ebe975be168b/secondary-legislation/pco-drafted/1993/123-energy-companies-waitomo-energy-services-limited-vesting-order-1993.md) | first version |  |

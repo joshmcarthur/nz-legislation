@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d92f0ddf356d5395ff4e4ba3477352fdc91f4ee3/secondary-legislation/pco-drafted/2014/92-family-courts-amendment-act-2013-commencement-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88898b53a42774ce0eac4806683e6e359a78ed82/secondary-legislation/pco-drafted/2014/92-family-courts-amendment-act-2013-commencement-order-2014.md) | first version |  |

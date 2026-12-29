@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b12b7478566f363a3a83a1e64da8c943a5feb9a/secondary-legislation/pco-drafted/2011/275-marine-reserve-tawharanui-order-2011.md) | first version |  |
+| 15 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9744ee350d0360d2ebf707a022dbf4637176cb33/secondary-legislation/pco-drafted/2011/275-marine-reserve-tawharanui-order-2011.md) | first version |  |

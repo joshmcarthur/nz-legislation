@@ -1,6 +1,6 @@
 # Absent Debtors Act 1858
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6acb791e0b91df282e91ef7dc8251519374dc9f/5-absent-debtors-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/5-absent-debtors-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c9c294ca27519a01387205c0e4f76030d621e6b/5-absent-debtors-act-1858.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1858/5-absent-debtors-act-1858.md) · [Official version](https://www.legislation.govt.nz/act/public/1858/5/en/latest/) · [All legislation](../../../README.md)
 
 **1858 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d0a24ac75da751b5d2c1d0aed97743082d80bb3/act/public/1858/5-absent-debtors-act-1858.md) | first version |  |
+| 28 May 1858 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05277a308e722483babfe1dea81a12fc7d3e3768/act/public/1858/5-absent-debtors-act-1858.md) | first version |  |

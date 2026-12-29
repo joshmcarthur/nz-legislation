@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39a872a8c76cf43e6b93d9d3a789954c1541f0db/act/public/2016/64-insolvency-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/115dd5edd69e6ce96b8df6eefe91ea8676792e19/act/public/2016/64-insolvency-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e2ba1b187c0b3cd734311c2961ca9085fffc2c4))
+- 1 March 2017: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/847656020ad76f52b28e43ca7f3578fd42499b6b))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24f8e36af171f5945e0142376e9b5a303eb07712/secondary-legislation/pco-drafted/2003/251-student-allowances-amendment-regulations-no-2-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a857f4f91f83f4734fef4165dd9a2662e0f0077a/secondary-legislation/pco-drafted/2003/251-student-allowances-amendment-regulations-no-2-2003.md) | first version |  |

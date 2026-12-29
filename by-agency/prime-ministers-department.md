@@ -4,4 +4,4 @@
 
 | Title | Number | Versions | Latest | On main |
 | --- | --- | --- | --- | --- |
-| [Civil List Amendment Act 1985](../act/public/1985/48-civil-list-amendment-act-1985.md) | 1985 No 48 | 1 | 2013-12-16 |  |
+| [Civil List Amendment Act 1985](../act/public/1985/48-civil-list-amendment-act-1985.md) | 1985 No 48 | 3 | 2013-12-16 |  |

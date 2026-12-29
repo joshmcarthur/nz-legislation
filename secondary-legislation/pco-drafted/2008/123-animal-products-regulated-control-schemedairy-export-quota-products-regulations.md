@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e642420944db753d54425023d30b5d280583981d/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e642420944db753d54425023d30b5d280583981d) |  |
-| 19 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44a3bee840345ffc0c923543b9bb5e6d6cfd4438/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45280978bd17834d618a5018c709d13fd4e3da18..c8fcd2b4172d04df05dab82453290a3dd64a15bb) |
+| 19 May 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d8d95223f48948dd28922ae8612f5202727ebdf/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3d8d95223f48948dd28922ae8612f5202727ebdf) |  |
+| 19 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a4c2de08c8af0345a10d427ea3821204810de49/secondary-legislation/pco-drafted/2008/123-animal-products-regulated-control-schemedairy-export-quota-products-regulations.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44776c098bea454b6f68ad132fb2194007c09328..f80c1bda4c1f18b76b2cd919bf63d470ad390dd9) |
+
+## What this law changed (1)
+
+- 1 July 2008: [Dairy Industry (IMA Certification) Regulations 2000](../../../secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d952bfb4c9a0b4606f0121630f1cff3a4e801a1))

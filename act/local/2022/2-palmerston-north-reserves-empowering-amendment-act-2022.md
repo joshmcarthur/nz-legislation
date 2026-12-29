@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52d51e52729eed5306e698f5ea2b81b8650c4d80/act/local/2022/2-palmerston-north-reserves-empowering-amendment-act-2022.md) | first version |  |
+| 6 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3870c00fd39af551b9003c24bd441af662e714ea/act/local/2022/2-palmerston-north-reserves-empowering-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 September 2022: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f6d6b92f57da0a0f78807a9c8096abf6e7de519))
+- 6 September 2022: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19a83d2cd760232486cdd7e03e2824bdd3718198))

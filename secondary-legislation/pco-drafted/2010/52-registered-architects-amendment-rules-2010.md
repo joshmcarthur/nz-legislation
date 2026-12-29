@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a9e4438e2a3c32d750b6594d97bc9d99627a8c3/secondary-legislation/pco-drafted/2010/52-registered-architects-amendment-rules-2010.md) | first version |  |
+| 2 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa6eee552c416357bc057019bbaf88cb6f097baf/secondary-legislation/pco-drafted/2010/52-registered-architects-amendment-rules-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 March 2010: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9064d35d0e260c04383e2c3a723d774afebb2519))
+- 12 March 2010: [Registered Architects Rules 2006](../../../secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63b285fd4a617da1c49bf4379a055ec421649b85))

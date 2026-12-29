@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32aa26e17a18ba26f08ebe0898816e2d2b2ce2e1/secondary-legislation/pco-drafted/2025/242-customer-and-product-data-fees-regulations-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a76c77a97570914681070165aa187965acbcd0b/secondary-legislation/pco-drafted/2025/242-customer-and-product-data-fees-regulations-2025.md) | first version |  |

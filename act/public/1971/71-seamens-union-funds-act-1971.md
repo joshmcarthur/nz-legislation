@@ -1,11 +1,15 @@
 # Seamen's Union Funds Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/892b5b9cfc16aa59bfe5b5967824c6f7f574cd8f/71-seamens-union-funds-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/71-seamens-union-funds-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/df7887cf4e4e939859bfed4438e98150c7378c9e/71-seamens-union-funds-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/71-seamens-union-funds-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/71/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 71** · Ended on 3 June 2017. Not on `main` · Ministry of Business, Innovation, and Employment
 
-## 1 version
+## 5 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/892b5b9cfc16aa59bfe5b5967824c6f7f574cd8f/71-seamens-union-funds-act-1971.md) | first version |  |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7887cf4e4e939859bfed4438e98150c7378c9e/71-seamens-union-funds-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca8918ef78452b7d953512f7345a202d1650310e) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/702d4fa765c6fd13d52e47b10dfa004d59806981/act/public/1971/71-seamens-union-funds-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/702d4fa765c6fd13d52e47b10dfa004d59806981) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7ef43d0edafd70e808b9b1397693220fd65e96af..df7887cf4e4e939859bfed4438e98150c7378c9e) |
+| 3 September 2007 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/621bf6565f5f3a2d5c5a4f7b6e4aea1817415751/act/public/1971/71-seamens-union-funds-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/621bf6565f5f3a2d5c5a4f7b6e4aea1817415751) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ced379c557dc0342f8bd7c55c25d718279a7333c..df7887cf4e4e939859bfed4438e98150c7378c9e) |
+| 1 March 2002 | [Public Trust Act 2001](../../../act/public/2001/100-public-trust-act-2001.md)<br>[Labour Department Amendment Act 1979](../../../act/public/1979/95-labour-department-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/395d1e478ac59431a376cc38878f400eb8cde4d0/act/public/1971/71-seamens-union-funds-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/395d1e478ac59431a376cc38878f400eb8cde4d0) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c66ebc65f0469d73c062ee1c120db4febfc4d4f8..df7887cf4e4e939859bfed4438e98150c7378c9e) |
+| 27 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6169393909cabbb56e5ee1aab32db3ac1ddb0d58/act/public/1971/71-seamens-union-funds-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4925817b0f101c73690a103d7937351d3ff36ee..df7887cf4e4e939859bfed4438e98150c7378c9e) |

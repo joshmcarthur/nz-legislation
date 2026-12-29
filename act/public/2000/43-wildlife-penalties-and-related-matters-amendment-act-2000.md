@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2168341aa03e6efeaf1f2b3bbc8d6769e2de96d/act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a2168341aa03e6efeaf1f2b3bbc8d6769e2de96d) |  |
-| 14 October 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06f15d5a58f24fb059f1e5a634b75b4f2c0d36ca/act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6eaabeea33c0345ab8e73b4616ab4a250cf8727..426f8ccd55cbdd5cad5baa86dd1887a75fc14530) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9c96fe3e2e5d63b71c14b9d0b6eb34c19401e32/act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d9c96fe3e2e5d63b71c14b9d0b6eb34c19401e32) |  |
+| 14 October 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e68f17a0edc19132f7a714e78da7d89fdd897501/act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1b6007c4c984c754386586d14d3ac0502bb28fd..64b0f376ff3b071264a403d59fa61f83900bba38) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6121c294103c38549a21916b48ce8b7211bb081f))
-- 3 September 2007: [Wildlife Amendment Act 1996](../../../act/public/1996/2-wildlife-amendment-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e38df0b60847130f654cf39c83e52fe3ca133a7))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a41afe609e287dc88e96d023b6cea157526244b))
+- 3 September 2007: [Wildlife Amendment Act 1996](../../../act/public/1996/2-wildlife-amendment-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/431573ce09c9960d3753ceea737770663a963f50))

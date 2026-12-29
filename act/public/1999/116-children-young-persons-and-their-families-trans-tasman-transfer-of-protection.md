@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c2d74dd7e674def930ab17c40af9cbc9d1a4cb0/act/public/1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2d74dd7e674def930ab17c40af9cbc9d1a4cb0) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ba66d1d3087c90b6f41cd850fd7620496c78bba/act/public/1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a944b79638ee1d0f5a67b84eec56b43bfcdf23be..2e307ac8c6186a694102d23dd528a0a6ffadb351) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3485c0429001bec99542c2a7ba1ae639c453e196/act/public/1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3485c0429001bec99542c2a7ba1ae639c453e196) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4afa3bc3d9a2fd98873b2998fbae3887e087fd72/act/public/1999/116-children-young-persons-and-their-families-trans-tasman-transfer-of-protection.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15ef1f0b43ede7ad1870aa85de4fae96f5b489e5..c4215cf2f30692168c415919c74540eaf06293c5) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c5632f6c208fe91c2d672cf24c7263d8cc9f21))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f254b6068e4382150a0250569da1a29ef618f14/secondary-legislation/pco-drafted/2024/154-double-tax-agreements-slovak-republic-order-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0896f82761390b9d9beece83573c7b4e960d626/secondary-legislation/pco-drafted/2024/154-double-tax-agreements-slovak-republic-order-2024.md) | first version |  |

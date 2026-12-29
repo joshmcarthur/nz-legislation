@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ecf8064304e14096ba716a82bfbdd58d251f21b/secondary-legislation/pco-drafted/2026/142-marine-reserve-okaihae-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c1502cbef0d982148c1180ff194f44440bbde37/secondary-legislation/pco-drafted/2026/142-marine-reserve-okaihae-order-2026.md) | first version |  |

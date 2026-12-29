@@ -8,9 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2014 | Child Support Amendment Act (No 3) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad2ab6ff5376607aa736718b5ad139ea3c67ebe0/act/public/2013/75-child-support-amendment-act-no-3-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad2ab6ff5376607aa736718b5ad139ea3c67ebe0) |  |
-| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b332b67db30ed50f4885220c13364081ede94a1/act/public/2013/75-child-support-amendment-act-no-3-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/277fa2eca5e94a7b1475f8b122efc36a844e25c1..855a0b11adb38f6878e607f8bfeb06e9b3c5b2e6) |
+| 31 March 2014 | Child Support Amendment Act (No 3) 2013 Commencement Order 2014 | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9c969933cec1086ce2a7298960f7cf3c957c3f0/act/public/2013/75-child-support-amendment-act-no-3-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9c969933cec1086ce2a7298960f7cf3c957c3f0) |  |
+| 24 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ca78068ec0993905e0f0641ade92abf72de009f/act/public/2013/75-child-support-amendment-act-no-3-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4300aabb9faff0aa16a35ae2a432c792a7622e73..cc46f256d9500699c1950ac4b8ea436fefbe8cf2) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 31 March 2014: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d522f29bd6ce3fceb62df05c67d31533d4444738))
+- 31 March 2014: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff892a0c9cfe5fb4ba94c039bf055556e8ed2d0a))
+- 31 March 2014: [Child Support Amendment Act (No 2) 2013](../../../act/public/2013/46-child-support-amendment-act-no-2-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c28542545cc06050a5a1335421d673b93c865723))

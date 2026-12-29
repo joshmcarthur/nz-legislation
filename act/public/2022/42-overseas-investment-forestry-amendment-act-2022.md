@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/148558c25ec0587950560ea355fea8e86fc93362/act/public/2022/42-overseas-investment-forestry-amendment-act-2022.md) | first version |  |
+| 15 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9737a365ee6807deb4249c7436b83167e3be581/act/public/2022/42-overseas-investment-forestry-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 August 2022: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/716fa63be94054c778a4ab83db3595e9c7cbdf8b))
+- 16 August 2022: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e408fcf2b4f99305582d1a5627c99615f07e282d))

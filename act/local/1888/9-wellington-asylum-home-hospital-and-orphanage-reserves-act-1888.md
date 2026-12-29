@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/670eea5b65772f5891a4a57ae04df617c2556d45/act/local/1888/9-wellington-asylum-home-hospital-and-orphanage-reserves-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/670eea5b65772f5891a4a57ae04df617c2556d45) |  |
-| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83cda43d1ae52d2f068987ab5c2b36087723f873/act/local/1888/9-wellington-asylum-home-hospital-and-orphanage-reserves-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/414b7090c466f75f650bd39317999f82f6579f2d..edd5c18ad9f5d1be2824dc89153e540784988729) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33faa497d6c6c33fc62b114a45be53a463cb8f6c/act/local/1888/9-wellington-asylum-home-hospital-and-orphanage-reserves-act-1888.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/33faa497d6c6c33fc62b114a45be53a463cb8f6c) |  |
+| 28 August 1888 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e785d7d247285b51e317085c2cc99757bcdcdbb/act/local/1888/9-wellington-asylum-home-hospital-and-orphanage-reserves-act-1888.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/37032adac14b8aef88e5bebf08e15ebf4fc5cc88..589d1207c07276a1026a90e5521a2737eadc68eb) |

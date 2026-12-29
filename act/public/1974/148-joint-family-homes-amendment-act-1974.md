@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e22cb669302f153078677a33e089adcba31dd32/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5e22cb669302f153078677a33e089adcba31dd32) |  |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8587b53e52cf9fcb29e90206f38e9dfc232bffa8/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/abc2185c270092fedaf664d5ee30d542f2143c9d..178d0e48e016ea16a255f8ba3938275fd2f38e62) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/696b31209ee61bc318aaa7b75bf501af4772fe16/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/696b31209ee61bc318aaa7b75bf501af4772fe16) |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64897d49ae8533fcbb7f028430ffbba7a699c7b7/act/public/1974/148-joint-family-homes-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d76b8fb72b18ed776bb4d4b623267707845fef35..96e21f9e16fe4428c51d47d72908ba72df56fc24) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d3ab2a78fc09821b0f9c8738daac00d277c70e4))
+- 3 September 2007: [Joint Family Homes Act 1964](../../../act/public/1964/45-joint-family-homes-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/054c0aa95d6ad3f753ca5a64741b4b4f7ab3d61b))
+- 3 September 2007: [Unit Titles Act 1972](../../../act/public/1972/15-unit-titles-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5cf4bd5b15703a8fd19b7a3e2fd496df56db6b3))

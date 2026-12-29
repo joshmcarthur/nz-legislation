@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 2013 | [Customs and Excise Amendment Regulations (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/275-customs-and-excise-amendment-regulations-no-2-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdb86f3375c9757641b3c502734ce3641f533d3c/secondary-legislation/pco-drafted/2013/7-customs-and-excise-amendment-regulations-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cdb86f3375c9757641b3c502734ce3641f533d3c) |  |
-| 18 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47afb382b8cfc503e9769fb56e454e25972afdcd/secondary-legislation/pco-drafted/2013/7-customs-and-excise-amendment-regulations-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc3c95a77cf82e949a1cad6fd00503bebdb4bba8..09773aa9ee838135f92dd7983c05bde7b04f6410) |
+| 21 June 2013 | [Customs and Excise Amendment Regulations (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/275-customs-and-excise-amendment-regulations-no-2-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef854b2be0ff0975813180df2397962af253bfff/secondary-legislation/pco-drafted/2013/7-customs-and-excise-amendment-regulations-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ef854b2be0ff0975813180df2397962af253bfff) |  |
+| 18 February 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d55b680f86b8b8207dd46b45b0993d889af8cd5c/secondary-legislation/pco-drafted/2013/7-customs-and-excise-amendment-regulations-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c967f9d88fded75b3beb1c1f0f4d21a30c785f4..9972559da433d1c813981d0c86cd5c5cc8c05469) |
 
 ## What this law changed (2)
 
-- 22 February 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/217ee3235884b09d48b2a7f77aed05ae3cc97ed2))
-- 1 August 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac08b50ea0c5e2fc5899d4dd3ef86d6b730539a1))
+- 22 February 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ed85f1fc29153f678a162866a4279eb9e767420))
+- 1 August 2013: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fad921817422b6dd4b871442828774766382f091))

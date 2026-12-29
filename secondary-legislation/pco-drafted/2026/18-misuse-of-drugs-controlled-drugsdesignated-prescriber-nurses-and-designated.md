@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/053186f7841972ba190dc6772c3f55f58f7e5022/secondary-legislation/pco-drafted/2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c454c1ce186ef8b3b287073dbb9cfeb487255009/secondary-legislation/pco-drafted/2026/18-misuse-of-drugs-controlled-drugsdesignated-prescriber-nurses-and-designated.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2026: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1590c92a5e81613f07179100563c7ec88619c169))
+- 26 March 2026: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e72b9323956027bca7a86964da0b65f836915efe))

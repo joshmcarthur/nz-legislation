@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73e3e6142f6910c54c76fa5555993d0c10a0f5b9/act/public/2026/51-te-here-a-nuku-nelson-tenths-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73e3e6142f6910c54c76fa5555993d0c10a0f5b9) |  |
-| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00f1c34cc1676ba0bb6fe12d889346aefa8d96cb/act/public/2026/51-te-here-a-nuku-nelson-tenths-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/937a9c6d2943057da31e8fddee8a8ee759673275..957aea4ebfb839221d2e09d80f1012cefcf8bc7b) |
+| 24 August 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00e3e332a84ba35df5c10e9cee0dc82f6ff60a9d/act/public/2026/51-te-here-a-nuku-nelson-tenths-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/00e3e332a84ba35df5c10e9cee0dc82f6ff60a9d) |  |
+| 24 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37bb41e6ccf69a8570c340521302b7b9a9ba4620/act/public/2026/51-te-here-a-nuku-nelson-tenths-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f6feb249ec5421e99a85c110a288518736fe7e6..05367c77a8cdcd0cb328fd7c672d0ce14b696c3a) |
 
 ## What this law changed (1)
 
-- 25 August 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/359f6023d30c3c561fa29c5a655e22a0cf3b481f))
+- 25 August 2026: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/026c3662035c9baf34b0614756eef0063723b76b))

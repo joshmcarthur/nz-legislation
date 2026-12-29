@@ -18,16 +18,16 @@
 | [Cadastral Survey Act 2002](../act/public/2002/12-cadastral-survey-act-2002.md) | 2002 No 12 | 11 | 2021-10-28 | yes |
 | [Cadastral Survey Amendment Act 2005](../act/public/2005/92-cadastral-survey-amendment-act-2005.md) | 2005 No 92 | 2 | 2007-09-03 | yes |
 | [Cadastral Survey Amendment Act 2008](../act/public/2008/7-cadastral-survey-amendment-act-2008.md) | 2008 No 7 | 1 | 2008-03-26 | yes |
-| [Cadastral Survey Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) | LI 2017/43 | 1 | 2021-08-30 |  |
+| [Cadastral Survey Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/43-cadastral-survey-amendment-rules-2017.md) | LI 2017/43 | 2 | 2021-08-30 |  |
 | [Cadastral Survey Amendment Rules 2023](../secondary-legislation/pco-drafted/2023/287-cadastral-survey-amendment-rules-2023.md) | SL 2023/287 | 1 | 2023-11-23 | yes |
 | [Cadastral Survey Rules 2021](../secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) | LI 2021/95 | 5 | 2024-07-01 | yes |
-| [Canterbury Earthquake (Cadastral Survey Act) Order 2010](../secondary-legislation/pco-drafted/2010/467-canterbury-earthquake-cadastral-survey-act-order-2010.md) | SR 2010/467 | 1 | 2013-01-01 |  |
-| [Canterbury Earthquake (Rating Valuations Act) Order 2010](../secondary-legislation/pco-drafted/2010/412-canterbury-earthquake-rating-valuations-act-order-2010.md) | SR 2010/412 | 1 | 2011-06-30 |  |
-| [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2011](../secondary-legislation/pco-drafted/2011/216-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2011.md) | SR 2011/216 | 1 | 2013-09-27 |  |
-| [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013](../secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) | SR 2013/396 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011](../secondary-legislation/pco-drafted/2011/217-canterbury-earthquake-rating-valuations-actselwyn-district-council-order-2011.md) | SR 2011/217 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/323-canterbury-earthquake-rating-valuations-actwaimakariri-district-council.md) | SR 2012/323 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011](../secondary-legislation/pco-drafted/2011/218-canterbury-earthquake-rating-valuations-actwaimakariri-district-council-order.md) | SR 2011/218 | 1 | 2016-04-19 |  |
+| [Canterbury Earthquake (Cadastral Survey Act) Order 2010](../secondary-legislation/pco-drafted/2010/467-canterbury-earthquake-cadastral-survey-act-order-2010.md) | SR 2010/467 | 3 | 2013-01-01 |  |
+| [Canterbury Earthquake (Rating Valuations Act) Order 2010](../secondary-legislation/pco-drafted/2010/412-canterbury-earthquake-rating-valuations-act-order-2010.md) | SR 2010/412 | 2 | 2011-06-30 |  |
+| [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2011](../secondary-legislation/pco-drafted/2011/216-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2011.md) | SR 2011/216 | 2 | 2013-09-27 |  |
+| [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013](../secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) | SR 2013/396 | 2 | 2016-04-19 |  |
+| [Canterbury Earthquake (Rating Valuations Act—Selwyn District Council) Order 2011](../secondary-legislation/pco-drafted/2011/217-canterbury-earthquake-rating-valuations-actselwyn-district-council-order-2011.md) | SR 2011/217 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/323-canterbury-earthquake-rating-valuations-actwaimakariri-district-council.md) | SR 2012/323 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Rating Valuations Act—Waimakariri District Council) Order 2011](../secondary-legislation/pco-drafted/2011/218-canterbury-earthquake-rating-valuations-actwaimakariri-district-council-order.md) | SR 2011/218 | 4 | 2016-04-19 |  |
 | [Canterbury Educational Reserves Sale and Leasing Act 1876](../act/public/1876/10-canterbury-educational-reserves-sale-and-leasing-act-1876.md) | 1876 No 10 | 2 | 2007-09-03 | yes |
 | [Canterbury Property Boundaries and Related Matters Act 2016](../act/public/2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md) | 2016 No 40 | 4 | 2023-12-23 | yes |
 | [Community Water Supply Associations Order 1997](../secondary-legislation/pco-drafted/1997/93-community-water-supply-associations-order-1997.md) | SR 1997/93 | 1 | 1997-05-30 | yes |
@@ -44,7 +44,7 @@
 | [Gates and Cattlestops Order 1955](../secondary-legislation/pco-drafted/1955/67-gates-and-cattlestops-order-1955.md) | SR 1955/67 | 1 | 1955-05-20 | yes |
 | [Hunter Gift for the Settlement of Discharged Soldiers Act 1921](../act/public/1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md) | 1921 No 12 | 3 | 2021-10-28 | yes |
 | [Hunter Gift Regulations 1955](../secondary-legislation/pco-drafted/1955/106-hunter-gift-regulations-1955.md) | SR 1955/106 | 1 | 1981-04-09 | yes |
-| [Hurunui/Kaikōura Earthquakes Recovery (Rating Valuations Act—Kaikoura District Council) Order 2017](../secondary-legislation/pco-drafted/2017/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) | LI 2017/138 | 1 | 2019-07-01 |  |
+| [Hurunui/Kaikōura Earthquakes Recovery (Rating Valuations Act—Kaikoura District Council) Order 2017](../secondary-legislation/pco-drafted/2017/138-hurunui-kaikoura-earthquakes-recovery-rating-valuations-actkaikoura-district.md) | LI 2017/138 | 2 | 2019-07-01 |  |
 | [Invercargill Public Offices Site Act 1875](../act/public/1875/72-invercargill-public-offices-site-act-1875.md) | 1875 No 72 | 2 | 2007-09-03 | yes |
 | [Joint Family Homes Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/280-joint-family-homes-amendment-regulations-2008.md) | SR 2008/280 | 1 | 2008-08-25 | yes |
 | [Land Act 1948](../act/public/1948/64-land-act-1948.md) | 1948 No 64 | 16 | 2026-07-10 | yes |
@@ -72,31 +72,31 @@
 | [Land Information New Zealand (Fees and Charges) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/210-land-information-new-zealand-fees-and-charges-amendment-regulations-2026.md) | SL 2026/210 | 1 | 2026-07-06 | yes |
 | [Land Information New Zealand (Fees and Charges) Regulations 2003](../secondary-legislation/pco-drafted/2003/124-land-information-new-zealand-fees-and-charges-regulations-2003.md) | SR 2003/124 | 12 | 2026-10-23 | yes |
 | [Land Laws Amendment Act 1947](../act/public/1947/64-land-laws-amendment-act-1947.md) | 1947 No 64 | 2 | 2007-09-03 | yes |
-| [Land Transfer (Compulsory Electronic Lodgement) Order 2007](../secondary-legislation/pco-drafted/2007/87-land-transfer-compulsory-electronic-lodgement-order-2007.md) | SR 2007/87 | 1 | 2018-11-12 |  |
-| [Land Transfer (Compulsory Electronic Lodgement) Order 2008](../secondary-legislation/pco-drafted/2008/379-land-transfer-compulsory-electronic-lodgement-order-2008.md) | SR 2008/379 | 1 | 2018-11-12 |  |
-| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](../act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) | 2002 No 11 | 1 | 2018-11-12 |  |
-| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order (No 2) 2002](../secondary-legislation/pco-drafted/2002/355-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2002/355 | 1 | 2018-11-12 |  |
-| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2002/216 | 1 | 2018-11-12 |  |
-| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/103-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2003/103 | 1 | 2018-11-12 |  |
+| [Land Transfer (Compulsory Electronic Lodgement) Order 2007](../secondary-legislation/pco-drafted/2007/87-land-transfer-compulsory-electronic-lodgement-order-2007.md) | SR 2007/87 | 2 | 2018-11-12 |  |
+| [Land Transfer (Compulsory Electronic Lodgement) Order 2008](../secondary-legislation/pco-drafted/2008/379-land-transfer-compulsory-electronic-lodgement-order-2008.md) | SR 2008/379 | 2 | 2018-11-12 |  |
+| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002](../act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) | 2002 No 11 | 7 | 2018-11-12 |  |
+| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order (No 2) 2002](../secondary-legislation/pco-drafted/2002/355-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2002/355 | 2 | 2018-11-12 |  |
+| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/216-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2002/216 | 2 | 2018-11-12 |  |
+| [Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/103-land-transfer-computer-registers-and-electronic-lodgement-amendment-act.md) | SR 2003/103 | 2 | 2018-11-12 |  |
 | [Land Transfer (Land Information and Offshore Persons Information) Exemption Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/195-land-transfer-land-information-and-offshore-persons-information-exemption.md) | LI 2018/195 | 1 | 2018-10-08 | yes |
 | [Land Transfer (Land Information and Offshore Persons Information) Exemption Regulations 2015](../secondary-legislation/pco-drafted/2015/222-land-transfer-land-information-and-offshore-persons-information-exemption.md) | LI 2015/222 | 2 | 2018-11-12 | yes |
-| [Land Transfer Act 1952](../act/public/1952/52-land-transfer-act-1952.md) | 1952 No 52 | 1 | 2018-11-12 |  |
+| [Land Transfer Act 1952](../act/public/1952/52-land-transfer-act-1952.md) | 1952 No 52 | 12 | 2018-11-12 |  |
 | [Land Transfer Act 2017](../act/public/2017/30-land-transfer-act-2017.md) | 2017 No 30 | 12 | 2025-11-27 | yes |
 | [Land Transfer Act 2017 Commencement Order 2018](../secondary-legislation/pco-drafted/2018/192-land-transfer-act-2017-commencement-order-2018.md) | LI 2018/192 | 1 | 2018-10-08 | yes |
-| [Land Transfer Amendment Act 1997](../act/public/1997/30-land-transfer-amendment-act-1997.md) | 1997 No 30 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Act 2005](../act/public/2005/58-land-transfer-amendment-act-2005.md) | 2005 No 58 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Act 2015](../act/public/2015/82-land-transfer-amendment-act-2015.md) | 2015 No 82 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) | SR 2003/274 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) | SR 2007/261 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) | SR 2008/283 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/158-land-transfer-amendment-regulations-2004.md) | SR 2004/158 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) | SR 2007/216 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) | SR 2008/15 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/111-land-transfer-amendment-regulations-2010.md) | SR 2010/111 | 1 | 2018-11-12 |  |
-| [Land Transfer Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/186-land-transfer-amendment-regulations-2011.md) | SR 2011/186 | 1 | 2018-11-12 |  |
+| [Land Transfer Amendment Act 1997](../act/public/1997/30-land-transfer-amendment-act-1997.md) | 1997 No 30 | 3 | 2018-11-12 |  |
+| [Land Transfer Amendment Act 2005](../act/public/2005/58-land-transfer-amendment-act-2005.md) | 2005 No 58 | 3 | 2018-11-12 |  |
+| [Land Transfer Amendment Act 2015](../act/public/2015/82-land-transfer-amendment-act-2015.md) | 2015 No 82 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/274-land-transfer-amendment-regulations-no-2-2003.md) | SR 2003/274 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/261-land-transfer-amendment-regulations-no-2-2007.md) | SR 2007/261 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/283-land-transfer-amendment-regulations-no-2-2008.md) | SR 2008/283 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/158-land-transfer-amendment-regulations-2004.md) | SR 2004/158 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/216-land-transfer-amendment-regulations-2007.md) | SR 2007/216 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/15-land-transfer-amendment-regulations-2008.md) | SR 2008/15 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/111-land-transfer-amendment-regulations-2010.md) | SR 2010/111 | 2 | 2018-11-12 |  |
+| [Land Transfer Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/186-land-transfer-amendment-regulations-2011.md) | SR 2011/186 | 2 | 2018-11-12 |  |
 | [Land Transfer Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/275-land-transfer-amendment-regulations-2021.md) | LI 2021/275 | 1 | 2021-09-27 | yes |
 | [Land Transfer Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/275-land-transfer-amendment-regulations-2024.md) | SL 2024/275 | 1 | 2024-12-16 | yes |
-| [Land Transfer Regulations 2002](../secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) | SR 2002/213 | 1 | 2018-11-12 |  |
+| [Land Transfer Regulations 2002](../secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) | SR 2002/213 | 10 | 2018-11-12 |  |
 | [Land Transfer Regulations 2018](../secondary-legislation/pco-drafted/2018/193-land-transfer-regulations-2018.md) | LI 2018/193 | 5 | 2025-02-03 | yes |
 | [Lawrence Athenaeum and Mining Institute Reserve Act 1876](../act/public/1876/22-lawrence-athenaeum-and-mining-institute-reserve-act-1876.md) | 1876 No 22 | 2 | 2007-09-03 | yes |
 | [Lawrence Recreation Reserve Act 1876](../act/public/1876/23-lawrence-recreation-reserve-act-1876.md) | 1876 No 23 | 2 | 2007-09-03 | yes |
@@ -106,7 +106,7 @@
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008](../secondary-legislation/pco-drafted/2008/301-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | SR 2008/301 | 1 | 2008-09-08 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009](../secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | SR 2009/196 | 1 | 2009-07-06 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012](../act/public/2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md) | 2012 No 110 | 1 | 2012-12-11 | yes |
-| [New Zealand Geographic Board Act 1946](../act/public/1946/3-new-zealand-geographic-board-act-1946.md) | 1946 No 3 | 1 | 2008-11-01 |  |
+| [New Zealand Geographic Board Act 1946](../act/public/1946/3-new-zealand-geographic-board-act-1946.md) | 1946 No 3 | 3 | 2008-11-01 |  |
 | [Oamaru Town Hall and Gasworks Sites and Recreation Reserves Act 1875](../act/public/1875/59-oamaru-town-hall-and-gasworks-sites-and-recreation-reserves-act-1875.md) | 1875 No 59 | 2 | 2007-09-03 | yes |
 | [Onehunga Reserves Act 1875](../act/public/1875/61-onehunga-reserves-act-1875.md) | 1875 No 61 | 2 | 2007-09-03 | yes |
 | [Poverty Bay Land and Deeds Registration Districts Act 1896](../act/public/1896/21-poverty-bay-land-and-deeds-registration-districts-act-1896.md) | 1896 No 21 | 2 | 2007-09-03 | yes |
@@ -129,68 +129,68 @@
 | [Reserves and other Lands Disposal Act 1928](../act/public/1928/46-reserves-and-other-lands-disposal-act-1928.md) | 1928 No 46 | 2 | 2007-09-03 | yes |
 | [Reserves and other Lands Disposal Act 1929](../act/public/1929/18-reserves-and-other-lands-disposal-act-1929.md) | 1929 No 18 | 2 | 2007-09-03 | yes |
 | [Reserves and Other Lands Disposal Act 1930](../act/public/1930/24-reserves-and-other-lands-disposal-act-1930.md) | 1930 No 24 | 2 | 2007-09-03 | yes |
-| [Reserves and other Lands Disposal Act 1931](../act/public/1931/41-reserves-and-other-lands-disposal-act-1931.md) | 1931 No 41 | 1 | 1966-04-01 | yes |
-| [Reserves and other Lands Disposal Act 1932](../act/public/1932/24-reserves-and-other-lands-disposal-act-1932.md) | 1932 No 24 | 1 | 1949-04-01 | yes |
-| [Reserves and other Lands Disposal Act 1932–33](../act/public/1932/46-reserves-and-other-lands-disposal-act-193233.md) | 1932 No 46 | 1 | 1949-04-01 | yes |
-| [Reserves and other Lands Disposal Act 1933](../act/public/1933/45-reserves-and-other-lands-disposal-act-1933.md) | 1933 No 45 | 1 | 1968-12-17 | yes |
-| [Reserves and other Lands Disposal Act 1934](../act/public/1934/32-reserves-and-other-lands-disposal-act-1934.md) | 1934 No 32 | 1 | 2003-07-01 | yes |
-| [Reserves and other Lands Disposal Act 1935](../act/public/1935/30-reserves-and-other-lands-disposal-act-1935.md) | 1935 No 30 | 1 | 1982-05-06 | yes |
-| [Reserves and other Lands Disposal Act 1936](../act/public/1936/49-reserves-and-other-lands-disposal-act-1936.md) | 1936 No 49 | 1 | 1973-04-01 | yes |
-| [Reserves and other Lands Disposal Act 1937](../act/public/1937/39-reserves-and-other-lands-disposal-act-1937.md) | 1937 No 39 | 1 | 1985-04-03 | yes |
-| [Reserves and other Lands Disposal Act 1938](../act/public/1938/19-reserves-and-other-lands-disposal-act-1938.md) | 1938 No 19 | 1 | 1984-01-13 | yes |
-| [Reserves and other Lands Disposal Act 1939](../act/public/1939/23-reserves-and-other-lands-disposal-act-1939.md) | 1939 No 23 | 1 | 1987-12-16 | yes |
-| [Reserves and other Lands Disposal Act 1940](../act/public/1940/13-reserves-and-other-lands-disposal-act-1940.md) | 1940 No 13 | 1 | 2002-03-01 | yes |
-| [Reserves and other Lands Disposal Act 1941](../act/public/1941/21-reserves-and-other-lands-disposal-act-1941.md) | 1941 No 21 | 1 | 1953-04-01 | yes |
-| [Reserves and other Lands Disposal Act 1942](../act/public/1942/13-reserves-and-other-lands-disposal-act-1942.md) | 1942 No 13 | 1 | 1981-11-19 | yes |
-| [Reserves and other Lands Disposal Act 1943](../act/public/1943/14-reserves-and-other-lands-disposal-act-1943.md) | 1943 No 14 | 1 | 1985-04-03 | yes |
-| [Reserves and other Lands Disposal Act 1944](../act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | 1944 No 22 | 1 | 1947-11-27 | yes |
-| [Reserves and other Lands Disposal Act 1945](../act/public/1945/31-reserves-and-other-lands-disposal-act-1945.md) | 1945 No 31 | 1 | 1955-10-21 | yes |
-| [Reserves and other Lands Disposal Act 1946](../act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) | 1946 No 34 | 1 | 1992-11-18 | yes |
-| [Reserves and other Lands Disposal Act 1947](../act/public/1947/54-reserves-and-other-lands-disposal-act-1947.md) | 1947 No 54 | 1 | 1953-04-01 | yes |
-| [Reserves and Other Lands Disposal Act 1948](../act/public/1948/72-reserves-and-other-lands-disposal-act-1948.md) | 1948 No 72 | 1 | 1981-11-19 | yes |
+| [Reserves and other Lands Disposal Act 1931](../act/public/1931/41-reserves-and-other-lands-disposal-act-1931.md) | 1931 No 41 | 2 | 1966-04-01 | yes |
+| [Reserves and other Lands Disposal Act 1932](../act/public/1932/24-reserves-and-other-lands-disposal-act-1932.md) | 1932 No 24 | 2 | 1949-04-01 | yes |
+| [Reserves and other Lands Disposal Act 1932–33](../act/public/1932/46-reserves-and-other-lands-disposal-act-193233.md) | 1932 No 46 | 2 | 1949-04-01 | yes |
+| [Reserves and other Lands Disposal Act 1933](../act/public/1933/45-reserves-and-other-lands-disposal-act-1933.md) | 1933 No 45 | 2 | 1968-12-17 | yes |
+| [Reserves and other Lands Disposal Act 1934](../act/public/1934/32-reserves-and-other-lands-disposal-act-1934.md) | 1934 No 32 | 2 | 2003-07-01 | yes |
+| [Reserves and other Lands Disposal Act 1935](../act/public/1935/30-reserves-and-other-lands-disposal-act-1935.md) | 1935 No 30 | 2 | 1982-05-06 | yes |
+| [Reserves and other Lands Disposal Act 1936](../act/public/1936/49-reserves-and-other-lands-disposal-act-1936.md) | 1936 No 49 | 2 | 1973-04-01 | yes |
+| [Reserves and other Lands Disposal Act 1937](../act/public/1937/39-reserves-and-other-lands-disposal-act-1937.md) | 1937 No 39 | 2 | 1985-04-03 | yes |
+| [Reserves and other Lands Disposal Act 1938](../act/public/1938/19-reserves-and-other-lands-disposal-act-1938.md) | 1938 No 19 | 2 | 1984-01-13 | yes |
+| [Reserves and other Lands Disposal Act 1939](../act/public/1939/23-reserves-and-other-lands-disposal-act-1939.md) | 1939 No 23 | 2 | 1987-12-16 | yes |
+| [Reserves and other Lands Disposal Act 1940](../act/public/1940/13-reserves-and-other-lands-disposal-act-1940.md) | 1940 No 13 | 2 | 2002-03-01 | yes |
+| [Reserves and other Lands Disposal Act 1941](../act/public/1941/21-reserves-and-other-lands-disposal-act-1941.md) | 1941 No 21 | 2 | 1953-04-01 | yes |
+| [Reserves and other Lands Disposal Act 1942](../act/public/1942/13-reserves-and-other-lands-disposal-act-1942.md) | 1942 No 13 | 2 | 1981-11-19 | yes |
+| [Reserves and other Lands Disposal Act 1943](../act/public/1943/14-reserves-and-other-lands-disposal-act-1943.md) | 1943 No 14 | 2 | 1985-04-03 | yes |
+| [Reserves and other Lands Disposal Act 1944](../act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | 1944 No 22 | 2 | 1947-11-27 | yes |
+| [Reserves and other Lands Disposal Act 1945](../act/public/1945/31-reserves-and-other-lands-disposal-act-1945.md) | 1945 No 31 | 2 | 1955-10-21 | yes |
+| [Reserves and other Lands Disposal Act 1946](../act/public/1946/34-reserves-and-other-lands-disposal-act-1946.md) | 1946 No 34 | 2 | 1992-11-18 | yes |
+| [Reserves and other Lands Disposal Act 1947](../act/public/1947/54-reserves-and-other-lands-disposal-act-1947.md) | 1947 No 54 | 2 | 1953-04-01 | yes |
+| [Reserves and Other Lands Disposal Act 1948](../act/public/1948/72-reserves-and-other-lands-disposal-act-1948.md) | 1948 No 72 | 2 | 1981-11-19 | yes |
 | [Reserves and Other Lands Disposal Act 1949](../act/public/1949/34-reserves-and-other-lands-disposal-act-1949.md) | 1949 No 34 | 3 | 2020-08-07 | yes |
-| [Reserves and Other Lands Disposal Act 1950](../act/public/1950/89-reserves-and-other-lands-disposal-act-1950.md) | 1950 No 89 | 1 | 1997-07-01 | yes |
-| [Reserves and Other Lands Disposal Act 1951](../act/public/1951/76-reserves-and-other-lands-disposal-act-1951.md) | 1951 No 76 | 1 | 1951-12-07 | yes |
+| [Reserves and Other Lands Disposal Act 1950](../act/public/1950/89-reserves-and-other-lands-disposal-act-1950.md) | 1950 No 89 | 2 | 1997-07-01 | yes |
+| [Reserves and Other Lands Disposal Act 1951](../act/public/1951/76-reserves-and-other-lands-disposal-act-1951.md) | 1951 No 76 | 2 | 1951-12-07 | yes |
 | [Reserves and Other Lands Disposal Act 1952](../act/public/1952/69-reserves-and-other-lands-disposal-act-1952.md) | 1952 No 69 | 3 | 2010-11-01 | yes |
-| [Reserves and Other Lands Disposal Act 1953](../act/public/1953/107-reserves-and-other-lands-disposal-act-1953.md) | 1953 No 107 | 1 | 1962-01-01 | yes |
-| [Reserves and Other Lands Disposal Act 1954](../act/public/1954/58-reserves-and-other-lands-disposal-act-1954.md) | 1954 No 58 | 1 | 1990-07-19 | yes |
-| [Reserves and Other Lands Disposal Act 1955](../act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) | 1955 No 49 | 1 | 1999-09-08 | yes |
-| [Reserves and Other Lands Disposal Act 1956](../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md) | 1956 No 53 | 1 | 1987-04-01 | yes |
+| [Reserves and Other Lands Disposal Act 1953](../act/public/1953/107-reserves-and-other-lands-disposal-act-1953.md) | 1953 No 107 | 2 | 1962-01-01 | yes |
+| [Reserves and Other Lands Disposal Act 1954](../act/public/1954/58-reserves-and-other-lands-disposal-act-1954.md) | 1954 No 58 | 2 | 1990-07-19 | yes |
+| [Reserves and Other Lands Disposal Act 1955](../act/public/1955/49-reserves-and-other-lands-disposal-act-1955.md) | 1955 No 49 | 2 | 1999-09-08 | yes |
+| [Reserves and Other Lands Disposal Act 1956](../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md) | 1956 No 53 | 2 | 1987-04-01 | yes |
 | [Reserves and Other Lands Disposal Act 1957](../act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) | 1957 No 80 | 3 | 2015-09-23 | yes |
 | [Reserves and Other Lands Disposal Act 1958](../act/public/1958/108-reserves-and-other-lands-disposal-act-1958.md) | 1958 No 108 | 3 | 2008-01-01 | yes |
-| [Reserves and Other Lands Disposal Act 1959](../act/public/1959/50-reserves-and-other-lands-disposal-act-1959.md) | 1959 No 50 | 1 | 1972-10-20 | yes |
-| [Reserves and Other Lands Disposal Act 1960](../act/public/1960/108-reserves-and-other-lands-disposal-act-1960.md) | 1960 No 108 | 1 | 1995-10-03 | yes |
-| [Reserves and Other Lands Disposal Act 1961](../act/public/1961/128-reserves-and-other-lands-disposal-act-1961.md) | 1961 No 128 | 1 | 1969-10-24 | yes |
-| [Reserves and Other Lands Disposal Act 1962](../act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | 1962 No 49 | 1 | 1988-07-14 | yes |
-| [Reserves and Other Lands Disposal Act 1963](../act/public/1963/128-reserves-and-other-lands-disposal-act-1963.md) | 1963 No 128 | 1 | 1992-12-18 | yes |
-| [Reserves and Other Lands Disposal Act 1964](../act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | 1964 No 118 | 1 | 1964-11-28 | yes |
-| [Reserves and Other Lands Disposal Act 1965](../act/public/1965/120-reserves-and-other-lands-disposal-act-1965.md) | 1965 No 120 | 1 | 1976-12-10 | yes |
-| [Reserves and Other Lands Disposal Act 1966](../act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | 1966 No 102 | 1 | 1988-09-19 | yes |
-| [Reserves and Other Lands Disposal Act 1967](../act/public/1967/142-reserves-and-other-lands-disposal-act-1967.md) | 1967 No 142 | 1 | 1979-09-07 | yes |
-| [Reserves and Other Lands Disposal Act 1968](../act/public/1968/130-reserves-and-other-lands-disposal-act-1968.md) | 1968 No 130 | 1 | 1988-06-29 | yes |
+| [Reserves and Other Lands Disposal Act 1959](../act/public/1959/50-reserves-and-other-lands-disposal-act-1959.md) | 1959 No 50 | 2 | 1972-10-20 | yes |
+| [Reserves and Other Lands Disposal Act 1960](../act/public/1960/108-reserves-and-other-lands-disposal-act-1960.md) | 1960 No 108 | 2 | 1995-10-03 | yes |
+| [Reserves and Other Lands Disposal Act 1961](../act/public/1961/128-reserves-and-other-lands-disposal-act-1961.md) | 1961 No 128 | 2 | 1969-10-24 | yes |
+| [Reserves and Other Lands Disposal Act 1962](../act/public/1962/49-reserves-and-other-lands-disposal-act-1962.md) | 1962 No 49 | 2 | 1988-07-14 | yes |
+| [Reserves and Other Lands Disposal Act 1963](../act/public/1963/128-reserves-and-other-lands-disposal-act-1963.md) | 1963 No 128 | 2 | 1992-12-18 | yes |
+| [Reserves and Other Lands Disposal Act 1964](../act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | 1964 No 118 | 2 | 1964-11-28 | yes |
+| [Reserves and Other Lands Disposal Act 1965](../act/public/1965/120-reserves-and-other-lands-disposal-act-1965.md) | 1965 No 120 | 2 | 1976-12-10 | yes |
+| [Reserves and Other Lands Disposal Act 1966](../act/public/1966/102-reserves-and-other-lands-disposal-act-1966.md) | 1966 No 102 | 2 | 1988-09-19 | yes |
+| [Reserves and Other Lands Disposal Act 1967](../act/public/1967/142-reserves-and-other-lands-disposal-act-1967.md) | 1967 No 142 | 2 | 1979-09-07 | yes |
+| [Reserves and Other Lands Disposal Act 1968](../act/public/1968/130-reserves-and-other-lands-disposal-act-1968.md) | 1968 No 130 | 2 | 1988-06-29 | yes |
 | [Reserves and Other Lands Disposal Act 1969](../act/public/1969/131-reserves-and-other-lands-disposal-act-1969.md) | 1969 No 131 | 3 | 2019-03-17 | yes |
 | [Reserves and Other Lands Disposal Act 1970](../act/public/1970/121-reserves-and-other-lands-disposal-act-1970.md) | 1970 No 121 | 3 | 2025-11-13 | yes |
-| [Reserves and Other Lands Disposal Act 1971](../act/public/1971/141-reserves-and-other-lands-disposal-act-1971.md) | 1971 No 141 | 1 | 1992-12-18 | yes |
-| [Reserves and Other Lands Disposal Act 1972](../act/public/1972/124-reserves-and-other-lands-disposal-act-1972.md) | 1972 No 124 | 1 | 1990-07-19 | yes |
+| [Reserves and Other Lands Disposal Act 1971](../act/public/1971/141-reserves-and-other-lands-disposal-act-1971.md) | 1971 No 141 | 2 | 1992-12-18 | yes |
+| [Reserves and Other Lands Disposal Act 1972](../act/public/1972/124-reserves-and-other-lands-disposal-act-1972.md) | 1972 No 124 | 2 | 1990-07-19 | yes |
 | [Reserves and Other Lands Disposal Act 1973](../act/public/1973/121-reserves-and-other-lands-disposal-act-1973.md) | 1973 No 121 | 4 | 2025-04-05 | yes |
 | [Reserves and Other Lands Disposal Act 1974](../act/public/1974/139-reserves-and-other-lands-disposal-act-1974.md) | 1974 No 139 | 3 | 2008-06-24 | yes |
-| [Reserves and Other Lands Disposal Act 1975](../act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | 1975 No 134 | 1 | 1998-10-08 | yes |
-| [Reserves and Other Lands Disposal Act 1976](../act/public/1976/161-reserves-and-other-lands-disposal-act-1976.md) | 1976 No 161 | 1 | 1988-07-14 | yes |
+| [Reserves and Other Lands Disposal Act 1975](../act/public/1975/134-reserves-and-other-lands-disposal-act-1975.md) | 1975 No 134 | 2 | 1998-10-08 | yes |
+| [Reserves and Other Lands Disposal Act 1976](../act/public/1976/161-reserves-and-other-lands-disposal-act-1976.md) | 1976 No 161 | 2 | 1988-07-14 | yes |
 | [Reserves and Other Lands Disposal Act 1977](../act/public/1977/104-reserves-and-other-lands-disposal-act-1977.md) | 1977 No 104 | 3 | 2015-09-23 | yes |
 | [Reserves and Other Lands Disposal Act 1977 Amendment Act 2015](../act/public/2015/81-reserves-and-other-lands-disposal-act-1977-amendment-act-2015.md) | 2015 No 81 | 1 | 2015-09-22 | yes |
-| [Reserves and Other Lands Disposal Act 1978](../act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | 1978 No 77 | 1 | 1978-10-21 | yes |
+| [Reserves and Other Lands Disposal Act 1978](../act/public/1978/77-reserves-and-other-lands-disposal-act-1978.md) | 1978 No 77 | 2 | 1978-10-21 | yes |
 | [Reserves and Other Lands Disposal Act 1979](../act/public/1979/69-reserves-and-other-lands-disposal-act-1979.md) | 1979 No 69 | 3 | 2020-08-01 | yes |
-| [Reserves and Other Lands Disposal Act 1980](../act/public/1980/62-reserves-and-other-lands-disposal-act-1980.md) | 1980 No 62 | 1 | 2000-07-01 | yes |
-| [Reserves and Other Lands Disposal Act 1981](../act/public/1981/57-reserves-and-other-lands-disposal-act-1981.md) | 1981 No 57 | 1 | 1981-10-23 | yes |
-| [Reserves and Other Lands Disposal Act 1982](../act/public/1982/133-reserves-and-other-lands-disposal-act-1982.md) | 1982 No 133 | 1 | 1999-04-29 | yes |
-| [Reserves and Other Lands Disposal Act 1983](../act/public/1983/148-reserves-and-other-lands-disposal-act-1983.md) | 1983 No 148 | 1 | 1990-07-19 | yes |
-| [Reserves and Other Lands Disposal Act 1984](../act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | 1984 No 16 | 1 | 1984-12-14 | yes |
-| [Reserves and Other Lands Disposal Act 1985](../act/public/1985/70-reserves-and-other-lands-disposal-act-1985.md) | 1985 No 70 | 1 | 1985-04-02 | yes |
-| [Reserves and Other Lands Disposal Act 1989](../act/public/1989/16-reserves-and-other-lands-disposal-act-1989.md) | 1989 No 16 | 1 | 1995-10-03 | yes |
+| [Reserves and Other Lands Disposal Act 1980](../act/public/1980/62-reserves-and-other-lands-disposal-act-1980.md) | 1980 No 62 | 2 | 2000-07-01 | yes |
+| [Reserves and Other Lands Disposal Act 1981](../act/public/1981/57-reserves-and-other-lands-disposal-act-1981.md) | 1981 No 57 | 2 | 1981-10-23 | yes |
+| [Reserves and Other Lands Disposal Act 1982](../act/public/1982/133-reserves-and-other-lands-disposal-act-1982.md) | 1982 No 133 | 2 | 1999-04-29 | yes |
+| [Reserves and Other Lands Disposal Act 1983](../act/public/1983/148-reserves-and-other-lands-disposal-act-1983.md) | 1983 No 148 | 2 | 1990-07-19 | yes |
+| [Reserves and Other Lands Disposal Act 1984](../act/public/1984/16-reserves-and-other-lands-disposal-act-1984.md) | 1984 No 16 | 2 | 1984-12-14 | yes |
+| [Reserves and Other Lands Disposal Act 1985](../act/public/1985/70-reserves-and-other-lands-disposal-act-1985.md) | 1985 No 70 | 2 | 1985-04-02 | yes |
+| [Reserves and Other Lands Disposal Act 1989](../act/public/1989/16-reserves-and-other-lands-disposal-act-1989.md) | 1989 No 16 | 2 | 1995-10-03 | yes |
 | [Reserves and Other Lands Disposal Act 1993](../act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) | 1993 No 1 | 3 | 2020-08-01 | yes |
 | [Reserves and Other Lands Disposal Act 1995](../act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) | 1995 No 54 | 4 | 2020-08-01 | yes |
-| [Reserves and Other Lands Disposal Act 1998](../act/public/1998/112-reserves-and-other-lands-disposal-act-1998.md) | 1998 No 112 | 1 | 2005-01-25 | yes |
-| [Reserves and Other Lands Disposal Act 2003](../act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) | 2003 No 104 | 1 | 2003-10-22 | yes |
+| [Reserves and Other Lands Disposal Act 1998](../act/public/1998/112-reserves-and-other-lands-disposal-act-1998.md) | 1998 No 112 | 2 | 2005-01-25 | yes |
+| [Reserves and Other Lands Disposal Act 2003](../act/public/2003/104-reserves-and-other-lands-disposal-act-2003.md) | 2003 No 104 | 2 | 2003-10-22 | yes |
 | [Reserves and Other Lands Disposal Act 2015](../act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) | 2015 No 84 | 3 | 2022-07-01 | yes |
 | [Reserves and Other Lands Disposal Amendment Act 2000](../act/public/2000/80-reserves-and-other-lands-disposal-amendment-act-2000.md) | 2000 No 80 | 2 | 2007-09-03 | yes |
 | [Reserves and Other Lands Disposal and Public Bodies Empowering Act 1906](../act/public/1906/60-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1906.md) | 1906 No 60 | 2 | 2007-09-03 | yes |
@@ -213,13 +213,13 @@
 | [Reserves and other Lands Disposal and Public Bodies Empowering Act 1925](../act/public/1925/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1925.md) | 1925 No 46 | 2 | 2007-09-03 | yes |
 | [Reserves and other Lands Sale, Disposal, and Enabling and Public Bodies Empowering Act 1901](../act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) | 1901 No 71 | 3 | 2015-09-23 | yes |
 | [Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898](../act/public/1898/39-reserves-endowments-and-crown-and-native-lands-exchange-sale-disposal-and.md) | 1898 No 39 | 3 | 2020-08-01 | yes |
-| [Revocation of Public Works (Fees for Documents) Regulations](../secondary-legislation/pco-drafted/1999/396-revocation-of-public-works-fees-for-documents-regulations.md) | SR 1999/396 | 1 | 2008-11-06 |  |
+| [Revocation of Public Works (Fees for Documents) Regulations](../secondary-legislation/pco-drafted/1999/396-revocation-of-public-works-fees-for-documents-regulations.md) | SR 1999/396 | 2 | 2008-11-06 |  |
 | [Rotorua Town Lands Act 1920](../act/public/1920/57-rotorua-town-lands-act-1920.md) | 1920 No 57 | 3 | 2021-10-28 | yes |
-| [Rules for Cadastral Survey 2010](../secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) | SR 2010/492 | 1 | 2021-08-30 |  |
-| [Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023](../secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) | SL 2023/112 | 1 | 2026-05-01 |  |
+| [Rules for Cadastral Survey 2010](../secondary-legislation/pco-drafted/2010/492-rules-for-cadastral-survey-2010.md) | SR 2010/492 | 2 | 2021-08-30 |  |
+| [Severe Weather Emergency Recovery (Rating Valuations—Hastings District Council) Order 2023](../secondary-legislation/pco-drafted/2023/112-severe-weather-emergency-recovery-rating-valuationshastings-district-council.md) | SL 2023/112 | 2 | 2026-05-01 |  |
 | [Unit Titles Act 2010](../act/public/2010/22-unit-titles-act-2010.md) | 2010 No 22 | 17 | 2026-07-10 | yes |
 | [Unit Titles Amendment Act 2013](../act/public/2013/140-unit-titles-amendment-act-2013.md) | 2013 No 140 | 1 | 2013-12-04 | yes |
-| [Valuation Department (Restructuring) Act 1998](../act/public/1998/70-valuation-department-restructuring-act-1998.md) | 1998 No 70 | 1 | 2005-01-25 | yes |
+| [Valuation Department (Restructuring) Act 1998](../act/public/1998/70-valuation-department-restructuring-act-1998.md) | 1998 No 70 | 2 | 2005-01-25 | yes |
 | [Valuers Act 1948](../act/public/1948/63-valuers-act-1948.md) | 1948 No 63 | 5 | 2021-10-28 | yes |
 | [Valuers Amendment Act 1997](../act/public/1997/55-valuers-amendment-act-1997.md) | 1997 No 55 | 2 | 2007-09-03 | yes |
 | [Valuers Amendment Act 2005](../act/public/2005/117-valuers-amendment-act-2005.md) | 2005 No 117 | 2 | 2007-09-03 | yes |

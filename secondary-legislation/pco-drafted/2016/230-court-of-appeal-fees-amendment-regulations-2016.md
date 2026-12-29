@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7f262de727fd2fbb352df96126dc3b9a7b7612e/secondary-legislation/pco-drafted/2016/230-court-of-appeal-fees-amendment-regulations-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82e67ce40758bbb8fda3025d4e9aad129dd9b3a1/secondary-legislation/pco-drafted/2016/230-court-of-appeal-fees-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2016: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3018afda02bb89e346bf55ab6a1d14202594b7e8))
+- 21 November 2016: [Court of Appeal Fees Regulations 2001](../../../secondary-legislation/pco-drafted/2001/309-court-of-appeal-fees-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bfec6e3fdc51f5567858e596c104d76e1de8424))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f8ee35595953478bcd53b12bb0cd3ea0ae3b6b9/secondary-legislation/pco-drafted/2003/313-fisheries-qualifying-years-for-species-of-tuna-notice-2003.md) | first version |  |
+| 7 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5574d679d638f9769aa9f30f0f0ff40c237e3ad0/secondary-legislation/pco-drafted/2003/313-fisheries-qualifying-years-for-species-of-tuna-notice-2003.md) | first version |  |

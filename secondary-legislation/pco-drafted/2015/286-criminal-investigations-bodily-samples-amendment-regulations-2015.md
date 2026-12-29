@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9af623caa56f5558230138c5d55885615d3c88dc/secondary-legislation/pco-drafted/2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md) | first version |  |
+| 23 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d826db6e98cc3f9a4113c0466c4ce318b09da310/secondary-legislation/pco-drafted/2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2015: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddb95a66865cfb9184d42bd2842ed6e516e66833))
+- 26 November 2015: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/704c7c6d88456ac4aba5ccc8e0d031bce786db6f))

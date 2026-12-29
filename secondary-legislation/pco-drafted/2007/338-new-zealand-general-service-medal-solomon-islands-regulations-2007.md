@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/435d16772a55b16387b2c5db87f0f420f3b01956/secondary-legislation/pco-drafted/2007/338-new-zealand-general-service-medal-solomon-islands-regulations-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06174de50971958dea76b3937caa53372ee5f54d/secondary-legislation/pco-drafted/2007/338-new-zealand-general-service-medal-solomon-islands-regulations-2007.md) | first version |  |
+
+## What this law changed (1)
+
+- 9 November 2007: [New Zealand General Service Medal (Solomon Islands) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/313-new-zealand-general-service-medal-solomon-islands-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15e198d3e738a79026551d3726e34a991e461502))

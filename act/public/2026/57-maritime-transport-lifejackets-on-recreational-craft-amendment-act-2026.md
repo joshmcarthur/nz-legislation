@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/baa4bc6cb4088b0837090f45e8a5fccdffb09a27/act/public/2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/baa4bc6cb4088b0837090f45e8a5fccdffb09a27) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/231690fe6947118714a4fdbcdcd554f5586e9e5a/act/public/2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1f6a2c74da501d222d11a5cd643835a66add5068..b626c857abc94aefe96bdf102755ecd0ab0c9b5e) |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e1523aa3e149d3fe3b1ec78e3ba64669e9d4be/act/public/2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2e1523aa3e149d3fe3b1ec78e3ba64669e9d4be) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d08a3e358ebca93c89b1cc0d152c71218084330/act/public/2026/57-maritime-transport-lifejackets-on-recreational-craft-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0d82a02d4ae8d8e18d6742a251b0b50d913aebe..fc16eee43ce0697dcdbe2bf06e07897de043700d) |
 
 ## What this law changed (1)
 
-- 9 October 2026: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e02ceeff39924e941cffb184ee7c423e537e7d6c))
+- 9 October 2026: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66ef1e3f34bd57ae7d9ac5b8caba66a41bc7bebf))

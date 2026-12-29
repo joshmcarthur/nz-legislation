@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/39b2c370c80d1719387247704d50e1e4831a3015/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39b2c370c80d1719387247704d50e1e4831a3015) |  |
-| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6f2f6bf5506ebda0f813618cef4317ef871ac6c/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a35b09c162283838b0b5d16f7843c7c877e3ade..61389487af1b6ac8db607fd55360945ae67030f4) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ce6340df8852664c8f529144f9f8f62ea51b055/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ce6340df8852664c8f529144f9f8f62ea51b055) |  |
+| 29 June 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a2183845663f94cee326790e16b363a00cc1795/secondary-legislation/pco-drafted/2026/202-commodity-levies-summerfruit-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e61b795ea1c89653dfc107b28bbfcdb26b913b4c..5a0fc21c40cc0f00e74e88ba4f407edb713afc13) |
+
+## What this law changed (1)
+
+- 18 August 2026: [Commodity Levies (Summerfruit) Order 2020](../../../secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bad045f8b0716f70322f8bbefeb8e9c367d004f))

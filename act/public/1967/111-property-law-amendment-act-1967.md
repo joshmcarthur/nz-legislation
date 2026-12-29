@@ -1,6 +1,6 @@
 # Property Law Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4294bcdd709b9e06ec68ee324b6b043d87f00a40/111-property-law-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/111-property-law-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/111/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3e39a8840ba0886bc06ccf28f93fbcbd8c4dd25b/111-property-law-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/111-property-law-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/111/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 111** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aef196233dc73661165d027762bad74463864faf/act/public/1967/111-property-law-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7478a77892a9b65d26621dbfd4607a99269e6696/act/public/1967/111-property-law-amendment-act-1967.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Property Law Act 1952](../../../act/public/1952/51-property-law-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43cb9d7b2a5f98c94513e38afdb1b55035becbf1))

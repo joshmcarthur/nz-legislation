@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebb0d5032b257c2c9ddee2296107b03b558d1659/secondary-legislation/pco-drafted/2003/40-penal-institutions-rimutaka-prison-notice-2003.md) | first version |  |
+| 14 March 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdd008f8fea60c516937eee962467b2e39600a59/secondary-legislation/pco-drafted/2003/40-penal-institutions-rimutaka-prison-notice-2003.md) | first version |  |

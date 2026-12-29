@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd38124808a7a77ec84cc26a34edc1b5cd99ba01/secondary-legislation/pco-drafted/2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md) | first version |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebae7add181c38257070e7ab5625d0e2973d62e4/secondary-legislation/pco-drafted/2017/192-high-court-rules-2016-commercial-panel-amendment-rules-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e41bf69dde2109c65ff64159909c702f1b83a13))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77c16418bc618b83107735078a8b4622508e13ae))

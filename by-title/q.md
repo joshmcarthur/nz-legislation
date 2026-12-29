@@ -9,7 +9,7 @@
 | [Qualification of Electors Amendment Act 1858](../act/public/1858/53-qualification-of-electors-amendment-act-1858.md) | 1858 No 53 | 1 | 1858-08-19 |  |
 | [Qualifications of Electors Act 1870](../act/public/1870/16-qualifications-of-electors-act-1870.md) | 1870 No 16 | 1 | 1870-09-12 |  |
 | [Quantity Surveyors Act 1968](../act/public/1968/53-quantity-surveyors-act-1968.md) | 1968 No 53 | 1 | 1968-12-12 |  |
-| [Quantity Surveyors Act Repeal Act 1992](../act/public/1992/129-quantity-surveyors-act-repeal-act-1992.md) | 1992 No 129 | 1 | 2012-08-31 |  |
+| [Quantity Surveyors Act Repeal Act 1992](../act/public/1992/129-quantity-surveyors-act-repeal-act-1992.md) | 1992 No 129 | 3 | 2012-08-31 |  |
 | [Quantity Surveyors Amendment Act 1969](../act/public/1969/102-quantity-surveyors-amendment-act-1969.md) | 1969 No 102 | 1 | 1969-10-23 |  |
 | [Quantity Surveyors Amendment Act 1979](../act/public/1979/104-quantity-surveyors-amendment-act-1979.md) | 1979 No 104 | 1 | 1979-12-13 |  |
 | [Quantity Surveyors Amendment Act 1983](../act/public/1983/88-quantity-surveyors-amendment-act-1983.md) | 1983 No 88 | 1 | 1983-12-12 |  |
@@ -43,12 +43,12 @@
 | [Queen Elizabeth the Second National Trust Amendment Act 1996](../act/public/1996/5-queen-elizabeth-the-second-national-trust-amendment-act-1996.md) | 1996 No 5 | 1 | 1996-03-13 |  |
 | [Queen Elizabeth the Second National Trust Amendment Act 2003](../act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | 2003 No 96 | 2 | 2007-09-03 | yes |
 | [Queen Elizabeth the Second Postgraduate Fellowship of New Zealand Act 1963](../act/public/1963/2-queen-elizabeth-the-second-postgraduate-fellowship-of-new-zealand-act-1963.md) | 1963 No 2 | 3 | 2009-07-01 | yes |
-| [Queen Elizabeth the Second Technicians' Study Award Act 1970](../act/public/1970/127-queen-elizabeth-the-second-technicians-study-award-act-1970.md) | 1970 No 127 | 1 | 1998-03-01 | yes |
+| [Queen Elizabeth the Second Technicians' Study Award Act 1970](../act/public/1970/127-queen-elizabeth-the-second-technicians-study-award-act-1970.md) | 1970 No 127 | 2 | 1998-03-01 | yes |
 | [Queen Elizabeth the Second Technicians' Study Award Amendment](../act/public/1991/137-queen-elizabeth-the-second-technicians-study-award-amendment.md) | 1991 No 137 | 1 | 1991-12-18 |  |
 | [Queen Elizabeth the Second Technicians' Study Award Amendment Act 1987](../act/public/1987/52-queen-elizabeth-the-second-technicians-study-award-amendment-act-1987.md) | 1987 No 52 | 1 | 1987-03-30 |  |
 | [Queen Elizabeth the Second Technicians' Study Award Amendment Act 1988](../act/public/1988/209-queen-elizabeth-the-second-technicians-study-award-amendment-act-1988.md) | 1988 No 209 | 1 | 1988-12-16 |  |
-| [Queen Victoria School Board of Governors Election Validation Order 1985](../secondary-legislation/pco-drafted/1985/316-queen-victoria-school-board-of-governors-election-validation-order-1985.md) | SR 1985/316 | 1 | 2008-11-06 |  |
-| [Queen's Counsel Regulations 1987](../secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) | SR 1987/332 | 1 | 2008-08-01 |  |
+| [Queen Victoria School Board of Governors Election Validation Order 1985](../secondary-legislation/pco-drafted/1985/316-queen-victoria-school-board-of-governors-election-validation-order-1985.md) | SR 1985/316 | 2 | 2008-11-06 |  |
+| [Queen's Counsel Regulations 1987](../secondary-legislation/pco-drafted/1987/332-queens-counsel-regulations-1987.md) | SR 1987/332 | 2 | 2008-08-01 |  |
 | [Queen's Fire Service Medal 1974](../secondary-legislation/pco-drafted/1974/247-queens-fire-service-medal-1974.md) | SR 1974/247 | 1 | 1974-10-18 | yes |
 | [Queen's Fire Service Medal Regulations 1955](../secondary-legislation/pco-drafted/1955/22-queens-fire-service-medal-regulations-1955.md) | SR 1955/22 | 1 | 1955-03-04 | yes |
 | [Queen's Gallantry Medal 1978](../secondary-legislation/pco-drafted/1978/42-queens-gallantry-medal-1978.md) | SR 1978/42 | 2 | 2007-09-03 | yes |
@@ -68,4 +68,4 @@
 | [Queenstown-Lakes District Council (Rating Relief) Empowering Act 1990](../act/local/1990/7-queenstown-lakes-district-council-rating-relief-empowering-act-1990.md) | 1990 No 7 | 1 | 1990-06-28 |  |
 | [Queen’s Scholarships Act 1903](../act/public/1903/29-queens-scholarships-act-1903.md) | 1903 No 29 | 1 | 1903-11-18 |  |
 | [Queen’s Scholarships Act 1906](../act/public/1906/34-queens-scholarships-act-1906.md) | 1906 No 34 | 1 | 1906-10-29 |  |
-| [Quia Emptores 1289](../act/imperial/1289/1-quia-emptores-1289.md) | 1289 No 1 | 1 | 2008-01-01 |  |
+| [Quia Emptores 1289](../act/imperial/1289/1-quia-emptores-1289.md) | 1289 No 1 | 2 | 2008-01-01 |  |

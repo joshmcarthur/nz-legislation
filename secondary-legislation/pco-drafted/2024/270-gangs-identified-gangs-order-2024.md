@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/abc05d737a3396379a9b38640b10f47ee736435f/secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md) | first version |  |
+| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32923ac70a966861f179f746d27c72b92eb453f7/secondary-legislation/pco-drafted/2024/270-gangs-identified-gangs-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2025: [Gangs Act 2024](../../../act/public/2024/36-gangs-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55ff9714e8ed287a121d785a937f1bff44577e56))
+- 3 February 2025: [Gangs Act 2024](../../../act/public/2024/36-gangs-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/197fa85040b95ecf98accfa781f13f088a6ec685))

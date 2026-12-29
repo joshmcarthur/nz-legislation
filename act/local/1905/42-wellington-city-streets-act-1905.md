@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c18c6f28c77cca8106c551fa2502d2bde1400bf/act/local/1905/42-wellington-city-streets-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c18c6f28c77cca8106c551fa2502d2bde1400bf) |  |
-| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/914ee35bb1c960dcc8ec839ccdb62b44df201c2f/act/local/1905/42-wellington-city-streets-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d6fe14911e8556f7960718c81828eb905f047857..064f6e30cac988d6f4d95b553a4b5373c4ec27db) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e31a549f90989bdf627ff7488e016023e4919b37/act/local/1905/42-wellington-city-streets-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e31a549f90989bdf627ff7488e016023e4919b37) |  |
+| 27 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f7a5d87735c150fa05d8f270802545ff51569e7/act/local/1905/42-wellington-city-streets-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ddb0d734553509602559da8c135b983cf033403e..9ab6511018702d4685623c3e873bf6d4bb2d1b10) |

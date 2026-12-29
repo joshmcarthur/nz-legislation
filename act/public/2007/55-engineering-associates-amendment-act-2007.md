@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a94c2c0188d4bdeb1e298f01ac6802cf218a9e62/act/public/2007/55-engineering-associates-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1845472ebe5774af07b900e6e69b6bfa0dbdfb6c/act/public/2007/55-engineering-associates-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Engineering Associates Act 1961](../../../act/public/1961/70-engineering-associates-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cde7f858f62a7ebf18bf86ba51715204e57d093))
+- 20 September 2007: [Engineering Associates Act 1961](../../../act/public/1961/70-engineering-associates-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee63930608178326d0db0595eadbc88f630a5d0))

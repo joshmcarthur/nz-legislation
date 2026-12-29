@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e327dd170fdd64afb0febd0216e96a6b4ee18e0/secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e7ac736d19c5f1d07dc0917fb337b429445946c/secondary-legislation/pco-drafted/2007/313-high-court-amendment-wills-act-2007-rules-2007.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 November 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51c2f5a77d652b9072dd8d3d5edff2f6aafdcbe1))

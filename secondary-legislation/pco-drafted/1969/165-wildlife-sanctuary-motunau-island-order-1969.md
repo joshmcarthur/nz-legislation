@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82d992e10d7e2d70b44eb9d6ea9ca153e55e1342/secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md) | first version |  |
+| 26 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27ccd5626f56ae47b7960f04d6926d7c709e95f0/secondary-legislation/pco-drafted/1969/165-wildlife-sanctuary-motunau-island-order-1969.md) | first version |  |

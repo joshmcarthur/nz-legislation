@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8586c71ada12e2a818b77e4b0223858d2ccc3317/secondary-legislation/pco-drafted/2014/244-psychoactive-substances-fees-and-levies-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55b563f8e36afc9fe477b909e619769c1b2e1704/secondary-legislation/pco-drafted/2014/244-psychoactive-substances-fees-and-levies-regulations-2014.md) | first version |  |

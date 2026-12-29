@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d478ceffd4c52b33d877fc156c4b8ff22dc8820b/secondary-legislation/pco-drafted/2006/233-biosecurity-forms-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fa88d07774987a1c86ed9487d4e8ea95c1b35de/secondary-legislation/pco-drafted/2006/233-biosecurity-forms-amendment-regulations-2006.md) | first version |  |

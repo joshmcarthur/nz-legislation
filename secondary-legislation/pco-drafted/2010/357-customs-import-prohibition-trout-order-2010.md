@@ -1,11 +1,14 @@
 # Customs Import Prohibition (Trout) Order 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c9dff7576bf7baea11e50d893868bfd0b1c37cf/357-customs-import-prohibition-trout-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/357/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3af9bb2b95f4c7bbb8e62783e738413ebf35d18e/357-customs-import-prohibition-trout-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/357/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/357** · Ended on 8 November 2015. Not on `main` · New Zealand Customs Service
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c9dff7576bf7baea11e50d893868bfd0b1c37cf/357-customs-import-prohibition-trout-order-2010.md) | first version |  |
+| 8 November 2015 | [Customs Import Prohibition (Trout) Order 2015](../../../secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3af9bb2b95f4c7bbb8e62783e738413ebf35d18e/357-customs-import-prohibition-trout-order-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f753da3951a80b95324422ac8f34c12e437ee70f) |  |
+| 7 November 2012 | [Customs Import Prohibition (Trout) Amendment Order 2012](../../../secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d5e639d916846adf6750a3f44b0e3af85a7210b/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d5e639d916846adf6750a3f44b0e3af85a7210b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/290e17ea9c61232f89992720c652e8d4651288f3..3af9bb2b95f4c7bbb8e62783e738413ebf35d18e) |
+| 18 October 2011 | [Subordinate Legislation (Confirmation and Validation) Act 2011](../../../act/public/2011/96-subordinate-legislation-confirmation-and-validation-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b435a94adbcac4f23f5cd5bc3df26e3670e286f5/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b435a94adbcac4f23f5cd5bc3df26e3670e286f5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98cb21598719fa26ab30cf104ea37dfab4a7ea06..3af9bb2b95f4c7bbb8e62783e738413ebf35d18e) |
+| 4 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb92acb979138bb75f7ab7878c3dd381a32ffcb9/secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d2b4af677b4942bc18d1872e07da053aa450fdc6..3af9bb2b95f4c7bbb8e62783e738413ebf35d18e) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/def406467d9d835f0f907d8a9e1fd883fbd9ef7f/act/public/2015/8-biosecurity-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8218c2e6fc1bd3ef92d59b115e1b8e1ad8fb2c36/act/public/2015/8-biosecurity-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82904e9863a77c5e79714adf97b67ebcc153d2aa))
+- 26 March 2015: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38920664d4fe72a062aeb7e46c5ea8943c7d038d))

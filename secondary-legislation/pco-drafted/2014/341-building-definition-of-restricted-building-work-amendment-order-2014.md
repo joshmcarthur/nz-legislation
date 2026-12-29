@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07b7d6c0f5fc2dea20f0ef689c8183af07011a64/secondary-legislation/pco-drafted/2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b467f251ee3c9249fdb7978fc15cdf4756ac659/secondary-legislation/pco-drafted/2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 December 2014: [Building (Definition of Restricted Building Work) Order 2011](../../../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba9d5963adb218ca0ae0f749c29b1aa452591bf0))
+- 4 December 2014: [Building (Definition of Restricted Building Work) Order 2011](../../../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2614001257a955bb74968e7bb3c9af92fe2d1a22))

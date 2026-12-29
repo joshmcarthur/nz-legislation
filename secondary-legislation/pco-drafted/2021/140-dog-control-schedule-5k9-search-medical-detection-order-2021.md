@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8c17dd7ae00fb3bcb47ec73dec3491679978c58/secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md) | first version |  |
+| 8 June 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/791987578b730306bba2593e6aeac3e97eb5a51c/secondary-legislation/pco-drafted/2021/140-dog-control-schedule-5k9-search-medical-detection-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 June 2021: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/873071aeea13bdb4f9c8308f62a145bfe530ec3f))
+- 11 June 2021: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df4e2eb7cdb5b30db90e744640c86abb26305346))

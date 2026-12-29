@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9f73e3757ff845e643b313c210ee3def239f992/act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md) | first version |  |
+| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e1d8fd0fba280372fc848606504f1d595e1a1d2/act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md) | first version |  |
 
 ## What this law changed (4)
 
-- 7 December 2021: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef600df5bf51eeb590d59f05d280faf961473c80))
-- 7 December 2021: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b098765f1c7d9db06958fa07e552374d8cb46335))
-- 7 December 2021: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9670bf4589f173225b6153df2106ea413a51ecb2))
-- 7 December 2021: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f018f5aedd52977fddf3f2e6f8e4efeace61bbe))
+- 7 December 2021: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2613923059fd30f67a2f40296b7f781f0925c97))
+- 7 December 2021: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/51ea94e44e47fcb930283c60d70d65506e491e2f))
+- 7 December 2021: [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/197aebee162b4f33335bc79562809f39957a2309))
+- 7 December 2021: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c69663fdcac8d262c4559d5917db74d2af48c2ca))

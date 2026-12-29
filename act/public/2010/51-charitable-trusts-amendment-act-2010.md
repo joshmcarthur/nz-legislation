@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7aaefac4ddde7c78cb0338f3dfdc740df1da77f/act/public/2010/51-charitable-trusts-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc0d206dc75e8f014f9d5c9cf304613b78c0e36e/act/public/2010/51-charitable-trusts-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7cebbc8d8e0ef66664fb78fcb06ebd514e0cb08))
+- 7 July 2010: [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfce382ea8a4279ed6249fd7c43f761b92c56e7f))

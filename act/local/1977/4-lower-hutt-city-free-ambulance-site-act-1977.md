@@ -4,8 +4,9 @@
 
 **1977 No 4** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0608b0687e78f364ba3b393cbc35750e58dc0cea/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) | first version |  |
+| 22 June 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b20a448c4c622a7e7e19dbfa0f06624445c8853f/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b20a448c4c622a7e7e19dbfa0f06624445c8853f) |  |
+| 21 June 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/846de20ab15d41429b08deb22387ed8c552e9208/act/local/1977/4-lower-hutt-city-free-ambulance-site-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46a61288988bd4672d7658eb80ce273c26d09577..b82fe809719bc8a2e56a8055c9de696d95211649) |

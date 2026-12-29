@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16f82da26379abd4a9d902e0e17335cab478536/act/public/2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md) | first version |  |
+| 30 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13e77963cfdba9e235a9c1e74ca2ef4985bb302b/act/public/2023/58-fuel-industry-improving-fuel-resilience-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2024: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87169ea39b57bddbf5ae5ffd8533aeb1be11fe00))
-- 1 January 2025: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9472cb88ee4714ad7c88477fae63db438811dcd))
+- 1 July 2024: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d021728a70d5e6c3f375bc0953cc21cfa585bd7f))
+- 1 January 2025: [Fuel Industry Act 2020](../../../act/public/2020/60-fuel-industry-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cff3bc29201736e9351fbec7fba3d83d59bdb15f))

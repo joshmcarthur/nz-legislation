@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca0f453d3bd63c62ec99df0bb127efbe3dbebfa5/act/provincial/1875/3-nelson-waterworks-act-amendment-act-1875-n.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/918060d572512e020a22c151535e42d7c085b566/act/provincial/1875/3-nelson-waterworks-act-amendment-act-1875-n.md) | first version |  |

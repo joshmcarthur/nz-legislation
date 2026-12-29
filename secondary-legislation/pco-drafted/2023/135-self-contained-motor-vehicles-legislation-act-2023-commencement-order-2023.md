@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad652a02886678fe3161423b90ce6d654ed44140/secondary-legislation/pco-drafted/2023/135-self-contained-motor-vehicles-legislation-act-2023-commencement-order-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d9f8d4654df7a4abd81ec99284978dbe86fa8db/secondary-legislation/pco-drafted/2023/135-self-contained-motor-vehicles-legislation-act-2023-commencement-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2023: [Self-contained Motor Vehicles Legislation Act 2023](../../../act/public/2023/24-self-contained-motor-vehicles-legislation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4af811f670252565ec272520104cd8abb80f5f5))
+- 13 July 2023: [Self-contained Motor Vehicles Legislation Act 2023](../../../act/public/2023/24-self-contained-motor-vehicles-legislation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ade72735514b413a7b2727a357b3c3a703566db1))

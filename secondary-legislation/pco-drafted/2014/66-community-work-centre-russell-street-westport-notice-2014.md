@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f29a2a3e450b940ac0c022811ed952f17d1612e/secondary-legislation/pco-drafted/2014/66-community-work-centre-russell-street-westport-notice-2014.md) | first version |  |
+| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ee40aa33cb68b7b8ca5223163028dd35b9a620b/secondary-legislation/pco-drafted/2014/66-community-work-centre-russell-street-westport-notice-2014.md) | first version |  |
+
+## What this law changed (1)
+
+- 2 April 2014: [Community Work Centre (Wakefield Street (Westport)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/417-community-work-centre-wakefield-street-westport-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f11934340a895fa9eccb81fd577dfbe1d023e4ae))

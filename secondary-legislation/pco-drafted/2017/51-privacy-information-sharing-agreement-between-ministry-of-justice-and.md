@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/58111e92f8153cddcfd2bf0988e47a58af1f00c1/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58111e92f8153cddcfd2bf0988e47a58af1f00c1) |  |
-| 27 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce641ddfdfa4397edc8b5a0ac49206d892449069/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07c4342d7261de99a9b7e77b20e5fa1728247081..655e8f150e64c6ec2a237ac9633e0f3352458c6a) |
+| 1 September 2022 | [Data and Statistics Act 2022](../../../act/public/2022/39-data-and-statistics-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee541294f8c7a257804aa9b86df9cf63c295af26/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee541294f8c7a257804aa9b86df9cf63c295af26) |  |
+| 27 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82ad4a17867ced44a4c5f79fb1c842bc77ad8a87/secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4509b0ea4a8418570afb16e63aa9c731a9fa7fb2..5a299180e5f6bdacacd0bbd3f8fb43f574787c18) |
+
+## What this law changed (1)
+
+- 27 April 2017: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1dbc9d5afb60c203c7b673661ee7c30718270d2))

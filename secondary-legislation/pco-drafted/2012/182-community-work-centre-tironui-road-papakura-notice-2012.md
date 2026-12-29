@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a47e3784ae628d92044d1fa5efa3b283cdbdebe0/secondary-legislation/pco-drafted/2012/182-community-work-centre-tironui-road-papakura-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8117df040912d16e8be50d7dfc3d61b6154592c/secondary-legislation/pco-drafted/2012/182-community-work-centre-tironui-road-papakura-notice-2012.md) | first version |  |
+
+## What this law changed (1)
+
+- 13 July 2012: [Community Work Centre (Porchester Road (Papakura)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/398-community-work-centre-porchester-road-papakura-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db002ba3135aa004d3c70b0447e310d0ad9b7ee0))

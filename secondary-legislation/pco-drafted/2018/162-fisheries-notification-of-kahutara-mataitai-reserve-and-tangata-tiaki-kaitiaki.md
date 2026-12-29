@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e3f9f192822b4735dabcdaa07739b31c0af95b0/secondary-legislation/pco-drafted/2018/162-fisheries-notification-of-kahutara-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |
+| 7 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9228eb5ffac8bddafddb1fe0c6b642adc2678ed/secondary-legislation/pco-drafted/2018/162-fisheries-notification-of-kahutara-mataitai-reserve-and-tangata-tiaki-kaitiaki.md) | first version |  |

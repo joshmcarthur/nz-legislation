@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ab631a0d5862c4831c3a4c7d25f512012fdbdf3/secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f983df2f6840be4bc00b2fa36a433e5b5b6bbeb4/secondary-legislation/pco-drafted/2013/425-high-court-amendment-rules-no-3-2013.md) | first version |  |
+
+## What this law changed (1)
+
+- 11 November 2013: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/150b91ffdc138c59776920c844d3c74cbe9f8e29))

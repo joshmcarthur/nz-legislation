@@ -1,6 +1,6 @@
 # Transport Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d1f0b500eee9f6221855c589bf85fb89432774a/35-transport-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/35-transport-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/35/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4c6271f68fe8218dd29d409458cfd5186ab745dc/35-transport-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/35-transport-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/35/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 35** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f497085f0323d1b0b6b798d25d831f199496664/act/public/1973/35-transport-amendment-act-1973.md) | first version |  |
+| 16 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f589cbba96fd7152945357d95935967ef61f6d8a/act/public/1973/35-transport-amendment-act-1973.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Transport Act 1962](../../../act/public/1962/135-transport-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0418eb03715fff910e4b25d8f975e0850b03aac3))

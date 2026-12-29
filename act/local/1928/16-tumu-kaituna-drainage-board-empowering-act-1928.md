@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42602b554caab4e3ea190eef7bd41c4fae0bfe2f/act/local/1928/16-tumu-kaituna-drainage-board-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42602b554caab4e3ea190eef7bd41c4fae0bfe2f) |  |
-| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b686d09473357d03366844df8126b9e196c99c8/act/local/1928/16-tumu-kaituna-drainage-board-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5d5250eca49387faa1e693ff4bdabeae3d531924..9ec04085f18cb6286fcb9d39e4d7ab4fac9027ff) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a55b37bb5108b96d1ca2f9138fee3df2d08a6b5e/act/local/1928/16-tumu-kaituna-drainage-board-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a55b37bb5108b96d1ca2f9138fee3df2d08a6b5e) |  |
+| 9 October 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de3851287cb465d94e9e398e9ad722cfac2a6a02/act/local/1928/16-tumu-kaituna-drainage-board-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25114eba42806f9869b5d186fb802b46fd6bdaed..1c607b87308954ee20aa5fe21a09c00deba3fecc) |

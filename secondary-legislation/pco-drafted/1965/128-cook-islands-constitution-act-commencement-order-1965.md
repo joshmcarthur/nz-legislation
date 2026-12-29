@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fce0774415805b4d464124167345398f1ac3bf78/secondary-legislation/pco-drafted/1965/128-cook-islands-constitution-act-commencement-order-1965.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad37469d301c4f12ecf32bc3152e8f7eb28a27d1/secondary-legislation/pco-drafted/1965/128-cook-islands-constitution-act-commencement-order-1965.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md)<br>[Defence Amendment Act 2004](../../../act/public/2004/13-defence-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2abdc7adef7c24801e2378be727b43807022eb29/act/public/1997/41-defence-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2abdc7adef7c24801e2378be727b43807022eb29) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f39b4cef821848da55a29cd041d1b22e25121205/act/public/1997/41-defence-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/72b26a429a8e07747ee829e8a6ef2cadea5b1e4d..ca8c29751beaf3e97e9559422d51640b5dfb3be8) |
+| 3 September 2007 | [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md)<br>[Defence Amendment Act 2004](../../../act/public/2004/13-defence-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fed562daff05628713511b703afe93bea1c1a68/act/public/1997/41-defence-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3fed562daff05628713511b703afe93bea1c1a68) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d29ead8d0332d34092309627c8342af32c906e6f/act/public/1997/41-defence-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a12c993265d0362743e6bd084057dfa583948d1f..9e8f7fa8672f734d20ba86988887812aa4bb4892) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0663eecb3ffd2489e22b7dacb6df8ae7ad5cb7))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aded472ac8ac3a3d919db24636f17155cb6f2ac/act/private/1901/3-presbyterian-church-of-new-zealand-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7aded472ac8ac3a3d919db24636f17155cb6f2ac) |  |
-| 19 September 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27ef2c974d8b009856ad61c041411f085f2b5953/act/private/1901/3-presbyterian-church-of-new-zealand-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f09348152cf4edfc1c435e8a12969e8e740c46c0..0d33d111318ef1298c4ef45d1ea642f211f975e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/165729abc770a36c970a14a46f0b8c362545a67d/act/private/1901/3-presbyterian-church-of-new-zealand-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/165729abc770a36c970a14a46f0b8c362545a67d) |  |
+| 19 September 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05b86f9ad97c512eb350b9a1fa706a138dc82ebb/act/private/1901/3-presbyterian-church-of-new-zealand-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/711d08fe35c4bd6ec25128eb02f7d157116c2976..45d158383dace18f71002b8313c7aec394609974) |

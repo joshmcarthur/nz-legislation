@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa7e378b47dc3dbcc39a54850fc7fdbd895a81e/secondary-legislation/pco-drafted/2019/174-land-transport-measurement-of-weight-notice-2019.md) | first version |  |
+| 27 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71f6543477788b5ffafdd25b3097efafb02fbe18/secondary-legislation/pco-drafted/2019/174-land-transport-measurement-of-weight-notice-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2019: [Transport (Measurement of Weight) Notice 1997](../../../secondary-legislation/pco-drafted/1997/375-transport-measurement-of-weight-notice-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/849ac2e87c1efc7b0a831a659934af4fdf18e79e))
+- 1 August 2019: [Transport (Measurement of Weight) Notice 1997](../../../secondary-legislation/pco-drafted/1997/375-transport-measurement-of-weight-notice-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c956199b6c8e49b06a25eb361540e674bdca28a6))

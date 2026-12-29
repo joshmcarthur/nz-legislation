@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb3874e4996bb4a76aef5316d3065932d5962a99/secondary-legislation/pco-drafted/1981/16-marine-reserve-poor-knights-islands-order-1981.md) | first version |  |
+| 18 December 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae559f49c810a3359b2c77258d348bc04e63cb70/secondary-legislation/pco-drafted/1981/16-marine-reserve-poor-knights-islands-order-1981.md) | first version |  |

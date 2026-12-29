@@ -1,6 +1,6 @@
 # Collingwood County Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/64bc41a4a99bcec1578a5f3fcd465a477fac85c8/13-collingwood-county-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/13-collingwood-county-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6b122828d02352709a340188fb6d63ba604577a/13-collingwood-county-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/13-collingwood-county-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/13/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbc60039f765c6eacff277d03604878cbac08a53/act/local/1903/13-collingwood-county-act-1903.md) | first version |  |
+| 20 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fd097e42538520400f9c88cc54217c904cfd6df/act/local/1903/13-collingwood-county-act-1903.md) | first version |  |

@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b776fab0ae88347e7cb4ab3257046adaefca212e/secondary-legislation/pco-drafted/2013/216-land-valuation-proceedings-fees-regulations-revocation-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7d9755d876bd6b579dfee28ff3726ffb359155c/secondary-legislation/pco-drafted/2013/216-land-valuation-proceedings-fees-regulations-revocation-order-2013.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 July 2013: [Land Valuation Proceedings Fees Regulations 1991](../../../secondary-legislation/pco-drafted/1991/190-land-valuation-proceedings-fees-regulations-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ab0aab0aa4f3b6448f304d213b94dda01587825))

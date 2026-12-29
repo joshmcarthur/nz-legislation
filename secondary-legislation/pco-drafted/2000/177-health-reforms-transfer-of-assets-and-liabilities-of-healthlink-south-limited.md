@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5bd7f5b511668d9ddf46cc2ad0ef585de460bbd/secondary-legislation/pco-drafted/2000/177-health-reforms-transfer-of-assets-and-liabilities-of-healthlink-south-limited.md) | first version |  |
+| 22 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e04db21a47313c9b938b8c9181740807621140d4/secondary-legislation/pco-drafted/2000/177-health-reforms-transfer-of-assets-and-liabilities-of-healthlink-south-limited.md) | first version |  |

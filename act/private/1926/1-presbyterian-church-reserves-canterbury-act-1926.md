@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09b928c43ea85a867bd3cf523e78d6e3df29243a/act/private/1926/1-presbyterian-church-reserves-canterbury-act-1926.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09b928c43ea85a867bd3cf523e78d6e3df29243a) |  |
-| 31 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/968510cd38b17a4d3e8c02313031effd4ce9595b/act/private/1926/1-presbyterian-church-reserves-canterbury-act-1926.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5b323084942011303c654378d6e1256eca7e2ef..93efd3d0864487e0796756e2bd6df1a2555cca12) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f4719067c0b274ed4348318597b3c1aa56e165c/act/private/1926/1-presbyterian-church-reserves-canterbury-act-1926.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f4719067c0b274ed4348318597b3c1aa56e165c) |  |
+| 31 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2606a3311a64fa9560d4abffb54f9c62165f050b/act/private/1926/1-presbyterian-church-reserves-canterbury-act-1926.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/01df2f6255f72c993ae359dc4904e4d9a58915fd..daf4abfafeaf6183a428e8034a11fd9bb9d0baa6) |

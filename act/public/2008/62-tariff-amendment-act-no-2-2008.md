@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4c3fe3c7e5dc0f9d88df084d79c5802ef71662d/act/public/2008/62-tariff-amendment-act-no-2-2008.md) | first version |  |
+| 9 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29e010f534bba15d144e74b6e31ee2305c5509d3/act/public/2008/62-tariff-amendment-act-no-2-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3ae84f47823344f70d194c31748e88565829ea9))
-- 1 October 2008: [Tariff Amendment Order 2006](../../../secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7bfeebc25596e36447ef5804253501489daebf7e))
+- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb28b06c947c594490e59ec30bb6c1f948f6002e))
+- 1 October 2008: [Tariff Amendment Order 2006](../../../secondary-legislation/pco-drafted/2006/104-tariff-amendment-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/976dd94c51b5c2e4ad4bd46c4de772cda0546c8d))

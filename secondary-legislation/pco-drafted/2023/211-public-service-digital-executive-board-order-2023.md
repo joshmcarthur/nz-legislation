@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef8c8184e07075f09cac0f8a7cb5463fc1f858c9/secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md) | first version |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d9ecb5dd7dc76ee6475fca406b986a36ec1637/secondary-legislation/pco-drafted/2023/211-public-service-digital-executive-board-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d668dc0fc0eadf63296a00c5fd71437b1f2b64e))
+- 28 September 2023: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79e6c6995ec5644312c194687b904d9ca7192311))

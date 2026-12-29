@@ -1,6 +1,6 @@
 # Christchurch Tramway Board Empowering Act 1937
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ecb32da485830364dad8444144dd0fa9394b9901/7-christchurch-tramway-board-empowering-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1937/7-christchurch-tramway-board-empowering-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/local/1937/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79947bd6a6410c9b919f08d4a998cd74fc26f49f/7-christchurch-tramway-board-empowering-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1937/7-christchurch-tramway-board-empowering-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/local/1937/7/en/latest/) · [All legislation](../../../README.md)
 
 **1937 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8efbe02974a56103934dc7d66ba1ffcf8befdb85/act/local/1937/7-christchurch-tramway-board-empowering-act-1937.md) | first version |  |
+| 30 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b930e12901b15f297b8e58d203740d3aed25f30a/act/local/1937/7-christchurch-tramway-board-empowering-act-1937.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b72788afbaa80f43455a9b89bb6523b0d2b9ec8/secondary-legislation/pco-drafted/2001/275-freshwater-fish-farming-amendment-regulations-no-2-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa404050fe909fa9973953b5b140a8f950f20336/secondary-legislation/pco-drafted/2001/275-freshwater-fish-farming-amendment-regulations-no-2-2001.md) | first version |  |

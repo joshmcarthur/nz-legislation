@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78180cba861fd63aa6eddd00599cabe76f54f08c/secondary-legislation/pco-drafted/2005/319-fisheries-registers-amendment-regulations-no-2-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d08705087a5789ce0ea34158aa89ae22b5b86a/secondary-legislation/pco-drafted/2005/319-fisheries-registers-amendment-regulations-no-2-2005.md) | first version |  |

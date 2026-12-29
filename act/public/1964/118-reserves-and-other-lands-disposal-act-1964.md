@@ -4,12 +4,13 @@
 
 **1964 No 118** · In force. On `main` · Land Information New Zealand
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5609adddd960699c3a463b129263f024e2c36bef/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | first version |  |
+| 28 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14c062789fab86f70ed51707091cab8518400ef2/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14c062789fab86f70ed51707091cab8518400ef2) |  |
+| 27 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed02e383ec2f47a9f42cb29f85d317c3dafa4419/act/public/1964/118-reserves-and-other-lands-disposal-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0911206a76bbf91706abd67392dfbcfd9d248f88..95208db8b3bda16ae4c4e50e64c40ceeba80f7a3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d74e542b2dfa31f4499c1fe7a4ee8725fe7bbb2c))
+- 3 September 2007: [Reserves and other Lands Disposal and Public Bodies Empowering Act 1924](../../../act/public/1924/55-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ea562e7b22942af8a0699787a3b82553aa04e2))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c10fa8b434a2d23446f9867bce8e85bcab5da62/secondary-legislation/pco-drafted/2023/41-health-entitlement-cards-amendment-regulations-2023.md) | first version |  |
+| 20 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38a0f9f86d2ae622d5271150a366226bec769d16/secondary-legislation/pco-drafted/2023/41-health-entitlement-cards-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2023: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/580d7e2805f1cc97ed5d6a852290d65e27b18cd5))
+- 1 April 2023: [Health Entitlement Cards Regulations 1993](../../../secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13f699a797183ded93bf79ef90db5591a955c6d8))

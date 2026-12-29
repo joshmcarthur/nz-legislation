@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd0b6eb2896e398792ac442088506bf7ea7dddf7/act/public/2012/38-taxation-budget-measures-act-2012.md) | first version |  |
+| 29 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7911bef307bccfcfb745b6a980434e2cd1fea8c/act/public/2012/38-taxation-budget-measures-act-2012.md) | first version |  |
 
 ## What this law changed (4)
 
-- 29 May 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eebf53f95b54c8885f150203ddb439e4d4cd2ffd))
-- 29 May 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af20f967fddd6ac32a6f3ec3f078f3b32e93f94b))
-- 1 April 2013: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3339eebae29d5daf5864403dc38a3c735d00150))
-- 1 April 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22990290ed81d59a2711bfe7df9967a62d6a16c8))
+- 29 May 2012: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a1a92e44fc5a69b0ede1d04365a3119e1b18ec6c))
+- 29 May 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/343deabbc27c8fb2c17f30a31a3a716ecd6f8af6))
+- 1 April 2013: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddfe8129f8eedaeff4053ad52d0d53784ae93701))
+- 1 April 2013: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9e915588239579ff18cfcb70ae855f7f4d39250))

@@ -1,6 +1,6 @@
 # Local Authorities Empowering Act 1915
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/39d8138853799e5388db1e397773b2c1a7339364/10-local-authorities-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/10-local-authorities-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/10/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/785beb6d476e704616d7be39e18e3e642427896b/10-local-authorities-empowering-act-1915.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1915/10-local-authorities-empowering-act-1915.md) · [Official version](https://www.legislation.govt.nz/act/public/1915/10/en/latest/) · [All legislation](../../../README.md)
 
 **1915 No 10** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4e8d3cab6e544bcc9fec1b9601b8733615050d7/act/public/1915/10-local-authorities-empowering-act-1915.md) | first version |  |
+| 28 August 1915 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50539db21c0b376b7005017081bdab1f4ad2eec9/act/public/1915/10-local-authorities-empowering-act-1915.md) | first version |  |

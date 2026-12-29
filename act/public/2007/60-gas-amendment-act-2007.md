@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d76d864de484c0e31bd9192fb257fbf25a6068b9/act/public/2007/60-gas-amendment-act-2007.md) | first version |  |
+| 18 January 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef7bd49df4de4bbf0b03f18761e46e442b06718/act/public/2007/60-gas-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/970eb183c6fc01d4aa04d841a8eb2e75e5ce3860))
+- 20 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8c2a1067c3d2c64bf3da393224ff81350694b34))

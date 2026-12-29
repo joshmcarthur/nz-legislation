@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/801efd6c49d730529767b038802de0855d8cef37/secondary-legislation/pco-drafted/2023/198-building-dam-safety-amendment-regulations-2023.md) | first version |  |
+| 21 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc848a5eb1dbd408dc2d5b61c07e6930b3793501/secondary-legislation/pco-drafted/2023/198-building-dam-safety-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 September 2023: [Building (Dam Safety) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97f5305c11dd455e8e78fcf29b9afcd4f752c081))
+- 21 September 2023: [Building (Dam Safety) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/881198973c2077fe0ae88b2876651b067d579cbb))

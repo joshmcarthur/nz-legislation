@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f9ff2f3ebb489d8f1ed47edbd2f242249960e69/act/public/1999/28-armed-forces-discipline-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0f9ff2f3ebb489d8f1ed47edbd2f242249960e69) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c405e94ad81dac6630ef282227275c3f602e1306/act/public/1999/28-armed-forces-discipline-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/614ad4a6f70f0091f26373e39041bd029d1220e9..681ee4b89985bad3b118c00d25f6954d55802f52) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/392e90c1bef8eb115cd57dbf600f526d7b339d34/act/public/1999/28-armed-forces-discipline-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/392e90c1bef8eb115cd57dbf600f526d7b339d34) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/548abe96fde1b2bf1bac50b470fc24e5ec0c0a45/act/public/1999/28-armed-forces-discipline-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb4642b5e19756d420a213ab418635e15003946b..a8f9c8be528097213de37277ddf37cd010c6fb1c) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9a789bff9f60874d20ef28ae28fcae7cc3a627))

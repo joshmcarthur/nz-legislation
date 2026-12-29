@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7c0ed15bcb6003af26641de9cc75c423bf742f1/secondary-legislation/pco-drafted/2025/80-public-service-disestablishment-of-chief-executive-cyclone-recovery-order-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0a012ed65676457aa6d63a1c2b370b4d48f547a/secondary-legislation/pco-drafted/2025/80-public-service-disestablishment-of-chief-executive-cyclone-recovery-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ffaed5c0bf2ccd49e2dc914ed081d0ad70e733b))
+- 1 July 2025: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3046cb679597af18b63d917519cc3777b9fe1a47))

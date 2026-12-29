@@ -1,11 +1,14 @@
 # Bank of New Zealand Savings Bank Limited (Transfer of Undertaking) Order 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce8623ded5698ead4a61fd3bcc182c2b592f04b3/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/376/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5844d996eb59cc356188bcfad760f2a448b04c20/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/376/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1992/376** · Ended on 31 August 2012. Not on `main` · Reserve Bank of New Zealand
 
-## 1 version
+## 2 versions
+
+> There is no text between 24 December 1992 and 31 August 2012, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce8623ded5698ead4a61fd3bcc182c2b592f04b3/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) | first version |  |
+| 31 August 2012 | [Regulatory Reform (Repeals) Act 2012](../../../act/public/2012/71-regulatory-reform-repeals-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5844d996eb59cc356188bcfad760f2a448b04c20/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb80227cd0f20ae1c88b534ab8121f555feecc06) |  |
+| 24 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/600f9427706c61d4d118f219a784cb473dd7e9a4/secondary-legislation/pco-drafted/1992/376-bank-of-new-zealand-savings-bank-limited-transfer-of-undertaking-order-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5c6fa917a9870acd467391e2ecd2802f5ce1e1a..5844d996eb59cc356188bcfad760f2a448b04c20) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f521b46ee26fe9e000affe0a825ac7eb52632f40/secondary-legislation/pco-drafted/2015/159-land-transport-management-amendment-act-2013-commencement-order-2015.md) | first version |  |
+| 29 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18bf7c60c560c6a2c8f9a2d73d014ff6b03c3370/secondary-legislation/pco-drafted/2015/159-land-transport-management-amendment-act-2013-commencement-order-2015.md) | first version |  |

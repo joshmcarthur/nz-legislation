@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3693df36050641cdc622dfec86ca9d8f21f21503/act/public/2016/77-land-transport-amendment-act-2016.md) | first version |  |
+| 7 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2752c25dbad1f282ca4d4c56f8289c486d4f22ee/act/public/2016/77-land-transport-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 November 2018: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7527357f6779bf399374b2ad153a9b3e2eef6969))
-- 7 November 2018: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82721e455a5e4e19f1fddcf47b742d973605a8d9))
+- 7 November 2018: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4699e1ed1fc3d5ea15b30059f83446ebbf01e3c))
+- 7 November 2018: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80b70bc98b06629d0c7516785f61ad882d819ea9))

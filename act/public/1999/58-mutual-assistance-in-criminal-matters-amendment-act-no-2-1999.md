@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07fd18894b58f307c1e371dbabf3f35eacd01611/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07fd18894b58f307c1e371dbabf3f35eacd01611) |  |
-| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e298c8c252722ed1d2443cd7516ccef8ab1055ab/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc08ddc26c5837e0a9f84cf0d5357df3d730a234..444a6aa6e83ac276491d84d38725757228fc785b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cd25a97a6dacbe9135b52ccd08bcb529c575061/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2cd25a97a6dacbe9135b52ccd08bcb529c575061) |  |
+| 20 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e385cb0312bcbcb42a6b3b5cfc3a1f150306eabb/act/public/1999/58-mutual-assistance-in-criminal-matters-amendment-act-no-2-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f92f07a9edbcb45b28a228c7db9fd497c2f7db63..473af34e78c7c562973a262c0683e3023ae06662) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95b4c75902795a6a997c27c329380238e1c1a392))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47a8e53077440c4817fa13a871a3e172cd4a545d))

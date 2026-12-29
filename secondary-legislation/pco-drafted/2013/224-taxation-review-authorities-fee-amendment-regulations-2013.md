@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8df072c130b688a8c87b822787f8818cbfe39387/secondary-legislation/pco-drafted/2013/224-taxation-review-authorities-fee-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/027cc540234ae2be1055f6902a263b363dd8a33e/secondary-legislation/pco-drafted/2013/224-taxation-review-authorities-fee-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a54349b066a18ccd39a80215834fd8dd9091cb08))
+- 1 July 2013: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a11739f9434bbbe4683f8082e66c3835d5d5cda))

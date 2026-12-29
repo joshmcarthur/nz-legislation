@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd20d95d98c06d5658b56c0d143f9753e9b3024f/secondary-legislation/pco-drafted/2021/59-climate-change-eligible-industrial-activities-amendment-regulations-2021.md) | first version |  |
+| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdbcf30f631fe449a9394fc3815ea45983e2d5dd/secondary-legislation/pco-drafted/2021/59-climate-change-eligible-industrial-activities-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 April 2021: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60af98f755d5b5490d15dea7396b35fa35992bc2))
+- 30 April 2021: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94fa4ad1df5bf1e1fd0ce62c4ee5a25c279923e8))

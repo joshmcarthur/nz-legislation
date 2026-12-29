@@ -1,6 +1,6 @@
 # Land and Income Tax Amendment Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe63eb9f0117c0bbb2c964fc945e08c0bcfcd9d0/22-land-and-income-tax-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/22-land-and-income-tax-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/36e0218b04becd4ac2d91595fd65dd5c11d8a33b/22-land-and-income-tax-amendment-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/22-land-and-income-tax-amendment-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/22/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6fbb5463f4830e46b1685b6843e19761004ceb77/act/public/1950/22-land-and-income-tax-amendment-act-1950.md) | first version |  |
+| 4 September 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c205f1113a7facd5bc31dbb55b1a5d3400bf7e3b/act/public/1950/22-land-and-income-tax-amendment-act-1950.md) | first version |  |

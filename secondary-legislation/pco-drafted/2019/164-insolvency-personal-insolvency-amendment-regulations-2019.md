@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5856a67dfbcedc5289f9b986610d62a7bc80249/secondary-legislation/pco-drafted/2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6082695d8128a8ff34bdc9432977ed44fd0d89af/secondary-legislation/pco-drafted/2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 March 2020: [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00d850562217faefeca330e12a5e7f1a216e9b9f))
+- 2 March 2020: [Insolvency (Personal Insolvency) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5265e8a26b079b292daf46ce367509ae861a3fb7))

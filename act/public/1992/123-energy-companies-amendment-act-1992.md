@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab5e47786eff89be5cf6a2ff68c2d96f14968844/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab5e47786eff89be5cf6a2ff68c2d96f14968844) |  |
-| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0642302eaef3a0a9ec73a174839dc8122262995/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf7b86373eb525b8336728b8b75be22d225762e5..17bfc12a4734d82baa81fb9fb4c371906bf0e3e2) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a96b88965179c647039a3e8014751dc0de330ee1/act/public/1992/123-energy-companies-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a96b88965179c647039a3e8014751dc0de330ee1) |  |
+| 17 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a694956f767ca5360566cf0890d127540e5b1af0/act/public/1992/123-energy-companies-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e387632e5ca3eea16116f26a593114f27cef0c3..d782d8d779cdb3c033fa14853974522cfe45ce10) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/545f3c3c66de23c9a8b32db63bc16f076d9835ba))
+- 3 September 2007: [Energy Companies Act 1992](../../../act/public/1992/56-energy-companies-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e3f2ae560cd0538e4c2248eec1e4132f6af26da))

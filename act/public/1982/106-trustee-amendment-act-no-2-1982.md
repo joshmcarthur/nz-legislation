@@ -1,6 +1,6 @@
 # Trustee Amendment Act (No 2) 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/122b4a409cb0a70f2fddba7cdfbb310f173e54bc/106-trustee-amendment-act-no-2-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/106-trustee-amendment-act-no-2-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/106/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec0efefb5795d7a86583e816795f6cc43e88ca32/106-trustee-amendment-act-no-2-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/106-trustee-amendment-act-no-2-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/106/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 106** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e327f314f2d2760e96274211983e52fd53dcc65/act/public/1982/106-trustee-amendment-act-no-2-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/718625ba411ee98469e80ff1440b2b5a5e6ba6e1/act/public/1982/106-trustee-amendment-act-no-2-1982.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Trustee Act 1956](../../../act/public/1956/61-trustee-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5948fab1cb07961611e364eb968a6fc7dd0fd7d7))

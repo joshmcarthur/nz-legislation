@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5aff140e4c30d719fcf1f141b975b296e594966/act/public/2019/70-land-transport-wheel-clamping-amendment-act-2019.md) | first version |  |
+| 21 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c85226baa00896ab1d3857ff8489c336e598461/act/public/2019/70-land-transport-wheel-clamping-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 January 2020: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/399d95a427dbeea0376e1b8ffb3035f137bef5d3))
+- 2 January 2020: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39790852632c01640333fca3ae46402a3ec878fc))

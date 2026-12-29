@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e7b80314c003154ef5cbcde31950730711e1287/act/public/2009/52-insolvency-amendment-act-2009.md) | first version |  |
+| 16 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b12b725de31408277a297f263a724dbe81312a2/act/public/2009/52-insolvency-amendment-act-2009.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 17 November 2009: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c4600005ec02e060f6856755ad3f57646b71ad4))
+- 17 November 2009: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03bfef6d80bb4ec2094fd8ab18da9f584c95844d))
+- 17 November 2009: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16fab37f11def1cbc566b042bab2057753083ff6))

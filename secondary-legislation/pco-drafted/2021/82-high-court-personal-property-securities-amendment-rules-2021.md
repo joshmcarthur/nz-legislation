@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45687dc05edfc6ef525dbf7a2e5b156407cd975b/secondary-legislation/pco-drafted/2021/82-high-court-personal-property-securities-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a90d4b1b7bd5fd39606974863f837b4c26260245/secondary-legislation/pco-drafted/2021/82-high-court-personal-property-securities-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2021: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd0e3e3d6883c04220e628068c4551410f4350f9))
+- 20 May 2021: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b580243f1ef8d1e4cf3ab544a8df129f441902aa))

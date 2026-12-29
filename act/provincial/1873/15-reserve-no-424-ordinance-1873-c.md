@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42fcc1add7e01d173ab7843213192e3a9a25f34c/act/provincial/1873/15-reserve-no-424-ordinance-1873-c.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03903a88b5b1d0e023d964f9c28b0e3918abc32d/act/provincial/1873/15-reserve-no-424-ordinance-1873-c.md) | first version |  |

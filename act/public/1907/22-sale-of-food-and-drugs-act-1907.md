@@ -1,6 +1,6 @@
 # Sale of Food and Drugs Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/022d7bd830755cafe49593ebcb82ca5415deb0fa/22-sale-of-food-and-drugs-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/22-sale-of-food-and-drugs-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ce38810042696411f256d207da7d3baf487cdb6f/22-sale-of-food-and-drugs-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/22-sale-of-food-and-drugs-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/22/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c069e4832588b4337dffcbed2b772770d8eea8d2/act/public/1907/22-sale-of-food-and-drugs-act-1907.md) | first version |  |
+| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/879892fa58f6b23040bd42aa1d87a8505d70415b/act/public/1907/22-sale-of-food-and-drugs-act-1907.md) | first version |  |

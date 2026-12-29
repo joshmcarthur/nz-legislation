@@ -1,6 +1,6 @@
 # Rabbit Nuisance Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c9f1e81858bba0d8dde51e279776e4ea0cf0edc5/161-rabbit-nuisance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/161-rabbit-nuisance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/161/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58d11ed3a99d2fe19f5ea5e54b6367a98735d1e9/161-rabbit-nuisance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/161-rabbit-nuisance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/161/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 161** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2e7e1c43b0f6eed8190ff9b597d1dc91530f6fe/act/public/1908/161-rabbit-nuisance-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1519b0e9983d1618c9720a6c6d1fd82ba47b40c4/act/public/1908/161-rabbit-nuisance-act-1908.md) | first version |  |

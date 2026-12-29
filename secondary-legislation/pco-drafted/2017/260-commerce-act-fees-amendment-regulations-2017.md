@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3424b70f086995d288ae9488d2f94ae9583ccd5a/secondary-legislation/pco-drafted/2017/260-commerce-act-fees-amendment-regulations-2017.md) | first version |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d4ac86c773949545f7ea33d9ff599aded2d1952/secondary-legislation/pco-drafted/2017/260-commerce-act-fees-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (2)
 
-- 25 August 2017: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4599f41e96fa0df098e2fc5410e814c461229e14))
-- 21 September 2017: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2992396eb89a10867be62d4df39ab5451508480))
+- 25 August 2017: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebf13b5688543b65c22a0c28219aa3c0d7bccbea))
+- 21 September 2017: [Commerce Act (Fees) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/356-commerce-act-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b986007707b7dbcd3ae489cd1d12a9f608c2539))

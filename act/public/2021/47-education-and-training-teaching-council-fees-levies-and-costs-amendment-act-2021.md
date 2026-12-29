@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/daf6de3f1fdd8490eca11cb8375c7c39eff1e496/act/public/2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md) | first version |  |
+| 19 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bbf73019518058ac14509405aa9028aed41d29c/act/public/2021/47-education-and-training-teaching-council-fees-levies-and-costs-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72e7504dda8585aff33da4a3a3cb79bc04081c20))
+- 20 November 2021: [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/163e7637f00e4da328e94b5b261ad466285831f8))

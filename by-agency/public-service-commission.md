@@ -15,14 +15,14 @@
 | [Plain Language Act 2022](../act/public/2022/54-plain-language-act-2022.md) | 2022 No 54 | 1 | 2022-10-21 | yes |
 | [Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md) | SL 2026/7 | 1 | 2026-02-16 | yes |
 | [Protected Disclosures (Protection of Whistleblowers) Act 2022](../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) | 2022 No 20 | 4 | 2026-07-01 | yes |
-| [Protected Disclosures Act 2000](../act/public/2000/7-protected-disclosures-act-2000.md) | 2000 No 7 | 1 | 2022-07-01 |  |
-| [Protected Disclosures Amendment Act 2009](../act/public/2009/11-protected-disclosures-amendment-act-2009.md) | 2009 No 11 | 1 | 2022-07-01 |  |
-| [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/32 | 1 | 2025-08-01 |  |
+| [Protected Disclosures Act 2000](../act/public/2000/7-protected-disclosures-act-2000.md) | 2000 No 7 | 9 | 2022-07-01 |  |
+| [Protected Disclosures Amendment Act 2009](../act/public/2009/11-protected-disclosures-amendment-act-2009.md) | 2009 No 11 | 2 | 2022-07-01 |  |
+| [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/32 | 2 | 2025-08-01 |  |
 | [Public Service (Border Executive Board) Order 2020](../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md) | LI 2020/307 | 1 | 2020-12-14 | yes |
 | [Public Service (Border Executive Board) Order 2025](../secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md) | SL 2025/268 | 1 | 2025-11-24 | yes |
 | [Public Service (Charter School Agency) Order 2024](../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md) | SL 2024/71 | 1 | 2024-05-27 | yes |
 | [Public Service (Chief Executive for Digital Government) Order 2026](../secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md) | SL 2026/200 | 1 | 2026-06-29 | yes |
-| [Public Service (Chief Executive for School Property) Order 2024](../secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) | SL 2024/226 | 1 | 2026-10-01 |  |
+| [Public Service (Chief Executive for School Property) Order 2024](../secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) | SL 2024/226 | 2 | 2026-10-01 |  |
 | [Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024](../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md) | SL 2024/194 | 1 | 2024-09-23 | yes |
 | [Public Service (Chief Executive, Cyclone Recovery) Order 2023](../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md) | SL 2023/25 | 1 | 2023-03-13 | yes |
 | [Public Service (Climate Change Chief Executives Board) Order 2022](../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md) | SL 2022/197 | 1 | 2022-06-27 | yes |
@@ -49,8 +49,8 @@
 | [Public Service Amendment Act 2026](../act/public/2026/23-public-service-amendment-act-2026.md) | 2026 No 23 | 2 | 2026-06-02 | yes |
 | [Redress System for Abuse in Care Act 2026](../act/public/2026/35-redress-system-for-abuse-in-care-act-2026.md) | 2026 No 35 | 2 | 2026-06-30 | yes |
 | [Responding to Abuse in Care Legislation Amendment Act 2025](../act/public/2025/57-responding-to-abuse-in-care-legislation-amendment-act-2025.md) | 2025 No 57 | 2 | 2025-10-24 | yes |
-| [State Sector (Employees of Boards of Waihopai School and Ruru Special School) Order 2006](../secondary-legislation/pco-drafted/2006/307-state-sector-employees-of-boards-of-waihopai-school-and-ruru-special-school.md) | SR 2006/307 | 1 | 2020-08-07 |  |
-| [State Sector (Incorporated Societies) Order 1990](../secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) | SR 1990/325 | 1 | 2020-08-07 |  |
+| [State Sector (Employees of Boards of Waihopai School and Ruru Special School) Order 2006](../secondary-legislation/pco-drafted/2006/307-state-sector-employees-of-boards-of-waihopai-school-and-ruru-special-school.md) | SR 2006/307 | 4 | 2020-08-07 |  |
+| [State Sector (Incorporated Societies) Order 1990](../secondary-legislation/pco-drafted/1990/325-state-sector-incorporated-societies-order-1990.md) | SR 1990/325 | 2 | 2020-08-07 |  |
 | [State Sector (Ministry for Primary Industries) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/255-state-sector-ministry-for-primary-industries-amendment-order-2013.md) | SR 2013/255 | 1 | 2013-06-10 | yes |
 | [State Sector (Ministry for Primary Industries) Amendment Order 2016](../secondary-legislation/pco-drafted/2016/123-state-sector-ministry-for-primary-industries-amendment-order-2016.md) | LI 2016/123 | 1 | 2016-06-07 | yes |
 | [State Sector (Ministry for Primary Industries) Order 2012](../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) | SR 2012/54 | 4 | 2020-08-07 | yes |

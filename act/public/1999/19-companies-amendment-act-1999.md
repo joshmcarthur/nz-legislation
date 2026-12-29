@@ -10,10 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Volunteers Employment Protection Amendment Act 2004](../../../act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d2baafcee02177190e1fd10611cd3879cfff07/act/public/1999/19-companies-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89d2baafcee02177190e1fd10611cd3879cfff07) |  |
-| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13f0e197a0e2c8551cfc343bfbc67f03fcc2558b/act/public/1999/19-companies-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1cfcd297fe78b647579664d0da173dc41ce22709..5f25a10a8b7821fda15beeb0c92d257d1b8bf0b4) |
+| 3 September 2007 | [Volunteers Employment Protection Amendment Act 2004](../../../act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe755180334506f1f1eaab3d86a3cc501b3e00b4/act/public/1999/19-companies-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe755180334506f1f1eaab3d86a3cc501b3e00b4) |  |
+| 26 April 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8deb366de1315b5ba2cf10a9177da0dd9820c942/act/public/1999/19-companies-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f5d3e534d6c15327d7a7b398485186164200825..fd27382812e6e99532a9707ed002607d154a18ce) |
 
-## What this law changed (2)
+## What this law changed (3)
 
-- 3 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea22c294aad32440b298590bc280a42754eaefd0))
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df025050c1bc899f9ae2ecfd7704eb36e8d9fd97))
+- 3 September 2007: [Volunteers Employment Protection Act 1973](../../../act/public/1973/25-volunteers-employment-protection-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2b406f99ec5743f1cd103ffd7f654d4ceba6e12))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/271d2030abc19b026377413cf9363bf65eb5b8bb))

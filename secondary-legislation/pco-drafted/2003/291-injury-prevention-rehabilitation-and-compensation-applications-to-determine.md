@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d1d559e1500d19d3b48731adf838560621b65ff/secondary-legislation/pco-drafted/2003/291-injury-prevention-rehabilitation-and-compensation-applications-to-determine.md) | first version |  |
+| 24 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f1c39c5c2b7178f02077584f5b743896f701998/secondary-legislation/pco-drafted/2003/291-injury-prevention-rehabilitation-and-compensation-applications-to-determine.md) | first version |  |

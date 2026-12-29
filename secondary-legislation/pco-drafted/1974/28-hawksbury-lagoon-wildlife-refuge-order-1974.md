@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44dae9924851f8bbc7ca341f6dd6312e7bffce1b/secondary-legislation/pco-drafted/1974/28-hawksbury-lagoon-wildlife-refuge-order-1974.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76a28d1792c8f4f66408d8da8e0c40d333dd94f2/secondary-legislation/pco-drafted/1974/28-hawksbury-lagoon-wildlife-refuge-order-1974.md) | first version |  |

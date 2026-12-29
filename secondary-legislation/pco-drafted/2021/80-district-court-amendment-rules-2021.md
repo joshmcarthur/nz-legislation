@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf293a32fa9816a9dfa4de291a60e8ddd7254587/secondary-legislation/pco-drafted/2021/80-district-court-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f19fbe0e94e533a328c6ae218d84a704b6c7b95a/secondary-legislation/pco-drafted/2021/80-district-court-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 May 2021: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8af4736e69302ff1980892b06ed752364d128654))
-- 1 April 2022: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80fb55c59e41491dd57cf2fd27bc114f3070191b))
+- 20 May 2021: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/853e96afa7c770d4ef8f9a1c8473546bca565865))
+- 1 April 2022: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92a8a2108efddca34c129f74cb0c1000e0d1bf44))

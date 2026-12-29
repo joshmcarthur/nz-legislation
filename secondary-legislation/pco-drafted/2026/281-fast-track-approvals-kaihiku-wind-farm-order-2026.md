@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/999f90ccd7e23799eaaa109e9149e9f14cf2452f/secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38aaefab8b26e417fa9da4343edb60278d4e0d19/secondary-legislation/pco-drafted/2026/281-fast-track-approvals-kaihiku-wind-farm-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1342956ef0335ace4b19466bc2e16180760556ca))
+- 25 September 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b805cd670363ab98f13ec015fce21557e0c0e2fa))

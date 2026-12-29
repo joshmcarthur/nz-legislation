@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/923da666ab5882b5b7a645cac5c40972277fdb9c/secondary-legislation/pco-drafted/2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md) | first version |  |
+| 12 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6cbf3aa8e56d436905b7109b070b86ba38c3b0a/secondary-legislation/pco-drafted/2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 July 2019: [Education (Pastoral Care of International Students) Code of Practice 2016](../../../secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07361f3dfa687d7dfd743ac64390df55bd57c7ba))

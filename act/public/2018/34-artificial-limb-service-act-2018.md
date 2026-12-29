@@ -8,9 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c07114a0f7a65e48054e36db38908e286788f4ce/act/public/2018/34-artificial-limb-service-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c07114a0f7a65e48054e36db38908e286788f4ce) |  |
-| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58d220280a3f4c0a724e2b6d0858d2adc30a7f42/act/public/2018/34-artificial-limb-service-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d04d7028770f9c9f25a38bb5ab315dabe425233..ce1d456d7692a32fdcfea9fd463acf383a0869ce) |
+| 1 July 2022 | [Healthy Futures (Pae Ora) Act 2022](../../../act/public/2022/30-pae-ora-healthy-futures-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d4298d15f4f094ee9fff95daf0b2ad667a5d4aa/act/public/2018/34-artificial-limb-service-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4298d15f4f094ee9fff95daf0b2ad667a5d4aa) |  |
+| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ced35a0dc2460f31d6cd63a00b376e8e17a37aec/act/public/2018/34-artificial-limb-service-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cd75cfde8506560c80b50f8f51c82b41bffb58d6..e3fd7db6e86ec7da40404d45bd3169e41c159f8b) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 26 November 2018: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f28a5517fd91266149c67de1a9dc1c47b607f793))
+- 26 November 2018: [Public Bodies Contracts Act 1959](../../../act/public/1959/98-public-bodies-contracts-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72040be1ea99321739449e622570e332f68a3ade))
+- 26 November 2018: [Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990](../../../act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d996ce3d5d7b4d5e21cd4b41d9109800c924e13a))

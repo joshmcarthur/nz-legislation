@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c81456c08bb74ae091173aa74ea44baa3058491/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 12 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60d241610ac48e6e1c7cd4d6c793dc6afff1ca33/secondary-legislation/pco-drafted/2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
 
 ## What this law changed (2)
 
-- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa37ed2287e6a18d1edb7668bc7989b4451a2ad6))
-- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1493c990890f8346c5eb7daed984943204b13b00))
+- 12 December 2013: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b8d680cf7dea7ef90b4906b1b88a9754fc76bde))
+- 1 January 2014: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d53fa9d2a230cd6ff2fd89209035abd28db3461))

@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8a3170f856d0b1b2a705eb289522c5cdcf3181a/secondary-legislation/pco-drafted/2014/67-community-work-centre-wilson-street-whanganui-notice-2014.md) | first version |  |
+| 3 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2f1dbe973e6fba2896d531788cd3fac89785941/secondary-legislation/pco-drafted/2014/67-community-work-centre-wilson-street-whanganui-notice-2014.md) | first version |  |
+
+## What this law changed (1)
+
+- 2 April 2014: [Community Work Centre (Wilson Street (Wanganui)) Notice 2006](../../../secondary-legislation/pco-drafted/2006/140-community-work-centre-wilson-street-wanganui-notice-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ca6f1d7a43c7448719ea98f04c75d7c2b929ab3))

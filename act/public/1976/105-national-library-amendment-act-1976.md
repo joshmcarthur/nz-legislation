@@ -1,6 +1,6 @@
 # National Library Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53c2674d061136eca6afb6f34ca1e2d3d190ff90/105-national-library-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/105-national-library-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a5f7b578181d84a9b53e0897070c867457aba7c5/105-national-library-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/105-national-library-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/105/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 105** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36ec2fa73d9b3b93c8d8713365cdf0e5985f5876/act/public/1976/105-national-library-amendment-act-1976.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/437ceb150664045594c86792817f58ea9ab07ae9/act/public/1976/105-national-library-amendment-act-1976.md) | first version |  |

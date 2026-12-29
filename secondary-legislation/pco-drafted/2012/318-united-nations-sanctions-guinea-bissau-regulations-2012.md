@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88b4f74558a420a4047846c577c679aaab56d609/secondary-legislation/pco-drafted/2012/318-united-nations-sanctions-guinea-bissau-regulations-2012.md) | first version |  |
+| 23 October 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dfd8bafbd9d00c3b0f97ffcb85ee990e35de48a/secondary-legislation/pco-drafted/2012/318-united-nations-sanctions-guinea-bissau-regulations-2012.md) | first version |  |

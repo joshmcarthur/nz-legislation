@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84c99ba30e3710ca63bf2721f5c53977606135fa/secondary-legislation/pco-drafted/1998/116-penal-institutions-invercargill-prison-notice-1998.md) | first version |  |
+| 5 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38c66dbfa39e7bbd34450b6b64f3a38bbff1dc46/secondary-legislation/pco-drafted/1998/116-penal-institutions-invercargill-prison-notice-1998.md) | first version |  |

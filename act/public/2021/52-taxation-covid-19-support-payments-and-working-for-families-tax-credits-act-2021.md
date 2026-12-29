@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51011a67684812a37901cb3fac36eb116ee6659e/act/public/2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md) | first version |  |
+| 25 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fcc87e6ae738fb4699272d6351db5b2cec30f8a/act/public/2021/52-taxation-covid-19-support-payments-and-working-for-families-tax-credits-act-2021.md) | first version |  |
 
 ## What this law changed (3)
 
-- 25 November 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1cc101000eb6e83fa27025b2c3f7dacadad4a1f))
-- 25 November 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eed9128be2d15650b350496da63fb54903d99cee))
-- 1 April 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/953ecd88c990ca61d028a4cd01e6352d0b604019))
+- 25 November 2021: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b404c32d189a2de22818850bdac6e7a08c2b08a6))
+- 25 November 2021: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98f0a8b69d2722c20a8b5007fb50b68d1a16ef0f))
+- 1 April 2022: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acee3c5c8c1862a55f1d6f25b9254689a3ee222b))

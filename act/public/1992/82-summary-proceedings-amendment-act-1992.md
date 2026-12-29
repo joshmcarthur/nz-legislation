@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f4a81e083c129d386f8f364a0a7a2e1c50ec657/act/public/1992/82-summary-proceedings-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f4a81e083c129d386f8f364a0a7a2e1c50ec657) |  |
-| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24b8ee1198b47508c661f6ce2e3c20accc057452/act/public/1992/82-summary-proceedings-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7a4d32cf4f88f21497df39d215b35f710d0d2bb..6e7985db40eeffa18d35e6be8404865d7a452d87) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dc17682f580bae687b80e6ca51a1ab53b5d5b85/act/public/1992/82-summary-proceedings-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0dc17682f580bae687b80e6ca51a1ab53b5d5b85) |  |
+| 18 August 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d031899cca31c3e8e6f73538281fd8a5d225745d/act/public/1992/82-summary-proceedings-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4d55537cffa15be3a21f6beb7de8ec8bf944818..73e4165a0dface2e61f10c80e526e5ee9b9d9471) |

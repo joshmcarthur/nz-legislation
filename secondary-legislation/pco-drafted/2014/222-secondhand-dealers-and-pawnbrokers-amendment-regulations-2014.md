@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d744629eda5c061af721dc6cefd43613ae640e83/secondary-legislation/pco-drafted/2014/222-secondhand-dealers-and-pawnbrokers-amendment-regulations-2014.md) | first version |  |
+| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f092dfef7fe3182cefa329c30dae3223ca6f073e/secondary-legislation/pco-drafted/2014/222-secondhand-dealers-and-pawnbrokers-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2014: [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e227cf0ff81585adbc19d48418fbb40189fde71))
+- 1 August 2014: [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb7484fb4d7f18e3801487077fcfc280593175fd))

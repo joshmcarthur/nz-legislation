@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/658de454e0d2183bf10c75b59e0828ca3ff270bb/secondary-legislation/pco-drafted/2026/317-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19654f8f2fecaed26304fb544b2421ff4f4e44db/secondary-legislation/pco-drafted/2026/317-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | first version |  |

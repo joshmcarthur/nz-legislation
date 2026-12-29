@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0a0fc6f8309ed1ea93c9ff6565b779196ca5df5/secondary-legislation/pco-drafted/2026/9-infrastructure-funding-and-financing-monitor-and-recommender-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f25e2fc11fe0a3b78a254f7c0f55cd6243230f3/secondary-legislation/pco-drafted/2026/9-infrastructure-funding-and-financing-monitor-and-recommender-order-2026.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 July 2026: [Infrastructure Funding and Financing (Monitor and Recommender) Order 2020](../../../secondary-legislation/pco-drafted/2020/191-infrastructure-funding-and-financing-monitor-and-recommender-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33449369fc22eb00917003fd791fe45140f09f78))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c58b27027b2ea27e157cd091f9709ef4deda4457/act/local/1892/1-wanganui-hospital-board-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c58b27027b2ea27e157cd091f9709ef4deda4457) |  |
-| 8 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e948f77df8e6f2bb3b20584df88bfaa9c1b58661/act/local/1892/1-wanganui-hospital-board-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ff417adb852ddd138f0e4718b8557c5d458901b..08922f6248f6706d5277e405ca626ccbe33644dc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/55e2709e91ec2060cb2d4f78c9e19447741d0469/act/local/1892/1-wanganui-hospital-board-vesting-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/55e2709e91ec2060cb2d4f78c9e19447741d0469) |  |
+| 8 August 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cb8882c7e415e9d95b9aebed34acc0b0c87c832/act/local/1892/1-wanganui-hospital-board-vesting-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60336e414028eab38674a55b40c3b55687c07bf5..65899ce47b4ecbcf74a77641924fb0a49419a42e) |

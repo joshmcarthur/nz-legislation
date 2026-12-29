@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3d3fd79b63a089ffb630d7dd49245188d00db95/act/local/1928/10-timaru-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c3d3fd79b63a089ffb630d7dd49245188d00db95) |  |
-| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d6eac8fa22de1083392a180aa8def3e5038669b/act/local/1928/10-timaru-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1ee644b994475ddc00c0596824ccef709e0270d..6f2dc076674102c939337f47a81ecf69982124a0) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8013657bdaaf06ca8e943d54dfeba4fc88349f0e/act/local/1928/10-timaru-borough-empowering-act-1928.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8013657bdaaf06ca8e943d54dfeba4fc88349f0e) |  |
+| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21773d47d9e11d45fd6c3a643d1fd7bd5e363018/act/local/1928/10-timaru-borough-empowering-act-1928.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41e06a4ed3a3ddd615ea02877bf2792dc021ede8..8c1fad34616543a96c3ff2ee412737fac3f7a292) |

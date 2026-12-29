@@ -1,6 +1,6 @@
 # Statutory Land Charges Registration Amendment Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/025aef94448eda7a661a5882bfab7be249ce2b3e/133-statutory-land-charges-registration-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/133-statutory-land-charges-registration-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/133/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a16d1f919d73bc3f9de81f87e5a899c2ef12dc5/133-statutory-land-charges-registration-amendment-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/133-statutory-land-charges-registration-amendment-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/133/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 133** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/757c2eaac1396720692f1fcd73fbaa5373ae72af/act/public/1971/133-statutory-land-charges-registration-amendment-act-1971.md) | first version |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f0d5c659ce67930f9a2b08e155665285ce5da72/act/public/1971/133-statutory-land-charges-registration-amendment-act-1971.md) | first version |  |

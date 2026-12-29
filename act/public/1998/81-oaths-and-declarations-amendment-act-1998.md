@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ed6afb3c0da0ce546d7a7dd031ec83d144701c/act/public/1998/81-oaths-and-declarations-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66ed6afb3c0da0ce546d7a7dd031ec83d144701c) |  |
-| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b67d1f777e39d1c3da2f3efa64ffcdf51931d5a/act/public/1998/81-oaths-and-declarations-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1a7b0550250ff6dc25974591b02af1a6ceae46e7..729ec6e000669aa7533f455bc74db31f9235fbdf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8051d35cf51bce40a9cefa64c1bb953123980b9/act/public/1998/81-oaths-and-declarations-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8051d35cf51bce40a9cefa64c1bb953123980b9) |  |
+| 30 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8e2bd33fe31daeabd2861076a0cd11b7a0a3c80/act/public/1998/81-oaths-and-declarations-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/462f0b219f8d77f687112d708a3368c9f739306d..59fe1df9039fdd9f45cea6f1d91b20ffb25e6c22) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6139dd00966ca65d81479036d4efaa3b236699c0))
+- 3 September 2007: [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38f777497428f0ab0594d787b1c97d8b149f3089))

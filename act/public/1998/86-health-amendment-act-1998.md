@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [New Zealand Public Health and Disability Act 2000](../../../act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b789c5a1724387f591c3e487d8120d221503699a/act/public/1998/86-health-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b789c5a1724387f591c3e487d8120d221503699a) |  |
-| 2 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc255e0adffcd5684f514263858e862a1cf5dc3d/act/public/1998/86-health-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/187d1641723fb12c48cd605ba5999d724689d75b..5b422dbeed835b1a57ba5ceb3f3c0ee933028c33) |
+| 3 September 2007 | [New Zealand Public Health and Disability Act 2000](../../../act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e4605d0a65e06a9a7025ad92a5aea955047ad30/act/public/1998/86-health-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e4605d0a65e06a9a7025ad92a5aea955047ad30) |  |
+| 2 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad15d3202fc78df4ada8a447b894ebae24c3b400/act/public/1998/86-health-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8067efa2e37d9de3a7d00151a3f787416a35d3a6..19e7685f8831ab3903196514fbb502a8f13760f5) |
 
 ## What this law changed (4)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/656d915792721c20e36a6754b2cbbb67e8ee4123))
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))
-- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/002a3dc4f21abe3767a367670fe0502355747c40))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6ca6ea6f975ee1967be6ff33517a5ab8f495ef))
+- 3 September 2007: [Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db2d49081c619c7453bb6edf48283701dad57552))

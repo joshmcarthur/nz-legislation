@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb2a89ca3d34788f2d7ff8970c415ac4af3e8fd6/secondary-legislation/pco-drafted/2021/322-teaching-council-amendment-rules-2021.md) | first version |  |
+| 12 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c6f2bec7d115d8f972fe6a35331779ce8db7eff/secondary-legislation/pco-drafted/2021/322-teaching-council-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 October 2021: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c667b593b83bf47d10780201c50686c920b95a73))
+- 22 October 2021: [Teaching Council Rules 2016](../../../secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09afa491f41a7cb5a5eea1a7acbcfa9438e6c346))

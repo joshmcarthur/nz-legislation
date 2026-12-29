@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/216a56e9e4257fbcb18342aaf39255075cfc8ce8/act/public/2015/54-telecommunications-development-levy-amendment-act-2015.md) | first version |  |
+| 27 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/075073477f443660f99f5d6f38438a31e2fc0af2/act/public/2015/54-telecommunications-development-levy-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2015: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de932511cbe1001cf7333b2e4d3bceb8c9742332))
+- 28 May 2015: [Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40c0eeea6cef46138ca918b521ef37158a5ae6c7))

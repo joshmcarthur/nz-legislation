@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/964b2c35e247df46f910bc8b6ef99def7a766a67/secondary-legislation/pco-drafted/1992/101-the-new-zealand-general-service-medal-1992.md) | first version |  |
+| 4 August 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e038eeb67a241ec217eadee1c7bd6a41285b1d0/secondary-legislation/pco-drafted/1992/101-the-new-zealand-general-service-medal-1992.md) | first version |  |

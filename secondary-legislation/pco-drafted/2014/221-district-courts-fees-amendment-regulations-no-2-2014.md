@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fee60cb4e83697d419817ae7a76fbbd9f3fd0327/secondary-legislation/pco-drafted/2014/221-district-courts-fees-amendment-regulations-no-2-2014.md) | first version |  |
+| 3 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccecdafdd395e187a5f5276a2b712e24ff641639/secondary-legislation/pco-drafted/2014/221-district-courts-fees-amendment-regulations-no-2-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2014: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb0f1f47900ef0e22b30b8d3b916e4961ab6f838))
+- 1 August 2014: [District Courts Fees Regulations 2009](../../../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0f5070c2260eea96d4346bb38af14d1901cfc40))

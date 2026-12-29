@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14e0f761e53ab898597045ceb43621b23c025778/secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 14 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f373cb795a081d4b96d847f3eeb33d55053d5696/secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md) | first version |  |
+
+## What this law changed (2)
+
+- 29 February 2008: [Securities Act 1978](../../../act/public/1978/103-securities-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75b1f22bc5108ea2fe43e768ccf1e8745834ec5c))
+- 29 February 2008: [Securities Amendment Act 2006](../../../act/public/2006/46-securities-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e67feeaec8cdb4469ee2d416de0c71119568ad3))

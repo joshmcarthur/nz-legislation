@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/919dd295f6a6cc5839348ac653fbb5d2d44a5e2c/secondary-legislation/pco-drafted/2020/200-new-zealand-business-number-maori-entity-identifier-order-2020.md) | first version |  |
+| 10 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4221d92341e6b4e21cf7f7619fe0bfe1677d3101/secondary-legislation/pco-drafted/2020/200-new-zealand-business-number-maori-entity-identifier-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2020: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c214749815449538e1add3336be78d7605e73b8e))
+- 14 September 2020: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9c44212be7b3c114f88aa623259a6745fcb10e2))

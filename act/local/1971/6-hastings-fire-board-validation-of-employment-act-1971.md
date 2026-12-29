@@ -4,8 +4,9 @@
 
 **1971 No 6** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7ee86d0cd01d5ae904ba9ff48c95916b9f99d9/act/local/1971/6-hastings-fire-board-validation-of-employment-act-1971.md) | first version |  |
+| 26 September 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b906e0e3758c40c81984e23a4b8cd40803beb173/act/local/1971/6-hastings-fire-board-validation-of-employment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b906e0e3758c40c81984e23a4b8cd40803beb173) |  |
+| 25 September 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75a709657e12fbf0c0e972f5deefab344e5c9a2a/act/local/1971/6-hastings-fire-board-validation-of-employment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/455a018c8ef83f751d0f945b03505b9456a2184e..321e32cc07e58fccfbc7c6a9a358b73b7da444e9) |

@@ -1,6 +1,6 @@
 # Births and Deaths Registration Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8e4349911f2e886f1653f393a0bacba34cba7119/61-births-and-deaths-registration-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/61-births-and-deaths-registration-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf5befac9edd3c06cfbf36cb6cd3f03080b4e0db/61-births-and-deaths-registration-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/61-births-and-deaths-registration-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/61/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3880d343acb1f693bfba7f1bfa28c6952d5887/act/public/1982/61-births-and-deaths-registration-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/924b8787a1d8c22a80e63e4375474105668704c2/act/public/1982/61-births-and-deaths-registration-amendment-act-1982.md) | first version |  |

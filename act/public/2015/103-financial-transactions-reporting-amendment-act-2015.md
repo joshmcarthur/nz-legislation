@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13a683ba403d7f7766f1684cccf4067dd3967317/act/public/2015/103-financial-transactions-reporting-amendment-act-2015.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94804447c977ce4c1d3fe5bea8804f18a1812154/act/public/2015/103-financial-transactions-reporting-amendment-act-2015.md) | first version |  |
+
+## What this law changed (1)
+
+- 7 November 2015: [Financial Transactions Reporting Act 1996](../../../act/public/1996/9-financial-transactions-reporting-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b28cf8c55d8e8eb9d9816463837c4ed3f3b0270))

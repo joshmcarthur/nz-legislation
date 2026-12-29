@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e64ee56deb1cfa6f8ca43bf24fd5c3fdd3b2528/secondary-legislation/pco-drafted/2011/322-defence-amendment-regulations-2011.md) | first version |  |
+| 19 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9736de4bcf58083a72efea14d95e8d89aafdae/secondary-legislation/pco-drafted/2011/322-defence-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 October 2011: [Defence Regulations 1990](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/774f72c087c703788d5e7e0e8388bad494cf0f72))
+- 20 October 2011: [Defence Regulations 1990](../../../secondary-legislation/pco-drafted/1990/78-defence-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/666631628d83635ad68f537b09ebd38310db895e))

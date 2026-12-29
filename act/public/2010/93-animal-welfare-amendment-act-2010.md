@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25c4eaf3cdd7adb4b0cfa5bfb1c40adb44e22750/act/public/2010/93-animal-welfare-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12f60ad2853a61423a44effae7f47082e176ed97/act/public/2010/93-animal-welfare-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 July 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/198e63b586e05b75e6e7ab3bd5f3ab208ec7a424))
-- 7 July 2010: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90faa4ad9f9e6e99f40407cc5d87f6e9306145b5))
+- 7 July 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb50afe07bd01dd6937049029dd86e570cf5552d))
+- 7 July 2010: [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8f9d1f6e40953e9654f2cf5a394153fdd644e56))

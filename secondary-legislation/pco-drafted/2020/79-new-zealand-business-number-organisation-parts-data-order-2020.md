@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26905eae736edd167b62abc18908c22045137313/secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md) | first version |  |
+| 11 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f1df6cabd4a659da8fb7658a6ddc98e0b043e87/secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 May 2020: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa1d635944c8c0e676273dedd60d13f5289b558))
+- 12 May 2020: [New Zealand Business Number Act 2016](../../../act/public/2016/16-new-zealand-business-number-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/132477b002ee292bb9400e3d07d567f185c27a95))

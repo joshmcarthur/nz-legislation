@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b096ce2c4383c64177233a3f47069efa42de6156/secondary-legislation/pco-drafted/2026/4-immigration-certificate-warrant-and-other-forms-amendment-regulations-2026.md) | first version |  |
+| 2 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/027bbb713b56e04ece89f2451e3900d9f45c446b/secondary-legislation/pco-drafted/2026/4-immigration-certificate-warrant-and-other-forms-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 27 February 2026: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7da3bff3bcb7bd144eb32354805b580bafc9fee))
+- 27 February 2026: [Immigration (Certificate, Warrant, and Other Forms) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/239-immigration-certificate-and-warrant-forms-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e364927ce14ac9974cf121737a46df996a0da66d))

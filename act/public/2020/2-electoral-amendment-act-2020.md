@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8340f9779220f4904a577a7f9311adb02d130bf5/act/public/2020/2-electoral-amendment-act-2020.md) | first version |  |
+| 10 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14a9819de52b92ec86adc2aa4ce73bd69efab84d/act/public/2020/2-electoral-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (2)
 
-- 11 March 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6b62b39d62f45f09cac4a8423489ea319853c24))
-- 11 March 2020: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d16d71d1e08f2b35bbde5afb21e8a414e4a6fb58))
+- 11 March 2020: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15ac1e8f9123e4e0e8802e57ffc0da4e232ba855))
+- 11 March 2020: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f534bf683ef57cc586f1a4fd235397562daface3))

@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d297432893cd4c9887ee6c4aa687c68e1560a148/act/public/2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md) | first version |  |
+| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b35de61170f51f534c931610a4411e8e415e3cf6/act/public/2018/37-remuneration-authority-members-of-parliament-remuneration-amendment-act-2018.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 29 September 2018: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff42a5287aa225099c9c5a6eaf56e8383daffe15))
+- 29 September 2018: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3562569a5871a305bf6bb4c712f63733448ba3a6))
+- 29 September 2018: [Members of Parliament (Remuneration and Services) Act 2013](../../../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e1b1891988b24a14f9aa9301eee9e4c54e996f7))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f5475c55099fa5d0af0c5c886e4f1f454e0177d/secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6abe4d035482bd2a1945bc5a621a363b61c22e54/secondary-legislation/pco-drafted/2011/316-immigration-act-2009-commencement-order-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 October 2011: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24680062ed45cbeb928667296855e83c91047439))
+- 20 October 2011: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e01c0629f11fb561c4fbb728f66710a754aaba1))

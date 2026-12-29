@@ -1,6 +1,6 @@
 # Church of England Trusts Amendment Act 1960
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a13d92185b917061d739711d7e721935e42e657/2-church-of-england-trusts-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1960/2-church-of-england-trusts-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/private/1960/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/042920fc9b52484a7882389a6e5d369398672ae1/2-church-of-england-trusts-amendment-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1960/2-church-of-england-trusts-amendment-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/private/1960/2/en/latest/) · [All legislation](../../../README.md)
 
 **1960 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e344b264e5eee66f4e77e6abd3dcff127b0c607e/act/private/1960/2-church-of-england-trusts-amendment-act-1960.md) | first version |  |
+| 2 September 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a648ddb014d43f8e2846e83a437cf0311ef1d85/act/private/1960/2-church-of-england-trusts-amendment-act-1960.md) | first version |  |

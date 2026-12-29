@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e88d06a646b93064466c3b0093b94e8c06f17553/act/public/2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/575ff6108da26ce846ccb8fe292faecb582f4bdf/act/public/2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Sugar Loaf Islands Marine Protected Area Act 1991](../../../act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e98ca8206e8a97ce9102d4597c5c37dc3aa1c97b))
+- 25 February 2012: [Sugar Loaf Islands Marine Protected Area Act 1991](../../../act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4357ec583f956bc0730d12829a20d904599d422))

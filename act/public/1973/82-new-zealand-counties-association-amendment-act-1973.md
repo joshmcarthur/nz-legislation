@@ -1,6 +1,6 @@
 # New Zealand Counties Association Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/33417501f4cf90bbdbb46475fb0a65ef98d450d6/82-new-zealand-counties-association-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/82-new-zealand-counties-association-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/82/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f9479316a19ffc8604b2ddec23a9d5a3a7eb8860/82-new-zealand-counties-association-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/82-new-zealand-counties-association-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/82/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 82** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e176b08b6b7919b7a805d455fdfa95cbd6a70d2/act/public/1973/82-new-zealand-counties-association-amendment-act-1973.md) | first version |  |
+| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88e011b172db4841626893ab0e7f2f84e06ec1f0/act/public/1973/82-new-zealand-counties-association-amendment-act-1973.md) | first version |  |

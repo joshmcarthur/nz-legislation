@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20932e5d5cb8a4914a094d263f585164b0f297d7/secondary-legislation/pco-drafted/2000/17-mental-health-forms-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e0455122bde6f7f074d9ada50107912daf65c9a/secondary-legislation/pco-drafted/2000/17-mental-health-forms-amendment-regulations-2000.md) | first version |  |

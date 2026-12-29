@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ecc4db4abf49c0799347c815d17e406bddf308c/act/public/1963/15-tokelau-islands-amendment-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0ecc4db4abf49c0799347c815d17e406bddf308c) |  |
-| 2 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/979936d7e5ab1823ea0ae503ba9afafa39d0d0a7/act/public/1963/15-tokelau-islands-amendment-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2e901ba70716aa263e2925730cf51d60e1615e14..b4e48777829d2415a94fc598538c6b60d485bf34) |
+| 3 September 2007 | [Tokelau Amendment Act 1976](../../../act/public/1976/122-tokelau-amendment-act-1976.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/adb7f4818ef8821ae0a56d01fe46fd5bb9784baa/act/public/1963/15-tokelau-islands-amendment-act-1963.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/adb7f4818ef8821ae0a56d01fe46fd5bb9784baa) |  |
+| 2 October 1963 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bc690b1a4a50a7e4cacd2b726561f0c7a6aa4c7/act/public/1963/15-tokelau-islands-amendment-act-1963.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b123d6625cfa9174a5ce3f2437948a23f5a44a63..7b30aba6b184eeb22d44dc2b89f293767f25983c) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de8e1b0835053370509f9eb8a4ff1802ecede8ee/secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md) | first version |  |
+| 16 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6113bd5aa62799333712b281b4623d479850efc5/secondary-legislation/pco-drafted/2022/139-public-service-ministry-for-disabled-people-order-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a75a91686cf4a6b4b00872d17170a4ea51595475))
+- 1 July 2022: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d7b4460b8e072ea81c9d480514033fba0304fef))

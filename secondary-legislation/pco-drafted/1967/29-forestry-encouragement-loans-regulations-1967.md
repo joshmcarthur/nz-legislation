@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2a2c57261ad7aa641d14108a0f06e3ecf51487d/secondary-legislation/pco-drafted/1967/29-forestry-encouragement-loans-regulations-1967.md) | first version |  |
+| 1 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/618c81d3f2fdeb619bb02ee4705600a56bc4e2ab/secondary-legislation/pco-drafted/1967/29-forestry-encouragement-loans-regulations-1967.md) | first version |  |

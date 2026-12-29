@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00ca989a11d6dc98956a8c7386b1977ec7fc5d8a/secondary-legislation/pco-drafted/2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md) | first version |  |
+| 18 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67c6fc484a6ac1c7024f7d1989ec114ef1b782ad/secondary-legislation/pco-drafted/2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2019: [National Civil Defence Emergency Management Plan Order 2015](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/519fbbea48ef6d59f7dbbc9a98605078d0e1e7cc))
+- 1 December 2019: [National Civil Defence Emergency Management Plan Order 2015](../../../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/40bb47cdd577798b669d8964a19065c7f2bb5f96))

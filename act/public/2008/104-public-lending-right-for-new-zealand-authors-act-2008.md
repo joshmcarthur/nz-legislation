@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1811707e16b5487d41c50d36e561c5f26b84fe5d/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1811707e16b5487d41c50d36e561c5f26b84fe5d) |  |
-| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d9f149b9179383aaa8adf4983bb65327faf34da/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ff836837fdcecc1bf5511d5b5aae7490c381bb4..944f582d3d8c0dd2144d1e06ac928a89e1cd8a47) |
+| 28 October 2021 | [Secondary Legislation Act 2021](../../../act/public/2021/7-secondary-legislation-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8031941453d7f66b2c8ff7fa889a6f31037d811e/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8031941453d7f66b2c8ff7fa889a6f31037d811e) |  |
+| 29 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7f05eb1c36fd9dea5b30efd5776dc4d3445bc26/act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ecb1dae0a6eabc3c08ded18a9cee8c0403cb1a4..5e8fb1111ee16da512d69443d8bc978d0f5fe3f8) |
+
+## What this law changed (1)
+
+- 1 January 2009: [Arts Council of New Zealand Toi Aotearoa Act 1994](../../../act/public/1994/19-arts-council-of-new-zealand-toi-aotearoa-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a8d2e14300b5cff262c0d64482f84791a960b7d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2826434e8b55a05b0a86c63595aafdc5e5218a04/secondary-legislation/pco-drafted/2007/83-civil-aviation-anza-mutual-recognition-agreement-order-2007.md) | first version |  |
+| 29 March 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6cc04ad440370aa0f34119ad21911a6a14dfb3b/secondary-legislation/pco-drafted/2007/83-civil-aviation-anza-mutual-recognition-agreement-order-2007.md) | first version |  |

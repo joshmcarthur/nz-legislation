@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eead82bbe0f8e33843c631eb318a5734adc2339/act/public/1999/44-ombudsmen-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8eead82bbe0f8e33843c631eb318a5734adc2339) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0af1b3e8f1177f24cb537fe940b4dbbec574cb1/act/public/1999/44-ombudsmen-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f09f96fc5ae479a2af999ee78a19cfa3ea07cb6c..99c94fb31e1bb18b52bcda8c87bdd732a578b7d8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a521021ec2789694da9cf6f80ef1c20721d22c/act/public/1999/44-ombudsmen-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b8a521021ec2789694da9cf6f80ef1c20721d22c) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91880a7309c521405b2f14a95f17e126c64d431b/act/public/1999/44-ombudsmen-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/704d2a645acc4b09e1aced98df1b320f91ffc7d3..a5777d2c4c33d80eac816c1c2e8b6012f4724125) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/656d915792721c20e36a6754b2cbbb67e8ee4123))
+- 3 September 2007: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4fe9f97c5de2f0cf14c8d2ffa0253fbdab9a5a8))

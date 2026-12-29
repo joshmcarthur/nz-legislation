@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7030bc262d2d03e3c503bd34b11e1eaa846ba67/act/public/2003/74-gas-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f7030bc262d2d03e3c503bd34b11e1eaa846ba67) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53c312b2b5f9ef74ce5f3b351d783eab50221419/act/public/2003/74-gas-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6aa500523d5797531b6a14cd2d035ee385924281..815936cb8d3735b8df8716ec6263cf2436e91a99) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d77da32424d4a207fcb14e36c5b552ca4840c2c/act/public/2003/74-gas-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9d77da32424d4a207fcb14e36c5b552ca4840c2c) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e42cdb5032629d646bb88dbb7a3a2d29ce2539eb/act/public/2003/74-gas-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bb9ce282605fb44b29eb70336367fb98ee33958..4aafba1094e317d9e5f7782317287916dd232785) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/241a922c07b2de1a967284260c3d413f218d2d28))
+- 3 September 2007: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/faae7ee1180e85d9bb4bf0b1c1f0cacef725364a))

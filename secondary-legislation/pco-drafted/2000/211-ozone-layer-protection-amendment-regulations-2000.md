@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/879e6faf8065d8aad3c4ec0eeadd452313abeea6/secondary-legislation/pco-drafted/2000/211-ozone-layer-protection-amendment-regulations-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa3337c7ecc3ae43b41ad1fafe5cf16133834dad/secondary-legislation/pco-drafted/2000/211-ozone-layer-protection-amendment-regulations-2000.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe403011fdbeef7c44980c9c700d07352e260f2e/secondary-legislation/pco-drafted/2015/284-northland-reserves-amendment-bylaws-2015.md) | first version |  |
+| 19 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dc44d77539d53200eef3f2cdfc6865ae22d4c4e/secondary-legislation/pco-drafted/2015/284-northland-reserves-amendment-bylaws-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 December 2015: [Northland Reserves Bylaws 2007](../../../secondary-legislation/pco-drafted/2007/408-northland-reserves-bylaws-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ec1e1a3d85c359a4c87c5c9544832505dd7b4d8))
+- 17 December 2015: [Northland Reserves Bylaws 2007](../../../secondary-legislation/pco-drafted/2007/408-northland-reserves-bylaws-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15e790cb82b9541fd60d102b6b493e4f15c06a7d))

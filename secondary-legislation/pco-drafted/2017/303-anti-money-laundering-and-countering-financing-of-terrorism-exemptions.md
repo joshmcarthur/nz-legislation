@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a88a3ff405dbb6e284af8dc11f9e1a9cafd54a6/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cb1adf5897a0a1610a2ccc7494611ff771fc6d9/secondary-legislation/pco-drafted/2017/303-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78d1798a7ff8100e78bb8d792f535dc87db40e8e))
-- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa5ad62b0cc844b74320108a862ccf98851ce09a))
+- 18 January 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df479fb1141376346bf3f43d7c3ad850e0d5e771))
+- 1 July 2018: [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2ce596dd081d4c820e91deceb880f7b21e439c1))

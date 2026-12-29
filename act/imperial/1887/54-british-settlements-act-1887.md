@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11b8ae7e2675f53213098ec121c82c2f9165c6c5/act/imperial/1887/54-british-settlements-act-1887.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7ecdef56612720176b01f4b0b254f2ef21e80af/act/imperial/1887/54-british-settlements-act-1887.md) | first version |  |

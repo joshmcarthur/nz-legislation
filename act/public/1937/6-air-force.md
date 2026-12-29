@@ -1,6 +1,6 @@
 # Air Force
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ae5e771cac13aeca3e9a9c22fddae30253cc6aab/6-air-force.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/6-air-force.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/329b8492969426d6963cfd7b1cb203e40e01a6b2/6-air-force.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/6-air-force.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/6/en/latest/) · [All legislation](../../../README.md)
 
 **1937 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d04ebfa68094872f9d91b278d0993ad4d141fde/act/public/1937/6-air-force.md) | first version |  |
+| 6 November 1937 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46fdc2a3dc60524f16ee3437fd1c108fb00d9091/act/public/1937/6-air-force.md) | first version |  |

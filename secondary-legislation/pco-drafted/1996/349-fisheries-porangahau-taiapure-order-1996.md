@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e4d455b0cc9d6c6aa81b91e50a3f849190d6c97/secondary-legislation/pco-drafted/1996/349-fisheries-porangahau-taiapure-order-1996.md) | first version |  |
+| 6 December 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2145c5aff1aa4fd302951f30fcf8b4cf02f32059/secondary-legislation/pco-drafted/1996/349-fisheries-porangahau-taiapure-order-1996.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d09b5f8754d61eb474a2da71e8945715b6d973c7/secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md) | first version |  |
+| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/390468133457d2bebc45ac0e2c2659519564ae45/secondary-legislation/pco-drafted/2010/364-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-commencement-order-2010.md) | first version |  |

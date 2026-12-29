@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9de1777399ff5ca95f1d5632fb7f2f11b79ec10d/secondary-legislation/pco-drafted/2025/109-residential-tenancies-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ebf1ae21fded01c1d5ccbd91df7aeb2fad02828b/secondary-legislation/pco-drafted/2025/109-residential-tenancies-fees-amendment-regulations-2025.md) | first version |  |

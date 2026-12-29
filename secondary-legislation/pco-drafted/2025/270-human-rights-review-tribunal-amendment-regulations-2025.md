@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74cd7829c83324d7be25754302893f128769cc79/secondary-legislation/pco-drafted/2025/270-human-rights-review-tribunal-amendment-regulations-2025.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0c2e8b2bc776c88bb83fa62772bb178ddf0ac1f/secondary-legislation/pco-drafted/2025/270-human-rights-review-tribunal-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 December 2025: [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdd1f7b888c052604f50e27ad7e092deece00b80))
+- 25 December 2025: [Human Rights Review Tribunal Regulations 2002](../../../secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/075d11f8a902b4c21eac086da45e95194a6c0137))

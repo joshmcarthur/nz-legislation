@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ad3f9b5842f4ef69500de99e6fdcf7f316520bb/secondary-legislation/pco-drafted/1998/186-tariff-concessions-amendment-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/472930751c039add9f9ba724343129253f421c6e/secondary-legislation/pco-drafted/1998/186-tariff-concessions-amendment-order-1998.md) | first version |  |

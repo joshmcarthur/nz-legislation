@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/460aa777416e1d2d124e53f024abd4cd844da91d/act/public/2012/74-sentencing-aggravating-factors-amendment-act-2012.md) | first version |  |
+| 17 September 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a522c0343bcabeeca05bfdc47d2736a8f6d35f24/act/public/2012/74-sentencing-aggravating-factors-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 September 2012: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b16404199ced0a5f1042f599d5622973d8f9c7b))
+- 18 September 2012: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff68dade4497c6953700aac4d7f7bd097b78eafd))

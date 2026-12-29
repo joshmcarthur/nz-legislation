@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94c154ddc16cfc03c7324ea51eced7bc9deea512/secondary-legislation/pco-drafted/2008/165-corrections-gladstone-road-gisborne-police-jail-notice-2008.md) | first version |  |
+| 23 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26d986054a008f6404d0ba75fd1d1e02c432af20/secondary-legislation/pco-drafted/2008/165-corrections-gladstone-road-gisborne-police-jail-notice-2008.md) | first version |  |
+
+## What this law changed (1)
+
+- 27 June 2008: [Penal Institutions (Peel Street (Gisborne) Police Jail) Notice 2002](../../../secondary-legislation/pco-drafted/2002/68-penal-institutions-peel-street-gisborne-police-jail-notice-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b7452437353c8671d38cc4ef7627a1499c5650f))

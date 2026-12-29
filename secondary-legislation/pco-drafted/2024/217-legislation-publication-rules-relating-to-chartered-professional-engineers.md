@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6e036547b6dff3ed303ce4f22a909a3382ae6c7/secondary-legislation/pco-drafted/2024/217-legislation-publication-rules-relating-to-chartered-professional-engineers.md) | first version |  |
+| 21 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4096923e17ada97d86c341a339bf3a0de64ff15c/secondary-legislation/pco-drafted/2024/217-legislation-publication-rules-relating-to-chartered-professional-engineers.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2024: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56926c95a11b05d8326e5734ae0ccbf843181b0a))
+- 21 November 2024: [Legislation (Publication) Regulations 2021](../../../secondary-legislation/pco-drafted/2021/246-legislation-publication-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b77a99a95da3988d08741dd195aa6131ca6d9f26))

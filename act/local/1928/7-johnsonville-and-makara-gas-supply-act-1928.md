@@ -1,6 +1,6 @@
 # Johnsonville and Makara Gas-supply Act 1928
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dd06f1cfeaf9de5c9495fdf4c73c0f093bdc80e1/7-johnsonville-and-makara-gas-supply-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1928/7-johnsonville-and-makara-gas-supply-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/local/1928/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/46f2017fa8fb9996c82a693d5370d31874445512/7-johnsonville-and-makara-gas-supply-act-1928.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1928/7-johnsonville-and-makara-gas-supply-act-1928.md) · [Official version](https://www.legislation.govt.nz/act/local/1928/7/en/latest/) · [All legislation](../../../README.md)
 
 **1928 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd0737a9fb30a1fbb71d1af5a3e6d118f10ee4d7/act/local/1928/7-johnsonville-and-makara-gas-supply-act-1928.md) | first version |  |
+| 19 September 1928 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f549082da0c1d2074ba4838373778df369d1519b/act/local/1928/7-johnsonville-and-makara-gas-supply-act-1928.md) | first version |  |

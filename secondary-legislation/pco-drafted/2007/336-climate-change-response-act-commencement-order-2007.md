@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cf3c3ff7f91a39d5b3a0d34156351f8d0c66a42/secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fd109f01d012577fc5cd2e11c9061144fe9154d/secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 November 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17da2313aab472e99c637fede21b8ebffcf11632))
+- 19 November 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c1bed7edc65e25725bfcbde7cef3aabad2815c7))

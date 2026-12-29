@@ -1,6 +1,6 @@
 # Electrical Registration Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4096ddf033113f5d6ce9a79079aa7b3d94adbcc0/52-electrical-registration-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/52-electrical-registration-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1f8d0fe373633a592a0c261f11088fcb67cab71b/52-electrical-registration-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/52-electrical-registration-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/52/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3de57ec75fbc704592c00dadf68a2eb92822a01/act/public/1982/52-electrical-registration-amendment-act-1982.md) | first version |  |
+| 16 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f86b1c31b1d3a3f6f5a79bbaa89667c98d90259a/act/public/1982/52-electrical-registration-amendment-act-1982.md) | first version |  |

@@ -1,6 +1,6 @@
 # Appropriation Act 1860
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c8863bff27344c7ea9e5258799ffaee655d794c0/42-appropriation-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/42-appropriation-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ecd3fe38e4ac91b6f11b02109d272a957e9bb24/42-appropriation-act-1860.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1860/42-appropriation-act-1860.md) · [Official version](https://www.legislation.govt.nz/act/public/1860/42/en/latest/) · [All legislation](../../../README.md)
 
 **1860 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33fb8252c0cc61301d596cbdc3e96358c43fb007/act/public/1860/42-appropriation-act-1860.md) | first version |  |
+| 5 November 1860 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5c559d10eef975941c49aaec3552839067ab9c1/act/public/1860/42-appropriation-act-1860.md) | first version |  |

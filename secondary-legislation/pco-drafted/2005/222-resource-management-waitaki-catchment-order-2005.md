@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd1cf70e9840cad9f63f62570230597d7cf4aba6/secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md) | first version |  |
+| 4 August 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0ea99d222ed9da204c0a4fd32ef78b341e9a391/secondary-legislation/pco-drafted/2005/222-resource-management-waitaki-catchment-order-2005.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management (Waitaki Catchment) Amendment Act 2004](../../../act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17fa3526120d18b9664654e00f5fe6f2c89c808e))
+- 3 September 2007: [Resource Management (Waitaki Catchment) Amendment Act 2004](../../../act/public/2004/77-resource-management-waitaki-catchment-amendment-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc08acc4788132a20de44d6df05a1ece871393a6))

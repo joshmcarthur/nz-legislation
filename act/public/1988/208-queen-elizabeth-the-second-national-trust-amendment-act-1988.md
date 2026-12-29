@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Queen Elizabeth the Second National Trust Amendment Act 1991](../../../act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e7e94e4f65301cd5d53fe6983942d8bc441887f/act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e7e94e4f65301cd5d53fe6983942d8bc441887f) |  |
-| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5611a548dfab0438252cfbbc6bc8e3c451f5b3fe/act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/082944351a66067693fc98053610e713193b3cb2..c2ecbdd6d7984ae87ec91b5f26e5014601ada75b) |
+| 3 September 2007 | [Queen Elizabeth the Second National Trust Amendment Act 1991](../../../act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e22a486767a2f22efed02ffd88dbfb6724be739b/act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e22a486767a2f22efed02ffd88dbfb6724be739b) |  |
+| 16 December 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/965d8553f5409595829420e5fb08bc3a25f0cef5/act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a5d37a49eb7b4af7361411f591ada28cc4ebb49e..d87a51d3b5f0cc7b062e210fa627efac61e1c844) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))

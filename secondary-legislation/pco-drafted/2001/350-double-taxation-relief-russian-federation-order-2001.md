@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79d2c7828bee68e56c5a24446730b40ac16ce7b5/secondary-legislation/pco-drafted/2001/350-double-taxation-relief-russian-federation-order-2001.md) | first version |  |
+| 30 November 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0218089750c7e1aff4695ca0656e2038e03e8a56/secondary-legislation/pco-drafted/2001/350-double-taxation-relief-russian-federation-order-2001.md) | first version |  |

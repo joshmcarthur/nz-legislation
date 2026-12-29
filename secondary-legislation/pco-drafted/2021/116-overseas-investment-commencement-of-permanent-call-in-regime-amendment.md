@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c4261c2a9c14119a51294d257ca32ab5091cf5f/secondary-legislation/pco-drafted/2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md) | first version |  |
+| 24 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44328d7178956fd1b0145a37a12145ad4ffc56ea/secondary-legislation/pco-drafted/2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 June 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7eac01f5983433e4b7e985b07a087dcf432dcd42))
+- 7 June 2021: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8920a874b31603c01904f72fdd88c013cf05f424))

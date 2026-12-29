@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be473dc855dc6dd495bbb312424d919115b3424a/secondary-legislation/pco-drafted/1998/449-traffic-amendment-regulations-no-3-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10d0af1b106276e3ab041c99284f2b4211ec126d/secondary-legislation/pco-drafted/1998/449-traffic-amendment-regulations-no-3-1998.md) | first version |  |

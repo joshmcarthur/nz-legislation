@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab00eb98da40017b3d5b5765d24ff69b51d31270/secondary-legislation/pco-drafted/1975/260-ombudsmen-act-commencement-order-1975.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96efb8a579408843b25204834c684545e6ae3858/secondary-legislation/pco-drafted/1975/260-ombudsmen-act-commencement-order-1975.md) | first version |  |

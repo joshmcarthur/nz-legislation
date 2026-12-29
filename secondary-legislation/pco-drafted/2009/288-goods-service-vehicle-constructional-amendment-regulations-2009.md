@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/125cf0baee6e9409fcf841ff4346d2d60c4983ad/secondary-legislation/pco-drafted/2009/288-goods-service-vehicle-constructional-amendment-regulations-2009.md) | first version |  |
+| 28 September 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efa70c84d6028f317d6e2a79cc32fe2d79b6afcb/secondary-legislation/pco-drafted/2009/288-goods-service-vehicle-constructional-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2009: [Goods-service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46e626c12fe30d82b5fe809a56f6464e4877a212))
+- 1 November 2009: [Goods-service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ce9eb31e4404b2aa7577cdf08438b81217e7537))

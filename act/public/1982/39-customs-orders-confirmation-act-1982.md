@@ -1,6 +1,6 @@
 # Customs Orders Confirmation Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/742013dd77a7dcb8073c4874fb76fe2d10d3579a/39-customs-orders-confirmation-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/39-customs-orders-confirmation-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/29768cb304389418398a77d1ca80c95467d2dd5b/39-customs-orders-confirmation-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/39-customs-orders-confirmation-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/39/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70206f8a9740928d0a0bec7f00f11e947d890037/act/public/1982/39-customs-orders-confirmation-act-1982.md) | first version |  |
+| 5 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6afd511cbe9a6f5437b0c34300a1557d025d7b6a/act/public/1982/39-customs-orders-confirmation-act-1982.md) | first version |  |

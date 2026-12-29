@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2012 | Misuse of Drugs (Classification of Tapentadol) Order Commencement Order 2012 | [text](https://github.com/joshmcarthur/nz-legislation/blob/10834d731fd693a257db44f6c940a7c79b8811ce/secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/10834d731fd693a257db44f6c940a7c79b8811ce) |  |
-| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b9f99ff0c21b639fc124c8c65ac0d482075e732/secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c6c2aa147361d533bd1410d49475941e19206d97..edb0bec0a3aa5a7b8a9e280590457b049f67b269) |
+| 1 May 2012 | Misuse of Drugs (Classification of Tapentadol) Order Commencement Order 2012 | [text](https://github.com/joshmcarthur/nz-legislation/blob/919a8d13079c6c904c72c6ac126db47751523a86/secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/919a8d13079c6c904c72c6ac126db47751523a86) |  |
+| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d902dffab112c159ffb24b30b6143096e00333f8/secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2382421e9ae3e32d429e548d7503fb382f7d602d..f87c88f2ffed62ca6cba97bbb23db225fd0e8f3c) |
 
 ## What this law changed (1)
 
-- 1 May 2012: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a49625cb034b70e570e3097bc6f0516d06bd5b4))
+- 1 May 2012: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d24c5537251d8bdbd4e2b7ec838d1ab8629fcc8))

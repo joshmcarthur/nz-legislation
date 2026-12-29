@@ -15,14 +15,14 @@
 | [Packet Licenses Act 1907](../act/public/1907/59-packet-licenses-act-1907.md) | 1907 No 59 | 1 | 1907-11-23 |  |
 | [Pae Ora (Disestablishment of Māori Health Authority) Amendment Act 2024](../act/public/2024/5-pae-ora-disestablishment-of-maori-health-authority-amendment-act-2024.md) | 2024 No 5 | 2 | 2024-03-05 | yes |
 | [Pae Ora (Healthy Futures) (Improving Mental Health Outcomes) Amendment Act 2024](../act/public/2024/45-pae-ora-healthy-futures-improving-mental-health-outcomes-amendment-act-2024.md) | 2024 No 45 | 1 | 2024-10-24 | yes |
-| [Pae Ora (Healthy Futures) Alcohol Levy Order 2023](../secondary-legislation/pco-drafted/2023/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) | SL 2023/69 | 1 | 2024-07-01 |  |
-| [Pae Ora (Healthy Futures) Alcohol Levy Order 2024](../secondary-legislation/pco-drafted/2024/123-pae-ora-healthy-futures-alcohol-levy-order-2024.md) | SL 2024/123 | 1 | 2025-07-01 |  |
-| [Pae Ora (Healthy Futures) Alcohol Levy Order 2025](../secondary-legislation/pco-drafted/2025/139-pae-ora-healthy-futures-alcohol-levy-order-2025.md) | SL 2025/139 | 1 | 2026-07-01 |  |
+| [Pae Ora (Healthy Futures) Alcohol Levy Order 2023](../secondary-legislation/pco-drafted/2023/69-pae-ora-healthy-futures-alcohol-levy-order-2023.md) | SL 2023/69 | 2 | 2024-07-01 |  |
+| [Pae Ora (Healthy Futures) Alcohol Levy Order 2024](../secondary-legislation/pco-drafted/2024/123-pae-ora-healthy-futures-alcohol-levy-order-2024.md) | SL 2024/123 | 2 | 2025-07-01 |  |
+| [Pae Ora (Healthy Futures) Alcohol Levy Order 2025](../secondary-legislation/pco-drafted/2025/139-pae-ora-healthy-futures-alcohol-levy-order-2025.md) | SL 2025/139 | 2 | 2026-07-01 |  |
 | [Pae Ora (Healthy Futures) Alcohol Levy Order 2026](../secondary-legislation/pco-drafted/2026/174-pae-ora-healthy-futures-alcohol-levy-order-2026.md) | SL 2026/174 | 1 | 2026-06-08 | yes |
 | [Pae Ora (Iwi-Māori Partnership Boards) Order 2022](../secondary-legislation/pco-drafted/2022/334-pae-ora-iwi-maori-partnership-boards-order-2022.md) | SL 2022/334 | 1 | 2022-12-12 | yes |
 | [Pae Ora (Iwi-Māori Partnership Boards) Order 2023](../secondary-legislation/pco-drafted/2023/156-pae-ora-iwi-maori-partnership-boards-order-2023.md) | SL 2023/156 | 1 | 2023-06-26 | yes |
 | [Pae Ora (Iwi-Māori Partnership Boards) Order 2025](../secondary-legislation/pco-drafted/2025/317-pae-ora-iwi-maori-partnership-boards-order-2025.md) | SL 2025/317 | 1 | 2025-12-15 | yes |
-| [Paeroa Borough Water-supply Empowering Act 1947](../act/local/1947/5-paeroa-borough-water-supply-empowering-act-1947.md) | 1947 No 5 | 1 | 2024-02-17 |  |
+| [Paeroa Borough Water-supply Empowering Act 1947](../act/local/1947/5-paeroa-borough-water-supply-empowering-act-1947.md) | 1947 No 5 | 3 | 2024-02-17 |  |
 | [Paeroa Domain Loan Validation Act 1905](../act/local/1905/26-paeroa-domain-loan-validation-act-1905.md) | 1905 No 26 | 1 | 1905-10-23 |  |
 | [Paeroa Gasworks Act 1900](../act/private/1900/2-paeroa-gasworks-act-1900.md) | 1900 No 2 | 1 | 1900-09-25 |  |
 | [Paeroa Water-supply Transfer Validation Act 1922](../act/local/1922/23-paeroa-water-supply-transfer-validation-act-1922.md) | 1922 No 23 | 2 | 2007-09-03 | yes |
@@ -34,8 +34,8 @@
 | [Palmerston North Abattoir Act 1919](../act/local/1919/20-palmerston-north-abattoir-act-1919.md) | 1919 No 20 | 1 | 1919-11-05 |  |
 | [Palmerston North Borough Loans Consolidation Act 1921](../act/local/1921/14-palmerston-north-borough-loans-consolidation-act-1921.md) | 1921 No 14 | 1 | 1921-12-22 |  |
 | [Palmerston North Burgess Roll Act 1885](../act/local/1885/6-palmerston-north-burgess-roll-act-1885.md) | 1885 No 6 | 1 | 1885-09-22 |  |
-| [Palmerston North City Council Empowering Act 1938](../act/local/1938/1-palmerston-north-city-council-empowering-act-1938.md) | 1938 No 1 | 1 | 1938-09-15 | yes |
-| [Palmerston North City Council Empowering Act 1995](../act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | 1995 No 3 | 1 | 1995-07-01 | yes |
+| [Palmerston North City Council Empowering Act 1938](../act/local/1938/1-palmerston-north-city-council-empowering-act-1938.md) | 1938 No 1 | 2 | 1938-09-15 | yes |
+| [Palmerston North City Council Empowering Act 1995](../act/local/1995/3-palmerston-north-city-council-empowering-act-1995.md) | 1995 No 3 | 2 | 1995-07-01 | yes |
 | [Palmerston North City Gasworks and Electricity Empowering Act 1950](../act/local/1950/3-palmerston-north-city-gasworks-and-electricity-empowering-act-1950.md) | 1950 No 3 | 1 | 1950-08-25 |  |
 | [Palmerston North Couthouse Site Sale Act 1892](../act/public/1892/16-palmerston-north-couthouse-site-sale-act-1892.md) | 1892 No 16 | 1 | 1892-08-31 |  |
 | [Palmerston North Dairy School Reserve Act 1908](../act/local/1908/36-palmerston-north-dairy-school-reserve-act-1908.md) | 1908 No 36 | 2 | 2007-09-03 | yes |
@@ -45,7 +45,7 @@
 | [Palmerston North Hospital Land Sales Validation Act 1891](../act/local/1891/14-palmerston-north-hospital-land-sales-validation-act-1891.md) | 1891 No 14 | 1 | 1891-09-21 |  |
 | [Palmerston North Hospital Vesting Act 1892](../act/local/1892/29-palmerston-north-hospital-vesting-act-1892.md) | 1892 No 29 | 2 | 2007-09-03 | yes |
 | [Palmerston North Insurance Funds Act 1955](../act/local/1955/12-palmerston-north-insurance-funds-act-1955.md) | 1955 No 12 | 1 | 1955-10-25 |  |
-| [Palmerston North Insurance Funds Act Repeal Act 1998](../act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | 1998 No 2 | 1 | 1998-05-20 | yes |
+| [Palmerston North Insurance Funds Act Repeal Act 1998](../act/local/1998/2-palmerston-north-insurance-funds-act-repeal-act-1998.md) | 1998 No 2 | 2 | 1998-05-20 | yes |
 | [Palmerston North International Airport Bylaws Approval Order 2003](../secondary-legislation/pco-drafted/2003/144-palmerston-north-international-airport-bylaws-approval-order-2003.md) | SR 2003/144 | 3 | 2017-12-01 | yes |
 | [Palmerston North Library Empowering Act 1927](../act/local/1927/22-palmerston-north-library-empowering-act-1927.md) | 1927 No 22 | 2 | 2007-09-03 | yes |
 | [Palmerston North Reserves Act 1879](../act/local/1879/17-palmerston-north-reserves-act-1879.md) | 1879 No 17 | 1 | 1879-12-19 |  |
@@ -58,18 +58,18 @@
 | [Palmerston North Reserves Empowering Amendment Act 1993](../act/local/1993/5-palmerston-north-reserves-empowering-amendment-act-1993.md) | 1993 No 5 | 1 | 1993-07-23 |  |
 | [Palmerston North Reserves Empowering Amendment Act 2003](../act/local/2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md) | 2003 No 2 | 2 | 2007-09-03 | yes |
 | [Palmerston North Reserves Empowering Amendment Act 2022](../act/local/2022/2-palmerston-north-reserves-empowering-amendment-act-2022.md) | 2022 No 2 | 1 | 2022-09-06 | yes |
-| [Palmerston North Showgrounds Act 1974](../act/private/1974/3-palmerston-north-showgrounds-act-1974.md) | 1974 No 3 | 1 | 2009-11-24 |  |
+| [Palmerston North Showgrounds Act 1974](../act/private/1974/3-palmerston-north-showgrounds-act-1974.md) | 1974 No 3 | 3 | 2009-11-24 |  |
 | [Palmerston North Showgrounds Act Repeal Act 2009](../act/private/2009/2-palmerston-north-showgrounds-act-repeal-act-2009.md) | 2009 No 2 | 1 | 2009-11-23 | yes |
 | [Palmerston North Showgrounds Order 1991](../secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | SR 1991/243 | 1 | 2007-09-03 | yes |
-| [Palmerston North Town Planning Empowering Act 1951](../act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | 1951 No 15 | 1 | 1951-12-02 | yes |
+| [Palmerston North Town Planning Empowering Act 1951](../act/local/1951/15-palmerston-north-town-planning-empowering-act-1951.md) | 1951 No 15 | 2 | 1951-12-02 | yes |
 | [Palmerston Waterworks Act 1875](../act/public/1875/15-palmerston-waterworks-act-1875.md) | 1875 No 15 | 1 | 1875-09-21 |  |
 | [Panama Mail Service Act 1864](../act/public/1864/10-panama-mail-service-act-1864.md) | 1864 No 10 | 1 | 1864-12-13 |  |
 | [Panama Mail Service Act 1865](../act/public/1865/6-panama-mail-service-act-1865.md) | 1865 No 6 | 1 | 1865-09-26 |  |
 | [Panama Route Postal Act 1862](../act/public/1862/16-panama-route-postal-act-1862.md) | 1862 No 16 | 1 | 1862-09-15 |  |
-| [Papa Adoption Discharge Act 1982](../act/private/1982/5-papa-adoption-discharge-act-1982.md) | 1982 No 5 | 1 | 1982-12-18 | yes |
+| [Papa Adoption Discharge Act 1982](../act/private/1982/5-papa-adoption-discharge-act-1982.md) | 1982 No 5 | 2 | 1982-12-18 | yes |
 | [Papakaio Water-race District Validation Act 1911](../act/local/1911/6-papakaio-water-race-district-validation-act-1911.md) | 1911 No 6 | 1 | 1911-10-21 |  |
 | [Papakura Beach Vesting Act 1915](../act/local/1915/5-papakura-beach-vesting-act-1915.md) | 1915 No 5 | 2 | 2007-09-03 | yes |
-| [Papanui Memorial Hall Enabling Act 1939](../act/local/1939/7-papanui-memorial-hall-enabling-act-1939.md) | 1939 No 7 | 1 | 1939-09-09 | yes |
+| [Papanui Memorial Hall Enabling Act 1939](../act/local/1939/7-papanui-memorial-hall-enabling-act-1939.md) | 1939 No 7 | 2 | 1939-09-09 | yes |
 | [Papanui Memorial Hall Management Act 1928](../act/local/1928/23-papanui-memorial-hall-management-act-1928.md) | 1928 No 23 | 1 | 1928-10-09 |  |
 | [Papatoetoe Borough Special Rates Consolidation Act 1954](../act/local/1954/8-papatoetoe-borough-special-rates-consolidation-act-1954.md) | 1954 No 8 | 1 | 1954-09-02 |  |
 | [Papawai and Kaikokirikiri Trusts Act 1943](../act/private/1943/3-papawai-and-kaikokirikiri-trusts-act-1943.md) | 1943 No 3 | 3 | 2016-11-16 | yes |
@@ -78,19 +78,19 @@
 | [Papawai and Kaikokirikiri Trusts Amendment Act 2016](../act/private/2016/3-papawai-and-kaikokirikiri-trusts-amendment-act-2016.md) | 2016 No 3 | 1 | 2016-11-15 | yes |
 | [Paper Currency Act 1847](../act/public/1847/16-paper-currency-act-1847.md) | 1847 No 16 | 1 | 1847-10-16 |  |
 | [Paper Currency Amendment Act 1851](../act/public/1851/14-paper-currency-amendment-act-1851.md) | 1851 No 14 | 1 | 1851-07-31 |  |
-| [Pardon for Soldiers of the Great War Act 2000](../act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | 2000 No 29 | 1 | 2000-09-15 | yes |
+| [Pardon for Soldiers of the Great War Act 2000](../act/public/2000/29-pardon-for-soldiers-of-the-great-war-act-2000.md) | 2000 No 29 | 2 | 2000-09-15 | yes |
 | [Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | 2006 No 20 | 2 | 2007-09-03 | yes |
 | [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../act/public/2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md) | 2002 No 7 | 2 | 2007-09-03 | yes |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007](../secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2007/121 | 1 | 2008-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2008](../secondary-legislation/pco-drafted/2008/136-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2008/136 | 1 | 2009-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2009](../secondary-legislation/pco-drafted/2009/161-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2009/161 | 1 | 2010-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2010](../secondary-legislation/pco-drafted/2010/126-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2010/126 | 1 | 2011-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2011](../secondary-legislation/pco-drafted/2011/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2011/181 | 1 | 2012-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012](../secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2012/104 | 1 | 2013-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2013](../secondary-legislation/pco-drafted/2013/233-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2013/233 | 1 | 2014-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014](../secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2014/174 | 1 | 2015-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015](../secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2015/109 | 1 | 2017-03-17 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations Revocation Order 2017](../secondary-legislation/pco-drafted/2017/12-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2017/12 | 1 | 2017-04-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2007](../secondary-legislation/pco-drafted/2007/121-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2007/121 | 4 | 2008-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2008](../secondary-legislation/pco-drafted/2008/136-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2008/136 | 2 | 2009-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2009](../secondary-legislation/pco-drafted/2009/161-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2009/161 | 2 | 2010-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2010](../secondary-legislation/pco-drafted/2010/126-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2010/126 | 2 | 2011-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2011](../secondary-legislation/pco-drafted/2011/181-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2011/181 | 2 | 2012-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012](../secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2012/104 | 2 | 2013-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2013](../secondary-legislation/pco-drafted/2013/233-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2013/233 | 2 | 2014-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014](../secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2014/174 | 2 | 2015-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015](../secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2015/109 | 2 | 2017-03-17 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations Revocation Order 2017](../secondary-legislation/pco-drafted/2017/12-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2017/12 | 2 | 2017-04-01 |  |
 | [Parental Leave and Employment Protection Act 1987](../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) | 1987 No 129 | 34 | 2026-07-01 | yes |
 | [Parental Leave and Employment Protection Amendment Act 1991](../act/public/1991/28-parental-leave-and-employment-protection-amendment-act-1991.md) | 1991 No 28 | 1 | 1991-05-07 |  |
 | [Parental Leave and Employment Protection Amendment Act 2004](../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md) | 2004 No 89 | 2 | 2007-09-03 | yes |
@@ -99,42 +99,42 @@
 | [Parental Leave and Employment Protection Amendment Act 2014](../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) | 2014 No 27 | 2 | 2016-03-18 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2016](../act/public/2016/8-parental-leave-and-employment-protection-amendment-act-2016.md) | 2016 No 8 | 1 | 2016-03-17 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2017](../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md) | 2017 No 45 | 1 | 2017-12-04 | yes |
-| [Parental Leave and Employment Protection Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) | SR 2006/131 | 1 | 2016-04-01 |  |
-| [Parental Leave and Employment Protection Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) | SR 2010/98 | 1 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) | SR 2006/131 | 2 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) | SR 2010/98 | 2 | 2016-04-01 |  |
 | [Parental Leave and Employment Protection Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md) | LI 2017/13 | 1 | 2017-02-13 | yes |
 | [Parental Leave and Employment Protection Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md) | LI 2021/9 | 1 | 2021-02-15 | yes |
-| [Parental Leave and Employment Protection Regulations 2002](../secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) | SR 2002/98 | 1 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Regulations 2002](../secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) | SR 2002/98 | 5 | 2016-04-01 |  |
 | [Parental Leave and Employment Protection Regulations 2016](../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) | LI 2016/68 | 6 | 2021-03-01 | yes |
 | [Parininihi Ki Waitotara Incorporation Order 1976](../secondary-legislation/pco-drafted/1976/43-parininihi-ki-waitotara-incorporation-order-1976.md) | SR 1976/43 | 2 | 2009-07-01 | yes |
 | [Pariroa Native Reserve Act 1901](../act/public/1901/43-pariroa-native-reserve-act-1901.md) | 1901 No 43 | 1 | 1901-11-07 |  |
 | [Paritutu Centennial Park Act 1938](../act/local/1938/2-paritutu-centennial-park-act-1938.md) | 1938 No 2 | 1 | 1938-09-14 |  |
-| [Paritutu Centennial Park Act 1968](../act/local/1968/8-paritutu-centennial-park-act-1968.md) | 1968 No 8 | 1 | 1968-09-22 | yes |
+| [Paritutu Centennial Park Act 1968](../act/local/1968/8-paritutu-centennial-park-act-1968.md) | 1968 No 8 | 2 | 1968-09-22 | yes |
 | [Parliament (Accommodation Expenses within New Zealand for Ministers and Parliamentary Under-Secretaries) Determination 2026](../secondary-legislation/pco-drafted/2026/321-parliament-accommodation-expenses-within-new-zealand-for-ministers-and.md) | SL 2026/321 | 1 | 2026-09-29 | yes |
 | [Parliament (Repeals and Amendments) Act 2025](../act/public/2025/63-parliament-repeals-and-amendments-act-2025.md) | 2025 No 63 | 1 | 2025-11-12 | yes |
 | [Parliament (Travel Expenses within New Zealand for Family Members of Members and Eligible Candidates) Determination 2026](../secondary-legislation/pco-drafted/2026/322-parliament-travel-expenses-within-new-zealand-for-family-members-of-members-and.md) | SL 2026/322 | 1 | 2026-09-29 | yes |
 | [Parliament Act 2025](../act/public/2025/62-parliament-act-2025.md) | 2025 No 62 | 4 | 2026-11-02 | yes |
-| [Parliamentary (Official Inter-Parliamentary Travel Programme) Travel and Accommodation Determination 2007](../secondary-legislation/pco-drafted/2007/117-parliamentary-official-inter-parliamentary-travel-programme-travel-and.md) | SR 2007/117 | 1 | 2013-12-16 |  |
+| [Parliamentary (Official Inter-Parliamentary Travel Programme) Travel and Accommodation Determination 2007](../secondary-legislation/pco-drafted/2007/117-parliamentary-official-inter-parliamentary-travel-programme-travel-and.md) | SR 2007/117 | 2 | 2013-12-16 |  |
 | [Parliamentary Agencies Delegations Legislation Act 2019](../act/public/2019/69-parliamentary-agencies-delegations-legislation-act-2019.md) | 2019 No 69 | 1 | 2019-11-16 | yes |
 | [Parliamentary and Executive Titles Act 1907](../act/public/1907/50-parliamentary-and-executive-titles-act-1907.md) | 1907 No 50 | 1 | 1907-11-19 |  |
-| [Parliamentary Annuities Determination (No 2) 2020](../secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) | LI 2020/297 | 1 | 2022-01-01 |  |
-| [Parliamentary Annuities Determination 2007](../secondary-legislation/pco-drafted/2007/92-parliamentary-annuities-determination-2007.md) | SR 2007/92 | 1 | 2012-05-04 |  |
-| [Parliamentary Annuities Determination 2008](../secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) | SR 2008/77 | 1 | 2012-05-04 |  |
-| [Parliamentary Annuities Determination 2009](../secondary-legislation/pco-drafted/2009/268-parliamentary-annuities-determination-2009.md) | SR 2009/268 | 1 | 2012-05-04 |  |
-| [Parliamentary Annuities Determination 2010](../secondary-legislation/pco-drafted/2010/205-parliamentary-annuities-determination-2010.md) | SR 2010/205 | 1 | 2012-05-04 |  |
-| [Parliamentary Annuities Determination 2011](../secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) | SR 2011/297 | 1 | 2012-05-04 |  |
-| [Parliamentary Annuities Determination 2012](../secondary-legislation/pco-drafted/2012/79-parliamentary-annuities-determination-2012.md) | SR 2012/79 | 1 | 2013-04-19 |  |
-| [Parliamentary Annuities Determination 2013](../secondary-legislation/pco-drafted/2013/106-parliamentary-annuities-determination-2013.md) | SR 2013/106 | 1 | 2014-05-02 |  |
-| [Parliamentary Annuities Determination 2014](../secondary-legislation/pco-drafted/2014/137-parliamentary-annuities-determination-2014.md) | LI 2014/137 | 1 | 2015-06-04 |  |
-| [Parliamentary Annuities Determination 2015](../secondary-legislation/pco-drafted/2015/143-parliamentary-annuities-determination-2015.md) | LI 2015/143 | 1 | 2016-02-18 |  |
-| [Parliamentary Annuities Determination 2016](../secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) | LI 2016/22 | 1 | 2017-03-02 |  |
-| [Parliamentary Annuities Determination 2017](../secondary-legislation/pco-drafted/2017/38-parliamentary-annuities-determination-2017.md) | LI 2017/38 | 1 | 2018-02-22 |  |
-| [Parliamentary Annuities Determination 2018](../secondary-legislation/pco-drafted/2018/16-parliamentary-annuities-determination-2018.md) | LI 2018/16 | 1 | 2019-02-14 |  |
-| [Parliamentary Annuities Determination 2019](../secondary-legislation/pco-drafted/2019/15-parliamentary-annuities-determination-2019.md) | LI 2019/15 | 1 | 2020-02-13 |  |
-| [Parliamentary Annuities Determination 2020](../secondary-legislation/pco-drafted/2020/3-parliamentary-annuities-determination-2020.md) | LI 2020/3 | 1 | 2021-01-01 |  |
-| [Parliamentary Annuities Determination 2021](../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) | SL 2021/380 | 1 | 2023-01-01 |  |
-| [Parliamentary Annuities Determination 2022](../secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) | SL 2022/317 | 1 | 2024-01-01 |  |
-| [Parliamentary Annuities Determination 2023](../secondary-legislation/pco-drafted/2023/291-parliamentary-annuities-determination-2023.md) | SL 2023/291 | 1 | 2025-01-01 |  |
-| [Parliamentary Annuities Determination 2024](../secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) | SL 2024/251 | 1 | 2026-01-01 |  |
+| [Parliamentary Annuities Determination (No 2) 2020](../secondary-legislation/pco-drafted/2020/297-parliamentary-annuities-determination-no-2-2020.md) | LI 2020/297 | 3 | 2022-01-01 |  |
+| [Parliamentary Annuities Determination 2007](../secondary-legislation/pco-drafted/2007/92-parliamentary-annuities-determination-2007.md) | SR 2007/92 | 3 | 2012-05-04 |  |
+| [Parliamentary Annuities Determination 2008](../secondary-legislation/pco-drafted/2008/77-parliamentary-annuities-determination-2008.md) | SR 2008/77 | 3 | 2012-05-04 |  |
+| [Parliamentary Annuities Determination 2009](../secondary-legislation/pco-drafted/2009/268-parliamentary-annuities-determination-2009.md) | SR 2009/268 | 3 | 2012-05-04 |  |
+| [Parliamentary Annuities Determination 2010](../secondary-legislation/pco-drafted/2010/205-parliamentary-annuities-determination-2010.md) | SR 2010/205 | 3 | 2012-05-04 |  |
+| [Parliamentary Annuities Determination 2011](../secondary-legislation/pco-drafted/2011/297-parliamentary-annuities-determination-2011.md) | SR 2011/297 | 3 | 2012-05-04 |  |
+| [Parliamentary Annuities Determination 2012](../secondary-legislation/pco-drafted/2012/79-parliamentary-annuities-determination-2012.md) | SR 2012/79 | 3 | 2013-04-19 |  |
+| [Parliamentary Annuities Determination 2013](../secondary-legislation/pco-drafted/2013/106-parliamentary-annuities-determination-2013.md) | SR 2013/106 | 3 | 2014-05-02 |  |
+| [Parliamentary Annuities Determination 2014](../secondary-legislation/pco-drafted/2014/137-parliamentary-annuities-determination-2014.md) | LI 2014/137 | 3 | 2015-06-04 |  |
+| [Parliamentary Annuities Determination 2015](../secondary-legislation/pco-drafted/2015/143-parliamentary-annuities-determination-2015.md) | LI 2015/143 | 3 | 2016-02-18 |  |
+| [Parliamentary Annuities Determination 2016](../secondary-legislation/pco-drafted/2016/22-parliamentary-annuities-determination-2016.md) | LI 2016/22 | 3 | 2017-03-02 |  |
+| [Parliamentary Annuities Determination 2017](../secondary-legislation/pco-drafted/2017/38-parliamentary-annuities-determination-2017.md) | LI 2017/38 | 3 | 2018-02-22 |  |
+| [Parliamentary Annuities Determination 2018](../secondary-legislation/pco-drafted/2018/16-parliamentary-annuities-determination-2018.md) | LI 2018/16 | 3 | 2019-02-14 |  |
+| [Parliamentary Annuities Determination 2019](../secondary-legislation/pco-drafted/2019/15-parliamentary-annuities-determination-2019.md) | LI 2019/15 | 3 | 2020-02-13 |  |
+| [Parliamentary Annuities Determination 2020](../secondary-legislation/pco-drafted/2020/3-parliamentary-annuities-determination-2020.md) | LI 2020/3 | 3 | 2021-01-01 |  |
+| [Parliamentary Annuities Determination 2021](../secondary-legislation/pco-drafted/2021/380-parliamentary-annuities-determination-2021.md) | SL 2021/380 | 3 | 2023-01-01 |  |
+| [Parliamentary Annuities Determination 2022](../secondary-legislation/pco-drafted/2022/317-parliamentary-annuities-determination-2022.md) | SL 2022/317 | 3 | 2024-01-01 |  |
+| [Parliamentary Annuities Determination 2023](../secondary-legislation/pco-drafted/2023/291-parliamentary-annuities-determination-2023.md) | SL 2023/291 | 3 | 2025-01-01 |  |
+| [Parliamentary Annuities Determination 2024](../secondary-legislation/pco-drafted/2024/251-parliamentary-annuities-determination-2024.md) | SL 2024/251 | 3 | 2026-01-01 |  |
 | [Parliamentary Annuities Determination 2025](../secondary-legislation/pco-drafted/2025/314-parliamentary-annuities-determination-2025.md) | SL 2025/314 | 1 | 2025-12-08 | yes |
 | [Parliamentary Annuities Determination 2026](../secondary-legislation/pco-drafted/2026/350-parliamentary-annuities-determination-2026.md) | SL 2026/350 | 1 | 2026-12-01 | yes |
 | [Parliamentary Commissioner (Ombudsman) Act 1962](../act/public/1962/10-parliamentary-commissioner-ombudsman-act-1962.md) | 1962 No 10 | 1 | 1962-09-07 |  |
@@ -146,51 +146,51 @@
 | [Parliamentary Elections Postponement Act 1916](../act/public/1916/15-parliamentary-elections-postponement-act-1916.md) | 1916 No 15 | 1 | 1916-08-07 |  |
 | [Parliamentary Honorarium and Privileges Act 1884](../act/public/1884/11-parliamentary-honorarium-and-privileges-act-1884.md) | 1884 No 11 | 1 | 1884-10-18 |  |
 | [Parliamentary Honorarium and Privileges Act 1884 Amendment Act 1887](../act/public/1887/24-parliamentary-honorarium-and-privileges-act-1884-amendment-act-1887.md) | 1887 No 24 | 1 | 1887-12-19 |  |
-| [Parliamentary Privilege Act 2014](../act/public/2014/58-parliamentary-privilege-act-2014.md) | 2014 No 58 | 1 | 2025-11-13 |  |
+| [Parliamentary Privilege Act 2014](../act/public/2014/58-parliamentary-privilege-act-2014.md) | 2014 No 58 | 4 | 2025-11-13 |  |
 | [Parliamentary Privileges Act 1865](../act/public/1865/13-parliamentary-privileges-act-1865.md) | 1865 No 13 | 1 | 1865-09-26 |  |
 | [Parliamentary Privileges Act 1865 Amendment Act 1875](../act/public/1875/20-parliamentary-privileges-act-1865-amendment-act-1875.md) | 1875 No 20 | 1 | 1875-10-13 |  |
 | [Parliamentary Representation (Expeditionary Forces) Adjustment Act 1917](../act/public/1917/11-parliamentary-representation-expeditionary-forces-adjustment-act-1917.md) | 1917 No 11 | 1 | 1917-09-29 |  |
-| [Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Amendment Determination 2020](../secondary-legislation/pco-drafted/2020/328-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-amendment.md) | LI 2020/328 | 1 | 2021-01-06 |  |
-| [Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Determination 2020](../secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) | LI 2020/114 | 1 | 2021-01-06 |  |
-| [Parliamentary Salaries and Allowances Determination (No 2) 2015](../secondary-legislation/pco-drafted/2015/316-parliamentary-salaries-and-allowances-determination-no-2-2015.md) | LI 2015/316 | 1 | 2016-11-03 |  |
-| [Parliamentary Salaries and Allowances Determination (No 2) 2020](../secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) | LI 2020/327 | 1 | 2023-10-15 |  |
-| [Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021](../secondary-legislation/pco-drafted/2021/190-parliamentary-salaries-and-allowances-determination-no-2-2020-amendment.md) | LI 2021/190 | 1 | 2023-10-15 |  |
+| [Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Amendment Determination 2020](../secondary-legislation/pco-drafted/2020/328-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-amendment.md) | LI 2020/328 | 2 | 2021-01-06 |  |
+| [Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Determination 2020](../secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) | LI 2020/114 | 3 | 2021-01-06 |  |
+| [Parliamentary Salaries and Allowances Determination (No 2) 2015](../secondary-legislation/pco-drafted/2015/316-parliamentary-salaries-and-allowances-determination-no-2-2015.md) | LI 2015/316 | 3 | 2016-11-03 |  |
+| [Parliamentary Salaries and Allowances Determination (No 2) 2020](../secondary-legislation/pco-drafted/2020/327-parliamentary-salaries-and-allowances-determination-no-2-2020.md) | LI 2020/327 | 3 | 2023-10-15 |  |
+| [Parliamentary Salaries and Allowances Determination (No 2) 2020 Amendment Determination 2021](../secondary-legislation/pco-drafted/2021/190-parliamentary-salaries-and-allowances-determination-no-2-2020-amendment.md) | LI 2021/190 | 2 | 2023-10-15 |  |
 | [Parliamentary Salaries and Allowances Determination 2006](../secondary-legislation/pco-drafted/2006/353-parliamentary-salaries-and-allowances-determination-2006.md) | SR 2006/353 | 1 | 2007-09-04 |  |
-| [Parliamentary Salaries and Allowances Determination 2007](../secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) | SR 2007/352 | 1 | 2008-11-20 |  |
-| [Parliamentary Salaries and Allowances Determination 2008](../secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) | SR 2008/435 | 1 | 2009-11-05 |  |
-| [Parliamentary Salaries and Allowances Determination 2009](../secondary-legislation/pco-drafted/2009/340-parliamentary-salaries-and-allowances-determination-2009.md) | SR 2009/340 | 1 | 2010-07-01 |  |
-| [Parliamentary Salaries and Allowances Determination 2010](../secondary-legislation/pco-drafted/2010/487-parliamentary-salaries-and-allowances-determination-2010.md) | SR 2010/487 | 1 | 2011-11-11 |  |
-| [Parliamentary Salaries and Allowances Determination 2011](../secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) | SR 2011/410 | 1 | 2012-12-21 |  |
-| [Parliamentary Salaries and Allowances Determination 2012](../secondary-legislation/pco-drafted/2012/422-parliamentary-salaries-and-allowances-determination-2012.md) | SR 2012/422 | 1 | 2013-11-22 |  |
-| [Parliamentary Salaries and Allowances Determination 2013](../secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) | SR 2013/462 | 1 | 2015-02-26 |  |
-| [Parliamentary Salaries and Allowances Determination 2015](../secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) | LI 2015/41 | 1 | 2015-12-10 |  |
-| [Parliamentary Salaries and Allowances Determination 2016](../secondary-legislation/pco-drafted/2016/252-parliamentary-salaries-and-allowances-determination-2016.md) | LI 2016/252 | 1 | 2017-08-31 |  |
-| [Parliamentary Salaries and Allowances Determination 2017](../secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) | LI 2017/262 | 1 | 2018-06-30 |  |
-| [Parliamentary Salaries and Allowances Determination 2020](../secondary-legislation/pco-drafted/2020/113-parliamentary-salaries-and-allowances-determination-2020.md) | LI 2020/113 | 1 | 2020-10-18 |  |
-| [Parliamentary Salaries and Allowances Determination 2024](../secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) | SL 2024/121 | 1 | 2026-11-08 |  |
-| [Parliamentary Salaries Determination 2015](../secondary-legislation/pco-drafted/2015/129-parliamentary-salaries-determination-2015.md) | LI 2015/129 | 1 | 2015-12-10 |  |
-| [Parliamentary Service (Additional Parliamentary Precinct) Resolution 2009](../secondary-legislation/pco-drafted/2009/424-parliamentary-service-additional-parliamentary-precinct-resolution-2009.md) | SR 2009/424 | 1 | 2019-01-01 |  |
-| [Parliamentary Service (Additional Parliamentary Precincts) Resolution 2006](../secondary-legislation/pco-drafted/2006/192-parliamentary-service-additional-parliamentary-precincts-resolution-2006.md) | SR 2006/192 | 1 | 2021-12-14 |  |
-| [Parliamentary Service (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2009](../act/public/2009/18-parliamentary-service-continuation-of-interim-meaning-of-funding-for.md) | 2009 No 18 | 1 | 2011-01-01 |  |
+| [Parliamentary Salaries and Allowances Determination 2007](../secondary-legislation/pco-drafted/2007/352-parliamentary-salaries-and-allowances-determination-2007.md) | SR 2007/352 | 2 | 2008-11-20 |  |
+| [Parliamentary Salaries and Allowances Determination 2008](../secondary-legislation/pco-drafted/2008/435-parliamentary-salaries-and-allowances-determination-2008.md) | SR 2008/435 | 3 | 2009-11-05 |  |
+| [Parliamentary Salaries and Allowances Determination 2009](../secondary-legislation/pco-drafted/2009/340-parliamentary-salaries-and-allowances-determination-2009.md) | SR 2009/340 | 3 | 2010-07-01 |  |
+| [Parliamentary Salaries and Allowances Determination 2010](../secondary-legislation/pco-drafted/2010/487-parliamentary-salaries-and-allowances-determination-2010.md) | SR 2010/487 | 3 | 2011-11-11 |  |
+| [Parliamentary Salaries and Allowances Determination 2011](../secondary-legislation/pco-drafted/2011/410-parliamentary-salaries-and-allowances-determination-2011.md) | SR 2011/410 | 3 | 2012-12-21 |  |
+| [Parliamentary Salaries and Allowances Determination 2012](../secondary-legislation/pco-drafted/2012/422-parliamentary-salaries-and-allowances-determination-2012.md) | SR 2012/422 | 3 | 2013-11-22 |  |
+| [Parliamentary Salaries and Allowances Determination 2013](../secondary-legislation/pco-drafted/2013/462-parliamentary-salaries-and-allowances-determination-2013.md) | SR 2013/462 | 3 | 2015-02-26 |  |
+| [Parliamentary Salaries and Allowances Determination 2015](../secondary-legislation/pco-drafted/2015/41-parliamentary-salaries-and-allowances-determination-2015.md) | LI 2015/41 | 4 | 2015-12-10 |  |
+| [Parliamentary Salaries and Allowances Determination 2016](../secondary-legislation/pco-drafted/2016/252-parliamentary-salaries-and-allowances-determination-2016.md) | LI 2016/252 | 3 | 2017-08-31 |  |
+| [Parliamentary Salaries and Allowances Determination 2017](../secondary-legislation/pco-drafted/2017/262-parliamentary-salaries-and-allowances-determination-2017.md) | LI 2017/262 | 2 | 2018-06-30 |  |
+| [Parliamentary Salaries and Allowances Determination 2020](../secondary-legislation/pco-drafted/2020/113-parliamentary-salaries-and-allowances-determination-2020.md) | LI 2020/113 | 2 | 2020-10-18 |  |
+| [Parliamentary Salaries and Allowances Determination 2024](../secondary-legislation/pco-drafted/2024/121-parliamentary-salaries-and-allowances-determination-2024.md) | SL 2024/121 | 3 | 2026-11-08 |  |
+| [Parliamentary Salaries Determination 2015](../secondary-legislation/pco-drafted/2015/129-parliamentary-salaries-determination-2015.md) | LI 2015/129 | 3 | 2015-12-10 |  |
+| [Parliamentary Service (Additional Parliamentary Precinct) Resolution 2009](../secondary-legislation/pco-drafted/2009/424-parliamentary-service-additional-parliamentary-precinct-resolution-2009.md) | SR 2009/424 | 2 | 2019-01-01 |  |
+| [Parliamentary Service (Additional Parliamentary Precincts) Resolution 2006](../secondary-legislation/pco-drafted/2006/192-parliamentary-service-additional-parliamentary-precincts-resolution-2006.md) | SR 2006/192 | 2 | 2021-12-14 |  |
+| [Parliamentary Service (Continuation of Interim Meaning of Funding for Parliamentary Purposes) Act 2009](../act/public/2009/18-parliamentary-service-continuation-of-interim-meaning-of-funding-for.md) | 2009 No 18 | 2 | 2011-01-01 |  |
 | [Parliamentary Service (Parliamentary Precincts) Amendment Resolution 2023](../secondary-legislation/pco-drafted/2023/248-parliamentary-service-parliamentary-precincts-amendment-resolution-2023.md) | SL 2023/248 | 1 | 2023-09-06 | yes |
 | [Parliamentary Service (Parliamentary Precincts) Resolution 2021](../secondary-legislation/pco-drafted/2021/416-parliamentary-service-parliamentary-precincts-resolution-2021.md) | SL 2021/416 | 2 | 2023-11-01 | yes |
 | [Parliamentary Service Act 1985](../act/public/1985/128-parliamentary-service-act-1985.md) | 1985 No 128 | 1 | 1985-09-13 |  |
-| [Parliamentary Service Act 2000](../act/public/2000/17-parliamentary-service-act-2000.md) | 2000 No 17 | 1 | 2025-11-13 |  |
+| [Parliamentary Service Act 2000](../act/public/2000/17-parliamentary-service-act-2000.md) | 2000 No 17 | 15 | 2025-11-13 |  |
 | [Parliamentary Service Amendment](../act/public/1991/146-parliamentary-service-amendment.md) | 1991 No 146 | 1 | 1991-12-18 |  |
 | [Parliamentary Service Amendment Act 1988](../act/public/1988/29-parliamentary-service-amendment-act-1988.md) | 1988 No 29 | 1 | 1988-03-30 |  |
-| [Parliamentary Service Amendment Act 2008](../act/public/2008/57-parliamentary-service-amendment-act-2008.md) | 2008 No 57 | 1 | 2025-11-13 |  |
-| [Parliamentary Service Amendment Act 2010](../act/public/2010/138-parliamentary-service-amendment-act-2010.md) | 2010 No 138 | 1 | 2025-11-13 |  |
+| [Parliamentary Service Amendment Act 2008](../act/public/2008/57-parliamentary-service-amendment-act-2008.md) | 2008 No 57 | 2 | 2025-11-13 |  |
+| [Parliamentary Service Amendment Act 2010](../act/public/2010/138-parliamentary-service-amendment-act-2010.md) | 2010 No 138 | 2 | 2025-11-13 |  |
 | [Parliamentary Superannuation Determination 1984](../secondary-legislation/pco-drafted/1984/95-parliamentary-superannuation-determination-1984.md) | SR 1984/95 | 1 | 1984-04-06 | yes |
 | [Parliamentary Superannuation Determination 2003](../secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) | SR 2003/306 | 4 | 2025-11-13 | yes |
 | [Parliamentary Superannuation Determination 2003 Amendment Determination 2015](../secondary-legislation/pco-drafted/2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md) | LI 2015/317 | 1 | 2015-12-01 | yes |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2010](../secondary-legislation/pco-drafted/2010/219-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/219 | 1 | 2011-01-01 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination (No 3) 2010](../secondary-legislation/pco-drafted/2010/491-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/491 | 1 | 2011-11-27 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006](../secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2006/203 | 1 | 2007-12-01 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007](../secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2007/318 | 1 | 2008-11-01 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2008](../secondary-legislation/pco-drafted/2008/421-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2008/421 | 1 | 2010-05-10 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2010](../secondary-legislation/pco-drafted/2010/118-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/118 | 1 | 2010-07-30 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2011](../secondary-legislation/pco-drafted/2011/405-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2011/405 | 1 | 2012-07-01 |  |
-| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2012](../secondary-legislation/pco-drafted/2012/155-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2012/155 | 1 | 2013-12-16 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination (No 2) 2010](../secondary-legislation/pco-drafted/2010/219-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/219 | 2 | 2011-01-01 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination (No 3) 2010](../secondary-legislation/pco-drafted/2010/491-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/491 | 2 | 2011-11-27 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2006](../secondary-legislation/pco-drafted/2006/203-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2006/203 | 2 | 2007-12-01 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2007](../secondary-legislation/pco-drafted/2007/318-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2007/318 | 2 | 2008-11-01 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2008](../secondary-legislation/pco-drafted/2008/421-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2008/421 | 2 | 2010-05-10 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2010](../secondary-legislation/pco-drafted/2010/118-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2010/118 | 2 | 2010-07-30 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2011](../secondary-legislation/pco-drafted/2011/405-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2011/405 | 2 | 2012-07-01 |  |
+| [Parliamentary Travel, Accommodation, Attendance, and Communications Services Determination 2012](../secondary-legislation/pco-drafted/2012/155-parliamentary-travel-accommodation-attendance-and-communications-services.md) | SR 2012/155 | 2 | 2013-12-16 |  |
 | [Parliamentary Witnesses Indemnity Act 1883](../act/public/1883/3-parliamentary-witnesses-indemnity-act-1883.md) | 1883 No 3 | 1 | 1883-07-28 |  |
 | [Parnell Reserve Act 1878](../act/local/1878/43-parnell-reserve-act-1878.md) | 1878 No 43 | 1 | 1878-10-29 |  |
 | [Parole (Drug and Alcohol Testing) Amendment Act 2016](../act/public/2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md) | 2016 No 84 | 1 | 2016-11-15 | yes |
@@ -210,26 +210,26 @@
 | [Parole Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/257-parole-amendment-regulations-2007.md) | SR 2007/257 | 1 | 2007-11-05 | yes |
 | [Parole Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/490-parole-amendment-regulations-2013.md) | SR 2013/490 | 1 | 2013-12-11 | yes |
 | [Parole Regulations 2002](../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) | SR 2002/179 | 8 | 2017-08-22 | yes |
-| [Partition Act 1539](../act/imperial/1539/1-partition-act-1539.md) | 1539 No 1 | 1 | 2008-01-01 |  |
-| [Partition Act 1540](../act/imperial/1540/32-partition-act-1540.md) | 1540 No 32 | 1 | 2008-01-01 |  |
+| [Partition Act 1539](../act/imperial/1539/1-partition-act-1539.md) | 1539 No 1 | 2 | 2008-01-01 |  |
+| [Partition Act 1540](../act/imperial/1540/32-partition-act-1540.md) | 1540 No 32 | 2 | 2008-01-01 |  |
 | [Partition Act 1870](../act/public/1870/6-partition-act-1870.md) | 1870 No 6 | 1 | 1870-07-23 |  |
 | [Partnership Act 1891](../act/public/1891/6-partnership-act-1891.md) | 1891 No 6 | 1 | 1891-08-04 |  |
-| [Partnership Act 1908](../act/public/1908/139-partnership-act-1908.md) | 1908 No 139 | 1 | 2020-04-21 |  |
+| [Partnership Act 1908](../act/public/1908/139-partnership-act-1908.md) | 1908 No 139 | 7 | 2020-04-21 |  |
 | [Partnership Law Act 2019](../act/public/2019/53-partnership-law-act-2019.md) | 2019 No 53 | 5 | 2026-11-02 | yes |
 | [Partnership Law Amendment Act 1866](../act/public/1866/2-partnership-law-amendment-act-1866.md) | 1866 No 2 | 1 | 1866-08-10 |  |
-| [Partnerships (Architects) Order 1972](../secondary-legislation/pco-drafted/1972/81-partnerships-architects-order-1972.md) | SR 1972/81 | 1 | 2008-05-02 |  |
-| [Partnerships (Law Practitioners) Order 1982](../secondary-legislation/pco-drafted/1982/120-partnerships-law-practitioners-order-1982.md) | SR 1982/120 | 1 | 2008-05-02 |  |
+| [Partnerships (Architects) Order 1972](../secondary-legislation/pco-drafted/1972/81-partnerships-architects-order-1972.md) | SR 1972/81 | 2 | 2008-05-02 |  |
+| [Partnerships (Law Practitioners) Order 1982](../secondary-legislation/pco-drafted/1982/120-partnerships-law-practitioners-order-1982.md) | SR 1982/120 | 2 | 2008-05-02 |  |
 | [Passenger Service Vehicle Construction Regulations Revocation Order 2007](../secondary-legislation/pco-drafted/2007/7-passenger-service-vehicle-construction-regulations-revocation-order-2007.md) | SR 2007/7 | 1 | 2008-11-06 |  |
-| [Passport (Fees) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/301-passport-fees-amendment-regulations-2001.md) | SR 2001/301 | 1 | 2015-11-30 |  |
-| [Passport (Fees) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/157-passport-fees-amendment-regulations-2003.md) | SR 2003/157 | 1 | 2015-11-30 |  |
-| [Passport (Fees) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/308-passport-fees-amendment-regulations-2004.md) | SR 2004/308 | 1 | 2015-11-30 |  |
-| [Passport (Fees) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) | SR 2005/287 | 1 | 2015-11-30 |  |
-| [Passport (Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) | SR 2011/132 | 1 | 2015-11-30 |  |
-| [Passport (Fees) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/332-passport-fees-amendment-regulations-2012.md) | SR 2012/332 | 1 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/301-passport-fees-amendment-regulations-2001.md) | SR 2001/301 | 2 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/157-passport-fees-amendment-regulations-2003.md) | SR 2003/157 | 2 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/308-passport-fees-amendment-regulations-2004.md) | SR 2004/308 | 2 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/287-passport-fees-amendment-regulations-2005.md) | SR 2005/287 | 2 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/132-passport-fees-amendment-regulations-2011.md) | SR 2011/132 | 2 | 2015-11-30 |  |
+| [Passport (Fees) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/332-passport-fees-amendment-regulations-2012.md) | SR 2012/332 | 2 | 2015-11-30 |  |
 | [Passport (Fees) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/9-passport-fees-amendment-regulations-2019.md) | LI 2019/9 | 1 | 2019-01-29 | yes |
 | [Passport (Fees) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/144-passport-fees-amendment-regulations-2022.md) | SL 2022/144 | 1 | 2022-05-23 | yes |
 | [Passport (Fees) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/75-passport-fees-amendment-regulations-2025.md) | SL 2025/75 | 1 | 2025-04-28 | yes |
-| [Passport (Fees) Regulations 1996](../secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) | SR 1996/132 | 1 | 2015-11-30 |  |
+| [Passport (Fees) Regulations 1996](../secondary-legislation/pco-drafted/1996/132-passport-fees-regulations-1996.md) | SR 1996/132 | 4 | 2015-11-30 |  |
 | [Passport (Fees) Regulations 2015](../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) | LI 2015/264 | 4 | 2025-05-02 | yes |
 | [Passports Act 1934](../act/public/1934/7-passports-act-1934.md) | 1934 No 7 | 1 | 1934-08-24 |  |
 | [Passports Act 1946](../act/public/1946/10-passports-act-1946.md) | 1946 No 10 | 1 | 1946-09-16 |  |
@@ -258,10 +258,10 @@
 | [Patea Harbour Board Act 1885](../act/local/1885/5-patea-harbour-board-act-1885.md) | 1885 No 5 | 1 | 1885-09-17 |  |
 | [Patea Harbour Endowment Act 1892](../act/local/1892/27-patea-harbour-endowment-act-1892.md) | 1892 No 27 | 2 | 2007-09-03 | yes |
 | [Patea Harbour Land Act 1882](../act/local/1882/13-patea-harbour-land-act-1882.md) | 1882 No 13 | 2 | 2007-09-03 | yes |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/156-patents-patent-cooperation-treaty-amendment-regulations-1999.md) | SR 1999/156 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/357-patents-patent-cooperation-treaty-amendment-regulations-2001.md) | SR 2001/357 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/42-patents-patent-cooperation-treaty-amendment-regulations-2002.md) | SR 2002/42 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Regulations 1992](../secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) | SR 1992/316 | 1 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/156-patents-patent-cooperation-treaty-amendment-regulations-1999.md) | SR 1999/156 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/357-patents-patent-cooperation-treaty-amendment-regulations-2001.md) | SR 2001/357 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/42-patents-patent-cooperation-treaty-amendment-regulations-2002.md) | SR 2002/42 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Regulations 1992](../secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) | SR 1992/316 | 2 | 2014-09-13 |  |
 | [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016](../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | 2016 No 89 | 2 | 2017-02-24 | yes |
 | [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 Commencement Order 2017](../secondary-legislation/pco-drafted/2017/2-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | LI 2017/2 | 1 | 2017-01-24 | yes |
 | [Patents (United States of America) Regulations 1956](../secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | SR 1956/159 | 2 | 2014-09-13 | yes |
@@ -269,7 +269,7 @@
 | [Patents Act 1870](../act/public/1870/89-patents-act-1870.md) | 1870 No 89 | 1 | 1870-09-12 |  |
 | [Patents Act 1883](../act/public/1883/14-patents-act-1883.md) | 1883 No 14 | 1 | 1883-09-08 |  |
 | [Patents Act 1883 Amendment Act 1885](../act/public/1885/2-patents-act-1883-amendment-act-1885.md) | 1885 No 2 | 1 | 1885-07-11 |  |
-| [Patents Act 1953](../act/public/1953/64-patents-act-1953.md) | 1953 No 64 | 1 | 2017-02-24 |  |
+| [Patents Act 1953](../act/public/1953/64-patents-act-1953.md) | 1953 No 64 | 7 | 2017-02-24 |  |
 | [Patents Act 2013](../act/public/2013/68-patents-act-2013.md) | 2013 No 68 | 13 | 2026-09-04 | yes |
 | [Patents Act Amendment Act 1879](../act/public/1879/30-patents-act-amendment-act-1879.md) | 1879 No 30 | 1 | 1879-12-19 |  |
 | [Patents Act Amendment Act 1882](../act/public/1882/18-patents-act-amendment-act-1882.md) | 1882 No 18 | 1 | 1882-09-13 |  |
@@ -277,11 +277,11 @@
 | [Patents Acts Amendment Act 1881](../act/public/1881/22-patents-acts-amendment-act-1881.md) | 1881 No 22 | 1 | 1881-09-23 |  |
 | [Patents Amendment Act 1972](../act/public/1972/91-patents-amendment-act-1972.md) | 1972 No 91 | 1 | 1972-10-20 |  |
 | [Patents Amendment Act 1976](../act/public/1976/112-patents-amendment-act-1976.md) | 1976 No 112 | 1 | 1976-12-09 |  |
-| [Patents Amendment Act 1992](../act/public/1992/81-patents-amendment-act-1992.md) | 1992 No 81 | 1 | 2017-02-24 |  |
-| [Patents Amendment Act 1994](../act/public/1994/122-patents-amendment-act-1994.md) | 1994 No 122 | 1 | 2017-02-24 |  |
+| [Patents Amendment Act 1992](../act/public/1992/81-patents-amendment-act-1992.md) | 1992 No 81 | 3 | 2017-02-24 |  |
+| [Patents Amendment Act 1994](../act/public/1994/122-patents-amendment-act-1994.md) | 1994 No 122 | 3 | 2017-02-24 |  |
 | [Patents Amendment Act 1996](../act/public/1996/139-patents-amendment-act-1996.md) | 1996 No 139 | 1 | 1996-09-02 |  |
-| [Patents Amendment Act 1999](../act/public/1999/119-patents-amendment-act-1999.md) | 1999 No 119 | 1 | 2017-02-24 |  |
-| [Patents Amendment Act 2002](../act/public/2002/72-patents-amendment-act-2002.md) | 2002 No 72 | 1 | 2017-02-24 |  |
+| [Patents Amendment Act 1999](../act/public/1999/119-patents-amendment-act-1999.md) | 1999 No 119 | 3 | 2017-02-24 |  |
+| [Patents Amendment Act 2002](../act/public/2002/72-patents-amendment-act-2002.md) | 2002 No 72 | 3 | 2017-02-24 |  |
 | [Patents Amendment Act 2026](../act/public/2026/31-patents-amendment-act-2026.md) | 2026 No 31 | 2 | 2026-06-05 | yes |
 | [Patents Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/302-patents-amendment-act-commencement-order-1994.md) | SR 1994/302 | 1 | 2007-09-03 | yes |
 | [Patents Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/154-patents-amendment-regulations-1999.md) | SR 1999/154 | 1 | 2007-09-03 | yes |
@@ -289,7 +289,7 @@
 | [Patents Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/220-patents-amendment-regulations-2019.md) | LI 2019/220 | 1 | 2019-09-16 | yes |
 | [Patents Regulations 1954](../secondary-legislation/pco-drafted/1954/211-patents-regulations-1954.md) | SR 1954/211 | 5 | 2020-02-13 | yes |
 | [Patents Regulations 2014](../secondary-legislation/pco-drafted/2014/275-patents-regulations-2014.md) | LI 2014/275 | 5 | 2022-04-12 | yes |
-| [Patents, Designs, and Trade Marks Convention Order 2000](../secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) | SR 2000/236 | 1 | 2012-08-23 |  |
+| [Patents, Designs, and Trade Marks Convention Order 2000](../secondary-legislation/pco-drafted/2000/236-patents-designs-and-trade-marks-convention-order-2000.md) | SR 2000/236 | 2 | 2012-08-23 |  |
 | [Patents, Designs, and Trade Marks Convention Order 2012](../secondary-legislation/pco-drafted/2012/189-patents-designs-and-trade-marks-convention-order-2012.md) | SR 2012/189 | 2 | 2014-09-13 | yes |
 | [Patents, Designs, and Trade-marks Act 1889](../act/public/1889/12-patents-designs-and-trade-marks-act-1889.md) | 1889 No 12 | 1 | 1889-09-02 |  |
 | [Patents, Designs, and Trade-marks Act 1908](../act/public/1908/140-patents-designs-and-trade-marks-act-1908.md) | 1908 No 140 | 1 | 1908-08-04 |  |
@@ -338,41 +338,41 @@
 | [Payments to Provinces Act 1872](../act/public/1872/24-payments-to-provinces-act-1872.md) | 1872 No 24 | 1 | 1872-10-25 |  |
 | [Paynes Ford Scenic Reserve Bylaws 1995](../secondary-legislation/pco-drafted/1995/225-paynes-ford-scenic-reserve-bylaws-1995.md) | SR 1995/225 | 1 | 1995-10-20 | yes |
 | [Payroll Tax Act 1970](../act/public/1970/20-payroll-tax-act-1970.md) | 1970 No 20 | 1 | 1970-09-14 |  |
-| [Payroll Tax Repeal Act 1973](../act/public/1973/21-payroll-tax-repeal-act-1973.md) | 1973 No 21 | 1 | 1995-04-01 | yes |
+| [Payroll Tax Repeal Act 1973](../act/public/1973/21-payroll-tax-repeal-act-1973.md) | 1973 No 21 | 2 | 1995-04-01 | yes |
 | [Peel Forest Act 1926](../act/public/1926/31-peel-forest-act-1926.md) | 1926 No 31 | 1 | 1926-09-09 |  |
 | [Peel Forest Amendment Act 1927](../act/public/1927/19-peel-forest-amendment-act-1927.md) | 1927 No 19 | 1 | 1927-10-21 |  |
-| [Peggy Joan Boys Voluntary Settlement Act 1951](../act/private/1951/5-peggy-joan-boys-voluntary-settlement-act-1951.md) | 1951 No 5 | 1 | 1951-11-24 | yes |
-| [Pehiaweri Maori Church and Marae Site Vesting Act 1981](../act/private/1981/2-pehiaweri-maori-church-and-marae-site-vesting-act-1981.md) | 1981 No 2 | 1 | 1981-10-07 | yes |
+| [Peggy Joan Boys Voluntary Settlement Act 1951](../act/private/1951/5-peggy-joan-boys-voluntary-settlement-act-1951.md) | 1951 No 5 | 2 | 1951-11-24 | yes |
+| [Pehiaweri Maori Church and Marae Site Vesting Act 1981](../act/private/1981/2-pehiaweri-maori-church-and-marae-site-vesting-act-1981.md) | 1981 No 2 | 2 | 1981-10-07 | yes |
 | [Penal Institutions (Arohata Prison) Notice (No 2) 1998](../secondary-legislation/pco-drafted/1998/452-penal-institutions-arohata-prison-notice-no-2-1998.md) | SR 1998/452 | 1 | 1998-12-18 | yes |
-| [Penal Institutions (Auckland Central Remand Prison) Notice 2001](../secondary-legislation/pco-drafted/2001/183-penal-institutions-auckland-central-remand-prison-notice-2001.md) | SR 2001/183 | 1 | 2011-05-27 |  |
-| [Penal Institutions (Auckland Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/294-penal-institutions-auckland-prison-notice-2004.md) | SR 2004/294 | 1 | 2012-07-13 |  |
+| [Penal Institutions (Auckland Central Remand Prison) Notice 2001](../secondary-legislation/pco-drafted/2001/183-penal-institutions-auckland-central-remand-prison-notice-2001.md) | SR 2001/183 | 2 | 2011-05-27 |  |
+| [Penal Institutions (Auckland Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/294-penal-institutions-auckland-prison-notice-2004.md) | SR 2004/294 | 2 | 2012-07-13 |  |
 | [Penal Institutions (Bell Street (Wanganui) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/248-penal-institutions-bell-street-wanganui-police-jail-notice-2003.md) | SR 2003/248 | 1 | 2003-09-12 | yes |
 | [Penal Institutions (Bridge Street (Hamilton) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/168-penal-institutions-bridge-street-hamilton-police-jail-notice-2003.md) | SR 2003/168 | 1 | 2003-07-11 | yes |
 | [Penal Institutions (Buscomb Avenue (Waitakere City) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/411-penal-institutions-buscomb-avenue-waitakere-city-police-jail-notice-2001.md) | SR 2001/411 | 1 | 2001-12-20 | yes |
-| [Penal Institutions (Cameron Street (Whangarei) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | SR 2001/412 | 1 | 2014-08-02 |  |
-| [Penal Institutions (Christchurch Prison) Notice 2001](../secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) | SR 2001/202 | 1 | 2014-06-02 |  |
-| [Penal Institutions (Cook Street (Auckland Central) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/413-penal-institutions-cook-street-auckland-central-police-jail-notice-2001.md) | SR 2001/413 | 1 | 2018-01-01 |  |
+| [Penal Institutions (Cameron Street (Whangarei) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/412-penal-institutions-cameron-street-whangarei-police-jail-notice-2001.md) | SR 2001/412 | 2 | 2014-08-02 |  |
+| [Penal Institutions (Christchurch Prison) Notice 2001](../secondary-legislation/pco-drafted/2001/202-penal-institutions-christchurch-prison-notice-2001.md) | SR 2001/202 | 2 | 2014-06-02 |  |
+| [Penal Institutions (Cook Street (Auckland Central) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/413-penal-institutions-cook-street-auckland-central-police-jail-notice-2001.md) | SR 2001/413 | 2 | 2018-01-01 |  |
 | [Penal Institutions (Don Street (Invercargill) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/338-penal-institutions-don-street-invercargill-police-jail-notice-2001.md) | SR 2001/338 | 1 | 2001-11-09 | yes |
-| [Penal Institutions (Dunedin Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/295-penal-institutions-dunedin-prison-notice-2004.md) | SR 2004/295 | 1 | 2010-07-16 |  |
+| [Penal Institutions (Dunedin Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/295-penal-institutions-dunedin-prison-notice-2004.md) | SR 2004/295 | 2 | 2010-07-16 |  |
 | [Penal Institutions (Dunedin Prison) Revocation Notice 2010](../secondary-legislation/pco-drafted/2010/199-penal-institutions-dunedin-prison-revocation-notice-2010.md) | SR 2010/199 | 1 | 2010-07-05 | yes |
-| [Penal Institutions (Fenton Street (Rotorua) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/166-penal-institutions-fenton-street-rotorua-police-jail-notice-2003.md) | SR 2003/166 | 1 | 2015-02-02 |  |
-| [Penal Institutions (Fergusson Drive (Upper Hutt) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/247-penal-institutions-fergusson-drive-upper-hutt-police-jail-notice-2003.md) | SR 2003/247 | 1 | 2003-09-12 | yes |
+| [Penal Institutions (Fenton Street (Rotorua) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/166-penal-institutions-fenton-street-rotorua-police-jail-notice-2003.md) | SR 2003/166 | 2 | 2015-02-02 |  |
+| [Penal Institutions (Fergusson Drive (Upper Hutt) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/247-penal-institutions-fergusson-drive-upper-hutt-police-jail-notice-2003.md) | SR 2003/247 | 2 | 2003-09-12 | yes |
 | [Penal Institutions (Great King Street (Dunedin) Police Jail) Notice 2002](../secondary-legislation/pco-drafted/2002/65-penal-institutions-great-king-street-dunedin-police-jail-notice-2002.md) | SR 2002/65 | 1 | 2002-03-15 | yes |
 | [Penal Institutions (Hagley Street (Porirua) Police Jail) Notice 2002](../secondary-legislation/pco-drafted/2002/66-penal-institutions-hagley-street-porirua-police-jail-notice-2002.md) | SR 2002/66 | 1 | 2002-03-15 | yes |
 | [Penal Institutions (Hawke's Bay Regional Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/296-penal-institutions-hawkes-bay-regional-prison-notice-2004.md) | SR 2004/296 | 1 | 2004-09-08 | yes |
-| [Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) | SR 2001/414 | 1 | 2013-01-11 |  |
+| [Penal Institutions (Hereford Street (Christchurch) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/414-penal-institutions-hereford-street-christchurch-police-jail-notice-2001.md) | SR 2001/414 | 2 | 2013-01-11 |  |
 | [Penal Institutions (Invercargill Prison) Notice 1998](../secondary-legislation/pco-drafted/1998/116-penal-institutions-invercargill-prison-notice-1998.md) | SR 1998/116 | 1 | 1998-06-05 | yes |
 | [Penal Institutions (Kings Crescent (Lower Hutt) Police Jail) Notice 2002](../secondary-legislation/pco-drafted/2002/67-penal-institutions-kings-crescent-lower-hutt-police-jail-notice-2002.md) | SR 2002/67 | 1 | 2002-03-15 | yes |
 | [Penal Institutions (Logan Street (Tokoroa) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/164-penal-institutions-logan-street-tokoroa-police-jail-notice-2003.md) | SR 2003/164 | 1 | 2003-07-11 | yes |
 | [Penal Institutions (Manawatu Prison) Notice 1998](../secondary-legislation/pco-drafted/1998/272-penal-institutions-manawatu-prison-notice-1998.md) | SR 1998/272 | 1 | 1998-09-18 | yes |
 | [Penal Institutions (Monmouth Street (Tauranga) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/165-penal-institutions-monmouth-street-tauranga-police-jail-notice-2003.md) | SR 2003/165 | 1 | 2003-07-11 | yes |
-| [Penal Institutions (Mount Eden Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/297-penal-institutions-mount-eden-prison-notice-2004.md) | SR 2004/297 | 1 | 2011-05-27 |  |
-| [Penal Institutions (New Plymouth Prison) Notice 1998](../secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) | SR 1998/118 | 1 | 2013-08-01 |  |
-| [Penal Institutions (New Plymouth Prison) Revocation Notice 2013](../secondary-legislation/pco-drafted/2013/289-penal-institutions-new-plymouth-prison-revocation-notice-2013.md) | SR 2013/289 | 1 | 2018-08-01 |  |
+| [Penal Institutions (Mount Eden Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/297-penal-institutions-mount-eden-prison-notice-2004.md) | SR 2004/297 | 2 | 2011-05-27 |  |
+| [Penal Institutions (New Plymouth Prison) Notice 1998](../secondary-legislation/pco-drafted/1998/118-penal-institutions-new-plymouth-prison-notice-1998.md) | SR 1998/118 | 2 | 2013-08-01 |  |
+| [Penal Institutions (New Plymouth Prison) Revocation Notice 2013](../secondary-legislation/pco-drafted/2013/289-penal-institutions-new-plymouth-prison-revocation-notice-2013.md) | SR 2013/289 | 2 | 2018-08-01 |  |
 | [Penal Institutions (North Street (Timaru) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/415-penal-institutions-north-street-timaru-police-jail-notice-2001.md) | SR 2001/415 | 1 | 2001-12-20 | yes |
 | [Penal Institutions (Ohura Prison) Revocation Notice 2006](../secondary-legislation/pco-drafted/2006/138-penal-institutions-ohura-prison-revocation-notice-2006.md) | SR 2006/138 | 1 | 2007-09-04 | yes |
-| [Penal Institutions (Peel Street (Gisborne) Police Jail) Notice 2002](../secondary-legislation/pco-drafted/2002/68-penal-institutions-peel-street-gisborne-police-jail-notice-2002.md) | SR 2002/68 | 1 | 2008-06-27 |  |
-| [Penal Institutions (Police Jails) Notice 1976](../secondary-legislation/pco-drafted/1976/156-penal-institutions-police-jails-notice-1976.md) | SR 1976/156 | 1 | 2011-05-12 |  |
+| [Penal Institutions (Peel Street (Gisborne) Police Jail) Notice 2002](../secondary-legislation/pco-drafted/2002/68-penal-institutions-peel-street-gisborne-police-jail-notice-2002.md) | SR 2002/68 | 2 | 2008-06-27 |  |
+| [Penal Institutions (Police Jails) Notice 1976](../secondary-legislation/pco-drafted/1976/156-penal-institutions-police-jails-notice-1976.md) | SR 1976/156 | 2 | 2011-05-12 |  |
 | [Penal Institutions (Powderham Street (New Plymouth) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/339-penal-institutions-powderham-street-new-plymouth-police-jail-notice-2001.md) | SR 2001/339 | 1 | 2001-11-09 | yes |
 | [Penal Institutions (Princes Street (Hawera) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/167-penal-institutions-princes-street-hawera-police-jail-notice-2003.md) | SR 2003/167 | 1 | 2003-07-11 | yes |
 | [Penal Institutions (Railway Road (Hastings) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/340-penal-institutions-railway-road-hastings-police-jail-notice-2001.md) | SR 2001/340 | 1 | 2001-11-09 | yes |
@@ -380,13 +380,13 @@
 | [Penal Institutions (Rolleston Prison) Notice 2001](../secondary-legislation/pco-drafted/2001/42-penal-institutions-rolleston-prison-notice-2001.md) | SR 2001/42 | 1 | 2001-03-23 | yes |
 | [Penal Institutions (St John Street (Nelson) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/246-penal-institutions-st-john-street-nelson-police-jail-notice-2003.md) | SR 2003/246 | 1 | 2003-09-12 | yes |
 | [Penal Institutions (Station Street (Napier) Police Jail) Notice 2001](../secondary-legislation/pco-drafted/2001/296-penal-institutions-station-street-napier-police-jail-notice-2001.md) | SR 2001/296 | 1 | 2001-09-28 | yes |
-| [Penal Institutions (Tongariro Prison and Rangipo Prison) Notice (No 2) 1998](../secondary-legislation/pco-drafted/1998/453-penal-institutions-tongariro-prison-and-rangipo-prison-notice-no-2-1998.md) | SR 1998/453 | 1 | 2014-07-02 |  |
+| [Penal Institutions (Tongariro Prison and Rangipo Prison) Notice (No 2) 1998](../secondary-legislation/pco-drafted/1998/453-penal-institutions-tongariro-prison-and-rangipo-prison-notice-no-2-1998.md) | SR 1998/453 | 2 | 2014-07-02 |  |
 | [Penal Institutions (Victoria Street (Wellington) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/245-penal-institutions-victoria-street-wellington-police-jail-notice-2003.md) | SR 2003/245 | 1 | 2003-09-12 | yes |
-| [Penal Institutions (Waikeria Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) | SR 2004/298 | 1 | 2014-08-02 |  |
+| [Penal Institutions (Waikeria Prison) Notice 2004](../secondary-legislation/pco-drafted/2004/298-penal-institutions-waikeria-prison-notice-2004.md) | SR 2004/298 | 2 | 2014-08-02 |  |
 | [Penal Institutions (Waitangi Tuku Road (Chatham Islands) Police Jail) Notice 2003](../secondary-legislation/pco-drafted/2003/244-penal-institutions-waitangi-tuku-road-chatham-islands-police-jail-notice-2003.md) | SR 2003/244 | 1 | 2003-09-12 | yes |
-| [Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1999](../secondary-legislation/pco-drafted/1999/300-penal-institutions-wanganui-kaitoke-prison-notice-1999.md) | SR 1999/300 | 1 | 2008-06-27 |  |
-| [Penal Institutions (Wellington Prison) Notice 2003](../secondary-legislation/pco-drafted/2003/130-penal-institutions-wellington-prison-notice-2003.md) | SR 2003/130 | 1 | 2013-08-01 |  |
-| [Penal Institutions (Wellington Prison) Revocation Notice 2013](../secondary-legislation/pco-drafted/2013/288-penal-institutions-wellington-prison-revocation-notice-2013.md) | SR 2013/288 | 1 | 2018-08-01 |  |
+| [Penal Institutions (Wanganui (Kaitoke) Prison) Notice 1999](../secondary-legislation/pco-drafted/1999/300-penal-institutions-wanganui-kaitoke-prison-notice-1999.md) | SR 1999/300 | 2 | 2008-06-27 |  |
+| [Penal Institutions (Wellington Prison) Notice 2003](../secondary-legislation/pco-drafted/2003/130-penal-institutions-wellington-prison-notice-2003.md) | SR 2003/130 | 2 | 2013-08-01 |  |
+| [Penal Institutions (Wellington Prison) Revocation Notice 2013](../secondary-legislation/pco-drafted/2013/288-penal-institutions-wellington-prison-revocation-notice-2013.md) | SR 2013/288 | 2 | 2018-08-01 |  |
 | [Penal Institutions Act 1954](../act/public/1954/51-penal-institutions-act-1954.md) | 1954 No 51 | 1 | 1954-09-30 |  |
 | [Penal Institutions Amendment Act](../act/public/1991/128-penal-institutions-amendment-act.md) | 1991 No 128 | 1 | 1991-12-18 |  |
 | [Penal Institutions Amendment Act (No. 2) 1978](../act/public/1978/67-penal-institutions-amendment-act-no-2-1978.md) | 1978 No 67 | 1 | 1978-10-18 |  |
@@ -409,19 +409,19 @@
 | [Penal Institutions Amendment Act 1989](../act/public/1989/126-penal-institutions-amendment-act-1989.md) | 1989 No 126 | 1 | 1989-12-12 |  |
 | [Penal Institutions Amendment Act 1993](../act/public/1993/30-penal-institutions-amendment-act-1993.md) | 1993 No 30 | 1 | 1993-05-17 |  |
 | [Penal Institutions Amendment Act 1994](../act/public/1994/120-penal-institutions-amendment-act-1994.md) | 1994 No 120 | 1 | 1994-12-08 |  |
-| [Penal Institutions Amendment Act 1994 Commencement Order 1997](../secondary-legislation/pco-drafted/1997/371-penal-institutions-amendment-act-1994-commencement-order-1997.md) | SR 1997/371 | 1 | 2011-05-12 |  |
-| [Penal Institutions Amendment Act 1994 Commencement Order 1999](../secondary-legislation/pco-drafted/1999/138-penal-institutions-amendment-act-1994-commencement-order-1999.md) | SR 1999/138 | 1 | 2011-05-12 |  |
+| [Penal Institutions Amendment Act 1994 Commencement Order 1997](../secondary-legislation/pco-drafted/1997/371-penal-institutions-amendment-act-1994-commencement-order-1997.md) | SR 1997/371 | 2 | 2011-05-12 |  |
+| [Penal Institutions Amendment Act 1994 Commencement Order 1999](../secondary-legislation/pco-drafted/1999/138-penal-institutions-amendment-act-1994-commencement-order-1999.md) | SR 1999/138 | 2 | 2011-05-12 |  |
 | [Penal Institutions Amendment Act 1996](../act/public/1996/140-penal-institutions-amendment-act-1996.md) | 1996 No 140 | 1 | 1996-09-02 |  |
 | [Penal Institutions Amendment Act 1997](../act/public/1997/58-penal-institutions-amendment-act-1997.md) | 1997 No 58 | 1 | 1997-08-20 |  |
-| [Penal Institutions Amendment Act 1997 Commencement Order 1997](../secondary-legislation/pco-drafted/1997/372-penal-institutions-amendment-act-1997-commencement-order-1997.md) | SR 1997/372 | 1 | 2011-05-12 |  |
+| [Penal Institutions Amendment Act 1997 Commencement Order 1997](../secondary-legislation/pco-drafted/1997/372-penal-institutions-amendment-act-1997-commencement-order-1997.md) | SR 1997/372 | 2 | 2011-05-12 |  |
 | [Penal Institutions Amendment Act 1999](../act/public/1999/114-penal-institutions-amendment-act-1999.md) | 1999 No 114 | 1 | 1999-10-14 |  |
-| [Penal Institutions Amendment Act Commencement Order (No 2) 1995](../secondary-legislation/pco-drafted/1995/210-penal-institutions-amendment-act-commencement-order-no-2-1995.md) | SR 1995/210 | 1 | 2011-05-12 |  |
-| [Penal Institutions Amendment Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/3-penal-institutions-amendment-act-commencement-order-1995.md) | SR 1995/3 | 1 | 2011-05-12 |  |
-| [Penal Institutions Notice (No 2) 1969](../secondary-legislation/pco-drafted/1969/224-penal-institutions-notice-no-2-1969.md) | SR 1969/224 | 1 | 2011-05-12 |  |
-| [Penal Institutions Notice (No 2) 1986](../secondary-legislation/pco-drafted/1986/318-penal-institutions-notice-no-2-1986.md) | SR 1986/318 | 1 | 2011-05-12 |  |
-| [Penal Institutions Notice (No 3) 1972](../secondary-legislation/pco-drafted/1972/268-penal-institutions-notice-no-3-1972.md) | SR 1972/268 | 1 | 2011-05-12 |  |
-| [Penal Institutions Notice (No 3) 1978](../secondary-legislation/pco-drafted/1978/251-penal-institutions-notice-no-3-1978.md) | SR 1978/251 | 1 | 2011-05-12 |  |
-| [Penal Institutions Notice (No 4) 1965](../secondary-legislation/pco-drafted/1965/166-penal-institutions-notice-no-4-1965.md) | SR 1965/166 | 1 | 2011-05-12 |  |
+| [Penal Institutions Amendment Act Commencement Order (No 2) 1995](../secondary-legislation/pco-drafted/1995/210-penal-institutions-amendment-act-commencement-order-no-2-1995.md) | SR 1995/210 | 2 | 2011-05-12 |  |
+| [Penal Institutions Amendment Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/3-penal-institutions-amendment-act-commencement-order-1995.md) | SR 1995/3 | 2 | 2011-05-12 |  |
+| [Penal Institutions Notice (No 2) 1969](../secondary-legislation/pco-drafted/1969/224-penal-institutions-notice-no-2-1969.md) | SR 1969/224 | 2 | 2011-05-12 |  |
+| [Penal Institutions Notice (No 2) 1986](../secondary-legislation/pco-drafted/1986/318-penal-institutions-notice-no-2-1986.md) | SR 1986/318 | 2 | 2011-05-12 |  |
+| [Penal Institutions Notice (No 3) 1972](../secondary-legislation/pco-drafted/1972/268-penal-institutions-notice-no-3-1972.md) | SR 1972/268 | 2 | 2011-05-12 |  |
+| [Penal Institutions Notice (No 3) 1978](../secondary-legislation/pco-drafted/1978/251-penal-institutions-notice-no-3-1978.md) | SR 1978/251 | 2 | 2011-05-12 |  |
+| [Penal Institutions Notice (No 4) 1965](../secondary-legislation/pco-drafted/1965/166-penal-institutions-notice-no-4-1965.md) | SR 1965/166 | 2 | 2011-05-12 |  |
 | [Penal Institutions Notice 1989](../secondary-legislation/pco-drafted/1989/274-penal-institutions-notice-1989.md) | SR 1989/274 | 1 | 2007-09-03 |  |
 | [Penalties Recovery and Remission Act 1888](../act/public/1888/4-penalties-recovery-and-remission-act-1888.md) | 1888 No 4 | 1 | 1888-06-29 |  |
 | [Penalties Remission Act 1908](../act/public/1908/142-penalties-remission-act-1908.md) | 1908 No 142 | 1 | 1908-08-04 |  |
@@ -437,33 +437,33 @@
 | [Pensions Amendment Act 1932](../act/public/1932/15-pensions-amendment-act-1932.md) | 1932 No 15 | 1 | 1932-11-19 |  |
 | [Pensions Amendment Act 1936](../act/public/1936/26-pensions-amendment-act-1936.md) | 1936 No 26 | 1 | 1936-09-04 |  |
 | [Pensions Amendment Act 1937](../act/public/1937/32-pensions-amendment-act-1937.md) | 1937 No 32 | 1 | 1938-03-15 |  |
-| [Periodic Detention Order (No 2) 1972](../secondary-legislation/pco-drafted/1972/89-periodic-detention-order-no-2-1972.md) | SR 1972/89 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 2) 1973](../secondary-legislation/pco-drafted/1973/110-periodic-detention-order-no-2-1973.md) | SR 1973/110 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 2) 1974](../secondary-legislation/pco-drafted/1974/66-periodic-detention-order-no-2-1974.md) | SR 1974/66 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 3) 1972](../secondary-legislation/pco-drafted/1972/99-periodic-detention-order-no-3-1972.md) | SR 1972/99 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 3) 1973](../secondary-legislation/pco-drafted/1973/190-periodic-detention-order-no-3-1973.md) | SR 1973/190 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 3) 1974](../secondary-legislation/pco-drafted/1974/178-periodic-detention-order-no-3-1974.md) | SR 1974/178 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 4) 1972](../secondary-legislation/pco-drafted/1972/144-periodic-detention-order-no-4-1972.md) | SR 1972/144 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 4) 1973](../secondary-legislation/pco-drafted/1973/204-periodic-detention-order-no-4-1973.md) | SR 1973/204 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 4) 1974](../secondary-legislation/pco-drafted/1974/239-periodic-detention-order-no-4-1974.md) | SR 1974/239 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 5) 1972](../secondary-legislation/pco-drafted/1972/167-periodic-detention-order-no-5-1972.md) | SR 1972/167 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 5) 1973](../secondary-legislation/pco-drafted/1973/265-periodic-detention-order-no-5-1973.md) | SR 1973/265 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order (No 7) 1972](../secondary-legislation/pco-drafted/1972/260-periodic-detention-order-no-7-1972.md) | SR 1972/260 | 1 | 2008-11-06 |  |
+| [Periodic Detention Order (No 2) 1972](../secondary-legislation/pco-drafted/1972/89-periodic-detention-order-no-2-1972.md) | SR 1972/89 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 2) 1973](../secondary-legislation/pco-drafted/1973/110-periodic-detention-order-no-2-1973.md) | SR 1973/110 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 2) 1974](../secondary-legislation/pco-drafted/1974/66-periodic-detention-order-no-2-1974.md) | SR 1974/66 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 3) 1972](../secondary-legislation/pco-drafted/1972/99-periodic-detention-order-no-3-1972.md) | SR 1972/99 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 3) 1973](../secondary-legislation/pco-drafted/1973/190-periodic-detention-order-no-3-1973.md) | SR 1973/190 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 3) 1974](../secondary-legislation/pco-drafted/1974/178-periodic-detention-order-no-3-1974.md) | SR 1974/178 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 4) 1972](../secondary-legislation/pco-drafted/1972/144-periodic-detention-order-no-4-1972.md) | SR 1972/144 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 4) 1973](../secondary-legislation/pco-drafted/1973/204-periodic-detention-order-no-4-1973.md) | SR 1973/204 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 4) 1974](../secondary-legislation/pco-drafted/1974/239-periodic-detention-order-no-4-1974.md) | SR 1974/239 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 5) 1972](../secondary-legislation/pco-drafted/1972/167-periodic-detention-order-no-5-1972.md) | SR 1972/167 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 5) 1973](../secondary-legislation/pco-drafted/1973/265-periodic-detention-order-no-5-1973.md) | SR 1973/265 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order (No 7) 1972](../secondary-legislation/pco-drafted/1972/260-periodic-detention-order-no-7-1972.md) | SR 1972/260 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1963](../secondary-legislation/pco-drafted/1963/127-periodic-detention-order-1963.md) | SR 1963/127 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1966](../secondary-legislation/pco-drafted/1966/182-periodic-detention-order-1966.md) | SR 1966/182 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1967](../secondary-legislation/pco-drafted/1967/31-periodic-detention-order-1967.md) | SR 1967/31 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1968](../secondary-legislation/pco-drafted/1968/112-periodic-detention-order-1968.md) | SR 1968/112 | 1 | 2008-11-06 |  |
+| [Periodic Detention Order 1966](../secondary-legislation/pco-drafted/1966/182-periodic-detention-order-1966.md) | SR 1966/182 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order 1967](../secondary-legislation/pco-drafted/1967/31-periodic-detention-order-1967.md) | SR 1967/31 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order 1968](../secondary-legislation/pco-drafted/1968/112-periodic-detention-order-1968.md) | SR 1968/112 | 2 | 2008-11-06 |  |
 | [Periodic Detention Order 1970](../secondary-legislation/pco-drafted/1970/122-periodic-detention-order-1970.md) | SR 1970/122 | 1 | 1985-10-01 |  |
-| [Periodic Detention Order 1971](../secondary-legislation/pco-drafted/1971/253-periodic-detention-order-1971.md) | SR 1971/253 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1972](../secondary-legislation/pco-drafted/1972/41-periodic-detention-order-1972.md) | SR 1972/41 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1973](../secondary-legislation/pco-drafted/1973/60-periodic-detention-order-1973.md) | SR 1973/60 | 1 | 2008-11-06 |  |
-| [Periodic Detention Order 1974](../secondary-legislation/pco-drafted/1974/22-periodic-detention-order-1974.md) | SR 1974/22 | 1 | 2008-11-06 |  |
+| [Periodic Detention Order 1971](../secondary-legislation/pco-drafted/1971/253-periodic-detention-order-1971.md) | SR 1971/253 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order 1972](../secondary-legislation/pco-drafted/1972/41-periodic-detention-order-1972.md) | SR 1972/41 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order 1973](../secondary-legislation/pco-drafted/1973/60-periodic-detention-order-1973.md) | SR 1973/60 | 2 | 2008-11-06 |  |
+| [Periodic Detention Order 1974](../secondary-legislation/pco-drafted/1974/22-periodic-detention-order-1974.md) | SR 1974/22 | 2 | 2008-11-06 |  |
 | [Permanent Officers' Salaries Act 1880](../act/public/1880/53-permanent-officers-salaries-act-1880.md) | 1880 No 53 | 1 | 1880-09-01 |  |
 | [Perpetual Trustees, Estate, and Agency Company Act 1884](../act/private/1884/1-perpetual-trustees-estate-and-agency-company-act-1884.md) | 1884 No 1 | 1 | 1884-11-03 |  |
 | [Perpetual Trustees, Estate, and Agency Company Act Amendment Act 1913](../act/private/1913/4-perpetual-trustees-estate-and-agency-company-act-amendment-act-1913.md) | 1913 No 4 | 1 | 1913-10-03 |  |
 | [Perpetual Trustees, Estate, and Agency Company Amendment Act 1971](../act/private/1971/4-perpetual-trustees-estate-and-agency-company-amendment-act-1971.md) | 1971 No 4 | 1 | 1971-12-03 |  |
-| [Perpetuities Act 1964](../act/public/1964/47-perpetuities-act-1964.md) | 1964 No 47 | 1 | 2021-01-30 |  |
-| [Perpetuities Amendment Act 1966](../act/public/1966/79-perpetuities-amendment-act-1966.md) | 1966 No 79 | 1 | 2021-01-30 |  |
+| [Perpetuities Act 1964](../act/public/1964/47-perpetuities-act-1964.md) | 1964 No 47 | 4 | 2021-01-30 |  |
+| [Perpetuities Amendment Act 1966](../act/public/1966/79-perpetuities-amendment-act-1966.md) | 1966 No 79 | 3 | 2021-01-30 |  |
 | [Perpetuities Amendment Act 1974](../act/public/1974/35-perpetuities-amendment-act-1974.md) | 1974 No 35 | 1 | 1974-08-02 |  |
 | [Personal Property Securities Act 1999](../act/public/1999/126-personal-property-securities-act-1999.md) | 1999 No 126 | 31 | 2025-04-05 | yes |
 | [Personal Property Securities Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/60-personal-property-securities-act-commencement-order-2002.md) | SR 2002/60 | 1 | 2007-09-03 | yes |
@@ -488,14 +488,14 @@
 | [Personal Property Securities Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/169-personal-property-securities-amendment-regulations-2019.md) | LI 2019/169 | 1 | 2019-07-29 | yes |
 | [Personal Property Securities Regulations 2001](../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) | SR 2001/79 | 10 | 2025-04-05 | yes |
 | [Pesticides](../act/public/1979/26-pesticides.md) | 1979 No 26 | 1 | 1979-10-19 |  |
-| [Pesticides (Fees) Regulations 1997](../secondary-legislation/pco-drafted/1997/368-pesticides-fees-regulations-1997.md) | SR 1997/368 | 1 | 2007-10-17 |  |
+| [Pesticides (Fees) Regulations 1997](../secondary-legislation/pco-drafted/1997/368-pesticides-fees-regulations-1997.md) | SR 1997/368 | 2 | 2007-10-17 |  |
 | [Pesticides (Organotin Antifouling Paints) Regulations 1993](../secondary-legislation/pco-drafted/1993/326-pesticides-organotin-antifouling-paints-regulations-1993.md) | SR 1993/326 | 1 | 2001-07-02 |  |
-| [Pesticides Act Commencement Order 1981](../secondary-legislation/pco-drafted/1981/177-pesticides-act-commencement-order-1981.md) | SR 1981/177 | 1 | 2007-10-17 |  |
-| [Pesticides Act Commencement Order 1983](../secondary-legislation/pco-drafted/1983/15-pesticides-act-commencement-order-1983.md) | SR 1983/15 | 1 | 2007-10-17 |  |
+| [Pesticides Act Commencement Order 1981](../secondary-legislation/pco-drafted/1981/177-pesticides-act-commencement-order-1981.md) | SR 1981/177 | 2 | 2007-10-17 |  |
+| [Pesticides Act Commencement Order 1983](../secondary-legislation/pco-drafted/1983/15-pesticides-act-commencement-order-1983.md) | SR 1983/15 | 2 | 2007-10-17 |  |
 | [Pesticides Amendment Act (No. 2) 1987](../act/public/1987/44-pesticides-amendment-act-no-2-1987.md) | 1987 No 44 | 1 | 1987-03-30 |  |
 | [Pesticides Amendment Act 1987](../act/public/1987/16-pesticides-amendment-act-1987.md) | 1987 No 16 | 1 | 1987-03-16 |  |
 | [Pesticides Amendment Act 1994](../act/public/1994/127-pesticides-amendment-act-1994.md) | 1994 No 127 | 1 | 1994-12-09 |  |
-| [Pesticides Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/308-pesticides-amendment-act-commencement-order-1994.md) | SR 1994/308 | 1 | 2007-10-18 |  |
+| [Pesticides Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/308-pesticides-amendment-act-commencement-order-1994.md) | SR 1994/308 | 2 | 2007-10-18 |  |
 | [Petition of Rights 1627](../act/imperial/1627/1-petition-of-rights-1627.md) | 1627 No 1 | 1 | 2007-09-03 | yes |
 | [Petone and Hutt Corporations Empowering Act 1905](../act/local/1905/44-petone-and-hutt-corporations-empowering-act-1905.md) | 1905 No 44 | 1 | 1905-10-30 |  |
 | [Petone and Lower Hutt Gas Amendment Act 1944](../act/local/1944/10-petone-and-lower-hutt-gas-amendment-act-1944.md) | 1944 No 10 | 1 | 1944-12-05 |  |
@@ -510,7 +510,7 @@
 | [Petone Borough Council (Differential Rating) Empowering Act 1980](../act/local/1980/5-petone-borough-council-differential-rating-empowering-act-1980.md) | 1980 No 5 | 1 | 1980-11-28 |  |
 | [Petone Borough Council Empowering Act 1926](../act/local/1926/17-petone-borough-council-empowering-act-1926.md) | 1926 No 17 | 1 | 1926-09-11 |  |
 | [Petone Borough Council Empowering Act 1931](../act/local/1931/1-petone-borough-council-empowering-act-1931.md) | 1931 No 1 | 1 | 1931-08-31 |  |
-| [Petone Borough Council Empowering Act 1956](../act/local/1956/9-petone-borough-council-empowering-act-1956.md) | 1956 No 9 | 1 | 1956-10-26 | yes |
+| [Petone Borough Council Empowering Act 1956](../act/local/1956/9-petone-borough-council-empowering-act-1956.md) | 1956 No 9 | 2 | 1956-10-26 | yes |
 | [Petone Borough Empowering Act 1905](../act/local/1905/10-petone-borough-empowering-act-1905.md) | 1905 No 10 | 2 | 2007-09-03 | yes |
 | [Petone Borough Empowering Act 1924](../act/local/1924/18-petone-borough-empowering-act-1924.md) | 1924 No 18 | 1 | 1924-11-06 |  |
 | [Petone Borough Streets Act 1906](../act/local/1906/33-petone-borough-streets-act-1906.md) | 1906 No 33 | 1 | 1906-10-29 |  |
@@ -534,13 +534,13 @@
 | [Petroleum Amendment Act 1985](../act/public/1985/35-petroleum-amendment-act-1985.md) | 1985 No 35 | 1 | 1985-03-08 |  |
 | [Petroleum Amendment Act 1988](../act/public/1988/78-petroleum-amendment-act-1988.md) | 1988 No 78 | 1 | 1988-03-31 |  |
 | [Petroleum Amendment Act Commencement Order 1975](../secondary-legislation/pco-drafted/1975/233-petroleum-amendment-act-commencement-order-1975.md) | SR 1975/233 | 1 | 2008-11-06 |  |
-| [Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981](../act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) | 1981 No 116 | 1 | 2012-08-31 |  |
+| [Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981](../act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) | 1981 No 116 | 3 | 2012-08-31 |  |
 | [Petroleum Demand Restraint Act 1981](../act/public/1981/12-petroleum-demand-restraint-act-1981.md) | 1981 No 12 | 13 | 2026-09-04 | yes |
-| [Petroleum Products Specifications Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/346-petroleum-products-specifications-amendment-regulations-2003.md) | SR 2003/346 | 1 | 2008-07-01 |  |
-| [Petroleum Products Specifications Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/350-petroleum-products-specifications-amendment-regulations-2006.md) | SR 2006/350 | 1 | 2008-07-01 |  |
-| [Petroleum Products Specifications Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/88-petroleum-products-specifications-amendment-regulations-2007.md) | SR 2007/88 | 1 | 2008-07-01 |  |
-| [Petroleum Products Specifications Regulations 2002](../secondary-legislation/pco-drafted/2002/210-petroleum-products-specifications-regulations-2002.md) | SR 2002/210 | 1 | 2008-07-01 |  |
-| [Petroleum Sector Reform Act 1988](../act/public/1988/95-petroleum-sector-reform-act-1988.md) | 1988 No 95 | 1 | 2012-08-31 |  |
+| [Petroleum Products Specifications Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/346-petroleum-products-specifications-amendment-regulations-2003.md) | SR 2003/346 | 2 | 2008-07-01 |  |
+| [Petroleum Products Specifications Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/350-petroleum-products-specifications-amendment-regulations-2006.md) | SR 2006/350 | 2 | 2008-07-01 |  |
+| [Petroleum Products Specifications Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/88-petroleum-products-specifications-amendment-regulations-2007.md) | SR 2007/88 | 2 | 2008-07-01 |  |
+| [Petroleum Products Specifications Regulations 2002](../secondary-legislation/pco-drafted/2002/210-petroleum-products-specifications-regulations-2002.md) | SR 2002/210 | 2 | 2008-07-01 |  |
+| [Petroleum Sector Reform Act 1988](../act/public/1988/95-petroleum-sector-reform-act-1988.md) | 1988 No 95 | 4 | 2012-08-31 |  |
 | [Petty Sessions Act 1858](../act/public/1858/26-petty-sessions-act-1858.md) | 1858 No 26 | 1 | 1858-07-03 |  |
 | [Petty Sessions Act 1865](../act/public/1865/51-petty-sessions-act-1865.md) | 1865 No 51 | 1 | 1865-10-30 |  |
 | [Petty Sessions Act 1868](../act/public/1868/19-petty-sessions-act-1868.md) | 1868 No 19 | 1 | 1868-10-15 |  |
@@ -572,11 +572,11 @@
 | [Pharmacy Amendment Act 1985](../act/public/1985/94-pharmacy-amendment-act-1985.md) | 1985 No 94 | 1 | 1985-06-11 |  |
 | [Pharmacy Amendment Act 1994](../act/public/1994/94-pharmacy-amendment-act-1994.md) | 1994 No 94 | 1 | 1994-10-20 |  |
 | [Pharmacy Amendment Act 1999](../act/public/1999/136-pharmacy-amendment-act-1999.md) | 1999 No 136 | 1 | 1999-10-14 |  |
-| [Phoenix Assurance Company of London Act 1887](../act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) | 1887 No 2 | 1 | 2017-06-03 |  |
+| [Phoenix Assurance Company of London Act 1887](../act/private/1887/2-phoenix-assurance-company-of-london-act-1887.md) | 1887 No 2 | 3 | 2017-06-03 |  |
 | [Phosphate Commission of New Zealand Act 1981](../act/public/1981/55-phosphate-commission-of-new-zealand-act-1981.md) | 1981 No 55 | 1 | 1981-10-20 |  |
 | [Phosphate Commission of New Zealand Amendment Act 1982](../act/public/1982/93-phosphate-commission-of-new-zealand-amendment-act-1982.md) | 1982 No 93 | 1 | 1982-11-23 |  |
 | [Phosphate Commission of New Zealand Amendment Act 1986](../act/public/1986/133-phosphate-commission-of-new-zealand-amendment-act-1986.md) | 1986 No 133 | 1 | 1986-12-24 |  |
-| [Phosphate Commission of New Zealand Dissolution Act 1989](../act/public/1989/131-phosphate-commission-of-new-zealand-dissolution-act-1989.md) | 1989 No 131 | 1 | 2012-08-31 |  |
+| [Phosphate Commission of New Zealand Dissolution Act 1989](../act/public/1989/131-phosphate-commission-of-new-zealand-dissolution-act-1989.md) | 1989 No 131 | 3 | 2012-08-31 |  |
 | [Phosphorus Matches Act 1910](../act/public/1910/4-phosphorus-matches-act-1910.md) | 1910 No 4 | 1 | 1910-09-17 |  |
 | [Photographic Copyright Act 1896](../act/public/1896/16-photographic-copyright-act-1896.md) | 1896 No 16 | 1 | 1896-09-24 |  |
 | [Physical Drill in Public and Native Schools Act 1901](../act/public/1901/17-physical-drill-in-public-and-native-schools-act-1901.md) | 1901 No 17 | 1 | 1901-10-16 |  |
@@ -603,23 +603,23 @@
 | [Plans of Towns Regulation Act 1875](../act/public/1875/35-plans-of-towns-regulation-act-1875.md) | 1875 No 35 | 1 | 1875-10-12 |  |
 | [Plant Varieties Act 1973](../act/public/1973/37-plant-varieties-act-1973.md) | 1973 No 37 | 1 | 1973-11-21 |  |
 | [Plant Varieties Amendment Act 1979](../act/public/1979/29-plant-varieties-amendment-act-1979.md) | 1979 No 29 | 1 | 1979-10-26 |  |
-| [Plant Variety Rights (Commencement) Order 1988](../secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | SR 1988/111 | 1 | 2023-01-24 | yes |
-| [Plant Variety Rights (Fees) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/360-plant-variety-rights-fees-amendment-order-2001.md) | SR 2001/360 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights (Fees) Order 1999](../secondary-legislation/pco-drafted/1999/159-plant-variety-rights-fees-order-1999.md) | SR 1999/159 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights (Grantees' Rights) Order 1997](../secondary-legislation/pco-drafted/1997/358-plant-variety-rights-grantees-rights-order-1997.md) | SR 1997/358 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Act 1987](../act/public/1987/5-plant-variety-rights-act-1987.md) | 1987 No 5 | 1 | 2023-01-24 |  |
+| [Plant Variety Rights (Commencement) Order 1988](../secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | SR 1988/111 | 2 | 2023-01-24 | yes |
+| [Plant Variety Rights (Fees) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/360-plant-variety-rights-fees-amendment-order-2001.md) | SR 2001/360 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights (Fees) Order 1999](../secondary-legislation/pco-drafted/1999/159-plant-variety-rights-fees-order-1999.md) | SR 1999/159 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights (Grantees' Rights) Order 1997](../secondary-legislation/pco-drafted/1997/358-plant-variety-rights-grantees-rights-order-1997.md) | SR 1997/358 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Act 1987](../act/public/1987/5-plant-variety-rights-act-1987.md) | 1987 No 5 | 9 | 2023-01-24 |  |
 | [Plant Variety Rights Act 2022](../act/public/2022/61-plant-variety-rights-act-2022.md) | 2022 No 61 | 3 | 2025-07-29 | yes |
 | [Plant Variety Rights Act 2022 Commencement Order 2022](../secondary-legislation/pco-drafted/2022/345-plant-variety-rights-act-2022-commencement-order-2022.md) | SL 2022/345 | 1 | 2022-12-19 | yes |
-| [Plant Variety Rights Amendment Act 1990](../act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | 1990 No 82 | 1 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Act 1990](../act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | 1990 No 82 | 3 | 2023-01-24 |  |
 | [Plant Variety Rights Amendment Act 1994](../act/public/1994/52-plant-variety-rights-amendment-act-1994.md) | 1994 No 52 | 1 | 1994-07-01 |  |
 | [Plant Variety Rights Amendment Act 1996](../act/public/1996/141-plant-variety-rights-amendment-act-1996.md) | 1996 No 141 | 1 | 1996-09-02 |  |
-| [Plant Variety Rights Amendment Act 1999](../act/public/1999/122-plant-variety-rights-amendment-act-1999.md) | 1999 No 122 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/67-plant-variety-rights-amendment-regulations-1997.md) | SR 1997/67 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) | SR 1999/160 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/359-plant-variety-rights-amendment-regulations-2001.md) | SR 2001/359 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Regulations 1988](../secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) | SR 1988/101 | 1 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Act 1999](../act/public/1999/122-plant-variety-rights-amendment-act-1999.md) | 1999 No 122 | 3 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/67-plant-variety-rights-amendment-regulations-1997.md) | SR 1997/67 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) | SR 1999/160 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/359-plant-variety-rights-amendment-regulations-2001.md) | SR 2001/359 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Regulations 1988](../secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) | SR 1988/101 | 3 | 2023-01-24 |  |
 | [Plant Variety Rights Regulations 2022](../secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | SL 2022/346 | 2 | 2022-12-19 | yes |
-| [Plants Act 1970](../act/public/1970/151-plants-act-1970.md) | 1970 No 151 | 1 | 1998-07-29 |  |
+| [Plants Act 1970](../act/public/1970/151-plants-act-1970.md) | 1970 No 151 | 2 | 1998-07-29 |  |
 | [Plastic Wrapping Regulations 1979](../secondary-legislation/pco-drafted/1979/272-plastic-wrapping-regulations-1979.md) | SR 1979/272 | 1 | 1979-12-21 | yes |
 | [Play 3 Rules 2014](../secondary-legislation/pco-drafted/2014/316-play-3-rules-2014.md) | LI 2014/316 | 1 | 2014-09-24 | yes |
 | [Plumbers and Gasfitters Registration Act 1964](../act/public/1964/132-plumbers-and-gasfitters-registration-act-1964.md) | 1964 No 132 | 1 | 1964-12-04 |  |
@@ -631,7 +631,7 @@
 | [Plumbers, Gasfitters, and Drainlayers (Self-certification and Certificate of Compliance Information) Regulations 2026](../secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) | SL 2026/171 | 1 | 2026-06-08 | yes |
 | [Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md) | SL 2024/144 | 1 | 2024-07-29 | yes |
 | [Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Regulations 2023](../secondary-legislation/pco-drafted/2023/217-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-regulations-2023.md) | SL 2023/217 | 2 | 2024-08-29 | yes |
-| [Plumbers, Gasfitters, and Drainlayers Act 1976](../act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) | 1976 No 69 | 1 | 2010-04-01 |  |
+| [Plumbers, Gasfitters, and Drainlayers Act 1976](../act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md) | 1976 No 69 | 4 | 2010-04-01 |  |
 | [Plumbers, Gasfitters, and Drainlayers Act 2006](../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) | 2006 No 74 | 27 | 2026-06-30 | yes |
 | [Plumbers, Gasfitters, and Drainlayers Act Commencement Order 2010](../secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md) | SR 2010/46 | 1 | 2010-03-01 | yes |
 | [Plumbers, Gasfitters, and Drainlayers Amendment Act 1980](../act/public/1980/68-plumbers-gasfitters-and-drainlayers-amendment-act-1980.md) | 1980 No 68 | 1 | 1980-12-17 |  |
@@ -642,13 +642,13 @@
 | [Plumbers, Gasfitters, and Drainlayers Amendment Act 1993](../act/public/1993/146-plumbers-gasfitters-and-drainlayers-amendment-act-1993.md) | 1993 No 146 | 1 | 1993-09-28 |  |
 | [Plumbers, Gasfitters, and Drainlayers Amendment Act 1999](../act/public/1999/138-plumbers-gasfitters-and-drainlayers-amendment-act-1999.md) | 1999 No 138 | 2 | 2007-09-03 | yes |
 | [Plumbers, Gasfitters, and Drainlayers Amendment Act 2013](../act/public/2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md) | 2013 No 73 | 1 | 2013-09-13 | yes |
-| [Plumbers, Gasfitters, and Drainlayers Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/55-plumbers-gasfitters-and-drainlayers-amendment-regulations-1999.md) | SR 1999/55 | 1 | 2010-04-01 |  |
+| [Plumbers, Gasfitters, and Drainlayers Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/55-plumbers-gasfitters-and-drainlayers-amendment-regulations-1999.md) | SR 1999/55 | 2 | 2010-04-01 |  |
 | [Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md) | SL 2025/323 | 1 | 2025-12-15 | yes |
-| [Plumbers, Gasfitters, and Drainlayers Regulations 1977](../secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) | SR 1977/67 | 1 | 2010-04-01 |  |
+| [Plumbers, Gasfitters, and Drainlayers Regulations 1977](../secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) | SR 1977/67 | 2 | 2010-04-01 |  |
 | [Plumbers, Gasfitters, and Drainlayers Regulations 2010](../secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) | SR 2010/47 | 2 | 2026-01-15 | yes |
-| [Plunket Society Rules Act 1959](../act/private/1959/1-plunket-society-rules-act-1959.md) | 1959 No 1 | 1 | 2026-04-05 |  |
+| [Plunket Society Rules Act 1959](../act/private/1959/1-plunket-society-rules-act-1959.md) | 1959 No 1 | 3 | 2026-04-05 |  |
 | [Pohangina County Act 1894](../act/local/1894/3-pohangina-county-act-1894.md) | 1894 No 3 | 1 | 1894-08-31 |  |
-| [Point England Development Enabling Act 2017](../act/public/2017/28-point-england-development-enabling-act-2017.md) | 2017 No 28 | 1 | 2025-11-13 |  |
+| [Point England Development Enabling Act 2017](../act/public/2017/28-point-england-development-enabling-act-2017.md) | 2017 No 28 | 2 | 2025-11-13 |  |
 | [Poisons Act 1908](../act/public/1908/144-poisons-act-1908.md) | 1908 No 144 | 1 | 1908-08-04 |  |
 | [Poisons Act 1934](../act/public/1934/18-poisons-act-1934.md) | 1934 No 18 | 1 | 1934-10-23 |  |
 | [Poisons Act 1960](../act/public/1960/97-poisons-act-1960.md) | 1960 No 97 | 1 | 1960-10-25 |  |
@@ -659,15 +659,15 @@
 | [Poisons Amendment Act 1969](../act/public/1969/44-poisons-amendment-act-1969.md) | 1969 No 44 | 1 | 1969-09-29 |  |
 | [Poisons Importation and Carriage Act 1895](../act/public/1895/28-poisons-importation-and-carriage-act-1895.md) | 1895 No 28 | 1 | 1895-10-16 |  |
 | [Poisons Importation and Carriage Amendment Act 1902](../act/public/1902/46-poisons-importation-and-carriage-amendment-act-1902.md) | 1902 No 46 | 1 | 1902-10-02 |  |
-| [Police (United Nations) Regulations 1964](../secondary-legislation/pco-drafted/1964/124-police-united-nations-regulations-1964.md) | SR 1964/124 | 1 | 2008-10-01 |  |
-| [Police Act 1958](../act/public/1958/109-police-act-1958.md) | 1958 No 109 | 1 | 2008-10-01 |  |
-| [Police Amendment Act (No 2) 1992](../act/public/1992/68-police-amendment-act-no-2-1992.md) | 1992 No 68 | 1 | 2008-10-01 |  |
+| [Police (United Nations) Regulations 1964](../secondary-legislation/pco-drafted/1964/124-police-united-nations-regulations-1964.md) | SR 1964/124 | 2 | 2008-10-01 |  |
+| [Police Act 1958](../act/public/1958/109-police-act-1958.md) | 1958 No 109 | 5 | 2008-10-01 |  |
+| [Police Amendment Act (No 2) 1992](../act/public/1992/68-police-amendment-act-no-2-1992.md) | 1992 No 68 | 3 | 2008-10-01 |  |
 | [Police Amendment Act (No. 2) 1988](../act/public/1988/28-police-amendment-act-no-2-1988.md) | 1988 No 28 | 1 | 1988-03-30 |  |
 | [Police Amendment Act 1961](../act/public/1961/122-police-amendment-act-1961.md) | 1961 No 122 | 1 | 1961-12-01 |  |
 | [Police Amendment Act 1964](../act/public/1964/20-police-amendment-act-1964.md) | 1964 No 20 | 1 | 1964-10-16 |  |
 | [Police Amendment Act 1965](../act/public/1965/57-police-amendment-act-1965.md) | 1965 No 57 | 1 | 1965-10-19 |  |
 | [Police Amendment Act 1968](../act/public/1968/100-police-amendment-act-1968.md) | 1968 No 100 | 1 | 1968-12-13 |  |
-| [Police Amendment Act 1969](../act/public/1969/65-police-amendment-act-1969.md) | 1969 No 65 | 1 | 2008-10-01 |  |
+| [Police Amendment Act 1969](../act/public/1969/65-police-amendment-act-1969.md) | 1969 No 65 | 3 | 2008-10-01 |  |
 | [Police Amendment Act 1972](../act/public/1972/32-police-amendment-act-1972.md) | 1972 No 32 | 1 | 1972-10-20 |  |
 | [Police Amendment Act 1973](../act/public/1973/103-police-amendment-act-1973.md) | 1973 No 103 | 1 | 1973-11-23 |  |
 | [Police Amendment Act 1976](../act/public/1976/154-police-amendment-act-1976.md) | 1976 No 154 | 1 | 1976-12-14 |  |
@@ -682,16 +682,16 @@
 | [Police Amendment Act 1989](../act/public/1989/138-police-amendment-act-1989.md) | 1989 No 138 | 1 | 1989-12-19 |  |
 | [Police Amendment Act 1991](../act/public/1991/29-police-amendment-act-1991.md) | 1991 No 29 | 1 | 1991-05-07 |  |
 | [Police Amendment Act 1992](../act/public/1992/63-police-amendment-act-1992.md) | 1992 No 63 | 1 | 1992-06-30 |  |
-| [Police Amendment Act 1994](../act/public/1994/157-police-amendment-act-1994.md) | 1994 No 157 | 1 | 2008-10-01 |  |
+| [Police Amendment Act 1994](../act/public/1994/157-police-amendment-act-1994.md) | 1994 No 157 | 3 | 2008-10-01 |  |
 | [Police Amendment Act 1995](../act/public/1995/66-police-amendment-act-1995.md) | 1995 No 66 | 1 | 1995-12-12 |  |
 | [Police Amendment Act 1996](../act/public/1996/16-police-amendment-act-1996.md) | 1996 No 16 | 1 | 1996-05-02 |  |
-| [Police Amendment Act 1998](../act/public/1998/56-police-amendment-act-1998.md) | 1998 No 56 | 1 | 2008-10-01 |  |
-| [Police Amendment Act 2000](../act/public/2000/75-police-amendment-act-2000.md) | 2000 No 75 | 1 | 2008-10-01 |  |
-| [Police Amendment Act 2003](../act/public/2003/93-police-amendment-act-2003.md) | 2003 No 93 | 1 | 2008-10-01 |  |
-| [Police Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/28-police-amendment-act-commencement-order-1996.md) | SR 1996/28 | 1 | 2008-10-01 |  |
-| [Police Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/87-police-amendment-regulations-1999.md) | SR 1999/87 | 1 | 2008-10-01 |  |
-| [Police Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) | SR 2007/380 | 1 | 2008-10-01 |  |
-| [Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004](../act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) | 2004 No 37 | 1 | 2008-03-27 |  |
+| [Police Amendment Act 1998](../act/public/1998/56-police-amendment-act-1998.md) | 1998 No 56 | 3 | 2008-10-01 |  |
+| [Police Amendment Act 2000](../act/public/2000/75-police-amendment-act-2000.md) | 2000 No 75 | 3 | 2008-10-01 |  |
+| [Police Amendment Act 2003](../act/public/2003/93-police-amendment-act-2003.md) | 2003 No 93 | 3 | 2008-10-01 |  |
+| [Police Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/28-police-amendment-act-commencement-order-1996.md) | SR 1996/28 | 2 | 2008-10-01 |  |
+| [Police Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/87-police-amendment-regulations-1999.md) | SR 1999/87 | 2 | 2008-10-01 |  |
+| [Police Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/380-police-amendment-regulations-2007.md) | SR 2007/380 | 3 | 2008-10-01 |  |
+| [Police Complaints Authority (Commission of Inquiry into Police Conduct) Amendment Act 2004](../act/public/2004/37-police-complaints-authority-commission-of-inquiry-into-police-conduct-amendment.md) | 2004 No 37 | 4 | 2008-03-27 |  |
 | [Police Complaints Authority Act Commencement Order 1988](../secondary-legislation/pco-drafted/1988/309-police-complaints-authority-act-commencement-order-1988.md) | SR 1988/309 | 1 | 2007-09-03 | yes |
 | [Police Complaints Authority Amendment Act 1988](../act/public/1988/207-police-complaints-authority-amendment-act-1988.md) | 1988 No 207 | 1 | 1988-12-16 |  |
 | [Police Complaints Authority Amendment Act 1994](../act/public/1994/53-police-complaints-authority-amendment-act-1994.md) | 1994 No 53 | 1 | 1994-07-01 |  |
@@ -745,7 +745,7 @@
 | [Police Offences Amendment Act 1976](../act/public/1976/157-police-offences-amendment-act-1976.md) | 1976 No 157 | 1 | 1976-12-14 |  |
 | [Police Offences Amendment Act 1979](../act/public/1979/133-police-offences-amendment-act-1979.md) | 1979 No 133 | 1 | 1979-12-12 |  |
 | [Police Provident Fund Act 1899](../act/public/1899/10-police-provident-fund-act-1899.md) | 1899 No 10 | 1 | 1899-10-23 |  |
-| [Police Regulations 1992](../secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) | SR 1992/14 | 1 | 2008-10-01 |  |
+| [Police Regulations 1992](../secondary-legislation/pco-drafted/1992/14-police-regulations-1992.md) | SR 1992/14 | 3 | 2008-10-01 |  |
 | [Policing (Constable's Oaths Validation) Amendment Act 2009](../act/public/2009/58-policing-constables-oaths-validation-amendment-act-2009.md) | 2009 No 58 | 1 | 2009-12-07 | yes |
 | [Policing (Constable’s Oaths Validation) Amendment Act 2013](../act/public/2013/90-policing-constables-oaths-validation-amendment-act-2013.md) | 2013 No 90 | 1 | 2013-10-24 | yes |
 | [Policing (Cost Recovery) Amendment Act 2016](../act/public/2016/81-policing-cost-recovery-amendment-act-2016.md) | 2016 No 81 | 1 | 2016-11-07 | yes |
@@ -757,16 +757,16 @@
 | [Policing Amendment Act 2026](../act/public/2026/69-policing-amendment-act-2026.md) | 2026 No 69 | 2 | 2026-09-25 | yes |
 | [Policing Regulations 2008](../secondary-legislation/pco-drafted/2008/409-policing-regulations-2008.md) | SR 2008/409 | 1 | 2008-10-20 | yes |
 | [Political Disabilities Removal Act 1936](../act/public/1936/23-political-disabilities-removal-act-1936.md) | 1936 No 23 | 1 | 1936-08-21 |  |
-| [Political Disabilities Removal Act 1960](../act/public/1960/8-political-disabilities-removal-act-1960.md) | 1960 No 8 | 1 | 1974-03-08 | yes |
+| [Political Disabilities Removal Act 1960](../act/public/1960/8-political-disabilities-removal-act-1960.md) | 1960 No 8 | 2 | 1974-03-08 | yes |
 | [Political Disabilities Removal Amendment Act 1950](../act/public/1950/35-political-disabilities-removal-amendment-act-1950.md) | 1950 No 35 | 1 | 1950-10-26 |  |
 | [Ponsonby Highway District Act 1877](../act/local/1877/18-ponsonby-highway-district-act-1877.md) | 1877 No 18 | 1 | 1877-11-20 |  |
 | [Poor Prisoners’ Defence Act 1933](../act/public/1933/40-poor-prisoners-defence-act-1933.md) | 1933 No 40 | 1 | 1933-12-22 |  |
 | [Porirua City (Financial Unification) Act 1976](../act/local/1976/1-porirua-city-financial-unification-act-1976.md) | 1976 No 1 | 1 | 1976-07-13 |  |
 | [Porirua City Council (Pauatahanui Burial Ground) Act 2007](../act/local/2007/1-porirua-city-council-pauatahanui-burial-ground-act-2007.md) | 2007 No 1 | 3 | 2014-05-20 | yes |
-| [Porirua Hospital Traffic Bylaws 1969](../secondary-legislation/pco-drafted/1969/74-porirua-hospital-traffic-bylaws-1969.md) | SR 1969/74 | 1 | 2008-11-06 |  |
-| [Porirua Licensing Trust Amendment Order 1998](../secondary-legislation/pco-drafted/1998/233-porirua-licensing-trust-amendment-order-1998.md) | SR 1998/233 | 1 | 2008-11-06 |  |
-| [Porirua Licensing Trust District Order 1955](../secondary-legislation/pco-drafted/1955/18-porirua-licensing-trust-district-order-1955.md) | SR 1955/18 | 1 | 2008-11-06 |  |
-| [Porirua Licensing Trust Order 1955](../secondary-legislation/pco-drafted/1955/116-porirua-licensing-trust-order-1955.md) | SR 1955/116 | 1 | 2008-11-06 |  |
+| [Porirua Hospital Traffic Bylaws 1969](../secondary-legislation/pco-drafted/1969/74-porirua-hospital-traffic-bylaws-1969.md) | SR 1969/74 | 2 | 2008-11-06 |  |
+| [Porirua Licensing Trust Amendment Order 1998](../secondary-legislation/pco-drafted/1998/233-porirua-licensing-trust-amendment-order-1998.md) | SR 1998/233 | 2 | 2008-11-06 |  |
+| [Porirua Licensing Trust District Order 1955](../secondary-legislation/pco-drafted/1955/18-porirua-licensing-trust-district-order-1955.md) | SR 1955/18 | 2 | 2008-11-06 |  |
+| [Porirua Licensing Trust Order 1955](../secondary-legislation/pco-drafted/1955/116-porirua-licensing-trust-order-1955.md) | SR 1955/116 | 2 | 2008-11-06 |  |
 | [Pork Industry Act 1974](../act/public/1974/60-pork-industry-act-1974.md) | 1974 No 60 | 1 | 1974-10-29 |  |
 | [Pork Industry Board Act 1982](../act/public/1982/138-pork-industry-board-act-1982.md) | 1982 No 138 | 1 | 1982-12-16 |  |
 | [Pork Industry Board Act 1997](../act/public/1997/106-pork-industry-board-act-1997.md) | 1997 No 106 | 12 | 2022-07-01 | yes |
@@ -832,7 +832,7 @@
 | [Post Office Act Amendment Act 1873](../act/public/1873/8-post-office-act-amendment-act-1873.md) | 1873 No 8 | 1 | 1873-09-15 |  |
 | [Post Office Act Amendment Act 1906](../act/public/1906/31-post-office-act-amendment-act-1906.md) | 1906 No 31 | 1 | 1906-10-29 |  |
 | [Post Office Act Amendment Act 1907](../act/public/1907/44-post-office-act-amendment-act-1907.md) | 1907 No 44 | 1 | 1907-11-19 |  |
-| [Post Office Act Repeal Act 1987](../act/public/1987/115-post-office-act-repeal-act-1987.md) | 1987 No 115 | 1 | 2017-06-03 |  |
+| [Post Office Act Repeal Act 1987](../act/public/1987/115-post-office-act-repeal-act-1987.md) | 1987 No 115 | 3 | 2017-06-03 |  |
 | [Post Office Acts Amendment Act 1891](../act/public/1891/29-post-office-acts-amendment-act-1891.md) | 1891 No 29 | 1 | 1891-09-21 |  |
 | [Post Office Acts Amendment Act 1893](../act/public/1893/19-post-office-acts-amendment-act-1893.md) | 1893 No 19 | 1 | 1893-09-19 |  |
 | [Post Office Amendment Act (No 2) 1982](../act/public/1982/95-post-office-amendment-act-no-2-1982.md) | 1982 No 95 | 1 | 1982-11-23 |  |
@@ -864,7 +864,7 @@
 | [Post Office Amendment Act 1982](../act/public/1982/45-post-office-amendment-act-1982.md) | 1982 No 45 | 1 | 1982-11-13 |  |
 | [Post Office Amendment Act 1983](../act/public/1983/111-post-office-amendment-act-1983.md) | 1983 No 111 | 1 | 1983-12-16 |  |
 | [Post Office Amendment Act 1985](../act/public/1985/53-post-office-amendment-act-1985.md) | 1985 No 53 | 1 | 1985-03-08 |  |
-| [Post Office Bank Act 1987](../act/public/1987/114-post-office-bank-act-1987.md) | 1987 No 114 | 1 | 1998-05-22 | yes |
+| [Post Office Bank Act 1987](../act/public/1987/114-post-office-bank-act-1987.md) | 1987 No 114 | 2 | 1998-05-22 | yes |
 | [Post Office Bank Amendment Act 1988](../act/public/1988/173-post-office-bank-amendment-act-1988.md) | 1988 No 173 | 2 | 2007-09-03 | yes |
 | [Post Office Bank Amendment Act Commencement Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/60-post-office-bank-amendment-act-commencement-order-no-2-1989.md) | SR 1989/60 | 1 | 2007-09-03 | yes |
 | [Post Office Bank Amendment Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md) | SR 1989/35 | 1 | 2007-09-03 | yes |
@@ -887,10 +887,10 @@
 | [Potato Growing Industry Amendment Act 1962](../act/public/1962/94-potato-growing-industry-amendment-act-1962.md) | 1962 No 94 | 1 | 1962-12-06 |  |
 | [Potato Growing Industry Amendment Act 1970](../act/public/1970/98-potato-growing-industry-amendment-act-1970.md) | 1970 No 98 | 1 | 1970-11-27 |  |
 | [Potato Industry Act 1977](../act/public/1977/77-potato-industry-act-1977.md) | 1977 No 77 | 1 | 1977-12-09 |  |
-| [Potato Industry Act Repeal Act 1988](../act/public/1988/122-potato-industry-act-repeal-act-1988.md) | 1988 No 122 | 1 | 2012-08-31 |  |
+| [Potato Industry Act Repeal Act 1988](../act/public/1988/122-potato-industry-act-repeal-act-1988.md) | 1988 No 122 | 3 | 2012-08-31 |  |
 | [Potato Industry Amendment Act 1981](../act/public/1981/87-potato-industry-amendment-act-1981.md) | 1981 No 87 | 1 | 1981-10-22 |  |
 | [Potato Industry Amendment Act 1987](../act/public/1987/46-potato-industry-amendment-act-1987.md) | 1987 No 46 | 1 | 1987-03-30 |  |
-| [Pouakani Claims Settlement (Resource Management Consent Notification) Regulations 2001](../secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | SR 2001/241 | 1 | 2021-09-30 |  |
+| [Pouakani Claims Settlement (Resource Management Consent Notification) Regulations 2001](../secondary-legislation/pco-drafted/2001/241-pouakani-claims-settlement-resource-management-consent-notification-regulations.md) | SR 2001/241 | 2 | 2021-09-30 |  |
 | [Pouakani Claims Settlement Act 2000](../act/public/2000/90-pouakani-claims-settlement-act-2000.md) | 2000 No 90 | 9 | 2022-04-12 | yes |
 | [Pouakani Claims Settlement Act Commencement Order 2001](../secondary-legislation/pco-drafted/2001/19-pouakani-claims-settlement-act-commencement-order-2001.md) | SR 2001/19 | 1 | 2007-09-03 | yes |
 | [Poukawa Native Reserve Act 1903](../act/public/1903/39-poukawa-native-reserve-act-1903.md) | 1903 No 39 | 1 | 1903-11-12 |  |
@@ -901,7 +901,7 @@
 | [Poultry Amendment Act 1975](../act/public/1975/55-poultry-amendment-act-1975.md) | 1975 No 55 | 1 | 1975-10-09 |  |
 | [Poultry Board Act 1976](../act/public/1976/136-poultry-board-act-1976.md) | 1976 No 136 | 1 | 1976-12-09 |  |
 | [Poultry Board Act 1980](../act/public/1980/50-poultry-board-act-1980.md) | 1980 No 50 | 1 | 1980-11-28 |  |
-| [Poultry Board Act Repeal Act 1989](../act/public/1989/4-poultry-board-act-repeal-act-1989.md) | 1989 No 4 | 1 | 2012-08-31 |  |
+| [Poultry Board Act Repeal Act 1989](../act/public/1989/4-poultry-board-act-repeal-act-1989.md) | 1989 No 4 | 3 | 2012-08-31 |  |
 | [Poultry Board Amendment Act 1978](../act/public/1978/117-poultry-board-amendment-act-1978.md) | 1978 No 117 | 1 | 1978-10-20 |  |
 | [Poultry Board Amendment Act 1987](../act/public/1987/47-poultry-board-amendment-act-1987.md) | 1987 No 47 | 1 | 1987-03-30 |  |
 | [Poultry Runs Registration Amendment Act 1961](../act/public/1961/95-poultry-runs-registration-amendment-act-1961.md) | 1961 No 95 | 1 | 1961-12-01 |  |
@@ -913,7 +913,7 @@
 | [Poverty Bay Land and Deeds Registration Districts Act 1896](../act/public/1896/21-poverty-bay-land-and-deeds-registration-districts-act-1896.md) | 1896 No 21 | 2 | 2007-09-03 | yes |
 | [Poverty Bay Lands Titles Act 1874](../act/public/1874/76-poverty-bay-lands-titles-act-1874.md) | 1874 No 76 | 1 | 1874-08-31 |  |
 | [Powers of Attorney Act 1854](../act/public/1854/10-powers-of-attorney-act-1854.md) | 1854 No 10 | 1 | 1854-09-16 |  |
-| [Practising Opticians Notice 1955](../secondary-legislation/pco-drafted/1955/62-practising-opticians-notice-1955.md) | SR 1955/62 | 1 | 2008-11-06 |  |
+| [Practising Opticians Notice 1955](../secondary-legislation/pco-drafted/1955/62-practising-opticians-notice-1955.md) | SR 1955/62 | 2 | 2008-11-06 |  |
 | [Preferential and Reciprocal Trade Act 1903](../act/public/1903/78-preferential-and-reciprocal-trade-act-1903.md) | 1903 No 78 | 1 | 1903-11-24 |  |
 | [Presbyterian Church Land Sale Act 1867](../act/public/1867/62-presbyterian-church-land-sale-act-1867.md) | 1867 No 62 | 1 | 1867-10-10 |  |
 | [Presbyterian Church of New Zealand Act 1901](../act/private/1901/3-presbyterian-church-of-new-zealand-act-1901.md) | 1901 No 3 | 2 | 2007-09-03 | yes |
@@ -928,10 +928,10 @@
 | [Presbyterian Church Property Amendment Act 1970](../act/private/1970/6-presbyterian-church-property-amendment-act-1970.md) | 1970 No 6 | 1 | 1970-12-02 |  |
 | [Presbyterian Church Property Amendment Act 1974](../act/private/1974/7-presbyterian-church-property-amendment-act-1974.md) | 1974 No 7 | 1 | 1974-11-08 |  |
 | [Presbyterian Church Property Amendment Act 1996](../act/private/1996/2-presbyterian-church-property-amendment-act-1996.md) | 1996 No 2 | 2 | 2007-09-03 | yes |
-| [Presbyterian Church Property Trustees Empowering Act 1957](../act/private/1957/6-presbyterian-church-property-trustees-empowering-act-1957.md) | 1957 No 6 | 1 | 1996-04-24 | yes |
+| [Presbyterian Church Property Trustees Empowering Act 1957](../act/private/1957/6-presbyterian-church-property-trustees-empowering-act-1957.md) | 1957 No 6 | 2 | 1996-04-24 | yes |
 | [Presbyterian Church Reserves (Canterbury) Act 1926](../act/private/1926/1-presbyterian-church-reserves-canterbury-act-1926.md) | 1926 No 1 | 2 | 2007-09-03 | yes |
 | [Presbyterian College Site Act 1903](../act/private/1903/2-presbyterian-college-site-act-1903.md) | 1903 No 2 | 1 | 1903-09-26 |  |
-| [Prescription Act 1832](../act/imperial/1832/71-prescription-act-1832.md) | 1832 No 71 | 1 | 2008-01-01 |  |
+| [Prescription Act 1832](../act/imperial/1832/71-prescription-act-1832.md) | 1832 No 71 | 2 | 2008-01-01 |  |
 | [Prevention of Crime (Borstal Institutions Establishment) Act 1924](../act/public/1924/20-prevention-of-crime-borstal-institutions-establishment-act-1924.md) | 1924 No 20 | 1 | 1924-10-11 |  |
 | [Prevention of Crime (Borstal Institutions Establishment) Amendment Act 1930](../act/public/1930/12-prevention-of-crime-borstal-institutions-establishment-amendment-act-1930.md) | 1930 No 12 | 1 | 1930-10-11 |  |
 | [Prevention of Profiteering Act 1936](../act/public/1936/19-prevention-of-profiteering-act-1936.md) | 1936 No 19 | 1 | 1936-08-12 |  |
@@ -994,7 +994,7 @@
 | [Prisoners Maintenance Expenses Act 1871](../act/public/1871/46-prisoners-maintenance-expenses-act-1871.md) | 1871 No 46 | 1 | 1871-11-14 |  |
 | [Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012](../act/public/2012/49-prisoners-and-victims-claims-2012-expiry-and-application-dates-amendment-act.md) | 2012 No 49 | 1 | 2012-06-29 | yes |
 | [Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013](../act/public/2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md) | 2013 No 36 | 1 | 2013-06-12 | yes |
-| [Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](../act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) | 2010 No 44 | 1 | 2012-06-30 |  |
+| [Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010](../act/public/2010/44-prisoners-and-victims-claims-expiry-and-application-dates-amendment-act-2010.md) | 2010 No 44 | 2 | 2012-06-30 |  |
 | [Prisoners' and Victims' Claims Act 2005](../act/public/2005/74-prisoners-and-victims-claims-act-2005.md) | 2005 No 74 | 24 | 2022-11-30 | yes |
 | [Prisoners' and Victims' Claims Amendment Act 2007](../act/public/2007/29-prisoners-and-victims-claims-amendment-act-2007.md) | 2007 No 29 | 2 | 2012-06-30 | yes |
 | [Prisoners' and Victims' Claims Amendment Act 2011](../act/public/2011/43-prisoners-and-victims-claims-amendment-act-2011.md) | 2011 No 43 | 2 | 2012-02-13 | yes |
@@ -1010,10 +1010,10 @@
 | [Prisons Amendment Act 1912](../act/public/1912/6-prisons-amendment-act-1912.md) | 1912 No 6 | 1 | 1912-09-26 |  |
 | [Prisons Amendment Act 1919](../act/public/1919/47-prisons-amendment-act-1919.md) | 1919 No 47 | 1 | 1919-11-05 |  |
 | [Privacy (Cross-border Information) Amendment Act 2010](../act/public/2010/113-privacy-cross-border-information-amendment-act-2010.md) | 2010 No 113 | 1 | 2010-09-07 | yes |
-| [Privacy (Fifth Schedule) Order 1997](../secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) | SR 1997/86 | 1 | 2020-12-01 |  |
-| [Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2018](../secondary-legislation/pco-drafted/2018/275-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) | LI 2018/275 | 1 | 2019-12-12 |  |
+| [Privacy (Fifth Schedule) Order 1997](../secondary-legislation/pco-drafted/1997/86-privacy-fifth-schedule-order-1997.md) | SR 1997/86 | 2 | 2020-12-01 |  |
+| [Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2018](../secondary-legislation/pco-drafted/2018/275-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) | LI 2018/275 | 2 | 2019-12-12 |  |
 | [Privacy (Information Sharing Agreement between Department of Internal Affairs and Registrar-General) Order 2019](../secondary-legislation/pco-drafted/2019/270-privacy-information-sharing-agreement-between-department-of-internal-affairs.md) | LI 2019/270 | 2 | 2023-06-15 | yes |
-| [Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013](../secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) | SR 2013/374 | 1 | 2014-08-11 |  |
+| [Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013](../secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) | SR 2013/374 | 2 | 2014-08-11 |  |
 | [Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014](../secondary-legislation/pco-drafted/2014/223-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) | LI 2014/223 | 1 | 2014-06-30 | yes |
 | [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Business, Innovation, and Employment) Order 2026](../secondary-legislation/pco-drafted/2026/256-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | SL 2026/256 | 1 | 2026-08-31 | yes |
 | [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/300-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | LI 2021/300 | 1 | 2021-10-04 | yes |
@@ -1021,8 +1021,8 @@
 | [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Amendment Order 2026](../secondary-legislation/pco-drafted/2026/271-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | SL 2026/271 | 1 | 2026-09-07 | yes |
 | [Privacy (Information Sharing Agreement between Inland Revenue and Ministry of Social Development) Order 2017](../secondary-legislation/pco-drafted/2017/176-privacy-information-sharing-agreement-between-inland-revenue-and-ministry-of.md) | LI 2017/176 | 11 | 2026-10-08 | yes |
 | [Privacy (Information Sharing Agreement between Inland Revenue and New Zealand Customs Service) Order 2026](../secondary-legislation/pco-drafted/2026/317-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | SL 2026/317 | 1 | 2026-09-28 | yes |
-| [Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | LI 2015/62 | 1 | 2020-10-01 |  |
-| [Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014](../secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | LI 2014/184 | 1 | 2020-10-01 |  |
+| [Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | LI 2015/62 | 2 | 2020-10-01 |  |
+| [Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014](../secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) | LI 2014/184 | 3 | 2020-10-01 |  |
 | [Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020](../secondary-legislation/pco-drafted/2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md) | LI 2020/196 | 1 | 2020-08-10 | yes |
 | [Privacy (Information Sharing Agreement between Ministry of Justice and Crown Law Office) Order 2017](../secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md) | LI 2017/218 | 1 | 2017-08-14 | yes |
 | [Privacy (Information Sharing Agreement Between Ministry of Justice and Statistics New Zealand) Order 2017](../secondary-legislation/pco-drafted/2017/51-privacy-information-sharing-agreement-between-ministry-of-justice-and.md) | LI 2017/51 | 2 | 2022-09-01 | yes |
@@ -1033,32 +1033,32 @@
 | [Privacy (Information Sharing Agreement Facilitating Customer Nominated Services) Order 2020](../secondary-legislation/pco-drafted/2020/133-privacy-information-sharing-agreement-facilitating-customer-nominated-services.md) | LI 2020/133 | 2 | 2023-06-15 | yes |
 | [Privacy (Information Sharing Agreement Facilitating Services for Veterans and Other Claimants) Order 2024](../secondary-legislation/pco-drafted/2024/59-privacy-information-sharing-agreement-facilitating-services-for-veterans-and.md) | SL 2024/59 | 2 | 2026-07-10 | yes |
 | [Privacy (Information Sharing Agreement for Improving Public Services for At-risk Children) Order 2015](../secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md) | LI 2015/162 | 4 | 2019-07-01 | yes |
-| [Privacy (Second Schedule) Order 1998](../secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) | SR 1998/327 | 1 | 2020-12-01 |  |
+| [Privacy (Second Schedule) Order 1998](../secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) | SR 1998/327 | 2 | 2020-12-01 |  |
 | [Privacy Act (Schedule 2) Order 2022](../secondary-legislation/pco-drafted/2022/142-privacy-act-schedule-2-order-2022.md) | SL 2022/142 | 1 | 2022-05-16 | yes |
 | [Privacy Act (Schedule 4) Order 2026](../secondary-legislation/pco-drafted/2026/279-privacy-act-schedule-4-order-2026.md) | SL 2026/279 | 1 | 2026-09-14 | yes |
-| [Privacy Act 1993](../act/public/1993/28-privacy-act-1993.md) | 1993 No 28 | 1 | 2020-12-01 |  |
+| [Privacy Act 1993](../act/public/1993/28-privacy-act-1993.md) | 1993 No 28 | 88 | 2020-12-01 |  |
 | [Privacy Act 2020](../act/public/2020/31-privacy-act-2020.md) | 2020 No 31 | 31 | 2026-10-08 | yes |
 | [Privacy Amendment Act 1993](../act/public/1993/59-privacy-amendment-act-1993.md) | 1993 No 59 | 1 | 1993-06-30 |  |
 | [Privacy Amendment Act 1994](../act/public/1994/70-privacy-amendment-act-1994.md) | 1994 No 70 | 1 | 1994-07-01 |  |
 | [Privacy Amendment Act 1996](../act/public/1996/142-privacy-amendment-act-1996.md) | 1996 No 142 | 1 | 1996-09-02 |  |
-| [Privacy Amendment Act 1997](../act/public/1997/71-privacy-amendment-act-1997.md) | 1997 No 71 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 1998](../act/public/1998/57-privacy-amendment-act-1998.md) | 1998 No 57 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2000](../act/public/2000/76-privacy-amendment-act-2000.md) | 2000 No 76 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2002](../act/public/2002/73-privacy-amendment-act-2002.md) | 2002 No 73 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2003](../act/public/2003/94-privacy-amendment-act-2003.md) | 2003 No 94 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2005](../act/public/2005/80-privacy-amendment-act-2005.md) | 2005 No 80 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2006](../act/public/2006/11-privacy-amendment-act-2006.md) | 2006 No 11 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2007](../act/public/2007/73-privacy-amendment-act-2007.md) | 2007 No 73 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2009](../act/public/2009/39-privacy-amendment-act-2009.md) | 2009 No 39 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2011](../act/public/2011/44-privacy-amendment-act-2011.md) | 2011 No 44 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/391-privacy-amendment-act-2011-commencement-order-2011.md) | SR 2011/391 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/416-privacy-amendment-act-2011-commencement-order-2013.md) | SR 2013/416 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2013](../act/public/2013/1-privacy-amendment-act-2013.md) | 2013 No 1 | 1 | 2020-12-01 |  |
-| [Privacy Amendment Act 2013 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/341-privacy-amendment-act-2013-commencement-order-2013.md) | SR 2013/341 | 1 | 2020-12-01 |  |
+| [Privacy Amendment Act 1997](../act/public/1997/71-privacy-amendment-act-1997.md) | 1997 No 71 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 1998](../act/public/1998/57-privacy-amendment-act-1998.md) | 1998 No 57 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2000](../act/public/2000/76-privacy-amendment-act-2000.md) | 2000 No 76 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2002](../act/public/2002/73-privacy-amendment-act-2002.md) | 2002 No 73 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2003](../act/public/2003/94-privacy-amendment-act-2003.md) | 2003 No 94 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2005](../act/public/2005/80-privacy-amendment-act-2005.md) | 2005 No 80 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2006](../act/public/2006/11-privacy-amendment-act-2006.md) | 2006 No 11 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2007](../act/public/2007/73-privacy-amendment-act-2007.md) | 2007 No 73 | 2 | 2020-12-01 |  |
+| [Privacy Amendment Act 2009](../act/public/2009/39-privacy-amendment-act-2009.md) | 2009 No 39 | 2 | 2020-12-01 |  |
+| [Privacy Amendment Act 2011](../act/public/2011/44-privacy-amendment-act-2011.md) | 2011 No 44 | 4 | 2020-12-01 |  |
+| [Privacy Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/391-privacy-amendment-act-2011-commencement-order-2011.md) | SR 2011/391 | 2 | 2020-12-01 |  |
+| [Privacy Amendment Act 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/416-privacy-amendment-act-2011-commencement-order-2013.md) | SR 2013/416 | 2 | 2020-12-01 |  |
+| [Privacy Amendment Act 2013](../act/public/2013/1-privacy-amendment-act-2013.md) | 2013 No 1 | 3 | 2020-12-01 |  |
+| [Privacy Amendment Act 2013 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/341-privacy-amendment-act-2013-commencement-order-2013.md) | SR 2013/341 | 2 | 2020-12-01 |  |
 | [Privacy Amendment Act 2025](../act/public/2025/53-privacy-amendment-act-2025.md) | 2025 No 53 | 2 | 2025-09-23 | yes |
-| [Privacy Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/449-privacy-amendment-regulations-2013.md) | SR 2013/449 | 1 | 2020-12-01 |  |
+| [Privacy Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/449-privacy-amendment-regulations-2013.md) | SR 2013/449 | 2 | 2020-12-01 |  |
 | [Privacy Commissioner Act 1991](../act/public/1991/126-privacy-commissioner-act-1991.md) | 1991 No 126 | 1 | 1991-12-18 |  |
-| [Privacy Regulations 1993](../secondary-legislation/pco-drafted/1993/149-privacy-regulations-1993.md) | SR 1993/149 | 1 | 2020-12-01 |  |
+| [Privacy Regulations 1993](../secondary-legislation/pco-drafted/1993/149-privacy-regulations-1993.md) | SR 1993/149 | 3 | 2020-12-01 |  |
 | [Privacy Regulations 2020](../secondary-legislation/pco-drafted/2020/194-privacy-regulations-2020.md) | LI 2020/194 | 1 | 2020-08-10 | yes |
 | [Private and Local Bills Costs Act 1882](../act/public/1882/24-private-and-local-bills-costs-act-1882.md) | 1882 No 24 | 1 | 1882-09-13 |  |
 | [Private Bills Evidence Act 1860](../act/public/1860/1-private-bills-evidence-act-1860.md) | 1860 No 1 | 1 | 1860-08-17 |  |
@@ -1068,39 +1068,39 @@
 | [Private Industrial Schools Regulation and Industrial Schools Act Amendment Act 1900](../act/public/1900/56-private-industrial-schools-regulation-and-industrial-schools-act-amendment-act.md) | 1900 No 56 | 1 | 1900-10-20 |  |
 | [Private International Law (Choice of Law in Tort) Act 2017](../act/public/2017/44-private-international-law-choice-of-law-in-tort-act-2017.md) | 2017 No 44 | 1 | 2017-12-04 | yes |
 | [Private Investigators (Exclusion of Occupations) Order 1976](../secondary-legislation/pco-drafted/1976/128-private-investigators-exclusion-of-occupations-order-1976.md) | SR 1976/128 | 1 | 1976-05-21 | yes |
-| [Private Investigators and Security Guards Act 1974](../act/public/1974/48-private-investigators-and-security-guards-act-1974.md) | 1974 No 48 | 1 | 2011-04-01 |  |
-| [Private Investigators and Security Guards Act Commencement Order 1975](../secondary-legislation/pco-drafted/1975/187-private-investigators-and-security-guards-act-commencement-order-1975.md) | SR 1975/187 | 1 | 2011-04-01 |  |
+| [Private Investigators and Security Guards Act 1974](../act/public/1974/48-private-investigators-and-security-guards-act-1974.md) | 1974 No 48 | 3 | 2011-04-01 |  |
+| [Private Investigators and Security Guards Act Commencement Order 1975](../secondary-legislation/pco-drafted/1975/187-private-investigators-and-security-guards-act-commencement-order-1975.md) | SR 1975/187 | 2 | 2011-04-01 |  |
 | [Private Investigators and Security Guards Amendment Act 1978](../act/public/1978/83-private-investigators-and-security-guards-amendment-act-1978.md) | 1978 No 83 | 1 | 1978-10-18 |  |
 | [Private Investigators and Security Guards Amendment Act 1995](../act/public/1995/14-private-investigators-and-security-guards-amendment-act-1995.md) | 1995 No 14 | 1 | 1995-03-30 |  |
-| [Private Investigators and Security Guards Amendment Act 2000](../act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) | 2000 No 77 | 1 | 2011-04-01 |  |
-| [Private Investigators and Security Guards Amendment Act 2003](../act/public/2003/95-private-investigators-and-security-guards-amendment-act-2003.md) | 2003 No 95 | 1 | 2011-04-01 |  |
-| [Private Investigators and Security Guards Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/136-private-investigators-and-security-guards-amendment-regulations-2006.md) | SR 2006/136 | 1 | 2011-04-01 |  |
-| [Private Investigators and Security Guards Regulations 1975](../secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) | SR 1975/188 | 1 | 2011-04-01 |  |
-| [Private Savings Banks (Transfer of Undertakings) Act 1992](../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) | 1992 No 21 | 1 | 2012-08-31 |  |
+| [Private Investigators and Security Guards Amendment Act 2000](../act/public/2000/77-private-investigators-and-security-guards-amendment-act-2000.md) | 2000 No 77 | 3 | 2011-04-01 |  |
+| [Private Investigators and Security Guards Amendment Act 2003](../act/public/2003/95-private-investigators-and-security-guards-amendment-act-2003.md) | 2003 No 95 | 3 | 2011-04-01 |  |
+| [Private Investigators and Security Guards Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/136-private-investigators-and-security-guards-amendment-regulations-2006.md) | SR 2006/136 | 2 | 2011-04-01 |  |
+| [Private Investigators and Security Guards Regulations 1975](../secondary-legislation/pco-drafted/1975/188-private-investigators-and-security-guards-regulations-1975.md) | SR 1975/188 | 2 | 2011-04-01 |  |
+| [Private Savings Banks (Transfer of Undertakings) Act 1992](../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) | 1992 No 21 | 4 | 2012-08-31 |  |
 | [Private Savings Banks (Transfer of Undertakings) Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/71-private-savings-banks-transfer-of-undertakings-act-commencement-order-1998.md) | SR 1998/71 | 1 | 2007-09-03 | yes |
 | [Private Savings Banks (Transfer of Undertakings) Amendment Act 1992](../act/public/1992/134-private-savings-banks-transfer-of-undertakings-amendment-act-1992.md) | 1992 No 134 | 1 | 1992-12-18 |  |
 | [Private Savings Banks Act 1964](../act/public/1964/9-private-savings-banks-act-1964.md) | 1964 No 9 | 1 | 1964-09-17 |  |
 | [Private Savings Banks Act 1983](../act/public/1983/117-private-savings-banks-act-1983.md) | 1983 No 117 | 1 | 1983-12-16 |  |
-| [Private Savings Banks Act Repeal Order 1993](../secondary-legislation/pco-drafted/1993/276-private-savings-banks-act-repeal-order-1993.md) | SR 1993/276 | 1 | 2011-05-12 |  |
+| [Private Savings Banks Act Repeal Order 1993](../secondary-legislation/pco-drafted/1993/276-private-savings-banks-act-repeal-order-1993.md) | SR 1993/276 | 2 | 2011-05-12 |  |
 | [Private Savings Banks Amendment Act 1970](../act/public/1970/18-private-savings-banks-amendment-act-1970.md) | 1970 No 18 | 1 | 1970-09-01 |  |
 | [Private Savings Banks Amendment Act 1972](../act/public/1972/122-private-savings-banks-amendment-act-1972.md) | 1972 No 122 | 1 | 1972-10-20 |  |
 | [Private Savings Banks Amendment Act 1977](../act/public/1977/24-private-savings-banks-amendment-act-1977.md) | 1977 No 24 | 1 | 1977-08-28 |  |
 | [Private Savings Banks Amendment Act 1978](../act/public/1978/118-private-savings-banks-amendment-act-1978.md) | 1978 No 118 | 1 | 1978-10-20 |  |
-| [Private Schools Conditional Integration Act 1975](../act/public/1975/129-private-schools-conditional-integration-act-1975.md) | 1975 No 129 | 1 | 2017-05-19 |  |
-| [Private Schools Conditional Integration Act Commencement Order (No 2) 1981](../secondary-legislation/pco-drafted/1981/240-private-schools-conditional-integration-act-commencement-order-no-2-1981.md) | SR 1981/240 | 1 | 2008-11-06 |  |
-| [Private Schools Conditional Integration Act Commencement Order 1976](../secondary-legislation/pco-drafted/1976/225-private-schools-conditional-integration-act-commencement-order-1976.md) | SR 1976/225 | 1 | 2017-05-19 |  |
+| [Private Schools Conditional Integration Act 1975](../act/public/1975/129-private-schools-conditional-integration-act-1975.md) | 1975 No 129 | 5 | 2017-05-19 |  |
+| [Private Schools Conditional Integration Act Commencement Order (No 2) 1981](../secondary-legislation/pco-drafted/1981/240-private-schools-conditional-integration-act-commencement-order-no-2-1981.md) | SR 1981/240 | 2 | 2008-11-06 |  |
+| [Private Schools Conditional Integration Act Commencement Order 1976](../secondary-legislation/pco-drafted/1976/225-private-schools-conditional-integration-act-commencement-order-1976.md) | SR 1976/225 | 2 | 2017-05-19 |  |
 | [Private Schools Conditional Integration Act Commencement Order 1981](../secondary-legislation/pco-drafted/1981/8-private-schools-conditional-integration-act-commencement-order-1981.md) | SR 1981/8 | 1 | 2007-09-03 | yes |
 | [Private Schools Conditional Integration Amendment](../act/public/1991/140-private-schools-conditional-integration-amendment.md) | 1991 No 140 | 1 | 1991-12-18 |  |
 | [Private Schools Conditional Integration Amendment Act 1977](../act/public/1977/10-private-schools-conditional-integration-amendment-act-1977.md) | 1977 No 10 | 1 | 1977-07-29 |  |
 | [Private Schools Conditional Integration Amendment Act 1986](../act/public/1986/11-private-schools-conditional-integration-amendment-act-1986.md) | 1986 No 11 | 1 | 1986-06-06 |  |
-| [Private Schools Conditional Integration Amendment Act 1998](../act/public/1998/119-private-schools-conditional-integration-amendment-act-1998.md) | 1998 No 119 | 1 | 2017-05-19 |  |
-| [Private Schools Conditional Integration Amendment Act Commencement Order 1986](../secondary-legislation/pco-drafted/1986/170-private-schools-conditional-integration-amendment-act-commencement-order-1986.md) | SR 1986/170 | 1 | 2008-11-06 |  |
+| [Private Schools Conditional Integration Amendment Act 1998](../act/public/1998/119-private-schools-conditional-integration-amendment-act-1998.md) | 1998 No 119 | 3 | 2017-05-19 |  |
+| [Private Schools Conditional Integration Amendment Act Commencement Order 1986](../secondary-legislation/pco-drafted/1986/170-private-schools-conditional-integration-amendment-act-commencement-order-1986.md) | SR 1986/170 | 2 | 2008-11-06 |  |
 | [Private Security Personnel and Private Investigators (Code of Conduct—Surveillance of Individuals) Regulations 2011](../secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) | SR 2011/72 | 2 | 2020-12-01 | yes |
 | [Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | SL 2024/107 | 1 | 2024-05-27 | yes |
 | [Private Security Personnel and Private Investigators (Fees) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/107-private-security-personnel-and-private-investigators-fees-amendment-regulations.md) | SL 2026/107 | 1 | 2026-05-18 | yes |
 | [Private Security Personnel and Private Investigators (Fees) Regulations 2011](../secondary-legislation/pco-drafted/2011/45-private-security-personnel-and-private-investigators-fees-regulations-2011.md) | SR 2011/45 | 3 | 2026-07-01 | yes |
-| [Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) | LI 2015/24 | 1 | 2019-05-01 |  |
-| [Private Security Personnel and Private Investigators (Forms) Regulations 2011](../secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) | SR 2011/73 | 1 | 2019-05-01 |  |
+| [Private Security Personnel and Private Investigators (Forms) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/24-private-security-personnel-and-private-investigators-forms-amendment.md) | LI 2015/24 | 2 | 2019-05-01 |  |
+| [Private Security Personnel and Private Investigators (Forms) Regulations 2011](../secondary-legislation/pco-drafted/2011/73-private-security-personnel-and-private-investigators-forms-regulations-2011.md) | SR 2011/73 | 5 | 2019-05-01 |  |
 | [Private Security Personnel and Private Investigators (Minimum Training) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md) | LI 2019/58 | 1 | 2019-03-25 | yes |
 | [Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013](../secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) | SR 2013/321 | 4 | 2022-08-01 | yes |
 | [Private Security Personnel and Private Investigators (Specified Date) Order 2011](../secondary-legislation/pco-drafted/2011/46-private-security-personnel-and-private-investigators-specified-date-order-2011.md) | SR 2011/46 | 1 | 2011-03-14 | yes |
@@ -1121,17 +1121,17 @@
 | [Prize Courts (Procedure) Act 1914](../act/imperial/1914/13-prize-courts-procedure-act-1914.md) | 1914 No 13 | 1 | 2007-09-03 | yes |
 | [Prize Courts Act 1894](../act/imperial/1894/39-prize-courts-act-1894.md) | 1894 No 39 | 1 | 2007-09-03 | yes |
 | [Prize Courts Act 1915](../act/imperial/1915/57-prize-courts-act-1915.md) | 1915 No 57 | 1 | 2007-09-03 | yes |
-| [Proceeds of Crime Act 1991](../act/public/1991/120-proceeds-of-crime-act-1991.md) | 1991 No 120 | 1 | 2009-12-01 |  |
+| [Proceeds of Crime Act 1991](../act/public/1991/120-proceeds-of-crime-act-1991.md) | 1991 No 120 | 7 | 2009-12-01 |  |
 | [Proceeds of Crime Amendment Act 1992](../act/public/1992/87-proceeds-of-crime-amendment-act-1992.md) | 1992 No 87 | 1 | 1992-09-25 |  |
 | [Proceeds of Crime Amendment Act 2002](../act/public/2002/25-proceeds-of-crime-amendment-act-2002.md) | 2002 No 25 | 2 | 2007-09-03 | yes |
-| [Proceeds of Crime Regulations 1992](../secondary-legislation/pco-drafted/1992/167-proceeds-of-crime-regulations-1992.md) | SR 1992/167 | 1 | 2009-12-01 |  |
-| [Proceeds of Crime Rules 1992](../secondary-legislation/pco-drafted/1992/166-proceeds-of-crime-rules-1992.md) | SR 1992/166 | 1 | 2009-12-01 |  |
+| [Proceeds of Crime Regulations 1992](../secondary-legislation/pco-drafted/1992/167-proceeds-of-crime-regulations-1992.md) | SR 1992/167 | 3 | 2009-12-01 |  |
+| [Proceeds of Crime Rules 1992](../secondary-legislation/pco-drafted/1992/166-proceeds-of-crime-rules-1992.md) | SR 1992/166 | 2 | 2009-12-01 |  |
 | [Proclamations Validation Act 1880](../act/public/1880/1-proclamations-validation-act-1880.md) | 1880 No 1 | 1 | 1880-07-03 |  |
 | [Product Safety Standards (Baby Walkers) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/211-product-safety-standards-baby-walkers-amendment-regulations-2005.md) | SR 2005/211 | 1 | 2007-09-04 | yes |
 | [Product Safety Standards (Baby Walkers) Regulations 2001](../secondary-legislation/pco-drafted/2001/348-product-safety-standards-baby-walkers-regulations-2001.md) | SR 2001/348 | 1 | 2005-08-18 | yes |
-| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2009/52 | 1 | 2017-04-18 |  |
-| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005](../secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2005/235 | 1 | 2009-04-01 |  |
-| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2008/199 | 1 | 2017-04-18 |  |
+| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2009/52 | 3 | 2017-04-18 |  |
+| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2005](../secondary-legislation/pco-drafted/2005/235-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2005/235 | 2 | 2009-04-01 |  |
+| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2008/199 | 4 | 2017-04-18 |  |
 | [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2016](../secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | LI 2016/58 | 1 | 2016-03-14 | yes |
 | [Product Safety Standards (Children's Toys) Regulations 2005](../secondary-legislation/pco-drafted/2005/236-product-safety-standards-childrens-toys-regulations-2005.md) | SR 2005/236 | 1 | 2005-08-12 | yes |
 | [Product Safety Standards (Cigarette Lighters) Regulations 1998](../secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | SR 1998/451 | 2 | 2018-10-01 | yes |
@@ -1145,10 +1145,10 @@
 | [Products Export Amendment Act 1935](../act/public/1935/10-products-export-amendment-act-1935.md) | 1935 No 10 | 1 | 1935-10-24 |  |
 | [Prohibited Marks Order 1961](../secondary-legislation/pco-drafted/1961/120-prohibited-marks-order-1961.md) | SR 1961/120 | 1 | 1961-09-15 | yes |
 | [Prohibited Marks Order 1982](../secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md) | SR 1982/127 | 1 | 1982-06-03 | yes |
-| [Prohibition of Gang Insignia in Government Premises Act 2013](../act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) | 2013 No 56 | 1 | 2024-11-21 |  |
-| [Prohibition of Gang Insignia in Government Premises Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/50-prohibition-of-gang-insignia-in-government-premises-amendment-regulations-2020.md) | LI 2020/50 | 1 | 2024-11-21 |  |
-| [Prohibition of Gang Insignia in Government Premises Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/81-prohibition-of-gang-insignia-in-government-premises-amendment-regulations-2023.md) | SL 2023/81 | 1 | 2024-11-21 |  |
-| [Prohibition of Gang Insignia in Government Premises Regulations 2018](../secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) | LI 2018/64 | 1 | 2024-11-21 |  |
+| [Prohibition of Gang Insignia in Government Premises Act 2013](../act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) | 2013 No 56 | 8 | 2024-11-21 |  |
+| [Prohibition of Gang Insignia in Government Premises Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/50-prohibition-of-gang-insignia-in-government-premises-amendment-regulations-2020.md) | LI 2020/50 | 2 | 2024-11-21 |  |
+| [Prohibition of Gang Insignia in Government Premises Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/81-prohibition-of-gang-insignia-in-government-premises-amendment-regulations-2023.md) | SL 2023/81 | 2 | 2024-11-21 |  |
+| [Prohibition of Gang Insignia in Government Premises Regulations 2018](../secondary-legislation/pco-drafted/2018/64-prohibition-of-gang-insignia-in-government-premises-regulations-2018.md) | LI 2018/64 | 4 | 2024-11-21 |  |
 | [Prolongation of Parliament Act 1941](../act/public/1941/24-prolongation-of-parliament-act-1941.md) | 1941 No 24 | 1 | 1941-10-17 |  |
 | [Prolongation of Parliament Act 1942](../act/public/1942/7-prolongation-of-parliament-act-1942.md) | 1942 No 7 | 1 | 1942-07-13 |  |
 | [Promissory Oaths Act 1873](../act/public/1873/17-promissory-oaths-act-1873.md) | 1873 No 17 | 1 | 1873-09-15 |  |
@@ -1175,10 +1175,10 @@
 | [Property Assessment Acts Amendment Act 1883](../act/public/1883/44-property-assessment-acts-amendment-act-1883.md) | 1883 No 44 | 1 | 1883-09-08 |  |
 | [Property Law (Mortgagees' Sales Forms and Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/166-property-law-mortgagees-sales-forms-and-fees-amendment-regulations-2011.md) | SR 2011/166 | 1 | 2011-05-23 | yes |
 | [Property Law (Mortgagees' Sales Forms) Regulations 2007](../secondary-legislation/pco-drafted/2007/363-property-law-mortgagees-sales-forms-and-fees-regulations-2007.md) | SR 2007/363 | 4 | 2018-11-12 | yes |
-| [Property Law (Mortgagees' Sales) Regulations 1983](../secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) | SR 1983/44 | 1 | 2008-01-01 |  |
+| [Property Law (Mortgagees' Sales) Regulations 1983](../secondary-legislation/pco-drafted/1983/44-property-law-mortgagees-sales-regulations-1983.md) | SR 1983/44 | 2 | 2008-01-01 |  |
 | [Property Law Act 1905](../act/public/1905/36-property-law-act-1905.md) | 1905 No 36 | 1 | 1905-10-30 |  |
 | [Property Law Act 1908](../act/public/1908/152-property-law-act-1908.md) | 1908 No 152 | 1 | 1908-08-04 |  |
-| [Property Law Act 1952](../act/public/1952/51-property-law-act-1952.md) | 1952 No 51 | 1 | 2011-06-20 |  |
+| [Property Law Act 1952](../act/public/1952/51-property-law-act-1952.md) | 1952 No 51 | 6 | 2011-06-20 |  |
 | [Property Law Act 2007](../act/public/2007/91-property-law-act-2007.md) | 2007 No 91 | 35 | 2026-04-05 | yes |
 | [Property Law Amendment Act (No 2) 1982](../act/public/1982/173-property-law-amendment-act-no-2-1982.md) | 1982 No 173 | 1 | 1982-12-17 |  |
 | [Property Law Amendment Act 1927](../act/public/1927/49-property-law-amendment-act-1927.md) | 1927 No 49 | 1 | 1927-11-24 |  |
@@ -1201,10 +1201,10 @@
 | [Property Law Amendment Act 1977](../act/public/1977/119-property-law-amendment-act-1977.md) | 1977 No 119 | 1 | 1977-12-16 |  |
 | [Property Law Amendment Act 1980](../act/public/1980/131-property-law-amendment-act-1980.md) | 1980 No 131 | 1 | 1981-01-13 |  |
 | [Property Law Amendment Act 1982](../act/public/1982/49-property-law-amendment-act-1982.md) | 1982 No 49 | 1 | 1982-11-13 |  |
-| [Property Law Amendment Act 1983](../act/public/1983/29-property-law-amendment-act-1983.md) | 1983 No 29 | 1 | 2008-01-01 |  |
+| [Property Law Amendment Act 1983](../act/public/1983/29-property-law-amendment-act-1983.md) | 1983 No 29 | 3 | 2008-01-01 |  |
 | [Property Law Amendment Act 1986](../act/public/1986/106-property-law-amendment-act-1986.md) | 1986 No 106 | 1 | 1986-11-06 |  |
 | [Property Law Amendment Act 1993](../act/public/1993/123-property-law-amendment-act-1993.md) | 1993 No 123 | 1 | 1993-09-28 |  |
-| [Property Law Amendment Act 1994](../act/public/1994/13-property-law-amendment-act-1994.md) | 1994 No 13 | 1 | 2008-01-01 |  |
+| [Property Law Amendment Act 1994](../act/public/1994/13-property-law-amendment-act-1994.md) | 1994 No 13 | 3 | 2008-01-01 |  |
 | [Property Law Amendment Act 1995](../act/public/1995/15-property-law-amendment-act-1995.md) | 1995 No 15 | 1 | 1995-03-30 |  |
 | [Property Law Amendment Act 2010](../act/public/2010/76-property-law-amendment-act-2010.md) | 2010 No 76 | 1 | 2010-07-06 | yes |
 | [Property Law Amendment Act 2016](../act/public/2016/66-property-law-amendment-act-2016.md) | 2016 No 66 | 1 | 2016-10-17 | yes |
@@ -1213,7 +1213,7 @@
 | [Property Law Consolidation Act 1883 Amendment Act 1895](../act/public/1895/11-property-law-consolidation-act-1883-amendment-act-1895.md) | 1895 No 11 | 1 | 1895-08-30 |  |
 | [Property Rate Repeal Act 1845](../act/public/1845/4-property-rate-repeal-act-1845.md) | 1845 No 4 | 1 | 1845-04-08 |  |
 | [Property Speculation Tax Act 1973](../act/public/1973/18-property-speculation-tax-act-1973.md) | 1973 No 18 | 1 | 1973-08-22 |  |
-| [Property Speculation Tax Repeal Act 1979](../act/public/1979/23-property-speculation-tax-repeal-act-1979.md) | 1979 No 23 | 1 | 2005-04-01 | yes |
+| [Property Speculation Tax Repeal Act 1979](../act/public/1979/23-property-speculation-tax-repeal-act-1979.md) | 1979 No 23 | 2 | 2005-04-01 | yes |
 | [Property-Tax Act 1879](../act/public/1879/18-property-tax-act-1879.md) | 1879 No 18 | 1 | 1879-12-19 |  |
 | [Property-Tax Act 1881](../act/public/1881/39-property-tax-act-1881.md) | 1881 No 39 | 1 | 1881-09-23 |  |
 | [Property-Tax Act 1882](../act/public/1882/72-property-tax-act-1882.md) | 1882 No 72 | 1 | 1882-09-15 |  |
@@ -1237,8 +1237,8 @@
 | [Prostitution Reform Act 2003](../act/public/2003/28-prostitution-reform-act-2003.md) | 2003 No 28 | 15 | 2026-09-23 | yes |
 | [Protected Disclosures (Protection of Whistleblowers) (Ministry for Cities, Environment, Regions, and Transport) Order 2026](../secondary-legislation/pco-drafted/2026/7-protected-disclosures-protection-of-whistleblowers-ministry-for-cities.md) | SL 2026/7 | 1 | 2026-02-16 | yes |
 | [Protected Disclosures (Protection of Whistleblowers) Act 2022](../act/public/2022/20-protected-disclosures-protection-of-whistleblowers-act-2022.md) | 2022 No 20 | 4 | 2026-07-01 | yes |
-| [Protected Disclosures Act 2000](../act/public/2000/7-protected-disclosures-act-2000.md) | 2000 No 7 | 1 | 2022-07-01 |  |
-| [Protected Disclosures Amendment Act 2009](../act/public/2009/11-protected-disclosures-amendment-act-2009.md) | 2009 No 11 | 1 | 2022-07-01 |  |
+| [Protected Disclosures Act 2000](../act/public/2000/7-protected-disclosures-act-2000.md) | 2000 No 7 | 9 | 2022-07-01 |  |
+| [Protected Disclosures Amendment Act 2009](../act/public/2009/11-protected-disclosures-amendment-act-2009.md) | 2009 No 11 | 2 | 2022-07-01 |  |
 | [Protected Objects Act 1975](../act/public/1975/41-antiquities-act-1975.md) | 1975 No 41 | 10 | 2021-10-28 | yes |
 | [Protected Objects Amendment Act 2006](../act/public/2006/37-protected-objects-amendment-act-2006.md) | 2006 No 37 | 2 | 2007-09-03 | yes |
 | [Protected Objects Amendment Act 2006 Commencement Order 2007](../secondary-legislation/pco-drafted/2007/16-protected-objects-amendment-act-2006-commencement-order-2007.md) | SR 2007/16 | 1 | 2007-09-04 | yes |
@@ -1269,7 +1269,7 @@
 | [Protection of Personal and Property Rights Amendment Act 2013](../act/public/2013/83-protection-of-personal-and-property-rights-amendment-act-2013.md) | 2013 No 83 | 2 | 2014-03-31 | yes |
 | [Protection of Personal and Property Rights Amendment Act 2013 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/97-protection-of-personal-and-property-rights-amendment-act-2013-commencement.md) | LI 2014/97 | 1 | 2014-03-24 | yes |
 | [Protection of Personal and Property Rights Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/186-protection-of-personal-and-property-rights-amendment-regulations-2024.md) | SL 2024/186 | 1 | 2024-09-02 | yes |
-| [Protection of Personal and Property Rights Order 2007](../secondary-legislation/pco-drafted/2007/196-protection-of-personal-and-property-rights-order-2007.md) | SR 2007/196 | 1 | 2024-10-03 |  |
+| [Protection of Personal and Property Rights Order 2007](../secondary-legislation/pco-drafted/2007/196-protection-of-personal-and-property-rights-order-2007.md) | SR 2007/196 | 2 | 2024-10-03 |  |
 | [Protection of Personal and Property Rights Order 2024](../secondary-legislation/pco-drafted/2024/185-protection-of-personal-and-property-rights-order-2024.md) | SL 2024/185 | 3 | 2026-04-01 | yes |
 | [Protection of Personal and Property Rights Regulations 1988](../secondary-legislation/pco-drafted/1988/229-protection-of-personal-and-property-rights-regulations-1988.md) | SR 1988/229 | 2 | 2024-10-03 | yes |
 | [Protection of Telegrams Act 1882](../act/public/1882/19-protection-of-telegrams-act-1882.md) | 1882 No 19 | 1 | 1882-09-13 |  |
@@ -1305,7 +1305,7 @@
 | [Provincial Lawsuits Act 1868](../act/public/1868/31-provincial-lawsuits-act-1868.md) | 1868 No 31 | 1 | 1868-10-16 |  |
 | [Provincial Lawsuits Act Amendment Act 1867](../act/public/1867/22-provincial-lawsuits-act-amendment-act-1867.md) | 1867 No 22 | 1 | 1867-10-10 |  |
 | [Provincial Lawsuits Act Declaratory Act 1865](../act/public/1865/63-provincial-lawsuits-act-declaratory-act-1865.md) | 1865 No 63 | 1 | 1865-10-30 |  |
-| [Provincial Ordinances Act 1892](../act/public/1892/11-provincial-ordinances-act-1892.md) | 1892 No 11 | 1 | 1993-09-15 | yes |
+| [Provincial Ordinances Act 1892](../act/public/1892/11-provincial-ordinances-act-1892.md) | 1892 No 11 | 3 | 1993-09-15 | yes |
 | [Provincial Public Works Advances Act 1874](../act/public/1874/28-provincial-public-works-advances-act-1874.md) | 1874 No 28 | 1 | 1874-08-31 |  |
 | [Provincial Reserved Bills Act 1858](../act/public/1858/16-provincial-reserved-bills-act-1858.md) | 1858 No 16 | 1 | 1858-06-26 |  |
 | [Provincial Reserved Bills Act 1870](../act/public/1870/11-provincial-reserved-bills-act-1870.md) | 1870 No 11 | 1 | 1870-07-23 |  |
@@ -1322,7 +1322,7 @@
 | [Psychologists Act 1981](../act/public/1981/5-psychologists-act-1981.md) | 1981 No 5 | 1 | 1981-07-10 |  |
 | [Psychologists Amendment Act 1994](../act/public/1994/97-psychologists-amendment-act-1994.md) | 1994 No 97 | 1 | 1994-10-20 |  |
 | [Psychologists Amendment Act 1999](../act/public/1999/139-psychologists-amendment-act-1999.md) | 1999 No 139 | 1 | 1999-10-14 |  |
-| [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../secondary-legislation/pco-drafted/2018/172-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | LI 2018/172 | 1 | 2026-07-01 |  |
+| [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) | LI 2018/172 | 3 | 2026-07-01 |  |
 | [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2026](../secondary-legislation/pco-drafted/2026/8-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | SL 2026/8 | 1 | 2026-02-16 | yes |
 | [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) | LI 2014/116 | 4 | 2019-10-01 | yes |
 | [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) (COVID-19 Income Relief Payment to be Income) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/98-public-and-community-housing-management-prescribed-elements-of-calculation.md) | LI 2020/98 | 1 | 2020-05-25 | yes |
@@ -1355,7 +1355,7 @@
 | [Public Buildings Act 1875 (A)](../act/provincial/1875/8-public-buildings-act-1875-a.md) | 1875 No 8 | 1 | 2007-09-03 | yes |
 | [Public Buildings Reserves Act 1867](../act/public/1867/56-public-buildings-reserves-act-1867.md) | 1867 No 56 | 1 | 1867-10-10 |  |
 | [Public Contracts Act 1900](../act/public/1900/5-public-contracts-act-1900.md) | 1900 No 5 | 1 | 1900-08-16 |  |
-| [Public Contracts Act Repeal Act 1994](../act/public/1994/55-public-contracts-act-repeal-act-1994.md) | 1994 No 55 | 1 | 2012-08-31 |  |
+| [Public Contracts Act Repeal Act 1994](../act/public/1994/55-public-contracts-act-repeal-act-1994.md) | 1994 No 55 | 3 | 2012-08-31 |  |
 | [Public Contracts and Local Bodies' Contractors Amendment Act 1921–22](../act/public/1921/26-public-contracts-and-local-bodies-contractors-amendment-act-192122.md) | 1921 No 26 | 1 | 1922-02-11 |  |
 | [Public Contracts and Local Bodies’ Contractors Act 1908](../act/public/1908/154-public-contracts-and-local-bodies-contractors-act-1908.md) | 1908 No 154 | 1 | 1908-08-04 |  |
 | [Public Debt Apportionment Act 1858](../act/public/1858/68-public-debt-apportionment-act-1858.md) | 1858 No 68 | 1 | 1858-08-21 |  |
@@ -1395,19 +1395,19 @@
 | [Public Finance (Mixed Ownership Model) Amendment Act 2012](../act/public/2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md) | 2012 No 45 | 1 | 2012-06-29 | yes |
 | [Public Finance (National Pacific Radio Trust) Order 2008](../secondary-legislation/pco-drafted/2008/167-public-finance-national-pacific-radio-trust-order-2008.md) | SR 2008/167 | 1 | 2008-06-23 | yes |
 | [Public Finance (National Pacific Radio Trust) Order 2017](../secondary-legislation/pco-drafted/2017/129-public-finance-national-pacific-radio-trust-order-2017.md) | LI 2017/129 | 1 | 2017-06-26 | yes |
-| [Public Finance (New Zealand Fast Forward Limited) Order 2008](../secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) | SR 2008/265 | 1 | 2011-05-12 |  |
+| [Public Finance (New Zealand Fast Forward Limited) Order 2008](../secondary-legislation/pco-drafted/2008/265-public-finance-new-zealand-fast-forward-limited-order-2008.md) | SR 2008/265 | 2 | 2011-05-12 |  |
 | [Public Finance (New Zealand Fast Forward Limited) Order 2009](../secondary-legislation/pco-drafted/2009/355-public-finance-new-zealand-fast-forward-limited-order-2009.md) | SR 2009/355 | 1 | 2009-11-23 | yes |
 | [Public Finance (New Zealand Green Investment Finance Limited) Order 2019](../secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md) | LI 2019/106 | 1 | 2019-05-27 | yes |
-| [Public Finance (New Zealand Venture Investment Fund Limited) Order 2003](../secondary-legislation/pco-drafted/2003/10-public-finance-new-zealand-venture-investment-fund-limited-order-2003.md) | SR 2003/10 | 1 | 2011-05-12 |  |
+| [Public Finance (New Zealand Venture Investment Fund Limited) Order 2003](../secondary-legislation/pco-drafted/2003/10-public-finance-new-zealand-venture-investment-fund-limited-order-2003.md) | SR 2003/10 | 2 | 2011-05-12 |  |
 | [Public Finance (Ngāpuhi Investment Fund Limited) Order 2020](../secondary-legislation/pco-drafted/2020/304-public-finance-ngapuhi-investment-fund-limited-order-2020.md) | LI 2020/304 | 1 | 2020-12-14 | yes |
 | [Public Finance (Ōtākaro Limited) Order 2016](../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md) | LI 2016/37 | 1 | 2016-03-03 | yes |
 | [Public Finance (Pacific Co-operation Foundation) Order 2024](../secondary-legislation/pco-drafted/2024/195-public-finance-pacific-co-operation-foundation-order-2024.md) | SL 2024/195 | 1 | 2024-09-23 | yes |
 | [Public Finance (Predator Free 2050 Limited) Order 2016](../secondary-legislation/pco-drafted/2016/291-public-finance-predator-free-2050-limited-order-2016.md) | LI 2016/291 | 1 | 2016-12-05 | yes |
 | [Public Finance (Predator Free 2050 Limited) Order 2026](../secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md) | SL 2026/223 | 1 | 2026-08-10 | yes |
 | [Public Finance (Provincial Growth Fund Limited) Order 2019](../secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md) | LI 2019/239 | 1 | 2019-09-30 | yes |
-| [Public Finance (Removal of Crown Entity Status – Auckland International Airport Limited) Order 1998](../secondary-legislation/pco-drafted/1998/226-public-finance-removal-of-crown-entity-status-auckland-international-airport.md) | SR 1998/226 | 1 | 2011-05-12 |  |
+| [Public Finance (Removal of Crown Entity Status – Auckland International Airport Limited) Order 1998](../secondary-legislation/pco-drafted/1998/226-public-finance-removal-of-crown-entity-status-auckland-international-airport.md) | SR 1998/226 | 2 | 2011-05-12 |  |
 | [Public Finance (Removal of Crown Entity Status – Wellington International Airport Limited) Order 1998](../secondary-legislation/pco-drafted/1998/433-public-finance-removal-of-crown-entity-status-wellington-international-airport.md) | SR 1998/433 | 1 | 1998-12-07 | yes |
-| [Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006](../secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) | SR 2006/96 | 1 | 2011-05-12 |  |
+| [Public Finance (Research and Education Advanced Network New Zealand Limited) Order 2006](../secondary-legislation/pco-drafted/2006/96-public-finance-research-and-education-advanced-network-new-zealand-limited.md) | SR 2006/96 | 2 | 2011-05-12 |  |
 | [Public Finance (Road Safety Trust) Order 2015](../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md) | LI 2015/147 | 1 | 2015-06-22 | yes |
 | [Public Finance (SafetyNet Critical Communications Limited) Order 2026](../secondary-legislation/pco-drafted/2026/137-public-finance-safetynet-critical-communications-limited-order-2026.md) | SL 2026/137 | 1 | 2026-05-25 | yes |
 | [Public Finance (Schedule 4A) Amendment Order (No 2) 2025](../secondary-legislation/pco-drafted/2025/77-public-finance-schedule-4a-amendment-order-no-2-2025.md) | SL 2025/77 | 1 | 2025-05-12 | yes |
@@ -1417,17 +1417,17 @@
 | [Public Finance (Tāmaki Redevelopment Company Limited) Order 2012](../secondary-legislation/pco-drafted/2012/250-public-finance-tamaki-redevelopment-company-limited-order-2012.md) | SR 2012/250 | 1 | 2012-08-31 | yes |
 | [Public Finance (The Network for Learning Limited) Order 2012](../secondary-legislation/pco-drafted/2012/222-public-finance-the-network-for-learning-limited-order-2012.md) | SR 2012/222 | 1 | 2012-08-20 | yes |
 | [Public Finance (Transfers Between Outputs) Order 2007](../secondary-legislation/pco-drafted/2007/174-public-finance-transfers-between-outputs-order-2007.md) | SR 2007/174 | 1 | 2008-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2008](../secondary-legislation/pco-drafted/2008/168-public-finance-transfers-between-outputs-order-2008.md) | SR 2008/168 | 1 | 2009-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2009](../secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) | SR 2009/174 | 1 | 2010-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2010](../secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) | SR 2010/169 | 1 | 2011-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2011](../secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md) | SR 2011/211 | 1 | 2012-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2012](../secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) | SR 2012/151 | 1 | 2013-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2013](../secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) | SR 2013/261 | 1 | 2014-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2014](../secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) | LI 2014/194 | 1 | 2015-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2015](../secondary-legislation/pco-drafted/2015/146-public-finance-transfers-between-outputs-order-2015.md) | LI 2015/146 | 1 | 2016-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2016](../secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) | LI 2016/131 | 1 | 2017-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2017](../secondary-legislation/pco-drafted/2017/128-public-finance-transfers-between-outputs-order-2017.md) | LI 2017/128 | 1 | 2018-06-30 |  |
-| [Public Finance (Transfers Between Outputs) Order 2018](../secondary-legislation/pco-drafted/2018/104-public-finance-transfers-between-outputs-order-2018.md) | LI 2018/104 | 1 | 2019-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2008](../secondary-legislation/pco-drafted/2008/168-public-finance-transfers-between-outputs-order-2008.md) | SR 2008/168 | 2 | 2009-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2009](../secondary-legislation/pco-drafted/2009/174-public-finance-transfers-between-outputs-order-2009.md) | SR 2009/174 | 3 | 2010-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2010](../secondary-legislation/pco-drafted/2010/169-public-finance-transfers-between-outputs-order-2010.md) | SR 2010/169 | 3 | 2011-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2011](../secondary-legislation/pco-drafted/2011/211-public-finance-transfers-between-outputs-order-2011.md) | SR 2011/211 | 3 | 2012-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2012](../secondary-legislation/pco-drafted/2012/151-public-finance-transfers-between-outputs-order-2012.md) | SR 2012/151 | 3 | 2013-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2013](../secondary-legislation/pco-drafted/2013/261-public-finance-transfers-between-outputs-order-2013.md) | SR 2013/261 | 3 | 2014-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2014](../secondary-legislation/pco-drafted/2014/194-public-finance-transfers-between-outputs-order-2014.md) | LI 2014/194 | 3 | 2015-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2015](../secondary-legislation/pco-drafted/2015/146-public-finance-transfers-between-outputs-order-2015.md) | LI 2015/146 | 3 | 2016-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2016](../secondary-legislation/pco-drafted/2016/131-public-finance-transfers-between-outputs-order-2016.md) | LI 2016/131 | 3 | 2017-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2017](../secondary-legislation/pco-drafted/2017/128-public-finance-transfers-between-outputs-order-2017.md) | LI 2017/128 | 3 | 2018-06-30 |  |
+| [Public Finance (Transfers Between Outputs) Order 2018](../secondary-legislation/pco-drafted/2018/104-public-finance-transfers-between-outputs-order-2018.md) | LI 2018/104 | 3 | 2019-06-30 |  |
 | [Public Finance (Transfers Between Outputs) Order 2019](../secondary-legislation/pco-drafted/2019/148-public-finance-transfers-between-outputs-order-2019.md) | LI 2019/148 | 2 | 2020-05-14 | yes |
 | [Public Finance (Transfers Between Outputs) Order 2020](../secondary-legislation/pco-drafted/2020/121-public-finance-transfers-between-outputs-order-2020.md) | LI 2020/121 | 2 | 2021-05-15 | yes |
 | [Public Finance (Transfers Between Outputs) Order 2021](../secondary-legislation/pco-drafted/2021/151-public-finance-transfers-between-outputs-order-2021.md) | LI 2021/151 | 2 | 2022-05-10 | yes |
@@ -1597,16 +1597,16 @@
 | [Public Safety (Public Protection Orders) (Drug and Alcohol Testing) Amendment Act 2016](../act/public/2016/86-public-safety-public-protection-orders-drug-and-alcohol-testing-amendment-act.md) | 2016 No 86 | 1 | 2016-11-15 | yes |
 | [Public Safety (Public Protection Orders) Act 2014](../act/public/2014/68-public-safety-public-protection-orders-act-2014.md) | 2014 No 68 | 14 | 2026-09-04 | yes |
 | [Public Safety Conservation Act 1932](../act/public/1932/3-public-safety-conservation-act-1932.md) | 1932 No 3 | 1 | 1932-04-20 |  |
-| [Public Safety Conservation Act Repeal Act 1987](../act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) | 1987 No 181 | 1 | 2017-06-03 |  |
+| [Public Safety Conservation Act Repeal Act 1987](../act/public/1987/181-public-safety-conservation-act-repeal-act-1987.md) | 1987 No 181 | 3 | 2017-06-03 |  |
 | [Public Safety Conservation Amendment Act 1960](../act/public/1960/36-public-safety-conservation-amendment-act-1960.md) | 1960 No 36 | 1 | 1960-10-17 |  |
 | [Public School Teachers Incorporation and Court of Appeal Act Amendment Act 1897](../act/public/1897/13-public-school-teachers-incorporation-and-court-of-appeal-act-amendment-act-1897.md) | 1897 No 13 | 1 | 1897-12-18 |  |
 | [Public Securities Act 1895](../act/public/1895/68-public-securities-act-1895.md) | 1895 No 68 | 1 | 1895-10-31 |  |
-| [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/32 | 1 | 2025-08-01 |  |
+| [Public Service (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/32-public-service-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/32 | 2 | 2025-08-01 |  |
 | [Public Service (Border Executive Board) Order 2020](../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md) | LI 2020/307 | 1 | 2020-12-14 | yes |
 | [Public Service (Border Executive Board) Order 2025](../secondary-legislation/pco-drafted/2025/268-public-service-border-executive-board-order-2025.md) | SL 2025/268 | 1 | 2025-11-24 | yes |
 | [Public Service (Charter School Agency) Order 2024](../secondary-legislation/pco-drafted/2024/71-public-service-charter-school-agency-order-2024.md) | SL 2024/71 | 1 | 2024-05-27 | yes |
 | [Public Service (Chief Executive for Digital Government) Order 2026](../secondary-legislation/pco-drafted/2026/200-public-service-chief-executive-for-digital-government-order-2026.md) | SL 2026/200 | 1 | 2026-06-29 | yes |
-| [Public Service (Chief Executive for School Property) Order 2024](../secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) | SL 2024/226 | 1 | 2026-10-01 |  |
+| [Public Service (Chief Executive for School Property) Order 2024](../secondary-legislation/pco-drafted/2024/226-public-service-chief-executive-for-school-property-order-2024.md) | SL 2024/226 | 2 | 2026-10-01 |  |
 | [Public Service (Chief Executive for the Government’s Response to the Royal Commission’s Report into Historical Abuse in Care) Order 2024](../secondary-legislation/pco-drafted/2024/194-public-service-chief-executive-for-the-governments-response-to-the-royal.md) | SL 2024/194 | 1 | 2024-09-23 | yes |
 | [Public Service (Chief Executive, Cyclone Recovery) Order 2023](../secondary-legislation/pco-drafted/2023/25-public-service-chief-executive-cyclone-recovery-order-2023.md) | SL 2023/25 | 1 | 2023-03-13 | yes |
 | [Public Service (Climate Change Chief Executives Board) Order 2022](../secondary-legislation/pco-drafted/2022/197-public-service-climate-change-chief-executives-board-order-2022.md) | SL 2022/197 | 1 | 2022-06-27 | yes |
@@ -1650,16 +1650,16 @@
 | [Public Service Investment Society Limited Act 1998](../act/private/1998/3-public-service-investment-society-limited-act-1998.md) | 1998 No 3 | 3 | 2008-04-01 | yes |
 | [Public Service Investment Society Management (No 2) Amendment Act 1979](../act/public/1979/50-public-service-investment-society-management-no-2-amendment-act-1979.md) | 1979 No 50 | 1 | 1979-11-23 |  |
 | [Public Service Investment Society Management (No. 2) Amendment Act 1980](../act/public/1980/91-public-service-investment-society-management-no-2-amendment-act-1980.md) | 1980 No 91 | 1 | 1981-01-13 |  |
-| [Public Service Investment Society Management Act (No 2) 1979](../act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) | 1979 No 9 | 1 | 2017-06-03 |  |
+| [Public Service Investment Society Management Act (No 2) 1979](../act/public/1979/9-public-service-investment-society-management-act-no-2-1979.md) | 1979 No 9 | 7 | 2017-06-03 |  |
 | [Public Service Investment Society Management Act 1979](../act/public/1979/8-public-service-investment-society-management-act-1979.md) | 1979 No 8 | 1 | 1979-06-28 |  |
-| [Public Service Investment Society Management Order (No 2) 1981](../secondary-legislation/pco-drafted/1981/110-public-service-investment-society-management-order-no-2-1981.md) | SR 1981/110 | 1 | 2017-06-03 |  |
-| [Public Service Investment Society Management Order 1981](../secondary-legislation/pco-drafted/1981/51-public-service-investment-society-management-order-1981.md) | SR 1981/51 | 1 | 2017-06-03 |  |
-| [Public Service Investment Society Management Order 1987](../secondary-legislation/pco-drafted/1987/287-public-service-investment-society-management-order-1987.md) | SR 1987/287 | 1 | 2017-06-03 |  |
+| [Public Service Investment Society Management Order (No 2) 1981](../secondary-legislation/pco-drafted/1981/110-public-service-investment-society-management-order-no-2-1981.md) | SR 1981/110 | 2 | 2017-06-03 |  |
+| [Public Service Investment Society Management Order 1981](../secondary-legislation/pco-drafted/1981/51-public-service-investment-society-management-order-1981.md) | SR 1981/51 | 2 | 2017-06-03 |  |
+| [Public Service Investment Society Management Order 1987](../secondary-legislation/pco-drafted/1987/287-public-service-investment-society-management-order-1987.md) | SR 1987/287 | 2 | 2017-06-03 |  |
 | [Public Service Superannuation Act 1907](../act/public/1907/63-public-service-superannuation-act-1907.md) | 1907 No 63 | 1 | 1907-11-25 |  |
 | [Public Service Superannuation Act 1927](../act/public/1927/27-public-service-superannuation-act-1927.md) | 1927 No 27 | 1 | 1927-11-02 |  |
 | [Public Stores Act 1867](../act/public/1867/83-public-stores-act-1867.md) | 1867 No 83 | 1 | 1867-10-10 |  |
 | [Public Stores Act 1871](../act/public/1871/64-public-stores-act-1871.md) | 1871 No 64 | 1 | 1871-11-14 |  |
-| [Public Transport Management Act 2008](../act/public/2008/87-public-transport-management-act-2008.md) | 2008 No 87 | 1 | 2013-06-13 |  |
+| [Public Transport Management Act 2008](../act/public/2008/87-public-transport-management-act-2008.md) | 2008 No 87 | 4 | 2013-06-13 |  |
 | [Public Trust Act 2001](../act/public/2001/100-public-trust-act-2001.md) | 2001 No 100 | 13 | 2021-10-28 | yes |
 | [Public Trust Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/11-public-trust-act-commencement-order-2002.md) | SR 2002/11 | 1 | 2007-09-03 | yes |
 | [Public Trust Commencement Order (No 2) 2002](../secondary-legislation/pco-drafted/2002/197-public-trust-commencement-order-no-2-2002.md) | SR 2002/197 | 1 | 2007-09-03 | yes |
@@ -1788,7 +1788,7 @@
 | [Pukekohe Borough Act 1887](../act/local/1887/21-pukekohe-borough-act-1887.md) | 1887 No 21 | 1 | 1887-12-23 |  |
 | [Punishment of High Treason Act 1870](../act/public/1870/1-punishment-of-high-treason-act-1870.md) | 1870 No 1 | 1 | 1870-06-30 |  |
 | [Puniu Reserves Sale Act 1895](../act/local/1895/6-puniu-reserves-sale-act-1895.md) | 1895 No 6 | 1 | 1895-08-20 |  |
-| [Pupu Springs Scenic Reserve Bylaws 2007](../secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) | SR 2007/10 | 1 | 2011-09-22 |  |
+| [Pupu Springs Scenic Reserve Bylaws 2007](../secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) | SR 2007/10 | 3 | 2011-09-22 |  |
 | [Purangi Landless Natives Act 1907](../act/public/1907/70-purangi-landless-natives-act-1907.md) | 1907 No 70 | 1 | 1907-11-25 |  |
 | [Purchas and Ninnis Flax Patent Act 1860](../act/local/1860/2-purchas-and-ninnis-flax-patent-act-1860.md) | 1860 No 2 | 1 | 1860-09-28 |  |
 | [Putaruru Borough Empowering Act 1958](../act/local/1958/5-putaruru-borough-empowering-act-1958.md) | 1958 No 5 | 1 | 1958-08-25 |  |

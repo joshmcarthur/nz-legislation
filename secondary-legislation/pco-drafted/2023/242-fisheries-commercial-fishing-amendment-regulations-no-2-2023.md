@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/384ec3b126882cc13e70f6f4e3185437fabd7bbe/secondary-legislation/pco-drafted/2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3748193b87e68d0d1b50fec1739fcbfa45c5fa1b/secondary-legislation/pco-drafted/2023/242-fisheries-commercial-fishing-amendment-regulations-no-2-2023.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 October 2023: [Fisheries (Recordkeeping) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f45595db8c4eeb76f6d88486fc2cd238807482e))
-- 5 October 2023: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/548567c7fd24486611b3228fef3cafcbbe962887))
-- 5 October 2023: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0edc963f14ae9e45053d0a317c23f208d237cc44))
+- 5 October 2023: [Fisheries (Recordkeeping) Regulations 1990](../../../secondary-legislation/pco-drafted/1990/219-fisheries-recordkeeping-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38e8aae2923b938a24be37e3074b74b0ce368158))
+- 5 October 2023: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a1727e3a91df59d33638b03ff72706846df6082))
+- 5 October 2023: [Fisheries (Reporting) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/154-fisheries-reporting-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa5c857704ea05e327b5701f184725b2ef60f04))

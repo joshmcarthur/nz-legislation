@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c11bd5d3e0b0b8fcefa7493ec79a6dc2ef44c98/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c11bd5d3e0b0b8fcefa7493ec79a6dc2ef44c98) |  |
-| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d8fc5977267029dce9dab6ac914b6568415c445/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70cd7997500ac1708f3c6b515d4d17762045cf18..b43c48e864c36234ef724cd0459d13f77c347493) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4f2d6f96de6de5f3f40c41717b9d7b14c30c6a4/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4f2d6f96de6de5f3f40c41717b9d7b14c30c6a4) |  |
+| 1 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77c25a94e8c0e4b9ebd74d12e3fc437e2e139bb6/act/public/1997/96-misuse-of-drugs-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2377bbc11fb681b61fa803b16db0f3e319fb5ecd..a43e5d87d8d78394b097325d7ecd2d448a7ed404) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec4d3af06d711edb23291c28b5109f27de2f3213))
+- 3 September 2007: [Misuse of Drugs Amendment Act 1978](../../../act/public/1978/65-misuse-of-drugs-amendment-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da917e2fab84c97a3a9e2882756475b667333feb))
+- 3 September 2007: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/271d2030abc19b026377413cf9363bf65eb5b8bb))

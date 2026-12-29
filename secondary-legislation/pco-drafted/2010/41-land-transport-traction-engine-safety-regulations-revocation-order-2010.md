@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a345fac3c3768b624fc4b3c75bd5967b5cbeead/secondary-legislation/pco-drafted/2010/41-land-transport-traction-engine-safety-regulations-revocation-order-2010.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c044c1d22e42be02f74b6cc1d663f9215e5ede47/secondary-legislation/pco-drafted/2010/41-land-transport-traction-engine-safety-regulations-revocation-order-2010.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 April 2010: [Land Transport (Traction Engine Safety) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/400-land-transport-traction-engine-safety-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e6302108f391cf1e61a0d710e4883c5ca47a994d))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ce3ecf3e4c296099c567b4ea58d2425ab4f6edd/secondary-legislation/pco-drafted/2013/215-immigration-and-protection-tribunal-fees-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5129b96896f77887392db5c2785702d364bd6800/secondary-legislation/pco-drafted/2013/215-immigration-and-protection-tribunal-fees-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14a45ff9d32cb8b21432e453555431fd6fffaed7))
+- 1 July 2013: [Immigration and Protection Tribunal Regulations 2010](../../../secondary-legislation/pco-drafted/2010/355-immigration-and-protection-tribunal-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85621bcf9d7d0d3edd366bafe06b396850a18152))

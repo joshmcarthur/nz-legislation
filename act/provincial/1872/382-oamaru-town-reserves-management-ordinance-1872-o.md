@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01fdf1f4bc4d86771fb7b589224507ce65163ee2/act/provincial/1872/382-oamaru-town-reserves-management-ordinance-1872-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccbbf2712da24a9484fe3f3cd83c78957d16d666/act/provincial/1872/382-oamaru-town-reserves-management-ordinance-1872-o.md) | first version |  |

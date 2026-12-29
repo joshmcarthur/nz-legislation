@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dce8d12e39fbe00eda010399290ea2cfd95d51bd/act/public/2026/71-natural-environment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dce8d12e39fbe00eda010399290ea2cfd95d51bd) |  |
-| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c07d0766c8528664d712e16f859375a2d480786/act/public/2026/71-natural-environment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/62e04d33636d0322723c9871dcd5dc5166642382..75871edcbce5480b8c4d032c7fe5c8826a208927) |
+| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/120ebcddc13c4a996232fbd03d6d0a93e4c2ba01/act/public/2026/71-natural-environment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/120ebcddc13c4a996232fbd03d6d0a93e4c2ba01) |  |
+| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/577adcdc43788ff96f759ce71c1183a2277f20ab/act/public/2026/71-natural-environment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fd83d5a45dea402c7d24e0128a66dbefb9336ce2..a0db526c5e66b17bf29b8d2215ab6d42bbbd2b54) |

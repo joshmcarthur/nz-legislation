@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a96e12e9fc58e697318698d504ca9163669121e/act/public/2005/110-personal-property-securities-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6a96e12e9fc58e697318698d504ca9163669121e) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6c34c1f2691e45c126b7833e1e0d1bc5b28f19a/act/public/2005/110-personal-property-securities-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/234b3fb173c9405f713fb7126478e9b32d083c94..d440470f1272d5eb5cbe21f4d9e34c0b597ac83f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d96ea57e5856f709e1b84be7c10220c54c011f1a/act/public/2005/110-personal-property-securities-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d96ea57e5856f709e1b84be7c10220c54c011f1a) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12f8d0eca89c16d9f6a03b8e4c65ee6ca7b14817/act/public/2005/110-personal-property-securities-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1746cdc292ff47e7943d3b890bf13a65aa882eb8..3681564030a28158b651ce1f3063aa8568e7d237) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/357f66d6dab7000489266c93a59060de298d38f7))
+- 3 September 2007: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cb15d4cc35151074919fd5b9bcd7ff2bb602e31))

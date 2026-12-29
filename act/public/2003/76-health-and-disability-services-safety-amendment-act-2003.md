@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ce02e18e3935566a71f53b1555921a0a305a4ce/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2ce02e18e3935566a71f53b1555921a0a305a4ce) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fbd8d7bf3693a45ed02e16b7599878e8f62f9b1/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1deabc9b237d39759822ee990464ca75561689c8..7e98716aad1db9e1cf90f6469a2f8ff547a83aa7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2fc1352e17c4014fe5d02cc5f0115d20d8d8d05/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2fc1352e17c4014fe5d02cc5f0115d20d8d8d05) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29b8c384dc17e39cd758922ec6540a890b8769b8/act/public/2003/76-health-and-disability-services-safety-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf8cfc68710683c6b5f8c1c62d6f716af5c5ca26..e0415277c7b3208f7fb1a0f1c2610fcb5c30ddae) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d8d36d2a0a8e0f89a91ebbdf709ef66267725d))
+- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a59cb2cac1e3b806f810485b200930b180346756))

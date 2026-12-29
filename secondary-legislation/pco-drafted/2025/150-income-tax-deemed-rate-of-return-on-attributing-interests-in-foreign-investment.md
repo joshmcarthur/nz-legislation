@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a04d9dfcecf6a286fbfb1833892bf6bb3a67e2c/secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 21 July 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07c3c721f78441fe961c6a316f3544ba445a51d6/secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 July 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/892bedd67e0b8f701a7cfc55280a76d01321041a))
+- 25 July 2025: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c0a519e8f25c6159f84af61cbcba192ca3eef43))

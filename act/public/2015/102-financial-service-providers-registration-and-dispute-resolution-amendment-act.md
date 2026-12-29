@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ac7d67fc7190601e454164363062b964450bafb/act/public/2015/102-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version |  |
+| 6 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b38f501dbff68da0eb760e33d67d53793a8daa6f/act/public/2015/102-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2015: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/058e5556a274a471caa63cf1b67428768b51d5e2))
+- 7 November 2015: [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/66413188aa2a51fd82eeb2bb708fe52ccabf5f01))

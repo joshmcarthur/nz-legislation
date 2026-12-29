@@ -1,6 +1,6 @@
 # Imprest Supply Act 1876
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c421852fb15c3e370a35103bd0cddc869f66c2f8/3-imprest-supply-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/3-imprest-supply-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ea2cbca736fb095bfa99783aa0bf7a3dc8e4b3b2/3-imprest-supply-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/3-imprest-supply-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/3/en/latest/) · [All legislation](../../../README.md)
 
 **1876 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edb51c17b23a34404a71c631f474f95187fdd16a/act/public/1876/3-imprest-supply-act-1876.md) | first version |  |
+| 6 July 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab8dabbe39a56980a2ea5ba86f0d3d368f6dd00/act/public/1876/3-imprest-supply-act-1876.md) | first version |  |

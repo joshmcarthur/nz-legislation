@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53c0f559b92edc7ed5c8b4441593bc637f207759/secondary-legislation/pco-drafted/2019/33-taitokerau-maori-trust-board-order-2019.md) | first version |  |
+| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69edd80eb7f4d26fba41b3da7b7434d1d4b78f4c/secondary-legislation/pco-drafted/2019/33-taitokerau-maori-trust-board-order-2019.md) | first version |  |

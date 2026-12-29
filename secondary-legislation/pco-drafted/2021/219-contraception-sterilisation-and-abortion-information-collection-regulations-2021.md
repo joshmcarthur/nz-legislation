@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53225173cb63b7ddf1cde67fe96c7d04b5795521/secondary-legislation/pco-drafted/2021/219-contraception-sterilisation-and-abortion-information-collection-regulations-2021.md) | first version |  |
+| 16 August 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89f2e685d2363d6bd4a526ef3e327c33d70790c4/secondary-legislation/pco-drafted/2021/219-contraception-sterilisation-and-abortion-information-collection-regulations-2021.md) | first version |  |

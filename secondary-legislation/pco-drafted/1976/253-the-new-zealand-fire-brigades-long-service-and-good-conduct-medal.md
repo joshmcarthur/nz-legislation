@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e07ba810b0e26d2994433e36b555ae386b8cd6ef/secondary-legislation/pco-drafted/1976/253-the-new-zealand-fire-brigades-long-service-and-good-conduct-medal.md) | first version |  |
+| 15 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bc99b8739b8ffd614c21b8068fb60ff5410a26b/secondary-legislation/pco-drafted/1976/253-the-new-zealand-fire-brigades-long-service-and-good-conduct-medal.md) | first version |  |

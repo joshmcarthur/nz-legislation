@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1043278c7dbf25f0097fcc082310ae2714bb923a/secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md) | first version |  |
+| 10 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0331eb4c700b2a80ccc02a8504291c958f052cdc/secondary-legislation/pco-drafted/2026/223-public-finance-predator-free-2050-limited-order-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 August 2026: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/93c2dd0dfeb4939dd2295b1bcf204921b83991eb))
+- 14 August 2026: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81879e63ff0f9d8785d6e4b151ad1a35b2fbfc34))

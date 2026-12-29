@@ -1,6 +1,6 @@
 # Imprest Supply (Third for 2001/02) Act 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/60061741482dae746fe988c067b0b654608b2855/94-imprest-supply-third-for-2001-02-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/94-imprest-supply-third-for-2001-02-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/94/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a90db5a9150aefa599d12f15097253354767fd03/94-imprest-supply-third-for-2001-02-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/94-imprest-supply-third-for-2001-02-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/94/en/latest/) · [All legislation](../../../README.md)
 
 **2001 No 94** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ca730a17dad14fd8748063588dd2f0956bfd334/act/public/2001/94-imprest-supply-third-for-2001-02-act-2001.md) | first version |  |
+| 9 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77ef02b33bf85947c7997a5d432e5aa5bcc0d86e/act/public/2001/94-imprest-supply-third-for-2001-02-act-2001.md) | first version |  |

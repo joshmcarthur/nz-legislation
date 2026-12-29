@@ -1,6 +1,6 @@
 # Family Protection Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/91f9e879aae1c9be9d7de062bab9a1042ba8efba/43-family-protection-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/43-family-protection-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/38b4c1dc58e5c0e3a22a4c315f3eb67d3e73beb9/43-family-protection-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/43-family-protection-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/43/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/282c4d73ef7f1da95a8ec3d7a75605aaef8876cc/act/public/1967/43-family-protection-amendment-act-1967.md) | first version |  |
+| 15 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3c5c06a628ac1eece4e81de3e1efa8e2dd64a84/act/public/1967/43-family-protection-amendment-act-1967.md) | first version |  |

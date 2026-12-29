@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8851b54e28ed4af3de7bbf1f8575bde4a4efdeef/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8851b54e28ed4af3de7bbf1f8575bde4a4efdeef) |  |
-| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae81034116e544898b2b66603722320e9e47884/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51b9e58324304a0f8adeec87869e1714a8b9354e..dc40b4d06fdbca6208b58277898bc8c61efac272) |
+| 16 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c06867afe689383a5444ef229da741a95d6d5c3b/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c06867afe689383a5444ef229da741a95d6d5c3b) |  |
+| 16 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/106ab271c3b71cd984a70841452c3fdd09250bf2/act/public/2025/80-climate-change-response-2050-target-and-other-matters-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d9932a92393be4581f412d9796f1f622b0cf2883..b54b62713ab879eff80136019cee712d216f20a3) |
 
 ## What this law changed (1)
 
-- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd008e8da8596f23b59127f72442298aaf89403b))
+- 17 December 2025: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d20bbffb761494ff1b3f46194bc6fe379f851906))

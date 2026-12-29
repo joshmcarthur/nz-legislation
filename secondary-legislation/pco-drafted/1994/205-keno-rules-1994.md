@@ -1,11 +1,15 @@
 # Keno Rules 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5e45fee1a7adda2339467605d78152ce0c62af90/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf/205-keno-rules-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/205/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1994/205** · Ended on 29 September 2025. Not on `main` · New Zealand Lotteries Commission
 
-## 1 version
+## 5 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e45fee1a7adda2339467605d78152ce0c62af90/205-keno-rules-1994.md) | first version |  |
+| 29 September 2025 | [Keno Rules 2025](../../../secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf/205-keno-rules-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ce6f59259ebcc6a133e434a7d9300a85c18d661) |  |
+| 11 February 2019 | [Keno Amendment Rules 2018](../../../secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/db2634cb394951fcac94f02d71372630362207e6/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db2634cb394951fcac94f02d71372630362207e6) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e11005cb198e60caaf2d5aa363e1c33c85eaec7..e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf) |
+| 5 February 2015 | [Keno Amendment Rules 2014](../../../secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a27fd0e065532fdbddfe1fe33a9661e9f485fd9b/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a27fd0e065532fdbddfe1fe33a9661e9f485fd9b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e70eb6be1b16da01a459d4e42d83b811b572a858..e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf) |
+| 28 March 2008 | [Keno Amendment Rules 2008](../../../secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f26a0c1df81dedef96568aa66b0636c4bc3a74e/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7f26a0c1df81dedef96568aa66b0636c4bc3a74e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe7f3b5f95b71ec12544afaa36fc5e59fba5a2e5..e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2efa5d329a4f911f9458bb0951b93ed04437240/secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ff837224651af69a3acecbc30813d5e54a3bf2e2..e1ce683c0bec535348a46e4ba5fbec58ee8eb3bf) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c6ef145237d8c3c57d0eb5586d03e3f08f9b2a7/secondary-legislation/pco-drafted/2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md) | first version |  |
+| 26 May 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdde3f9613ad9d1c3b98e02577040cd0593baabb/secondary-legislation/pco-drafted/2008/137-animal-products-fees-charges-and-levies-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2008: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa9d0e8c9afc0f7e57165236abf7dfcf96a2b350))
+- 1 July 2008: [Animal Products (Fees, Charges, and Levies) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/562285c49ba5885fb64af04c82011ad5c03b52c6))

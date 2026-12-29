@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb93ce2191c9d0ce22dda488ed458d02893043c6/secondary-legislation/pco-drafted/2010/305-criminal-investigations-bodily-samples-amendment-regulations-no-2-2010.md) | first version |  |
+| 6 September 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77073df659cc2aeed90f9c03396c70c0edd31b0a/secondary-legislation/pco-drafted/2010/305-criminal-investigations-bodily-samples-amendment-regulations-no-2-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2010: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b25f3161e8f29bce42046dc5192ed14b551e6ffd))
+- 10 September 2010: [Criminal Investigations (Bodily Samples) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/864d45c5cc4460b6b1a6d48c95c4be7f57b07d52))

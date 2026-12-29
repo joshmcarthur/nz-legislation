@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/351018ff240484f065a24f7bec148f0dc328948b/secondary-legislation/pco-drafted/2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md) | first version |  |
+| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07be84823337a498f4c9030943947a718ca07841/secondary-legislation/pco-drafted/2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 November 2018: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fd577eec2b089d7753be58b894c831a4525989a))
+- 5 November 2018: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79ea60ab176a5b3b1bacd00b69325ba6aeb5da9c))

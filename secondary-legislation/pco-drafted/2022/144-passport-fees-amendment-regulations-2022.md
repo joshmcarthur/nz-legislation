@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/617d76d6528e1e266e05ed0c9d73c4431ed9f7f1/secondary-legislation/pco-drafted/2022/144-passport-fees-amendment-regulations-2022.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/047bae7046b45a6da4f90a57e4291a923a9637d4/secondary-legislation/pco-drafted/2022/144-passport-fees-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 May 2022: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3de789a20bbb5c3c3446592b10e311e9bba04fb))
+- 25 May 2022: [Passport (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/264-passport-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9282844bba18fb9ab851c85dd048c9a46358950))

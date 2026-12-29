@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2e48701077c51351abd8da6da1331159ade3f5d/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2e48701077c51351abd8da6da1331159ade3f5d) |  |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a57f04d95da27572b594abc8d6c3328a80eec247/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a57b0e780223c701319165357c1746efff68cf2..775b4554128ce0f7a2c9d2ad3eb653ed4719ca08) |
+| 15 September 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/643a67c0ba700501cebc15d2f51a5031035da337/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/643a67c0ba700501cebc15d2f51a5031035da337) |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7832c5826f7070ab068607852dbb0f45e9a53b94/secondary-legislation/pco-drafted/2008/315-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/643c1003a1a3b8a2467b41286fde1c3776282fc3..47dea389105800bf6fa86882740195f3726edcf0) |
 
 ## What this law changed (1)
 
-- 1 April 2009: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef033e1c853f12437e0eadfb09d5a69d3afcb1e1))
+- 1 April 2009: [Electricity (Low Fixed Charge Tariff Option for Domestic Consumers) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/272-electricity-low-fixed-charge-tariff-option-for-domestic-consumers-regulations.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6f36b61cadcf7b2461ed1474d45181675c227f38))

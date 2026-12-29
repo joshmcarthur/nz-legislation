@@ -1,6 +1,6 @@
 # Pharmacy Act 1939
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e6d1e49e168e1d36f9dd39eb7f9e9f6ed033da3/33-pharmacy-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/33-pharmacy-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a6a6ad6e31cd1497cab7efcfc88b6de448d95a87/33-pharmacy-act-1939.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1939/33-pharmacy-act-1939.md) · [Official version](https://www.legislation.govt.nz/act/public/1939/33/en/latest/) · [All legislation](../../../README.md)
 
 **1939 No 33** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5322a26c11bf5844c56500f02071b17fabc4c69/act/public/1939/33-pharmacy-act-1939.md) | first version |  |
+| 6 October 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20776c20596023f72e01464d3ca81e113c0902de/act/public/1939/33-pharmacy-act-1939.md) | first version |  |

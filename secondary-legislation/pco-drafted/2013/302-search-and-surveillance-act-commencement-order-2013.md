@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07baa9500fcc79ebd5a9f839e2918d375b9697ca/secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22830ad498a9ebc512ba74a24f07846af5d93e32/secondary-legislation/pco-drafted/2013/302-search-and-surveillance-act-commencement-order-2013.md) | first version |  |

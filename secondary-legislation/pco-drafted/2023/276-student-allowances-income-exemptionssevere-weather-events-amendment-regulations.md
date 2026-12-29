@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0e9c6b9ad67a2225950d177d0dc66013508e928/secondary-legislation/pco-drafted/2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/887da89fbd55a8cfdc6626fac63c37136209abf2/secondary-legislation/pco-drafted/2023/276-student-allowances-income-exemptionssevere-weather-events-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 November 2023: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6dab5c11df7b86661252da1e25418ec46692274))
+- 6 November 2023: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5b5d9f8358f237d93e3b964cea8f0f9f4c7391ab))

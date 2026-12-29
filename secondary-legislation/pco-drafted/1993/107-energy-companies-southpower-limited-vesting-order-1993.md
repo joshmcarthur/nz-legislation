@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/956abd3014b8d905d0a8d25ebd7a88a6c9651873/secondary-legislation/pco-drafted/1993/107-energy-companies-southpower-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07c945245c3dcc75143dbe4a83fd883ba13a5b2f/secondary-legislation/pco-drafted/1993/107-energy-companies-southpower-limited-vesting-order-1993.md) | first version |  |

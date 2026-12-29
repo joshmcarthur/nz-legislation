@@ -1,6 +1,6 @@
 # Building Societies Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4708d18db4694a731b964ec972bb04e7e531bc13/18-building-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/18-building-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/06d5e476076400f58de2b6ad7fd9ded624757745/18-building-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/18-building-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/18/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0effe1c2c64db423b16f262f8b0b315cc9294e09/act/public/1908/18-building-societies-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9015f2cf0fdf5d5125f7fb91280d4b9056df74b7/act/public/1908/18-building-societies-act-1908.md) | first version |  |

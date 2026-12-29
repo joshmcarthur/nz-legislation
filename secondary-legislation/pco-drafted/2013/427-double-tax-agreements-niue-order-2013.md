@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c10d43b06f80c67e24b6ae6fb4e5313ccb0b1f1a/secondary-legislation/pco-drafted/2013/427-double-tax-agreements-niue-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af0e12f871d1e4c699b906f557af14ffea135e8b/secondary-legislation/pco-drafted/2013/427-double-tax-agreements-niue-order-2013.md) | first version |  |

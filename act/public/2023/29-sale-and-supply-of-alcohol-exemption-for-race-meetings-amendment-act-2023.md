@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec1c62ab2727d7bb75e3a4bc9137b7eabbbfdd1f/act/public/2023/29-sale-and-supply-of-alcohol-exemption-for-race-meetings-amendment-act-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3b2f5647c6472ec18de0fcf9816b0d048411208/act/public/2023/29-sale-and-supply-of-alcohol-exemption-for-race-meetings-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 June 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb2b51fbc7d84020c84c2944e6d83c1a9e30f103))
+- 13 June 2023: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92c0fe3ddc06f55dc5e807647c6e8d118164007f))

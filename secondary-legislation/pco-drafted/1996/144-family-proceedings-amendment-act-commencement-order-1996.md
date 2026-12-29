@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bc842fc63ffe14f04ce8f31bd48b0af09f982ec/secondary-legislation/pco-drafted/1996/144-family-proceedings-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/811ea9a215d0c573fdafc6c2b1834efbe662df93/secondary-legislation/pco-drafted/1996/144-family-proceedings-amendment-act-commencement-order-1996.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19386eafd2b7f8a0cca8cb3c4fd50402881e2474/secondary-legislation/pco-drafted/2003/254-extradition-united-kingdom-and-pitcairn-islands-order-2003.md) | first version |  |
+| 19 September 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f24a678c53795fe7578c58f871db1119931a7700/secondary-legislation/pco-drafted/2003/254-extradition-united-kingdom-and-pitcairn-islands-order-2003.md) | first version |  |

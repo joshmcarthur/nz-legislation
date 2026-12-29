@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab15c88551ab0d3ef25eda49230776190853c5f7/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab15c88551ab0d3ef25eda49230776190853c5f7) |  |
-| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce83d5630595e7618d141fcde1fd235c45227a02/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4b9bb11a8e4aba26391a9f46c73a415af7f654da..5d1e80cf2d4529df29c7b03cafc3dbba8614ab5e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fb3cd46828c0f1bdc3c46d76a21d56bc1002a97/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5fb3cd46828c0f1bdc3c46d76a21d56bc1002a97) |  |
+| 2 September 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/217bc978f8654602dd58ccd4abac20165d40e151/act/public/1996/148-taratahi-agricultural-training-centre-wairarapa-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57a9e0d92d2486d54aad452471377aac22b2e302..b99d66af72ccb58064c583a0e4cfb98a2d4af5b6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b642e4793ffa2d4e874f29c25676648169007bb3))
+- 3 September 2007: [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../../../act/public/1969/138-wairarapa-cadet-training-farm-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d21c5d27885ea95b70f4b4f105aab45d843b0ac4))

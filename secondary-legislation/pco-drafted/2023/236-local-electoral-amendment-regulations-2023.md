@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f8a3d905ca3d9c95fbb219ee34d2162af1fc45d/secondary-legislation/pco-drafted/2023/236-local-electoral-amendment-regulations-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7e20ad4c5264e7127f1992417f547430b92fde6/secondary-legislation/pco-drafted/2023/236-local-electoral-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (3)
 
-- 5 October 2023: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8aca733be03cfb4127e5039af6bf7167924db4c))
-- 11 December 2023: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4a68389be0342b8afcf0f89c7446b52e300e8f4))
-- 1 July 2025: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99efdd78cbc1f5077a60618b83c707ffb8a1e457))
+- 5 October 2023: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0136e1bd8d74f461f89e209264c9c6a6a5fcaaf1))
+- 11 December 2023: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/963f6a28b5da3a6c9db9d3158bb58272d93228e2))
+- 1 July 2025: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2269b9b26ded0b3800148ec116328936a5089499))

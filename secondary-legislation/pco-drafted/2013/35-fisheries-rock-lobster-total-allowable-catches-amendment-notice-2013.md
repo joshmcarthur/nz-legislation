@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31c3b0f35ad82dd5a9a2fada5fb5b90d4fde7688/secondary-legislation/pco-drafted/2013/35-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2013.md) | first version |  |
+| 17 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/796aff4d510607fa3d4b42be931952942566d356/secondary-legislation/pco-drafted/2013/35-fisheries-rock-lobster-total-allowable-catches-amendment-notice-2013.md) | first version |  |
+
+## What this law changed (1)
+
+- 31 March 2013: [Fisheries (Rock Lobster Total Allowable Catches) Notice 1999](../../../secondary-legislation/pco-drafted/1999/78-fisheries-rock-lobster-total-allowable-catches-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/950b65101260cd0fb47e20719363bff78f4fe1d7))

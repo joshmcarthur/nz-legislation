@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/200a6f4a22ba4414968586a17479aa251b8a43c6/secondary-legislation/pco-drafted/2025/105-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5be28fb256e52bc3c8a5cb01905c729ffd1ba06/secondary-legislation/pco-drafted/2025/105-lawyers-and-conveyancers-act-legal-complaints-review-officer-form-and-fee.md) | first version |  |

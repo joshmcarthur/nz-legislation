@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cd5ae6f1904133c8f7cc98cd0cb451ee66f0501/secondary-legislation/pco-drafted/2010/16-public-finance-departmental-guarantees-and-indemnities-amendment-regulations.md) | first version |  |
+| 22 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b7bff58441df9327de332ada6bb93b163e82f43/secondary-legislation/pco-drafted/2010/16-public-finance-departmental-guarantees-and-indemnities-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 February 2010: [Public Finance (Departmental Guarantees and Indemnities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b9703b74ba9f6b8d7909dcd6d45738a886f692b))
+- 26 February 2010: [Public Finance (Departmental Guarantees and Indemnities) Regulations 2007](../../../secondary-legislation/pco-drafted/2007/160-public-finance-departmental-guarantees-and-indemnities-regulations-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0eb2d5a602cb8ea4b8caa5768497392e39874f))

@@ -1,6 +1,6 @@
 # New Zealand Government Insurance and Annuities Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2e45d850ea27090b4e4585d5f5905965a0f82105/86-new-zealand-government-insurance-and-annuities-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/86-new-zealand-government-insurance-and-annuities-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/86/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/252b2d3b336403b61c4dfcc3107a3b0722d9c439/86-new-zealand-government-insurance-and-annuities-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/86-new-zealand-government-insurance-and-annuities-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/86/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 86** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/349fb883ffff1a27ea05d3a8728c7aa1f1b26f64/act/public/1870/86-new-zealand-government-insurance-and-annuities-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f56e2cc04840f882d86ec1df03d1024d27fee698/act/public/1870/86-new-zealand-government-insurance-and-annuities-act-1870.md) | first version |  |

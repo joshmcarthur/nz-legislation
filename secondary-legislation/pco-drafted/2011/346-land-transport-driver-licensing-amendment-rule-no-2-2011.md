@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/681ba4b34bce22720b3a8dc47469194bf3fa6e61/secondary-legislation/pco-drafted/2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/125bcfbf93ec60d9eda53fb806f63e6101ac4607/secondary-legislation/pco-drafted/2011/346-land-transport-driver-licensing-amendment-rule-no-2-2011.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 October 2011: [Land Transport (Driver Licensing) Amendment Rule 2011](../../../secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2196905200f491ec5bc673abee642fbbb4a9f96f))
-- 1 October 2012: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7db563362865f1894bdc7e9c0c1e1e004740d769))
+- 7 October 2011: [Land Transport (Driver Licensing) Amendment Rule 2011](../../../secondary-legislation/pco-drafted/2011/306-land-transport-driver-licensing-amendment-rule-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8c4641ebb701b5bd4fce1144c49a910aa0c1532))
+- 1 October 2012: [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/090e4d3cd00ca007d095bdf49efe638710ec33e9))

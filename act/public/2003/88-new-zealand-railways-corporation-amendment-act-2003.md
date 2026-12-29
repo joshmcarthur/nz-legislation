@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c6814a6f28ac45f4688598a03a56ff98fa00f4f/act/public/2003/88-new-zealand-railways-corporation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c6814a6f28ac45f4688598a03a56ff98fa00f4f) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/930bb5223509632f636eed86dea0ff5de4eb7520/act/public/2003/88-new-zealand-railways-corporation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4abd187e0723b243def1d5f95d98f1986c08fbaf..1557f479a092c2f939e4834317324266b7d29054) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a5c6fe30db8728e09944f45a219a501ec0a64f3/act/public/2003/88-new-zealand-railways-corporation-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a5c6fe30db8728e09944f45a219a501ec0a64f3) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/907bb1fb00f3410e70bb1f5117b2598bac4a9496/act/public/2003/88-new-zealand-railways-corporation-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cdfa7f8d1460158f8288d496053a27704b564b46..b2ebe56fc39b151740a8e6d003d8b5e9a9726f5f) |
 
 ## What this law changed (1)
 
-- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff77de4a7c131622e8e7efd30b0c6622932baa94))
+- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2770c6de492baccfaf72a43c8de2097dc0e6564))

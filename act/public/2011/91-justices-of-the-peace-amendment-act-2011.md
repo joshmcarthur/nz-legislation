@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8be43ee39dfaa1dfea33b8604c9b3d83169b3d5b/act/public/2011/91-justices-of-the-peace-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8be43ee39dfaa1dfea33b8604c9b3d83169b3d5b) |  |
-| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ffbb69f38435e152aee593dc357e7d57465e4270/act/public/2011/91-justices-of-the-peace-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67ab77ef51c79e3c7ab3cb813e4fa7dfff4eaa86..71fca241c0c2ec0fec7b75a1015a512d6a61d123) |
+| 1 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be3d034264b1a197a2ce4968cebfa86280b418f/act/public/2011/91-justices-of-the-peace-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6be3d034264b1a197a2ce4968cebfa86280b418f) |  |
+| 17 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6f384871f2c5275f1c7906022664265b2e198f0/act/public/2011/91-justices-of-the-peace-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/030f76c8ddc3bda7a31cb8cd23d54ec458e19aa1..37b7a8f303f370421717e60b6142ead50baa4e9b) |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Justices of the Peace Act 1957](../../../act/public/1957/89-justices-of-the-peace-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4182c7c1a20666d9c00c639f74336206fddf95b))
+- 1 July 2013: [Justices of the Peace Act 1957](../../../act/public/1957/89-justices-of-the-peace-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75153fba304223106d84130e273a14e443148cbb))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df0b7372d99db9246626db8e1b49fb055194f8c5/act/public/2007/37-minimum-wage-new-entrants-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94ada6fb24a159e1cd79f9fb2dd7e327b26b4fbb/act/public/2007/37-minimum-wage-new-entrants-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2008: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4445a1072eb4195e11548076e80ad8bfb65bca7))
+- 1 April 2008: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f62790e91cbeab55ae9602ace3ddb3bc9ccb99d6))

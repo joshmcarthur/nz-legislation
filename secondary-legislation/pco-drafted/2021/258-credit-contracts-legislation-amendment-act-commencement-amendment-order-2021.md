@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae5a16953faf6f4e152fdb121f909f40ff90eee7/secondary-legislation/pco-drafted/2021/258-credit-contracts-legislation-amendment-act-commencement-amendment-order-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07195b3ad8647ca89a9783eb25e9d985016943a1/secondary-legislation/pco-drafted/2021/258-credit-contracts-legislation-amendment-act-commencement-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 September 2021: [Credit Contracts Legislation Amendment Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/676da5e9fd01dae7c8abc2ceaf6a16c995f1c2b6))
+- 17 September 2021: [Credit Contracts Legislation Amendment Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/544c7253cc80fa8f4272d16c8af7e38b00742693))

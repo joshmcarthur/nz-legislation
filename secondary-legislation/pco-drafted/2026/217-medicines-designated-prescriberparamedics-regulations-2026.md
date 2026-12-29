@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8e0b0b20909e2705d4526ae72537c6dcc2b17b9/secondary-legislation/pco-drafted/2026/217-medicines-designated-prescriberparamedics-regulations-2026.md) | first version |  |
+| 3 August 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be74599746e254e63c8405db43ecbbb3df0e777/secondary-legislation/pco-drafted/2026/217-medicines-designated-prescriberparamedics-regulations-2026.md) | first version |  |

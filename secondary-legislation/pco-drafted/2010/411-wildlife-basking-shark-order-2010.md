@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82b6e143fba6d0c049edd925df7bd96bd68142c1/secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md) | first version |  |
+| 15 November 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d46d00d6891fe88b674cbe224c8d138990ef79bd/secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 December 2010: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/301f39843c61139823dd8fcc5013f1ded87471e4))
+- 16 December 2010: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8964ce4819af2484c7b58e97211fc24846472f2e))

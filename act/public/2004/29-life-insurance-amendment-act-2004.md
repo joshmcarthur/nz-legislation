@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c0246ece0257b1023b9d3cd31c630532b5ca015/act/public/2004/29-life-insurance-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c0246ece0257b1023b9d3cd31c630532b5ca015) |  |
-| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a5a79aff4fcc7f6c089341add548217b600b456/act/public/2004/29-life-insurance-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/af9a4e4b2296ff9977b564f41d5d0b3e378e0c6c..c2e896b983412ef9283162fe33191e23a9675e44) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4d42b97bab3221cbc782379da8a47f14bff9e55/act/public/2004/29-life-insurance-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4d42b97bab3221cbc782379da8a47f14bff9e55) |  |
+| 14 April 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfebdb9861e9aa98fe0e76d03241f38ddcef217f/act/public/2004/29-life-insurance-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76a4a2ecd870e00c715dc32d20e4adfa1803c764..f7156b7623e9cc195887730048b88ffcc8ec5f7b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/114a04a0474f925cd1bb509a534d8471b1da8ebf))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e02d2c856b80717c87d2962b9e99080a4900946))

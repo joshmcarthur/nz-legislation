@@ -1,6 +1,6 @@
 # Appropriation Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c679a8b9d082fd8d53f55812bb27dcb3953d18d6/72-appropriation-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/72-appropriation-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/72/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6832b5bf1268901f37dada50a85f942a0b378746/72-appropriation-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/72-appropriation-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/72/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 72** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05be2ddc3bce75b14fb9ee0b8bda9d02fca312b2/act/public/1926/72-appropriation-act-1926.md) | first version |  |
+| 11 September 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/358e20976e7c5ae971d68b8ff3a85ff7caf7ae49/act/public/1926/72-appropriation-act-1926.md) | first version |  |

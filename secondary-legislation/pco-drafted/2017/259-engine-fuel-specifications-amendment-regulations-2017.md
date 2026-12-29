@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dd21141215ef6bdffd72309674544e088952c1e/secondary-legislation/pco-drafted/2017/259-engine-fuel-specifications-amendment-regulations-2017.md) | first version |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a49be191b2183fc6b96521f14fd753c93f8097e3/secondary-legislation/pco-drafted/2017/259-engine-fuel-specifications-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 October 2017: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb162e570698bda4ffe1c6be8cbab97628ff4dd7))
+- 2 October 2017: [Engine Fuel Specifications Regulations 2011](../../../secondary-legislation/pco-drafted/2011/352-engine-fuel-specifications-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49cff268c8f35f5128aaa9ddae073f94174775a8))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2011 | Imports and Exports (Restrictions) Amendment Act 2011 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/e24240fb9e83b9494b7758a4fd05e7b809269d19/act/public/2011/17-imports-and-exports-restrictions-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e24240fb9e83b9494b7758a4fd05e7b809269d19) |  |
-| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aead446ad00f70e23d5a934dc9fa73e0e94597eb/act/public/2011/17-imports-and-exports-restrictions-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ac7001d5ec3db2635b2753e5ddfe163ef264222..0c3d728dd6a32474ddcd0b63abb3a3ba9606344c) |
+| 1 July 2011 | Imports and Exports (Restrictions) Amendment Act 2011 Commencement Order 2011 | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd44ae0b35f37cb709ae0696578e99e075c796ce/act/public/2011/17-imports-and-exports-restrictions-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd44ae0b35f37cb709ae0696578e99e075c796ce) |  |
+| 17 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/706e1141bc0d200ab6ae3363d73583549d68712f/act/public/2011/17-imports-and-exports-restrictions-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/21f2586180e671f2a66e90126887f5a8bbd4e7d6..2a7eed06861431e9aa6fbc008b8085575f9e22e2) |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2bf3b9f0fb11b5bc18f483c80683bb2cb55317b8))
+- 1 July 2011: [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/226f586be92870291ca2c56405dbf265a81a64c1))

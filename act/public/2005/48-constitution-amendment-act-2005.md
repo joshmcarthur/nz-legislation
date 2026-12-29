@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94b2a9db0ce3816bfd825c808037d4803b50778b/act/public/2005/48-constitution-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/94b2a9db0ce3816bfd825c808037d4803b50778b) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08d6b82af54952a6191125604a6b53b537cebaa9/act/public/2005/48-constitution-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/79320a543f9f6544a51c989990845064f2ddf4f5..4963172804ff384321004b03bbae368a7d852a51) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/132ff968588037144f9e526d39505bbeff817eea/act/public/2005/48-constitution-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/132ff968588037144f9e526d39505bbeff817eea) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/056a0fe7c8b8fff74c6ef3f1a86af9436f5e25e6/act/public/2005/48-constitution-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e54fca003fe623c175e3363c9e36d2410d24df5e..c38360b39c2641ffc42462a4a151cf2788023556) |
 
 ## What this law changed (1)
 
-- 17 May 2005: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09c72004eaf43b2d6db78fcb55681d8f66d94acb))
+- 17 May 2005: [Constitution Act 1986](../../../act/public/1986/114-constitution-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef2204457b2e638a70a16807024015774d8142b7))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7b06b06a9863649feeb3cc1b4617d8e8490b2a/secondary-legislation/pco-drafted/2015/54-royal-succession-act-commencement-order-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f74bf71df02e6ba80355d11ac128f366416f8f08/secondary-legislation/pco-drafted/2015/54-royal-succession-act-commencement-order-2015.md) | first version |  |

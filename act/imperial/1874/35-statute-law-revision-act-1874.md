@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 July 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62d88c0c17173ec7e5b52a735158091933b16b8b/act/imperial/1874/35-statute-law-revision-act-1874.md) | first version |  |
+| 16 July 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e9f408490b4510a032036ce525f83b79a29d8e/act/imperial/1874/35-statute-law-revision-act-1874.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2caa465d43d48151812897fde8c496fdd2361a45/act/public/2001/59-conservation-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2caa465d43d48151812897fde8c496fdd2361a45) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c4f77cca43820f708198d3d3a8dbc57e91eb96b/act/public/2001/59-conservation-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24ad3837980290f700b17f85710445ce39457fa6..3360ad0cd953401728dd244c47e6dc01d7757a02) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/225182e2cc28741c5a47f75ecbea8202d01502f4/act/public/2001/59-conservation-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/225182e2cc28741c5a47f75ecbea8202d01502f4) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1b2a788961aae1f0b1fc3a2f8d48e225219f095/act/public/2001/59-conservation-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7335b402b0014c3926668c50f869f2877a4dc93f..c38c6e19321a34f8370457ee756af59d8f89062d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))

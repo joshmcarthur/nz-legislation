@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2fd065ff3d3237086410d2327e4a45260712e7c/secondary-legislation/pco-drafted/2021/87-criminal-procedure-amendment-rules-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a92bef4ea8e0ec14a23582bb8011950118ae40d/secondary-legislation/pco-drafted/2021/87-criminal-procedure-amendment-rules-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 May 2021: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a2397e0d92ecc8f87d32499a5570cdf584b49ab))
-- 1 April 2022: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8504956f19b754e44def12421cf810e4cf41f4))
+- 20 May 2021: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60e4d390c5925a1b57edf03c8069c6f8e9c4cdc1))
+- 1 April 2022: [Criminal Procedure Rules 2012](../../../secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8c93014dd3e288cfcaa21c6d8c7fd087efe436f))

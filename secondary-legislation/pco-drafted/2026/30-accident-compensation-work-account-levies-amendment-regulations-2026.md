@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e804d4e24252bd605ae21a50db3703be04a70f44/secondary-legislation/pco-drafted/2026/30-accident-compensation-work-account-levies-amendment-regulations-2026.md) | first version |  |
+| 23 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d64fd53fabe7a48937c6a954925d3da9c9103662/secondary-legislation/pco-drafted/2026/30-accident-compensation-work-account-levies-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2026: [Accident Compensation (Work Account Levies) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/026c190b158d2157344f862708c1b3004bf7cb13))
+- 1 April 2026: [Accident Compensation (Work Account Levies) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec8591644bd18cdd2082690a8422b91c55186c27))

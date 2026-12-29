@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/695af6aa2b0f10427d943e43ad65a1f371fade7d/act/public/2015/111-taxation-bright-line-test-for-residential-land-act-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00211b40f4d2f3754e611d2079533eeaccec0700/act/public/2015/111-taxation-bright-line-test-for-residential-land-act-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 November 2015: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e97bbdd8214768acfee3fb322af31fe1c9088adb))
-- 16 November 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3104e63fa379e2156c4f801dc5364b4e66916ece))
+- 16 November 2015: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/186175af453d880233afc3fcf9e359bb6b575ed3))
+- 16 November 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/11653ffc4c7c9677240609265900df51a5d69263))

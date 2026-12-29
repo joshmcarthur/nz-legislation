@@ -1,6 +1,6 @@
 # Patea Harbour Board Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c75d82e95c672844e4716f755b34a8075e8bbad6/5-patea-harbour-board-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/5-patea-harbour-board-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e08384d676d5417666cde5d1ec23a3513e67ff52/5-patea-harbour-board-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/5-patea-harbour-board-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/5/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4543b23f926a7e80aed80046e283eaf1559e4558/act/local/1885/5-patea-harbour-board-act-1885.md) | first version |  |
+| 17 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34ffcb1d5f9e44d5474a59f3df3ef2ee52487b0f/act/local/1885/5-patea-harbour-board-act-1885.md) | first version |  |

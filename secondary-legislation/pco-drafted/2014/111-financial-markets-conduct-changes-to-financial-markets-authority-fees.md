@@ -8,9 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bc844a06dca3017394741f778ed8c00e15334fa/secondary-legislation/pco-drafted/2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e4f0212d698fcd6cf3767d0747ef36a96c7baf9/secondary-legislation/pco-drafted/2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md) | first version |  |
 
-## What this law changed (2)
+## What this law changed (4)
 
-- 1 April 2014: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca0de0f5b05cda5d66049fc20eaa2bf32a82766a))
-- 1 April 2014: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d59090af92753b2c52e64eddf5eaa1076a4d961))
+- 1 April 2014: [Securities (Fees) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0366e7fcf3c2015a0e83de23ba74acfe7a1c2b9))
+- 1 April 2014: [Securities Markets (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/499059bcc8883379b61c1aa37560b00078aa7ce2))
+- 1 April 2014: [Financial Markets Authority (Fees) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd08a67cdb3ac4619d18ea5bd2174a64a24a3961))
+- 1 April 2014: [Auditor Regulations 2012](../../../secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fad9d7fe866bedc6ac3f28744f22b0b5331dc1))

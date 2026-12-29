@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5baadc3f7da547c94b41d6ded05c040f646d083/secondary-legislation/pco-drafted/2021/305-road-user-charges-amendment-regulations-2021.md) | first version |  |
+| 4 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b781841564f910b53b2b1875faf79f4bf65dd960/secondary-legislation/pco-drafted/2021/305-road-user-charges-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 December 2021: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/699726710c489184ea953808d874f05c13921577))
+- 10 December 2021: [Road User Charges Regulations 2012](../../../secondary-legislation/pco-drafted/2012/143-road-user-charges-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/521b84ae301692abeb5a63ccbbc0a104b8dc5e03))

@@ -1,6 +1,6 @@
 # Marginal Lands Act 1950
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/835455656e572dbb82ffe50151ece76424ef0036/76-marginal-lands-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/76-marginal-lands-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/76/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1c3b2c1d0865acce6d4cd3e3fefdf36138296c7b/76-marginal-lands-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/76-marginal-lands-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/76/en/latest/) · [All legislation](../../../README.md)
 
 **1950 No 76** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ce010b8f127e38c38932f9bc9d664049087de3/act/public/1950/76-marginal-lands-act-1950.md) | first version |  |
+| 1 December 1950 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f243d79d65be4b9acd5d2bfeaf561b47f60e9790/act/public/1950/76-marginal-lands-act-1950.md) | first version |  |

@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act (No 2) 1989](../../../act/public/1989/29-local-government-amendment-act-no-2-1989.md)<br>[Electoral Amendment Act 1987](../../../act/public/1987/28-electoral-amendment-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/604e0097315ffda56de9193310a8d4affc6b4ddf/act/public/1986/24-local-government-amendment-act-no-2-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/604e0097315ffda56de9193310a8d4affc6b4ddf) |  |
-| 17 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e64b498587d6da21b7e3491c7c9488f1020df8a0/act/public/1986/24-local-government-amendment-act-no-2-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/463b5fcae107506492b56bb6c0055158e617354a..1b0f5339fcb4d23a91ced742161b6f0b77dfa719) |
+| 3 September 2007 | [Local Government Amendment Act (No 2) 1989](../../../act/public/1989/29-local-government-amendment-act-no-2-1989.md)<br>[Electoral Amendment Act 1987](../../../act/public/1987/28-electoral-amendment-act-1987.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/04fc6a5572d1abec2ec760266030a20faee16a77/act/public/1986/24-local-government-amendment-act-no-2-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04fc6a5572d1abec2ec760266030a20faee16a77) |  |
+| 17 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d827844877b5b382c15177220e13da4424816a8e/act/public/1986/24-local-government-amendment-act-no-2-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/957e545198aee5d0521c354f98e82d3571047090..5a08e2fb87a8386652ab8881d1aaa39f4d78e331) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 1 July 2001: [Auckland Regional Authority Act 1963](../../../act/local/1963/18-auckland-regional-authority-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ccb9d0a7937c423ae1fe6a65ba3045791d66dbb5))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))

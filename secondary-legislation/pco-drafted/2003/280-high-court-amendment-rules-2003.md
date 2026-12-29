@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/774f05eb56266292703e65126c2c404be71d222e/secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07cab1ff42fa9b4da4af659a99ab97c2e9420ad1/secondary-legislation/pco-drafted/2003/280-high-court-amendment-rules-2003.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))

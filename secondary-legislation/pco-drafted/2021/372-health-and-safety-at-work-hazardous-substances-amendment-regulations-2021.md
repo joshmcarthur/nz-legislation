@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15554ea3a35045a2006dcb143733eaf4918b4c4d/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15554ea3a35045a2006dcb143733eaf4918b4c4d) |  |
-| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f42f23e53a0ca14b08a51b4f781f59976411a7f/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6685026db1ca6fb851d1e3457f253a55defec12a..5daaaedcff1b022f5bab87ba74230182f1cbe7f4) |
+| 15 November 2021 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8571692eeefe4d9a45919821861c62be6d8d1c65/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8571692eeefe4d9a45919821861c62be6d8d1c65) |  |
+| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f937ab57fac4e0719cc14f862db23dab59c9119/secondary-legislation/pco-drafted/2021/372-health-and-safety-at-work-hazardous-substances-amendment-regulations-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/12d829ef2457be7e4d95d568356238a9a00a3c99..6f01aa159fe31664b7ca66cc1ef2d0d20d5f772c) |
 
 ## What this law changed (1)
 
-- 5 January 2022: [Health and Safety at Work (Hazardous Substances) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60ad1d50880825951d7e40a80d797e98b190098d))
+- 5 January 2022: [Health and Safety at Work (Hazardous Substances) Regulations 2017](../../../secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/adfb337e920d3fc1cff2ede026d1d118b2f15fdd))

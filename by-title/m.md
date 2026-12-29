@@ -4,9 +4,9 @@
 
 | Title | Number | Versions | Latest | On main |
 | --- | --- | --- | --- | --- |
-| [Macdonald Adoption Act 1974](../act/private/1974/6-macdonald-adoption-act-1974.md) | 1974 No 6 | 1 | 1974-11-09 | yes |
-| [Machinery (Exclusion of Some Pressure Equipment, Cranes, and Passenger Ropeways) Order 1999](../secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | SR 1999/127 | 1 | 2016-04-04 |  |
-| [Machinery Act 1950](../act/public/1950/52-machinery-act-1950.md) | 1950 No 52 | 1 | 2016-04-04 |  |
+| [Macdonald Adoption Act 1974](../act/private/1974/6-macdonald-adoption-act-1974.md) | 1974 No 6 | 2 | 1974-11-09 | yes |
+| [Machinery (Exclusion of Some Pressure Equipment, Cranes, and Passenger Ropeways) Order 1999](../secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | SR 1999/127 | 2 | 2016-04-04 |  |
+| [Machinery Act 1950](../act/public/1950/52-machinery-act-1950.md) | 1950 No 52 | 6 | 2016-04-04 |  |
 | [Machinery Amendment](../act/public/1981/10-machinery-amendment.md) | 1981 No 10 | 1 | 1981-07-17 |  |
 | [Machinery Amendment Act 1956](../act/public/1956/17-machinery-amendment-act-1956.md) | 1956 No 17 | 1 | 1956-10-19 |  |
 | [Machinery Amendment Act 1961](../act/public/1961/69-machinery-amendment-act-1961.md) | 1961 No 69 | 1 | 1961-11-24 |  |
@@ -86,8 +86,8 @@
 | [Major Events Management (Rugby League World Cup 2017) Order 2016](../secondary-legislation/pco-drafted/2016/262-major-events-management-rugby-league-world-cup-2017-order-2016.md) | LI 2016/262 | 1 | 2016-11-14 | yes |
 | [Major Events Management (Rugby World Cup 2011) Order 2007](../secondary-legislation/pco-drafted/2007/291-major-events-management-rugby-world-cup-2011-order-2007.md) | SR 2007/291 | 1 | 2007-09-28 | yes |
 | [Major Events Management (Rugby World Cup 2021 (Playing in 2022)) Order 2022](../secondary-legislation/pco-drafted/2022/134-major-events-management-rugby-world-cup-2021-playing-in-2022-order-2022.md) | SL 2022/134 | 1 | 2022-05-09 | yes |
-| [Major Events Management (Rugby World Cup 2021) Order 2020](../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) | LI 2020/190 | 1 | 2021-05-14 |  |
-| [Major Events Management (Rugby World Cup 2021) Order Revocation Order 2021](../secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | LI 2021/105 | 1 | 2021-05-22 |  |
+| [Major Events Management (Rugby World Cup 2021) Order 2020](../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) | LI 2020/190 | 2 | 2021-05-14 |  |
+| [Major Events Management (Rugby World Cup 2021) Order Revocation Order 2021](../secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | LI 2021/105 | 2 | 2021-05-22 |  |
 | [Major Events Management (Triathlon World Cup 2011 Series Event and Triathlon World Championship Grand Final 2012) Order 2011](../secondary-legislation/pco-drafted/2011/382-major-events-management-triathlon-world-cup-2011-series-event-and-triathlon.md) | SR 2011/382 | 1 | 2011-10-31 | yes |
 | [Major Events Management (U19 Cricket World Cup 2010) Order 2009](../secondary-legislation/pco-drafted/2009/421-major-events-management-u19-cricket-world-cup-2010-order-2009.md) | SR 2009/421 | 1 | 2009-12-17 | yes |
 | [Major Events Management (Volvo Ocean Race Auckland Stopover) Order 2012](../secondary-legislation/pco-drafted/2012/7-major-events-management-volvo-ocean-race-auckland-stopover-order-2012.md) | SR 2012/7 | 1 | 2012-02-20 | yes |
@@ -99,7 +99,7 @@
 | [Makara County Act 1907](../act/local/1907/28-makara-county-act-1907.md) | 1907 No 28 | 1 | 1907-11-23 |  |
 | [Makara County Empowering (Community Centres) Act 1959](../act/local/1959/14-makara-county-empowering-community-centres-act-1959.md) | 1959 No 14 | 1 | 1959-10-15 |  |
 | [Makerua Drainage Board Empowering Act 1942](../act/local/1942/6-makerua-drainage-board-empowering-act-1942.md) | 1942 No 6 | 1 | 1942-10-26 |  |
-| [Makerua Drainage Board Empowering Act 1952](../act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | 1952 No 8 | 1 | 1952-09-17 | yes |
+| [Makerua Drainage Board Empowering Act 1952](../act/local/1952/8-makerua-drainage-board-empowering-act-1952.md) | 1952 No 8 | 2 | 1952-09-17 | yes |
 | [Makerua Drainage Board Loan Empowering Act 1927](../act/local/1927/13-makerua-drainage-board-loan-empowering-act-1927.md) | 1927 No 13 | 2 | 2007-09-03 | yes |
 | [Malaysia Act 1963](../act/public/1963/59-malaysia-act-1963.md) | 1963 No 59 | 1 | 1963-10-23 |  |
 | [Malicious Injuries to Property Act 1867](../act/public/1867/6-malicious-injuries-to-property-act-1867.md) | 1867 No 6 | 1 | 1867-10-10 |  |
@@ -116,7 +116,7 @@
 | [Manawatu County Loan and Empowering Amendment Act 1919](../act/local/1919/3-manawatu-county-loan-and-empowering-amendment-act-1919.md) | 1919 No 3 | 1 | 1919-10-29 |  |
 | [Manawatu Gorge Road and Bridge Act 1919](../act/public/1919/10-manawatu-gorge-road-and-bridge-act-1919.md) | 1919 No 10 | 1 | 1919-10-24 |  |
 | [Manawatu Land Orders Act 1877](../act/private/1877/69-manawatu-land-orders-act-1877.md) | 1877 No 69 | 1 | 1877-11-30 |  |
-| [Manawatu Patriotic Society Act 1969](../act/private/1969/4-manawatu-patriotic-society-act-1969.md) | 1969 No 4 | 1 | 1969-09-29 | yes |
+| [Manawatu Patriotic Society Act 1969](../act/private/1969/4-manawatu-patriotic-society-act-1969.md) | 1969 No 4 | 2 | 1969-09-29 | yes |
 | [Manawatu Racecourse Act 1869 (W)](../act/provincial/1869/3-manawatu-racecourse-act-1869-w.md) | 1869 No 3 | 1 | 2007-09-03 | yes |
 | [Manawatu Railway Purchasing Act 1900](../act/public/1900/61-manawatu-railway-purchasing-act-1900.md) | 1900 No 61 | 1 | 1900-10-20 |  |
 | [Manawatu Railway Sale and Purchase Empowering Act 1901](../act/public/1901/69-manawatu-railway-sale-and-purchase-empowering-act-1901.md) | 1901 No 69 | 1 | 1901-11-08 |  |
@@ -126,19 +126,19 @@
 | [Manfeild Park Act 2006](../act/private/2006/1-manfeild-park-act-2006.md) | 2006 No 1 | 2 | 2008-06-20 | yes |
 | [Mangatu No 1 Empowering Act 1893](../act/private/1893/4-mangatu-no-1-empowering-act-1893.md) | 1893 No 4 | 1 | 1893-09-14 |  |
 | [Mangawai Harbour Endowment Reserve Act 1893](../act/local/1893/27-mangawai-harbour-endowment-reserve-act-1893.md) | 1893 No 27 | 1 | 1893-10-06 |  |
-| [Mangawai Lands Empowering Act 1966](../act/local/1966/18-mangawai-lands-empowering-act-1966.md) | 1966 No 18 | 1 | 1966-10-07 | yes |
-| [Mangere Lawn Cemetery Trustees Empowering Act 1981](../act/private/1981/3-mangere-lawn-cemetery-trustees-empowering-act-1981.md) | 1981 No 3 | 1 | 1981-10-15 | yes |
+| [Mangawai Lands Empowering Act 1966](../act/local/1966/18-mangawai-lands-empowering-act-1966.md) | 1966 No 18 | 2 | 1966-10-07 | yes |
+| [Mangere Lawn Cemetery Trustees Empowering Act 1981](../act/private/1981/3-mangere-lawn-cemetery-trustees-empowering-act-1981.md) | 1981 No 3 | 2 | 1981-10-15 | yes |
 | [Maniapoto Claims Settlement Act 2022](../act/public/2022/50-maniapoto-claims-settlement-act-2022.md) | 2022 No 50 | 2 | 2026-07-10 | yes |
-| [Maniapoto Maori Trust Board Act 1988](../act/public/1988/229-maniapoto-maori-trust-board-act-1988.md) | 1988 No 229 | 1 | 2022-09-28 |  |
-| [Maniapoto Maori Trust Board Amendment Act 2008](../act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) | 2008 No 32 | 1 | 2022-09-28 |  |
-| [Maniapoto Maori Trust Board Order 1999](../secondary-legislation/pco-drafted/1999/26-maniapoto-maori-trust-board-order-1999.md) | SR 1999/26 | 1 | 2008-05-23 |  |
-| [Maniapoto Maori Trust Board Order 2002](../secondary-legislation/pco-drafted/2002/354-maniapoto-maori-trust-board-order-2002.md) | SR 2002/354 | 1 | 2008-05-23 |  |
+| [Maniapoto Maori Trust Board Act 1988](../act/public/1988/229-maniapoto-maori-trust-board-act-1988.md) | 1988 No 229 | 5 | 2022-09-28 |  |
+| [Maniapoto Maori Trust Board Amendment Act 2008](../act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) | 2008 No 32 | 2 | 2022-09-28 |  |
+| [Maniapoto Maori Trust Board Order 1999](../secondary-legislation/pco-drafted/1999/26-maniapoto-maori-trust-board-order-1999.md) | SR 1999/26 | 2 | 2008-05-23 |  |
+| [Maniapoto Maori Trust Board Order 2002](../secondary-legislation/pco-drafted/2002/354-maniapoto-maori-trust-board-order-2002.md) | SR 2002/354 | 2 | 2008-05-23 |  |
 | [Maniototo Hospital and Charitable Aid Act 1907](../act/local/1907/22-maniototo-hospital-and-charitable-aid-act-1907.md) | 1907 No 22 | 1 | 1907-11-23 |  |
 | [Manual and Technical Elementary Instruction Act 1895](../act/public/1895/49-manual-and-technical-elementary-instruction-act-1895.md) | 1895 No 49 | 1 | 1895-10-31 |  |
 | [Manual and Technical Instruction Act 1900](../act/public/1900/39-manual-and-technical-instruction-act-1900.md) | 1900 No 39 | 1 | 1900-10-13 |  |
 | [Manual and Technician Instruction Act 1902](../act/public/1902/13-manual-and-technician-instruction-act-1902.md) | 1902 No 13 | 1 | 1902-10-01 |  |
-| [Manukau City Council (Control of Graffiti) Act 2008](../act/local/2008/2-manukau-city-council-control-of-graffiti-act-2008.md) | 2008 No 2 | 1 | 2008-06-26 |  |
-| [Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994](../act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) | 1994 No 5 | 1 | 2010-11-01 |  |
+| [Manukau City Council (Control of Graffiti) Act 2008](../act/local/2008/2-manukau-city-council-control-of-graffiti-act-2008.md) | 2008 No 2 | 2 | 2008-06-26 |  |
+| [Manukau City Council (Pine Harbour Marina Seabed Licence Validation) Act 1994](../act/local/1994/5-manukau-city-council-pine-harbour-marina-seabed-licence-validation-act-1994.md) | 1994 No 5 | 3 | 2010-11-01 |  |
 | [Manukau City Empowering (Drainage and Sewerage Rates Remission) Act 1974](../act/local/1974/9-manukau-city-empowering-drainage-and-sewerage-rates-remission-act-1974.md) | 1974 No 9 | 1 | 1974-10-04 |  |
 | [Manukau City Empowering (Farm Land Rating) Act 1969](../act/local/1969/3-manukau-city-empowering-farm-land-rating-act-1969.md) | 1969 No 3 | 1 | 1969-08-08 |  |
 | [Manukau City Empowering (Farm Land Rating) Amendment Act 1972](../act/local/1972/7-manukau-city-empowering-farm-land-rating-amendment-act-1972.md) | 1972 No 7 | 1 | 1972-10-20 |  |
@@ -167,13 +167,13 @@
 | [Maori Affairs Restructuring Amendment Act 1991](../act/public/1991/42-maori-affairs-restructuring-amendment-act-1991.md) | 1991 No 42 | 1 | 1991-06-20 |  |
 | [Maori Affairs Restructuring Amendment Act 1996](../act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | 1996 No 32 | 2 | 2007-09-03 | yes |
 | [Maori and Island Affairs Department Act 1968](../act/public/1968/14-maori-and-island-affairs-department-act-1968.md) | 1968 No 14 | 1 | 1968-10-31 |  |
-| [Maori and Polynesian Scholarships Regulations 1973](../secondary-legislation/pco-drafted/1973/59-maori-and-polynesian-scholarships-regulations-1973.md) | SR 1973/59 | 1 | 2013-06-01 |  |
+| [Maori and Polynesian Scholarships Regulations 1973](../secondary-legislation/pco-drafted/1973/59-maori-and-polynesian-scholarships-regulations-1973.md) | SR 1973/59 | 2 | 2013-06-01 |  |
 | [Maori Antiquities Act 1901](../act/public/1901/21-maori-antiquities-act-1901.md) | 1901 No 21 | 1 | 1901-10-25 |  |
 | [Maori Antiquities Act 1908](../act/public/1908/110-maori-antiquities-act-1908.md) | 1908 No 110 | 1 | 1908-08-04 |  |
 | [Maori Antiquities Act Amendment Act 1904](../act/public/1904/14-maori-antiquities-act-amendment-act-1904.md) | 1904 No 14 | 1 | 1904-10-18 |  |
 | [Maori Arts and Crafts Act 1926](../act/public/1926/48-maori-arts-and-crafts-act-1926.md) | 1926 No 48 | 1 | 1926-09-09 |  |
 | [Maori Assembled Owners Regulations 1995](../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) | SR 1995/83 | 3 | 2022-11-29 | yes |
-| [Maori Commercial Aquaculture Claims Settlement (Additional Allocation of Space) Order 2006](../secondary-legislation/pco-drafted/2006/86-maori-commercial-aquaculture-claims-settlement-additional-allocation-of-space.md) | SR 2006/86 | 1 | 2011-10-01 |  |
+| [Maori Commercial Aquaculture Claims Settlement (Additional Allocation of Space) Order 2006](../secondary-legislation/pco-drafted/2006/86-maori-commercial-aquaculture-claims-settlement-additional-allocation-of-space.md) | SR 2006/86 | 2 | 2011-10-01 |  |
 | [Maori Commercial Aquaculture Claims Settlement (Aquaculture Settlement Register) Regulations 2006](../secondary-legislation/pco-drafted/2006/87-maori-commercial-aquaculture-claims-settlement-aquaculture-settlement-register.md) | SR 2006/87 | 1 | 2008-09-03 | yes |
 | [Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010](../act/public/2010/8-maori-commercial-aquaculture-claims-settlement-regional-agreements-amendment.md) | 2010 No 8 | 1 | 2010-03-29 | yes |
 | [Maori Commercial Aquaculture Claims Settlement (Schedule 2) Order 2006](../secondary-legislation/pco-drafted/2006/88-maori-commercial-aquaculture-claims-settlement-schedule-2-order-2006.md) | SR 2006/88 | 1 | 2007-09-04 | yes |
@@ -221,7 +221,7 @@
 | [Maori Land Claims Adjustment and Laws Amendment Act 1904](../act/public/1904/49-maori-land-claims-adjustment-and-laws-amendment-act-1904.md) | 1904 No 49 | 1 | 1904-11-08 |  |
 | [Maori Land Claims Adjustment and Laws Amendment Act 1906](../act/public/1906/51-maori-land-claims-adjustment-and-laws-amendment-act-1906.md) | 1906 No 51 | 1 | 1906-10-29 |  |
 | [Maori Land Claims Adjustment and Laws Amendment Act 1907](../act/public/1907/76-maori-land-claims-adjustment-and-laws-amendment-act-1907.md) | 1907 No 76 | 1 | 1907-11-25 |  |
-| [Maori Land Court (Jurisdiction) Order 1996](../secondary-legislation/pco-drafted/1996/330-maori-land-court-jurisdiction-order-1996.md) | SR 1996/330 | 1 | 2008-11-06 |  |
+| [Maori Land Court (Jurisdiction) Order 1996](../secondary-legislation/pco-drafted/1996/330-maori-land-court-jurisdiction-order-1996.md) | SR 1996/330 | 2 | 2008-11-06 |  |
 | [Maori Land Court Amendment Rules 1998](../secondary-legislation/pco-drafted/1998/227-maori-land-court-amendment-rules-1998.md) | SR 1998/227 | 1 | 2007-09-03 | yes |
 | [Māori Land Court Amendment Rules 2026](../secondary-legislation/pco-drafted/2026/61-maori-land-court-amendment-rules-2026.md) | SL 2026/61 | 1 | 2026-03-30 | yes |
 | [Maori Land Court District Order 1981](../secondary-legislation/pco-drafted/1981/379-maori-land-court-district-order-1981.md) | SL 1981/379 | 1 | 1981-07-13 | yes |
@@ -230,10 +230,10 @@
 | [Māori Land Court Fees Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/117-maori-land-court-fees-amendment-regulations-2024.md) | SL 2024/117 | 1 | 2024-05-27 | yes |
 | [Māori Land Court Fees Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/116-maori-land-court-fees-amendment-regulations-2025.md) | SL 2025/116 | 1 | 2025-05-19 | yes |
 | [Māori Land Court Fees Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/62-maori-land-court-fees-amendment-regulations-2026.md) | SL 2026/62 | 1 | 2026-03-30 | yes |
-| [Maori Land Court Fees Regulations 1993](../secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) | SR 1993/175 | 1 | 2013-07-01 |  |
+| [Maori Land Court Fees Regulations 1993](../secondary-legislation/pco-drafted/1993/175-maori-land-court-fees-regulations-1993.md) | SR 1993/175 | 2 | 2013-07-01 |  |
 | [Māori Land Court Fees Regulations 2013](../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) | SR 2013/219 | 12 | 2026-07-01 | yes |
-| [Maori Land Court Judges' Travelling Allowances Regulations 1960](../secondary-legislation/pco-drafted/1960/75-maori-land-court-judges-travelling-allowances-regulations-1960.md) | SR 1960/75 | 1 | 2008-11-06 |  |
-| [Maori Land Court Rules 1994](../secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) | SR 1994/35 | 1 | 2011-12-01 |  |
+| [Maori Land Court Judges' Travelling Allowances Regulations 1960](../secondary-legislation/pco-drafted/1960/75-maori-land-court-judges-travelling-allowances-regulations-1960.md) | SR 1960/75 | 2 | 2008-11-06 |  |
+| [Maori Land Court Rules 1994](../secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) | SR 1994/35 | 3 | 2011-12-01 |  |
 | [Māori Land Court Rules 2011](../secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) | SR 2011/374 | 6 | 2026-04-30 | yes |
 | [Maori Land Laws Amendment Act 1903](../act/public/1903/92-maori-land-laws-amendment-act-1903.md) | 1903 No 92 | 1 | 1903-11-24 |  |
 | [Maori Land Laws Amendment Act 1908](../act/public/1908/253-maori-land-laws-amendment-act-1908.md) | 1908 No 253 | 1 | 1908-10-10 |  |
@@ -242,66 +242,66 @@
 | [Maori Land Settlement Act Amendment Act 1907](../act/public/1907/9-maori-land-settlement-act-amendment-act-1907.md) | 1907 No 9 | 1 | 1907-08-31 |  |
 | [Maori Lands Administration Act 1900](../act/public/1900/55-maori-lands-administration-act-1900.md) | 1900 No 55 | 1 | 1900-10-20 |  |
 | [Maori Lands Administration Amendment Act 1901](../act/public/1901/42-maori-lands-administration-amendment-act-1901.md) | 1901 No 42 | 1 | 1901-11-08 |  |
-| [Māori Language Act 1987](../act/public/1987/176-maori-language-act-1987.md) | 1987 No 176 | 1 | 2016-04-30 |  |
+| [Māori Language Act 1987](../act/public/1987/176-maori-language-act-1987.md) | 1987 No 176 | 6 | 2016-04-30 |  |
 | [Maori Language Amendment Act 1991](../act/public/1991/40-maori-language-amendment-act-1991.md) | 1991 No 40 | 1 | 1991-06-20 |  |
 | [Maori Occupation Orders Regulations 1994](../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md) | SR 1994/201 | 2 | 2018-11-12 | yes |
 | [Maori Prisoners Act 1880](../act/public/1880/4-maori-prisoners-act-1880.md) | 1880 No 4 | 1 | 1880-07-23 |  |
 | [Maori Prisoners Detention Act 1880](../act/public/1880/6-maori-prisoners-detention-act-1880.md) | 1880 No 6 | 1 | 1880-08-06 |  |
 | [Maori Prisoners’ Trials Act 1879](../act/public/1879/3-maori-prisoners-trials-act-1879.md) | 1879 No 3 | 1 | 1879-08-11 |  |
 | [Māori Purposes (Wi Pere Trust) Act 1991](../act/public/1991/38-maori-purposes-act-1991.md) | 1991 No 38 | 6 | 2022-04-12 | yes |
-| [Maori Purposes (Wi Pere Trust) Act 1994](../act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | 1994 No 3 | 1 | 1994-06-09 | yes |
-| [Maori Purposes Act (No 2) 1973](../act/public/1973/106-maori-purposes-act-no-2-1973.md) | 1973 No 106 | 1 | 1993-07-01 | yes |
+| [Maori Purposes (Wi Pere Trust) Act 1994](../act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | 1994 No 3 | 2 | 1994-06-09 | yes |
+| [Maori Purposes Act (No 2) 1973](../act/public/1973/106-maori-purposes-act-no-2-1973.md) | 1973 No 106 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1931](../act/public/1931/32-native-purposes-act-1931.md) | 1931 No 32 | 5 | 2021-10-28 | yes |
-| [Maori Purposes Act 1933](../act/public/1933/50-maori-purposes-act-1933.md) | 1933 No 50 | 1 | 1956-10-25 | yes |
+| [Maori Purposes Act 1933](../act/public/1933/50-native-purposes-act-1933.md) | 1933 No 50 | 2 | 1956-10-25 | yes |
 | [Maori Purposes Act 1934](../act/public/1934/37-native-purposes-act-1934.md) | 1934 No 37 | 3 | 2021-10-28 | yes |
-| [Maori Purposes Act 1936](../act/public/1936/56-maori-purposes-act-1936.md) | 1936 No 56 | 1 | 2003-07-01 | yes |
+| [Maori Purposes Act 1936](../act/public/1936/56-native-purposes-act-1936.md) | 1936 No 56 | 2 | 2003-07-01 | yes |
 | [Maori Purposes Act 1937](../act/public/1937/34-native-purposes-act-1937.md) | 1937 No 34 | 3 | 2021-10-28 | yes |
-| [Maori Purposes Act 1938](../act/public/1938/23-maori-purposes-act-1938.md) | 1938 No 23 | 1 | 1991-06-20 | yes |
-| [Maori Purposes Act 1939](../act/public/1939/28-maori-purposes-act-1939.md) | 1939 No 28 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1941](../act/public/1941/22-maori-purposes-act-1941.md) | 1941 No 22 | 1 | 1956-10-25 | yes |
+| [Maori Purposes Act 1938](../act/public/1938/23-native-purposes-act-1938.md) | 1938 No 23 | 2 | 1991-06-20 | yes |
+| [Maori Purposes Act 1939](../act/public/1939/28-native-purposes-act-1939.md) | 1939 No 28 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1941](../act/public/1941/22-native-purposes-act-1941.md) | 1941 No 22 | 2 | 1956-10-25 | yes |
 | [Maori Purposes Act 1943](../act/public/1943/24-native-purposes-act-1943.md) | 1943 No 24 | 3 | 2011-09-16 | yes |
-| [Maori Purposes Act 1945](../act/public/1945/42-maori-purposes-act-1945.md) | 1945 No 42 | 1 | 1971-01-01 | yes |
-| [Maori Purposes Act 1946](../act/public/1946/37-maori-purposes-act-1946.md) | 1946 No 37 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1947](../act/public/1947/59-maori-purposes-act-1947.md) | 1947 No 59 | 1 | 2003-07-01 | yes |
-| [Maori Purposes Act 1948](../act/public/1948/69-maori-purposes-act-1948.md) | 1948 No 69 | 1 | 1964-11-11 | yes |
-| [Maori Purposes Act 1949](../act/public/1949/46-maori-purposes-act-1949.md) | 1949 No 46 | 1 | 1991-08-01 | yes |
+| [Maori Purposes Act 1945](../act/public/1945/42-native-purposes-act-1945.md) | 1945 No 42 | 2 | 1971-01-01 | yes |
+| [Maori Purposes Act 1946](../act/public/1946/37-native-purposes-act-1946.md) | 1946 No 37 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1947](../act/public/1947/59-maori-purposes-act-1947.md) | 1947 No 59 | 2 | 2003-07-01 | yes |
+| [Maori Purposes Act 1948](../act/public/1948/69-maori-purposes-act-1948.md) | 1948 No 69 | 2 | 1964-11-11 | yes |
+| [Maori Purposes Act 1949](../act/public/1949/46-maori-purposes-act-1949.md) | 1949 No 46 | 2 | 1991-08-01 | yes |
 | [Maori Purposes Act 1950](../act/public/1950/98-maori-purposes-act-1950.md) | 1950 No 98 | 1 | 1950-12-01 |  |
 | [Maori Purposes Act 1951](../act/public/1951/75-maori-purposes-act-1951.md) | 1951 No 75 | 3 | 2011-09-16 | yes |
-| [Maori Purposes Act 1952](../act/public/1952/70-maori-purposes-act-1952.md) | 1952 No 70 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1953](../act/public/1953/112-maori-purposes-act-1953.md) | 1953 No 112 | 1 | 1970-11-27 | yes |
+| [Maori Purposes Act 1952](../act/public/1952/70-maori-purposes-act-1952.md) | 1952 No 70 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1953](../act/public/1953/112-maori-purposes-act-1953.md) | 1953 No 112 | 2 | 1970-11-27 | yes |
 | [Maori Purposes Act 1954](../act/public/1954/59-maori-purposes-act-1954.md) | 1954 No 59 | 3 | 2009-07-01 | yes |
 | [Maori Purposes Act 1955](../act/public/1955/106-maori-purposes-act-1955.md) | 1955 No 106 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1956](../act/public/1956/43-maori-purposes-act-1956.md) | 1956 No 43 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1956](../act/public/1956/43-maori-purposes-act-1956.md) | 1956 No 43 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1957](../act/public/1957/81-maori-purposes-act-1957.md) | 1957 No 81 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1958](../act/public/1958/41-maori-purposes-act-1958.md) | 1958 No 41 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1959](../act/public/1959/90-maori-purposes-act-1959.md) | 1959 No 90 | 6 | 2022-11-29 | yes |
 | [Maori Purposes Act 1960](../act/public/1960/120-maori-purposes-act-1960.md) | 1960 No 120 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1961](../act/public/1961/129-maori-purposes-act-1961.md) | 1961 No 129 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1962](../act/public/1962/119-maori-purposes-act-1962.md) | 1962 No 119 | 1 | 1968-04-01 | yes |
-| [Maori Purposes Act 1963](../act/public/1963/123-maori-purposes-act-1963.md) | 1963 No 123 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1964](../act/public/1964/46-maori-purposes-act-1964.md) | 1964 No 46 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1961](../act/public/1961/129-maori-purposes-act-1961.md) | 1961 No 129 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1962](../act/public/1962/119-maori-purposes-act-1962.md) | 1962 No 119 | 2 | 1968-04-01 | yes |
+| [Maori Purposes Act 1963](../act/public/1963/123-maori-purposes-act-1963.md) | 1963 No 123 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1964](../act/public/1964/46-maori-purposes-act-1964.md) | 1964 No 46 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1965](../act/public/1965/121-maori-purposes-act-1965.md) | 1965 No 121 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1966](../act/public/1966/106-maori-purposes-act-1966.md) | 1966 No 106 | 1 | 1996-04-24 | yes |
-| [Maori Purposes Act 1967](../act/public/1967/145-maori-purposes-act-1967.md) | 1967 No 145 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1966](../act/public/1966/106-maori-purposes-act-1966.md) | 1966 No 106 | 2 | 1996-04-24 | yes |
+| [Maori Purposes Act 1967](../act/public/1967/145-maori-purposes-act-1967.md) | 1967 No 145 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1968](../act/public/1968/127-maori-purposes-act-1968.md) | 1968 No 127 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1969](../act/public/1969/127-maori-purposes-act-1969.md) | 1969 No 127 | 3 | 2009-08-05 | yes |
-| [Maori Purposes Act 1970](../act/public/1970/120-maori-purposes-act-1970.md) | 1970 No 120 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1971](../act/public/1971/151-maori-purposes-act-1971.md) | 1971 No 151 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1972](../act/public/1972/135-maori-purposes-act-1972.md) | 1972 No 135 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1973](../act/public/1973/11-maori-purposes-act-1973.md) | 1973 No 11 | 1 | 1996-04-24 | yes |
+| [Maori Purposes Act 1970](../act/public/1970/120-maori-purposes-act-1970.md) | 1970 No 120 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1971](../act/public/1971/151-maori-purposes-act-1971.md) | 1971 No 151 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1972](../act/public/1972/135-maori-purposes-act-1972.md) | 1972 No 135 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1973](../act/public/1973/11-maori-purposes-act-1973.md) | 1973 No 11 | 2 | 1996-04-24 | yes |
 | [Maori Purposes Act 1974](../act/public/1974/144-maori-purposes-act-1974.md) | 1974 No 144 | 3 | 2009-08-05 | yes |
-| [Maori Purposes Act 1975](../act/public/1975/135-maori-purposes-act-1975.md) | 1975 No 135 | 1 | 1996-04-24 | yes |
-| [Maori Purposes Act 1976](../act/public/1976/148-maori-purposes-act-1976.md) | 1976 No 148 | 1 | 2005-01-25 | yes |
-| [Maori Purposes Act 1977](../act/public/1977/103-maori-purposes-act-1977.md) | 1977 No 103 | 1 | 1977-12-21 | yes |
-| [Maori Purposes Act 1978](../act/public/1978/70-maori-purposes-act-1978.md) | 1978 No 70 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1979](../act/public/1979/136-maori-purposes-act-1979.md) | 1979 No 136 | 1 | 1998-10-22 | yes |
-| [Maori Purposes Act 1980](../act/public/1980/67-maori-purposes-act-1980.md) | 1980 No 67 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1981](../act/public/1981/112-maori-purposes-act-1981.md) | 1981 No 112 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1982](../act/public/1982/124-maori-purposes-act-1982.md) | 1982 No 124 | 1 | 1982-12-04 | yes |
-| [Maori Purposes Act 1983](../act/public/1983/146-maori-purposes-act-1983.md) | 1983 No 146 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1985](../act/public/1985/113-maori-purposes-act-1985.md) | 1985 No 113 | 1 | 1985-07-30 | yes |
+| [Maori Purposes Act 1975](../act/public/1975/135-maori-purposes-act-1975.md) | 1975 No 135 | 2 | 1996-04-24 | yes |
+| [Maori Purposes Act 1976](../act/public/1976/148-maori-purposes-act-1976.md) | 1976 No 148 | 2 | 2005-01-25 | yes |
+| [Maori Purposes Act 1977](../act/public/1977/103-maori-purposes-act-1977.md) | 1977 No 103 | 2 | 1977-12-21 | yes |
+| [Maori Purposes Act 1978](../act/public/1978/70-maori-purposes-act-1978.md) | 1978 No 70 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1979](../act/public/1979/136-maori-purposes-act-1979.md) | 1979 No 136 | 2 | 1998-10-22 | yes |
+| [Maori Purposes Act 1980](../act/public/1980/67-maori-purposes-act-1980.md) | 1980 No 67 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1981](../act/public/1981/112-maori-purposes-act-1981.md) | 1981 No 112 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1982](../act/public/1982/124-maori-purposes-act-1982.md) | 1982 No 124 | 2 | 1982-12-04 | yes |
+| [Maori Purposes Act 1983](../act/public/1983/146-maori-purposes-act-1983.md) | 1983 No 146 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1985](../act/public/1985/113-maori-purposes-act-1985.md) | 1985 No 113 | 2 | 1985-07-30 | yes |
 | [Maori Purposes Act 1991 Amendment Act 2001](../act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | 2001 No 12 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1993](../act/public/1993/103-maori-purposes-act-1993.md) | 1993 No 103 | 1 | 1993-09-29 | yes |
+| [Maori Purposes Act 1993](../act/public/1993/103-maori-purposes-act-1993.md) | 1993 No 103 | 2 | 1993-09-29 | yes |
 | [Maori Purposes Act 1993 Amendment Act 2001](../act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | 2001 No 15 | 2 | 2007-09-03 | yes |
 | [Māori Purposes Act 2011](../act/public/2011/73-maori-purposes-act-2011.md) | 2011 No 73 | 1 | 2011-09-15 | yes |
 | [Māori Purposes Act 2017](../act/public/2017/18-maori-purposes-act-2017.md) | 2017 No 18 | 1 | 2017-05-11 | yes |
@@ -342,7 +342,7 @@
 | [Maori Trust Boards Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/275-maori-trust-boards-amendment-regulations-1999.md) | SR 1999/275 | 1 | 2007-09-03 | yes |
 | [Maori Trust Boards Regulations 1985](../secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) | SR 1985/258 | 10 | 2025-02-02 | yes |
 | [Maori Trust Leases Renewal Act 1953](../act/public/1953/34-maori-trust-leases-renewal-act-1953.md) | 1953 No 34 | 1 | 1953-10-31 |  |
-| [Maori Trust Office Regulations 1954](../secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) | SR 1954/46 | 1 | 2009-07-01 |  |
+| [Maori Trust Office Regulations 1954](../secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) | SR 1954/46 | 2 | 2009-07-01 |  |
 | [Māori Trustee Act 1953](../act/public/1953/95-maori-trustee-act-1953.md) | 1953 No 95 | 9 | 2021-10-28 | yes |
 | [Maori Trustee Amendment Act 1962](../act/public/1962/46-maori-trustee-amendment-act-1962.md) | 1962 No 46 | 1 | 1962-12-05 |  |
 | [Maori Trustee Amendment Act 1979](../act/public/1979/4-maori-trustee-amendment-act-1979.md) | 1979 No 4 | 1 | 1979-07-05 |  |
@@ -361,7 +361,7 @@
 | [Margarine Amendment Act 1972](../act/public/1972/127-margarine-amendment-act-1972.md) | 1972 No 127 | 1 | 1972-10-20 |  |
 | [Margarine Amendment Act 1978](../act/public/1978/106-margarine-amendment-act-1978.md) | 1978 No 106 | 1 | 1978-10-20 |  |
 | [Margarine Amendment Act 1980](../act/public/1980/120-margarine-amendment-act-1980.md) | 1980 No 120 | 1 | 1980-12-22 |  |
-| [Margarine Regulations 1940](../secondary-legislation/pco-drafted/1940/315-margarine-regulations-1940.md) | SR 1940/315 | 1 | 2008-11-06 |  |
+| [Margarine Regulations 1940](../secondary-legislation/pco-drafted/1940/315-margarine-regulations-1940.md) | SR 1940/315 | 2 | 2008-11-06 |  |
 | [Marginal Lands Act 1950](../act/public/1950/76-marginal-lands-act-1950.md) | 1950 No 76 | 1 | 1950-12-01 |  |
 | [Marginal Lands Amendment Act 1958](../act/public/1958/78-marginal-lands-amendment-act-1958.md) | 1958 No 78 | 1 | 1958-10-02 |  |
 | [Marginal Lands Amendment Act 1962](../act/public/1962/83-marginal-lands-amendment-act-1962.md) | 1962 No 83 | 1 | 1962-12-06 |  |
@@ -369,7 +369,7 @@
 | [Marginal Lands Amendment Act 1969](../act/public/1969/93-marginal-lands-amendment-act-1969.md) | 1969 No 93 | 1 | 1969-10-23 |  |
 | [Marginal Lands Amendment Act 1970](../act/public/1970/83-marginal-lands-amendment-act-1970.md) | 1970 No 83 | 1 | 1970-11-27 |  |
 | [Marginal Lands Amendment Act 1977](../act/public/1977/162-marginal-lands-amendment-act-1977.md) | 1977 No 162 | 1 | 1977-12-23 |  |
-| [Marianne Caughey Preston Estate Act 1945](../act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | 1945 No 3 | 1 | 1945-10-25 | yes |
+| [Marianne Caughey Preston Estate Act 1945](../act/private/1945/3-marianne-caughey-preston-estate-act-1945.md) | 1945 No 3 | 2 | 1945-10-25 | yes |
 | [Marine Act 1866](../act/public/1866/52-marine-act-1866.md) | 1866 No 52 | 1 | 1866-10-08 |  |
 | [Marine Act 1867](../act/public/1867/32-marine-act-1867.md) | 1867 No 32 | 1 | 1867-10-10 |  |
 | [Marine Act 1867 Amendment Act 1877](../act/public/1877/37-marine-act-1867-amendment-act-1877.md) | 1877 No 37 | 1 | 1877-12-08 |  |
@@ -380,7 +380,7 @@
 | [Marine and Coastal Area (Takutai Moana) Ownership of Structures Regulations 2015](../secondary-legislation/pco-drafted/2015/71-marine-and-coastal-area-takutai-moana-ownership-of-structures-regulations-2015.md) | LI 2015/71 | 1 | 2015-04-13 | yes |
 | [Marine and Coastal Area (Takutai Moana) Reclamation Fees Regulations 2012](../secondary-legislation/pco-drafted/2012/363-marine-and-coastal-area-takutai-moana-reclamation-fees-regulations-2012.md) | SR 2012/363 | 1 | 2012-12-10 | yes |
 | [Marine and Power Engineers' Institute Incorporation Act 1925](../act/private/1925/2-marine-and-power-engineers-institute-incorporation-act-1925.md) | 1925 No 2 | 2 | 2007-09-03 | yes |
-| [Marine and Power Engineers' Institute Industrial Disputes Act 1974](../act/public/1974/28-marine-and-power-engineers-institute-industrial-disputes-act-1974.md) | 1974 No 28 | 1 | 2017-06-03 |  |
+| [Marine and Power Engineers' Institute Industrial Disputes Act 1974](../act/public/1974/28-marine-and-power-engineers-institute-industrial-disputes-act-1974.md) | 1974 No 28 | 3 | 2017-06-03 |  |
 | [Marine Board Act Amendment Act 1865](../act/public/1865/18-marine-board-act-amendment-act-1865.md) | 1865 No 18 | 1 | 1865-09-26 |  |
 | [Marine Boards Act 1862](../act/public/1862/20-marine-boards-act-1862.md) | 1862 No 20 | 1 | 1862-09-15 |  |
 | [Marine Boards Act 1863](../act/public/1863/28-marine-boards-act-1863.md) | 1863 No 28 | 1 | 1863-12-14 |  |
@@ -477,13 +477,13 @@
 | [Marine Reserves Amendment Act 1977](../act/public/1977/136-marine-reserves-amendment-act-1977.md) | 1977 No 136 | 1 | 1977-02-14 |  |
 | [Marine Reserves Amendment Act 1980](../act/public/1980/121-marine-reserves-amendment-act-1980.md) | 1980 No 121 | 1 | 1981-01-13 |  |
 | [Marine Reserves Regulations 1993](../secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) | SR 1993/230 | 3 | 2020-02-03 | yes |
-| [Marine Safety Charges Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) | SR 2004/207 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/223-marine-safety-charges-amendment-regulations-2005.md) | SR 2005/223 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) | SR 2008/319 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) | SR 2010/184 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) | SR 2013/153 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Amendment Regulations 2013 Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/281-marine-safety-charges-amendment-regulations-2013-amendment-regulations-2013.md) | SR 2013/281 | 1 | 2016-07-01 |  |
-| [Marine Safety Charges Regulations 2000](../secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) | SR 2000/268 | 1 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) | SR 2004/207 | 2 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/223-marine-safety-charges-amendment-regulations-2005.md) | SR 2005/223 | 2 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/319-marine-safety-charges-amendment-regulations-2008.md) | SR 2008/319 | 2 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/184-marine-safety-charges-amendment-regulations-2010.md) | SR 2010/184 | 2 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/153-marine-safety-charges-amendment-regulations-2013.md) | SR 2013/153 | 3 | 2016-07-01 |  |
+| [Marine Safety Charges Amendment Regulations 2013 Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/281-marine-safety-charges-amendment-regulations-2013-amendment-regulations-2013.md) | SR 2013/281 | 2 | 2016-07-01 |  |
+| [Marine Safety Charges Regulations 2000](../secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) | SR 2000/268 | 6 | 2016-07-01 |  |
 | [Maritime (Charges) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/112-maritime-charges-amendment-regulations-2019.md) | LI 2019/112 | 1 | 2019-05-27 | yes |
 | [Maritime (Charges) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/212-maritime-charges-amendment-regulations-2022.md) | SL 2022/212 | 1 | 2022-07-04 | yes |
 | [Maritime (Charges) Regulations 2014](../secondary-legislation/pco-drafted/2014/26-shipping-charges-regulations-2014.md) | LI 2014/26 | 6 | 2023-12-23 | yes |
@@ -507,15 +507,15 @@
 | [Maritime Security (Maritime Security Organisations) Order 2004](../secondary-legislation/pco-drafted/2004/410-maritime-security-maritime-security-organisations-order-2004.md) | SR 2004/410 | 1 | 2004-12-03 | yes |
 | [Maritime Security Act 2004](../act/public/2004/16-maritime-security-act-2004.md) | 2004 No 16 | 18 | 2026-09-23 | yes |
 | [Maritime Security Regulations 2004](../secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md) | SR 2004/153 | 3 | 2021-04-01 | yes |
-| [Maritime Transport (Certificates of Insurance) Regulations 2005](../secondary-legislation/pco-drafted/2005/196-maritime-transport-certificates-of-insurance-regulations-2005.md) | SR 2005/196 | 1 | 2013-10-23 |  |
-| [Maritime Transport (Fund Convention) Levies Amendment Order 1999](../secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) | SR 1999/262 | 1 | 2018-06-15 |  |
+| [Maritime Transport (Certificates of Insurance) Regulations 2005](../secondary-legislation/pco-drafted/2005/196-maritime-transport-certificates-of-insurance-regulations-2005.md) | SR 2005/196 | 2 | 2013-10-23 |  |
+| [Maritime Transport (Fund Convention) Levies Amendment Order 1999](../secondary-legislation/pco-drafted/1999/262-maritime-transport-fund-convention-levies-amendment-order-1999.md) | SR 1999/262 | 2 | 2018-06-15 |  |
 | [Maritime Transport (Infringement Fees for Offences Relating to Major Maritime Events) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/247-maritime-transport-infringement-fees-for-offences-relating-to-major-maritime.md) | SR 2006/247 | 1 | 2007-09-04 | yes |
 | [Maritime Transport (Infringement Fees for Offences Relating to Major Maritime Events) Regulations 1999](../secondary-legislation/pco-drafted/1999/243-maritime-transport-infringement-fees-for-offences-relating-to-major-maritime.md) | SR 1999/243 | 3 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Auckland Council Navigation Bylaw 2021) Regulations 2021](../secondary-legislation/pco-drafted/2021/189-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | LI 2021/189 | 2 | 2026-05-19 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Auckland Council Navigation Safety Bylaw 2014) Regulations 2015](../secondary-legislation/pco-drafted/2015/287-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | LI 2015/287 | 1 | 2021-08-14 |  |
-| [Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2017) Regulations 2017](../secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) | LI 2017/150 | 1 | 2026-10-01 |  |
+| [Maritime Transport (Infringement Fees for Offences—Auckland Council Navigation Safety Bylaw 2014) Regulations 2015](../secondary-legislation/pco-drafted/2015/287-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | LI 2015/287 | 2 | 2021-08-14 |  |
+| [Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2017) Regulations 2017](../secondary-legislation/pco-drafted/2017/150-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) | LI 2017/150 | 3 | 2026-10-01 |  |
 | [Maritime Transport (Infringement Fees for Offences—Bay of Plenty Regional Navigation Safety Bylaw 2024) Regulations 2026](../secondary-legislation/pco-drafted/2026/251-maritime-transport-infringement-fees-for-offencesbay-of-plenty-regional.md) | SL 2026/251 | 1 | 2026-08-31 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015](../secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md) | LI 2015/288 | 1 | 2025-12-25 |  |
+| [Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015](../secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md) | LI 2015/288 | 2 | 2025-12-25 |  |
 | [Maritime Transport (Infringement Fees for Offences—Hawke’s Bay Regional Council Navigation and Safety Bylaw 2018) Regulations 2019](../secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) | LI 2019/18 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Kai Iwi Lakes Navigation Safety Bylaw 2017) Regulations 2019](../secondary-legislation/pco-drafted/2019/223-maritime-transport-infringement-fees-for-offenceskai-iwi-lakes-navigation.md) | LI 2019/223 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Lake Taupō Navigation Safety Bylaw 2017) Regulations 2017](../secondary-legislation/pco-drafted/2017/149-maritime-transport-infringement-fees-for-offenceslake-taupo-navigation-safety.md) | LI 2017/149 | 2 | 2026-05-19 | yes |
@@ -523,12 +523,12 @@
 | [Maritime Transport (Infringement Fees for Offences—Nelson City Council Navigation Safety Bylaw 2012) Regulations 2015](../secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) | LI 2015/289 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Northland Regional Navigation Safety Bylaw 2017) Regulations 2018](../secondary-legislation/pco-drafted/2018/214-maritime-transport-infringement-fees-for-offencesnorthland-regional-navigation.md) | LI 2018/214 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Otago Regional Council Navigation Safety Bylaw 2020) Regulations 2023](../secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | SL 2023/214 | 2 | 2026-05-19 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2018) Regulations 2019](../secondary-legislation/pco-drafted/2019/19-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2019/19 | 1 | 2026-09-03 |  |
+| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2018) Regulations 2019](../secondary-legislation/pco-drafted/2019/19-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2019/19 | 3 | 2026-09-03 |  |
 | [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2025/Te Ture ā-Rohe mō te Haumaru Whakatere 2025) Regulations 2026](../secondary-legislation/pco-drafted/2026/220-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | SL 2026/220 | 1 | 2026-08-03 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2015) Regulations 2016](../secondary-legislation/pco-drafted/2016/64-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2016/64 | 1 | 2021-10-15 |  |
+| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2015) Regulations 2016](../secondary-legislation/pco-drafted/2016/64-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2016/64 | 2 | 2021-10-15 |  |
 | [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2021) Regulations 2021](../secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2021/255 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Tairāwhiti Navigation Safety Bylaw 2024) Regulations 2025](../secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | SL 2025/274 | 1 | 2025-11-24 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety Bylaw 2015) Regulations 2016](../secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) | LI 2016/246 | 1 | 2026-10-22 |  |
+| [Maritime Transport (Infringement Fees for Offences—Tasman District Council Consolidated Bylaw, Chapter 5: Navigation Safety Bylaw 2015) Regulations 2016](../secondary-legislation/pco-drafted/2016/246-maritime-transport-infringement-fees-for-offencestasman-district-council.md) | LI 2016/246 | 3 | 2026-10-22 |  |
 | [Maritime Transport (Infringement Fees for Offences—Tasman District Council Navigation Safety Bylaw 2024) Regulations 2026](../secondary-legislation/pco-drafted/2026/286-maritime-transport-infringement-fees-for-offencestasman-district-council.md) | SL 2026/286 | 1 | 2026-09-21 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Waikato Regional Council Navigation Safety Bylaw 2013) Regulations 2015](../secondary-legislation/pco-drafted/2015/290-maritime-transport-infringement-fees-for-offenceswaikato-regional-council.md) | LI 2015/290 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (International Oil Pollution Compensation Levies) Order 1996](../secondary-legislation/pco-drafted/1996/337-maritime-transport-fund-convention-levies-order-1996.md) | SR 1996/337 | 2 | 2018-06-15 | yes |
@@ -540,10 +540,10 @@
 | [Maritime Transport (MARPOL Annex VI) Amendment Act 2021](../act/public/2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md) | 2021 No 45 | 1 | 2021-11-15 | yes |
 | [Maritime Transport (Maximum Amounts of Liability for Pollution Damage) Order 2003](../secondary-legislation/pco-drafted/2003/260-maritime-transport-maximum-amounts-of-liability-for-pollution-damage-order-2003.md) | SR 2003/260 | 1 | 2003-09-19 | yes |
 | [Maritime Transport (Offshore Installations) Amendment Act 2019](../act/public/2019/80-maritime-transport-offshore-installations-amendment-act-2019.md) | 2019 No 80 | 1 | 2019-12-19 | yes |
-| [Maritime Transport (Oil Pollution Levies) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/431-maritime-transport-oil-pollution-levies-amendment-order-2013.md) | SR 2013/431 | 1 | 2017-01-01 |  |
+| [Maritime Transport (Oil Pollution Levies) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/431-maritime-transport-oil-pollution-levies-amendment-order-2013.md) | SR 2013/431 | 2 | 2017-01-01 |  |
 | [Maritime Transport (Oil Pollution Levies) Amendment Order 2019](../secondary-legislation/pco-drafted/2019/127-maritime-transport-oil-pollution-levies-amendment-order-2019.md) | LI 2019/127 | 1 | 2019-06-17 | yes |
 | [Maritime Transport (Oil Pollution Levies) Amendment Order 2024](../secondary-legislation/pco-drafted/2024/81-maritime-transport-oil-pollution-levies-amendment-order-2024.md) | SL 2024/81 | 1 | 2024-05-27 | yes |
-| [Maritime Transport (Oil Pollution Levies) Order 2013](../secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) | SR 2013/154 | 1 | 2017-01-01 |  |
+| [Maritime Transport (Oil Pollution Levies) Order 2013](../secondary-legislation/pco-drafted/2013/154-maritime-transport-oil-pollution-levies-order-2013.md) | SR 2013/154 | 3 | 2017-01-01 |  |
 | [Maritime Transport (Oil Pollution Levies) Order 2016](../secondary-legislation/pco-drafted/2016/276-maritime-transport-oil-pollution-levies-order-2016.md) | LI 2016/276 | 4 | 2024-07-01 | yes |
 | [Maritime Transport Act (Conventions) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/378-maritime-transport-act-conventions-amendment-order-2021.md) | SL 2021/378 | 1 | 2021-11-22 | yes |
 | [Maritime Transport Act (Conventions) Order 1994](../secondary-legislation/pco-drafted/1994/273-maritime-transport-act-conventions-order-1994.md) | SR 1994/273 | 3 | 2026-05-19 | yes |
@@ -554,7 +554,7 @@
 | [Maritime Transport Act Commencement Order 1997](../secondary-legislation/pco-drafted/1997/300-maritime-transport-act-commencement-order-1997.md) | SR 1997/300 | 1 | 2007-09-03 | yes |
 | [Maritime Transport Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/206-maritime-transport-act-commencement-order-1998.md) | SR 1998/206 | 1 | 2007-09-03 | yes |
 | [Maritime Transport Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/259-maritime-transport-act-commencement-order-2003.md) | SR 2003/259 | 1 | 2007-09-03 | yes |
-| [Maritime Transport Amendment Act (No 2) 1998](../act/public/1998/116-maritime-transport-amendment-act-no-2-1998.md) | 1998 No 116 | 1 | 1998-12-18 | yes |
+| [Maritime Transport Amendment Act (No 2) 1998](../act/public/1998/116-maritime-transport-amendment-act-no-2-1998.md) | 1998 No 116 | 2 | 1998-12-18 | yes |
 | [Maritime Transport Amendment Act (No 2) 2005](../act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | 2005 No 108 | 2 | 2007-09-03 | yes |
 | [Maritime Transport Amendment Act 1996](../act/public/1996/79-maritime-transport-amendment-act-1996.md) | 1996 No 79 | 1 | 1996-07-26 |  |
 | [Maritime Transport Amendment Act 1998](../act/public/1998/53-maritime-transport-amendment-act-1998.md) | 1998 No 53 | 2 | 2007-09-03 | yes |
@@ -571,8 +571,8 @@
 | [Marketing Amendment Act 1953](../act/public/1953/11-marketing-amendment-act-1953.md) | 1953 No 11 | 1 | 1953-04-30 |  |
 | [Marketing Amendment Act 1962](../act/public/1962/84-marketing-amendment-act-1962.md) | 1962 No 84 | 1 | 1962-12-06 |  |
 | [Marketing Amendment Act 1967](../act/public/1967/91-marketing-amendment-act-1967.md) | 1967 No 91 | 1 | 1967-11-23 |  |
-| [Marketing Department Advances Order 1942](../secondary-legislation/pco-drafted/1942/348-marketing-department-advances-order-1942.md) | SR 1942/348 | 1 | 2008-11-06 |  |
-| [Marketing Department Advances Order 1951](../secondary-legislation/pco-drafted/1951/58-marketing-department-advances-order-1951.md) | SR 1951/58 | 1 | 2008-11-06 |  |
+| [Marketing Department Advances Order 1942](../secondary-legislation/pco-drafted/1942/348-marketing-department-advances-order-1942.md) | SR 1942/348 | 2 | 2008-11-06 |  |
+| [Marketing Department Advances Order 1951](../secondary-legislation/pco-drafted/1951/58-marketing-department-advances-order-1951.md) | SR 1951/58 | 2 | 2008-11-06 |  |
 | [Marlborough Agricultural and Pastoral Association Empowering Act 1974](../act/private/1974/5-marlborough-agricultural-and-pastoral-association-empowering-act-1974.md) | 1974 No 5 | 4 | 2026-09-04 | yes |
 | [Marlborough College Amendment Act 1957](../act/public/1957/62-marlborough-college-amendment-act-1957.md) | 1957 No 62 | 1 | 1957-10-24 |  |
 | [Marlborough Colleges Act 1899](../act/local/1899/27-marlborough-high-school-act-1899.md) | 1899 No 27 | 2 | 2007-09-03 | yes |
@@ -660,8 +660,8 @@
 | [Martin Grant Act 1875](../act/public/1875/91-martin-grant-act-1875.md) | 1875 No 91 | 1 | 1875-10-21 |  |
 | [Martin's Annuity Act 1858](../act/public/1858/44-martins-annuity-act-1858.md) | 1858 No 44 | 1 | 1858-08-10 |  |
 | [Martin's Annuity Act Amendment Act 1878](../act/private/1878/2-martins-annuity-act-amendment-act-1878.md) | 1878 No 2 | 1 | 1878-09-23 |  |
-| [Mary Bryant Trust Board Enabling Act 1955](../act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | 1955 No 4 | 1 | 1955-10-27 | yes |
-| [Mary Bryant Trust Board Enabling Act 1975](../act/private/1975/2-mary-bryant-trust-board-enabling-act-1975.md) | 1975 No 2 | 1 | 2002-06-01 | yes |
+| [Mary Bryant Trust Board Enabling Act 1955](../act/private/1955/4-mary-bryant-trust-board-enabling-act-1955.md) | 1955 No 4 | 2 | 1955-10-27 | yes |
+| [Mary Bryant Trust Board Enabling Act 1975](../act/private/1975/2-mary-bryant-trust-board-enabling-act-1975.md) | 1975 No 2 | 2 | 2002-06-01 | yes |
 | [Masonic Property Trusts Act 1956](../act/private/1956/1-masonic-property-trusts-act-1956.md) | 1956 No 1 | 3 | 2018-11-12 | yes |
 | [Massage Parlours Act 1978](../act/public/1978/13-massage-parlours-act-1978.md) | 1978 No 13 | 1 | 1978-08-09 |  |
 | [Masseurs Registration Act 1920](../act/public/1920/16-masseurs-registration-act-1920.md) | 1920 No 16 | 1 | 1920-09-15 |  |
@@ -761,12 +761,12 @@
 | [Mayne Pension Act 1865](../act/public/1865/29-mayne-pension-act-1865.md) | 1865 No 29 | 1 | 1865-10-27 |  |
 | [McCabe Land-grants Act 1891](../act/local/1891/5-mccabe-land-grants-act-1891.md) | 1891 No 5 | 1 | 1891-09-08 |  |
 | [McDougall Trust Estate Act 1913](../act/private/1913/1-mcdougall-trust-estate-act-1913.md) | 1913 No 1 | 2 | 2007-09-03 | yes |
-| [McKenzie Trusts Act 1954](../act/private/1954/1-mckenzie-trusts-act-1954.md) | 1954 No 1 | 1 | 1954-08-19 | yes |
-| [McKillop College Board of Governors Election Validation Order 1984](../secondary-legislation/pco-drafted/1984/338-mckillop-college-board-of-governors-election-validation-order-1984.md) | SR 1984/338 | 1 | 2008-11-06 |  |
+| [McKenzie Trusts Act 1954](../act/private/1954/1-mckenzie-trusts-act-1954.md) | 1954 No 1 | 2 | 1954-08-19 | yes |
+| [McKillop College Board of Governors Election Validation Order 1984](../secondary-legislation/pco-drafted/1984/338-mckillop-college-board-of-governors-election-validation-order-1984.md) | SR 1984/338 | 2 | 2008-11-06 |  |
 | [McLean Institute (Trust Variation) Act 2024](../act/private/2024/1-mclean-institute-trust-variation-act-2024.md) | 2024 No 1 | 1 | 2024-08-01 | yes |
-| [McLean Institute Act 1909](../act/local/1909/8-mclean-institute-act-1909.md) | 1909 No 8 | 1 | 2024-08-02 |  |
-| [McLean Institute Act 1930](../act/private/1930/5-mclean-institute-act-1930.md) | 1930 No 5 | 1 | 2024-08-02 |  |
-| [McLean Institute Act 1934](../act/private/1934/4-mclean-institute-act-1934.md) | 1934 No 4 | 1 | 2024-08-02 |  |
+| [McLean Institute Act 1909](../act/local/1909/8-mclean-institute-act-1909.md) | 1909 No 8 | 3 | 2024-08-02 |  |
+| [McLean Institute Act 1930](../act/private/1930/5-mclean-institute-act-1930.md) | 1930 No 5 | 3 | 2024-08-02 |  |
+| [McLean Institute Act 1934](../act/private/1934/4-mclean-institute-act-1934.md) | 1934 No 4 | 3 | 2024-08-02 |  |
 | [McLean Land Act 1891](../act/local/1891/20-mclean-land-act-1891.md) | 1891 No 20 | 1 | 1891-09-24 |  |
 | [McLean Motor-car Act 1898](../act/private/1898/2-mclean-motor-car-act-1898.md) | 1898 No 2 | 1 | 1898-10-28 |  |
 | [Measurement Standards Act 1992](../act/public/1992/52-measurement-standards-act-1992.md) | 1992 No 52 | 3 | 2021-10-28 | yes |
@@ -845,15 +845,15 @@
 | [Medical Auxiliaries (Podiatrists) Amendment Act 1997](../act/public/1997/86-medical-auxiliaries-podiatrists-amendment-act-1997.md) | 1997 No 86 | 1 | 1997-11-14 |  |
 | [Medical Auxiliaries Amendment Act 1994](../act/public/1994/92-medical-auxiliaries-amendment-act-1994.md) | 1994 No 92 | 1 | 1994-10-20 |  |
 | [Medical Auxiliaries Amendment Act 1999](../act/public/1999/131-medical-auxiliaries-amendment-act-1999.md) | 1999 No 131 | 1 | 1999-10-14 |  |
-| [Medical Practitioners (Quality Assurance Activity: Boulcott Clinic) Notice 2002](../secondary-legislation/pco-drafted/2002/206-medical-practitioners-quality-assurance-activity-boulcott-clinic-notice-2002.md) | SR 2002/206 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: First Health Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/361-medical-practitioners-quality-assurance-activity-first-health-limited-notice.md) | SR 2002/361 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: General Practitioners' Advanced Vocational Education Programme) Notice 2003](../secondary-legislation/pco-drafted/2003/98-medical-practitioners-quality-assurance-activity-general-practitioners-advanced.md) | SR 2003/98 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: Kensington Hospital) Notice 2002](../secondary-legislation/pco-drafted/2002/88-medical-practitioners-quality-assurance-activity-kensington-hospital-notice-2002.md) | SR 2002/88 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003](../secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) | SR 2003/8 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: Obstetricians and Gynaecologists: New Zealand Committee Practice Visits) Notice 2002](../secondary-legislation/pco-drafted/2002/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) | SR 2002/144 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: Orthopaedic Services Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/359-medical-practitioners-quality-assurance-activity-orthopaedic-services-limited.md) | SR 2002/359 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: PrimeHealth Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/360-medical-practitioners-quality-assurance-activity-primehealth-limited-notice-2002.md) | SR 2002/360 | 1 | 2011-05-12 |  |
-| [Medical Practitioners (Quality Assurance Activity: St Marks Woman's Health) Notice 2003](../secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) | SR 2003/85 | 1 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: Boulcott Clinic) Notice 2002](../secondary-legislation/pco-drafted/2002/206-medical-practitioners-quality-assurance-activity-boulcott-clinic-notice-2002.md) | SR 2002/206 | 2 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: First Health Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/361-medical-practitioners-quality-assurance-activity-first-health-limited-notice.md) | SR 2002/361 | 3 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: General Practitioners' Advanced Vocational Education Programme) Notice 2003](../secondary-legislation/pco-drafted/2003/98-medical-practitioners-quality-assurance-activity-general-practitioners-advanced.md) | SR 2003/98 | 3 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: Kensington Hospital) Notice 2002](../secondary-legislation/pco-drafted/2002/88-medical-practitioners-quality-assurance-activity-kensington-hospital-notice-2002.md) | SR 2002/88 | 2 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: MercyAscot Hospitals) Notice 2003](../secondary-legislation/pco-drafted/2003/8-medical-practitioners-quality-assurance-activity-mercyascot-hospitals-notice.md) | SR 2003/8 | 3 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: Obstetricians and Gynaecologists: New Zealand Committee Practice Visits) Notice 2002](../secondary-legislation/pco-drafted/2002/144-medical-practitioners-quality-assurance-activity-obstetricians-and.md) | SR 2002/144 | 2 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: Orthopaedic Services Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/359-medical-practitioners-quality-assurance-activity-orthopaedic-services-limited.md) | SR 2002/359 | 3 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: PrimeHealth Limited) Notice 2002](../secondary-legislation/pco-drafted/2002/360-medical-practitioners-quality-assurance-activity-primehealth-limited-notice-2002.md) | SR 2002/360 | 3 | 2011-05-12 |  |
+| [Medical Practitioners (Quality Assurance Activity: St Marks Woman's Health) Notice 2003](../secondary-legislation/pco-drafted/2003/85-medical-practitioners-quality-assurance-activity-st-marks-womans-health-notice.md) | SR 2003/85 | 4 | 2011-05-12 |  |
 | [Medical Practitioners Act 1867](../act/public/1867/30-medical-practitioners-act-1867.md) | 1867 No 30 | 1 | 1867-10-10 |  |
 | [Medical Practitioners Act 1914](../act/public/1914/74-medical-practitioners-act-1914.md) | 1914 No 74 | 1 | 1914-11-05 |  |
 | [Medical Practitioners Act 1950](../act/public/1950/50-medical-practitioners-act-1950.md) | 1950 No 50 | 1 | 1950-11-17 |  |
@@ -881,7 +881,7 @@
 | [Medical Practitioners Amendment Act 1987](../act/public/1987/38-medical-practitioners-amendment-act-1987.md) | 1987 No 38 | 1 | 1987-03-30 |  |
 | [Medical Practitioners Amendment Act 1994](../act/public/1994/93-medical-practitioners-amendment-act-1994.md) | 1994 No 93 | 1 | 1994-10-20 |  |
 | [Medical Practitioners Amendment Act 1999](../act/public/1999/132-medical-practitioners-amendment-act-1999.md) | 1999 No 132 | 1 | 1999-10-14 |  |
-| [Medical Practitioners Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/115-medical-practitioners-amendment-act-commencement-order-1996.md) | SR 1996/115 | 1 | 2008-11-06 |  |
+| [Medical Practitioners Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/115-medical-practitioners-amendment-act-commencement-order-1996.md) | SR 1996/115 | 2 | 2008-11-06 |  |
 | [Medical Practitioners Registration Act 1905](../act/public/1905/31-medical-practitioners-registration-act-1905.md) | 1905 No 31 | 1 | 1905-10-27 |  |
 | [Medical Practitioners' Registration Act 1869](../act/public/1869/51-medical-practitioners-registration-act-1869.md) | 1869 No 51 | 1 | 1869-09-03 |  |
 | [Medical Research Council Act 1950](../act/public/1950/20-medical-research-council-act-1950.md) | 1950 No 20 | 1 | 1950-09-04 |  |
@@ -897,23 +897,23 @@
 | [Medicines (Approved Laboratories and Analysts in Charge) Amendment Notice 2022](../secondary-legislation/pco-drafted/2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md) | SL 2022/104 | 1 | 2022-04-05 | yes |
 | [Medicines (Approved Laboratories and Analysts in Charge) Notice 2000](../secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) | SR 2000/173 | 4 | 2022-04-13 | yes |
 | [Medicines (Assisted Dying Medications) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/266-medicines-assisted-dying-medications-amendment-regulations-2021.md) | LI 2021/266 | 1 | 2021-09-20 | yes |
-| [Medicines (COVID-19 Vaccinators) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) | LI 2021/123 | 1 | 2023-06-01 |  |
+| [Medicines (COVID-19 Vaccinators) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/123-medicines-covid-19-vaccinators-amendment-regulations-2021.md) | LI 2021/123 | 2 | 2023-06-01 |  |
 | [Medicines (Database of Medical Devices) Regulations 2003](../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) | SR 2003/325 | 4 | 2020-08-07 | yes |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2003](../secondary-legislation/pco-drafted/2003/132-medicines-deferral-of-expiry-of-part-7a-order-2003.md) | SR 2003/132 | 1 | 2011-09-22 |  |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2006](../secondary-legislation/pco-drafted/2006/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) | SR 2006/348 | 1 | 2008-10-16 |  |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2008](../secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) | SR 2008/313 | 1 | 2011-09-22 |  |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2011](../secondary-legislation/pco-drafted/2011/283-medicines-deferral-of-expiry-of-part-7a-order-2011.md) | SR 2011/283 | 1 | 2016-09-29 |  |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2016](../secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md) | LI 2016/186 | 1 | 2020-09-29 |  |
-| [Medicines (Deferral of Expiry of Part 7A) Order 2020](../secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md) | LI 2020/243 | 1 | 2025-09-29 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2003](../secondary-legislation/pco-drafted/2003/132-medicines-deferral-of-expiry-of-part-7a-order-2003.md) | SR 2003/132 | 3 | 2011-09-22 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2006](../secondary-legislation/pco-drafted/2006/348-medicines-deferral-of-expiry-of-part-7a-order-2006.md) | SR 2006/348 | 2 | 2008-10-16 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2008](../secondary-legislation/pco-drafted/2008/313-medicines-deferral-of-expiry-of-part-7a-order-2008.md) | SR 2008/313 | 2 | 2011-09-22 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2011](../secondary-legislation/pco-drafted/2011/283-medicines-deferral-of-expiry-of-part-7a-order-2011.md) | SR 2011/283 | 2 | 2016-09-29 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2016](../secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md) | LI 2016/186 | 2 | 2020-09-29 |  |
+| [Medicines (Deferral of Expiry of Part 7A) Order 2020](../secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md) | LI 2020/243 | 2 | 2025-09-29 |  |
 | [Medicines (Deferral of Expiry of Part 7A) Order 2025](../secondary-legislation/pco-drafted/2025/155-medicines-deferral-of-expiry-of-part-7a-order-2025.md) | SL 2025/155 | 1 | 2025-07-28 | yes |
 | [Medicines (Designated Pharmacist Prescribers) Regulations 2013](../secondary-legislation/pco-drafted/2013/237-medicines-designated-pharmacist-prescribers-regulations-2013.md) | SR 2013/237 | 1 | 2013-06-04 | yes |
-| [Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005](../secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) | SR 2005/266 | 1 | 2014-07-01 |  |
-| [Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) | SR 2007/183 | 1 | 2014-07-01 |  |
-| [Medicines (Designated Prescriber: Optometrists) Regulations 2005](../secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) | SR 2005/256 | 1 | 2014-07-01 |  |
+| [Medicines (Designated Prescriber: Nurse Practitioners) Regulations 2005](../secondary-legislation/pco-drafted/2005/266-medicines-designated-prescriber-nurse-practitioners-regulations-2005.md) | SR 2005/266 | 4 | 2014-07-01 |  |
+| [Medicines (Designated Prescriber: Optometrists) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/183-medicines-designated-prescriber-optometrists-amendment-regulations-2007.md) | SR 2007/183 | 2 | 2014-07-01 |  |
+| [Medicines (Designated Prescriber: Optometrists) Regulations 2005](../secondary-legislation/pco-drafted/2005/256-medicines-designated-prescriber-optometrists-regulations-2005.md) | SR 2005/256 | 3 | 2014-07-01 |  |
 | [Medicines (Designated Prescriber—Dietitians) Regulations 2015](../secondary-legislation/pco-drafted/2015/149-medicines-designated-prescriberdietitians-regulations-2015.md) | LI 2015/149 | 1 | 2015-06-22 | yes |
 | [Medicines (Designated Prescriber—Paramedics) Regulations 2026](../secondary-legislation/pco-drafted/2026/217-medicines-designated-prescriberparamedics-regulations-2026.md) | SL 2026/217 | 1 | 2026-08-03 | yes |
 | [Medicines (Designated Prescriber—Podiatrists) Regulations 2025](../secondary-legislation/pco-drafted/2025/66-medicines-designated-prescriberpodiatrists-regulations-2025.md) | SL 2025/66 | 1 | 2025-04-14 | yes |
-| [Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011](../secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) | SR 2011/54 | 1 | 2016-12-01 |  |
+| [Medicines (Designated Prescriber—Registered Nurses Practising in Diabetes Health) Regulations 2011](../secondary-legislation/pco-drafted/2011/54-medicines-designated-prescriberregistered-nurses-practising-in-diabetes-health.md) | SR 2011/54 | 3 | 2016-12-01 |  |
 | [Medicines (Designated Prescriber—Registered Nurses) Regulations 2016](../secondary-legislation/pco-drafted/2016/140-medicines-designated-prescriberregistered-nurses-regulations-2016.md) | LI 2016/140 | 1 | 2016-06-20 | yes |
 | [Medicines (Fees) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/188-medicines-fees-amendment-regulations-2006.md) | SR 2006/188 | 1 | 2007-09-04 | yes |
 | [Medicines (Fees) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/164-medicines-fees-amendment-regulations-2026.md) | SL 2026/164 | 1 | 2026-06-02 | yes |
@@ -953,7 +953,7 @@
 | [Medicines Amendment Act 2025](../act/public/2025/66-medicines-amendment-act-2025.md) | 2025 No 66 | 2 | 2025-11-18 | yes |
 | [Medicines Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/298-medicines-amendment-act-commencement-order-1994.md) | SR 1994/298 | 1 | 2007-09-03 | yes |
 | [Medicines Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/374-medicines-amendment-regulations-no-2-2002.md) | SR 2002/374 | 1 | 2007-09-03 | yes |
-| [Medicines Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/180-medicines-amendment-regulations-no-2-2015.md) | LI 2015/180 | 1 | 2018-10-25 |  |
+| [Medicines Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/180-medicines-amendment-regulations-no-2-2015.md) | LI 2015/180 | 2 | 2018-10-25 |  |
 | [Medicines Amendment Regulations (No 2) 2021](../secondary-legislation/pco-drafted/2021/228-medicines-amendment-regulations-no-2-2021.md) | LI 2021/228 | 1 | 2021-08-30 | yes |
 | [Medicines Amendment Regulations (No 2) 2022](../secondary-legislation/pco-drafted/2022/304-medicines-amendment-regulations-no-2-2022.md) | SL 2022/304 | 1 | 2022-11-21 | yes |
 | [Medicines Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/165-medicines-amendment-regulations-1997.md) | SR 1997/165 | 1 | 2007-09-03 | yes |
@@ -967,7 +967,7 @@
 | [Medicines Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/329-medicines-amendment-regulations-2012.md) | SR 2012/329 | 1 | 2012-10-29 | yes |
 | [Medicines Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/165-medicines-amendment-regulations-2014.md) | LI 2014/165 | 1 | 2014-05-26 | yes |
 | [Medicines Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/7-medicines-amendment-regulations-2015.md) | LI 2015/7 | 1 | 2015-01-27 | yes |
-| [Medicines Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) | LI 2018/179 | 1 | 2021-09-01 |  |
+| [Medicines Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/179-medicines-amendment-regulations-2018.md) | LI 2018/179 | 2 | 2021-09-01 |  |
 | [Medicines Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/262-medicines-amendment-regulations-2020.md) | LI 2020/262 | 1 | 2020-09-21 | yes |
 | [Medicines Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/44-medicines-amendment-regulations-2021.md) | LI 2021/44 | 1 | 2021-03-15 | yes |
 | [Medicines Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/116-medicines-amendment-regulations-2022.md) | SL 2022/116 | 1 | 2022-04-19 | yes |
@@ -977,19 +977,19 @@
 | [Melanesian Trusts (Income Tax Exemption) Amendment Act 2008](../act/private/2008/2-melanesian-trusts-income-tax-exemption-amendment-act-2008.md) | 2008 No 2 | 1 | 2008-04-08 | yes |
 | [Melanesian Trusts Act 1974](../act/private/1974/4-melanesian-trusts-act-1974.md) | 1974 No 4 | 3 | 2008-04-09 | yes |
 | [Melrose Borough Gas Act 1899](../act/local/1899/28-melrose-borough-gas-act-1899.md) | 1899 No 28 | 1 | 1899-10-23 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016](../secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2016/264 | 1 | 2017-09-24 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017](../secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2017/117 | 1 | 2017-09-24 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Determination 2014](../secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2014/287 | 1 | 2017-09-24 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022](../secondary-legislation/pco-drafted/2022/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2022/236 | 1 | 2023-10-15 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020](../secondary-legislation/pco-drafted/2020/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2020/236 | 1 | 2023-10-15 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022](../secondary-legislation/pco-drafted/2022/124-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2022/124 | 1 | 2023-10-15 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2016](../secondary-legislation/pco-drafted/2016/264-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2016/264 | 2 | 2017-09-24 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Amendment Determination 2017](../secondary-legislation/pco-drafted/2017/117-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2017/117 | 2 | 2017-09-24 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members and Former Prime Ministers) Determination 2014](../secondary-legislation/pco-drafted/2014/287-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2014/287 | 4 | 2017-09-24 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination (No 2) 2022](../secondary-legislation/pco-drafted/2022/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2022/236 | 2 | 2023-10-15 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020](../secondary-legislation/pco-drafted/2020/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2020/236 | 2 | 2023-10-15 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2022](../secondary-legislation/pco-drafted/2022/124-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2022/124 | 2 | 2023-10-15 |  |
 | [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2024](../secondary-legislation/pco-drafted/2024/49-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2024/49 | 1 | 2024-04-16 | yes |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017](../secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2017/263 | 1 | 2020-10-18 |  |
-| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2020](../secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2020/206 | 1 | 2023-10-15 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017](../secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2017/263 | 2 | 2020-10-18 |  |
+| [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2020](../secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | LI 2020/206 | 5 | 2023-10-15 |  |
 | [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2023](../secondary-legislation/pco-drafted/2023/195-members-of-parliament-accommodation-services-for-members-and-travel-services.md) | SL 2023/195 | 2 | 2024-04-18 | yes |
 | [Members of Parliament (Former Prime Ministers Travel Services) Amendment Determination 2024](../secondary-legislation/pco-drafted/2024/48-members-of-parliament-former-prime-ministers-travel-services-amendment.md) | SL 2024/48 | 1 | 2024-04-18 | yes |
 | [Members of Parliament (Former Prime Ministers Travel Services) Determination 2017](../secondary-legislation/pco-drafted/2017/261-members-of-parliament-former-prime-ministers-travel-services-determination-2017.md) | LI 2017/261 | 3 | 2025-11-13 | yes |
-| [Members of Parliament (Remuneration and Services) Act 2013](../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) | 2013 No 93 | 1 | 2025-11-13 |  |
+| [Members of Parliament (Remuneration and Services) Act 2013](../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) | 2013 No 93 | 10 | 2025-11-13 |  |
 | [Members of the House of Representatives Disqualification Act 1897](../act/public/1897/11-members-of-the-house-of-representatives-disqualification-act-1897.md) | 1897 No 11 | 1 | 1897-12-18 |  |
 | [Mental Defectives Act 1911](../act/public/1911/6-mental-defectives-act-1911.md) | 1911 No 6 | 1 | 1911-10-21 |  |
 | [Mental Defectives Amendment](../act/public/1951/47-mental-defectives-amendment.md) | 1951 No 47 | 1 | 1951-12-01 |  |
@@ -1025,26 +1025,26 @@
 | [Mental Health Amendment Act 1982](../act/public/1982/84-mental-health-amendment-act-1982.md) | 1982 No 84 | 1 | 1982-11-23 |  |
 | [Mental Health Amendment Act 1985](../act/public/1985/122-mental-health-amendment-act-1985.md) | 1985 No 122 | 1 | 1985-08-20 |  |
 | [Mental Health and Wellbeing Commission Act 2020](../act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) | 2020 No 32 | 6 | 2024-06-30 | yes |
-| [Mental Health Commission Act (Postponement of Expiry) Order 2004](../secondary-legislation/pco-drafted/2004/84-mental-health-commission-act-postponement-of-expiry-order-2004.md) | SR 2004/84 | 1 | 2012-07-01 |  |
-| [Mental Health Commission Act 1998](../act/public/1998/5-mental-health-commission-act-1998.md) | 1998 No 5 | 1 | 2012-07-01 |  |
-| [Mental Health Commission Amendment Act 2007](../act/public/2007/30-mental-health-commission-amendment-act-2007.md) | 2007 No 30 | 1 | 2012-07-01 |  |
-| [Mental Health Commission Amendment Act 2012](../act/public/2012/42-mental-health-commission-amendment-act-2012.md) | 2012 No 42 | 1 | 2012-07-01 |  |
-| [Mental Hospitals Reserves Act 1908](../act/public/1908/257-mental-hospitals-reserves-act-1908.md) | 1908 No 257 | 1 | 2017-06-03 |  |
-| [Mental Hospitals Road Traffic Bylaws 1960](../secondary-legislation/pco-drafted/1960/194-mental-hospitals-road-traffic-bylaws-1960.md) | SR 1960/194 | 1 | 2008-11-06 |  |
+| [Mental Health Commission Act (Postponement of Expiry) Order 2004](../secondary-legislation/pco-drafted/2004/84-mental-health-commission-act-postponement-of-expiry-order-2004.md) | SR 2004/84 | 2 | 2012-07-01 |  |
+| [Mental Health Commission Act 1998](../act/public/1998/5-mental-health-commission-act-1998.md) | 1998 No 5 | 3 | 2012-07-01 |  |
+| [Mental Health Commission Amendment Act 2007](../act/public/2007/30-mental-health-commission-amendment-act-2007.md) | 2007 No 30 | 2 | 2012-07-01 |  |
+| [Mental Health Commission Amendment Act 2012](../act/public/2012/42-mental-health-commission-amendment-act-2012.md) | 2012 No 42 | 2 | 2012-07-01 |  |
+| [Mental Hospitals Reserves Act 1908](../act/public/1908/257-mental-hospitals-reserves-act-1908.md) | 1908 No 257 | 3 | 2017-06-03 |  |
+| [Mental Hospitals Road Traffic Bylaws 1960](../secondary-legislation/pco-drafted/1960/194-mental-hospitals-road-traffic-bylaws-1960.md) | SR 1960/194 | 2 | 2008-11-06 |  |
 | [Mercantile Agents Act 1890](../act/public/1890/11-mercantile-agents-act-1890.md) | 1890 No 11 | 1 | 1890-09-01 |  |
 | [Mercantile Law Act 1880](../act/public/1880/12-mercantile-law-act-1880.md) | 1880 No 12 | 1 | 1880-08-17 |  |
 | [Mercantile Law Act 1880 Amendment Act 1885](../act/public/1885/4-mercantile-law-act-1880-amendment-act-1885.md) | 1885 No 4 | 1 | 1885-07-11 |  |
-| [Mercantile Law Act 1908](../act/public/1908/117-mercantile-law-act-1908.md) | 1908 No 117 | 1 | 2018-10-01 |  |
+| [Mercantile Law Act 1908](../act/public/1908/117-mercantile-law-act-1908.md) | 1908 No 117 | 5 | 2018-10-01 |  |
 | [Mercantile Law Act Amendment Act 1889](../act/public/1889/11-mercantile-law-act-amendment-act-1889.md) | 1889 No 11 | 1 | 1889-09-02 |  |
 | [Mercantile Law Amendment Act 1860](../act/public/1860/8-mercantile-law-amendment-act-1860.md) | 1860 No 8 | 1 | 1860-09-28 |  |
-| [Mercantile Law Amendment Act 1922](../act/public/1922/25-mercantile-law-amendment-act-1922.md) | 1922 No 25 | 1 | 2017-09-01 |  |
+| [Mercantile Law Amendment Act 1922](../act/public/1922/25-mercantile-law-amendment-act-1922.md) | 1922 No 25 | 3 | 2017-09-01 |  |
 | [Mercantile Law Amendment Act 1994](../act/public/1994/106-mercantile-law-amendment-act-1994.md) | 1994 No 106 | 1 | 1994-11-17 |  |
 | [Mercantile Law Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/270-mercantile-law-amendment-act-commencement-order-1994.md) | SR 1994/270 | 1 | 2007-09-03 | yes |
 | [Mercantile Law Further Amendment Act 1878](../act/public/1878/4-mercantile-law-further-amendment-act-1878.md) | 1878 No 4 | 1 | 1878-08-31 |  |
 | [Mercenary Activities (Prohibition) Act 2004](../act/public/2004/69-mercenary-activities-prohibition-act-2004.md) | 2004 No 69 | 5 | 2025-04-05 | yes |
 | [Mercenary Activities (Prohibition) Act Commencement Order 2004](../secondary-legislation/pco-drafted/2004/270-mercenary-activities-prohibition-act-commencement-order-2004.md) | SR 2004/270 | 1 | 2007-09-04 | yes |
 | [Merchandise Marks Act 1954](../act/public/1954/43-merchandise-marks-act-1954.md) | 1954 No 43 | 1 | 1954-09-28 |  |
-| [Merchandise Marks Act Commencement Order 1955](../secondary-legislation/pco-drafted/1955/101-merchandise-marks-act-commencement-order-1955.md) | SR 1955/101 | 1 | 2011-05-12 |  |
+| [Merchandise Marks Act Commencement Order 1955](../secondary-legislation/pco-drafted/1955/101-merchandise-marks-act-commencement-order-1955.md) | SR 1955/101 | 2 | 2011-05-12 |  |
 | [Merchant Shipping (Registration of New Zealand Government Ships) Order, 1946](../secondary-legislation/pco-drafted/1946/1086-merchant-shipping-registration-of-new-zealand-government-ships-order-1946.md) | SR 1946/1086 | 1 | 1992-10-29 |  |
 | [Merchant Shipping Act 1858](../act/public/1858/39-merchant-shipping-act-1858.md) | 1858 No 39 | 1 | 1858-08-04 |  |
 | [Merchant Shipping Acts Adoption Act 1869](../act/public/1869/5-merchant-shipping-acts-adoption-act-1869.md) | 1869 No 5 | 1 | 1869-07-27 |  |
@@ -1055,7 +1055,7 @@
 | [Mere Taka Land-grant Act 1892](../act/public/1892/13-mere-taka-land-grant-act-1892.md) | 1892 No 13 | 1 | 1892-08-31 |  |
 | [Meredith and Others Pension Act 1870](../act/public/1870/49-meredith-and-others-pension-act-1870.md) | 1870 No 49 | 1 | 1870-09-12 |  |
 | [Mete Kingi Paetahi Election Act 1868](../act/public/1868/1-mete-kingi-paetahi-election-act-1868.md) | 1868 No 1 | 1 | 1868-07-16 |  |
-| [Meteorological Services Act 1990](../act/public/1990/100-meteorological-services-act-1990.md) | 1990 No 100 | 1 | 1992-07-01 | yes |
+| [Meteorological Services Act 1990](../act/public/1990/100-meteorological-services-act-1990.md) | 1990 No 100 | 2 | 1992-07-01 | yes |
 | [Meteorological Services Amendment Act 1992](../act/public/1992/51-meteorological-services-amendment-act-1992.md) | 1992 No 51 | 1 | 1992-06-15 |  |
 | [Methodist Charitable and Educational Trusts Act 1911](../act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) | 1911 No 1 | 7 | 2026-07-06 | yes |
 | [Methodist Charitable and Educational Trusts Act Amendment Act 1914](../act/private/1914/2-methodist-charitable-and-educational-trusts-act-amendment-act-1914.md) | 1914 No 2 | 1 | 1914-09-12 |  |
@@ -1069,9 +1069,9 @@
 | [Methodist Church Property Trust Amendment Act 1993](../act/private/1993/2-methodist-church-property-trust-amendment-act-1993.md) | 1993 No 2 | 1 | 1993-09-20 |  |
 | [Methodist Church Withells Road Cemetery Empowering Act 1981](../act/private/1981/1-methodist-church-withells-road-cemetery-empowering-act-1981.md) | 1981 No 1 | 3 | 2014-05-20 | yes |
 | [Methodist Theological College Edson Trust Extension Act 1928](../act/private/1928/2-methodist-theological-college-edson-trust-extension-act-1928.md) | 1928 No 2 | 2 | 2007-09-03 | yes |
-| [Methodist Union Act 1913](../act/private/1913/3-methodist-union-act-1913.md) | 1913 No 3 | 1 | 1913-10-04 | yes |
+| [Methodist Union Act 1913](../act/private/1913/3-methodist-union-act-1913.md) | 1913 No 3 | 2 | 1913-10-04 | yes |
 | [Methylated Spirit Act 1907](../act/public/1907/17-methylated-spirit-act-1907.md) | 1907 No 17 | 1 | 1907-10-05 |  |
-| [Michael Connelly Appointment Validation Act 1936](../act/private/1936/1-michael-connelly-appointment-validation-act-1936.md) | 1936 No 1 | 1 | 2017-06-03 |  |
+| [Michael Connelly Appointment Validation Act 1936](../act/private/1936/1-michael-connelly-appointment-validation-act-1936.md) | 1936 No 1 | 3 | 2017-06-03 |  |
 | [Microwave Ovens Regulations 1982](../secondary-legislation/pco-drafted/1982/221-microwave-ovens-regulations-1982.md) | SR 1982/221 | 2 | 2013-07-01 | yes |
 | [Middle District of New Zealand University College Act 1894](../act/public/1894/18-middle-district-of-new-zealand-university-college-act-1894.md) | 1894 No 18 | 1 | 1894-09-08 |  |
 | [Middle Island Half-Caste Crown Grants Act 1877](../act/local/1877/84-middle-island-half-caste-crown-grants-act-1877.md) | 1877 No 84 | 1 | 1877-12-08 |  |
@@ -1092,7 +1092,7 @@
 | [Military Decorations and Distinctive Badges Amendment Act 1969](../act/public/1969/97-military-decorations-and-distinctive-badges-amendment-act-1969.md) | 1969 No 97 | 1 | 1969-10-23 |  |
 | [Military Decorations and Distinctive Badges Amendment Act 1974](../act/public/1974/105-military-decorations-and-distinctive-badges-amendment-act-1974.md) | 1974 No 105 | 1 | 1974-11-08 |  |
 | [Military Justice Legislation Amendment Act 2018](../act/public/2018/36-military-justice-legislation-amendment-act-2018.md) | 2018 No 36 | 2 | 2018-09-28 | yes |
-| [Military Manoeuvres Act 1915](../act/public/1915/42-military-manoeuvres-act-1915.md) | 1915 No 42 | 1 | 2012-04-12 |  |
+| [Military Manoeuvres Act 1915](../act/public/1915/42-military-manoeuvres-act-1915.md) | 1915 No 42 | 3 | 2012-04-12 |  |
 | [Military Manoeuvres Act Repeal Act 2012](../act/public/2012/33-military-manoeuvres-act-repeal-act-2012.md) | 2012 No 33 | 1 | 2012-04-11 | yes |
 | [Military Pensions Act 1866](../act/public/1866/6-military-pensions-act-1866.md) | 1866 No 6 | 1 | 1866-09-06 |  |
 | [Military Pensions Act 1901](../act/public/1901/53-military-pensions-act-1901.md) | 1901 No 53 | 1 | 1901-11-07 |  |
@@ -1139,7 +1139,7 @@
 | [Milton Athenaeum Endowment Act 1878](../act/local/1878/16-milton-athenaeum-endowment-act-1878.md) | 1878 No 16 | 2 | 2007-09-03 | yes |
 | [Milton Athenæum Reserve Act 1876](../act/public/1876/81-milton-athenum-reserve-act-1876.md) | 1876 No 81 | 1 | 1876-10-31 |  |
 | [Milton Municipality Extension Act 1876](../act/public/1876/36-milton-municipality-extension-act-1876.md) | 1876 No 36 | 1 | 1876-10-14 |  |
-| [Mina Tait Horton Estate Act 1942](../act/private/1942/1-mina-tait-horton-estate-act-1942.md) | 1942 No 1 | 1 | 1957-08-28 | yes |
+| [Mina Tait Horton Estate Act 1942](../act/private/1942/1-mina-tait-horton-estate-act-1942.md) | 1942 No 1 | 2 | 1957-08-28 | yes |
 | [Mina Tait Horton Estate Amendment Act 1955](../act/private/1955/2-mina-tait-horton-estate-amendment-act-1955.md) | 1955 No 2 | 1 | 1955-09-29 |  |
 | [Mina Tait Horton Estate Amendment Act 1957](../act/private/1957/4-mina-tait-horton-estate-amendment-act-1957.md) | 1957 No 4 | 1 | 1957-08-28 |  |
 | [Miner's Phthisis Act 1915](../act/public/1915/50-miners-phthisis-act-1915.md) | 1915 No 50 | 1 | 1915-10-11 |  |
@@ -1156,7 +1156,7 @@
 | [Mines Act 1877 Amendment Act 1885](../act/public/1885/55-mines-act-1877-amendment-act-1885.md) | 1885 No 55 | 1 | 1885-09-22 |  |
 | [Mines Rescue (Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) | LI 2014/21 | 2 | 2016-04-04 | yes |
 | [Mines Rescue Act 2013](../act/public/2013/96-mines-rescue-act-2013.md) | 2013 No 96 | 4 | 2025-03-30 | yes |
-| [Mines Rescue Trust Act 1992](../act/public/1992/97-mines-rescue-trust-act-1992.md) | 1992 No 97 | 1 | 2013-12-16 |  |
+| [Mines Rescue Trust Act 1992](../act/public/1992/97-mines-rescue-trust-act-1992.md) | 1992 No 97 | 4 | 2013-12-16 |  |
 | [Minimum Wage (New Entrants) Amendment Act 2007](../act/public/2007/37-minimum-wage-new-entrants-amendment-act-2007.md) | 2007 No 37 | 1 | 2007-11-05 | yes |
 | [Minimum Wage (Starting-out Wage) Amendment Act 2013](../act/public/2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md) | 2013 No 8 | 1 | 2013-03-25 | yes |
 | [Minimum Wage Act 1945](../act/public/1945/44-minimum-wage-act-1945.md) | 1945 No 44 | 1 | 1945-12-07 |  |
@@ -1175,29 +1175,29 @@
 | [Minimum Wage Amendment Act 2003](../act/public/2003/24-minimum-wage-amendment-act-2003.md) | 2003 No 24 | 2 | 2007-09-03 | yes |
 | [Minimum Wage Amendment Act 2007](../act/public/2007/12-minimum-wage-amendment-act-2007.md) | 2007 No 12 | 1 | 2007-09-03 | yes |
 | [Minimum Wage Amendment Act 2016](../act/public/2016/11-minimum-wage-amendment-act-2016.md) | 2016 No 11 | 1 | 2016-03-17 | yes |
-| [Minimum Wage Amendment Order 2014](../secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) | LI 2014/173 | 1 | 2015-04-01 |  |
-| [Minimum Wage Amendment Order 2019](../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) | LI 2019/131 | 1 | 2020-04-01 |  |
-| [Minimum Wage Order (No 2) 2013](../secondary-legislation/pco-drafted/2013/95-minimum-wage-order-no-2-2013.md) | SR 2013/95 | 1 | 2014-04-01 |  |
-| [Minimum Wage Order (No 2) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/147-minimum-wage-order-no-2-amendment-order-2013.md) | SR 2013/147 | 1 | 2014-04-01 |  |
-| [Minimum Wage Order 2007](../secondary-legislation/pco-drafted/2007/18-minimum-wage-order-2007.md) | SR 2007/18 | 1 | 2008-04-01 |  |
-| [Minimum Wage Order 2008](../secondary-legislation/pco-drafted/2008/13-minimum-wage-order-2008.md) | SR 2008/13 | 1 | 2009-04-01 |  |
-| [Minimum Wage Order 2009](../secondary-legislation/pco-drafted/2009/28-minimum-wage-order-2009.md) | SR 2009/28 | 1 | 2010-04-01 |  |
-| [Minimum Wage Order 2010](../secondary-legislation/pco-drafted/2010/31-minimum-wage-order-2010.md) | SR 2010/31 | 1 | 2011-04-01 |  |
-| [Minimum Wage Order 2011](../secondary-legislation/pco-drafted/2011/26-minimum-wage-order-2011.md) | SR 2011/26 | 1 | 2012-04-01 |  |
-| [Minimum Wage Order 2012](../secondary-legislation/pco-drafted/2012/13-minimum-wage-order-2012.md) | SR 2012/13 | 1 | 2013-04-01 |  |
-| [Minimum Wage Order 2013](../secondary-legislation/pco-drafted/2013/29-minimum-wage-order-2013.md) | SR 2013/29 | 1 | 2013-05-01 |  |
-| [Minimum Wage Order 2014](../secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) | LI 2014/58 | 1 | 2015-04-01 |  |
-| [Minimum Wage Order 2015](../secondary-legislation/pco-drafted/2015/40-minimum-wage-order-2015.md) | LI 2015/40 | 1 | 2016-04-01 |  |
-| [Minimum Wage Order 2016](../secondary-legislation/pco-drafted/2016/38-minimum-wage-order-2016.md) | LI 2016/38 | 1 | 2017-04-01 |  |
-| [Minimum Wage Order 2017](../secondary-legislation/pco-drafted/2017/11-minimum-wage-order-2017.md) | LI 2017/11 | 1 | 2018-04-01 |  |
-| [Minimum Wage Order 2018](../secondary-legislation/pco-drafted/2018/10-minimum-wage-order-2018.md) | LI 2018/10 | 1 | 2019-04-01 |  |
-| [Minimum Wage Order 2019](../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) | LI 2019/22 | 1 | 2020-04-01 |  |
-| [Minimum Wage Order 2020](../secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | LI 2020/9 | 1 | 2021-04-01 |  |
-| [Minimum Wage Order 2021](../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | LI 2021/24 | 1 | 2022-04-01 |  |
-| [Minimum Wage Order 2022](../secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | SL 2022/44 | 1 | 2023-04-01 |  |
-| [Minimum Wage Order 2023](../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | SL 2023/13 | 1 | 2024-04-01 |  |
-| [Minimum Wage Order 2024](../secondary-legislation/pco-drafted/2024/16-minimum-wage-order-2024.md) | SL 2024/16 | 1 | 2025-04-01 |  |
-| [Minimum Wage Order 2025](../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) | SL 2025/16 | 1 | 2026-04-01 |  |
+| [Minimum Wage Amendment Order 2014](../secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) | LI 2014/173 | 2 | 2015-04-01 |  |
+| [Minimum Wage Amendment Order 2019](../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) | LI 2019/131 | 2 | 2020-04-01 |  |
+| [Minimum Wage Order (No 2) 2013](../secondary-legislation/pco-drafted/2013/95-minimum-wage-order-no-2-2013.md) | SR 2013/95 | 3 | 2014-04-01 |  |
+| [Minimum Wage Order (No 2) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/147-minimum-wage-order-no-2-amendment-order-2013.md) | SR 2013/147 | 2 | 2014-04-01 |  |
+| [Minimum Wage Order 2007](../secondary-legislation/pco-drafted/2007/18-minimum-wage-order-2007.md) | SR 2007/18 | 2 | 2008-04-01 |  |
+| [Minimum Wage Order 2008](../secondary-legislation/pco-drafted/2008/13-minimum-wage-order-2008.md) | SR 2008/13 | 2 | 2009-04-01 |  |
+| [Minimum Wage Order 2009](../secondary-legislation/pco-drafted/2009/28-minimum-wage-order-2009.md) | SR 2009/28 | 2 | 2010-04-01 |  |
+| [Minimum Wage Order 2010](../secondary-legislation/pco-drafted/2010/31-minimum-wage-order-2010.md) | SR 2010/31 | 2 | 2011-04-01 |  |
+| [Minimum Wage Order 2011](../secondary-legislation/pco-drafted/2011/26-minimum-wage-order-2011.md) | SR 2011/26 | 2 | 2012-04-01 |  |
+| [Minimum Wage Order 2012](../secondary-legislation/pco-drafted/2012/13-minimum-wage-order-2012.md) | SR 2012/13 | 2 | 2013-04-01 |  |
+| [Minimum Wage Order 2013](../secondary-legislation/pco-drafted/2013/29-minimum-wage-order-2013.md) | SR 2013/29 | 2 | 2013-05-01 |  |
+| [Minimum Wage Order 2014](../secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) | LI 2014/58 | 3 | 2015-04-01 |  |
+| [Minimum Wage Order 2015](../secondary-legislation/pco-drafted/2015/40-minimum-wage-order-2015.md) | LI 2015/40 | 2 | 2016-04-01 |  |
+| [Minimum Wage Order 2016](../secondary-legislation/pco-drafted/2016/38-minimum-wage-order-2016.md) | LI 2016/38 | 2 | 2017-04-01 |  |
+| [Minimum Wage Order 2017](../secondary-legislation/pco-drafted/2017/11-minimum-wage-order-2017.md) | LI 2017/11 | 2 | 2018-04-01 |  |
+| [Minimum Wage Order 2018](../secondary-legislation/pco-drafted/2018/10-minimum-wage-order-2018.md) | LI 2018/10 | 2 | 2019-04-01 |  |
+| [Minimum Wage Order 2019](../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) | LI 2019/22 | 3 | 2020-04-01 |  |
+| [Minimum Wage Order 2020](../secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | LI 2020/9 | 3 | 2021-04-01 |  |
+| [Minimum Wage Order 2021](../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | LI 2021/24 | 2 | 2022-04-01 |  |
+| [Minimum Wage Order 2022](../secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | SL 2022/44 | 3 | 2023-04-01 |  |
+| [Minimum Wage Order 2023](../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | SL 2023/13 | 2 | 2024-04-01 |  |
+| [Minimum Wage Order 2024](../secondary-legislation/pco-drafted/2024/16-minimum-wage-order-2024.md) | SL 2024/16 | 2 | 2025-04-01 |  |
+| [Minimum Wage Order 2025](../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) | SL 2025/16 | 2 | 2026-04-01 |  |
 | [Minimum Wage Order 2026](../secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | SL 2026/16 | 1 | 2026-02-16 | yes |
 | [Mining (Ministerial Consent) Order 1988](../secondary-legislation/pco-drafted/1988/65-mining-ministerial-consent-order-1988.md) | SR 1988/65 | 1 | 1991-10-01 |  |
 | [Mining Act 1886](../act/public/1886/51-mining-act-1886.md) | 1886 No 51 | 1 | 1886-08-18 |  |
@@ -1291,7 +1291,7 @@
 | [Ministry of Agriculture and Fisheries Amendment Act 1989](../act/public/1989/17-ministry-of-agriculture-and-fisheries-amendment-act-1989.md) | 1989 No 17 | 1 | 1989-04-26 |  |
 | [Ministry of Agriculture and Fisheries Amendment Act 1990](../act/public/1990/53-ministry-of-agriculture-and-fisheries-amendment-act-1990.md) | 1990 No 53 | 1 | 1990-07-03 |  |
 | [Ministry of Agriculture and Forestry (Restructuring) Act 1998](../act/public/1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md) | 1998 No 106 | 3 | 2007-11-29 | yes |
-| [Ministry of Economic Development Act 2000](../act/public/2000/28-ministry-of-economic-development-act-2000.md) | 2000 No 28 | 1 | 2017-06-03 |  |
+| [Ministry of Economic Development Act 2000](../act/public/2000/28-ministry-of-economic-development-act-2000.md) | 2000 No 28 | 3 | 2017-06-03 |  |
 | [Ministry of Energy (Abolition) Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md) | SR 1990/355 | 1 | 2007-09-03 | yes |
 | [Ministry of Energy (Abolition) Amendment Act 1993](../act/public/1993/140-ministry-of-energy-abolition-amendment-act-1993.md) | 1993 No 140 | 1 | 1993-09-28 |  |
 | [Ministry of Energy (Abolition) Amendment Act 1997](../act/public/1997/50-ministry-of-energy-abolition-amendment-act-1997.md) | 1997 No 50 | 2 | 2007-09-03 | yes |
@@ -1314,7 +1314,7 @@
 | [Ministry of Energy Resources Amendment Act 1973](../act/public/1973/40-ministry-of-energy-resources-amendment-act-1973.md) | 1973 No 40 | 1 | 1973-11-21 |  |
 | [Ministry of Maori Development Act 1991](../act/public/1991/145-ministry-of-maori-development-act-1991.md) | 1991 No 145 | 3 | 2020-08-07 | yes |
 | [Ministry of Transport Act 1968](../act/public/1968/39-ministry-of-transport-act-1968.md) | 1968 No 39 | 1 | 1968-11-25 |  |
-| [Ministry of Transport Act Repeal Act 1990](../act/public/1990/101-ministry-of-transport-act-repeal-act-1990.md) | 1990 No 101 | 1 | 2012-08-31 |  |
+| [Ministry of Transport Act Repeal Act 1990](../act/public/1990/101-ministry-of-transport-act-repeal-act-1990.md) | 1990 No 101 | 3 | 2012-08-31 |  |
 | [Ministry of Transport Amendment Act 1971](../act/public/1971/65-ministry-of-transport-amendment-act-1971.md) | 1971 No 65 | 1 | 1971-11-27 |  |
 | [Ministry of Transport Amendment Act 1972](../act/public/1972/4-ministry-of-transport-amendment-act-1972.md) | 1972 No 4 | 1 | 1972-09-01 |  |
 | [Ministry of Transport Amendment Act 1973](../act/public/1973/6-ministry-of-transport-amendment-act-1973.md) | 1973 No 6 | 1 | 1973-07-20 |  |
@@ -1325,12 +1325,12 @@
 | [Ministry of Works Act 1943](../act/public/1943/3-ministry-of-works-act-1943.md) | 1943 No 3 | 1 | 1943-03-16 |  |
 | [Ministry of Works and Development Abolition Act 1988](../act/public/1988/42-ministry-of-works-and-development-abolition-act-1988.md) | 1988 No 42 | 3 | 2018-11-12 | yes |
 | [Minors (Court Consent to Relationships) Legislation Act 2018](../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md) | 2018 No 22 | 1 | 2018-08-13 | yes |
-| [Minors' Contracts Act 1969](../act/public/1969/41-minors-contracts-act-1969.md) | 1969 No 41 | 1 | 2017-09-01 |  |
+| [Minors' Contracts Act 1969](../act/public/1969/41-minors-contracts-act-1969.md) | 1969 No 41 | 7 | 2017-09-01 |  |
 | [Minors' Contracts Amendment Act 1970](../act/public/1970/88-minors-contracts-amendment-act-1970.md) | 1970 No 88 | 1 | 1970-11-27 |  |
 | [Minors' Contracts Amendment Act 1971](../act/public/1971/111-minors-contracts-amendment-act-1971.md) | 1971 No 111 | 1 | 1971-12-08 |  |
 | [Minors' Contracts Amendment Act 1974](../act/public/1974/107-minors-contracts-amendment-act-1974.md) | 1974 No 107 | 1 | 1974-11-08 |  |
 | [Minors' Contracts Amendment Act 1985](../act/public/1985/30-minors-contracts-amendment-act-1985.md) | 1985 No 30 | 1 | 1985-03-08 |  |
-| [Minors' Contracts Amendment Act 2005](../act/public/2005/16-minors-contracts-amendment-act-2005.md) | 2005 No 16 | 1 | 2017-09-01 |  |
+| [Minors' Contracts Amendment Act 2005](../act/public/2005/16-minors-contracts-amendment-act-2005.md) | 2005 No 16 | 3 | 2017-09-01 |  |
 | [Misuse of Drugs (Approved Laboratories and Analysts in Charge) Amendment Notice 2014](../secondary-legislation/pco-drafted/2014/22-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-amendment-notice.md) | LI 2014/22 | 1 | 2014-02-05 | yes |
 | [Misuse of Drugs (Approved Laboratories and Analysts in Charge) Amendment Notice 2017](../secondary-legislation/pco-drafted/2017/8-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-amendment-notice.md) | LI 2017/8 | 1 | 2017-01-20 | yes |
 | [Misuse of Drugs (Approved Laboratories and Analysts in Charge) Amendment Notice 2022](../secondary-legislation/pco-drafted/2022/105-misuse-of-drugs-approved-laboratories-and-analysts-in-charge-amendment-notice.md) | SL 2022/105 | 1 | 2022-04-05 | yes |
@@ -1352,7 +1352,7 @@
 | [Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order Commencement Order 2004](../secondary-legislation/pco-drafted/2004/316-misuse-of-drugs-classification-of-ephedrine-and-pseudoephedrine-order.md) | SR 2004/316 | 1 | 2007-09-04 | yes |
 | [Misuse of Drugs (Classification of Fantasy) Order 2001](../secondary-legislation/pco-drafted/2001/383-misuse-of-drugs-classification-of-fantasy-order-2001.md) | SR 2001/383 | 1 | 2002-05-31 | yes |
 | [Misuse of Drugs (Classification of Fantasy) Order Commencement Order 2002](../secondary-legislation/pco-drafted/2002/111-misuse-of-drugs-classification-of-fantasy-order-commencement-order-2002.md) | SR 2002/111 | 1 | 2007-09-03 | yes |
-| [Misuse of Drugs (Classification of Ketamine) Order 2008](../secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) | SR 2008/34 | 1 | 2011-05-12 |  |
+| [Misuse of Drugs (Classification of Ketamine) Order 2008](../secondary-legislation/pco-drafted/2008/34-misuse-of-drugs-classification-of-ketamine-order-2008.md) | SR 2008/34 | 3 | 2011-05-12 |  |
 | [Misuse of Drugs (Classification of Ketamine) Order 2009](../secondary-legislation/pco-drafted/2009/255-misuse-of-drugs-classification-of-ketamine-order-2009.md) | SR 2009/255 | 2 | 2010-12-01 | yes |
 | [Misuse of Drugs (Classification of Ketamine) Order Commencement Order 2010](../secondary-legislation/pco-drafted/2010/208-misuse-of-drugs-classification-of-ketamine-order-commencement-order-2010.md) | SR 2010/208 | 1 | 2010-07-26 | yes |
 | [Misuse of Drugs (Classification of Tapentadol) Order 2011](../secondary-legislation/pco-drafted/2011/247-misuse-of-drugs-classification-of-tapentadol-order-2011.md) | SR 2011/247 | 2 | 2012-05-01 | yes |
@@ -1363,9 +1363,9 @@
 | [Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md) | SR 2004/315 | 1 | 2007-09-04 | yes |
 | [Misuse of Drugs (Fees) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/189-misuse-of-drugs-fees-amendment-regulations-2006.md) | SR 2006/189 | 1 | 2007-09-04 | yes |
 | [Misuse of Drugs (Fentanyl and Tramadol) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/36-misuse-of-drugs-fentanyl-and-tramadol-amendment-regulations-2022.md) | SL 2022/36 | 2 | 2022-12-15 | yes |
-| [Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) | LI 2018/217 | 1 | 2026-05-28 |  |
-| [Misuse of Drugs (Industrial Hemp) Regulations 2006](../secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) | SR 2006/163 | 1 | 2026-05-28 |  |
-| [Misuse of Drugs (Industrial Hemp) Regulations Revocation Order 2026](../secondary-legislation/pco-drafted/2026/87-misuse-of-drugs-industrial-hemp-regulations-revocation-order-2026.md) | SL 2026/87 | 1 | 2026-06-28 |  |
+| [Misuse of Drugs (Industrial Hemp) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/217-misuse-of-drugs-industrial-hemp-amendment-regulations-2018.md) | LI 2018/217 | 2 | 2026-05-28 |  |
+| [Misuse of Drugs (Industrial Hemp) Regulations 2006](../secondary-legislation/pco-drafted/2006/163-misuse-of-drugs-industrial-hemp-regulations-2006.md) | SR 2006/163 | 4 | 2026-05-28 |  |
+| [Misuse of Drugs (Industrial Hemp) Regulations Revocation Order 2026](../secondary-legislation/pco-drafted/2026/87-misuse-of-drugs-industrial-hemp-regulations-revocation-order-2026.md) | SL 2026/87 | 2 | 2026-06-28 |  |
 | [Misuse of Drugs (Interception Warrants) Regulations 2003](../secondary-legislation/pco-drafted/2003/256-misuse-of-drugs-interception-warrants-regulations-2003.md) | SR 2003/256 | 2 | 2008-10-01 | yes |
 | [Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018](../act/public/2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md) | 2018 No 54 | 1 | 2018-12-17 | yes |
 | [Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md) | LI 2020/261 | 1 | 2020-09-21 | yes |
@@ -1375,12 +1375,12 @@
 | [Misuse of Drugs (Medicinal Cannabis) Regulations 2019](../secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) | LI 2019/321 | 5 | 2026-05-28 | yes |
 | [Misuse of Drugs (Presumption of Supply-Amphetamine) Order Commencement Order 2005](../secondary-legislation/pco-drafted/2005/230-misuse-of-drugs-presumption-of-supply-amphetamine-order-commencement-order-2005.md) | SR 2005/230 | 1 | 2007-09-04 | yes |
 | [Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005](../secondary-legislation/pco-drafted/2005/174-misuse-of-drugs-presumption-of-supplyamphetamine-order-2005.md) | SR 2005/174 | 1 | 2007-09-04 | yes |
-| [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2008](../secondary-legislation/pco-drafted/2008/35-misuse-of-drugs-presumption-of-supplyketamine-order-2008.md) | SR 2008/35 | 1 | 2011-05-12 |  |
+| [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2008](../secondary-legislation/pco-drafted/2008/35-misuse-of-drugs-presumption-of-supplyketamine-order-2008.md) | SR 2008/35 | 3 | 2011-05-12 |  |
 | [Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009](../secondary-legislation/pco-drafted/2009/256-misuse-of-drugs-presumption-of-supplyketamine-order-2009.md) | SR 2009/256 | 2 | 2010-12-01 | yes |
 | [Misuse of Drugs (Presumption of Supply—Ketamine) Order Commencement Order 2010](../secondary-legislation/pco-drafted/2010/209-misuse-of-drugs-presumption-of-supplyketamine-order-commencement-order-2010.md) | SR 2010/209 | 1 | 2010-07-26 | yes |
-| [Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003](../secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) | SR 2003/398 | 1 | 2014-05-12 |  |
+| [Misuse of Drugs (Prohibition of Cannabis Utensils and Methamphetamine Utensils) Notice 2003](../secondary-legislation/pco-drafted/2003/398-misuse-of-drugs-prohibition-of-cannabis-utensils-and-methamphetamine-utensils.md) | SR 2003/398 | 3 | 2014-05-12 |  |
 | [Misuse of Drugs (Pseudoephedrine) Amendment Act 2024](../act/public/2024/13-misuse-of-drugs-pseudoephedrine-amendment-act-2024.md) | 2024 No 13 | 1 | 2024-04-11 | yes |
-| [Misuse of Drugs (Restricted Substances) Regulations 2008](../secondary-legislation/pco-drafted/2008/373-misuse-of-drugs-restricted-substances-regulations-2008.md) | SR 2008/373 | 1 | 2013-07-18 |  |
+| [Misuse of Drugs (Restricted Substances) Regulations 2008](../secondary-legislation/pco-drafted/2008/373-misuse-of-drugs-restricted-substances-regulations-2008.md) | SR 2008/373 | 2 | 2013-07-18 |  |
 | [Misuse of Drugs Act 1975](../act/public/1975/116-misuse-of-drugs-act-1975.md) | 1975 No 116 | 39 | 2026-07-10 | yes |
 | [Misuse of Drugs Act Commencement Order 1977](../secondary-legislation/pco-drafted/1977/36-misuse-of-drugs-act-commencement-order-1977.md) | SR 1977/36 | 1 | 2007-09-03 | yes |
 | [Misuse of Drugs Amendment Act (No 2) 1987](../act/public/1987/193-misuse-of-drugs-amendment-act-no-2-1987.md) | 1987 No 193 | 1 | 1987-12-16 |  |
@@ -1440,7 +1440,7 @@
 | [Misuse of Drugs Order 1998](../secondary-legislation/pco-drafted/1998/351-misuse-of-drugs-order-1998.md) | SR 1998/351 | 1 | 1998-11-19 | yes |
 | [Misuse of Drugs Regulations 1977](../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) | SR 1977/37 | 23 | 2026-10-01 | yes |
 | [Moa Flat School Reserve Act 1876](../act/public/1876/34-moa-flat-school-reserve-act-1876.md) | 1876 No 34 | 1 | 1876-10-14 |  |
-| [Modern Apprenticeship Training Act 2000](../act/public/2000/94-modern-apprenticeship-training-act-2000.md) | 2000 No 94 | 1 | 2014-04-23 |  |
+| [Modern Apprenticeship Training Act 2000](../act/public/2000/94-modern-apprenticeship-training-act-2000.md) | 2000 No 94 | 4 | 2014-04-23 |  |
 | [Moeraki Harbour Board Act 1875](../act/public/1875/64-moeraki-harbour-board-act-1875.md) | 1875 No 64 | 1 | 1875-10-21 |  |
 | [Mohaka and Waikare District Act 1870](../act/public/1870/60-mohaka-and-waikare-district-act-1870.md) | 1870 No 60 | 1 | 1870-09-12 |  |
 | [Mokau Harbour Act 1940](../act/local/1940/5-mokau-harbour-act-1940.md) | 1940 No 5 | 1 | 1940-12-06 |  |
@@ -1450,7 +1450,7 @@
 | [Mokau-Mohakatino Act 1888](../act/local/1888/7-mokau-mohakatino-act-1888.md) | 1888 No 7 | 1 | 1888-08-30 |  |
 | [Mokomoko (Restoration of Character, Mana, and Reputation) Act 2013](../act/public/2013/150-mokomoko-restoration-of-character-mana-and-reputation-act-2013.md) | 2013 No 150 | 1 | 2013-12-17 | yes |
 | [Mokoreta Cemetery Reserve Act 1893](../act/local/1893/13-mokoreta-cemetery-reserve-act-1893.md) | 1893 No 13 | 1 | 1893-09-27 |  |
-| [Molyneux Gold Dredging Company (Claims Amalgamation) Act 1936](../act/private/1936/5-molyneux-gold-dredging-company-claims-amalgamation-act-1936.md) | 1936 No 5 | 1 | 1936-06-12 | yes |
+| [Molyneux Gold Dredging Company (Claims Amalgamation) Act 1936](../act/private/1936/5-molyneux-gold-dredging-company-claims-amalgamation-act-1936.md) | 1936 No 5 | 2 | 1936-06-12 | yes |
 | [Monetary and Economic Council Act 1961](../act/public/1961/12-monetary-and-economic-council-act-1961.md) | 1961 No 12 | 1 | 1961-09-29 |  |
 | [Money-lenders Act 1901](../act/public/1901/28-money-lenders-act-1901.md) | 1901 No 28 | 1 | 1901-10-29 |  |
 | [Money-lenders Act 1908](../act/public/1908/121-money-lenders-act-1908.md) | 1908 No 121 | 1 | 1908-08-04 |  |
@@ -1465,7 +1465,7 @@
 | [Monopoly Prevention Amendment Act 1912](../act/public/1912/51-monopoly-prevention-amendment-act-1912.md) | 1912 No 51 | 1 | 1912-11-07 |  |
 | [Monopoly Prevention Amendment Act 1913](../act/public/1913/73-monopoly-prevention-amendment-act-1913.md) | 1913 No 73 | 1 | 1913-12-15 |  |
 | [Moriori Claims Settlement Act 2021](../act/public/2021/49-moriori-claims-settlement-act-2021.md) | 2021 No 49 | 1 | 2021-11-25 | yes |
-| [Morris Divorce and Marriage Validation Act 1943](../act/private/1943/2-morris-divorce-and-marriage-validation-act-1943.md) | 1943 No 2 | 1 | 1943-08-27 | yes |
+| [Morris Divorce and Marriage Validation Act 1943](../act/private/1943/2-morris-divorce-and-marriage-validation-act-1943.md) | 1943 No 2 | 2 | 1943-08-27 | yes |
 | [Mortgage Corporation of New Zealand Act 1934-35](../act/public/1934/42-mortgage-corporation-of-new-zealand-act-1934-35.md) | 1934 No 42 | 1 | 1935-04-05 |  |
 | [Mortgage Corporation of New Zealand Amendment Act 1935](../act/public/1935/24-mortgage-corporation-of-new-zealand-amendment-act-1935.md) | 1935 No 24 | 1 | 1935-10-26 |  |
 | [Mortgage Debentures Act 1885](../act/public/1885/51-mortgage-debentures-act-1885.md) | 1885 No 51 | 1 | 1885-09-22 |  |
@@ -1481,9 +1481,9 @@
 | [Mortgages Final Extension Act 1924](../act/public/1924/25-mortgages-final-extension-act-1924.md) | 1924 No 25 | 1 | 1924-10-24 |  |
 | [Mortgages of Land Act 1901](../act/public/1901/20-mortgages-of-land-act-1901.md) | 1901 No 20 | 1 | 1901-10-16 |  |
 | [Mortgages of Stock Registration Act 1868](../act/public/1868/11-mortgages-of-stock-registration-act-1868.md) | 1868 No 11 | 1 | 1868-09-30 |  |
-| [Mortgagors and Lessees Rehabilitation Act 1936](../act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) | 1936 No 33 | 1 | 2017-06-03 |  |
-| [Mortgagors and Lessees Rehabilitation Amendment Act 1937](../act/public/1937/30-mortgagors-and-lessees-rehabilitation-amendment-act-1937.md) | 1937 No 30 | 1 | 2017-06-03 |  |
-| [Mortgagors and Lessees Rehabilitation Amendment Act 1961](../act/public/1961/91-mortgagors-and-lessees-rehabilitation-amendment-act-1961.md) | 1961 No 91 | 1 | 2017-06-03 |  |
+| [Mortgagors and Lessees Rehabilitation Act 1936](../act/public/1936/33-mortgagors-and-lessees-rehabilitation-act-1936.md) | 1936 No 33 | 4 | 2017-06-03 |  |
+| [Mortgagors and Lessees Rehabilitation Amendment Act 1937](../act/public/1937/30-mortgagors-and-lessees-rehabilitation-amendment-act-1937.md) | 1937 No 30 | 3 | 2017-06-03 |  |
+| [Mortgagors and Lessees Rehabilitation Amendment Act 1961](../act/public/1961/91-mortgagors-and-lessees-rehabilitation-amendment-act-1961.md) | 1961 No 91 | 3 | 2017-06-03 |  |
 | [Mortgagors and Tenants Further Relief Act 1932](../act/public/1932/17-mortgagors-and-tenants-further-relief-act-1932.md) | 1932 No 17 | 1 | 1932-12-01 |  |
 | [Mortgagors and Tenants Relief Act 1932](../act/public/1932/1-mortgagors-and-tenants-relief-act-1932.md) | 1932 No 1 | 1 | 1932-03-31 |  |
 | [Mortgagors and Tenants Relief Act 1933](../act/public/1933/34-mortgagors-and-tenants-relief-act-1933.md) | 1933 No 34 | 1 | 1933-12-22 |  |
@@ -1493,8 +1493,8 @@
 | [Mosgiel Borough Empowering Act 1911](../act/local/1911/15-mosgiel-borough-empowering-act-1911.md) | 1911 No 15 | 1 | 1911-10-21 |  |
 | [Mosgiel Borough Empowering Act 1922](../act/local/1922/19-mosgiel-borough-empowering-act-1922.md) | 1922 No 19 | 1 | 1922-10-28 |  |
 | [Mosgiel Borough Empowering Act 1926](../act/local/1926/6-mosgiel-borough-empowering-act-1926.md) | 1926 No 6 | 1 | 1926-08-31 |  |
-| [Mosgiel Waterworks (Taieri River Supply) Act 1963](../act/local/1963/3-mosgiel-waterworks-taieri-river-supply-act-1963.md) | 1963 No 3 | 1 | 1997-07-01 | yes |
-| [Motor Launch Regulations (Lake Tikitapu) Modification Notice 1962](../secondary-legislation/pco-drafted/1962/203-motor-launch-regulations-lake-tikitapu-modification-notice-1962.md) | SR 1962/203 | 1 | 2008-11-06 |  |
+| [Mosgiel Waterworks (Taieri River Supply) Act 1963](../act/local/1963/3-mosgiel-waterworks-taieri-river-supply-act-1963.md) | 1963 No 3 | 2 | 1997-07-01 | yes |
+| [Motor Launch Regulations (Lake Tikitapu) Modification Notice 1962](../secondary-legislation/pco-drafted/1962/203-motor-launch-regulations-lake-tikitapu-modification-notice-1962.md) | SR 1962/203 | 2 | 2008-11-06 |  |
 | [Motor Registration Act 1905](../act/public/1905/8-motor-registration-act-1905.md) | 1905 No 8 | 1 | 1905-08-30 |  |
 | [Motor Regulation Act 1906](../act/public/1906/32-motor-regulation-act-1906.md) | 1906 No 32 | 1 | 1906-10-29 |  |
 | [Motor Regulation Act 1908](../act/public/1908/123-motor-regulation-act-1908.md) | 1908 No 123 | 1 | 1908-08-04 |  |
@@ -1524,7 +1524,7 @@
 | [Motor Vehicle Dealers Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/192-motor-vehicle-dealers-amendment-act-commencement-order-1994.md) | SR 1994/192 | 1 | 2007-09-03 | yes |
 | [Motor Vehicle Dealers Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/261-motor-vehicle-dealers-amendment-regulations-1999.md) | SR 1999/261 | 1 | 2003-12-15 |  |
 | [Motor Vehicle Dealers Regulations 1980](../secondary-legislation/pco-drafted/1980/33-motor-vehicle-dealers-regulations-1980.md) | SR 1980/33 | 1 | 2003-12-15 |  |
-| [Motor Vehicle Sales (Abolition of Motor Vehicle Dealers Licensing Board) Order 2004](../secondary-legislation/pco-drafted/2004/409-motor-vehicle-sales-abolition-of-motor-vehicle-dealers-licensing-board-order.md) | SR 2004/409 | 1 | 2019-10-24 |  |
+| [Motor Vehicle Sales (Abolition of Motor Vehicle Dealers Licensing Board) Order 2004](../secondary-legislation/pco-drafted/2004/409-motor-vehicle-sales-abolition-of-motor-vehicle-dealers-licensing-board-order.md) | SR 2004/409 | 2 | 2019-10-24 |  |
 | [Motor Vehicle Sales (Fees) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md) | SR 2013/220 | 1 | 2013-05-20 | yes |
 | [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/190-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-amendment.md) | SL 2022/190 | 1 | 2022-06-13 | yes |
 | [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Regulations 2003](../secondary-legislation/pco-drafted/2003/328-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-regulations.md) | SR 2003/328 | 2 | 2022-08-01 | yes |
@@ -1539,7 +1539,7 @@
 | [Motor Vehicle Sales Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/106-motor-vehicle-sales-amendment-regulations-2025.md) | SL 2025/106 | 1 | 2025-05-19 | yes |
 | [Motor Vehicle Sales Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/115-motor-vehicle-sales-amendment-regulations-2026.md) | SL 2026/115 | 1 | 2026-05-18 | yes |
 | [Motor Vehicle Sales Regulations 2003](../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) | SR 2003/327 | 12 | 2026-07-01 | yes |
-| [Motor Vehicle Securities (Fees) Regulations 2001](../secondary-legislation/pco-drafted/2001/362-motor-vehicle-securities-fees-regulations-2001.md) | SR 2001/362 | 1 | 2008-11-06 |  |
+| [Motor Vehicle Securities (Fees) Regulations 2001](../secondary-legislation/pco-drafted/2001/362-motor-vehicle-securities-fees-regulations-2001.md) | SR 2001/362 | 2 | 2008-11-06 |  |
 | [Motor Vehicle Securities Act 1989](../act/public/1989/14-motor-vehicle-securities-act-1989.md) | 1989 No 14 | 1 | 1989-04-17 |  |
 | [Motor Vehicle Securities Amendment Act (No. 2) 1994](../act/public/1994/154-motor-vehicle-securities-amendment-act-no-2-1994.md) | 1994 No 154 | 1 | 1994-12-15 |  |
 | [Motor Vehicle Securities Amendment Act 1989](../act/public/1989/125-motor-vehicle-securities-amendment-act-1989.md) | 1989 No 125 | 1 | 1989-12-12 |  |
@@ -1565,18 +1565,18 @@
 | [Motueka Borough Reclamation Act 1977](../act/local/1977/13-motueka-borough-reclamation-act-1977.md) | 1977 No 13 | 1 | 1977-12-16 |  |
 | [Motueka Harbour Board Act 1905](../act/local/1905/38-motueka-harbour-board-act-1905.md) | 1905 No 38 | 1 | 1905-10-27 |  |
 | [Motueka Harbour Board Amendment Act 1936](../act/local/1936/12-motueka-harbour-board-amendment-act-1936.md) | 1936 No 12 | 1 | 1936-10-29 |  |
-| [Mount Albert Licensing Trust Dissolution Act 1986](../act/public/1986/9-mount-albert-licensing-trust-dissolution-act-1986.md) | 1986 No 9 | 1 | 2017-06-03 |  |
+| [Mount Albert Licensing Trust Dissolution Act 1986](../act/public/1986/9-mount-albert-licensing-trust-dissolution-act-1986.md) | 1986 No 9 | 3 | 2017-06-03 |  |
 | [Mount Aspiring National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/66-mount-aspiring-national-park-bylaws-1981.md) | SR 1981/66 | 2 | 2013-07-01 | yes |
 | [Mount Cook National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | SR 1981/67 | 2 | 2013-07-01 | yes |
 | [Mount Cook Reserve Sale Act 1878](../act/local/1878/36-mount-cook-reserve-sale-act-1878.md) | 1878 No 36 | 2 | 2007-09-03 | yes |
 | [Mount Cook Road District Act 1877](../act/local/1877/59-mount-cook-road-district-act-1877.md) | 1877 No 59 | 1 | 1877-11-29 |  |
-| [Mount Egmont Vesting Act 1978](../act/public/1978/38-mount-egmont-vesting-act-1978.md) | 1978 No 38 | 1 | 2025-02-02 |  |
+| [Mount Egmont Vesting Act 1978](../act/public/1978/38-mount-egmont-vesting-act-1978.md) | 1978 No 38 | 3 | 2025-02-02 |  |
 | [Mount Herbert County Act 1902](../act/local/1902/27-mount-herbert-county-act-1902.md) | 1902 No 27 | 1 | 1902-10-02 |  |
 | [Mount Herbert County Council (Lump Sum Contributions) Empowering Act 1987](../act/local/1987/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) | 1987 No 8 | 1 | 1987-12-16 |  |
 | [Mount Ida Water-race Act 1892](../act/local/1892/14-mount-ida-water-race-act-1892.md) | 1892 No 14 | 1 | 1892-10-01 |  |
 | [Mount Ida Water-race Trust Act 1878](../act/local/1878/13-mount-ida-water-race-trust-act-1878.md) | 1878 No 13 | 1 | 1878-10-29 |  |
-| [Mount Maunganui Borough Reclamation and Empowering Act 1975](../act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) | 1975 No 11 | 1 | 2012-11-14 |  |
-| [Mount Maunganui Borough Reclamation and Empowering Act Repeal Act 2012](../act/local/2012/3-mount-maunganui-borough-reclamation-and-empowering-act-repeal-act-2012.md) | 2012 No 3 | 1 | 2012-12-12 |  |
+| [Mount Maunganui Borough Reclamation and Empowering Act 1975](../act/local/1975/11-mount-maunganui-borough-reclamation-and-empowering-act-1975.md) | 1975 No 11 | 3 | 2012-11-14 |  |
+| [Mount Maunganui Borough Reclamation and Empowering Act Repeal Act 2012](../act/local/2012/3-mount-maunganui-borough-reclamation-and-empowering-act-repeal-act-2012.md) | 2012 No 3 | 2 | 2012-12-12 |  |
 | [Mount Smart Regional Recreation Centre Act 1985](../act/local/1985/10-mount-smart-regional-recreation-centre-act-1985.md) | 1985 No 10 | 3 | 2010-11-01 | yes |
 | [Mount Somers Road Board Empowering Act 1888](../act/local/1888/17-mount-somers-road-board-empowering-act-1888.md) | 1888 No 17 | 1 | 1888-08-28 |  |
 | [Mount St. John Reserve Act 1894](../act/local/1894/13-mount-st-john-reserve-act-1894.md) | 1894 No 13 | 1 | 1894-09-08 |  |
@@ -1590,7 +1590,7 @@
 | [Municipal Association Amendment Act 1976](../act/public/1976/103-municipal-association-amendment-act-1976.md) | 1976 No 103 | 1 | 1976-12-09 |  |
 | [Municipal Association Amendment Act 1980](../act/public/1980/123-municipal-association-amendment-act-1980.md) | 1980 No 123 | 1 | 1980-12-22 |  |
 | [Municipal Corporation Reserves Ordinance 1868 (C)](../act/provincial/1868/6-municipal-corporation-reserves-ordinance-1868-c.md) | 1868 No 6 | 1 | 2007-09-03 | yes |
-| [Municipal Corporations (Housing Loans) Order 1967](../secondary-legislation/pco-drafted/1967/56-municipal-corporations-housing-loans-order-1967.md) | SR 1967/56 | 1 | 2008-11-06 |  |
+| [Municipal Corporations (Housing Loans) Order 1967](../secondary-legislation/pco-drafted/1967/56-municipal-corporations-housing-loans-order-1967.md) | SR 1967/56 | 2 | 2008-11-06 |  |
 | [Municipal Corporations Act 1842](../act/public/1842/6-municipal-corporations-act-1842.md) | 1842 No 6 | 1 | 1842-01-18 |  |
 | [Municipal Corporations Act 1844](../act/public/1844/12-municipal-corporations-act-1844.md) | 1844 No 12 | 1 | 1844-07-09 |  |
 | [Municipal Corporations Act 1867](../act/public/1867/24-municipal-corporations-act-1867.md) | 1867 No 24 | 1 | 1867-10-10 |  |
@@ -1652,8 +1652,8 @@
 | [Municipal Corporations Amendment Act 1975](../act/public/1975/2-municipal-corporations-amendment-act-1975.md) | 1975 No 2 | 1 | 1975-06-04 |  |
 | [Municipal Corporations Amendment Act 1976](../act/public/1976/57-municipal-corporations-amendment-act-1976.md) | 1976 No 57 | 1 | 1976-11-25 |  |
 | [Municipal Corporations Amendment Act 1977](../act/public/1977/129-municipal-corporations-amendment-act-1977.md) | 1977 No 129 | 1 | 1977-12-23 |  |
-| [Municipal Corporations Amendment Act Commencement Order 1977](../secondary-legislation/pco-drafted/1977/307-municipal-corporations-amendment-act-commencement-order-1977.md) | SR 1977/307 | 1 | 2008-11-06 |  |
-| [Municipal Corporations Regulations 1956](../secondary-legislation/pco-drafted/1956/112-municipal-corporations-regulations-1956.md) | SR 1956/112 | 1 | 2008-11-06 |  |
+| [Municipal Corporations Amendment Act Commencement Order 1977](../secondary-legislation/pco-drafted/1977/307-municipal-corporations-amendment-act-commencement-order-1977.md) | SR 1977/307 | 2 | 2008-11-06 |  |
+| [Municipal Corporations Regulations 1956](../secondary-legislation/pco-drafted/1956/112-municipal-corporations-regulations-1956.md) | SR 1956/112 | 2 | 2008-11-06 |  |
 | [Municipal Corporations Waterworks Act 1872](../act/public/1872/54-municipal-corporations-waterworks-act-1872.md) | 1872 No 54 | 1 | 1872-10-25 |  |
 | [Municipal Corporations Waterworks Act Amendment Act 1873](../act/public/1873/5-municipal-corporations-waterworks-act-amendment-act-1873.md) | 1873 No 5 | 1 | 1873-08-19 |  |
 | [Municipal Councils Reserves Ordinance 1862 (C)](../act/provincial/1862/14-municipal-councils-reserves-ordinance-1862-c.md) | 1862 No 14 | 1 | 2007-09-03 | yes |
@@ -1661,7 +1661,7 @@
 | [Municipal Franchise Reform Act 1898](../act/public/1898/10-municipal-franchise-reform-act-1898.md) | 1898 No 10 | 1 | 1898-10-15 |  |
 | [Municipal Franchise Reform Extension Act 1899](../act/public/1899/3-municipal-franchise-reform-extension-act-1899.md) | 1899 No 3 | 1 | 1899-08-26 |  |
 | [Municipal Franchise Reform Extension Act 1899 Amendment Act 1899](../act/public/1899/23-municipal-franchise-reform-extension-act-1899-amendment-act-1899.md) | 1899 No 23 | 1 | 1899-10-23 |  |
-| [Municipal Insurance Act 1960](../act/public/1960/29-municipal-insurance-act-1960.md) | 1960 No 29 | 1 | 2017-06-03 |  |
+| [Municipal Insurance Act 1960](../act/public/1960/29-municipal-insurance-act-1960.md) | 1960 No 29 | 3 | 2017-06-03 |  |
 | [Municipal Insurance Amendment Act 1965](../act/public/1965/97-municipal-insurance-amendment-act-1965.md) | 1965 No 97 | 1 | 1965-10-27 |  |
 | [Municipal Insurance Amendment Act 1966](../act/public/1966/76-municipal-insurance-amendment-act-1966.md) | 1966 No 76 | 1 | 1966-10-20 |  |
 | [Municipal Insurance Amendment Act 1967](../act/public/1967/96-municipal-insurance-amendment-act-1967.md) | 1967 No 96 | 1 | 1967-11-23 |  |
@@ -1714,7 +1714,7 @@
 | [Mutual Fire Insurance Amendment Act 1913](../act/public/1913/39-mutual-fire-insurance-amendment-act-1913.md) | 1913 No 39 | 1 | 1913-12-04 |  |
 | [Mutual Fire Insurance Amendment Act 1925](../act/public/1925/29-mutual-fire-insurance-amendment-act-1925.md) | 1925 No 29 | 1 | 1925-09-29 |  |
 | [Mutual Fire Insurance Amendment Act 1934](../act/public/1934/9-mutual-fire-insurance-amendment-act-1934.md) | 1934 No 9 | 1 | 1934-08-24 |  |
-| [Mutual Insurance Act 1955](../act/public/1955/23-mutual-insurance-act-1955.md) | 1955 No 23 | 1 | 2012-03-07 |  |
+| [Mutual Insurance Act 1955](../act/public/1955/23-mutual-insurance-act-1955.md) | 1955 No 23 | 4 | 2012-03-07 |  |
 | [Mutual Insurance Amendment Act 1963](../act/public/1963/103-mutual-insurance-amendment-act-1963.md) | 1963 No 103 | 1 | 1963-10-23 |  |
 | [Mutual Insurance Amendment Act 1964](../act/public/1964/14-mutual-insurance-amendment-act-1964.md) | 1964 No 14 | 1 | 1964-10-16 |  |
 | [Mutual Insurance Amendment Act 1968](../act/public/1968/96-mutual-insurance-amendment-act-1968.md) | 1968 No 96 | 1 | 1968-12-13 |  |
@@ -1723,4 +1723,4 @@
 | [Mutual Insurance Amendment Act 1978](../act/public/1978/113-mutual-insurance-amendment-act-1978.md) | 1978 No 113 | 1 | 1978-10-19 |  |
 | [Mutual Insurance Amendment Act 1982](../act/public/1982/30-mutual-insurance-amendment-act-1982.md) | 1982 No 30 | 1 | 1982-10-21 |  |
 | [Mutual Insurance Amendment Act 1986](../act/public/1986/104-mutual-insurance-amendment-act-1986.md) | 1986 No 104 | 1 | 1986-11-06 |  |
-| [Mutual Insurance Regulations 1956](../secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) | SR 1956/69 | 1 | 2012-03-07 |  |
+| [Mutual Insurance Regulations 1956](../secondary-legislation/pco-drafted/1956/69-mutual-insurance-regulations-1956.md) | SR 1956/69 | 3 | 2012-03-07 |  |

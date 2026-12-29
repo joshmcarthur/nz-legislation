@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1c88f2d1bbc54b5fa1fe4392c5ef229c8a7fb19/secondary-legislation/pco-drafted/2014/360-building-amendment-act-2013-commencement-order-2014.md) | first version |  |
+| 1 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08798c648ea5eee857d5ac2233b68658608850b4/secondary-legislation/pco-drafted/2014/360-building-amendment-act-2013-commencement-order-2014.md) | first version |  |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/843a497e242a6b2c2cbbebfdf4386eb7a84ae57f/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/843a497e242a6b2c2cbbebfdf4386eb7a84ae57f) |  |
-| 25 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d5b80c54f97e5af2fd60ce87d777696fc02a0c1/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/249378342fe3d31c662f0807ab36df0de7b8acff..6042a55bb512bd34f73e84a21718678f3bc7afd3) |
+| 25 October 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3829439f1e131983500fcefc28988695f3bdb77d/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3829439f1e131983500fcefc28988695f3bdb77d) |  |
+| 25 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f5d355f148680704863099fba329767215466ef/act/public/2018/41-trans-pacific-partnership-agreement-cptpp-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d387fc0d4f7857c995cc6259f3e18407e7918aa9..381aaee2192de3fc903a366934c968b7cbfa623c) |
 
 ## What this law changed (1)
 
-- 26 October 2018: [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fdc7b035267b23c1f7ca42d54ff84dd506c5d80))
+- 26 October 2018: [Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018](../../../act/public/2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4fe2771ead318613eec3cb3691e43b1240ca253))

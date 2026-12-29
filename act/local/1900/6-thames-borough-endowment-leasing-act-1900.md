@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd91f83ada7b4f9bda342d0b696ccfb7eedc3a9f/act/local/1900/6-thames-borough-endowment-leasing-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd91f83ada7b4f9bda342d0b696ccfb7eedc3a9f) |  |
-| 16 August 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7b402cdbee62bee6f41c8e572326634018350b5/act/local/1900/6-thames-borough-endowment-leasing-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d1d9c44a08cb4ef929884c9f234f6f50087e9c01..cebacecc3e45e1958a3b251a9b94e0496a933c5b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a245593b6ce10c662eef4a71e72bee1821befa5d/act/local/1900/6-thames-borough-endowment-leasing-act-1900.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a245593b6ce10c662eef4a71e72bee1821befa5d) |  |
+| 16 August 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b49328ca47b8e1b658aa370d1219534cb57ca97/act/local/1900/6-thames-borough-endowment-leasing-act-1900.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6fa21871f7421b80f39a32116f1e54464ad45803..cc6de7a1b0a4760158c3b84bc6736f9f0d7643df) |

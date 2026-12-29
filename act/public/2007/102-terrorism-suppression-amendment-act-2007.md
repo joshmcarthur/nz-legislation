@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e074170d436586c9c1e31c8756a028f6e01a3a78/act/public/2007/102-terrorism-suppression-amendment-act-2007.md) | first version |  |
+| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1898fb194aa82cea7ee2ede7a6346c7e9d440f38/act/public/2007/102-terrorism-suppression-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (5)
 
-- 20 November 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d5aefa8cd255f260c926aa7d543bf3c266a7e9b))
-- 20 November 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de891e8265c4529459c732f63fa5fe2d7b06789b))
-- 20 November 2007: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280db6da798ed9d2dfe2c929a416bfe971174136))
-- 20 November 2007: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ffeb8bbf44c4526d59afbb54de9be81c27f34973))
-- 20 November 2007: [Terrorism Suppression Amendment Act 2005](../../../act/public/2005/83-terrorism-suppression-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f50884058475648ad229f01960238ea6531dd9c))
+- 20 November 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad9cb9c5fa027d83fb7770e9db20eb5f220a4e3f))
+- 20 November 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1d243aa88f66baf9aab071add08fbc061ccf1091))
+- 20 November 2007: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e84e879e29cf5266da90fe9c15584a28a608bf32))
+- 20 November 2007: [Charities Act 2005](../../../act/public/2005/39-charities-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62c753593eb7afbd1872b7421308762507bdcd08))
+- 20 November 2007: [Terrorism Suppression Amendment Act 2005](../../../act/public/2005/83-terrorism-suppression-amendment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/775122f3ce172bcbf2b535ff5a6b9e31d2cc171c))

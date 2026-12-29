@@ -1,11 +1,12 @@
 # Financial Reporting Act (Overseas Issuers) Exemption Amendment Notice 2012
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/56ecea586831a60898a634f52ef6b1c35ab45055/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/362/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6a66c5a21a88bef64d7ee3d491221a91ea5e4ed0/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/362/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2012/362** · Ended on 29 March 2013. Not on `main` · Financial Markets Authority
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56ecea586831a60898a634f52ef6b1c35ab45055/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) | first version |  |
+| 29 March 2013 | [Financial Reporting Act (Overseas Issuers) Exemption Notice 2013](../../../secondary-legislation/pco-drafted/2013/62-financial-reporting-act-overseas-issuers-exemption-notice-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a66c5a21a88bef64d7ee3d491221a91ea5e4ed0/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/66b1cf65b303d7da408c411c1054e7b6f251a527) |  |
+| 10 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2850ecf60ee1d4f7ba7641d13628ddd75345e748/secondary-legislation/pco-drafted/2012/362-financial-reporting-act-overseas-issuers-exemption-amendment-notice-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/288ddf75031f4f12aded851521147f35ab840e65..6a66c5a21a88bef64d7ee3d491221a91ea5e4ed0) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a92740db9b37cf52fba99982c9ccd15bb0dcba55/secondary-legislation/pco-drafted/2004/470-traffic-amendment-regulations-no-4-2004.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/956e3b1bdca567860dc86993b2a71bd484f23fe6/secondary-legislation/pco-drafted/2004/470-traffic-amendment-regulations-no-4-2004.md) | first version |  |

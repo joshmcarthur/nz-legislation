@@ -5,21 +5,21 @@
 | Title | Number | Versions | Latest | On main |
 | --- | --- | --- | --- | --- |
 | [Annual Reporting and Audit Time Frames Extensions Legislation Act 2021](../act/public/2021/29-annual-reporting-and-audit-time-frames-extensions-legislation-act-2021.md) | 2021 No 29 | 1 | 2021-07-12 | yes |
-| [Appropriation (2020/21 Confirmation and Validation) Act 2022](../act/public/2022/17-appropriation-2020-21-confirmation-and-validation-act-2022.md) | 2022 No 17 | 1 | 2022-09-22 |  |
-| [Appropriation (2021/22 Confirmation and Validation) Act 2023](../act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) | 2023 No 19 | 1 | 2023-08-25 |  |
-| [Appropriation (2021/22 Estimates) Act 2021](../act/public/2021/34-appropriation-2021-22-estimates-act-2021.md) | 2021 No 34 | 1 | 2022-09-22 |  |
-| [Appropriation (2021/22 Supplementary Estimates) Act 2022](../act/public/2022/33-appropriation-2021-22-supplementary-estimates-act-2022.md) | 2022 No 33 | 1 | 2022-09-22 |  |
-| [Appropriation (2022/23 Confirmation and Validation) Act 2024](../act/public/2024/14-appropriation-2022-23-confirmation-and-validation-act-2024.md) | 2024 No 14 | 1 | 2024-10-01 |  |
-| [Appropriation (2022/23 Estimates) Act 2022](../act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) | 2022 No 47 | 1 | 2023-08-25 |  |
-| [Appropriation (2022/23 Supplementary Estimates) Act 2023](../act/public/2023/32-appropriation-2022-23-supplementary-estimates-act-2023.md) | 2023 No 32 | 1 | 2023-08-25 |  |
-| [Appropriation (2023/24 Confirmation and Validation) Act 2025](../act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) | 2025 No 23 | 1 | 2025-09-18 |  |
-| [Appropriation (2023/24 Estimates) Act 2023](../act/public/2023/50-appropriation-2023-24-estimates-act-2023.md) | 2023 No 50 | 1 | 2024-10-01 |  |
-| [Appropriation (2023/24 Supplementary Estimates) Act 2024](../act/public/2024/22-appropriation-2023-24-supplementary-estimates-act-2024.md) | 2024 No 22 | 1 | 2024-10-01 |  |
-| [Appropriation (2024/25 Confirmation and Validation) Act 2026](../act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | 2026 No 13 | 1 | 2026-09-12 |  |
-| [Appropriation (2024/25 Estimates) Act 2024](../act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) | 2024 No 38 | 1 | 2025-09-18 |  |
-| [Appropriation (2024/25 Supplementary Estimates) Act 2025](../act/public/2025/28-appropriation-2024-25-supplementary-estimates-act-2025.md) | 2025 No 28 | 1 | 2025-09-18 |  |
-| [Appropriation (2025/26 Estimates) Act 2025](../act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) | 2025 No 47 | 1 | 2026-09-12 |  |
-| [Appropriation (2025/26 Supplementary Estimates) Act 2026](../act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) | 2026 No 33 | 1 | 2026-09-12 |  |
+| [Appropriation (2020/21 Confirmation and Validation) Act 2022](../act/public/2022/17-appropriation-2020-21-confirmation-and-validation-act-2022.md) | 2022 No 17 | 2 | 2022-09-22 |  |
+| [Appropriation (2021/22 Confirmation and Validation) Act 2023](../act/public/2023/19-appropriation-2021-22-confirmation-and-validation-act-2023.md) | 2023 No 19 | 2 | 2023-08-25 |  |
+| [Appropriation (2021/22 Estimates) Act 2021](../act/public/2021/34-appropriation-2021-22-estimates-act-2021.md) | 2021 No 34 | 2 | 2022-09-22 |  |
+| [Appropriation (2021/22 Supplementary Estimates) Act 2022](../act/public/2022/33-appropriation-2021-22-supplementary-estimates-act-2022.md) | 2022 No 33 | 2 | 2022-09-22 |  |
+| [Appropriation (2022/23 Confirmation and Validation) Act 2024](../act/public/2024/14-appropriation-2022-23-confirmation-and-validation-act-2024.md) | 2024 No 14 | 2 | 2024-10-01 |  |
+| [Appropriation (2022/23 Estimates) Act 2022](../act/public/2022/47-appropriation-2022-23-estimates-act-2022.md) | 2022 No 47 | 2 | 2023-08-25 |  |
+| [Appropriation (2022/23 Supplementary Estimates) Act 2023](../act/public/2023/32-appropriation-2022-23-supplementary-estimates-act-2023.md) | 2023 No 32 | 2 | 2023-08-25 |  |
+| [Appropriation (2023/24 Confirmation and Validation) Act 2025](../act/public/2025/23-appropriation-2023-24-confirmation-and-validation-act-2025.md) | 2025 No 23 | 3 | 2025-09-18 |  |
+| [Appropriation (2023/24 Estimates) Act 2023](../act/public/2023/50-appropriation-2023-24-estimates-act-2023.md) | 2023 No 50 | 2 | 2024-10-01 |  |
+| [Appropriation (2023/24 Supplementary Estimates) Act 2024](../act/public/2024/22-appropriation-2023-24-supplementary-estimates-act-2024.md) | 2024 No 22 | 2 | 2024-10-01 |  |
+| [Appropriation (2024/25 Confirmation and Validation) Act 2026](../act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) | 2026 No 13 | 3 | 2026-09-12 |  |
+| [Appropriation (2024/25 Estimates) Act 2024](../act/public/2024/38-appropriation-2024-25-estimates-act-2024.md) | 2024 No 38 | 2 | 2025-09-18 |  |
+| [Appropriation (2024/25 Supplementary Estimates) Act 2025](../act/public/2025/28-appropriation-2024-25-supplementary-estimates-act-2025.md) | 2025 No 28 | 3 | 2025-09-18 |  |
+| [Appropriation (2025/26 Estimates) Act 2025](../act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) | 2025 No 47 | 3 | 2026-09-12 |  |
+| [Appropriation (2025/26 Supplementary Estimates) Act 2026](../act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) | 2026 No 33 | 3 | 2026-09-12 |  |
 | [Appropriation (2026/27 Estimates) Act 2026](../act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | 2026 No 60 | 2 | 2026-09-11 | yes |
 | [Australia and New Zealand Banking Group Act Commencement Order 1970](../secondary-legislation/pco-drafted/1970/186-australia-and-new-zealand-banking-group-act-commencement-order-1970.md) | SR 1970/186 | 1 | 2007-09-03 | yes |
 | [Bank of New Zealand Act 1988](../act/public/1988/172-bank-of-new-zealand-act-1988.md) | 1988 No 172 | 5 | 2021-10-28 | yes |
@@ -32,7 +32,7 @@
 | [Coinage (National Parks Centennial Dollar) Regulations 1987](../secondary-legislation/pco-drafted/1987/256-coinage-national-parks-centennial-dollar-regulations-1987.md) | SR 1987/256 | 1 | 1990-02-01 |  |
 | [Coinage (Royal Visit Commemorative Dollar) Regulations 1986](../secondary-legislation/pco-drafted/1986/22-coinage-royal-visit-commemorative-dollar-regulations-1986.md) | SR 1986/22 | 1 | 1990-02-01 |  |
 | [Coinage (Yellow-eyed Penguin Dollar) Regulations 1988](../secondary-legislation/pco-drafted/1988/219-coinage-yellow-eyed-penguin-dollar-regulations-1988.md) | SR 1988/219 | 1 | 1990-02-01 |  |
-| [Coinage Proclamation 1968](../secondary-legislation/pco-drafted/1968/85-coinage-proclamation-1968.md) | SR 1968/85 | 1 | 2011-05-12 |  |
+| [Coinage Proclamation 1968](../secondary-legislation/pco-drafted/1968/85-coinage-proclamation-1968.md) | SR 1968/85 | 2 | 2011-05-12 |  |
 | [Cook Islands Sterling Area Currency and Securities Exemption Notice 1957](../secondary-legislation/pco-drafted/1957/236-cook-islands-sterling-area-currency-and-securities-exemption-notice-1957.md) | SR 1957/236 | 1 | 1957-11-01 | yes |
 | [Crown Entities (Auckland Light Rail Limited) Order 2022](../secondary-legislation/pco-drafted/2022/271-crown-entities-auckland-light-rail-limited-order-2022.md) | SL 2022/271 | 1 | 2022-10-03 | yes |
 | [Crown Entities (Capital Charge Rules) Regulations 2011](../secondary-legislation/pco-drafted/2011/135-crown-entities-capital-charge-rules-regulations-2011.md) | SR 2011/135 | 1 | 2011-05-16 | yes |
@@ -50,45 +50,45 @@
 | [Crown Research Institutes Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/40-crown-research-institutes-act-commencement-order-1998.md) | SR 1998/40 | 1 | 2007-09-03 | yes |
 | [Crown Retail Deposit Guarantee Scheme Act 2009](../act/public/2009/30-crown-retail-deposit-guarantee-scheme-act-2009.md) | 2009 No 30 | 2 | 2014-12-01 | yes |
 | [Decimal Currency Act Commencement Order 1967](../secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md) | SR 1967/67 | 1 | 2007-09-03 | yes |
-| [Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) | LI 2021/295 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Act 1993](../act/public/1993/84-earthquake-commission-act-1993.md) | 1993 No 84 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Act 1998](../act/public/1998/9-earthquake-commission-amendment-act-1998.md) | 1998 No 9 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Act 2019](../act/public/2019/1-earthquake-commission-amendment-act-2019.md) | 2019 No 1 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/348-earthquake-commission-amendment-regulations-2010.md) | SR 2010/348 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) | SR 2011/379 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) | LI 2017/170 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) | LI 2019/50 | 1 | 2024-07-01 |  |
-| [Earthquake Commission Regulations 1993](../secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) | SR 1993/345 | 1 | 2024-07-01 |  |
-| [Electricity Industry Reform Act (Commencement of Section 100) Order 1999](../secondary-legislation/pco-drafted/1999/115-electricity-industry-reform-act-commencement-of-section-100-order-1999.md) | SR 1999/115 | 1 | 2010-11-01 |  |
-| [Electricity Industry Reform Act (Commencement of Section 99(1)) Order 1999](../secondary-legislation/pco-drafted/1999/43-electricity-industry-reform-act-commencement-of-section-99-1-order-1999.md) | SR 1999/43 | 1 | 2010-11-01 |  |
-| [Export Guarantee Amendment Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/141-export-guarantee-amendment-act-commencement-order-1990.md) | SR 1990/141 | 1 | 2012-08-31 |  |
+| [Earthquake Commission (Building Cover Cap and Premium) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/295-earthquake-commission-building-cover-cap-and-premium-amendment-regulations-2021.md) | LI 2021/295 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Act 1993](../act/public/1993/84-earthquake-commission-act-1993.md) | 1993 No 84 | 12 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Act 1998](../act/public/1998/9-earthquake-commission-amendment-act-1998.md) | 1998 No 9 | 3 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Act 2019](../act/public/2019/1-earthquake-commission-amendment-act-2019.md) | 2019 No 1 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/348-earthquake-commission-amendment-regulations-2010.md) | SR 2010/348 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/379-earthquake-commission-amendment-regulations-2011.md) | SR 2011/379 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/170-earthquake-commission-amendment-regulations-2017.md) | LI 2017/170 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/50-earthquake-commission-amendment-regulations-2019.md) | LI 2019/50 | 2 | 2024-07-01 |  |
+| [Earthquake Commission Regulations 1993](../secondary-legislation/pco-drafted/1993/345-earthquake-commission-regulations-1993.md) | SR 1993/345 | 8 | 2024-07-01 |  |
+| [Electricity Industry Reform Act (Commencement of Section 100) Order 1999](../secondary-legislation/pco-drafted/1999/115-electricity-industry-reform-act-commencement-of-section-100-order-1999.md) | SR 1999/115 | 2 | 2010-11-01 |  |
+| [Electricity Industry Reform Act (Commencement of Section 99(1)) Order 1999](../secondary-legislation/pco-drafted/1999/43-electricity-industry-reform-act-commencement-of-section-99-1-order-1999.md) | SR 1999/43 | 2 | 2010-11-01 |  |
+| [Export Guarantee Amendment Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/141-export-guarantee-amendment-act-commencement-order-1990.md) | SR 1990/141 | 2 | 2012-08-31 |  |
 | [Finance Act (No 2) (Approved Unit Trust) Order 1990](../secondary-legislation/pco-drafted/1990/255-finance-act-no-2-approved-unit-trust-order-1990.md) | SR 1990/255 | 1 | 1990-09-28 | yes |
-| [Finance Act (No 2) 1988 Commencement Order 1998](../secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) | SR 1998/88 | 1 | 2017-06-03 |  |
-| [Finance Act (No 2) 1988 Commencement Order 2001](../secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) | SR 2001/76 | 1 | 2017-06-03 |  |
-| [Finance Act (No 2) 1988 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/242-finance-act-no-2-1988-commencement-order-2015.md) | LI 2015/242 | 1 | 2017-06-03 |  |
+| [Finance Act (No 2) 1988 Commencement Order 1998](../secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) | SR 1998/88 | 2 | 2017-06-03 |  |
+| [Finance Act (No 2) 1988 Commencement Order 2001](../secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) | SR 2001/76 | 2 | 2017-06-03 |  |
+| [Finance Act (No 2) 1988 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/242-finance-act-no-2-1988-commencement-order-2015.md) | LI 2015/242 | 2 | 2017-06-03 |  |
 | [Finance Act (No 2) 1990](../act/public/1990/73-finance-act-no-2-1990.md) | 1990 No 73 | 7 | 2021-10-28 | yes |
 | [Finance Act (No 2) 1992](../act/public/1992/127-finance-act-no-2-1992.md) | 1992 No 127 | 3 | 2020-08-01 | yes |
-| [Finance Act 1978](../act/public/1978/56-finance-act-1978.md) | 1978 No 56 | 1 | 2003-07-01 | yes |
+| [Finance Act 1978](../act/public/1978/56-finance-act-1978.md) | 1978 No 56 | 2 | 2003-07-01 | yes |
 | [Finance Act 1988](../act/public/1988/107-finance-act-1988.md) | 1988 No 107 | 5 | 2018-11-12 | yes |
 | [Finance Act 1990](../act/public/1990/20-finance-act-1990.md) | 1990 No 20 | 3 | 2021-10-28 | yes |
 | [Finance Act 1991 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/102-finance-act-1991-commencement-order-2011.md) | SR 2011/102 | 1 | 2011-04-18 | yes |
-| [Finance Act 1991 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/243-finance-act-1991-commencement-order-2015.md) | LI 2015/243 | 1 | 2017-06-03 |  |
+| [Finance Act 1991 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/243-finance-act-1991-commencement-order-2015.md) | LI 2015/243 | 2 | 2017-06-03 |  |
 | [Finance Act 1994](../act/public/1994/73-finance-act-1994.md) | 1994 No 73 | 5 | 2022-07-01 | yes |
-| [Finance Act 1995](../act/public/1995/36-finance-act-1995.md) | 1995 No 36 | 1 | 1996-09-02 | yes |
-| [Finance Act Commencement Order (No 2) 1990](../secondary-legislation/pco-drafted/1990/193-finance-act-commencement-order-no-2-1990.md) | SR 1990/193 | 1 | 2017-06-03 |  |
-| [Finance Act Commencement Order (No 2) 1992](../secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) | SR 1992/20 | 1 | 2017-06-03 |  |
+| [Finance Act 1995](../act/public/1995/36-finance-act-1995.md) | 1995 No 36 | 2 | 1996-09-02 | yes |
+| [Finance Act Commencement Order (No 2) 1990](../secondary-legislation/pco-drafted/1990/193-finance-act-commencement-order-no-2-1990.md) | SR 1990/193 | 2 | 2017-06-03 |  |
+| [Finance Act Commencement Order (No 2) 1992](../secondary-legislation/pco-drafted/1992/20-finance-act-commencement-order-no-2-1992.md) | SR 1992/20 | 2 | 2017-06-03 |  |
 | [Finance Act Commencement Order (No 2) 1994](../secondary-legislation/pco-drafted/1994/266-finance-act-commencement-order-no-2-1994.md) | SR 1994/266 | 1 | 2007-09-03 | yes |
-| [Finance Act Commencement Order (No 2) 1996](../secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) | SR 1996/290 | 1 | 2017-06-03 |  |
+| [Finance Act Commencement Order (No 2) 1996](../secondary-legislation/pco-drafted/1996/290-finance-act-commencement-order-no-2-1996.md) | SR 1996/290 | 2 | 2017-06-03 |  |
 | [Finance Act Commencement Order (No 3) 1990](../secondary-legislation/pco-drafted/1990/194-finance-act-commencement-order-no-3-1990.md) | SR 1990/194 | 1 | 2007-09-03 | yes |
-| [Finance Act Commencement Order (No 3) 1992](../secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) | SR 1992/79 | 1 | 2017-06-03 |  |
-| [Finance Act Commencement Order 1988](../secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) | SR 1988/282 | 1 | 2017-06-03 |  |
-| [Finance Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/89-finance-act-commencement-order-1989.md) | SR 1989/89 | 1 | 2017-06-03 |  |
+| [Finance Act Commencement Order (No 3) 1992](../secondary-legislation/pco-drafted/1992/79-finance-act-commencement-order-no-3-1992.md) | SR 1992/79 | 2 | 2017-06-03 |  |
+| [Finance Act Commencement Order 1988](../secondary-legislation/pco-drafted/1988/282-finance-act-commencement-order-1988.md) | SR 1988/282 | 2 | 2017-06-03 |  |
+| [Finance Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/89-finance-act-commencement-order-1989.md) | SR 1989/89 | 2 | 2017-06-03 |  |
 | [Finance Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/138-finance-act-commencement-order-1990.md) | SR 1990/138 | 1 | 2007-09-03 | yes |
-| [Finance Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) | SR 1991/267 | 1 | 2017-06-03 |  |
-| [Finance Act Commencement Order 1992](../secondary-legislation/pco-drafted/1992/1-finance-act-commencement-order-1992.md) | SR 1992/1 | 1 | 2017-06-03 |  |
+| [Finance Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/267-finance-act-commencement-order-1991.md) | SR 1991/267 | 2 | 2017-06-03 |  |
+| [Finance Act Commencement Order 1992](../secondary-legislation/pco-drafted/1992/1-finance-act-commencement-order-1992.md) | SR 1992/1 | 2 | 2017-06-03 |  |
 | [Finance Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/253-finance-act-commencement-order-1994.md) | SR 1994/253 | 1 | 2007-09-03 | yes |
-| [Finance Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/225-finance-act-commencement-order-1996.md) | SR 1996/225 | 1 | 2017-06-03 |  |
-| [Finance Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) | SR 2002/386 | 1 | 2017-06-03 |  |
+| [Finance Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/225-finance-act-commencement-order-1996.md) | SR 1996/225 | 2 | 2017-06-03 |  |
+| [Finance Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) | SR 2002/386 | 2 | 2017-06-03 |  |
 | [Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md) | SR 2005/146 | 1 | 2007-09-04 | yes |
 | [Government Superannuation Fund (Ceasing Contributions) Regulations 1995](../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) | SR 1995/172 | 5 | 2022-09-01 | yes |
 | [Government Superannuation Fund (Increased Amount in Respect of Adjustments) Order 2004](../secondary-legislation/pco-drafted/2004/115-government-superannuation-fund-increased-amount-in-respect-of-adjustments-order.md) | SR 2004/115 | 1 | 2004-05-14 | yes |
@@ -114,17 +114,17 @@
 | [Government Superannuation Fund Contributions Order (No 2) 1978](../secondary-legislation/pco-drafted/1978/284-government-superannuation-fund-contributions-order-no-2-1978.md) | SR 1978/284 | 1 | 1978-10-27 | yes |
 | [Government Superannuation Fund Contributions Order 1978](../secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md) | SR 1978/159 | 2 | 2020-08-07 | yes |
 | [Government Superannuation Fund Regulations 1995](../secondary-legislation/pco-drafted/1995/173-government-superannuation-fund-regulations-1995.md) | SR 1995/173 | 2 | 2011-05-01 | yes |
-| [Immigration and Public Works Loan Act 1873](../act/public/1873/49-immigration-and-public-works-loan-act-1873.md) | 1873 No 49 | 1 | 1908-08-04 |  |
-| [Imprest Supply (First for 2022/23) Act 2022](../act/public/2022/34-imprest-supply-first-for-2022-23-act-2022.md) | 2022 No 34 | 1 | 2022-09-22 |  |
-| [Imprest Supply (First for 2023/24) Act 2023](../act/public/2023/33-imprest-supply-first-for-2023-24-act-2023.md) | 2023 No 33 | 1 | 2023-08-25 |  |
-| [Imprest Supply (First for 2024/25) Act 2024](../act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) | 2024 No 23 | 1 | 2024-10-01 |  |
-| [Imprest Supply (First for 2025/26) Act 2025](../act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) | 2025 No 29 | 1 | 2025-09-18 |  |
-| [Imprest Supply (First for 2026/27) Act 2026](../act/public/2026/34-imprest-supply-first-for-2026-27-act-2026.md) | 2026 No 34 | 1 | 2026-09-12 |  |
-| [Imprest Supply (Second for 2021/22) Act 2021](../act/public/2021/35-imprest-supply-second-for-2021-22-act-2021.md) | 2021 No 35 | 1 | 2022-07-01 |  |
-| [Imprest Supply (Second for 2022/23) Act 2022](../act/public/2022/48-imprest-supply-second-for-2022-23-act-2022.md) | 2022 No 48 | 1 | 2023-07-01 |  |
-| [Imprest Supply (Second for 2023/24) Act 2023](../act/public/2023/51-imprest-supply-second-for-2023-24-act-2023.md) | 2023 No 51 | 1 | 2024-07-01 |  |
-| [Imprest Supply (Second for 2024/25) Act 2024](../act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | 2024 No 39 | 1 | 2025-07-01 |  |
-| [Imprest Supply (Second for 2025/26) Act 2025](../act/public/2025/48-imprest-supply-second-for-2025-26-act-2025.md) | 2025 No 48 | 1 | 2026-07-01 |  |
+| [Immigration and Public Works Loan Act 1873](../act/public/1873/49-immigration-and-public-works-loan-act-1873.md) | 1873 No 49 | 2 | 1908-08-04 |  |
+| [Imprest Supply (First for 2022/23) Act 2022](../act/public/2022/34-imprest-supply-first-for-2022-23-act-2022.md) | 2022 No 34 | 2 | 2022-09-22 |  |
+| [Imprest Supply (First for 2023/24) Act 2023](../act/public/2023/33-imprest-supply-first-for-2023-24-act-2023.md) | 2023 No 33 | 2 | 2023-08-25 |  |
+| [Imprest Supply (First for 2024/25) Act 2024](../act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) | 2024 No 23 | 2 | 2024-10-01 |  |
+| [Imprest Supply (First for 2025/26) Act 2025](../act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) | 2025 No 29 | 2 | 2025-09-18 |  |
+| [Imprest Supply (First for 2026/27) Act 2026](../act/public/2026/34-imprest-supply-first-for-2026-27-act-2026.md) | 2026 No 34 | 2 | 2026-09-12 |  |
+| [Imprest Supply (Second for 2021/22) Act 2021](../act/public/2021/35-imprest-supply-second-for-2021-22-act-2021.md) | 2021 No 35 | 2 | 2022-07-01 |  |
+| [Imprest Supply (Second for 2022/23) Act 2022](../act/public/2022/48-imprest-supply-second-for-2022-23-act-2022.md) | 2022 No 48 | 2 | 2023-07-01 |  |
+| [Imprest Supply (Second for 2023/24) Act 2023](../act/public/2023/51-imprest-supply-second-for-2023-24-act-2023.md) | 2023 No 51 | 2 | 2024-07-01 |  |
+| [Imprest Supply (Second for 2024/25) Act 2024](../act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | 2024 No 39 | 2 | 2025-07-01 |  |
+| [Imprest Supply (Second for 2025/26) Act 2025](../act/public/2025/48-imprest-supply-second-for-2025-26-act-2025.md) | 2025 No 48 | 3 | 2026-07-01 |  |
 | [Imprest Supply (Second for 2026/27) Act 2026](../act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | 2026 No 61 | 2 | 2026-09-11 | yes |
 | [Institute of Chartered Accountants of New Zealand Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/51-institute-of-chartered-accountants-of-new-zealand-act-commencement-order-2002.md) | SR 2002/51 | 1 | 2007-09-03 | yes |
 | [International Finance Agreements Act 1961](../act/public/1961/3-international-finance-agreements-act-1961.md) | 1961 No 3 | 10 | 2022-11-24 | yes |
@@ -154,8 +154,8 @@
 | [Natural Hazards Insurance Regulations 2024](../secondary-legislation/pco-drafted/2024/24-natural-hazards-insurance-regulations-2024.md) | SL 2024/24 | 2 | 2024-07-01 | yes |
 | [New Zealand Government Property Corporation Act 1953](../act/public/1953/5-new-zealand-government-property-corporation-act-1953.md) | 1953 No 5 | 3 | 2019-10-24 | yes |
 | [New Zealand Infrastructure Commission/Te Waihanga Act 2019](../act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) | 2019 No 51 | 5 | 2026-05-07 | yes |
-| [New Zealand Productivity Commission Act 2010](../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | 2010 No 136 | 1 | 2024-02-29 |  |
-| [New Zealand Productivity Commission Act Repeal Act 2024](../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | 2024 No 1 | 1 | 2025-07-01 |  |
+| [New Zealand Productivity Commission Act 2010](../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | 2010 No 136 | 3 | 2024-02-29 |  |
+| [New Zealand Productivity Commission Act Repeal Act 2024](../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | 2024 No 1 | 2 | 2025-07-01 |  |
 | [New Zealand Rail Limited Vesting Order 1990](../secondary-legislation/pco-drafted/1990/313-new-zealand-rail-limited-vesting-order-1990.md) | SR 1990/313 | 1 | 1990-10-26 | yes |
 | [New Zealand Rail Limited Vesting Order 1991](../secondary-legislation/pco-drafted/1991/204-new-zealand-rail-limited-vesting-order-1991.md) | SR 1991/204 | 1 | 1991-09-20 | yes |
 | [New Zealand Railways Corporation (Capital of the Corporation) Order 1982](../secondary-legislation/pco-drafted/1982/150-new-zealand-railways-corporation-capital-of-the-corporation-order-1982.md) | SR 1982/150 | 1 | 1983-11-04 | yes |
@@ -200,7 +200,7 @@
 | [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | 2025 No 81 | 2 | 2025-12-19 | yes |
 | [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 Commencement Order 2026](../secondary-legislation/pco-drafted/2026/2-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | SL 2026/2 | 1 | 2026-02-02 | yes |
 | [Overseas Investment (PACER Plus) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md) | SL 2024/47 | 1 | 2024-04-15 | yes |
-| [Overseas Investment (Transitional Matters) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) | LI 2020/117 | 1 | 2021-06-17 |  |
+| [Overseas Investment (Transitional Matters) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) | LI 2020/117 | 2 | 2021-06-17 |  |
 | [Overseas Investment (Urgent Measures) Amendment Act 2020](../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) | 2020 No 21 | 3 | 2021-06-07 | yes |
 | [Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md) | LI 2021/130 | 1 | 2021-05-24 | yes |
 | [Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021](../secondary-legislation/pco-drafted/2021/8-overseas-investment-urgent-measures-amendment-act-commencement-order-2021.md) | LI 2021/8 | 1 | 2021-02-15 | yes |
@@ -227,7 +227,7 @@
 | [Overseas Investment Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/154-overseas-investment-amendment-regulations-2023.md) | SL 2023/154 | 1 | 2023-06-26 | yes |
 | [Overseas Investment Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/3-overseas-investment-amendment-regulations-2026.md) | SL 2026/3 | 1 | 2026-02-02 | yes |
 | [Overseas Investment Regulations 2005](../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) | SR 2005/220 | 41 | 2026-10-20 | yes |
-| [Post Office Bank Act 1987](../act/public/1987/114-post-office-bank-act-1987.md) | 1987 No 114 | 1 | 1998-05-22 | yes |
+| [Post Office Bank Act 1987](../act/public/1987/114-post-office-bank-act-1987.md) | 1987 No 114 | 2 | 1998-05-22 | yes |
 | [Post Office Bank Amendment Act 1988](../act/public/1988/173-post-office-bank-amendment-act-1988.md) | 1988 No 173 | 2 | 2007-09-03 | yes |
 | [Post Office Bank Amendment Act Commencement Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/60-post-office-bank-amendment-act-commencement-order-no-2-1989.md) | SR 1989/60 | 1 | 2007-09-03 | yes |
 | [Post Office Bank Amendment Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/35-post-office-bank-amendment-act-commencement-order-1989.md) | SR 1989/35 | 1 | 2007-09-03 | yes |
@@ -295,7 +295,7 @@
 | [Railway Operator Order 1990](../secondary-legislation/pco-drafted/1990/315-railway-operator-order-1990.md) | SR 1990/315 | 4 | 2026-05-07 | yes |
 | [Reserve Bank of New Zealand (Economic Objective) Amendment Act 2023](../act/public/2023/64-reserve-bank-of-new-zealand-economic-objective-amendment-act-2023.md) | 2023 No 64 | 1 | 2023-12-19 | yes |
 | [Reserve Bank of New Zealand (Infringement Notice and Reminder Notice) Regulations 2022](../secondary-legislation/pco-drafted/2022/146-reserve-bank-of-new-zealand-infringement-notice-and-reminder-notice-regulations.md) | SL 2022/146 | 1 | 2022-05-23 | yes |
-| [Reserve Bank of New Zealand (Replacement of Remit for Monetary Policy Committee) Order 2021](../secondary-legislation/pco-drafted/2021/29-reserve-bank-of-new-zealand-replacement-of-remit-for-monetary-policy-committee.md) | LI 2021/29 | 1 | 2023-06-28 |  |
+| [Reserve Bank of New Zealand (Replacement of Remit for Monetary Policy Committee) Order 2021](../secondary-legislation/pco-drafted/2021/29-reserve-bank-of-new-zealand-replacement-of-remit-for-monetary-policy-committee.md) | LI 2021/29 | 2 | 2023-06-28 |  |
 | [Reserve Bank of New Zealand Act 2021](../act/public/2021/31-reserve-bank-of-new-zealand-act-2021.md) | 2021 No 31 | 9 | 2026-07-01 | yes |
 | [Reserve Bank of New Zealand Act 2021 Commencement Order 2022](../secondary-legislation/pco-drafted/2022/145-reserve-bank-of-new-zealand-act-2021-commencement-order-2022.md) | SL 2022/145 | 1 | 2022-05-23 | yes |
 | [Rotoiti Validation Act 1909](../act/public/1909/33-rotoiti-validation-act-1909.md) | 1909 No 33 | 2 | 2007-09-03 | yes |
@@ -304,13 +304,13 @@
 | [Rural Intermediate Credit Amendment Act 1931](../act/public/1931/24-rural-intermediate-credit-amendment-act-1931.md) | 1931 No 24 | 2 | 2007-09-03 | yes |
 | [Rural Intermediate Credit Amendment Act 1946](../act/public/1946/5-rural-intermediate-credit-amendment-act-1946.md) | 1946 No 5 | 4 | 2021-10-28 | yes |
 | [Rural Intermediate Credit Amendment Act 1978](../act/public/1978/14-rural-intermediate-credit-amendment-act-1978.md) | 1978 No 14 | 2 | 2007-09-03 | yes |
-| [Shipping Corporation of New Zealand Act Repeal Act Commencement Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/79-shipping-corporation-of-new-zealand-act-repeal-act-commencement-order-no-2-1989.md) | SR 1989/79 | 1 | 2012-08-31 |  |
-| [Shipping Corporation of New Zealand Act Repeal Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/74-shipping-corporation-of-new-zealand-act-repeal-act-commencement-order-1989.md) | SR 1989/74 | 1 | 2012-08-31 |  |
+| [Shipping Corporation of New Zealand Act Repeal Act Commencement Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/79-shipping-corporation-of-new-zealand-act-repeal-act-commencement-order-no-2-1989.md) | SR 1989/79 | 2 | 2012-08-31 |  |
+| [Shipping Corporation of New Zealand Act Repeal Act Commencement Order 1989](../secondary-legislation/pco-drafted/1989/74-shipping-corporation-of-new-zealand-act-repeal-act-commencement-order-1989.md) | SR 1989/74 | 2 | 2012-08-31 |  |
 | [Speedlink Carriers Limited Vesting Order 1991](../secondary-legislation/pco-drafted/1991/71-speedlink-carriers-limited-vesting-order-1991.md) | SR 1991/71 | 1 | 1991-05-09 | yes |
 | [Speedlink Parcels Limited Vesting Order 1991](../secondary-legislation/pco-drafted/1991/72-speedlink-parcels-limited-vesting-order-1991.md) | SR 1991/72 | 1 | 1991-05-09 | yes |
 | [State Insurance Act (Vesting) Order 1990](../secondary-legislation/pco-drafted/1990/142-state-insurance-act-vesting-order-1990.md) | SR 1990/142 | 1 | 1990-06-27 | yes |
 | [State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007](../act/public/2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md) | 2007 No 21 | 5 | 2021-10-28 | yes |
-| [State-Owned Enterprises (Asure New Zealand Limited) Order 2007](../secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) | SR 2007/273 | 1 | 2009-06-27 |  |
+| [State-Owned Enterprises (Asure New Zealand Limited) Order 2007](../secondary-legislation/pco-drafted/2007/273-state-owned-enterprises-asure-new-zealand-limited-order-2007.md) | SR 2007/273 | 2 | 2009-06-27 |  |
 | [State-Owned Enterprises (AsureQuality Limited) Order 2007](../secondary-legislation/pco-drafted/2007/330-state-owned-enterprises-asurequality-limited-order-2007.md) | SR 2007/330 | 1 | 2007-11-09 | yes |
 | [State-Owned Enterprises (Contact Energy Limited) Amendment Act 1998](../act/public/1998/99-state-owned-enterprises-contact-energy-limited-amendment-act-1998.md) | 1998 No 99 | 2 | 2007-09-03 | yes |
 | [State-Owned Enterprises (Contact Energy Limited) Commencement Order (No 2) 1999](../secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md) | SR 1999/184 | 1 | 2007-09-03 | yes |
@@ -354,7 +354,7 @@
 | [State-Owned Enterprises Order 1994](../secondary-legislation/pco-drafted/1994/87-state-owned-enterprises-order-1994.md) | SR 1994/87 | 1 | 2007-09-03 | yes |
 | [State-Owned Enterprises Order 1996](../secondary-legislation/pco-drafted/1996/165-state-owned-enterprises-order-1996.md) | SR 1996/165 | 1 | 2007-09-03 | yes |
 | [Superannuation Schemes Amendment Act 1998](../act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | 1998 No 62 | 2 | 2007-09-03 | yes |
-| [Television New Zealand (Assets) Order 1994](../secondary-legislation/pco-drafted/1994/62-television-new-zealand-assets-order-1994.md) | SR 1994/62 | 1 | 2017-06-03 |  |
+| [Television New Zealand (Assets) Order 1994](../secondary-legislation/pco-drafted/1994/62-television-new-zealand-assets-order-1994.md) | SR 1994/62 | 2 | 2017-06-03 |  |
 | [Tower Corporation Act 1990](../act/private/1990/2-tower-corporation-act-1990.md) | 1990 No 2 | 4 | 2021-10-28 | yes |
 | [Tower Corporation Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md) | SR 1990/195 | 1 | 2007-09-03 | yes |
 | [Utilities Access Act 2010](../act/public/2010/98-utilities-access-act-2010.md) | 2010 No 98 | 7 | 2025-08-27 | yes |

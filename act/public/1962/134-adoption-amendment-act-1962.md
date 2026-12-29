@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e93f1d0e356efb098d661e7933a892def4315e1d/act/public/1962/134-adoption-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e93f1d0e356efb098d661e7933a892def4315e1d) |  |
-| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e90c3d5f499a9301a8e8deb002f434527bf91a91/act/public/1962/134-adoption-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c93c19e36f72cc14732c51e234e830ec782133ed..acf4e425f35354cf4905935f9fbe3425c9ec560c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/501076d055e8e475655178dce9f80a8d2de71a2e/act/public/1962/134-adoption-amendment-act-1962.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/501076d055e8e475655178dce9f80a8d2de71a2e) |  |
+| 14 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbbb7625a7d16d9ba53960fa0b6ceaa3e8952e9d/act/public/1962/134-adoption-amendment-act-1962.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afa74870f1219f4f513bd855d990249a7dae4a86..199a2db4efa229eae09bbc4f8e523595ebda4463) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f67b8f8c8a00bfe4fbc24166dee85983eb0ae12))
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47812b3ac2c26f49e27a1ce0d290e12829dcbf2c))

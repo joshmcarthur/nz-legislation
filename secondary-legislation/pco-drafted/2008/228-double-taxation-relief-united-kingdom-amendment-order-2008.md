@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1af16a80a5379f901322a918409ed5e5801e798f/secondary-legislation/pco-drafted/2008/228-double-taxation-relief-united-kingdom-amendment-order-2008.md) | first version |  |
+| 28 July 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a957e3b1f5c67f2330b1e352724f7d963e78827/secondary-legislation/pco-drafted/2008/228-double-taxation-relief-united-kingdom-amendment-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 August 2008: [Double Taxation Relief (United Kingdom) Order 1984](../../../secondary-legislation/pco-drafted/1984/24-double-taxation-relief-united-kingdom-order-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9034a91bfdfc5980d6c296a83f76de0e0cdf1a71))
+- 28 August 2008: [Double Taxation Relief (United Kingdom) Order 1984](../../../secondary-legislation/pco-drafted/1984/24-double-taxation-relief-united-kingdom-order-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21e2a39acda30bede6de2328d0fc8c86fc93a671))

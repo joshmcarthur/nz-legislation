@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bade007459abc5e2b73229c04450c74787e2eba8/secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/736d3b6e7ee0a30b38a1a6a91ec5bba5ecb30f7b/secondary-legislation/pco-drafted/1999/184-state-owned-enterprises-contact-energy-limited-commencement-order-no-2-1999.md) | first version |  |

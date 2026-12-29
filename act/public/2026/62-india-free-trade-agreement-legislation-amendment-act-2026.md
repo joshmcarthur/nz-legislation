@@ -8,14 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b9fe1209034d51904bab3591e141c63cd23e323/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4b9fe1209034d51904bab3591e141c63cd23e323) |  |
-| 18 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9682377a8e86bcc4f0380fa705aa0ce94b76aac5/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a979d65ed9434626b8d6204b49e2c0985c13c5b7..351e7650915843b3a5415b9104c3c4f2c9d31f92) |
+| 18 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d98760e8df64cd533542ffa578ded01e831bdc/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99d98760e8df64cd533542ffa578ded01e831bdc) |  |
+| 18 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/19c716588d175b0e2ff16724b35b8472e830e37a/act/public/2026/62-india-free-trade-agreement-legislation-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de10c76dc8c27c5cdfd15f35920a4ea67f746ed3..a26ad0b70e6691cb5fcaecb420bcfe285ac7e354) |
 
 ## What this law changed (6)
 
-- 20 October 2026: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c7f6543b78c897105dc074439a1e0711708d621))
-- 20 October 2026: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/edb04b592c3b081ccca36b22a7b8cbdfa632f4dc))
-- 20 October 2026: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9207bc8f0482f2fc3d16b8bc80f7f37a594d3db))
-- 20 October 2026: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e9aab55a2274c7105dfe4b6149ce89ff105d93d))
-- 20 October 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f026c76f41c959e4ea13344489336e07b29a2555))
-- 20 October 2026: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1dc6a2d122accd4ff85bd76e223482d1b5337bc1))
+- 20 October 2026: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c9fef18a379d9e78f9baffcbb9ba9e3932abcf0c))
+- 20 October 2026: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3370a6f7c2e11b0960fc16b1eb8093091cc06fcc))
+- 20 October 2026: [Overseas Investment Act 2005](../../../act/public/2005/82-overseas-investment-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/54c4dcf2324a53d5e117845aa74ca1e88456029a))
+- 20 October 2026: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed56afd90eee6376ae4bf7e12120ecc4306e28b1))
+- 20 October 2026: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5aa444cc0ed66d0fa952adb71d8fb0b347195df2))
+- 20 October 2026: [Overseas Investment Regulations 2005](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e94bb54eeb2067a07428257bc7a4c7c193627f27))

@@ -10,14 +10,18 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/51ff517751c3a374f748654c637018d40ac3f684/act/public/1978/43-local-government-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51ff517751c3a374f748654c637018d40ac3f684) |  |
-| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de79e55ad9ea2c08d7134b7e16ffe703d43c3b90/act/public/1978/43-local-government-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/34bdebe9bd1e058597e5a32781c7035d385b05f9..67cfb1f5d030d14793b8a66179d8737c792ef965) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/679412c6511daa21afb1e352fbff14e69c08285d/act/public/1978/43-local-government-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/679412c6511daa21afb1e352fbff14e69c08285d) |  |
+| 20 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd5b6ad19bcf3c5a8e6520bb7747257944c2681e/act/public/1978/43-local-government-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25c75125559dae555ca5b1a94447faed61d1d7ea..ba8301e4b48e1c3522501ec04b02d2ded3247033) |
 
-## What this law changed (6)
+## What this law changed (10)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
-- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63c7ab72e2dc2fa8a6e88ad546ea779c7fd7d7fb))
-- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/794f7ecfccb8c315be11cf60bce89ecff65cda6f))
-- 3 September 2007: [Local Government Amendment Act (No 3) 1977](../../../act/public/1977/122-local-government-amendment-act-no-3-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/304c3dd900f3dab73aa3c87cd038f59632c5c2da))
+- 1 July 1993: [Maori Purposes Act 1972](../../../act/public/1972/135-maori-purposes-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27f95f1fd7b2e13916abdada5f9f138ce6dd46e9))
+- 1 July 2003: [Waimakariri - Ashley Water Supply Act 1961](../../../act/public/1961/131-counties-amendment-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe16e841da67ea487a88d28edb9905514bba25b4))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e9ccdf793754ee564f69dc8f53863823ff7f64))
+- 3 September 2007: [Transport Act 1962](../../../act/public/1962/135-transport-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0418eb03715fff910e4b25d8f975e0850b03aac3))
+- 3 September 2007: [Unit Titles Act 1972](../../../act/public/1972/15-unit-titles-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5cf4bd5b15703a8fd19b7a3e2fd496df56db6b3))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))
+- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cf13cb4acf57997bcdac5a75c31acbe2ee2cb51))
+- 3 September 2007: [Reserves Act 1977](../../../act/public/1977/66-reserves-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32e9f6b390b1bcc9e343ad10f6e3d3b8ad125c5f))
+- 3 September 2007: [Local Government Amendment Act (No 3) 1977](../../../act/public/1977/122-local-government-amendment-act-no-3-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd3c62dc0db8b562bc61da128e27960fe6b037e1))

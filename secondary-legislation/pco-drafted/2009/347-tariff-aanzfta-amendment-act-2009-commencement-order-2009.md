@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26b2f969b37e9d0114e50d37282cd820994d1efe/secondary-legislation/pco-drafted/2009/347-tariff-aanzfta-amendment-act-2009-commencement-order-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6ebb1faf7e4b41676d071f710e4e47d54b27340/secondary-legislation/pco-drafted/2009/347-tariff-aanzfta-amendment-act-2009-commencement-order-2009.md) | first version |  |

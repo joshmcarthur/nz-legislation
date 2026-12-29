@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59ac2a80ba3b432b0652fef933647f49a1487ca1/secondary-legislation/pco-drafted/2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md) | first version |  |
+| 16 November 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2be259bcb12501663b82cc6137ad67e5db971ebe/secondary-legislation/pco-drafted/2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2015: [Fisheries (Challenger Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/173f443c916c05c9ba4877cdeb36d4075808e500))
+- 20 December 2015: [Fisheries (Challenger Area Commercial Fishing) Regulations 1986](../../../secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1e5f4d7f6e31cda165403563a7b221d0d76d4b2))

@@ -1,6 +1,6 @@
 # Medical Research Council Amendment Act 1951
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c9e8c51385a06f0f0f6f750222c4876c4787712/45-medical-research-council-amendment-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/45-medical-research-council-amendment-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/87c19acae025d487b9c42fc7b8d233f4a3dbeddb/45-medical-research-council-amendment-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/45-medical-research-council-amendment-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/45/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f080154ba982879064d1d386004a3607e22b821d/act/public/1951/45-medical-research-council-amendment-act-1951.md) | first version |  |
+| 1 December 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e554f756276b39e5a5742b23cc33772bbc7f3721/act/public/1951/45-medical-research-council-amendment-act-1951.md) | first version |  |

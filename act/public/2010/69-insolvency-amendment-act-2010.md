@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f15a7198b78c68e7f9a678c2330d9e8103d3e3b/act/public/2010/69-insolvency-amendment-act-2010.md) | first version |  |
+| 6 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b7cbe750e3eae144a094a4eeeeac410e1603ecc/act/public/2010/69-insolvency-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 July 2010: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94e5987098169367839d75c783b4ac31dee86436))
+- 7 July 2010: [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cbb2006a9aac720edb9650ddbe8ed68504e0165))

@@ -1,6 +1,6 @@
 # Hospitals Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a4b00b989e31551c7ce17bd5058f3bc445f8947c/17-hospitals-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/17-hospitals-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/950800a6b1bdb8ff942f5cd7f15092732f069562/17-hospitals-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/17-hospitals-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/17/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c61bff9f191cde044f15d9767b9914c77a655e8/act/public/1986/17-hospitals-amendment-act-1986.md) | first version |  |
+| 6 June 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b499174ff7cddbb4233bfd3909fc08444c4d5a07/act/public/1986/17-hospitals-amendment-act-1986.md) | first version |  |

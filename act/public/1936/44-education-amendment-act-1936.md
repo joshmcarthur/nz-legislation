@@ -1,6 +1,6 @@
 # Education Amendment Act 1936
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b951cfa7aa7b3093ebca050c5af4da77cb7e14ef/44-education-amendment-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/44-education-amendment-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/44/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ed146b19039ddf3ad4d3cf3fefccfaec8f651dce/44-education-amendment-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/44-education-amendment-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/44/en/latest/) · [All legislation](../../../README.md)
 
 **1936 No 44** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ee6583d4c323bbf3438d32ace539efc558b841/act/public/1936/44-education-amendment-act-1936.md) | first version |  |
+| 29 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2592d1c997c320b87ab56c46685408d99a6ef8f8/act/public/1936/44-education-amendment-act-1936.md) | first version |  |

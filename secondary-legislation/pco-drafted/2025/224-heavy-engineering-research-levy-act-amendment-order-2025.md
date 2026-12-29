@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35e49fdf75c16da305362f376459abb920fb2905/secondary-legislation/pco-drafted/2025/224-heavy-engineering-research-levy-act-amendment-order-2025.md) | first version |  |
+| 13 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b8b6e059efe613c5d9e89e5bf22677ce7e0b0b/secondary-legislation/pco-drafted/2025/224-heavy-engineering-research-levy-act-amendment-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 November 2025: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7da39e1b6a7be4772ab04b5437519db904827ea3))
+- 13 November 2025: [Heavy Engineering Research Levy Act 1978](../../../act/public/1978/81-heavy-engineering-research-levy-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8509597bdf5a10017b119f3cfb844912cd4cef3))

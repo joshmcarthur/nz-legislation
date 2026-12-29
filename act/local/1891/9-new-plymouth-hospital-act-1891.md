@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d37699cc560902ac3460b06c44288bcdb910d31/act/local/1891/9-new-plymouth-hospital-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d37699cc560902ac3460b06c44288bcdb910d31) |  |
-| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/778e9004d396d0ab2e2bbb21232fd01a857f43b9/act/local/1891/9-new-plymouth-hospital-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/17388faa4f90fc9895596d67616ba5de898bc801..cc3b4ad54447c2b09a72482796ba8b6e0da34a92) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9baef95b88ec526f3b5428ad88477d7ebb0ea9b8/act/local/1891/9-new-plymouth-hospital-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9baef95b88ec526f3b5428ad88477d7ebb0ea9b8) |  |
+| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3fe1ca108c87940dc2838d4bc2b1e12d2372b1f/act/local/1891/9-new-plymouth-hospital-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/255d81dc721b3867327376f023611fdcb41907b8..ca7a740e88d349f50794556c450f99f54343f49c) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/474faaf5398bf28e5535b3c7cf059cbd6bece46a/secondary-legislation/pco-drafted/2022/161-food-fees-and-charges-amendment-regulations-2022.md) | first version |  |
+| 23 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d2eebc496d4a020358808a261d2c79a4c38cf29/secondary-legislation/pco-drafted/2022/161-food-fees-and-charges-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2022: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65a3790a4b927085e97f1f3bb7580514a56fb965))
+- 1 July 2022: [Food (Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73b3a350315c23cc400b4942f550a2be81e78e08))

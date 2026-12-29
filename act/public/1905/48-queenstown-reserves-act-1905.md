@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/afbf78928d4483dfff4fe6abb4276bb50cd5929f/act/public/1905/48-queenstown-reserves-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/afbf78928d4483dfff4fe6abb4276bb50cd5929f) |  |
-| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7c249a96d5d2912cebfda6d9af7f2fbd5eacbef/act/public/1905/48-queenstown-reserves-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5a2eb64fa28a598d0005fe445b258a1a68165e4e..497622655aad70506fbc5a9bcf526903d8a25f60) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7312c7fc2809210d3a90e1708a4a50768cae9d45/act/public/1905/48-queenstown-reserves-act-1905.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7312c7fc2809210d3a90e1708a4a50768cae9d45) |  |
+| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d70c648f0c525c6b0541e0e9403c274c75e436af/act/public/1905/48-queenstown-reserves-act-1905.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4a4d543f2d3c65376b7666254470b2125d6de432..aa1057a2b56d6775cce4b96b6cc1c7ed9188beee) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898](../../../act/public/1898/39-reserves-endowments-and-crown-and-native-lands-exchange-sale-disposal-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e969a9ca3e8de2f02fc0506efc1ccb5c148bce03))
+- 3 September 2007: [Reserves, Endowments, and Crown and Maori Lands Exchange, Sale, Disposal, and Enabling Act 1898](../../../act/public/1898/39-reserves-endowments-and-crown-and-native-lands-exchange-sale-disposal-and.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a86e5a3b5130cb7c1d312150f4f14478a7ce27ad))

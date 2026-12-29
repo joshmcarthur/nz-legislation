@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01ad849d2afea7df685a01109d4c74bf645729be/act/public/2019/64-regulatory-systems-housing-amendment-act-2019.md) | first version |  |
+| 13 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/08c48241f184ba00d2d905a3de14aa1d0de1ca2f/act/public/2019/64-regulatory-systems-housing-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 13 January 2020: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/352d9566f28840e8f9cdae9314bc063cda80e72a))
-- 13 January 2020: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c21ae7dfb6bdbd0f8c221ce128b366c892937663))
+- 13 January 2020: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2c9e3950724e8c224c6e7c81714d0563e7d526d))
+- 13 January 2020: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddaf26a01c3e6ea83c782ee0ab3b82ab0216ce13))

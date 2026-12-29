@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/594e760d47b5705c81e91131802c42cc2ec6e292/act/public/1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/594e760d47b5705c81e91131802c42cc2ec6e292) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209ac1dbdb403fa78a44c36af30dbc502b57d3be/act/public/1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e837e950b274937b9027b39170d7f7cf4b433b70..f1c6d10e96875df69921aa59366e25b4b311cce6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f01fd0ebef1b175735c86627de5817585078713/act/public/1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f01fd0ebef1b175735c86627de5817585078713) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c8822eca64451bb5fd4c617471f983a8c371bce/act/public/1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aec25bc73143096e0160e0c1e3d02dbab99fc1dd..fe7aa0d1a7fb68b0d4e62bc846bd3a2ba16aef1f) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e37bfdb832a806da182ef14eab46b1503cf3d401))
+- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3c05454b9f1cebfc7759e6602194030449e445))

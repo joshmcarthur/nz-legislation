@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53f5088921cf1f9af82af8181973d0d8ec6acb0d/secondary-legislation/pco-drafted/2017/82-telecommunications-property-access-regulations-2017.md) | first version |  |
+| 8 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84b4766427212d7c482d561a31ff0f71ced80675/secondary-legislation/pco-drafted/2017/82-telecommunications-property-access-regulations-2017.md) | first version |  |

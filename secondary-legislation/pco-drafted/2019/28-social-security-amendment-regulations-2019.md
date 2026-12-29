@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc906057e2751ba8687ed8d9e89c1fe913857583/secondary-legislation/pco-drafted/2019/28-social-security-amendment-regulations-2019.md) | first version |  |
+| 25 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4f3050e396ad0b2bba7da09ece7987ddf5ec676/secondary-legislation/pco-drafted/2019/28-social-security-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/826ddd9a3bbf84a7914a5f0481166be9ce0d6ce7))
+- 1 April 2019: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/904b5c45cd1da43fdf23f4c4c89dfb4815cab52c))

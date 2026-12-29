@@ -4,8 +4,9 @@
 
 **1981 No 3** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80243e2ea75605d4a17e433dd3346424cad29070/act/private/1981/3-mangere-lawn-cemetery-trustees-empowering-act-1981.md) | first version |  |
+| 15 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01222eef2193349d0901529bf4891f88d53492b3/act/private/1981/3-mangere-lawn-cemetery-trustees-empowering-act-1981.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/01222eef2193349d0901529bf4891f88d53492b3) |  |
+| 14 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/144e4c415206654776f67b843b8ebca69f444691/act/private/1981/3-mangere-lawn-cemetery-trustees-empowering-act-1981.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c50034d70bb122bdf06fa7e64c1edf9598e34acf..c8bc8ba526c36350d9e17b25c4253bae1f45f02f) |

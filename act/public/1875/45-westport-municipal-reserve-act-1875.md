@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6ebd43fcf4d92d7817d9e1e42503d34e2488e9d/act/public/1875/45-westport-municipal-reserve-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6ebd43fcf4d92d7817d9e1e42503d34e2488e9d) |  |
-| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fbc52e96859cccbfccacd3948ac645616c738ec/act/public/1875/45-westport-municipal-reserve-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e0430268e23999433ee677b452a10747c719088a..9c5c3b7a28a85c59308e0da9170d22a621d5ca70) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a68c79ad14d954e4ccb068f7ec9b36cdf96d85fd/act/public/1875/45-westport-municipal-reserve-act-1875.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a68c79ad14d954e4ccb068f7ec9b36cdf96d85fd) |  |
+| 12 October 1875 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9af7c5b7d863e349c6c73e810a83422cb50746ac/act/public/1875/45-westport-municipal-reserve-act-1875.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/efd91410ad679eeb55df876c26ddf4d14d57f33c..2918c41ce0c5d4c51cc5a7774553b6f6d4d7b0b8) |

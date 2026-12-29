@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcaaf3085c07edb410141a6dfbd98b4afb981ab2/secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc36934c8e8b9c51a408ddee2feb5fc8337e6ad4/secondary-legislation/pco-drafted/1999/9-crimes-internationally-protected-persons-and-hostages-amendment-act-1998.md) | first version |  |

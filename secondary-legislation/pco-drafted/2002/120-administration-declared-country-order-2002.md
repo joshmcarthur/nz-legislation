@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/addd06a0ee3421ef8cd767a8264314da49451000/secondary-legislation/pco-drafted/2002/120-administration-declared-country-order-2002.md) | first version |  |
+| 17 May 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd920b8c3413f1f916c876ffe4721482d4a5ad1d/secondary-legislation/pco-drafted/2002/120-administration-declared-country-order-2002.md) | first version |  |

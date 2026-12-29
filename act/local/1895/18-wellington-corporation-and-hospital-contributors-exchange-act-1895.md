@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4236c85ec0b2da7d10522838ac031e76e4dee7d7/act/local/1895/18-wellington-corporation-and-hospital-contributors-exchange-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4236c85ec0b2da7d10522838ac031e76e4dee7d7) |  |
-| 1 November 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d71b60b0b94c1786c31ccc74959dd45c1b339fb/act/local/1895/18-wellington-corporation-and-hospital-contributors-exchange-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/abfffeb90ecc396568af6aef045b0ce0528a5691..5d09d9076062893f67ccb496ffb8ff76f15ac480) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d754b5e8efa99556315c48eb8b9d762b678f954b/act/local/1895/18-wellington-corporation-and-hospital-contributors-exchange-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d754b5e8efa99556315c48eb8b9d762b678f954b) |  |
+| 1 November 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e384cfcbe89a15efc1b58b8d6c54b8208321cb17/act/local/1895/18-wellington-corporation-and-hospital-contributors-exchange-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/749db5afdee16e80cc649d9066344f2966667623..6cc36a8624658ccd4361bf3e4344e1b55bc17530) |

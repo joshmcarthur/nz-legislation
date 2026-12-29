@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50c95ee5e8153a01578f7031e8716f98270e776c/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/50c95ee5e8153a01578f7031e8716f98270e776c) |  |
-| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fb4401c7abf55b4e5d18ad8edc4f2ce515514e3/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4381f743048be92b43e440dc42870f11f97c2330..dc8425ce2286c181ba0ce36d3f71161298322f85) |
+| 29 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/928bfbe0fd091706bc3285ed3ae2d93068f40c5f/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/928bfbe0fd091706bc3285ed3ae2d93068f40c5f) |  |
+| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd202ccd58d9c37216367c6a92415c95294e5113/act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6672075889d6db7e087f80ebd4cdb9d1e54fcdfb..63c39e45a941253fcb03ceee5b46b15a50b6428a) |
 
 ## What this law changed (3)
 
-- 15 December 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/008b1868f3e989959ed329668e7118a25dc52c0c))
-- 15 December 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f0ac179885b772119327e98d11cf220a2e07843))
-- 15 December 2025: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f54771bd78e7d8d30089e64f0ccbe1e27d0ac0a1))
+- 15 December 2025: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d327bbc1b799dcd0c53101fae330a26c6fdbfb3))
+- 15 December 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15824e8498d90cc7e466a42a940af4a9ce9dbdcd))
+- 15 December 2025: [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88e2c3297e37f24d4017da28300a207e383fce51))

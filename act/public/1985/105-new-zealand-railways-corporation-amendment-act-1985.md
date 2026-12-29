@@ -1,6 +1,6 @@
 # New Zealand Railways Corporation Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f5502b2585af6ef45849a6ad3ac31171a8f8f775/105-new-zealand-railways-corporation-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/105-new-zealand-railways-corporation-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/105/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70dc82b8443790036db241a4a067fabc51d5d339/105-new-zealand-railways-corporation-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/105-new-zealand-railways-corporation-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/105/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 105** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c09dbbd5d2eef4cea28f266c8298e1bc8d842e9/act/public/1985/105-new-zealand-railways-corporation-amendment-act-1985.md) | first version |  |
+| 18 June 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be2d24052ff7f8060f72ed0d65ad1c8826eaa19d/act/public/1985/105-new-zealand-railways-corporation-amendment-act-1985.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff77de4a7c131622e8e7efd30b0c6622932baa94))
-- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff77de4a7c131622e8e7efd30b0c6622932baa94))
+- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2770c6de492baccfaf72a43c8de2097dc0e6564))
+- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2770c6de492baccfaf72a43c8de2097dc0e6564))

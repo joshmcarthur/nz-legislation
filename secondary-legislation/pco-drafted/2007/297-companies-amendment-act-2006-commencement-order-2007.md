@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e2bce871e78bdd889e07be5b40f13a2cbe98ef2/secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66159b8acd63c42639ff28d251b2c1ffd05950b0/secondary-legislation/pco-drafted/2007/297-companies-amendment-act-2006-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 November 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/644a51f98d656971e4ee2bf122e67dc76afcb51f))
-- 1 November 2007: [Companies Amendment Act 2006](../../../act/public/2006/56-companies-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cde13b928032a01e631b1c2c887905a97b90f351))
+- 1 November 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8691e163fcf41cfbea165bfc6da843b486338eb5))
+- 1 November 2007: [Companies Amendment Act 2006](../../../act/public/2006/56-companies-amendment-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47e26e5147c596202b5ffac167db22776684f063))

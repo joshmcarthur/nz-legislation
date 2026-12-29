@@ -1,11 +1,14 @@
 # Farm Ownership Savings Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75caf01174e752b4c44b1e31c658390dc07ede67/45-farm-ownership-savings-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4595a125981706d811c4634fc33f3ca0f4bb4cfd/45-farm-ownership-savings-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/45-farm-ownership-savings-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/45/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 45** · Ended on 3 June 2017. Not on `main` · Treasury
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75caf01174e752b4c44b1e31c658390dc07ede67/45-farm-ownership-savings-act-1974.md) | first version |  |
+| 3 June 2017 | [Statutes Repeal Act 2017](../../../act/public/2017/23-statutes-repeal-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4595a125981706d811c4634fc33f3ca0f4bb4cfd/45-farm-ownership-savings-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0cb334f5cd9e1d4dc48174c170a28d1ae7314886) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb59074feca18eb4c3f5e525ab38224b72345d83/act/public/1974/45-farm-ownership-savings-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bb59074feca18eb4c3f5e525ab38224b72345d83) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4310f1a57c2c9f4537487b2e97e798a5395dac21..4595a125981706d811c4634fc33f3ca0f4bb4cfd) |
+| 1 April 2005 | [State-Owned Enterprises Amendment Act 1987](../../../act/public/1987/117-state-owned-enterprises-amendment-act-1987.md)<br>[Building Societies Amendment Act 1987](../../../act/public/1987/175-building-societies-amendment-act-1987.md)<br>[Private Savings Banks (Transfer of Undertakings) Act 1992](../../../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md)<br>[Farm Ownership Savings Amendment Act 1985](../../../act/public/1985/73-farm-ownership-savings-amendment-act-1985.md)<br>[Farm Ownership Savings Amendment Act 1976](../../../act/public/1976/51-farm-ownership-savings-amendment-act-1976.md)<br>and 16 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6bf68a998eac9695890c74b7a2bf4e841d7df6f/act/public/1974/45-farm-ownership-savings-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e6bf68a998eac9695890c74b7a2bf4e841d7df6f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2c3f092e2ce157ad364d2c4058117077ffca68e..4595a125981706d811c4634fc33f3ca0f4bb4cfd) |
+| 31 August 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a87d8c0a0e782b92d8d090b63c40e1d970b37c36/act/public/1974/45-farm-ownership-savings-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a84f433455fea2b5501475e801ad40c6b3426763..4595a125981706d811c4634fc33f3ca0f4bb4cfd) |

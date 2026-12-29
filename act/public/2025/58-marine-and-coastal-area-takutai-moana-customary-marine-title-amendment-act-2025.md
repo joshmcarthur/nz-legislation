@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/240562bc80bbcc8b377a217629810eb0e2701b67/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/240562bc80bbcc8b377a217629810eb0e2701b67) |  |
-| 24 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/111e1b4407a3db4afdf1098159266c100bab3ac2/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25296307c1570c01442b45c013788f246f3d436f..130e15893f48915c881108b646a805f888d25048) |
+| 24 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff907440fcac4ad912de5276fc280ec4d28eadad/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff907440fcac4ad912de5276fc280ec4d28eadad) |  |
+| 24 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdfcad2b5cbe62bdc5d89337c22e7a371f9f6b44/act/public/2025/58-marine-and-coastal-area-takutai-moana-customary-marine-title-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6701fcfa135f3bab399a7ef52ee9be7233a9a45c..80aaac4745aaff77cf5ca068ddb3d4ca03388bd0) |
 
 ## What this law changed (2)
 
-- 25 October 2025: [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72bb8b3732a8f4550505476fb8a266ece62413a7))
-- 25 October 2025: [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f948ec4c5bd11becd510f9af5d1931ef66cba15))
+- 25 October 2025: [Marine and Coastal Area (Takutai Moana) Act 2011](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9b9687b799e73244aa4d8382663c562ba676d74))
+- 25 October 2025: [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019](../../../act/public/2019/19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c4ed5269082820735b907eabd07e4d4183513d5))

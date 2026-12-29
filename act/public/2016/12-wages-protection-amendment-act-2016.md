@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce4c08bd24aa0a31e33bf774399b67e15b2a0f60/act/public/2016/12-wages-protection-amendment-act-2016.md) | first version |  |
+| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34fb6eec4125728561c8efe976cdc4351b2b704a/act/public/2016/12-wages-protection-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2016: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aae8b97cd23e6fdb6312f95a53b5eae2bd4cf5f))
+- 1 April 2016: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb4a54ab92ef28731e9aadfb25af46d8d1397b76))

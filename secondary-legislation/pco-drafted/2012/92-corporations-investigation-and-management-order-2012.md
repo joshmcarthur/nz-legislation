@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/880edbbb6aebc388ebcecada703952110feb56ab/secondary-legislation/pco-drafted/2012/92-corporations-investigation-and-management-order-2012.md) | first version |  |
+| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eca80f8e4f5f1f10cc4a2a9ec0070de94ff75a80/secondary-legislation/pco-drafted/2012/92-corporations-investigation-and-management-order-2012.md) | first version |  |
+
+## What this law changed (1)
+
+- 14 June 2012: [Corporations (Investigation and Management) Order (No 4) 2010](../../../secondary-legislation/pco-drafted/2010/349-corporations-investigation-and-management-order-no-4-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d73bc0fe74c9cffc37beb86d2695f30df44c8141))

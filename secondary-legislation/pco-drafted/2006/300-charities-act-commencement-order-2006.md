@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2eb89dfbc50f8b8c730265cc4dbcb0ba7b4572e/secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f52adaca1a7f8d7ea6c56a927e95d413b2acaa35/secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md) | first version |  |

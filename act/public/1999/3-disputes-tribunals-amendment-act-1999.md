@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c36b6ad9db5b336423682890427048da09afd989/act/public/1999/3-disputes-tribunals-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c36b6ad9db5b336423682890427048da09afd989) |  |
-| 4 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0323941f0835b25d947cfc92fff201a05e70f18/act/public/1999/3-disputes-tribunals-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/67d4ab298fe6ffd432fead24ada3760e86c29051..7fd68dad79908ad710777cbe6ab7027ca1ce575f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/440589011622e809057160916a934a06fb2e6294/act/public/1999/3-disputes-tribunals-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/440589011622e809057160916a934a06fb2e6294) |  |
+| 4 March 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68002cf622df00ca0bd8367edcb9794f0aa92c73/act/public/1999/3-disputes-tribunals-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8ff5c1ed330427bbb1518d4b988f117220c4d96..cf7cb07d14b9d712c33c2f51453ebfeb4a1406f0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df75d89e53d5116f4bdb2de43126abc322af3eb6))
+- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4446403f841945a25da20f00f62ebd6164a39a2f))

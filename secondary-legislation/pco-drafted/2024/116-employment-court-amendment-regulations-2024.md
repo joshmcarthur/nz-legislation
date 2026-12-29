@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5494f605f80a251b3b58a69ef55c856bfa6f9fa9/secondary-legislation/pco-drafted/2024/116-employment-court-amendment-regulations-2024.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6785a30a8eb35c34b6d3ef39cb1ea9d749a7970c/secondary-legislation/pco-drafted/2024/116-employment-court-amendment-regulations-2024.md) | first version |  |

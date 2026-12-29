@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eede4f15bd9a273c3e49ebddb7ef4a09be0d3100/act/provincial/1862/69-otago-harbour-trust-leasing-ordinance-1862-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/812e3290e1459dee99f74b3e5f0a5faf2a8a69df/act/provincial/1862/69-otago-harbour-trust-leasing-ordinance-1862-o.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dea5f60736d6484f215fa946469676793fd43d6b/secondary-legislation/pco-drafted/2014/247-continental-shelf-maari-development-safety-zones-amendment-regulations-2014.md) | first version |  |
+| 28 July 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fead64365bf3a7440354a591b748b638e435386d/secondary-legislation/pco-drafted/2014/247-continental-shelf-maari-development-safety-zones-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 September 2014: [Continental Shelf (Maari Development Safety Zones) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/125-continental-shelf-maari-development-safety-zones-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dfa98c43ca9c760a3fc00f411f5e0ad9a9efcce))
+- 15 September 2014: [Continental Shelf (Maari Development Safety Zones) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/125-continental-shelf-maari-development-safety-zones-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/247dd208d810b60585e1ebb57cb726991c5c4556))

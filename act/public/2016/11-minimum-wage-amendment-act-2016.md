@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16d397d0e4128c6942f3a06ef9b728480da8b6be/act/public/2016/11-minimum-wage-amendment-act-2016.md) | first version |  |
+| 17 March 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920ddd989a830cc1cf93e35c0d2a43959a007877/act/public/2016/11-minimum-wage-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2016: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81338da2bc091901c1609b4811e2642661b2b3d5))
+- 1 April 2016: [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3372de594b39b099be893893b5ecf251a4fd24d3))

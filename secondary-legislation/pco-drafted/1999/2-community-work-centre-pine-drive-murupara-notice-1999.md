@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d623a806999a4c1602311265cc20810330665c6d/secondary-legislation/pco-drafted/1999/2-community-work-centre-pine-drive-murupara-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d58b034d6f3d0d6a44cad45be9ae11d5343bed0/secondary-legislation/pco-drafted/1999/2-community-work-centre-pine-drive-murupara-notice-1999.md) | first version |  |

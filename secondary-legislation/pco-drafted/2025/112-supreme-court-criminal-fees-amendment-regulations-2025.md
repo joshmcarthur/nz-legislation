@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5a45f108b615e7e6e98ee61ac37faf2eb8be044/secondary-legislation/pco-drafted/2025/112-supreme-court-criminal-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dda83475dcfdbd1b4560889a585160b36493af3/secondary-legislation/pco-drafted/2025/112-supreme-court-criminal-fees-amendment-regulations-2025.md) | first version |  |

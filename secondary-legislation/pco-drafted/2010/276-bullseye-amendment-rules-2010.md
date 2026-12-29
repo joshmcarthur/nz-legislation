@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fde3f59e0a3825642b0fb7ba7e074008db255b5/secondary-legislation/pco-drafted/2010/276-bullseye-amendment-rules-2010.md) | first version |  |
+| 19 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c030db9ced44061fef4b3df31df6d04d2b989f39/secondary-legislation/pco-drafted/2010/276-bullseye-amendment-rules-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 October 2010: [Bullseye Rules 2009](../../../secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/542a17a1317b8941d8f53c04e088bcf6ce43b9c8))
+- 3 October 2010: [Bullseye Rules 2009](../../../secondary-legislation/pco-drafted/2009/258-bullseye-rules-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22489920eb26b72644abde5d0a818c6989b3341f))

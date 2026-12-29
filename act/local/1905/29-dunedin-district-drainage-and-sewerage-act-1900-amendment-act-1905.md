@@ -1,6 +1,6 @@
 # Dunedin District Drainage and Sewerage Act 1900 Amendment Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5fff7fccb2d036e93041a27ec67be5c55e305fa0/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c48a96d8868df076f0ca8eba9c174881e5e6b246/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/29/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 29** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a7fa37b5c0ee8dd22837e31fbce7f203cec4c0f6/act/local/1905/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) | first version |  |
+| 23 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a90ba0c9459c6b834bce00e368826c4ae22b218/act/local/1905/29-dunedin-district-drainage-and-sewerage-act-1900-amendment-act-1905.md) | first version |  |

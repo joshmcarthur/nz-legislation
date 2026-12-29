@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93fc8bfc158a5b36a356de0f2dbe89f0515821fa/secondary-legislation/pco-drafted/1978/292-new-zealand-film-commission-act-commencement-order-1978.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6372d7c6318e13d172cead4239fd30a710fccd0/secondary-legislation/pco-drafted/1978/292-new-zealand-film-commission-act-commencement-order-1978.md) | first version |  |

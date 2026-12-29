@@ -1,6 +1,6 @@
 # Samoa Amendment Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/61b56f0b0509331de796b6fdbcc06adfa8206e93/52-samoa-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/52-samoa-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/710d2428e3148f28c6c3945cedec032a84bdf266/52-samoa-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/52-samoa-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/52/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fff3539601e2b70b05817ef5ff974a3f656394f1/act/public/1953/52-samoa-amendment-act-1953.md) | first version |  |
+| 23 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47e1bf59efee0b17aad1b317bade7508e84f58f5/act/public/1953/52-samoa-amendment-act-1953.md) | first version |  |

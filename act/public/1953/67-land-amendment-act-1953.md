@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Survey Amendment Act 1996](../../../act/public/1996/55-survey-amendment-act-1996.md)<br>[Coal Mines Amendment Act 1972](../../../act/public/1972/8-coal-mines-amendment-act-1972.md)<br>[Land Amendment Act 1965](../../../act/public/1965/48-land-amendment-act-1965.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/67e10f7ce194a883be749512f2d79f6da2ccdc28/act/public/1953/67-land-amendment-act-1953.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/67e10f7ce194a883be749512f2d79f6da2ccdc28) |  |
-| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/440f0d078285fc2d70743b1e0de3a4d8c8570eb6/act/public/1953/67-land-amendment-act-1953.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d88282292fdfae9d7149eb8f837f673872574f2e..3ffb0b06c2a3a815c3c02373148ffcd90bddee7f) |
+| 3 September 2007 | [Survey Amendment Act 1996](../../../act/public/1996/55-survey-amendment-act-1996.md)<br>[Coal Mines Amendment Act 1972](../../../act/public/1972/8-coal-mines-amendment-act-1972.md)<br>[Land Amendment Act 1965](../../../act/public/1965/48-land-amendment-act-1965.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd5a177fb16a78f1ac4bb19aaa1904122f99ee7f/act/public/1953/67-land-amendment-act-1953.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd5a177fb16a78f1ac4bb19aaa1904122f99ee7f) |  |
+| 26 November 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87227b58d7f1b1821f1d74c6cf9a7830d08686bc/act/public/1953/67-land-amendment-act-1953.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/30aafa9f0f2a8a12aa94d69c7ee21cba5dbcc2ea..b0836019debeeb88bbca6bb6908f1aecdc1afaae) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
+- 7 October 1994: [Finance Act 1933 (No 2)](../../../act/public/1933/41-finance-act-1933-no-2.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61bcfc7e6eeeb9f9e846551ad4bbd5f9f84d4b05))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e9ccdf793754ee564f69dc8f53863823ff7f64))

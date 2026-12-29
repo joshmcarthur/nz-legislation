@@ -1,6 +1,6 @@
 # Domestic Proceedings Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28be3e38012568ca523e07e81de928295dfcea20/83-domestic-proceedings-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/83-domestic-proceedings-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/83/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a38011109ac17e4094853149e16a82ab83b8eb8/83-domestic-proceedings-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/83-domestic-proceedings-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/83/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 83** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a3df79ef8c04e88e405bbb75c578fddbad6601c/act/public/1974/83-domestic-proceedings-amendment-act-1974.md) | first version |  |
+| 8 November 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ec81858d2bde37db2ce5835c68fa77944a139b2/act/public/1974/83-domestic-proceedings-amendment-act-1974.md) | first version |  |

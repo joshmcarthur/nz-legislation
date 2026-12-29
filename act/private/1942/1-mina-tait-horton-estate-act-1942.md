@@ -4,8 +4,9 @@
 
 **1942 No 1** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 August 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a341b369dc1a72450a8249917adbd6625672867b/act/private/1942/1-mina-tait-horton-estate-act-1942.md) | first version |  |
+| 28 August 1957 | Mina Tait Horton Estate Amendment Act 1957<br>Mina Tait Horton Estate Amendment Act 1955 | [text](https://github.com/joshmcarthur/nz-legislation/blob/1509e1d38a2c1c82bfc98ab509bc5fb74f35132d/act/private/1942/1-mina-tait-horton-estate-act-1942.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1509e1d38a2c1c82bfc98ab509bc5fb74f35132d) |  |
+| 26 October 1942 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6ce85132caf6f554804c8a35bb1ebf036ae950e/act/private/1942/1-mina-tait-horton-estate-act-1942.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b60507a61f8bd689d4d4c36f6bd18f919ae7f5a..ab27f6f47012799b39e1c3daa74770523873ab60) |

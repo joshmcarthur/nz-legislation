@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ba0c28ea6b017460a1413e175a5b9aaa71b35c4/secondary-legislation/pco-drafted/2021/11-new-zealand-business-number-authority-to-require-nzbn-amendment-regulations-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4add3bfc96008b99b2526549e9c48aa5d95d736/secondary-legislation/pco-drafted/2021/11-new-zealand-business-number-authority-to-require-nzbn-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 February 2021: [New Zealand Business Number (Authority to Require NZBN) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/89-new-zealand-business-number-authority-to-require-nzbn-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c48de8d5333412c269fe4b5a07c46cb5388a44ec))
+- 23 February 2021: [New Zealand Business Number (Authority to Require NZBN) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/89-new-zealand-business-number-authority-to-require-nzbn-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/675ded7062fb0a1d9cf0411c198da9084e36a47c))

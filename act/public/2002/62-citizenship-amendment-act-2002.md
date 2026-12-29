@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/267398aa2d81acd6fb615535b46613aea5d919ba/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/267398aa2d81acd6fb615535b46613aea5d919ba) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/761dac91bd049cd8b5698704e1f24f1e9f1251dc/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/edf2a1d86204169e3488eafa755a5cdb039a7cdd..7b6a5860ab77bbbe0913b067a31b40fcebecb9af) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8093518f87fd6849362daac39ca69fe6ea355391/act/public/2002/62-citizenship-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8093518f87fd6849362daac39ca69fe6ea355391) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94e44def22a6fedadef28fd26219b2ed16bb075a/act/public/2002/62-citizenship-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57d0e7c28e74243bd37a3347e6516a52acea277a..2f6c53951acf0ca414d75ceacbba949392b884e6) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f311ad43d6d3ed0b659816d57e1e446261bf1307))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))

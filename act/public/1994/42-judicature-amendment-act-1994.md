@@ -1,6 +1,6 @@
 # Judicature Amendment Act 1994
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/19218bc8d2db61c28471c45d4b29a90393299b70/42-judicature-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/42-judicature-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/628344bff6398255c622d6f7411164e7a84b54ac/42-judicature-amendment-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/42-judicature-amendment-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/42/en/latest/) · [All legislation](../../../README.md)
 
 **1994 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e18d9639af0050e7e99259ad89fb73c9782b8af9/act/public/1994/42-judicature-amendment-act-1994.md) | first version |  |
+| 1 July 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23ed27cc1452e06181521a06532dccd3c9af664a/act/public/1994/42-judicature-amendment-act-1994.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))

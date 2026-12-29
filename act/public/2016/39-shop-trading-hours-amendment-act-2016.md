@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97643f621c1a974ad975bcc08c9f4d50c2ff9f1a/act/public/2016/39-shop-trading-hours-amendment-act-2016.md) | first version |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf80cc9aff5671dbdd455a45efe650b4163cdc92/act/public/2016/39-shop-trading-hours-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2016: [Shop Trading Hours Act 1990](../../../act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48d2331fb7460284a900691bddc2677fd52b7d42))
+- 30 August 2016: [Shop Trading Hours Act 1990](../../../act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c439a93d481232d053907461761e95a19b490c79))

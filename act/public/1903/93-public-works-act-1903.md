@@ -1,6 +1,6 @@
 # Public Works Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/70437dc0dddee075e3a6655eecfc4c3a78ce9a07/93-public-works-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/93-public-works-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/93/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3f797bf3ad1b89f085078c0727c8c2ac121bcb53/93-public-works-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1903/93-public-works-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/public/1903/93/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 93** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5849728b417dcab9c900d4ebac12483147b46044/act/public/1903/93-public-works-act-1903.md) | first version |  |
+| 24 November 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41bee99448884885c7b2d3386e2c256e6704c7d5/act/public/1903/93-public-works-act-1903.md) | first version |  |

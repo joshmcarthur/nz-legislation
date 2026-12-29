@@ -1,6 +1,6 @@
 # Karamu Reserve Act 1889
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aae53a277e15c29d94395328d3048afa7b477735/9-karamu-reserve-act-1889.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1889/9-karamu-reserve-act-1889.md) · [Official version](https://www.legislation.govt.nz/act/local/1889/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1e5fc94003c0c7babdc2bea07391748113a6342e/9-karamu-reserve-act-1889.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1889/9-karamu-reserve-act-1889.md) · [Official version](https://www.legislation.govt.nz/act/local/1889/9/en/latest/) · [All legislation](../../../README.md)
 
 **1889 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe7f95cbef383b63daf227c36bb756546e4f149e/act/local/1889/9-karamu-reserve-act-1889.md) | first version |  |
+| 16 September 1889 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/311d0ca4d0e9dc0e3b8743c23934328097d39f9a/act/local/1889/9-karamu-reserve-act-1889.md) | first version |  |

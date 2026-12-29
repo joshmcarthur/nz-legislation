@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba7ba0ef114e1f87a3d7da6d6aa24dbdf0dcbed5/act/public/1997/69-disabled-persons-community-welfare-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba7ba0ef114e1f87a3d7da6d6aa24dbdf0dcbed5) |  |
-| 16 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b531a96992d847d5685d37e6da87d177bb8b59d5/act/public/1997/69-disabled-persons-community-welfare-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8bdb9e1db503c996ac719098e2a634baa0c5f83..68a49f8588bb1b3a4b4b5b42028f17b66d811fdb) |
+| 3 September 2007 | [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/227548eae8000869d2fdf5d758ea1066e3ed1b23/act/public/1997/69-disabled-persons-community-welfare-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/227548eae8000869d2fdf5d758ea1066e3ed1b23) |  |
+| 16 September 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81b3343ea58264b617737bb8dc10090ec024bf6d/act/public/1997/69-disabled-persons-community-welfare-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ece13534e739581d44de93e782d4751f4e046d8..86b609a0f1f6727a7042257bcdd0a386a5901743) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/63c7ab72e2dc2fa8a6e88ad546ea779c7fd7d7fb))
+- 3 September 2007: [Disabled Persons Community Welfare Act 1975](../../../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cf13cb4acf57997bcdac5a75c31acbe2ee2cb51))

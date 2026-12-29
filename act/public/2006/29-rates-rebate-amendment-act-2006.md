@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e69e89243c193d6e3da2f25d360798019b53189e/act/public/2006/29-rates-rebate-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e69e89243c193d6e3da2f25d360798019b53189e) |  |
-| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80e19eddc659fc3dc6ac02dc256f0f40426d955e/act/public/2006/29-rates-rebate-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27df3db1956189c2de2ada2b51ceca8b278da8ce..8a8cadf9fd3926be99522d856d68707fee389dad) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c88763860977aa684fc18cdb9f8e198adc047ff6/act/public/2006/29-rates-rebate-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c88763860977aa684fc18cdb9f8e198adc047ff6) |  |
+| 27 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91aa6df66258c5674a7abeda6b484aafe6b4f4ac/act/public/2006/29-rates-rebate-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5cb00c2ccaf2af6b99fcc035ec54809d2c533fdf..900397b9d63aaee264d2ccac92de6ad19eab6902) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f527ddbb5099a3314fe072335f834d5d409e129))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abe25b943772d28e52a1b7c1e3074578293dd557))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0c6e7a5a1890e74757769de67d9b29f249f5a0a4/secondary-legislation/pco-drafted/2025/74-health-practitioners-competence-assurance-designation-of-physician-associate.md) | first version |  |
+| 28 April 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d996457300cb0224ac49cebde94f3fd8c067ce3/secondary-legislation/pco-drafted/2025/74-health-practitioners-competence-assurance-designation-of-physician-associate.md) | first version |  |

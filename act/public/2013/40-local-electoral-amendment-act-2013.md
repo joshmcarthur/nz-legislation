@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec4e3b99f0374aeb7cabe9bb073804614f9ca6f9/act/public/2013/40-local-electoral-amendment-act-2013.md) | first version |  |
+| 28 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b811d1c459f855a9c690ec9e6a914e3235c39a70/act/public/2013/40-local-electoral-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (2)
 
-- 29 June 2013: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f84408267702d853280690c1233aa7dd4ae47a3))
-- 29 June 2013: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/38cd2f04521fd7590110a70a3747f8557b272024))
+- 29 June 2013: [Local Electoral Act 2001](../../../act/public/2001/35-local-electoral-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/781e556bd4a4687aa37534adfeed428ce534c1dc))
+- 29 June 2013: [Local Electoral Regulations 2001](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fa70d05f4cdb1feac90aed118cc24c4e46f94ee))

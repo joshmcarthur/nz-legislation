@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e2b3c2467937add1545df5d4d285902fc5c70b/secondary-legislation/pco-drafted/2009/215-biosecurity-small-scale-organism-management-amendment-order-2009.md) | first version |  |
+| 10 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e15f6944da82483c17a82b278475ed1b917cdd72/secondary-legislation/pco-drafted/2009/215-biosecurity-small-scale-organism-management-amendment-order-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2009: [Biosecurity (Small Scale Organism Management) Order 1993](../../../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1cae0e60e03f081e331ac6b4cb5439b6e08e119))
+- 10 September 2009: [Biosecurity (Small Scale Organism Management) Order 1993](../../../secondary-legislation/pco-drafted/1993/324-biosecurity-small-scale-organism-management-order-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/23f2cffcedea3ca1c87623f7d60e66d1d04da946))

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9538c0db663d3a970643521a18c63c7bbb84caa/act/public/2003/106-terrorism-suppression-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9538c0db663d3a970643521a18c63c7bbb84caa) |  |
-| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d07da3f4fc9e051da5bb8fd943b69f530b9d40b/act/public/2003/106-terrorism-suppression-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/283bc2e2d0377eae1488f0273818d6773b4433ca..0669c31d1e7bb68ee26449d09e7b7f4079b01131) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7ad4a244e020679ef99e63ab53143937ed3bbc/act/public/2003/106-terrorism-suppression-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f7ad4a244e020679ef99e63ab53143937ed3bbc) |  |
+| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/409323ab4cecbc877224da862fbe9c70e74421f8/act/public/2003/106-terrorism-suppression-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4041c88f446e359f5060a4a741e3daca2ec143a9..b0eb829d35d54ca14530192caa995bcb6c15e71c) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95b4c75902795a6a997c27c329380238e1c1a392))
-- 3 September 2007: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/791a397ef112b415b24b3055df7a90ab3ca9d1f3))
+- 3 September 2007: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47a8e53077440c4817fa13a871a3e172cd4a545d))
+- 3 September 2007: [Terrorism Suppression Act 2002](../../../act/public/2002/34-terrorism-suppression-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e3f286b5932b7a6a6fde63b896aa7606ae84e9b))

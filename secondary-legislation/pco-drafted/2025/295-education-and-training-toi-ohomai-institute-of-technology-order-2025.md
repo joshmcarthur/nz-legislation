@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79a84a08e820140c90afa13b90f791d5b84bd621/secondary-legislation/pco-drafted/2025/295-education-and-training-toi-ohomai-institute-of-technology-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0acc499474a98bb94717c48bacdec13988784227/secondary-legislation/pco-drafted/2025/295-education-and-training-toi-ohomai-institute-of-technology-order-2025.md) | first version |  |

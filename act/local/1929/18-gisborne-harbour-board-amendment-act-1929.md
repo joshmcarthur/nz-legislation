@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d12a263b26267c5ea5462e39288ed0c4a72b9054/act/local/1929/18-gisborne-harbour-board-amendment-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d12a263b26267c5ea5462e39288ed0c4a72b9054) |  |
-| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2884082b0a7c25d222d62d9f5c550fb033a1c897/act/local/1929/18-gisborne-harbour-board-amendment-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/00aeb33190be5d451f44cbd16b8c6d9275a34853..6563a17e86835ca777d171ca9d80408b9b28e77f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7319d86d9cfb4a7b136b66d4216b93113da4eb52/act/local/1929/18-gisborne-harbour-board-amendment-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7319d86d9cfb4a7b136b66d4216b93113da4eb52) |  |
+| 7 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bb430809e7cea5c0921b983b0990e9355f7be26/act/local/1929/18-gisborne-harbour-board-amendment-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0940b79e4ec2c2767b7c2220d62da7c7ef9cec4d..0c936a65bd95f7c06c51b24cf4b58402dad7c996) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Gisborne Harbour Act 1905](../../../act/local/1905/15-gisborne-harbour-act-1905.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8cc0cd0d79e9d6eb2dba6fcc7fb274d1dd70b16))
+- 3 September 2007: [Gisborne Harbour Act 1905](../../../act/local/1905/15-gisborne-harbour-act-1905.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8eba377570dff74d106312dc612e79a0955fdbef))

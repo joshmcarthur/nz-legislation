@@ -1,6 +1,6 @@
 # Justices of the Peace Amendment Act (No. 2) 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75adfa78bd5983b994b38e536153ed7431e48e88/71-justices-of-the-peace-amendment-act-no-2-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/71-justices-of-the-peace-amendment-act-no-2-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/aebd1ec5ae28a32f1642f5e6c69f4ee97c3ce9a9/71-justices-of-the-peace-amendment-act-no-2-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/71-justices-of-the-peace-amendment-act-no-2-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/71/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7344636d0cc3afdc7ad0f5d81286d1729e24392e/act/public/1955/71-justices-of-the-peace-amendment-act-no-2-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d8de2c63f6a981c66b888f39a910a8f3de81fa6/act/public/1955/71-justices-of-the-peace-amendment-act-no-2-1955.md) | first version |  |

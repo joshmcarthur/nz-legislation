@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e36ca502911f84ea24de3a10ff0b1c29df587571/act/public/2003/36-imports-and-exports-restrictions-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e36ca502911f84ea24de3a10ff0b1c29df587571) |  |
-| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7005b863c3a8c058eeec52e527d31051b1c79254/act/public/2003/36-imports-and-exports-restrictions-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/39b2358318109b397b486d21da943a5213d581fc..e3e0cf710329d840f29d68a7558992cafe36959f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eca9b3aaf42253c8d30d6782bb73e514833fd44/act/public/2003/36-imports-and-exports-restrictions-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6eca9b3aaf42253c8d30d6782bb73e514833fd44) |  |
+| 7 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cfce0dd5dc7cd954aec8be4196ba67b45d7fe20/act/public/2003/36-imports-and-exports-restrictions-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7f738416c1e074f367699451f8b32a7c682dfd3d..76d0e7c671b427ee5bcc51c86463d91a1c1979d0) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c8de5045a25ef6ff7d844fc107aac6d5e4cd3952))
+- 8 July 2003: [Temporary Safeguard Authorities Act 1987](../../../act/public/1987/88-temporary-safeguard-authorities-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3006152be0bd28145c782c01e816896212d1fa0))
+- 3 September 2007: [Imports and Exports (Restrictions) Act 1988](../../../act/public/1988/157-import-control-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad32e8a2c196ae3931761b296b8082fd2f70cafc))

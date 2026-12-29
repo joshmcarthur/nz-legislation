@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/435acd1383cb973f4c84f5ff86c995391e043e66/act/public/2008/4-building-amendment-act-2008.md) | first version |  |
+| 14 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a506b07cee3e31e4a8def98457a2baf137e9e16/act/public/2008/4-building-amendment-act-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8fa9136fe5525f16029c088e979872c3427ac4a0))
+- 15 March 2008: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25ef71dd46f404d9dc7488c6a38508eac0bf7cac))

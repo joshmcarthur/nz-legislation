@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/666bbc10bf6de56d7ba4d5c532f59c861c76c750/secondary-legislation/pco-drafted/2026/350-parliamentary-annuities-determination-2026.md) | first version |  |
+| 1 December 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f327dd7ad9cb2c7cbba7d8f130e2a4dfdaea7554/secondary-legislation/pco-drafted/2026/350-parliamentary-annuities-determination-2026.md) | first version |  |

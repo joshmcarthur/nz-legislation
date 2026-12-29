@@ -1,6 +1,6 @@
 # National Research Advisory Council Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4b7c5a5440723b7db9964601d2406c907d5b8e4a/107-national-research-advisory-council-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/107-national-research-advisory-council-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/107/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f347329f503c178b707737596f3d3e4eaf9d7d7f/107-national-research-advisory-council-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/107-national-research-advisory-council-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/107/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 107** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/108bf7eb8d02dc703145e446dd643506c5953a84/act/public/1976/107-national-research-advisory-council-amendment-act-1976.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/209eda9ed9c99afae96b62be63697da387e6fe46/act/public/1976/107-national-research-advisory-council-amendment-act-1976.md) | first version |  |

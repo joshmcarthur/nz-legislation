@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70e2c77966400c198ca68bfe20ca52ebf07e771c/secondary-legislation/pco-drafted/1991/105-north-city-bus-limited-vesting-order-1991.md) | first version |  |
+| 14 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b5572e1df153f09d67e8fc02f173e2372bba03d/secondary-legislation/pco-drafted/1991/105-north-city-bus-limited-vesting-order-1991.md) | first version |  |

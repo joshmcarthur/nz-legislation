@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0d6391b892cb52fbb985effe0733cab46eaccc6/secondary-legislation/pco-drafted/2020/219-the-royal-new-zealand-naval-reserves-officers-decorations.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f0293d59b422618e13eb38b0737f29dc17c260/secondary-legislation/pco-drafted/2020/219-the-royal-new-zealand-naval-reserves-officers-decorations.md) | first version |  |

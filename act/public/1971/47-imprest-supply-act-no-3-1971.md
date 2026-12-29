@@ -1,6 +1,6 @@
 # Imprest Supply Act (No 3) 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/13962dce235ce956e37c8b538afc50c1a396f111/47-imprest-supply-act-no-3-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/47-imprest-supply-act-no-3-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/47/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2cd0991623a32d0b20ad95961bbc805ac47450d/47-imprest-supply-act-no-3-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/47-imprest-supply-act-no-3-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/47/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 47** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d2fad40420664f0abacc6811644fc6a19c58b64/act/public/1971/47-imprest-supply-act-no-3-1971.md) | first version |  |
+| 3 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d95e2c80fb161c90bebcffd317bce0de66e6c5c7/act/public/1971/47-imprest-supply-act-no-3-1971.md) | first version |  |

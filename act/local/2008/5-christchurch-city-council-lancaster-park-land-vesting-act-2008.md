@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/abf777ec51d6c330be5b1fef8abdf0cce1f5a6f9/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/abf777ec51d6c330be5b1fef8abdf0cce1f5a6f9) |  |
-| 29 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f267b14d1a8e1f3d6e2da95c64fdfceded339603/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4c89848528cc426f31299009a2c43f7eb5e746c8..5aa74928cc4410a636ac6a2d4f63e8eace5a4e1b) |
+| 12 November 2018 | [Land Transfer Act 2017](../../../act/public/2017/30-land-transfer-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e551296c188bab5f90b1e8288b8b2e6bf3747ef0/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e551296c188bab5f90b1e8288b8b2e6bf3747ef0) |  |
+| 29 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03b9f399c0d6a44191440f53191d3d7ca843c4e8/act/local/2008/5-christchurch-city-council-lancaster-park-land-vesting-act-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43761c029acb69e15f29e6e8eb5b16f6f04e7b15..29404e025803f3a6b003347c24313b2c7d8083aa) |
+
+## What this law changed (1)
+
+- 30 August 2008: [Victory Park Act 1919](../../../act/local/1919/4-victory-park-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c04fc445733bd79274d9807f6ae2571bd3f10c45))

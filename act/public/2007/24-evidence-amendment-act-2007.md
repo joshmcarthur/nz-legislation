@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88bd4eb48790c39ffd8507ecf07a8d5dc8809594/act/public/2007/24-evidence-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4ff86a5246fdac3da5b30316fdb7873de6eb538/act/public/2007/24-evidence-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5745afcba74c03af17ca28e989de822143a02a88))
+- 3 September 2007: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4fceb6897eb19ef697ebb164fbaf0e4ad6de8719))

@@ -4,8 +4,13 @@
 
 **1949 No 46** · In force. On `main` · Ministry of Māori Development—Te Puni Kōkiri
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac143c610d677f0bd357ec7ae749225f4ce30eea/act/public/1949/46-maori-purposes-act-1949.md) | first version |  |
+| 1 August 1991 | [Rehabilitation Act Repeal Act 1991](../../../act/public/1991/80-rehabilitation-act-repeal-act-1991.md)<br>[Maori Community Development Act 1962](../../../act/public/1962/133-maori-welfare-act-1962.md)<br>[Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md)<br>[Maori Affairs Act 1953](../../../act/public/1953/94-maori-affairs-act-1953.md)<br>[Maori Purposes Act 1956](../../../act/public/1956/43-maori-purposes-act-1956.md)<br>and 2 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/0595621387db2f0c5b6fb719e2ff77975c456253/act/public/1949/46-maori-purposes-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0595621387db2f0c5b6fb719e2ff77975c456253) |  |
+| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1809bcee309d25988103eb32c82f3aa389c674ef/act/public/1949/46-maori-purposes-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8d2ca2a52eba986784043b9867236fbf65306399..67b6f50716b116b77fc60c2275f95c2adfe157e4) |
+
+## What this law changed (1)
+
+- 1 February 1982: [Finance Act (No 2) 1946](../../../act/public/1946/41-finance-act-no-2-1946.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61643ce8b308b591a9743aab1ee6dd3916f02dce))

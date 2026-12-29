@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/189bae434ef1a3de69b07d71dc3a376251b2c720/act/public/1996/7-residential-tenancies-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/189bae434ef1a3de69b07d71dc3a376251b2c720) |  |
-| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aefdc3273a5a152318ba0fceadeaf348a8f25903/act/public/1996/7-residential-tenancies-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f975422054a0b9bc5b4e2df1018fee40dc48e8aa..928b08c49fa76bdbdec6fdb4226e67f3422065c6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15b0ad7dd80938d8eb86059c1b293fef659ccc8e/act/public/1996/7-residential-tenancies-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/15b0ad7dd80938d8eb86059c1b293fef659ccc8e) |  |
+| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acac45d5db273ab5d54b58124b5ffa92c9dd0585/act/public/1996/7-residential-tenancies-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84d8845fe3861e38c75763bcba2e805e7ee1f12b..19a8b2800aaeff821658ccd46fe9e8c194a69aa1) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44cd2b89d200c07e8b9e84dd937b0dbb1f936a94))
-- 3 September 2007: [Residential Tenancies Amendment Act 1992](../../../act/public/1992/79-residential-tenancies-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d6ed550fb3bb5100e3c0ed85497847e11087db0))
+- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d3cae2a26fc6779e70240a41f943bc1e2d2632b))
+- 3 September 2007: [Residential Tenancies Amendment Act 1992](../../../act/public/1992/79-residential-tenancies-amendment-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8d7531419fc3d7da87326b8b469f7fa5c04e3b))

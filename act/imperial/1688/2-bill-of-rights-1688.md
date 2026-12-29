@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2015 | [Royal Succession Act 2013](../../../act/public/2013/149-royal-succession-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdd1822fb32e320380298a6f68ab42d119797e10/act/imperial/1688/2-bill-of-rights-1688.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bdd1822fb32e320380298a6f68ab42d119797e10) |  |
-| 1 January 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dae750ee31f6d064f3c7bae2b9dff9a3b990251/act/imperial/1688/2-bill-of-rights-1688.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d405a6beae3933264124f1997e7943b902a7193c..144eb15bd0451e7fc9cfc79b7097d15c90ec1f97) |
+| 26 March 2015 | [Royal Succession Act 2013](../../../act/public/2013/149-royal-succession-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/918df38b4f37d00016b81423ddce3c3908b903b1/act/imperial/1688/2-bill-of-rights-1688.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/918df38b4f37d00016b81423ddce3c3908b903b1) |  |
+| 1 January 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab4632f4a1ff4243a568cf275b0d06ef6d763f0/act/imperial/1688/2-bill-of-rights-1688.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/369a67c4fc6068672e67cc3657a6b25d759d31fa..99f2fee0d7b8168d05d2724aa1e2b5603208970b) |

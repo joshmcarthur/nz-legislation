@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0f6023c4999d0375d4152d00f2f7ed1d0661ea4/secondary-legislation/pco-drafted/2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md) | first version |  |
+| 18 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d34fe98e0f3c6cf49b3b59a20d2ba50fd2c3380/secondary-legislation/pco-drafted/2023/255-social-security-temporary-additional-supportsevere-weather-events-taa-programme.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 September 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e44d18c18cd1ddb45c0a2f30b8984163bcb438b8))
+- 25 September 2023: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d025149ab1c4ca7ee0cc036798223c794dd0120a))

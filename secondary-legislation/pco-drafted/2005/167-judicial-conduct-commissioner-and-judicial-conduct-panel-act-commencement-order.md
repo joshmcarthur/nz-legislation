@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32384b1bbdbbfb9da7002d1e84b7d09e46437343/secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea0e9303a961a20704813b1639324ac377bb1b09/secondary-legislation/pco-drafted/2005/167-judicial-conduct-commissioner-and-judicial-conduct-panel-act-commencement-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2007: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68035a7ccf42c1a773e4b97b43f75a83c2e2c68c))
+- 1 July 2007: [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../../../act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b276dd52ba2f57e43b56e4a9aa5bd85d7fd904b4))

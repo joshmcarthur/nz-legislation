@@ -1,11 +1,19 @@
 # Education (Export Education Levy) Regulations 2011
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2ba294c6091cc9a406eeb10d2f30cff2590e2de/383-education-export-education-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/383/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1626ac84124197b2181abb3e0548d96b7f62bd53/383-education-export-education-levy-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/383/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2011/383** · Ended on 1 January 2022. Not on `main` · Ministry of Education
 
-## 1 version
+## 5 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2ba294c6091cc9a406eeb10d2f30cff2590e2de/383-education-export-education-levy-regulations-2011.md) | first version |  |
+| 1 January 2022 | [Education (Export Education Levy) Regulations 2011 Revocation Order 2021](../../../secondary-legislation/pco-drafted/2021/395-education-export-education-levy-regulations-2011-revocation-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1626ac84124197b2181abb3e0548d96b7f62bd53/383-education-export-education-levy-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/beac925cd1a60836a57c79532f1b27252c6a4571) |  |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f2e6a58afb1e46294558fe2fc4b4f26d7277a74/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f2e6a58afb1e46294558fe2fc4b4f26d7277a74) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1bcdac8fcae287eff0cc62f304e2fd90b83e9d4a..1626ac84124197b2181abb3e0548d96b7f62bd53) |
+| 1 January 2019 | [Education (Export Education Levy) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/245-education-export-education-levy-amendment-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5eb1cc29edc4e481d0616106b5da64996d7126d1/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5eb1cc29edc4e481d0616106b5da64996d7126d1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e95daf89dfbc84ff562a93a773f4bab5cdc3ee27..1626ac84124197b2181abb3e0548d96b7f62bd53) |
+| 30 May 2017 | [Education (Export Education Levy) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/76-education-export-education-levy-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fb381df7f226d555e469ed5d25043d46638e182/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fb381df7f226d555e469ed5d25043d46638e182) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c5ae34308cfa5b7f981981dc52676161ac36fbe2..1626ac84124197b2181abb3e0548d96b7f62bd53) |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8b0f2b7ced1743f3600e4a0068d88eb7423b4a3/secondary-legislation/pco-drafted/2011/383-education-export-education-levy-regulations-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e10850f6a528553a5211d5b073ab6fe8cf55f8cc..1626ac84124197b2181abb3e0548d96b7f62bd53) |
+
+## What this law changed (1)
+
+- 1 January 2012: [Education (Export Education Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/358-education-export-education-levy-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af5152c3589c82a4c436f788ec54f98303bd3203))

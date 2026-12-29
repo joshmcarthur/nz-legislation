@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d91d4dd2ae703d47c991606fa6c8898939d3abb5/secondary-legislation/pco-drafted/2021/378-maritime-transport-act-conventions-amendment-order-2021.md) | first version |  |
+| 22 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba0883265655d642bde849a968b55fee50e96d4d/secondary-legislation/pco-drafted/2021/378-maritime-transport-act-conventions-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 November 2021: [Maritime Transport Act (Conventions) Order 1994](../../../secondary-legislation/pco-drafted/1994/273-maritime-transport-act-conventions-order-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd060b8f2ba2b8cffe7987cccd28ca2daf97741b))
+- 26 November 2021: [Maritime Transport Act (Conventions) Order 1994](../../../secondary-legislation/pco-drafted/1994/273-maritime-transport-act-conventions-order-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6510a5b10ac6588b601fb0135fe37fd0f224efdd))

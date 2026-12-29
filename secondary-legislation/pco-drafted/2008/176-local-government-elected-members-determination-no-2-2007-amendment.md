@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5585e4e5d83d5a29f7789fe006b76c7a7f5bc85b/secondary-legislation/pco-drafted/2008/176-local-government-elected-members-determination-no-2-2007-amendment.md) | first version |  |
+| 24 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34edd1d1158614046b7bc7113fc0ff55973dd70e/secondary-legislation/pco-drafted/2008/176-local-government-elected-members-determination-no-2-2007-amendment.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 July 2008: [Local Government Elected Members Determination (No 2) 2007](../../../secondary-legislation/pco-drafted/2007/391-local-government-elected-members-determination-no-2-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c41844ec3e746836101ce8196ef1b6f3e0a90a6))

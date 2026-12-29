@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1d56c1c13cc7a5ce07978228210a35235d4eadf/act/public/1999/90-local-government-amendment-act-no-3-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f1d56c1c13cc7a5ce07978228210a35235d4eadf) |  |
-| 31 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceac6905787ab64b52090bea593c9e63fef8074d/act/public/1999/90-local-government-amendment-act-no-3-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f121455ff1d6b06985c49042581c0dc35edc297b..80fdcaec83dad2d17176d79d950b25239d1f7052) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64d604d007dc55ab7b09baad65a8735650f2b326/act/public/1999/90-local-government-amendment-act-no-3-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/64d604d007dc55ab7b09baad65a8735650f2b326) |  |
+| 31 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c597e2ba2080ade67767366795f3d5647618884f/act/public/1999/90-local-government-amendment-act-no-3-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f7da80eee026e5683efcfab007febeb9a231137..1eea7b6574a32c4cf5add3eb2b53fe61aabcf717) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))

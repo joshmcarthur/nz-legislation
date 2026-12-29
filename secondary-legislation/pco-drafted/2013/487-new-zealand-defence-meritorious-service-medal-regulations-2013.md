@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff36c39fd6fc84db39b4e344790e8db444ad2d6a/secondary-legislation/pco-drafted/2013/487-new-zealand-defence-meritorious-service-medal-regulations-2013.md) | first version |  |
+| 9 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/35f886ab8968297a60c3b0ab1666dcc0bdbf6ba0/secondary-legislation/pco-drafted/2013/487-new-zealand-defence-meritorious-service-medal-regulations-2013.md) | first version |  |

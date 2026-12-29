@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1064dfe419b53466698f72d054f41ad9f0d1cb2/secondary-legislation/pco-drafted/2013/307-accident-compensation-amendment-act-2013-commencement-order-2013.md) | first version |  |
+| 29 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/860abd149ac231a7a47313d0c57e73eb1ebf5926/secondary-legislation/pco-drafted/2013/307-accident-compensation-amendment-act-2013-commencement-order-2013.md) | first version |  |

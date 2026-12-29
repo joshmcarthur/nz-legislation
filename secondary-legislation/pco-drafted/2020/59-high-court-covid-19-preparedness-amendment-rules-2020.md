@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb0bc47e81c6a475dd4c871d1a790c9e64bd5078/secondary-legislation/pco-drafted/2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md) | first version |  |
+| 9 April 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4499897263f2bbdcc69844fb4d67d55263e2db33/secondary-legislation/pco-drafted/2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c67037f253130b88484e8007de79ef2abbc754ed))
+- 9 April 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e281768f1e7ae167ae1cb5d698278e3e2fa0d074))

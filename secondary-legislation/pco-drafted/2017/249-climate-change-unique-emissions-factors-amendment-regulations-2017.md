@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf2ac56cb21272e7ab1118b2539ae4a94a284a8b/secondary-legislation/pco-drafted/2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md) | first version |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a97330c94d7711e947e896550071c52448ce20af/secondary-legislation/pco-drafted/2017/249-climate-change-unique-emissions-factors-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2018: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99a6fce4d75df6dd05c6a1203dc2153bfc8a6209))
+- 1 January 2018: [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84236a6254a86bbe1cca9b4afab9e39ba050c855))

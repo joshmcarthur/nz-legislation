@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82cd2648c0993b4b0c0f8d8e01f299645ae6d79e/secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3173e1311fc99ef86585aa8a2671ddb2bb71883e/secondary-legislation/pco-drafted/2017/218-privacy-information-sharing-agreement-between-ministry-of-justice-and-crown-law.md) | first version |  |
+
+## What this law changed (1)
+
+- 15 September 2017: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98a250d533febc6b0902d3976247bdca1cd8a5ee))

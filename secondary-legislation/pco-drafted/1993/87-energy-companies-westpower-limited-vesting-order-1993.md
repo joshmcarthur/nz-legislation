@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f013a372da3697e3af83bcc8197167e9fb8a5b4/secondary-legislation/pco-drafted/1993/87-energy-companies-westpower-limited-vesting-order-1993.md) | first version |  |
+| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6093f4621b189a97463dbc167b9ba0ec9ebd53a/secondary-legislation/pco-drafted/1993/87-energy-companies-westpower-limited-vesting-order-1993.md) | first version |  |

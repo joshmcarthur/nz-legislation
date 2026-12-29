@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b16b0d323726790604a7881b898503e86f935040/secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md) | first version |  |
+| 30 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac6d01c5b3562d3b670e50172946e76b15789e04/secondary-legislation/pco-drafted/2024/210-ombudsmen-ministry-of-disabled-people-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf85e4d7c2c91952af86267913301c6650117a91))
+- 1 December 2024: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91e184844de2b79336cf6a4602b9e9875e0ac6f9))

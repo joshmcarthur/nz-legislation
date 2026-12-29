@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72a37ec75907941fbd3888a993fd16768d799ad3/secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e0804e8061192d5260440a83d5d2d154dd62b8d/secondary-legislation/pco-drafted/1996/95-wildlife-order-1996.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6121c294103c38549a21916b48ce8b7211bb081f))
+- 3 September 2007: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a41afe609e287dc88e96d023b6cea157526244b))

@@ -1,6 +1,6 @@
 # Social Security Amendment Act 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbbee49437a79f7ad41f3d438c4937039bb766b7/22-social-security-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/22-social-security-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ce7a79135bedd887c836904056d587379ff0f5b/22-social-security-amendment-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/22-social-security-amendment-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/22/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b7711e0c10484feaedfb6d21c211f5066ced3a6/act/public/1962/22-social-security-amendment-act-1962.md) | first version |  |
+| 23 November 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c1a54135b0600b07d09c324393ef229b93b36d7/act/public/1962/22-social-security-amendment-act-1962.md) | first version |  |

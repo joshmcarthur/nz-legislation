@@ -1,11 +1,17 @@
 # Layby Sales Act 1971
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5ccf54a17eb424d37c299616e44619e4b6a7b60c/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/75643fc998fa0135f48d3a91c1b4a5383bb1bc9e/80-layby-sales-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/80-layby-sales-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/80/en/latest/) · [All legislation](../../../README.md)
 
 **1971 No 80** · Ended on 17 June 2014. Not on `main` · Ministry of Business, Innovation, and Employment
 
-## 1 version
+## 5 versions
+
+> There is no text between 8 December 1971 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ccf54a17eb424d37c299616e44619e4b6a7b60c/80-layby-sales-act-1971.md) | first version |  |
+| 17 June 2014 | [Fair Trading Amendment Act 2013](../../../act/public/2013/143-fair-trading-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/75643fc998fa0135f48d3a91c1b4a5383bb1bc9e/80-layby-sales-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48379f296f529a70faea333dc15046ccc1b38f4c) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c211ec4fc1e633b6735d2925a85d6d1d188eacdd/act/public/1971/80-layby-sales-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c211ec4fc1e633b6735d2925a85d6d1d188eacdd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53eec882fb670e954a9d95f584a1ee532b18c354..75643fc998fa0135f48d3a91c1b4a5383bb1bc9e) |
+| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/546dfe64af2ed0930297db358058a0e57e1e6f07/act/public/1971/80-layby-sales-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/546dfe64af2ed0930297db358058a0e57e1e6f07) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2806aa14d3313deaec161f91c3824f6d936fbaec..75643fc998fa0135f48d3a91c1b4a5383bb1bc9e) |
+| 3 September 2007 | [Layby Sales Amendment Act 2000](../../../act/public/2000/70-layby-sales-amendment-act-2000.md)<br>[Motor Vehicle Sales Act 2003](../../../act/public/2003/12-motor-vehicle-sales-act-2003.md)<br>[Company Law Reform (Transitional Provisions) Act 1994](../../../act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md)<br>[Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md)<br>[Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md)<br>and 2 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a04d8aeb824f206be9a2ff18e2ff569cb97a15a/act/public/1971/80-layby-sales-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a04d8aeb824f206be9a2ff18e2ff569cb97a15a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52afde15c1a1ce20228001402d0beea1fa011577..75643fc998fa0135f48d3a91c1b4a5383bb1bc9e) |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1bc4564bdd15d5a5ba888be58535bf33d4938a8/act/public/1971/80-layby-sales-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6815e4618ea8312d0a960a256a83907e9443ea74..75643fc998fa0135f48d3a91c1b4a5383bb1bc9e) |

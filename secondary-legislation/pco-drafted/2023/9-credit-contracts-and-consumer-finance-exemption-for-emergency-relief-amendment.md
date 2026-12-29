@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c425ad529a81ea26ed4c150f9a255ce9d8a4e89/secondary-legislation/pco-drafted/2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md) | first version |  |
+| 20 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc113755f16c16fd140b71cf63c7f1b39206c6f1/secondary-legislation/pco-drafted/2023/9-credit-contracts-and-consumer-finance-exemption-for-emergency-relief-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 February 2023: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/12436c2201d91ff97a324af3ed4a854ea091dc60))
+- 20 February 2023: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb4a6c8f9926397015e569c6d84808b595b1e796))

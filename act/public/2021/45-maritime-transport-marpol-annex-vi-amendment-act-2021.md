@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed0512d611064e3c3fd153d201265a6ee13002ae/act/public/2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md) | first version |  |
+| 15 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a613a4f05e91e778e647582425d40d47a04f7568/act/public/2021/45-maritime-transport-marpol-annex-vi-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (2)
 
-- 16 November 2021: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6284e964bbddb3f8feee9bffb582ce583e7693b7))
-- 16 November 2021: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab313281ea44642a633af180aeb9043799cc28d))
+- 16 November 2021: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e2d9879d123441884ab41a6dc38e2e6bbaa5a66))
+- 16 November 2021: [Maritime Transport (Marine Protection Conventions) Order 1999](../../../secondary-legislation/pco-drafted/1999/263-maritime-transport-marine-protection-conventions-order-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8b2ae72a93bdded4e370863a69b38f14e06b995))

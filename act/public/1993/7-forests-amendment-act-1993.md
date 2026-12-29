@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71ea06c2dac570230a2eb4c9fe1d2217deae4bd0/act/public/1993/7-forests-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/71ea06c2dac570230a2eb4c9fe1d2217deae4bd0) |  |
-| 24 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0293d68a7dbda610041f22c7d883e60143831d98/act/public/1993/7-forests-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/15cbf48ddca3f62ab5fa1dc25fd8dcd294928500..9099c67335831e54123b97d7524a8610f75d6f0b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/473d9b838597979c57318597fd0398005ffb43a4/act/public/1993/7-forests-amendment-act-1993.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/473d9b838597979c57318597fd0398005ffb43a4) |  |
+| 24 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1154ffa1975f5bdbf00d2c150cec7ebd95653ee/act/public/1993/7-forests-amendment-act-1993.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a3a4cb9890fb940dabef9fd4b62a6e5f803eba99..d9ff08296d0317b5bbe4bbf9cfeb50d2eb5f738b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac091db4b6df57d9afbadc813c630750a46d24ec))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3af82bc798406355c879fb475361a57665d57a66))

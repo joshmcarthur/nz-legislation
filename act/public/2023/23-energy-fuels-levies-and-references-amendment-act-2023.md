@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1ca24566f118436fca52c2bc56763e19d9530f5/act/public/2023/23-energy-fuels-levies-and-references-amendment-act-2023.md) | first version |  |
+| 19 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66b0c20ced7361f7362b4a3730c63a0c1da6c412/act/public/2023/23-energy-fuels-levies-and-references-amendment-act-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dde51dd0a0eb40ac2fb80c4123a2e823db0d60a))
+- 1 July 2023: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/338af0f47cb5ecec771669c29afa13b41a4f160a))

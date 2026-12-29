@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24d378bce9400903d10cf0494ac4f9163959343d/secondary-legislation/pco-drafted/2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md) | first version |  |
+| 26 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7be0c3737cf7455a7d1a506679ca36e8003e0e1d/secondary-legislation/pco-drafted/2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2014: [Energy Efficiency (Energy Using Products) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31c94be2196cdae48345097e21077cbef4aa942c))
+- 1 April 2014: [Energy Efficiency (Energy Using Products) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba4a81fb3a5af071d9d0cc602c5522e007e055c5))

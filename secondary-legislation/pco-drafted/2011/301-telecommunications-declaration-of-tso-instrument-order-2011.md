@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c6ae4a220ef2ac146d3dda969e05a9b069c0dd4/secondary-legislation/pco-drafted/2011/301-telecommunications-declaration-of-tso-instrument-order-2011.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c90a0389c07841bfd162603e94dbbd53386f796/secondary-legislation/pco-drafted/2011/301-telecommunications-declaration-of-tso-instrument-order-2011.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 October 2011: [Telecommunications (Declaration of TSO Instrument) Order 2004](../../../secondary-legislation/pco-drafted/2004/239-telecommunications-declaration-of-tso-instrument-order-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dbb39abcace35befea309155a113ab43c48653c6))

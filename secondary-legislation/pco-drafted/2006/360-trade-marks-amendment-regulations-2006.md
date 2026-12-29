@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d24a3db0ee3cc7649f893fcb2229f6337ee582d/secondary-legislation/pco-drafted/2006/360-trade-marks-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40e646de9af002c23e7f8d46c9bdd92c07478e9d/secondary-legislation/pco-drafted/2006/360-trade-marks-amendment-regulations-2006.md) | first version |  |

@@ -16,12 +16,12 @@
 | [Napier Borough Endowments Amendment Act 1999](../act/local/1999/3-napier-borough-endowments-amendment-act-1999.md) | 1999 No 3 | 2 | 2007-09-03 | yes |
 | [Napier City (Kennedy Park) Motel Empowering Act 1964](../act/local/1964/5-napier-city-kennedy-park-motel-empowering-act-1964.md) | 1964 No 5 | 1 | 1964-09-04 |  |
 | [Napier City (Westshore Streets Improvement) Empowering Act 1951](../act/local/1951/12-napier-city-westshore-streets-improvement-empowering-act-1951.md) | 1951 No 12 | 1 | 1951-12-01 |  |
-| [Napier City Council (Land) Empowering Act 1989](../act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | 1989 No 6 | 1 | 1989-11-28 | yes |
-| [Napier City Council (Sale of Liquor) Empowering Act 1993](../act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | 1993 No 3 | 1 | 1993-03-31 | yes |
+| [Napier City Council (Land) Empowering Act 1989](../act/local/1989/6-napier-city-council-land-empowering-act-1989.md) | 1989 No 6 | 2 | 1989-11-28 | yes |
+| [Napier City Council (Sale of Liquor) Empowering Act 1993](../act/local/1993/3-napier-city-council-sale-of-liquor-empowering-act-1993.md) | 1993 No 3 | 2 | 1993-03-31 | yes |
 | [Napier City Special Rates Consolidation Act 1950](../act/local/1950/10-napier-city-special-rates-consolidation-act-1950.md) | 1950 No 10 | 1 | 1950-10-06 |  |
 | [Napier Foreshore Act 1927](../act/local/1927/19-napier-foreshore-act-1927.md) | 1927 No 19 | 2 | 2007-09-03 | yes |
-| [Napier Foreshore Extension Act 1935](../act/local/1935/10-napier-foreshore-extension-act-1935.md) | 1935 No 10 | 1 | 1935-10-26 | yes |
-| [Napier Foreshore Extension Act 1966](../act/local/1966/23-napier-foreshore-extension-act-1966.md) | 1966 No 23 | 1 | 1966-10-14 | yes |
+| [Napier Foreshore Extension Act 1935](../act/local/1935/10-napier-foreshore-extension-act-1935.md) | 1935 No 10 | 2 | 1935-10-26 | yes |
+| [Napier Foreshore Extension Act 1966](../act/local/1966/23-napier-foreshore-extension-act-1966.md) | 1966 No 23 | 2 | 1966-10-14 | yes |
 | [Napier Gas Company Amendment and Enlargement Act 1936](../act/private/1936/6-napier-gas-company-amendment-and-enlargement-act-1936.md) | 1936 No 6 | 1 | 1936-10-16 |  |
 | [Napier Gas Company's Act 1875](../act/local/1875/3-napier-gas-companys-act-1875.md) | 1875 No 3 | 1 | 1875-10-12 |  |
 | [Napier Gas Company's Act 1875 Amendment Act 1885](../act/private/1885/4-napier-gas-companys-act-1875-amendment-act-1885.md) | 1885 No 4 | 1 | 1885-09-22 |  |
@@ -34,18 +34,18 @@
 | [Napier Harbour Board Amendment and Endowment Improvement Act 1912](../act/local/1912/31-napier-harbour-board-amendment-and-endowment-improvement-act-1912.md) | 1912 No 31 | 2 | 2007-09-03 | yes |
 | [Napier Harbour Board Amendment and Further Empowering Act 1889](../act/local/1889/11-napier-harbour-board-amendment-and-further-empowering-act-1889.md) | 1889 No 11 | 1 | 1889-09-16 |  |
 | [Napier Harbour Board and Napier Borough Enabling Act 1926](../act/local/1926/14-napier-harbour-board-and-napier-borough-enabling-act-1926.md) | 1926 No 14 | 2 | 2007-09-03 | yes |
-| [Napier Harbour Board and Napier Borough Enabling Act 1933](../act/local/1933/8-napier-harbour-board-and-napier-borough-enabling-act-1933.md) | 1933 No 8 | 1 | 1933-12-21 | yes |
-| [Napier Harbour Board and Napier Borough Enabling Act 1936](../act/local/1936/4-napier-harbour-board-and-napier-borough-enabling-act-1936.md) | 1936 No 4 | 1 | 1936-06-12 | yes |
-| [Napier Harbour Board and Napier Borough Enabling Act 1945](../act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | 1945 No 9 | 1 | 1945-11-25 | yes |
+| [Napier Harbour Board and Napier Borough Enabling Act 1933](../act/local/1933/8-napier-harbour-board-and-napier-borough-enabling-act-1933.md) | 1933 No 8 | 2 | 1933-12-21 | yes |
+| [Napier Harbour Board and Napier Borough Enabling Act 1936](../act/local/1936/4-napier-harbour-board-and-napier-borough-enabling-act-1936.md) | 1936 No 4 | 2 | 1936-06-12 | yes |
+| [Napier Harbour Board and Napier Borough Enabling Act 1945](../act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | 1945 No 9 | 2 | 1945-11-25 | yes |
 | [Napier Harbour Board and Napier Borough Enabling Amendment Act 1949](../act/local/1949/10-napier-harbour-board-and-napier-borough-enabling-amendment-act-1949.md) | 1949 No 10 | 2 | 2007-09-03 | yes |
-| [Napier Harbour Board and Napier City (Inner Harbour) Subdivision Act 1966](../act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | 1966 No 12 | 1 | 1966-08-20 | yes |
+| [Napier Harbour Board and Napier City (Inner Harbour) Subdivision Act 1966](../act/local/1966/12-napier-harbour-board-and-napier-city-inner-harbour-subdivision-act-1966.md) | 1966 No 12 | 2 | 1966-08-20 | yes |
 | [Napier Harbour Board and Napier City Enabling Amendment Act 1958](../act/local/1958/1-napier-harbour-board-and-napier-city-enabling-amendment-act-1958.md) | 1958 No 1 | 1 | 1958-08-25 |  |
 | [Napier Harbour Board and Napier City Enabling Amendment Act 1965](../act/local/1965/3-napier-harbour-board-and-napier-city-enabling-amendment-act-1965.md) | 1965 No 3 | 2 | 2007-09-03 | yes |
 | [Napier Harbour Board and Napier City Enabling Amendment Act 1966](../act/local/1966/11-napier-harbour-board-and-napier-city-enabling-amendment-act-1966.md) | 1966 No 11 | 2 | 2007-09-03 | yes |
 | [Napier Harbour Board and Napier High School Empowering Act 1918](../act/local/1918/8-napier-harbour-board-and-napier-high-school-empowering-act-1918.md) | 1918 No 8 | 1 | 1918-12-10 |  |
 | [Napier Harbour Board and Napier High School Empowering Amendment Act 1921](../act/local/1921/13-napier-harbour-board-and-napier-high-school-empowering-amendment-act-1921.md) | 1921 No 13 | 1 | 1921-12-22 |  |
 | [Napier Harbour Board Empowering Act 1885](../act/local/1885/7-napier-harbour-board-empowering-act-1885.md) | 1885 No 7 | 1 | 1885-09-01 |  |
-| [Napier Harbour Board Empowering Act 1932–33](../act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | 1932 No 7 | 1 | 1947-11-27 | yes |
+| [Napier Harbour Board Empowering Act 1932–33](../act/local/1932/7-napier-harbour-board-empowering-act-193233.md) | 1932 No 7 | 2 | 1947-11-27 | yes |
 | [Napier Harbour Board Empowering Act 1933](../act/local/1933/16-napier-harbour-board-empowering-act-1933.md) | 1933 No 16 | 1 | 1933-12-20 |  |
 | [Napier Harbour Board Empowering Act 1974](../act/local/1974/12-napier-harbour-board-empowering-act-1974.md) | 1974 No 12 | 1 | 1974-10-11 |  |
 | [Napier Harbour Board Empowering and Loan Act 1884](../act/local/1884/5-napier-harbour-board-empowering-and-loan-act-1884.md) | 1884 No 5 | 1 | 1884-10-18 |  |
@@ -125,21 +125,21 @@
 | [National Art Gallery, Museum, and War Memorial Act 1972](../act/public/1972/11-national-art-gallery-museum-and-war-memorial-act-1972.md) | 1972 No 11 | 1 | 1972-09-21 |  |
 | [National Art Gallery, Museum, and War Memorial Amendment Act 1978](../act/public/1978/114-national-art-gallery-museum-and-war-memorial-amendment-act-1978.md) | 1978 No 114 | 1 | 1978-10-20 |  |
 | [National Bank of New Zealand (Limited) Act 1873](../act/local/1873/1-national-bank-of-new-zealand-limited-act-1873.md) | 1873 No 1 | 1 | 1873-09-03 |  |
-| [National Bank of New Zealand Act 1985](../act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | 1985 No 2 | 1 | 1985-04-02 | yes |
+| [National Bank of New Zealand Act 1985](../act/private/1985/2-national-bank-of-new-zealand-act-1985.md) | 1985 No 2 | 2 | 1985-04-02 | yes |
 | [National Bank of New Zealand Limited Act 1994](../act/private/1994/3-national-bank-of-new-zealand-limited-act-1994.md) | 1994 No 3 | 5 | 2021-10-28 | yes |
 | [National Bank of New Zealand Limited Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/88-national-bank-of-new-zealand-limited-act-commencement-order-1994.md) | SR 1994/88 | 1 | 2007-09-03 | yes |
 | [National Civil Defence Emergency Management Plan Amendment Order 2019](../secondary-legislation/pco-drafted/2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md) | LI 2019/277 | 1 | 2019-11-18 | yes |
-| [National Civil Defence Emergency Management Plan Order 2005](../secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) | SR 2005/295 | 1 | 2015-12-01 |  |
+| [National Civil Defence Emergency Management Plan Order 2005](../secondary-legislation/pco-drafted/2005/295-national-civil-defence-emergency-management-plan-order-2005.md) | SR 2005/295 | 3 | 2015-12-01 |  |
 | [National Civil Defence Emergency Management Plan Order 2015](../secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) | LI 2015/140 | 14 | 2026-07-10 | yes |
 | [National Development Act 1979](../act/public/1979/147-national-development-act-1979.md) | 1979 No 147 | 1 | 1979-12-14 |  |
-| [National Development Act Repeal Act 1986](../act/public/1986/122-national-development-act-repeal-act-1986.md) | 1986 No 122 | 1 | 2017-06-03 |  |
+| [National Development Act Repeal Act 1986](../act/public/1986/122-national-development-act-repeal-act-1986.md) | 1986 No 122 | 3 | 2017-06-03 |  |
 | [National Development Amendment Act 1981](../act/public/1981/130-national-development-amendment-act-1981.md) | 1981 No 130 | 1 | 1981-10-23 |  |
 | [National Development Loans Act 1941](../act/public/1941/7-national-development-loans-act-1941.md) | 1941 No 7 | 1 | 1941-09-06 |  |
 | [National Endowment Act 1907](../act/public/1907/58-national-endowment-act-1907.md) | 1907 No 58 | 1 | 1907-11-23 |  |
-| [National Expenditure Adjustment Act 1932](../act/public/1932/8-national-expenditure-adjustment-act-1932.md) | 1932 No 8 | 1 | 2017-06-03 |  |
-| [National Expenditure Adjustment Amendment Act 1932](../act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md) | 1932 No 18 | 1 | 2017-06-03 |  |
+| [National Expenditure Adjustment Act 1932](../act/public/1932/8-national-expenditure-adjustment-act-1932.md) | 1932 No 8 | 3 | 2017-06-03 |  |
+| [National Expenditure Adjustment Amendment Act 1932](../act/public/1932/18-national-expenditure-adjustment-amendment-act-1932.md) | 1932 No 18 | 3 | 2017-06-03 |  |
 | [National Expenditure Adjustment Amendment Act 1960](../act/public/1960/74-national-expenditure-adjustment-amendment-act-1960.md) | 1960 No 74 | 1 | 1960-10-25 |  |
-| [National Expenditure Adjustment Amendment Act 1963](../act/public/1963/104-national-expenditure-adjustment-amendment-act-1963.md) | 1963 No 104 | 1 | 2017-06-03 |  |
+| [National Expenditure Adjustment Amendment Act 1963](../act/public/1963/104-national-expenditure-adjustment-amendment-act-1963.md) | 1963 No 104 | 3 | 2017-06-03 |  |
 | [National Heart Foundation of New Zealand Empowering Act 1970](../act/private/1970/3-national-heart-foundation-of-new-zealand-empowering-act-1970.md) | 1970 No 3 | 4 | 2014-12-01 | yes |
 | [National Housing Commission Act 1972](../act/public/1972/27-national-housing-commission-act-1972.md) | 1972 No 27 | 1 | 1972-10-13 |  |
 | [National Housing Commission Amendment Act 1977](../act/public/1977/19-national-housing-commission-amendment-act-1977.md) | 1977 No 19 | 1 | 1977-08-28 |  |
@@ -189,7 +189,7 @@
 | [National Parks Amendment Act 2008](../act/public/2008/14-national-parks-amendment-act-2008.md) | 2008 No 14 | 1 | 2008-03-26 | yes |
 | [National Parks Amendment Act 2010](../act/public/2010/73-national-parks-amendment-act-2010.md) | 2010 No 73 | 1 | 2010-07-06 | yes |
 | [National Parks Amendment Act 2015](../act/public/2015/27-national-parks-amendment-act-2015.md) | 2015 No 27 | 1 | 2015-03-25 | yes |
-| [National Parks Amendment Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/332-national-parks-amendment-act-commencement-order-1978.md) | SR 1978/332 | 1 | 2008-11-06 |  |
+| [National Parks Amendment Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/332-national-parks-amendment-act-commencement-order-1978.md) | SR 1978/332 | 2 | 2008-11-06 |  |
 | [National Provident Fund (Approval of Amendments to Restructuring Proposal) Order 1993](../secondary-legislation/pco-drafted/1993/34-national-provident-fund-approval-of-amendments-to-restructuring-proposal-order.md) | SR 1993/34 | 1 | 1993-03-19 | yes |
 | [National Provident Fund (Approval of Restructuring Proposal) Order 1991](../secondary-legislation/pco-drafted/1991/47-national-provident-fund-approval-of-restructuring-proposal-order-1991.md) | SR 1991/47 | 1 | 1991-03-29 | yes |
 | [National Provident Fund Act 1910](../act/public/1910/41-national-provident-fund-act-1910.md) | 1910 No 41 | 1 | 1910-11-21 |  |
@@ -258,11 +258,11 @@
 | [National Savings Investment Accounts Regulations 1940](../secondary-legislation/pco-drafted/1940/258-national-savings-investment-accounts-regulations-1940.md) | SR 1940/258 | 1 | 1967-07-10 | yes |
 | [National Scholarships Act 1903](../act/public/1903/84-national-scholarships-act-1903.md) | 1903 No 84 | 1 | 1903-11-23 |  |
 | [National Service Registration Act 1958](../act/public/1958/32-national-service-registration-act-1958.md) | 1958 No 32 | 1 | 1958-09-23 |  |
-| [National Standards Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/68-national-standards-amendment-regulations-2014.md) | LI 2014/68 | 1 | 2019-05-20 |  |
-| [National Standards Regulations 1976](../secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) | SR 1976/239 | 1 | 2019-05-20 |  |
+| [National Standards Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/68-national-standards-amendment-regulations-2014.md) | LI 2014/68 | 2 | 2019-05-20 |  |
+| [National Standards Regulations 1976](../secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) | SR 1976/239 | 4 | 2019-05-20 |  |
 | [National War Memorial Act 1992](../act/public/1992/20-national-war-memorial-act-1992.md) | 1992 No 20 | 3 | 2013-07-01 | yes |
 | [National War Memorial Park (Pukeahu) Empowering Act 2012](../act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) | 2012 No 76 | 6 | 2026-10-23 | yes |
-| [National War Memorial Park (Pukeahu) Empowering Act Order 2014](../secondary-legislation/pco-drafted/2014/218-national-war-memorial-park-pukeahu-empowering-act-order-2014.md) | LI 2014/218 | 1 | 2015-08-01 |  |
+| [National War Memorial Park (Pukeahu) Empowering Act Order 2014](../secondary-legislation/pco-drafted/2014/218-national-war-memorial-park-pukeahu-empowering-act-order-2014.md) | LI 2014/218 | 2 | 2015-08-01 |  |
 | [National Water Conservation (Ahuriri River) Order 1990](../secondary-legislation/pco-drafted/1990/156-national-water-conservation-ahuriri-river-order-1990.md) | SR 1990/156 | 1 | 1990-07-06 | yes |
 | [National Water Conservation (Grey River) Order 1991](../secondary-legislation/pco-drafted/1991/133-national-water-conservation-grey-river-order-1991.md) | SR 1991/133 | 1 | 1991-07-26 | yes |
 | [National Water Conservation (Lake Wairarapa) Order 1989](../secondary-legislation/pco-drafted/1989/51-national-water-conservation-lake-wairarapa-order-1989.md) | SR 1989/51 | 1 | 1989-03-10 | yes |
@@ -401,8 +401,8 @@
 | [Native Trustee Amendment Act 1926](../act/public/1926/65-native-trustee-amendment-act-1926.md) | 1926 No 65 | 1 | 1926-09-11 |  |
 | [Native Trustee Amendment Act 1929](../act/public/1929/20-native-trustee-amendment-act-1929.md) | 1929 No 20 | 1 | 1929-11-07 |  |
 | [Native Trusts and Claims Definition and Registration Act 1893](../act/public/1893/22-native-trusts-and-claims-definition-and-registration-act-1893.md) | 1893 No 22 | 1 | 1893-09-19 |  |
-| [Natural and Built Environment (Forms and Fees) Regulations 2023](../secondary-legislation/pco-drafted/2023/259-natural-and-built-environment-forms-and-fees-regulations-2023.md) | SL 2023/259 | 1 | 2023-12-23 |  |
-| [Natural and Built Environment Act 2023](../act/public/2023/46-natural-and-built-environment-act-2023.md) | 2023 No 46 | 1 | 2023-12-23 |  |
+| [Natural and Built Environment (Forms and Fees) Regulations 2023](../secondary-legislation/pco-drafted/2023/259-natural-and-built-environment-forms-and-fees-regulations-2023.md) | SL 2023/259 | 2 | 2023-12-23 |  |
+| [Natural and Built Environment Act 2023](../act/public/2023/46-natural-and-built-environment-act-2023.md) | 2023 No 46 | 2 | 2023-12-23 |  |
 | [Natural Environment Act 2026](../act/public/2026/71-natural-environment-act-2026.md) | 2026 No 71 | 2 | 2026-09-30 | yes |
 | [Natural Gas Corporation Act 1967](../act/public/1967/41-natural-gas-corporation-act-1967.md) | 1967 No 41 | 1 | 1967-11-15 |  |
 | [Natural Gas Corporation Amendment Act 1973](../act/public/1973/81-natural-gas-corporation-amendment-act-1973.md) | 1973 No 81 | 1 | 1973-11-21 |  |
@@ -441,7 +441,7 @@
 | [Naval and Military Settlers’ and Volunteers’ Land Act 1891](../act/public/1891/50-naval-and-military-settlers-and-volunteers-land-act-1891.md) | 1891 No 50 | 1 | 1891-09-25 |  |
 | [Naval and Military Settlers’ and Volunteers’ Land Act 1892](../act/public/1892/46-naval-and-military-settlers-and-volunteers-land-act-1892.md) | 1892 No 46 | 1 | 1892-10-11 |  |
 | [Naval and Victualling Stores Act 1908](../act/public/1908/127-naval-and-victualling-stores-act-1908.md) | 1908 No 127 | 1 | 1908-08-04 |  |
-| [Naval and Victualling Stores Act Repeal Act 1998](../act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) | 1998 No 55 | 1 | 1998-06-03 | yes |
+| [Naval and Victualling Stores Act Repeal Act 1998](../act/public/1998/55-naval-and-victualling-stores-act-repeal-act-1998.md) | 1998 No 55 | 2 | 1998-06-03 | yes |
 | [Naval Defence Act 1908](../act/public/1908/128-naval-defence-act-1908.md) | 1908 No 128 | 1 | 1908-08-04 |  |
 | [Naval Defence Act 1909](../act/public/1909/9-naval-defence-act-1909.md) | 1909 No 9 | 1 | 1909-12-24 |  |
 | [Naval Defence Act 1913](../act/public/1913/45-naval-defence-act-1913.md) | 1913 No 45 | 1 | 1913-12-11 |  |
@@ -470,15 +470,15 @@
 | [Nelson and Marlborough Public Debt Apportionment Act 1860](../act/public/1860/25-nelson-and-marlborough-public-debt-apportionment-act-1860.md) | 1860 No 25 | 1 | 1860-11-02 |  |
 | [Nelson City Council (Trafalgar Park) Empowering Act 1985](../act/local/1985/5-nelson-city-council-trafalgar-park-empowering-act-1985.md) | 1985 No 5 | 1 | 1985-10-12 |  |
 | [Nelson City Drainage Loan and Empowering Act 1910](../act/local/1910/11-nelson-city-drainage-loan-and-empowering-act-1910.md) | 1910 No 11 | 1 | 1910-11-21 |  |
-| [Nelson City Empowering Act 1938](../act/local/1938/13-nelson-city-empowering-act-1938.md) | 1938 No 13 | 1 | 1938-09-17 | yes |
+| [Nelson City Empowering Act 1938](../act/local/1938/13-nelson-city-empowering-act-1938.md) | 1938 No 13 | 2 | 1938-09-17 | yes |
 | [Nelson City Empowering Act 1946](../act/local/1946/3-nelson-city-empowering-act-1946.md) | 1946 No 3 | 1 | 1946-08-30 |  |
 | [Nelson City Empowering Act 1951](../act/local/1951/5-nelson-city-empowering-act-1951.md) | 1951 No 5 | 1 | 1951-11-02 |  |
 | [Nelson City Empowering Act 1958](../act/local/1958/16-nelson-city-empowering-act-1958.md) | 1958 No 16 | 1 | 1958-09-19 |  |
-| [Nelson City Empowering Act 1959](../act/local/1959/9-nelson-city-empowering-act-1959.md) | 1959 No 9 | 1 | 1959-09-12 | yes |
+| [Nelson City Empowering Act 1959](../act/local/1959/9-nelson-city-empowering-act-1959.md) | 1959 No 9 | 2 | 1959-09-12 | yes |
 | [Nelson City Empowering Act 1966](../act/local/1966/25-nelson-city-empowering-act-1966.md) | 1966 No 25 | 1 | 1966-10-14 |  |
 | [Nelson City Empowering Act 1967](../act/local/1967/13-nelson-city-empowering-act-1967.md) | 1967 No 13 | 1 | 1967-10-06 |  |
 | [Nelson City Empowering Act 1968](../act/local/1968/12-nelson-city-empowering-act-1968.md) | 1968 No 12 | 1 | 1968-10-17 |  |
-| [Nelson City Forestry Empowering Act 1978](../act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | 1978 No 9 | 1 | 1978-10-21 | yes |
+| [Nelson City Forestry Empowering Act 1978](../act/local/1978/9-nelson-city-forestry-empowering-act-1978.md) | 1978 No 9 | 2 | 1978-10-21 | yes |
 | [Nelson City Gas Act 1871](../act/local/1871/2-nelson-city-gas-act-1871.md) | 1871 No 2 | 1 | 1871-11-14 |  |
 | [Nelson City Gas Act Amendment Act 1872](../act/local/1872/2-nelson-city-gas-act-amendment-act-1872.md) | 1872 No 2 | 1 | 1872-10-05 |  |
 | [Nelson City Lands Vesting Act 1904](../act/local/1904/6-nelson-city-lands-vesting-act-1904.md) | 1904 No 6 | 1 | 1904-10-26 |  |
@@ -493,13 +493,13 @@
 | [Nelson College Act 1858 Amendment Act 1882](../act/local/1882/15-nelson-college-act-1858-amendment-act-1882.md) | 1882 No 15 | 1 | 1882-08-07 |  |
 | [Nelson College Act 1870](../act/public/1870/91-nelson-college-act-1870.md) | 1870 No 91 | 2 | 2007-09-03 | yes |
 | [Nelson College Amendment Act 1954](../act/public/1954/7-nelson-college-amendment-act-1954.md) | 1954 No 7 | 1 | 1954-09-09 |  |
-| [Nelson College Empowering Act 1985](../act/private/1985/6-nelson-college-empowering-act-1985.md) | 1985 No 6 | 1 | 1985-11-19 | yes |
+| [Nelson College Empowering Act 1985](../act/private/1985/6-nelson-college-empowering-act-1985.md) | 1985 No 6 | 2 | 1985-11-19 | yes |
 | [Nelson College Trust Act 1858](../act/public/1858/51-nelson-college-trust-act-1858.md) | 1858 No 51 | 2 | 2007-09-03 | yes |
 | [Nelson College Trust Lands Act 1863](../act/public/1863/14-nelson-college-trust-lands-act-1863.md) | 1863 No 14 | 1 | 1863-12-14 |  |
 | [Nelson Crown Lands Leasing Act Amendment Act 1870](../act/public/1870/55-nelson-crown-lands-leasing-act-amendment-act-1870.md) | 1870 No 55 | 1 | 1870-09-12 |  |
 | [Nelson Crown Lands Leasing Act Amendment Act 1871](../act/public/1871/14-nelson-crown-lands-leasing-act-amendment-act-1871.md) | 1871 No 14 | 1 | 1871-11-14 |  |
 | [Nelson Crown Lands Leasing Act Amendment Act 1872](../act/public/1872/41-nelson-crown-lands-leasing-act-amendment-act-1872.md) | 1872 No 41 | 1 | 1872-10-25 |  |
-| [Nelson Diocesan Trust Board Empowering Act 1937](../act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | 1937 No 2 | 1 | 1937-11-17 | yes |
+| [Nelson Diocesan Trust Board Empowering Act 1937](../act/private/1937/2-nelson-diocesan-trust-board-empowering-act-1937.md) | 1937 No 2 | 2 | 1937-11-17 | yes |
 | [Nelson Foreshore Reserve Act 1889](../act/local/1889/16-nelson-foreshore-reserve-act-1889.md) | 1889 No 16 | 1 | 1889-09-16 |  |
 | [Nelson Gas and Waterworks Sale Act 1877](../act/local/1877/72-nelson-gas-and-waterworks-sale-act-1877.md) | 1877 No 72 | 1 | 1877-12-08 |  |
 | [Nelson Gas and Waterworks Sale Act 1877 Amendment Act 1880](../act/local/1880/12-nelson-gas-and-waterworks-sale-act-1877-amendment-act-1880.md) | 1880 No 12 | 1 | 1880-08-28 |  |
@@ -518,8 +518,8 @@
 | [Nelson Harbour Board Empowering Act 1959](../act/local/1959/11-nelson-harbour-board-empowering-act-1959.md) | 1959 No 11 | 1 | 1959-09-18 |  |
 | [Nelson Harbour Board Empowering Act 1965](../act/local/1965/12-nelson-harbour-board-empowering-act-1965.md) | 1965 No 12 | 1 | 1965-09-23 |  |
 | [Nelson Harbour Board Empowering Act 1966](../act/local/1966/3-nelson-harbour-board-empowering-act-1966.md) | 1966 No 3 | 1 | 1966-08-09 |  |
-| [Nelson Harbour Board Empowering Act 1970](../act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) | 1970 No 4 | 1 | 1993-07-01 | yes |
-| [Nelson Harbour Board Empowering Act 1979](../act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | 1979 No 11 | 1 | 1979-12-06 | yes |
+| [Nelson Harbour Board Empowering Act 1970](../act/local/1970/4-nelson-harbour-board-empowering-act-1970.md) | 1970 No 4 | 2 | 1993-07-01 | yes |
+| [Nelson Harbour Board Empowering Act 1979](../act/local/1979/11-nelson-harbour-board-empowering-act-1979.md) | 1979 No 11 | 2 | 1979-12-06 | yes |
 | [Nelson Harbour Board Empowering Amendment Act 1953](../act/local/1953/1-nelson-harbour-board-empowering-amendment-act-1953.md) | 1953 No 1 | 1 | 1953-04-30 |  |
 | [Nelson Harbour Board Order 1968](../secondary-legislation/pco-drafted/1968/135-nelson-harbour-board-order-1968.md) | SR 1968/135 | 1 | 1974-12-01 |  |
 | [Nelson Hospital and Charitable Aid Board Empowering Act 1907](../act/local/1907/8-nelson-hospital-and-charitable-aid-board-empowering-act-1907.md) | 1907 No 8 | 2 | 2007-09-03 | yes |
@@ -544,7 +544,7 @@
 | [Nelson Waste Lands Regulations Amendment Act 1861](../act/public/1861/20-nelson-waste-lands-regulations-amendment-act-1861.md) | 1861 No 20 | 1 | 1861-05-29 |  |
 | [Nelson Waterworks Act 1863](../act/provincial/1863/1-nelson-waterworks-act-1863.md) | 1863 No 1 | 2 | 2013-07-01 | yes |
 | [Nelson Waterworks Act Amendment Act 1875 (N)](../act/provincial/1875/3-nelson-waterworks-act-amendment-act-1875-n.md) | 1875 No 3 | 1 | 2007-09-03 | yes |
-| [Nelson Waterworks Extension Act 1935](../act/local/1935/5-nelson-waterworks-extension-act-1935.md) | 1935 No 5 | 1 | 1936-10-01 | yes |
+| [Nelson Waterworks Extension Act 1935](../act/local/1935/5-nelson-waterworks-extension-act-1935.md) | 1935 No 5 | 2 | 1936-10-01 | yes |
 | [Nelson Waterworks Extension Amendment Act 1936](../act/local/1936/5-nelson-waterworks-extension-amendment-act-1936.md) | 1936 No 5 | 2 | 2007-09-03 | yes |
 | [Nelson Wesleyan Chapel Sale Act 1856](../act/public/1856/7-nelson-wesleyan-chapel-sale-act-1856.md) | 1856 No 7 | 1 | 1856-07-29 |  |
 | [Nelson Wesleyan Schoolmaster's Land Sale Act 1860](../act/local/1860/4-nelson-wesleyan-schoolmasters-land-sale-act-1860.md) | 1860 No 4 | 1 | 1860-10-27 |  |
@@ -563,15 +563,15 @@
 | [New Plymouth Borough Council and New Plymouth Harbour Board Empowering Amendment Act 1948](../act/local/1948/3-new-plymouth-borough-council-and-new-plymouth-harbour-board-empowering.md) | 1948 No 3 | 1 | 1948-09-06 |  |
 | [New Plymouth Borough Council Empowering Act 1924](../act/local/1924/3-new-plymouth-borough-council-empowering-act-1924.md) | 1924 No 3 | 2 | 2007-09-03 | yes |
 | [New Plymouth Borough Council Empowering Act 1929](../act/local/1929/1-new-plymouth-borough-council-empowering-act-1929.md) | 1929 No 1 | 2 | 2007-09-03 | yes |
-| [New Plymouth Borough Council Empowering Act 1937](../act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | 1937 No 1 | 1 | 1937-11-07 | yes |
+| [New Plymouth Borough Council Empowering Act 1937](../act/local/1937/1-new-plymouth-borough-council-empowering-act-1937.md) | 1937 No 1 | 2 | 1937-11-07 | yes |
 | [New Plymouth Borough Electric and Waterworks Loans Validation Act 1907](../act/local/1907/4-new-plymouth-borough-electric-and-waterworks-loans-validation-act-1907.md) | 1907 No 4 | 1 | 1907-09-24 |  |
 | [New Plymouth Borough Land Exchange and Empowering Act 1934](../act/local/1934/9-new-plymouth-borough-land-exchange-and-empowering-act-1934.md) | 1934 No 9 | 1 | 1934-10-23 |  |
 | [New Plymouth Borough Land Exchange and Empowering Act 1936](../act/local/1936/3-new-plymouth-borough-land-exchange-and-empowering-act-1936.md) | 1936 No 3 | 1 | 1936-06-11 |  |
 | [New Plymouth Borough Land Exchange and Empowering Act 1939](../act/local/1939/6-new-plymouth-borough-land-exchange-and-empowering-act-1939.md) | 1939 No 6 | 3 | 2013-07-01 | yes |
 | [New Plymouth Borough Reserves and Street Exchanges Act 1898](../act/local/1898/11-new-plymouth-borough-reserves-and-street-exchanges-act-1898.md) | 1898 No 11 | 2 | 2007-09-03 | yes |
-| [New Plymouth Boys' High School Empowering Act 1986](../act/private/1986/2-new-plymouth-boys-high-school-empowering-act-1986.md) | 1986 No 2 | 1 | 1986-08-24 | yes |
+| [New Plymouth Boys' High School Empowering Act 1986](../act/private/1986/2-new-plymouth-boys-high-school-empowering-act-1986.md) | 1986 No 2 | 2 | 1986-08-24 | yes |
 | [New Plymouth City Electricity and Gas Empowering Act 1966](../act/local/1966/1-new-plymouth-city-electricity-and-gas-empowering-act-1966.md) | 1966 No 1 | 1 | 1966-08-02 |  |
-| [New Plymouth City Empowering Act 1952](../act/local/1952/2-new-plymouth-city-empowering-act-1952.md) | 1952 No 2 | 1 | 1952-08-30 | yes |
+| [New Plymouth City Empowering Act 1952](../act/local/1952/2-new-plymouth-city-empowering-act-1952.md) | 1952 No 2 | 2 | 1952-08-30 | yes |
 | [New Plymouth City Special Rates Consolidation Act 1959](../act/local/1959/2-new-plymouth-city-special-rates-consolidation-act-1959.md) | 1959 No 2 | 1 | 1959-08-21 |  |
 | [New Plymouth District Council (Perpetual Investment Fund) Act 2023](../act/local/2023/1-new-plymouth-district-council-perpetual-investment-fund-act-2023.md) | 2023 No 1 | 1 | 2023-07-05 | yes |
 | [New Plymouth District Council (Waitara Lands) Act 2018](../act/local/2018/2-new-plymouth-district-council-waitara-lands-act-2018.md) | 2018 No 2 | 4 | 2023-12-23 | yes |
@@ -588,12 +588,12 @@
 | [New Plymouth High School Act 1889](../act/local/1889/2-new-plymouth-high-school-act-1889.md) | 1889 No 2 | 3 | 2013-07-01 | yes |
 | [New Plymouth High School Amendment Act 1966](../act/public/1966/78-new-plymouth-high-school-amendment-act-1966.md) | 1966 No 78 | 1 | 1966-10-20 |  |
 | [New Plymouth High School Amendment Act 1970](../act/public/1970/93-new-plymouth-high-school-amendment-act-1970.md) | 1970 No 93 | 1 | 1970-11-27 |  |
-| [New Plymouth High School Board (Evelyn Dowling Trust) Empowering Act 1983](../act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | 1983 No 4 | 1 | 1983-12-17 | yes |
+| [New Plymouth High School Board (Evelyn Dowling Trust) Empowering Act 1983](../act/private/1983/4-new-plymouth-high-school-board-evelyn-dowling-trust-empowering-act-1983.md) | 1983 No 4 | 2 | 1983-12-17 | yes |
 | [New Plymouth Hospital Act 1891](../act/local/1891/9-new-plymouth-hospital-act-1891.md) | 1891 No 9 | 2 | 2007-09-03 | yes |
 | [New Plymouth Huatoki Stream Diversion and Exchange Act 1912](../act/local/1912/15-new-plymouth-huatoki-stream-diversion-and-exchange-act-1912.md) | 1912 No 15 | 1 | 1912-10-26 |  |
 | [New Plymouth Recreation and Racecourse Reserve Act 1887](../act/local/1887/5-new-plymouth-recreation-and-racecourse-reserve-act-1887.md) | 1887 No 5 | 1 | 1887-12-09 |  |
 | [New Plymouth Recreation and Racecourse Reserve Act 1959](../act/local/1959/13-new-plymouth-recreation-and-racecourse-reserve-act-1959.md) | 1959 No 13 | 1 | 1959-09-30 |  |
-| [New Plymouth Recreation and Racecourse Reserve Act 1999](../act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | 1999 No 2 | 1 | 1999-09-09 | yes |
+| [New Plymouth Recreation and Racecourse Reserve Act 1999](../act/local/1999/2-new-plymouth-recreation-and-racecourse-reserve-act-1999.md) | 1999 No 2 | 2 | 1999-09-09 | yes |
 | [New Plymouth Recreation and Racecourse Reserve Amendment Act 1910](../act/local/1910/20-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1910.md) | 1910 No 20 | 2 | 2007-09-03 | yes |
 | [New Plymouth Recreation and Racecourse Reserve Amendment Act 1920](../act/local/1920/6-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1920.md) | 1920 No 6 | 1 | 1920-10-06 |  |
 | [New Plymouth Recreation and Racecourse Reserve Amendment Act 1942](../act/local/1942/3-new-plymouth-recreation-and-racecourse-reserve-amendment-act-1942.md) | 1942 No 3 | 1 | 1942-07-13 |  |
@@ -616,7 +616,7 @@
 | [New Zealand and South African Customs Duties Reciprocity Act 1906](../act/public/1906/63-new-zealand-and-south-african-customs-duties-reciprocity-act-1906.md) | 1906 No 63 | 1 | 1906-10-29 |  |
 | [New Zealand and South African Customs Treaty Ratification Act 1907](../act/public/1907/2-new-zealand-and-south-african-customs-treaty-ratification-act-1907.md) | 1907 No 2 | 1 | 1907-07-17 |  |
 | [New Zealand and South Seas Exhibition (Dunedin) Public-street Closing and Licensing Act 1889](../act/local/1889/27-new-zealand-and-south-seas-exhibition-dunedin-public-street-closing-and.md) | 1889 No 27 | 1 | 1889-08-28 |  |
-| [New Zealand Anglican Church Pension Fund Act 1972](../act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | 1972 No 7 | 1 | 1972-10-21 | yes |
+| [New Zealand Anglican Church Pension Fund Act 1972](../act/private/1972/7-new-zealand-anglican-church-pension-fund-act-1972.md) | 1972 No 7 | 2 | 1972-10-21 | yes |
 | [New Zealand Antarctic Institute Act 1996](../act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) | 1996 No 38 | 6 | 2020-08-07 | yes |
 | [New Zealand Army Act 1950](../act/public/1950/39-new-zealand-army-act-1950.md) | 1950 No 39 | 1 | 1950-11-01 |  |
 | [New Zealand Army Act Commencement Order 1951](../secondary-legislation/pco-drafted/1951/273-new-zealand-army-act-commencement-order-1951.md) | SR 1951/273 | 1 | 2008-11-06 |  |
@@ -672,17 +672,17 @@
 | [New Zealand Constitution Amendment (Request and Consent) Act 1947](../act/public/1947/44-new-zealand-constitution-amendment-request-and-consent-act-1947.md) | 1947 No 44 | 1 | 1947-11-25 |  |
 | [New Zealand Constitution Amendment Act 1970](../act/public/1970/94-new-zealand-constitution-amendment-act-1970.md) | 1970 No 94 | 1 | 1970-11-27 |  |
 | [New Zealand Constitution Amendment Act 1973](../act/public/1973/114-new-zealand-constitution-amendment-act-1973.md) | 1973 No 114 | 1 | 1973-11-23 |  |
-| [New Zealand Council for Educational Research (Electoral College) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/86-new-zealand-council-for-educational-research-electoral-college-amendment-order.md) | SR 2001/86 | 1 | 2009-05-21 |  |
-| [New Zealand Council for Educational Research (Electoral College) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/88-new-zealand-council-for-educational-research-electoral-college-amendment-order.md) | LI 2015/88 | 1 | 2016-10-29 |  |
-| [New Zealand Council for Educational Research (Electoral College) Order 1998](../secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) | SR 1998/336 | 1 | 2009-05-21 |  |
-| [New Zealand Council for Educational Research (Electoral College) Order 2009](../secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) | SR 2009/92 | 1 | 2016-10-29 |  |
+| [New Zealand Council for Educational Research (Electoral College) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/86-new-zealand-council-for-educational-research-electoral-college-amendment-order.md) | SR 2001/86 | 2 | 2009-05-21 |  |
+| [New Zealand Council for Educational Research (Electoral College) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/88-new-zealand-council-for-educational-research-electoral-college-amendment-order.md) | LI 2015/88 | 2 | 2016-10-29 |  |
+| [New Zealand Council for Educational Research (Electoral College) Order 1998](../secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) | SR 1998/336 | 2 | 2009-05-21 |  |
+| [New Zealand Council for Educational Research (Electoral College) Order 2009](../secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) | SR 2009/92 | 5 | 2016-10-29 |  |
 | [New Zealand Council for Educational Research Act 1945](../act/public/1945/26-new-zealand-council-for-educational-research-act-1945.md) | 1945 No 26 | 1 | 1945-12-07 |  |
 | [New Zealand Council for Educational Research Act 1972](../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) | 1972 No 35 | 8 | 2021-10-28 | yes |
 | [New Zealand Council for Educational Research Amendment](../act/public/1991/139-new-zealand-council-for-educational-research-amendment.md) | 1991 No 139 | 1 | 1991-12-18 |  |
 | [New Zealand Council for Educational Research Amendment Act 1976](../act/public/1976/108-new-zealand-council-for-educational-research-amendment-act-1976.md) | 1976 No 108 | 1 | 1976-12-09 |  |
 | [New Zealand Council for Educational Research Amendment Act 2001](../act/public/2001/74-new-zealand-council-for-educational-research-amendment-act-2001.md) | 2001 No 74 | 2 | 2007-09-03 | yes |
 | [New Zealand Council for Postgraduate Medical Education Act 1978](../act/public/1978/75-new-zealand-council-for-postgraduate-medical-education-act-1978.md) | 1978 No 75 | 1 | 1978-10-20 |  |
-| [New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990](../act/public/1990/10-new-zealand-council-for-postgraduate-medical-education-act-repeal-act-1990.md) | 1990 No 10 | 1 | 2017-06-03 |  |
+| [New Zealand Council for Postgraduate Medical Education Act Repeal Act 1990](../act/public/1990/10-new-zealand-council-for-postgraduate-medical-education-act-repeal-act-1990.md) | 1990 No 10 | 3 | 2017-06-03 |  |
 | [New Zealand Council for Postgraduate Medical Education Amendment Act 1988](../act/public/1988/35-new-zealand-council-for-postgraduate-medical-education-amendment-act-1988.md) | 1988 No 35 | 1 | 1988-03-31 |  |
 | [New Zealand Council of Law Reporting Act 1938](../act/public/1938/2-new-zealand-council-of-law-reporting-act-1938.md) | 1938 No 2 | 3 | 2008-08-01 | yes |
 | [New Zealand Council of Law Reporting Amendment Act 1964](../act/public/1964/41-new-zealand-council-of-law-reporting-amendment-act-1964.md) | 1964 No 41 | 1 | 1964-11-11 |  |
@@ -708,7 +708,7 @@
 | [New Zealand Export-Import Corporation Act 1974](../act/public/1974/2-new-zealand-export-import-corporation-act-1974.md) | 1974 No 2 | 1 | 1974-03-22 |  |
 | [New Zealand Export-Import Corporation Amendment Act 1985](../act/public/1985/163-new-zealand-export-import-corporation-amendment-act-1985.md) | 1985 No 163 | 1 | 1985-12-12 |  |
 | [New Zealand Export-Import Corporation Amendment Act 1987](../act/public/1987/152-new-zealand-export-import-corporation-amendment-act-1987.md) | 1987 No 152 | 1 | 1987-07-10 |  |
-| [New Zealand Export-Import Corporation Dissolution Act 1992](../act/public/1992/23-new-zealand-export-import-corporation-dissolution-act-1992.md) | 1992 No 23 | 1 | 2017-06-03 |  |
+| [New Zealand Export-Import Corporation Dissolution Act 1992](../act/public/1992/23-new-zealand-export-import-corporation-dissolution-act-1992.md) | 1992 No 23 | 3 | 2017-06-03 |  |
 | [New Zealand Film Commission Act 1978](../act/public/1978/61-new-zealand-film-commission-act-1978.md) | 1978 No 61 | 5 | 2021-10-28 | yes |
 | [New Zealand Film Commission Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/292-new-zealand-film-commission-act-commencement-order-1978.md) | SR 1978/292 | 1 | 2007-09-03 | yes |
 | [New Zealand Film Commission Amendment Act 1980](../act/public/1980/125-new-zealand-film-commission-amendment-act-1980.md) | 1980 No 125 | 1 | 1981-01-13 |  |
@@ -716,11 +716,11 @@
 | [New Zealand Film Commission Amendment Act 1988](../act/public/1988/36-new-zealand-film-commission-amendment-act-1988.md) | 1988 No 36 | 1 | 1988-03-31 |  |
 | [New Zealand Film Commission Amendment Act 1994](../act/public/1994/49-new-zealand-film-commission-amendment-act-1994.md) | 1994 No 49 | 2 | 2007-09-03 | yes |
 | [New Zealand Film Commission Amendment Act 1999](../act/public/1999/42-new-zealand-film-commission-amendment-act-1999.md) | 1999 No 42 | 2 | 2007-09-03 | yes |
-| [New Zealand Flag Notice 1986](../secondary-legislation/pco-drafted/1986/133-new-zealand-flag-notice-1986.md) | SR 1986/133 | 1 | 2024-03-01 |  |
+| [New Zealand Flag Notice 1986](../secondary-legislation/pco-drafted/1986/133-new-zealand-flag-notice-1986.md) | SR 1986/133 | 3 | 2024-03-01 |  |
 | [New Zealand Flag Referendums (First Flag Referendum) Amendment Order 2015](../secondary-legislation/pco-drafted/2015/223-new-zealand-flag-referendums-first-flag-referendum-amendment-order-2015.md) | LI 2015/223 | 1 | 2015-09-28 | yes |
-| [New Zealand Flag Referendums (First Flag Referendum) Order 2015](../secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) | LI 2015/206 | 1 | 2018-03-31 |  |
-| [New Zealand Flag Referendums (Second Flag Referendum) Order 2015](../secondary-legislation/pco-drafted/2015/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) | LI 2015/207 | 1 | 2018-03-31 |  |
-| [New Zealand Flag Referendums Act 2015](../act/public/2015/66-new-zealand-flag-referendums-act-2015.md) | 2015 No 66 | 1 | 2018-03-31 |  |
+| [New Zealand Flag Referendums (First Flag Referendum) Order 2015](../secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) | LI 2015/206 | 4 | 2018-03-31 |  |
+| [New Zealand Flag Referendums (Second Flag Referendum) Order 2015](../secondary-legislation/pco-drafted/2015/207-new-zealand-flag-referendums-second-flag-referendum-order-2015.md) | LI 2015/207 | 2 | 2018-03-31 |  |
+| [New Zealand Flag Referendums Act 2015](../act/public/2015/66-new-zealand-flag-referendums-act-2015.md) | 2015 No 66 | 3 | 2018-03-31 |  |
 | [New Zealand Flag Referendums Amendment Act 2015](../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md) | 2015 No 86 | 1 | 2015-09-24 | yes |
 | [New Zealand Forestry Council Act 1983](../act/public/1983/137-new-zealand-forestry-council-act-1983.md) | 1983 No 137 | 1 | 1983-12-16 |  |
 | [New Zealand Forests Act 1874](../act/public/1874/24-new-zealand-forests-act-1874.md) | 1874 No 24 | 1 | 1874-08-31 |  |
@@ -729,7 +729,7 @@
 | [New Zealand Foundation for the Blind Amendment Act 1959](../act/public/1959/40-new-zealand-foundation-for-the-blind-amendment-act-1959.md) | 1959 No 40 | 1 | 1959-10-15 |  |
 | [New Zealand Game Bird Habitat Stamp Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/177-new-zealand-game-bird-habitat-stamp-amendment-regulations-1997.md) | SR 1997/177 | 1 | 2007-09-03 | yes |
 | [New Zealand Game Bird Habitat Stamp Regulations 1993](../secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) | SR 1993/329 | 3 | 2023-12-23 | yes |
-| [New Zealand General Service Medal (Afghanistan) Regulations 2002](../secondary-legislation/pco-drafted/2003/2-new-zealand-general-service-medal-afghanistan-regulations-2002.md) | SR 2003/2 | 1 | 2019-01-17 |  |
+| [New Zealand General Service Medal (Afghanistan) Regulations 2002](../secondary-legislation/pco-drafted/2003/2-new-zealand-general-service-medal-afghanistan-regulations-2002.md) | SR 2003/2 | 2 | 2019-01-17 |  |
 | [New Zealand General Service Medal (Afghanistan: Primary Operational Area) Regulations 2018](../secondary-legislation/pco-drafted/2018/276-new-zealand-general-service-medal-afghanistan-primary-operational-area.md) | LI 2018/276 | 1 | 2018-12-11 | yes |
 | [New Zealand General Service Medal (Afghanistan: Secondary Operational Area) Regulations 2018](../secondary-legislation/pco-drafted/2018/277-new-zealand-general-service-medal-afghanistan-secondary-operational-area.md) | LI 2018/277 | 1 | 2018-12-11 | yes |
 | [New Zealand General Service Medal (Arabian Gulf) Regulations 2001](../secondary-legislation/pco-drafted/2001/57-new-zealand-general-service-medal-arabian-gulf-regulations-2001.md) | SR 2001/57 | 1 | 2001-04-06 | yes |
@@ -753,25 +753,25 @@
 | [New Zealand General Service Medal (Peshawar) Regulations 1994](../secondary-legislation/pco-drafted/1994/74-new-zealand-general-service-medal-peshawar-regulations-1994.md) | SR 1994/74 | 1 | 1994-05-06 | yes |
 | [New Zealand General Service Medal (Rwanda) Regulations 2002](../secondary-legislation/pco-drafted/2002/232-new-zealand-general-service-medal-rwanda-regulations-2002.md) | SR 2002/232 | 1 | 2002-08-02 | yes |
 | [New Zealand General Service Medal (Sinai) Regulations 1992](../secondary-legislation/pco-drafted/1992/102-new-zealand-general-service-medal-sinai-regulations-1992.md) | SR 1992/102 | 1 | 1992-05-15 | yes |
-| [New Zealand General Service Medal (Solomon Islands) Regulations 2004](../secondary-legislation/pco-drafted/2004/313-new-zealand-general-service-medal-solomon-islands-regulations-2004.md) | SR 2004/313 | 1 | 2007-11-09 |  |
+| [New Zealand General Service Medal (Solomon Islands) Regulations 2004](../secondary-legislation/pco-drafted/2004/313-new-zealand-general-service-medal-solomon-islands-regulations-2004.md) | SR 2004/313 | 2 | 2007-11-09 |  |
 | [New Zealand General Service Medal (Solomon Islands) Regulations 2007](../secondary-legislation/pco-drafted/2007/338-new-zealand-general-service-medal-solomon-islands-regulations-2007.md) | SR 2007/338 | 1 | 2007-11-09 | yes |
 | [New Zealand General Service Medal (Somalia) Regulations 1994](../secondary-legislation/pco-drafted/1994/75-new-zealand-general-service-medal-somalia-regulations-1994.md) | SR 1994/75 | 1 | 1994-05-06 | yes |
 | [New Zealand General Service Medal (Thailand) Regulations 2003](../secondary-legislation/pco-drafted/2003/264-new-zealand-general-service-medal-thailand-regulations-2003.md) | SR 2003/264 | 1 | 2003-09-26 | yes |
 | [New Zealand General Service Medal (Timor-Leste) Regulations 2007](../secondary-legislation/pco-drafted/2007/339-new-zealand-general-service-medal-timor-leste-regulations-2007.md) | SR 2007/339 | 1 | 2007-11-09 | yes |
-| [New Zealand General Service Medal (Vietnam) Regulations 2002](../secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) | SR 2002/230 | 1 | 2008-03-07 |  |
+| [New Zealand General Service Medal (Vietnam) Regulations 2002](../secondary-legislation/pco-drafted/2002/230-new-zealand-general-service-medal-vietnam-regulations-2002.md) | SR 2002/230 | 2 | 2008-03-07 |  |
 | [New Zealand General Service Medal (Vietnam) Regulations 2008](../secondary-legislation/pco-drafted/2008/59-new-zealand-general-service-medal-vietnam-regulations-2008.md) | SR 2008/59 | 1 | 2008-02-27 | yes |
 | [New Zealand General Service Medal 1997](../secondary-legislation/pco-drafted/1997/153-new-zealand-general-service-medal-1997.md) | SR 1997/153 | 1 | 1997-08-07 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008](../act/public/2008/30-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-2008.md) | 2008 No 30 | 7 | 2025-11-27 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2008](../secondary-legislation/pco-drafted/2008/301-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | SR 2008/301 | 1 | 2008-09-08 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act Commencement Order 2009](../secondary-legislation/pco-drafted/2009/196-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-act-commencement-order.md) | SR 2009/196 | 1 | 2009-07-06 | yes |
 | [New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Amendment Act 2012](../act/public/2012/110-new-zealand-geographic-board-nga-pou-taunaha-o-aotearoa-amendment-act-2012.md) | 2012 No 110 | 1 | 2012-12-11 | yes |
-| [New Zealand Geographic Board Act 1946](../act/public/1946/3-new-zealand-geographic-board-act-1946.md) | 1946 No 3 | 1 | 2008-11-01 |  |
+| [New Zealand Geographic Board Act 1946](../act/public/1946/3-new-zealand-geographic-board-act-1946.md) | 1946 No 3 | 3 | 2008-11-01 |  |
 | [New Zealand Geographic Board Amendment Act 1988](../act/public/1988/202-new-zealand-geographic-board-amendment-act-1988.md) | 1988 No 202 | 1 | 1988-12-16 |  |
 | [New Zealand Government Insurance and Annuities Act 1870](../act/public/1870/86-new-zealand-government-insurance-and-annuities-act-1870.md) | 1870 No 86 | 1 | 1870-09-12 |  |
 | [New Zealand Government Insurance Association Act 1884](../act/public/1884/30-new-zealand-government-insurance-association-act-1884.md) | 1884 No 30 | 1 | 1884-11-08 |  |
 | [New Zealand Government Property Corporation Act 1953](../act/public/1953/5-new-zealand-government-property-corporation-act-1953.md) | 1953 No 5 | 3 | 2019-10-24 | yes |
 | [New Zealand Government Property Corporation Amendment Act 1967](../act/public/1967/102-new-zealand-government-property-corporation-amendment-act-1967.md) | 1967 No 102 | 1 | 1967-11-23 |  |
-| [New Zealand Grown Fruit and Vegetables Regulations 1975](../secondary-legislation/pco-drafted/1975/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) | SR 1975/57 | 1 | 2008-11-06 |  |
+| [New Zealand Grown Fruit and Vegetables Regulations 1975](../secondary-legislation/pco-drafted/1975/57-new-zealand-grown-fruit-and-vegetables-regulations-1975.md) | SR 1975/57 | 2 | 2008-11-06 |  |
 | [New Zealand Guardian Trust Company Act 1982](../act/private/1982/3-new-zealand-guardian-trust-company-act-1982.md) | 1982 No 3 | 4 | 2021-10-28 | yes |
 | [New Zealand Guardian Trust Company Act Commencement Order 1983](../secondary-legislation/pco-drafted/1983/51-new-zealand-guardian-trust-company-act-commencement-order-1983.md) | SR 1983/51 | 1 | 2007-09-03 | yes |
 | [New Zealand Guardian Trust Company Amendment Act 1989](../act/private/1989/2-new-zealand-guardian-trust-company-amendment-act-1989.md) | 1989 No 2 | 2 | 2007-09-03 | yes |
@@ -781,15 +781,15 @@
 | [New Zealand Horticulture Export Authority (Chestnuts) Order 1997](../secondary-legislation/pco-drafted/1997/24-new-zealand-horticulture-export-authority-chestnuts-order-1997.md) | SR 1997/24 | 1 | 1997-02-28 | yes |
 | [New Zealand Horticulture Export Authority (Fees and Levies) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/229-new-zealand-horticulture-export-authority-fees-and-levies-amendment-regulations.md) | SL 2023/229 | 1 | 2023-08-28 | yes |
 | [New Zealand Horticulture Export Authority (Fees and Levies) Regulations 2017](../secondary-legislation/pco-drafted/2017/229-new-zealand-horticulture-export-authority-fees-and-levies-regulations-2017.md) | LI 2017/229 | 3 | 2026-07-10 | yes |
-| [New Zealand Horticulture Export Authority (Fees) Regulations 2002](../secondary-legislation/pco-drafted/2002/343-new-zealand-horticulture-export-authority-fees-regulations-2002.md) | SR 2002/343 | 1 | 2017-10-01 |  |
+| [New Zealand Horticulture Export Authority (Fees) Regulations 2002](../secondary-legislation/pco-drafted/2002/343-new-zealand-horticulture-export-authority-fees-regulations-2002.md) | SR 2002/343 | 2 | 2017-10-01 |  |
 | [New Zealand Horticulture Export Authority (Kiwifruit for Export to Australia) Order 2003](../secondary-legislation/pco-drafted/2003/373-new-zealand-horticulture-export-authority-kiwifruit-for-export-to-australia.md) | SR 2003/373 | 1 | 2003-12-19 | yes |
-| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/105-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2007.md) | SR 2007/105 | 1 | 2016-09-30 |  |
-| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) | SR 2010/64 | 1 | 2016-09-30 |  |
-| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Order 1994](../secondary-legislation/pco-drafted/1994/204-new-zealand-horticulture-export-authority-nashi-asian-pear-order-1994.md) | SR 1994/204 | 1 | 2016-09-30 |  |
+| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/105-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2007.md) | SR 2007/105 | 2 | 2016-09-30 |  |
+| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/64-new-zealand-horticulture-export-authority-nashi-asian-pear-amendment-order-2010.md) | SR 2010/64 | 2 | 2016-09-30 |  |
+| [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Order 1994](../secondary-legislation/pco-drafted/1994/204-new-zealand-horticulture-export-authority-nashi-asian-pear-order-1994.md) | SR 1994/204 | 3 | 2016-09-30 |  |
 | [New Zealand Horticulture Export Authority (Nashi/Asian Pear) Revocation Order 2016](../secondary-legislation/pco-drafted/2016/180-new-zealand-horticulture-export-authority-nashi-asian-pear-revocation-order-2016.md) | LI 2016/180 | 1 | 2016-08-15 | yes |
 | [New Zealand Horticulture Export Authority (Truffles) Order 2002](../secondary-legislation/pco-drafted/2002/397-new-zealand-horticulture-export-authority-truffles-order-2002.md) | SR 2002/397 | 1 | 2002-12-13 | yes |
-| [New Zealand Horticulture Export Authority (Walnuts) Order 2019](../secondary-legislation/pco-drafted/2019/146-new-zealand-horticulture-export-authority-walnuts-order-2019.md) | LI 2019/146 | 1 | 2026-03-26 |  |
-| [New Zealand Horticulture Export Authority (Walnuts) Order Revocation Order 2026](../secondary-legislation/pco-drafted/2026/27-new-zealand-horticulture-export-authority-walnuts-order-revocation-order-2026.md) | SL 2026/27 | 1 | 2026-04-26 |  |
+| [New Zealand Horticulture Export Authority (Walnuts) Order 2019](../secondary-legislation/pco-drafted/2019/146-new-zealand-horticulture-export-authority-walnuts-order-2019.md) | LI 2019/146 | 2 | 2026-03-26 |  |
+| [New Zealand Horticulture Export Authority (Walnuts) Order Revocation Order 2026](../secondary-legislation/pco-drafted/2026/27-new-zealand-horticulture-export-authority-walnuts-order-revocation-order-2026.md) | SL 2026/27 | 2 | 2026-04-26 |  |
 | [New Zealand Horticulture Export Authority Act 1987](../act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) | 1987 No 93 | 11 | 2026-07-10 | yes |
 | [New Zealand Horticulture Export Authority Amendment Act (No 2) 1990](../act/public/1990/47-new-zealand-horticulture-export-authority-amendment-act-no-2-1990.md) | 1990 No 47 | 1 | 1990-06-29 |  |
 | [New Zealand Horticulture Export Authority Amendment Act 1990](../act/public/1990/11-new-zealand-horticulture-export-authority-amendment-act-1990.md) | 1990 No 11 | 1 | 1990-03-19 |  |
@@ -815,14 +815,14 @@
 | [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | LI 2014/351 | 1 | 2014-11-17 | yes |
 | [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | LI 2015/116 | 1 | 2015-05-25 | yes |
 | [New Zealand Institute of Horticulture Act 1927](../act/public/1927/20-new-zealand-institute-of-horticulture-act-1927.md) | 1927 No 20 | 1 | 1927-10-21 |  |
-| [New Zealand Institute of Journalists Act 1895](../act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) | 1895 No 7 | 1 | 2012-08-31 |  |
+| [New Zealand Institute of Journalists Act 1895](../act/public/1895/7-new-zealand-institute-of-journalists-act-1895.md) | 1895 No 7 | 3 | 2012-08-31 |  |
 | [New Zealand Institute of Surveyors and Board of Examiners Act 1900](../act/public/1900/58-new-zealand-institute-of-surveyors-and-board-of-examiners-act-1900.md) | 1900 No 58 | 1 | 1900-10-20 |  |
 | [New Zealand Insurance Company Trust Act 1916](../act/private/1916/1-new-zealand-insurance-company-trust-act-1916.md) | 1916 No 1 | 1 | 1916-07-08 |  |
 | [New Zealand International Convention Centre Act 2013](../act/public/2013/92-new-zealand-international-convention-centre-act-2013.md) | 2013 No 92 | 1 | 2013-11-18 | yes |
 | [New Zealand International Exhibition Act 1906](../act/public/1906/25-new-zealand-international-exhibition-act-1906.md) | 1906 No 25 | 1 | 1906-10-25 |  |
 | [New Zealand International Exhibition Empowering Act 1905](../act/public/1905/49-new-zealand-international-exhibition-empowering-act-1905.md) | 1905 No 49 | 1 | 1905-10-31 |  |
-| [New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) | SR 2002/45 | 1 | 2008-08-01 |  |
-| [New Zealand Law Practitioners Disciplinary Tribunal Rules 1984](../secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) | SR 1984/224 | 1 | 2008-08-01 |  |
+| [New Zealand Law Practitioners Disciplinary Tribunal Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/45-new-zealand-law-practitioners-disciplinary-tribunal-amendment-rules-2002.md) | SR 2002/45 | 2 | 2008-08-01 |  |
+| [New Zealand Law Practitioners Disciplinary Tribunal Rules 1984](../secondary-legislation/pco-drafted/1984/224-new-zealand-law-practitioners-disciplinary-tribunal-rules-1984.md) | SR 1984/224 | 2 | 2008-08-01 |  |
 | [New Zealand Law Society Act 1869 Amendment Act 1877](../act/public/1877/19-new-zealand-law-society-act-1869-amendment-act-1877.md) | 1877 No 19 | 1 | 1877-11-20 |  |
 | [New Zealand Law Society's Act 1869](../act/public/1869/63-new-zealand-law-societys-act-1869.md) | 1869 No 63 | 1 | 1869-09-03 |  |
 | [New Zealand Library Association Act 1939](../act/public/1939/17-new-zealand-library-association-act-1939.md) | 1939 No 17 | 3 | 2026-04-05 | yes |
@@ -853,13 +853,13 @@
 | [New Zealand Loans Amendment Act 1967](../act/public/1967/103-new-zealand-loans-amendment-act-1967.md) | 1967 No 103 | 1 | 1967-11-23 |  |
 | [New Zealand Loans Amendment Act 1968](../act/public/1968/97-new-zealand-loans-amendment-act-1968.md) | 1968 No 97 | 1 | 1968-12-13 |  |
 | [New Zealand Loans Amendment Act 1969](../act/public/1969/22-new-zealand-loans-amendment-act-1969.md) | 1969 No 22 | 1 | 1969-09-05 |  |
-| [New Zealand Maori Arts and Crafts Institute Act 1963](../act/public/1963/51-new-zealand-maori-arts-and-crafts-institute-act-1963.md) | 1963 No 51 | 1 | 2020-07-25 |  |
-| [New Zealand Maori Arts and Crafts Institute Amendment Act 1967](../act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) | 1967 No 104 | 1 | 2020-07-25 |  |
+| [New Zealand Maori Arts and Crafts Institute Act 1963](../act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) | 1963 No 51 | 5 | 2020-07-25 |  |
+| [New Zealand Maori Arts and Crafts Institute Amendment Act 1967](../act/public/1967/104-new-zealand-maori-arts-and-crafts-institute-amendment-act-1967.md) | 1967 No 104 | 3 | 2020-07-25 |  |
 | [New Zealand Maori Arts and Crafts Institute Amendment Act 1994](../act/public/1994/155-new-zealand-maori-arts-and-crafts-institute-amendment-act-1994.md) | 1994 No 155 | 1 | 1994-12-15 |  |
 | [New Zealand Māori Arts and Crafts Institute Vesting Act 2020](../act/public/2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md) | 2020 No 37 | 2 | 2022-04-12 | yes |
 | [New Zealand Market Development Board Act 1986](../act/public/1986/1-new-zealand-market-development-board-act-1986.md) | 1986 No 1 | 1 | 1986-03-05 |  |
 | [New Zealand Mission Trust Board (Otamataha) Empowering Act 2014](../act/private/2014/2-new-zealand-mission-trust-board-otamataha-empowering-act-2014.md) | 2014 No 2 | 1 | 2014-06-06 | yes |
-| [New Zealand Mission Trust Board (Port Waikato Maraetai) Empowering Act 1986](../act/private/1986/3-new-zealand-mission-trust-board-port-waikato-maraetai-empowering-act-1986.md) | 1986 No 3 | 1 | 1986-09-16 | yes |
+| [New Zealand Mission Trust Board (Port Waikato Maraetai) Empowering Act 1986](../act/private/1986/3-new-zealand-mission-trust-board-port-waikato-maraetai-empowering-act-1986.md) | 1986 No 3 | 2 | 1986-09-16 | yes |
 | [New Zealand National Airways Act 1945](../act/public/1945/28-new-zealand-national-airways-act-1945.md) | 1945 No 28 | 1 | 1945-12-07 |  |
 | [New Zealand National Airways Amendment Act 1948](../act/public/1948/73-new-zealand-national-airways-amendment-act-1948.md) | 1948 No 73 | 1 | 1948-12-02 |  |
 | [New Zealand National Airways Amendment Act 1956](../act/public/1956/26-new-zealand-national-airways-amendment-act-1956.md) | 1956 No 26 | 1 | 1956-10-25 |  |
@@ -870,18 +870,18 @@
 | [New Zealand National Airways Amendment Act 1965](../act/public/1965/100-new-zealand-national-airways-amendment-act-1965.md) | 1965 No 100 | 1 | 1965-10-27 |  |
 | [New Zealand National Airways Amendment Act 1973](../act/public/1973/83-new-zealand-national-airways-amendment-act-1973.md) | 1973 No 83 | 1 | 1973-11-21 |  |
 | [New Zealand National Airways Amendment Act 1975](../act/public/1975/95-new-zealand-national-airways-amendment-act-1975.md) | 1975 No 95 | 1 | 1975-10-09 |  |
-| [New Zealand National Airways Corporation Dissolution Act 1978](../act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | 1978 No 48 | 1 | 2017-06-03 |  |
-| [New Zealand National Airways Corporation Dissolution Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/303-new-zealand-national-airways-corporation-dissolution-act-commencement-order-1978.md) | SR 1978/303 | 1 | 2017-06-03 |  |
+| [New Zealand National Airways Corporation Dissolution Act 1978](../act/public/1978/48-new-zealand-national-airways-corporation-dissolution-act-1978.md) | 1978 No 48 | 3 | 2017-06-03 |  |
+| [New Zealand National Airways Corporation Dissolution Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/303-new-zealand-national-airways-corporation-dissolution-act-commencement-order-1978.md) | SR 1978/303 | 2 | 2017-06-03 |  |
 | [New Zealand Native Reserves Act 1856](../act/public/1856/10-new-zealand-native-reserves-act-1856.md) | 1856 No 10 | 1 | 1856-08-06 |  |
 | [New Zealand Native Reserves Amendment Act 1858](../act/public/1858/47-new-zealand-native-reserves-amendment-act-1858.md) | 1858 No 47 | 1 | 1858-08-10 |  |
 | [New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987](../act/public/1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md) | 1987 No 86 | 3 | 2013-07-01 | yes |
 | [New Zealand Operational Service Medal Regulations 2002](../secondary-legislation/pco-drafted/2002/234-new-zealand-operational-service-medal-regulations-2002.md) | SR 2002/234 | 2 | 2008-10-01 | yes |
-| [New Zealand Permanent Trustees Limited Act 1991](../act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | 1991 No 2 | 1 | 2002-03-01 | yes |
+| [New Zealand Permanent Trustees Limited Act 1991](../act/private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md) | 1991 No 2 | 2 | 2002-03-01 | yes |
 | [New Zealand Planning Act 1977](../act/public/1977/76-new-zealand-planning-act-1977.md) | 1977 No 76 | 1 | 1977-12-01 |  |
 | [New Zealand Planning Act 1982](../act/public/1982/17-new-zealand-planning-act-1982.md) | 1982 No 17 | 1 | 1982-09-28 |  |
 | [New Zealand Planning Amendment Act 1987](../act/public/1987/11-new-zealand-planning-amendment-act-1987.md) | 1987 No 11 | 1 | 1987-02-28 |  |
-| [New Zealand Planning Council Dissolution Act 1991](../act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) | 1991 No 97 | 1 | 2012-08-31 |  |
-| [New Zealand Planning Council Dissolution Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/228-new-zealand-planning-council-dissolution-act-commencement-order-1991.md) | SR 1991/228 | 1 | 2012-08-31 |  |
+| [New Zealand Planning Council Dissolution Act 1991](../act/public/1991/97-new-zealand-planning-council-dissolution-act-1991.md) | 1991 No 97 | 3 | 2012-08-31 |  |
+| [New Zealand Planning Council Dissolution Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/228-new-zealand-planning-council-dissolution-act-commencement-order-1991.md) | SR 1991/228 | 2 | 2012-08-31 |  |
 | [New Zealand Police Meritorious Service Medal Regulations 2013](../secondary-legislation/pco-drafted/2013/486-new-zealand-police-meritorious-service-medal-regulations-2013.md) | SR 2013/486 | 1 | 2013-12-09 | yes |
 | [New Zealand Portland Cement Company (Limited) Reclamation and Empowering Act 1910](../act/local/1910/8-new-zealand-portland-cement-company-limited-reclamation-and-empowering-act-1910.md) | 1910 No 8 | 1 | 1910-10-25 |  |
 | [New Zealand Ports Authority Act 1968](../act/public/1968/140-new-zealand-ports-authority-act-1968.md) | 1968 No 140 | 1 | 1968-12-18 |  |
@@ -898,32 +898,32 @@
 | [New Zealand Post Office Act Amendment Act 1872](../act/public/1872/9-new-zealand-post-office-act-amendment-act-1872.md) | 1872 No 9 | 1 | 1872-09-26 |  |
 | [New Zealand Presbyterian Church Act 1875](../act/public/1875/9-new-zealand-presbyterian-church-act-1875.md) | 1875 No 9 | 1 | 1875-09-21 |  |
 | [New Zealand Presbyterian Church Act 1875 (No 2)](../act/public/1875/85-new-zealand-presbyterian-church-act-1875-no-2.md) | 1875 No 85 | 1 | 1875-10-18 |  |
-| [New Zealand Productivity Commission Act 2010](../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | 2010 No 136 | 1 | 2024-02-29 |  |
-| [New Zealand Productivity Commission Act Repeal Act 2024](../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | 2024 No 1 | 1 | 2025-07-01 |  |
-| [New Zealand Public Health and Disability (Alcohol Levy) Order 2022](../secondary-legislation/pco-drafted/2022/150-new-zealand-public-health-and-disability-alcohol-levy-order-2022.md) | SL 2022/150 | 1 | 2023-07-01 |  |
+| [New Zealand Productivity Commission Act 2010](../act/public/2010/136-new-zealand-productivity-commission-act-2010.md) | 2010 No 136 | 3 | 2024-02-29 |  |
+| [New Zealand Productivity Commission Act Repeal Act 2024](../act/public/2024/1-new-zealand-productivity-commission-act-repeal-act-2024.md) | 2024 No 1 | 2 | 2025-07-01 |  |
+| [New Zealand Public Health and Disability (Alcohol Levy) Order 2022](../secondary-legislation/pco-drafted/2022/150-new-zealand-public-health-and-disability-alcohol-levy-order-2022.md) | SL 2022/150 | 2 | 2023-07-01 |  |
 | [New Zealand Public Health and Disability (Archives) Regulations 2001](../secondary-legislation/pco-drafted/2001/248-new-zealand-public-health-and-disability-archives-regulations-2001.md) | SR 2001/248 | 3 | 2024-06-30 | yes |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2013](../secondary-legislation/pco-drafted/2013/239-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2013.md) | SR 2013/239 | 1 | 2014-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2014](../secondary-legislation/pco-drafted/2014/166-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2014.md) | LI 2014/166 | 1 | 2015-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2015](../secondary-legislation/pco-drafted/2015/77-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2015.md) | LI 2015/77 | 1 | 2016-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2016](../secondary-legislation/pco-drafted/2016/85-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2016.md) | LI 2016/85 | 1 | 2017-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2017](../secondary-legislation/pco-drafted/2017/85-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2017.md) | LI 2017/85 | 1 | 2018-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2018](../secondary-legislation/pco-drafted/2018/87-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2018.md) | LI 2018/87 | 1 | 2019-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2019](../secondary-legislation/pco-drafted/2019/144-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2019.md) | LI 2019/144 | 1 | 2020-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2020](../secondary-legislation/pco-drafted/2020/106-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2020.md) | LI 2020/106 | 1 | 2021-07-01 |  |
-| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2021](../secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) | LI 2021/131 | 1 | 2022-06-30 |  |
-| [New Zealand Public Health and Disability (Planning) Regulations 2011](../secondary-legislation/pco-drafted/2011/147-new-zealand-public-health-and-disability-planning-regulations-2011.md) | SR 2011/147 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability (Schedule 4B) Order 2021](../secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) | LI 2021/48 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability (Southern DHB) Elections Act 2016](../act/public/2016/23-new-zealand-public-health-and-disability-southern-dhb-elections-act-2016.md) | 2016 No 23 | 1 | 2019-12-09 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2013](../secondary-legislation/pco-drafted/2013/239-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2013.md) | SR 2013/239 | 2 | 2014-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2014](../secondary-legislation/pco-drafted/2014/166-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2014.md) | LI 2014/166 | 2 | 2015-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2015](../secondary-legislation/pco-drafted/2015/77-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2015.md) | LI 2015/77 | 2 | 2016-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2016](../secondary-legislation/pco-drafted/2016/85-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2016.md) | LI 2016/85 | 2 | 2017-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2017](../secondary-legislation/pco-drafted/2017/85-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2017.md) | LI 2017/85 | 2 | 2018-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2018](../secondary-legislation/pco-drafted/2018/87-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2018.md) | LI 2018/87 | 2 | 2019-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2019](../secondary-legislation/pco-drafted/2019/144-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2019.md) | LI 2019/144 | 2 | 2020-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2020](../secondary-legislation/pco-drafted/2020/106-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2020.md) | LI 2020/106 | 2 | 2021-07-01 |  |
+| [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2021](../secondary-legislation/pco-drafted/2021/131-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2021.md) | LI 2021/131 | 2 | 2022-06-30 |  |
+| [New Zealand Public Health and Disability (Planning) Regulations 2011](../secondary-legislation/pco-drafted/2011/147-new-zealand-public-health-and-disability-planning-regulations-2011.md) | SR 2011/147 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability (Schedule 4B) Order 2021](../secondary-legislation/pco-drafted/2021/48-new-zealand-public-health-and-disability-schedule-4b-order-2021.md) | LI 2021/48 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability (Southern DHB) Elections Act 2016](../act/public/2016/23-new-zealand-public-health-and-disability-southern-dhb-elections-act-2016.md) | 2016 No 23 | 2 | 2019-12-09 |  |
 | [New Zealand Public Health and Disability (Waikato DHB) Elections Act 2019](../act/public/2019/39-new-zealand-public-health-and-disability-waikato-dhb-elections-act-2019.md) | 2019 No 39 | 1 | 2019-07-30 | yes |
-| [New Zealand Public Health and Disability Act 2000](../act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) | 2000 No 91 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2003](../act/public/2003/87-new-zealand-public-health-and-disability-amendment-act-2003.md) | 2003 No 87 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2005](../act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) | 2005 No 63 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2010](../act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) | 2010 No 118 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](../secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) | SR 2010/390 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) | SR 2011/7 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2012](../act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) | 2012 No 41 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2013](../act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) | 2013 No 22 | 1 | 2022-07-01 |  |
-| [New Zealand Public Health and Disability Amendment Act 2020](../act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) | 2020 No 61 | 1 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Act 2000](../act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) | 2000 No 91 | 27 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2003](../act/public/2003/87-new-zealand-public-health-and-disability-amendment-act-2003.md) | 2003 No 87 | 3 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2005](../act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) | 2005 No 63 | 3 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2010](../act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) | 2010 No 118 | 4 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](../secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) | SR 2010/390 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) | SR 2011/7 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2012](../act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) | 2012 No 41 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2013](../act/public/2013/22-new-zealand-public-health-and-disability-amendment-act-2013.md) | 2013 No 22 | 2 | 2022-07-01 |  |
+| [New Zealand Public Health and Disability Amendment Act 2020](../act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) | 2020 No 61 | 2 | 2022-07-01 |  |
 | [New Zealand Public Service Medal Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/235-new-zealand-public-service-medal-amendment-regulations-2020.md) | LI 2020/235 | 1 | 2020-08-28 | yes |
 | [New Zealand Public Service Medal Regulations 2018](../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) | LI 2018/151 | 3 | 2020-09-29 | yes |
 | [New Zealand Rail Limited Vesting Order 1990](../secondary-legislation/pco-drafted/1990/313-new-zealand-rail-limited-vesting-order-1990.md) | SR 1990/313 | 1 | 1990-10-26 | yes |
@@ -931,9 +931,9 @@
 | [New Zealand Railways Corporation (Capital of the Corporation) Order 1982](../secondary-legislation/pco-drafted/1982/150-new-zealand-railways-corporation-capital-of-the-corporation-order-1982.md) | SR 1982/150 | 1 | 1983-11-04 | yes |
 | [New Zealand Railways Corporation (General) Regulations 1982](../secondary-legislation/pco-drafted/1982/47-new-zealand-railways-corporation-general-regulations-1982.md) | SR 1982/47 | 3 | 2008-10-01 | yes |
 | [New Zealand Railways Corporation (General) Regulations Application Order 1990](../secondary-legislation/pco-drafted/1990/314-new-zealand-railways-corporation-general-regulations-application-order-1990.md) | SR 1990/314 | 1 | 1990-10-26 | yes |
-| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2006](../secondary-legislation/pco-drafted/2006/85-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2006.md) | SR 2006/85 | 1 | 2007-11-22 |  |
-| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007](../secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) | SR 2007/320 | 1 | 2008-06-27 |  |
-| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008](../secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) | SR 2008/166 | 1 | 2009-06-26 |  |
+| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2006](../secondary-legislation/pco-drafted/2006/85-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2006.md) | SR 2006/85 | 2 | 2007-11-22 |  |
+| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2007](../secondary-legislation/pco-drafted/2007/320-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2007.md) | SR 2007/320 | 3 | 2008-06-27 |  |
+| [New Zealand Railways Corporation (Increased Capital of the Corporation) Order 2008](../secondary-legislation/pco-drafted/2008/166-new-zealand-railways-corporation-increased-capital-of-the-corporation-order-2008.md) | SR 2008/166 | 2 | 2009-06-26 |  |
 | [New Zealand Railways Corporation (Increased Capital) Order 2009](../secondary-legislation/pco-drafted/2009/173-new-zealand-railways-corporation-increased-capital-order-2009.md) | SR 2009/173 | 1 | 2009-06-22 | yes |
 | [New Zealand Railways Corporation (Staff) Regulations 1982](../secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) | SR 1982/46 | 1 | 1987-11-10 |  |
 | [New Zealand Railways Corporation Act 1981](../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) | 1981 No 119 | 19 | 2026-10-23 | yes |
@@ -953,20 +953,20 @@
 | [New Zealand Railways Staff Welfare Society Dissolution Act 1999](../act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) | 1999 No 17 | 5 | 2021-10-28 | yes |
 | [New Zealand Railways Staff Welfare Society Dissolution Act Commencement Order 1999](../secondary-legislation/pco-drafted/1999/136-new-zealand-railways-staff-welfare-society-dissolution-act-commencement-order.md) | SR 1999/136 | 1 | 2007-09-03 | yes |
 | [New Zealand Register of Osteopaths Incorporated Act 1978](../act/public/1978/19-new-zealand-register-of-osteopaths-incorporated-act-1978.md) | 1978 No 19 | 1 | 1978-08-25 |  |
-| [New Zealand Security Intelligence Service Act 1969](../act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) | 1969 No 24 | 1 | 2017-09-28 |  |
-| [New Zealand Security Intelligence Service Amendment Act (No 2) 1999](../act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) | 1999 No 91 | 1 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Act 1969](../act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md) | 1969 No 24 | 11 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act (No 2) 1999](../act/public/1999/91-new-zealand-security-intelligence-service-amendment-act-no-2-1999.md) | 1999 No 91 | 4 | 2017-09-28 |  |
 | [New Zealand Security Intelligence Service Amendment Act 1977](../act/public/1977/50-new-zealand-security-intelligence-service-amendment-act-1977.md) | 1977 No 50 | 1 | 1977-11-16 |  |
-| [New Zealand Security Intelligence Service Amendment Act 1996](../act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) | 1996 No 48 | 1 | 2017-09-28 |  |
-| [New Zealand Security Intelligence Service Amendment Act 1999](../act/public/1999/14-new-zealand-security-intelligence-service-amendment-act-1999.md) | 1999 No 14 | 1 | 2017-09-28 |  |
-| [New Zealand Security Intelligence Service Amendment Act 2003](../act/public/2003/108-new-zealand-security-intelligence-service-amendment-act-2003.md) | 2003 No 108 | 1 | 2017-09-28 |  |
-| [New Zealand Security Intelligence Service Amendment Act 2011](../act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) | 2011 No 28 | 1 | 2017-09-28 |  |
-| [New Zealand Security Intelligence Service Amendment Act 2014](../act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) | 2014 No 73 | 1 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act 1996](../act/public/1996/48-new-zealand-security-intelligence-service-amendment-act-1996.md) | 1996 No 48 | 3 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act 1999](../act/public/1999/14-new-zealand-security-intelligence-service-amendment-act-1999.md) | 1999 No 14 | 3 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act 2003](../act/public/2003/108-new-zealand-security-intelligence-service-amendment-act-2003.md) | 2003 No 108 | 3 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act 2011](../act/public/2011/28-new-zealand-security-intelligence-service-amendment-act-2011.md) | 2011 No 28 | 2 | 2017-09-28 |  |
+| [New Zealand Security Intelligence Service Amendment Act 2014](../act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md) | 2014 No 73 | 2 | 2017-09-28 |  |
 | [New Zealand Service Medal 1946—1949](../secondary-legislation/pco-drafted/1995/244-new-zealand-service-medal-19461949.md) | SR 1995/244 | 1 | 2007-09-03 |  |
 | [New Zealand Settlements Act 1863](../act/public/1863/8-new-zealand-settlements-act-1863.md) | 1863 No 8 | 1 | 1863-12-03 |  |
 | [New Zealand Settlements Acts Amendment Act 1866](../act/public/1866/31-new-zealand-settlements-acts-amendment-act-1866.md) | 1866 No 31 | 1 | 1866-10-08 |  |
 | [New Zealand Settlements Amendment Act 1864](../act/public/1864/4-new-zealand-settlements-amendment-act-1864.md) | 1864 No 4 | 1 | 1864-12-13 |  |
 | [New Zealand Settlements Amendment and Continuance Act 1865](../act/public/1865/66-new-zealand-settlements-amendment-and-continuance-act-1865.md) | 1865 No 66 | 1 | 1865-10-30 |  |
-| [New Zealand Shipping Company (Limited) Empowering Act 1884](../act/private/1884/4-new-zealand-shipping-company-limited-empowering-act-1884.md) | 1884 No 4 | 1 | 2012-08-31 |  |
+| [New Zealand Shipping Company (Limited) Empowering Act 1884](../act/private/1884/4-new-zealand-shipping-company-limited-empowering-act-1884.md) | 1884 No 4 | 3 | 2012-08-31 |  |
 | [New Zealand Sign Language Act 2006](../act/public/2006/18-new-zealand-sign-language-act-2006.md) | 2006 No 18 | 8 | 2026-07-10 | yes |
 | [New Zealand Society of Accountants Act 1908](../act/public/1908/211-new-zealand-society-of-accountants-act-1908.md) | 1908 No 211 | 1 | 1908-09-15 |  |
 | [New Zealand Society of Accountants Act 1958](../act/public/1958/42-new-zealand-society-of-accountants-act-1958.md) | 1958 No 42 | 1 | 1958-09-25 |  |
@@ -996,7 +996,7 @@
 | [New Zealand State-guaranteed Advances Amendment Act 1911](../act/public/1911/13-new-zealand-state-guaranteed-advances-amendment-act-1911.md) | 1911 No 13 | 1 | 1911-10-21 |  |
 | [New Zealand State-guaranteed Advances Amendment Act 1912](../act/public/1912/47-new-zealand-state-guaranteed-advances-amendment-act-1912.md) | 1912 No 47 | 1 | 1912-11-07 |  |
 | [New Zealand Stock Exchange (Conduct Rules, Control Limit, and Restructuring Day) Order 2002](../secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md) | SR 2002/377 | 1 | 2002-11-22 | yes |
-| [New Zealand Stock Exchange Restructuring Act 2002](../act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) | 2002 No 1 | 1 | 2017-06-03 |  |
+| [New Zealand Stock Exchange Restructuring Act 2002](../act/private/2002/1-new-zealand-stock-exchange-restructuring-act-2002.md) | 2002 No 1 | 5 | 2017-06-03 |  |
 | [New Zealand Superannuation (Political Commitment) Order 2003](../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md) | SR 2003/278 | 1 | 2007-09-03 | yes |
 | [New Zealand Superannuation (Political Commitment) Order 2004](../secondary-legislation/pco-drafted/2004/431-new-zealand-superannuation-political-commitment-order-2004.md) | SR 2004/431 | 1 | 2007-09-04 | yes |
 | [New Zealand Superannuation (Political Commitment) Order 2018](../secondary-legislation/pco-drafted/2018/13-new-zealand-superannuation-political-commitment-order-2018.md) | LI 2018/13 | 1 | 2018-02-19 | yes |
@@ -1021,16 +1021,16 @@
 | [New Zealand Symphony Orchestra Act 1988](../act/public/1988/163-new-zealand-symphony-orchestra-act-1988.md) | 1988 No 163 | 1 | 1988-11-29 |  |
 | [New Zealand Symphony Orchestra Act 2004](../act/public/2004/20-new-zealand-symphony-orchestra-act-2004.md) | 2004 No 20 | 4 | 2013-07-01 | yes |
 | [New Zealand Symphony Orchestra Amendment Act 1994](../act/public/1994/50-new-zealand-symphony-orchestra-amendment-act-1994.md) | 1994 No 50 | 1 | 1994-07-01 |  |
-| [New Zealand Teachers Council (Amendment and Replacement of Rules) Rules 2004](../secondary-legislation/pco-drafted/2004/141-new-zealand-teachers-council-amendment-and-replacement-of-rules-rules-2004.md) | SR 2004/141 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Competence) Rules 2004](../secondary-legislation/pco-drafted/2004/142-new-zealand-teachers-council-competence-rules-2004.md) | SR 2004/142 | 1 | 2007-11-01 |  |
-| [New Zealand Teachers Council (Competence) Rules 2007](../secondary-legislation/pco-drafted/2007/306-new-zealand-teachers-council-competence-rules-2007.md) | SR 2007/306 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Conduct) Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) | SR 2007/305 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Conduct) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/170-new-zealand-teachers-council-conduct-amendment-rules-2012.md) | SR 2012/170 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Conduct) Rules 2004](../secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) | SR 2004/143 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Impairment Process) Rules 2009](../secondary-legislation/pco-drafted/2009/108-new-zealand-teachers-council-impairment-process-rules-2009.md) | SR 2009/108 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Making Reports and Complaints) Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) | SR 2008/215 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council (Making Reports and Complaints) Rules 2004](../secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) | SR 2004/144 | 1 | 2016-07-01 |  |
-| [New Zealand Teachers Council Election Rules 2002](../secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md) | SR 2002/192 | 1 | 2018-11-16 |  |
+| [New Zealand Teachers Council (Amendment and Replacement of Rules) Rules 2004](../secondary-legislation/pco-drafted/2004/141-new-zealand-teachers-council-amendment-and-replacement-of-rules-rules-2004.md) | SR 2004/141 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Competence) Rules 2004](../secondary-legislation/pco-drafted/2004/142-new-zealand-teachers-council-competence-rules-2004.md) | SR 2004/142 | 2 | 2007-11-01 |  |
+| [New Zealand Teachers Council (Competence) Rules 2007](../secondary-legislation/pco-drafted/2007/306-new-zealand-teachers-council-competence-rules-2007.md) | SR 2007/306 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Conduct) Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/305-new-zealand-teachers-council-conduct-amendment-rules-2007.md) | SR 2007/305 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Conduct) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/170-new-zealand-teachers-council-conduct-amendment-rules-2012.md) | SR 2012/170 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Conduct) Rules 2004](../secondary-legislation/pco-drafted/2004/143-new-zealand-teachers-council-conduct-rules-2004.md) | SR 2004/143 | 8 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Impairment Process) Rules 2009](../secondary-legislation/pco-drafted/2009/108-new-zealand-teachers-council-impairment-process-rules-2009.md) | SR 2009/108 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Making Reports and Complaints) Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/215-new-zealand-teachers-council-making-reports-and-complaints-amendment-rules-2008.md) | SR 2008/215 | 2 | 2016-07-01 |  |
+| [New Zealand Teachers Council (Making Reports and Complaints) Rules 2004](../secondary-legislation/pco-drafted/2004/144-new-zealand-teachers-council-making-reports-and-complaints-rules-2004.md) | SR 2004/144 | 4 | 2016-07-01 |  |
+| [New Zealand Teachers Council Election Rules 2002](../secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md) | SR 2002/192 | 2 | 2018-11-16 |  |
 | [New Zealand Tourism Board Act 1991](../act/public/1991/110-new-zealand-tourism-board-act-1991.md) | 1991 No 110 | 4 | 2014-07-01 | yes |
 | [New Zealand Tourism Department Amendment Act 1990](../act/public/1990/87-new-zealand-tourism-department-amendment-act-1990.md) | 1990 No 87 | 1 | 1990-08-08 |  |
 | [New Zealand Trade and Enterprise Act 2003](../act/public/2003/27-new-zealand-trade-and-enterprise-act-2003.md) | 2003 No 27 | 3 | 2025-07-01 | yes |
@@ -1062,7 +1062,7 @@
 | [New Zealand University Reserves Act 1875](../act/public/1875/60-new-zealand-university-reserves-act-1875.md) | 1875 No 60 | 1 | 1875-10-21 |  |
 | [New Zealand University Reserves Act 1880](../act/public/1880/32-new-zealand-university-reserves-act-1880.md) | 1880 No 32 | 1 | 1880-08-27 |  |
 | [New Zealand Walkways Act 1975](../act/public/1975/31-new-zealand-walkways-act-1975.md) | 1975 No 31 | 1 | 1975-09-10 |  |
-| [New Zealand Walkways Act 1990](../act/public/1990/32-new-zealand-walkways-act-1990.md) | 1990 No 32 | 1 | 2008-09-30 |  |
+| [New Zealand Walkways Act 1990](../act/public/1990/32-new-zealand-walkways-act-1990.md) | 1990 No 32 | 3 | 2008-09-30 |  |
 | [New Zealand Walkways Amendment Act 1976](../act/public/1976/110-new-zealand-walkways-amendment-act-1976.md) | 1976 No 110 | 1 | 1976-12-09 |  |
 | [New Zealand Walkways Amendment Act 1977](../act/public/1977/166-new-zealand-walkways-amendment-act-1977.md) | 1977 No 166 | 1 | 1977-12-23 |  |
 | [New Zealand Walkways Amendment Act 1978](../act/public/1978/116-new-zealand-walkways-amendment-act-1978.md) | 1978 No 116 | 1 | 1978-10-20 |  |
@@ -1070,7 +1070,7 @@
 | [New Zealand Walkways Amendment Act 1982](../act/public/1982/87-new-zealand-walkways-amendment-act-1982.md) | 1982 No 87 | 1 | 1982-11-23 |  |
 | [New Zealand Walkways Amendment Act 1985](../act/public/1985/32-new-zealand-walkways-amendment-act-1985.md) | 1985 No 32 | 1 | 1985-03-08 |  |
 | [New Zealand Walkways Amendment Act 1988](../act/public/1988/203-new-zealand-walkways-amendment-act-1988.md) | 1988 No 203 | 1 | 1988-12-16 |  |
-| [New Zealand Walkways Amendment Act 1994](../act/public/1994/115-new-zealand-walkways-amendment-act-1994.md) | 1994 No 115 | 1 | 2008-09-30 |  |
+| [New Zealand Walkways Amendment Act 1994](../act/public/1994/115-new-zealand-walkways-amendment-act-1994.md) | 1994 No 115 | 3 | 2008-09-30 |  |
 | [New Zealand White Ensign Regulations 1968](../secondary-legislation/pco-drafted/1968/93-new-zealand-white-ensign-regulations-1968.md) | SR 1968/93 | 1 | 1968-06-14 | yes |
 | [New Zealand-Australia Free Trade Agreement Order (No 2) 1976](../secondary-legislation/pco-drafted/1976/312-new-zealand-australia-free-trade-agreement-order-no-2-1976.md) | SR 1976/312 | 1 | 1983-01-01 |  |
 | [New Zealand-Australia Free Trade Agreement Order 1976](../secondary-legislation/pco-drafted/1976/178-new-zealand-australia-free-trade-agreement-order-1976.md) | SR 1976/178 | 1 | 1983-01-01 |  |
@@ -1099,7 +1099,7 @@
 | [Ngaere and other Blocks Native Claims Adjustment Act 1894](../act/local/1894/22-ngaere-and-other-blocks-native-claims-adjustment-act-1894.md) | 1894 No 22 | 1 | 1894-09-29 |  |
 | [Ngai Tahu (Pounamu Vesting) Act 1997](../act/public/1997/81-ngai-tahu-pounamu-vesting-act-1997.md) | 1997 No 81 | 3 | 2013-05-24 | yes |
 | [Ngāi Tahu (Tūtaepatu Lagoon Vesting) Act 1998](../act/public/1998/16-ngai-tahu-tutaepatu-lagoon-vesting-act-1998.md) | 1998 No 16 | 3 | 2021-10-28 | yes |
-| [Ngāi Tahu Claims Settlement (Resource Management Consent Notification) Regulations 1999](../secondary-legislation/pco-drafted/1999/91-ngai-tahu-claims-settlement-resource-management-consent-notification.md) | SR 1999/91 | 1 | 2019-04-23 |  |
+| [Ngāi Tahu Claims Settlement (Resource Management Consent Notification) Regulations 1999](../secondary-legislation/pco-drafted/1999/91-ngai-tahu-claims-settlement-resource-management-consent-notification.md) | SR 1999/91 | 2 | 2019-04-23 |  |
 | [Ngāi Tahu Claims Settlement Act 1998](../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) | 1998 No 97 | 16 | 2026-07-10 | yes |
 | [Ngai Tahu Claims Settlement Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/295-ngai-tahu-claims-settlement-act-commencement-order-1998.md) | SR 1998/295 | 1 | 2007-09-03 | yes |
 | [Ngai Tahu Claims Settlement Amendment Act 2005](../act/public/2005/64-ngai-tahu-claims-settlement-amendment-act-2005.md) | 2005 No 64 | 2 | 2007-09-03 | yes |
@@ -1147,7 +1147,7 @@
 | [Ngāti Rangiteaorere Claims Settlement Act 2014](../act/public/2014/13-ngati-rangiteaorere-claims-settlement-act-2014.md) | 2014 No 13 | 5 | 2022-04-12 | yes |
 | [Ngāti Rangitihi Claims Settlement Act 2022](../act/public/2022/7-ngati-rangitihi-claims-settlement-act-2022.md) | 2022 No 7 | 1 | 2022-03-18 | yes |
 | [Ngāti Rangiwewehi Claims Settlement Act 2014](../act/public/2014/14-ngati-rangiwewehi-claims-settlement-act-2014.md) | 2014 No 14 | 6 | 2022-04-12 | yes |
-| [Ngati Rarua-Atiawa Iwi Trust Empowering Act 1993](../act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | 1993 No 4 | 1 | 1993-09-29 | yes |
+| [Ngati Rarua-Atiawa Iwi Trust Empowering Act 1993](../act/private/1993/4-ngati-rarua-atiawa-iwi-trust-empowering-act-1993.md) | 1993 No 4 | 2 | 1993-09-29 | yes |
 | [Ngati Ruanui Claims Settlement Act 2003](../act/public/2003/20-ngati-ruanui-claims-settlement-act-2003.md) | 2003 No 20 | 9 | 2022-04-12 | yes |
 | [Ngāti Ruapani mai Waikaremoana Claims Settlement Act 2026](../act/public/2026/59-ngati-ruapani-mai-waikaremoana-claims-settlement-act-2026.md) | 2026 No 59 | 2 | 2026-09-11 | yes |
 | [Ngati Tama Claims Settlement Act 2003](../act/public/2003/126-ngati-tama-claims-settlement-act-2003.md) | 2003 No 126 | 8 | 2022-04-12 | yes |
@@ -1162,9 +1162,9 @@
 | [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) | 2010 No 119 | 15 | 2026-10-01 | yes |
 | [Ngāti Whare Claims Settlement Act 2012](../act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) | 2012 No 28 | 6 | 2022-04-12 | yes |
 | [Ngāti Whātua o Kaipara Claims Settlement Act 2013](../act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) | 2013 No 37 | 6 | 2022-04-12 | yes |
-| [Ngati Whatua o Orakei Maori Trust Board Order 1997](../secondary-legislation/pco-drafted/1997/116-ngati-whatua-o-orakei-maori-trust-board-order-1997.md) | SR 1997/116 | 1 | 2008-11-06 |  |
-| [Ngati Whatua of Orakei Maori Trust Board Order 1983](../secondary-legislation/pco-drafted/1983/216-ngati-whatua-of-orakei-maori-trust-board-order-1983.md) | SR 1983/216 | 1 | 2008-11-06 |  |
-| [Ngati Whatua of Orakei Maori Trust Board Order 1990](../secondary-legislation/pco-drafted/1990/298-ngati-whatua-of-orakei-maori-trust-board-order-1990.md) | SR 1990/298 | 1 | 2008-11-06 |  |
+| [Ngati Whatua o Orakei Maori Trust Board Order 1997](../secondary-legislation/pco-drafted/1997/116-ngati-whatua-o-orakei-maori-trust-board-order-1997.md) | SR 1997/116 | 2 | 2008-11-06 |  |
+| [Ngati Whatua of Orakei Maori Trust Board Order 1983](../secondary-legislation/pco-drafted/1983/216-ngati-whatua-of-orakei-maori-trust-board-order-1983.md) | SR 1983/216 | 2 | 2008-11-06 |  |
+| [Ngati Whatua of Orakei Maori Trust Board Order 1990](../secondary-legislation/pco-drafted/1990/298-ngati-whatua-of-orakei-maori-trust-board-order-1990.md) | SR 1990/298 | 2 | 2008-11-06 |  |
 | [Ngāti Whātua Ōrākei Claims Settlement Act 2012](../act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) | 2012 No 91 | 9 | 2022-04-12 | yes |
 | [Ngāti Whātua Ōrākei Claims Settlement Act Commencement Order 2013](../secondary-legislation/pco-drafted/2013/3-ngati-whatua-orakei-claims-settlement-act-commencement-order-2013.md) | SR 2013/3 | 1 | 2013-02-04 | yes |
 | [Ngatikahu ki Whangaroa Claims Settlement Act 2017](../act/public/2017/41-ngatikahu-ki-whangaroa-claims-settlement-act-2017.md) | 2017 No 41 | 5 | 2022-04-12 | yes |
@@ -1173,35 +1173,35 @@
 | [Niramona Pini Land Act 1893](../act/private/1893/5-niramona-pini-land-act-1893.md) | 1893 No 5 | 1 | 1893-09-27 |  |
 | [Niue (New Zealand Laws) Regulations 1972](../secondary-legislation/pco-drafted/1972/143-niue-new-zealand-laws-regulations-1972.md) | SR 1972/143 | 1 | 1972-07-03 | yes |
 | [Niue Act 1966](../act/public/1966/38-niue-act-1966.md) | 1966 No 38 | 4 | 2017-03-01 | yes |
-| [Niue Act Commencement Order 1969](../secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) | SR 1969/232 | 1 | 2007-09-20 |  |
-| [Niue Airport Charges Regulations 1971](../secondary-legislation/pco-drafted/1971/203-niue-airport-charges-regulations-1971.md) | SR 1971/203 | 1 | 2007-09-20 |  |
+| [Niue Act Commencement Order 1969](../secondary-legislation/pco-drafted/1969/232-niue-act-commencement-order-1969.md) | SR 1969/232 | 2 | 2007-09-20 |  |
+| [Niue Airport Charges Regulations 1971](../secondary-legislation/pco-drafted/1971/203-niue-airport-charges-regulations-1971.md) | SR 1971/203 | 2 | 2007-09-20 |  |
 | [Niue Amendment Act (No 2) 1968](../act/public/1968/132-niue-amendment-act-no-2-1968.md) | 1968 No 132 | 3 | 2007-09-20 | yes |
 | [Niue Amendment Act (No 2) 1974](../act/public/1974/110-niue-amendment-act-no-2-1974.md) | 1974 No 110 | 2 | 2007-09-03 | yes |
 | [Niue Amendment Act 1968](../act/public/1968/15-niue-amendment-act-1968.md) | 1968 No 15 | 1 | 1968-10-31 |  |
-| [Niue Amendment Act 1970](../act/public/1970/15-niue-amendment-act-1970.md) | 1970 No 15 | 1 | 2007-09-20 |  |
-| [Niue Amendment Act 1971](../act/public/1971/143-niue-amendment-act-1971.md) | 1971 No 143 | 1 | 2007-09-20 |  |
+| [Niue Amendment Act 1970](../act/public/1970/15-niue-amendment-act-1970.md) | 1970 No 15 | 3 | 2007-09-20 |  |
+| [Niue Amendment Act 1971](../act/public/1971/143-niue-amendment-act-1971.md) | 1971 No 143 | 3 | 2007-09-20 |  |
 | [Niue Amendment Act 1973](../act/public/1973/10-niue-amendment-act-1973.md) | 1973 No 10 | 1 | 1973-08-03 |  |
-| [Niue Amendment Act 1974](../act/public/1974/43-niue-amendment-act-1974.md) | 1974 No 43 | 1 | 2007-09-20 |  |
+| [Niue Amendment Act 1974](../act/public/1974/43-niue-amendment-act-1974.md) | 1974 No 43 | 3 | 2007-09-20 |  |
 | [Niue Amendment Act 2007](../act/public/2007/71-niue-amendment-act-2007.md) | 2007 No 71 | 1 | 2007-11-05 | yes |
 | [Niue Amendment Act Commencement Order 1969](../secondary-legislation/pco-drafted/1969/205-niue-amendment-act-commencement-order-1969.md) | SR 1969/205 | 1 | 2007-09-03 | yes |
-| [Niue Amendment Act Commencement Order 1972](../secondary-legislation/pco-drafted/1972/20-niue-amendment-act-commencement-order-1972.md) | SR 1972/20 | 1 | 2007-09-20 |  |
-| [Niue Amendment Act Commencement Order 1973](../secondary-legislation/pco-drafted/1973/215-niue-amendment-act-commencement-order-1973.md) | SR 1973/215 | 1 | 2007-09-20 |  |
-| [Niue Arms Regulations 1955](../secondary-legislation/pco-drafted/1955/70-niue-arms-regulations-1955.md) | SR 1955/70 | 1 | 2007-09-20 |  |
+| [Niue Amendment Act Commencement Order 1972](../secondary-legislation/pco-drafted/1972/20-niue-amendment-act-commencement-order-1972.md) | SR 1972/20 | 2 | 2007-09-20 |  |
+| [Niue Amendment Act Commencement Order 1973](../secondary-legislation/pco-drafted/1973/215-niue-amendment-act-commencement-order-1973.md) | SR 1973/215 | 2 | 2007-09-20 |  |
+| [Niue Arms Regulations 1955](../secondary-legislation/pco-drafted/1955/70-niue-arms-regulations-1955.md) | SR 1955/70 | 2 | 2007-09-20 |  |
 | [Niue Audit Regulations 1970](../secondary-legislation/pco-drafted/1970/103-niue-audit-regulations-1970.md) | SR 1970/103 | 1 | 2001-07-01 | yes |
-| [Niue Civil List Regulations 1972](../secondary-legislation/pco-drafted/1972/218-niue-civil-list-regulations-1972.md) | SR 1972/218 | 1 | 2007-09-20 |  |
-| [Niue Constitution Act 1974](../act/public/1974/42-niue-constitution-act-1974.md) | 1974 No 42 | 1 | 1988-04-01 | yes |
+| [Niue Civil List Regulations 1972](../secondary-legislation/pco-drafted/1972/218-niue-civil-list-regulations-1972.md) | SR 1972/218 | 2 | 2007-09-20 |  |
+| [Niue Constitution Act 1974](../act/public/1974/42-niue-constitution-act-1974.md) | 1974 No 42 | 2 | 1988-04-01 | yes |
 | [Niue Constitution Act Commencement Order 1974](../secondary-legislation/pco-drafted/1974/286-niue-constitution-act-commencement-order-1974.md) | SR 1974/286 | 1 | 2007-09-03 | yes |
-| [Niue Dental Regulations 1970](../secondary-legislation/pco-drafted/1970/104-niue-dental-regulations-1970.md) | SR 1970/104 | 1 | 2007-09-20 |  |
-| [Niue Education Regulations 1968](../secondary-legislation/pco-drafted/1968/24-niue-education-regulations-1968.md) | SR 1968/24 | 1 | 2007-09-20 |  |
-| [Niue Fruit Control Regulations 1945](../secondary-legislation/pco-drafted/1945/12-niue-fruit-control-regulations-1945.md) | SR 1945/12 | 1 | 2025-10-28 |  |
-| [Niue Island Housing Loan Order 1962](../secondary-legislation/pco-drafted/1962/8-niue-island-housing-loan-order-1962.md) | SR 1962/8 | 1 | 2007-09-20 |  |
-| [Niue Land Courts Rules 1969](../secondary-legislation/pco-drafted/1969/126-niue-land-courts-rules-1969.md) | SR 1969/126 | 1 | 2007-09-20 |  |
-| [Niue Land Registration Regulations 1969](../secondary-legislation/pco-drafted/1969/169-niue-land-registration-regulations-1969.md) | SR 1969/169 | 1 | 2007-09-20 |  |
-| [Niue Marriage Regulations 1970](../secondary-legislation/pco-drafted/1970/249-niue-marriage-regulations-1970.md) | SR 1970/249 | 1 | 2007-09-20 |  |
-| [Niue Port and Service Tax Regulations 1952](../secondary-legislation/pco-drafted/1952/177-niue-port-and-service-tax-regulations-1952.md) | SR 1952/177 | 1 | 2007-09-03 | yes |
-| [Niue Public Service Regulations 1979](../secondary-legislation/pco-drafted/1979/95-niue-public-service-regulations-1979.md) | SR 1979/95 | 1 | 2007-09-20 |  |
-| [Niue Radio Regulations 1972](../secondary-legislation/pco-drafted/1972/128-niue-radio-regulations-1972.md) | SR 1972/128 | 1 | 2007-09-20 |  |
-| [Niue Telephone Regulations 1968](../secondary-legislation/pco-drafted/1968/25-niue-telephone-regulations-1968.md) | SR 1968/25 | 1 | 2007-09-20 |  |
+| [Niue Dental Regulations 1970](../secondary-legislation/pco-drafted/1970/104-niue-dental-regulations-1970.md) | SR 1970/104 | 2 | 2007-09-20 |  |
+| [Niue Education Regulations 1968](../secondary-legislation/pco-drafted/1968/24-niue-education-regulations-1968.md) | SR 1968/24 | 2 | 2007-09-20 |  |
+| [Niue Fruit Control Regulations 1945](../secondary-legislation/pco-drafted/1945/12-niue-fruit-control-regulations-1945.md) | SR 1945/12 | 2 | 2025-10-28 |  |
+| [Niue Island Housing Loan Order 1962](../secondary-legislation/pco-drafted/1962/8-niue-island-housing-loan-order-1962.md) | SR 1962/8 | 2 | 2007-09-20 |  |
+| [Niue Land Courts Rules 1969](../secondary-legislation/pco-drafted/1969/126-niue-land-courts-rules-1969.md) | SR 1969/126 | 2 | 2007-09-20 |  |
+| [Niue Land Registration Regulations 1969](../secondary-legislation/pco-drafted/1969/169-niue-land-registration-regulations-1969.md) | SR 1969/169 | 2 | 2007-09-20 |  |
+| [Niue Marriage Regulations 1970](../secondary-legislation/pco-drafted/1970/249-niue-marriage-regulations-1970.md) | SR 1970/249 | 2 | 2007-09-20 |  |
+| [Niue Port and Service Tax Regulations 1952](../secondary-legislation/pco-drafted/1952/177-niue-port-and-service-tax-regulations-1952.md) | SR 1952/177 | 2 | 2007-09-03 | yes |
+| [Niue Public Service Regulations 1979](../secondary-legislation/pco-drafted/1979/95-niue-public-service-regulations-1979.md) | SR 1979/95 | 2 | 2007-09-20 |  |
+| [Niue Radio Regulations 1972](../secondary-legislation/pco-drafted/1972/128-niue-radio-regulations-1972.md) | SR 1972/128 | 2 | 2007-09-20 |  |
+| [Niue Telephone Regulations 1968](../secondary-legislation/pco-drafted/1968/25-niue-telephone-regulations-1968.md) | SR 1968/25 | 2 | 2007-09-20 |  |
 | [Nixon Pension Act 1865](../act/public/1865/47-nixon-pension-act-1865.md) | 1865 No 47 | 1 | 1865-10-30 |  |
 | [Noise Control Act 1982](../act/public/1982/140-noise-control-act-1982.md) | 1982 No 140 | 1 | 1982-12-16 |  |
 | [Noise Control Amendment Act 1987](../act/public/1987/84-noise-control-amendment-act-1987.md) | 1987 No 84 | 1 | 1987-05-28 |  |
@@ -1211,7 +1211,7 @@
 | [Non-bank Deposit Takers (Debt Securities and Suitability Concerns) Regulations 2014](../secondary-legislation/pco-drafted/2014/13-non-bank-deposit-takers-debt-securities-and-suitability-concerns-regulations.md) | LI 2014/13 | 1 | 2014-02-17 | yes |
 | [Non-bank Deposit Takers (Declared-out Entities) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md) | LI 2020/303 | 1 | 2020-12-14 | yes |
 | [Non-bank Deposit Takers (Declared-out Entities) Regulations 2015](../secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) | LI 2015/9 | 3 | 2022-07-01 | yes |
-| [Non-bank Deposit Takers (Exposures to Co-op Money NZ) Exemption Notice 2018](../secondary-legislation/pco-drafted/2018/188-non-bank-deposit-takers-exposures-to-co-op-money-nz-exemption-notice-2018.md) | LI 2018/188 | 1 | 2019-10-01 |  |
+| [Non-bank Deposit Takers (Exposures to Co-op Money NZ) Exemption Notice 2018](../secondary-legislation/pco-drafted/2018/188-non-bank-deposit-takers-exposures-to-co-op-money-nz-exemption-notice-2018.md) | LI 2018/188 | 2 | 2019-10-01 |  |
 | [Non-bank Deposit Takers (Revocations and Amendments of Exemptions) Notice 2015](../secondary-legislation/pco-drafted/2015/47-non-bank-deposit-takers-revocations-and-amendments-of-exemptions-notice-2015.md) | LI 2015/47 | 1 | 2015-03-03 | yes |
 | [Non-bank Deposit Takers Act 2013](../act/public/2013/104-non-bank-deposit-takers-act-2013.md) | 2013 No 104 | 6 | 2022-07-01 | yes |
 | [Non-bank Deposit Takers Act Commencement Order (No 2) 2014](../secondary-legislation/pco-drafted/2014/321-non-bank-deposit-takers-act-commencement-order-no-2-2014.md) | LI 2014/321 | 1 | 2014-11-03 | yes |
@@ -1231,21 +1231,21 @@
 | [North Shore Boroughs (Auckland) Water-supply Act 1924](../act/local/1924/17-north-shore-boroughs-auckland-water-supply-act-1924.md) | 1924 No 17 | 1 | 1924-11-06 |  |
 | [North Shore Boroughs (Auckland) Water-supply Act 1941](../act/public/1941/1-north-shore-boroughs-auckland-water-supply-act-1941.md) | 1941 No 1 | 1 | 1941-03-28 |  |
 | [North Shore Drainage Act 1951](../act/local/1951/19-north-shore-drainage-act-1951.md) | 1951 No 19 | 1 | 1951-12-01 |  |
-| [North Shore Drainage Act 1963](../act/local/1963/15-north-shore-drainage-act-1963.md) | 1963 No 15 | 1 | 2010-11-01 |  |
+| [North Shore Drainage Act 1963](../act/local/1963/15-north-shore-drainage-act-1963.md) | 1963 No 15 | 3 | 2010-11-01 |  |
 | [North Shore Drainage Amendment Act 1954](../act/local/1954/16-north-shore-drainage-amendment-act-1954.md) | 1954 No 16 | 1 | 1954-10-01 |  |
 | [North Shore Drainage Amendment Act 1956](../act/local/1956/11-north-shore-drainage-amendment-act-1956.md) | 1956 No 11 | 1 | 1956-10-26 |  |
-| [North Shore Drainage Amendment Act 1966](../act/local/1966/19-north-shore-drainage-amendment-act-1966.md) | 1966 No 19 | 1 | 2010-11-01 |  |
-| [North Shore Drainage Amendment Act 1967](../act/local/1967/6-north-shore-drainage-amendment-act-1967.md) | 1967 No 6 | 1 | 2010-11-01 |  |
+| [North Shore Drainage Amendment Act 1966](../act/local/1966/19-north-shore-drainage-amendment-act-1966.md) | 1966 No 19 | 3 | 2010-11-01 |  |
+| [North Shore Drainage Amendment Act 1967](../act/local/1967/6-north-shore-drainage-amendment-act-1967.md) | 1967 No 6 | 3 | 2010-11-01 |  |
 | [North Shore Drainage Amendment Act 1968](../act/local/1968/21-north-shore-drainage-amendment-act-1968.md) | 1968 No 21 | 1 | 1968-12-18 |  |
 | [North Shore Drainage Amendment Act 1969](../act/local/1969/7-north-shore-drainage-amendment-act-1969.md) | 1969 No 7 | 1 | 1969-10-24 |  |
-| [North Shore Drainage Amendment Act 1971](../act/local/1971/11-north-shore-drainage-amendment-act-1971.md) | 1971 No 11 | 1 | 2010-11-01 |  |
-| [North Shore Drainage Amendment Act 1983](../act/local/1983/3-north-shore-drainage-amendment-act-1983.md) | 1983 No 3 | 1 | 2010-11-01 |  |
-| [North Shore Drainage District Order 1974](../secondary-legislation/pco-drafted/1974/242-north-shore-drainage-district-order-1974.md) | SR 1974/242 | 1 | 2011-05-12 |  |
+| [North Shore Drainage Amendment Act 1971](../act/local/1971/11-north-shore-drainage-amendment-act-1971.md) | 1971 No 11 | 3 | 2010-11-01 |  |
+| [North Shore Drainage Amendment Act 1983](../act/local/1983/3-north-shore-drainage-amendment-act-1983.md) | 1983 No 3 | 3 | 2010-11-01 |  |
+| [North Shore Drainage District Order 1974](../secondary-legislation/pco-drafted/1974/242-north-shore-drainage-district-order-1974.md) | SR 1974/242 | 2 | 2011-05-12 |  |
 | [North Timaru Cemetery Sale Act 1882](../act/local/1882/20-north-timaru-cemetery-sale-act-1882.md) | 1882 No 20 | 1 | 1882-09-13 |  |
 | [North Timaru Cemetery Sale or Exchange Act 1886](../act/local/1886/6-north-timaru-cemetery-sale-or-exchange-act-1886.md) | 1886 No 6 | 1 | 1886-07-30 |  |
 | [Northcote Borough Empowering Act 1956](../act/local/1956/10-northcote-borough-empowering-act-1956.md) | 1956 No 10 | 1 | 1956-10-25 |  |
 | [Northern Agricultural And Pastoral Reserve Management Ordinance 1871 (O)](../act/provincial/1871/351-northern-agricultural-and-pastoral-reserve-management-ordinance-1871-o.md) | 1871 No 351 | 1 | 2007-09-03 | yes |
-| [Northland Harbour Board (Tutukaka) Vesting and Empowering Act 1983](../act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | 1983 No 4 | 1 | 1983-08-27 | yes |
+| [Northland Harbour Board (Tutukaka) Vesting and Empowering Act 1983](../act/local/1983/4-northland-harbour-board-tutukaka-vesting-and-empowering-act-1983.md) | 1983 No 4 | 2 | 1983-08-27 | yes |
 | [Northland Harbour Board Act 1965](../act/local/1965/7-northland-harbour-board-act-1965.md) | 1965 No 7 | 1 | 1965-08-30 |  |
 | [Northland Harbour Board Administration Act 1973](../act/public/1973/123-northland-harbour-board-administration-act-1973.md) | 1973 No 123 | 1 | 1973-11-23 |  |
 | [Northland Harbour Board Administration Act Expiry Order 1974](../secondary-legislation/pco-drafted/1974/243-northland-harbour-board-administration-act-expiry-order-1974.md) | SR 1974/243 | 1 | 2008-11-06 |  |
@@ -1258,19 +1258,19 @@
 | [Northland Reserves Amendment Bylaws 2015](../secondary-legislation/pco-drafted/2015/284-northland-reserves-amendment-bylaws-2015.md) | LI 2015/284 | 1 | 2015-11-19 | yes |
 | [Northland Reserves Bylaws 2007](../secondary-legislation/pco-drafted/2007/408-northland-reserves-bylaws-2007.md) | SR 2007/408 | 3 | 2015-12-17 | yes |
 | [Notice in relation to Notice of Motion to Disallow Regulations 5(3), 5(4), and 8 of the Road User Charges (Transitional Matters) Regulations 2012](../secondary-legislation/pco-drafted/2013/32-notice-in-relation-to-notice-of-motion-to-disallow-regulations-5-3-5-4-and-8-of.md) | SR 2013/32 | 1 | 2013-02-28 | yes |
-| [Notice of Direction to Require Screening](../secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) | SR 2002/310 | 1 | 2011-07-15 |  |
+| [Notice of Direction to Require Screening](../secondary-legislation/pco-drafted/2002/310-notice-of-direction-to-require-screening.md) | SR 2002/310 | 2 | 2011-07-15 |  |
 | [Notice of Scopes of Practice and Related Qualifications Amendment Notice 2008](../secondary-legislation/pco-drafted/2008/362-notice-of-scopes-of-practice-and-related-qualifications-amendment-notice-2008.md) | SR 2008/362 | 1 | 2008-09-26 | yes |
 | [Noxious Animals Act 1956](../act/public/1956/6-noxious-animals-act-1956.md) | 1956 No 6 | 1 | 1956-05-10 |  |
 | [Noxious Animals Amendment Act 1962](../act/public/1962/42-noxious-animals-amendment-act-1962.md) | 1962 No 42 | 1 | 1962-12-05 |  |
 | [Noxious Animals Amendment Act 1967](../act/public/1967/143-noxious-animals-amendment-act-1967.md) | 1967 No 143 | 1 | 1967-11-24 |  |
-| [Noxious Animals in Captivity Regulations 1969](../secondary-legislation/pco-drafted/1969/73-noxious-animals-in-captivity-regulations-1969.md) | SR 1969/73 | 1 | 2008-11-06 |  |
+| [Noxious Animals in Captivity Regulations 1969](../secondary-legislation/pco-drafted/1969/73-noxious-animals-in-captivity-regulations-1969.md) | SR 1969/73 | 2 | 2008-11-06 |  |
 | [Noxious Plants Act 1978](../act/public/1978/15-noxious-plants-act-1978.md) | 1978 No 15 | 1 | 1978-08-09 |  |
 | [Noxious Plants Amendment Act 1981](../act/public/1981/82-noxious-plants-amendment-act-1981.md) | 1981 No 82 | 1 | 1981-10-22 |  |
 | [Noxious Plants Amendment Act 1982](../act/public/1982/88-noxious-plants-amendment-act-1982.md) | 1982 No 88 | 1 | 1982-11-23 |  |
 | [Noxious Plants Amendment Act 1988](../act/public/1988/204-noxious-plants-amendment-act-1988.md) | 1988 No 204 | 1 | 1988-12-16 |  |
-| [Noxious Substances Notice 1958](../secondary-legislation/pco-drafted/1958/83-noxious-substances-notice-1958.md) | SR 1958/83 | 1 | 2008-11-06 |  |
-| [Noxious Substances Notice 1959](../secondary-legislation/pco-drafted/1959/84-noxious-substances-notice-1959.md) | SR 1959/84 | 1 | 2008-11-06 |  |
-| [Noxious Substances Regulations 1954](../secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) | SR 1954/128 | 1 | 2016-04-04 |  |
+| [Noxious Substances Notice 1958](../secondary-legislation/pco-drafted/1958/83-noxious-substances-notice-1958.md) | SR 1958/83 | 2 | 2008-11-06 |  |
+| [Noxious Substances Notice 1959](../secondary-legislation/pco-drafted/1959/84-noxious-substances-notice-1959.md) | SR 1959/84 | 2 | 2008-11-06 |  |
+| [Noxious Substances Regulations 1954](../secondary-legislation/pco-drafted/1954/128-noxious-substances-regulations-1954.md) | SR 1954/128 | 3 | 2016-04-04 |  |
 | [Noxious Weeds Act 1900](../act/public/1900/10-noxious-weeds-act-1900.md) | 1900 No 10 | 1 | 1900-08-29 |  |
 | [Noxious Weeds Act 1908](../act/public/1908/133-noxious-weeds-act-1908.md) | 1908 No 133 | 1 | 1908-08-04 |  |
 | [Noxious Weeds Act 1928](../act/public/1928/10-noxious-weeds-act-1928.md) | 1928 No 10 | 1 | 1928-09-13 |  |
@@ -1283,7 +1283,7 @@
 | [Noxious Weeds Amendment Act 1956](../act/public/1956/24-noxious-weeds-amendment-act-1956.md) | 1956 No 24 | 1 | 1956-10-19 |  |
 | [Noxious Weeds Amendment Act 1960](../act/public/1960/81-noxious-weeds-amendment-act-1960.md) | 1960 No 81 | 1 | 1960-10-25 |  |
 | [Noxious Weeds Amendment Act 1971](../act/public/1971/119-noxious-weeds-amendment-act-1971.md) | 1971 No 119 | 1 | 1971-12-08 |  |
-| [Nuclear-Test-Ban Act 1999](../act/public/1999/10-nuclear-test-ban-act-1999.md) | 1999 No 10 | 1 | 2021-10-28 | yes |
+| [Nuclear-Test-Ban Act 1999](../act/public/1999/10-nuclear-test-ban-act-1999.md) | 1999 No 10 | 6 | 2021-10-28 | yes |
 | [Nurse Maude Association Act 2000](../act/private/2000/2-nurse-maude-association-act-2000.md) | 2000 No 2 | 3 | 2014-04-01 | yes |
 | [Nurse Maude District Nursing Association Act 1967](../act/private/1967/1-nurse-maude-district-nursing-association-act-1967.md) | 1967 No 1 | 1 | 1967-09-13 |  |
 | [Nurse Maude District Nursing Association Amendment Act 1987](../act/private/1987/2-nurse-maude-district-nursing-association-amendment-act-1987.md) | 1987 No 2 | 1 | 1987-12-16 |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39eae4551e901f34b7bfb0a4b23a3fefd2fd51f/secondary-legislation/pco-drafted/2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md) | first version |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a1f9ba0a7c1b2b8e797cba2f8d5a98c714838bd/secondary-legislation/pco-drafted/2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 November 2015: [Immigration (Refugee and Protection Status Processing) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e87bd190bf987991c346f5c41230ba95a1234f35))
+- 6 November 2015: [Immigration (Refugee and Protection Status Processing) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8992bea9d6cb5ce25a36e36c631d51af79e98f8))

@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/152789cab2f7c70b29c755e333ba696a69bfd002/act/public/2022/31-medicines-amendment-act-2022.md) | first version |  |
+| 22 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d4dc79a2dd2d455bc399e13cad78fae26fa26f3/act/public/2022/31-medicines-amendment-act-2022.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 23 June 2022: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cce738dfa49f4b61892eac837b125e59722b69b))
+- 23 June 2022: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc8ef295c7c3f86c3a950c7d4a6c2991500090b1))
+- 23 June 2022: [Epidemic Preparedness (Medicines Act 1981—COVID-19) Immediate Modification Order 2022](../../../secondary-legislation/pco-drafted/2022/7-epidemic-preparedness-medicines-act-1981covid-19-immediate-modification-order.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8b5731a2175bd15ba4cabd7d281fb8904726836))

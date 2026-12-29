@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a2120ee91ee6e807c82e0f53924b8a36c0444f/secondary-legislation/pco-drafted/1965/141-health-bursaries-regulations-1965.md) | first version |  |
+| 18 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37dd9f2364a67df7201e0d59ea8160192d7ce657/secondary-legislation/pco-drafted/1965/141-health-bursaries-regulations-1965.md) | first version |  |

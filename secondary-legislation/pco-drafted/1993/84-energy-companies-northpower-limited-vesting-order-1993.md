@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eff7b77155f8d4ba81ee368a927e3a96571dbd6d/secondary-legislation/pco-drafted/1993/84-energy-companies-northpower-limited-vesting-order-1993.md) | first version |  |
+| 16 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d2ff7aa20241d52d00fd92151774fcd396ac117/secondary-legislation/pco-drafted/1993/84-energy-companies-northpower-limited-vesting-order-1993.md) | first version |  |

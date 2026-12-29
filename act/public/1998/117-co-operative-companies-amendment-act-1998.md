@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/48a2a16f63617575dc62434888723c80b5eb0041/act/public/1998/117-co-operative-companies-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48a2a16f63617575dc62434888723c80b5eb0041) |  |
-| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2615adf83e8aae1136c01cc48d76d92633fa1c4f/act/public/1998/117-co-operative-companies-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/38557a2450a66281f055bdde731907c219b5684d..894e8e44bd2d8b2105d9257162500a53da74e4ff) |
+| 3 September 2007 | [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca7bbec9ba65933d6e6aeee9dbb6704d59f3d9a/act/public/1998/117-co-operative-companies-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7ca7bbec9ba65933d6e6aeee9dbb6704d59f3d9a) |  |
+| 18 December 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5c84bc3d62a071da92bf87aee13722cd0e782fb/act/public/1998/117-co-operative-companies-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d55f640425cb72d4d7c05852feee02d2c143acd4..d8b673a2a88543209b85216e21eebe3b183b3ed7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/31f52e2be4be429af37408172f6255f260057b88))
+- 3 September 2007: [Co-operative Companies Act 1996](../../../act/public/1996/24-co-operative-companies-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af9c8a49caeb6a34c57306480417d4247c6d3e16))

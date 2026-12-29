@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6078eba4961db2a30f2c5fa9f27bc64fd24c4a3/act/public/2003/66-construction-contracts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a6078eba4961db2a30f2c5fa9f27bc64fd24c4a3) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc9c652c90d52166c564e42e1a7df08f0a72e817/act/public/2003/66-construction-contracts-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/64be91b7ac8de6285e55dc059d1f7ea68699c157..ad854ef95009307d8d2107e186a841659a083bd5) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8b743a35601ff5ff747b3c0729a9048a51ab2c5/act/public/2003/66-construction-contracts-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8b743a35601ff5ff747b3c0729a9048a51ab2c5) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a808008539152980b96d25d6437a8ca84fdfafe/act/public/2003/66-construction-contracts-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87fa8eb4ca08c742bc794a6a73380343f401a960..72c2ba2f6a00ebbc4c9516c96bd063b5cf25601a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6dca93250faa3ba5831af1a60da7b783eb910c12))
+- 3 September 2007: [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35d48d818d352452c51b28667dcc0349d4f3a6b4))

@@ -1,6 +1,6 @@
 # New Zealand Institute of Architects Amendment Act 1919
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69a88bca3194174babc66443fc08344131c66681/45-new-zealand-institute-of-architects-amendment-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/45-new-zealand-institute-of-architects-amendment-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/45/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/39e55bf28319667b77eed878323abd1fa27b7d2d/45-new-zealand-institute-of-architects-amendment-act-1919.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1919/45-new-zealand-institute-of-architects-amendment-act-1919.md) · [Official version](https://www.legislation.govt.nz/act/public/1919/45/en/latest/) · [All legislation](../../../README.md)
 
 **1919 No 45** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff348703a5a29c2345aad94e2fad2cc23ecabbeb/act/public/1919/45-new-zealand-institute-of-architects-amendment-act-1919.md) | first version |  |
+| 5 November 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a0832bb2121aef8ba15355f5b878929c00d3bcd/act/public/1919/45-new-zealand-institute-of-architects-amendment-act-1919.md) | first version |  |

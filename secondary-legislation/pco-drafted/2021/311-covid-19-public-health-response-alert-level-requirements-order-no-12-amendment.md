@@ -1,11 +1,16 @@
 # COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) Amendment Order (No 6) 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e6c6668fe228256c14d8b15aee0d5c6b7716a76e/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/311/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/455572b0479aa794a702767ae9499db31e38be2a/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/311/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2021/311** · Ended on 2 December 2021. Not on `main` · Ministry of Health
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 December 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6c6668fe228256c14d8b15aee0d5c6b7716a76e/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) | first version |  |
+| 2 December 2021 | [COVID-19 Public Health Response (Protection Framework) Order 2021](../../../secondary-legislation/pco-drafted/2021/386-covid-19-public-health-response-protection-framework-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/455572b0479aa794a702767ae9499db31e38be2a/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/592bd89c2e73134609ec34ef484b15da21255676) |  |
+| 8 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45081f0758b6098ef2d99fe8ac5a19301d98ad24/secondary-legislation/pco-drafted/2021/311-covid-19-public-health-response-alert-level-requirements-order-no-12-amendment.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca2f31bd6a26fccf375fca9d4902630271e0c1a8..455572b0479aa794a702767ae9499db31e38be2a) |
+
+## What this law changed (1)
+
+- 8 October 2021: [COVID-19 Public Health Response (Alert Level Requirements) Order (No 12) 2021](../../../secondary-legislation/pco-drafted/2021/263-covid-19-public-health-response-alert-level-requirements-order-no-12-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/630b32038de2db4f0df7ff1fcd818ea630812e2a))

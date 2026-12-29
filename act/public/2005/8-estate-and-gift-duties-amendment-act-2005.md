@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68b185f6538c96d0897b9a86d07d34bbb3b34b7e/act/public/2005/8-estate-and-gift-duties-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68b185f6538c96d0897b9a86d07d34bbb3b34b7e) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63462f8634032cf7cf0dbf017697f5bbb7c1e1d2/act/public/2005/8-estate-and-gift-duties-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1494508d627afa87b0ed5f279a7c8b5e2f5fdb2..71ab9fd90106122713225c6ffcd293ed6569ac4d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c76e45149b445101f188630074ea26fa813516bc/act/public/2005/8-estate-and-gift-duties-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c76e45149b445101f188630074ea26fa813516bc) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/caee1f3ce1ae7844820acba06da8444d1f52964b/act/public/2005/8-estate-and-gift-duties-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d08b09feef841b65ce56ad68896b71b2c3ea9e48..f9bf594a4922ac10cc21cdbc9977d71a03f63b8e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/168a46aab944931f90a5411bdf9d50126cb94a1c))
+- 3 September 2007: [Estate and Gift Duties Act 1968](../../../act/public/1968/35-estate-and-gift-duties-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/370bd4c0a360ba2a08199d5ee829bef5cb913efa))

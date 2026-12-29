@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39f1e5ca2a29775c93c690fa502519f0126d31b7/secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md) | first version |  |
+| 21 April 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed53b221cefa48fd453a7fbbce5e2123b8bde4b4/secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56393734bddeae2a9497e781b6d4b67e69140f91))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4d35b4a1c593da107ea887d87f342c935c5647b/secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md) | first version |  |
+| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5236099631c312b75dc275b369286629657bbc3/secondary-legislation/pco-drafted/2022/244-tax-administration-extension-of-notification-deadline-for-research-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf6de07c307c7c41cb042b53eed0c0b9f6e5b4a))
+- 1 September 2022: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f765a49882732b03fe1154faaf4b2e5ac52ac14a))

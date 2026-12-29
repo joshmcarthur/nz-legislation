@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2858cdbe7032f63ba20ed8774607b2bcde0cc5d/act/public/2007/87-international-finance-agreements-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03aae115a41fb9974e7af300ba2f38e651b39f80/act/public/2007/87-international-finance-agreements-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69549bc46c71bae1635a1f4226f9b5b18851aea4))
+- 20 September 2007: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b495c67c47e23bab34fdb81568ec75f8f16936e2))

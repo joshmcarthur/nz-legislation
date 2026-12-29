@@ -10,12 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43106852e166fd9179eea7616a4f90904db0da4f/act/public/2006/59-climate-change-response-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/43106852e166fd9179eea7616a4f90904db0da4f) |  |
-| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab4ff15d8241dcd438d542015187758de8c05a33/act/public/2006/59-climate-change-response-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d44b6cdb2151d2cd1204171f5d4ac533946e1b58..f33b121665fe17e5afefc878979ec63b82247b78) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e4a38b67ae09b841171d7c6336661360241095b/act/public/2006/59-climate-change-response-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8e4a38b67ae09b841171d7c6336661360241095b) |  |
+| 13 November 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ef5d8dd677cf95913bb6161a906b3860f933ab4/act/public/2006/59-climate-change-response-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8ec41ea2f254f868a212491b295695447efb9fb..964f5f4905abe0991a0a00b15ed41fd9080c7fb6) |
 
-## What this law changed (4)
+## What this law changed (5)
 
-- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac091db4b6df57d9afbadc813c630750a46d24ec))
-- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af5e77e373fc1c9d4372c338a8f98ec85f275206))
-- 3 September 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2aad2cc94117b8721da8baad12e56fde0f308929))
-- 19 November 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17da2313aab472e99c637fede21b8ebffcf11632))
+- 3 September 2007: [Forests Act 1949](../../../act/public/1949/19-forests-act-1949.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3af82bc798406355c879fb475361a57665d57a66))
+- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f57e3a105fd7aa213f77f9922ba3c2cd09bad0a5))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
+- 3 September 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbd27ce3a08913b14910f692fb7f07940d087fe3))
+- 19 November 2007: [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c1bed7edc65e25725bfcbde7cef3aabad2815c7))

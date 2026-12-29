@@ -8,9 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7921f59a63f3356b856303a66a0ef4eb8ea8ae66/act/public/2020/16-customs-and-excise-tobacco-amendment-act-2020.md) | first version |  |
+| 15 May 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18cbc91517deeea98a00f5f9249d78309418a526/act/public/2020/16-customs-and-excise-tobacco-amendment-act-2020.md) | first version |  |
 
-## What this law changed (2)
+## What this law changed (3)
 
-- 1 July 2020: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f312b147a15b1cf21ceb5335a70448a5bba0ea))
-- 1 July 2020: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbac511555e12f6271beea1a624aa3ff14082ef0))
+- 1 July 2020: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0362835255686e66e49829e8883b6857ae46e0be))
+- 1 July 2020: [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1aa3df188ce97f23b856c0a3712bd20c776ca4ae))
+- 1 July 2020: [New Zealand Public Health and Disability (Health Promotion Agency Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/144-new-zealand-public-health-and-disability-health-promotion-agency-levy-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e3c1c8cc33536b4efa63cddb70534caeb77eb8))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Local Government Amendment Act 1998](../../../act/public/1998/89-local-government-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f934e0a5131d801c6983c1028ca33c2e49c11177/act/public/1995/40-local-government-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f934e0a5131d801c6983c1028ca33c2e49c11177) |  |
-| 25 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/235acdddb8542f5f3bb8a0c9952ee27487ec7371/act/public/1995/40-local-government-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ae5cbeddf4d3a17a782ee2bcb3f18507021e5d98..3980639856a5255398594697c793fe0087ddb7f6) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md)<br>[Local Government Amendment Act 1998](../../../act/public/1998/89-local-government-amendment-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/69169455834da6332f0de346cc0a65cab8289858/act/public/1995/40-local-government-amendment-act-no-2-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/69169455834da6332f0de346cc0a65cab8289858) |  |
+| 25 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b581d610728de7b10b5d8e62dd810663835c4854/act/public/1995/40-local-government-amendment-act-no-2-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/09fe217f61306eee0e95e5fd80bf934e25031341..1462669d2249f582b31302456ff31b703ac457ad) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))

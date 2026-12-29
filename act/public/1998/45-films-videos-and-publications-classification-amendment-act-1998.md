@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edba17f1d3ea8b4b287437df1c077d568538270e/act/public/1998/45-films-videos-and-publications-classification-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edba17f1d3ea8b4b287437df1c077d568538270e) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d8e5f02e36a88c90909f571fa6ca53a77b3c22e/act/public/1998/45-films-videos-and-publications-classification-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1aef6582515c3ae52648952918f9f40fdf6773bf..2ac71a78c6fb9b64f8553d787630b32e86a35a1a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f9db35084ff015fcb52d54073f9c3d8dc215475/act/public/1998/45-films-videos-and-publications-classification-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f9db35084ff015fcb52d54073f9c3d8dc215475) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/635f9f1f0f80d3ab7cfcc45720a086e657d9cda9/act/public/1998/45-films-videos-and-publications-classification-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8f44cb4e26fa36ad13a4f4dbc25bc516f7317c1..a1b321f850d5a0a55cc600b38e7de0044581a8c3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280345f835004d68ed27e094d9e851889ac7c1b2))
+- 3 September 2007: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eefa977e3a74ca424f90791f56d0635af89d35d))

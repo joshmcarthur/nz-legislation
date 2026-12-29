@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad8dd4eff8139dadb44bf399064c8aa1c52fbee6/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad8dd4eff8139dadb44bf399064c8aa1c52fbee6) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e855c031ab4530630e8bca8af51255d82da79010/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/60c25d5693a37440af7fb1af5d9b7d8c62811fad..69aae77fddb6a1ed9db797a7c57108a08b6e9036) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8b7ec3843ecab5f6b83e4309409960db84c725f/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8b7ec3843ecab5f6b83e4309409960db84c725f) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33a3ac74e299e23b1bfcf5ea66835003f5567ef1/act/local/1911/21-methodist-church-of-new-zealand-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81be8526ea7555db8c65e66b9b91388d3cd7d5d2..4c67faf56da4d975086faf24428d048a1d09d3e9) |

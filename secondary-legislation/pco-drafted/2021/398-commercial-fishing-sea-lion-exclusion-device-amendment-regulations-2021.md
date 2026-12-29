@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 January 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4854f3c229c6be97297247b22a2c217e3b765b6d/secondary-legislation/pco-drafted/2021/398-commercial-fishing-sea-lion-exclusion-device-amendment-regulations-2021.md) | first version |  |
+| 5 January 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30446bd7cdc8057f6a962004965dcc08d3bb9da8/secondary-legislation/pco-drafted/2021/398-commercial-fishing-sea-lion-exclusion-device-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 January 2022: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82e63cdc62f2ef593dd7e6e0a5bb90bc4410ec0e))
+- 5 January 2022: [Fisheries (Commercial Fishing) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/578e3bc524bd0377fe246c5b0d6455e3da234eae))

@@ -1,6 +1,6 @@
 # West Coast Settlement Reserves Amendment Act 1948
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/82ec611f3c5b7a851284e59eae6461226f7b86ca/75-west-coast-settlement-reserves-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/75-west-coast-settlement-reserves-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/75/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28e080e2fc1c27719bf11520a171558bac68161f/75-west-coast-settlement-reserves-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/75-west-coast-settlement-reserves-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/75/en/latest/) · [All legislation](../../../README.md)
 
 **1948 No 75** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56c77a9c8bcf6fefe9b0daf256be3a611f4e4774/act/public/1948/75-west-coast-settlement-reserves-amendment-act-1948.md) | first version |  |
+| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7162546ce9ae45a43e50a9cb4a6fdf5360b742fd/act/public/1948/75-west-coast-settlement-reserves-amendment-act-1948.md) | first version |  |

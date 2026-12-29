@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89dbf32440d370a08d968e076e188b06f6b04f9e/secondary-legislation/pco-drafted/2001/138-telecommunications-network-operator-powerco-limited-order-2001.md) | first version |  |
+| 22 June 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4bae8a1f5d0e69a7e57a4d0c7fa45e68f8c95d2/secondary-legislation/pco-drafted/2001/138-telecommunications-network-operator-powerco-limited-order-2001.md) | first version |  |

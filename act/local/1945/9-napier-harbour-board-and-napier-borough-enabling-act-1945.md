@@ -4,8 +4,9 @@
 
 **1945 No 9** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b1603166355512d63db55d5ffed9ff4db233559/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | first version |  |
+| 25 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f3344f11fd28b12405ef2ebae46df7645c762d2/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f3344f11fd28b12405ef2ebae46df7645c762d2) |  |
+| 24 November 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f30d378e9a9dc483d76df46f89b26fc929f5817/act/local/1945/9-napier-harbour-board-and-napier-borough-enabling-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8c897e38049cf5e13504849062acfad7121fcee7..9c0d6a5857dee0b76a3455be74aec7ba17028e4c) |

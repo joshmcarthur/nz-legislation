@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3eb137c2f7d1bba4e61aadedfaf6cda024b4631d/act/public/2002/66-fisheries-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3eb137c2f7d1bba4e61aadedfaf6cda024b4631d) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b44772ff3997a21f6d61dc11db9362012f0d936/act/public/2002/66-fisheries-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a28e574ff9e09043605ac4ff13c70afc4334c6ab..70a9c3f2fe89b3066240ea9543d3fca4cdfffb07) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fbd46e57cb57b6c507540f65b863d6c6a2b0ebc/act/public/2002/66-fisheries-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fbd46e57cb57b6c507540f65b863d6c6a2b0ebc) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d647bdf70215f59e79b3bfa8b37378ff92c529f/act/public/2002/66-fisheries-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdc9c1c26d28ec6be00e905ea477dc572d940dbc..06d436170f84a09f86d0314a82b73a2a267d91a8) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd342beb9e1fba7d787a278696e9537297bcf551))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6336423eb76b69060896465723ff6219e33da214))

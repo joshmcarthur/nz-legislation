@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a725dac8ec1cbee7242a8ee0237aca02d04bc82/secondary-legislation/pco-drafted/1998/210-resource-management-amendment-act-1997-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ccb584c2c97eb1052197cbc55cb8c6a6707aa45/secondary-legislation/pco-drafted/1998/210-resource-management-amendment-act-1997-commencement-order-1998.md) | first version |  |

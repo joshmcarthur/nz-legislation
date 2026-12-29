@@ -1,6 +1,6 @@
 # Electoral Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/980b01720ca8f365f124a33e779015374cc209f0/31-electoral-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/31-electoral-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80cf0b81831838f3cf0da80b8a952d578497b0c2/31-electoral-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/31-electoral-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/31/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 31** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8fa8cb750cf5512b13e8460ebacf073ad8842901/act/public/1989/31-electoral-amendment-act-1989.md) | first version |  |
+| 6 June 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49dfadf72a399f34526b68e4d36f224cb97a868e/act/public/1989/31-electoral-amendment-act-1989.md) | first version |  |

@@ -1,6 +1,6 @@
 # Tauranga County Council Empowering Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d5687134108ab7ca889617a8950ba2e80b5ba71/11-tauranga-county-council-empowering-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1955/11-tauranga-county-council-empowering-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/local/1955/11/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/638d59ac2d6da57537a2226abfff679d764a5ea7/11-tauranga-county-council-empowering-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1955/11-tauranga-county-council-empowering-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/local/1955/11/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 11** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bced7e448bd0ccec3aced640c71493a91ace3e4/act/local/1955/11-tauranga-county-council-empowering-act-1955.md) | first version |  |
+| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ade3685b92a19b9e007d3704798c145acd8a8476/act/local/1955/11-tauranga-county-council-empowering-act-1955.md) | first version |  |

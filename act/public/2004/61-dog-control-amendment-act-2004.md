@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e49e4372c42771d6d2be6cb55306cb59c8a8357/act/public/2004/61-dog-control-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9e49e4372c42771d6d2be6cb55306cb59c8a8357) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ecf3e700544d3a54ef59a67de38866d4d3184b0/act/public/2004/61-dog-control-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9ae2bd469070e7d3e096d376ee43de0bf3155542..6dbff153d19609d6f20e5fce6a2d5e1b8dc7cb86) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/692cb1db0b8eae5ecbe8ae114133856d219f9101/act/public/2004/61-dog-control-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/692cb1db0b8eae5ecbe8ae114133856d219f9101) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a79141d5097e03dd9c23fcecaee5466e958d0e34/act/public/2004/61-dog-control-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/221b8712c791b706d1dec6e52a69115a48596faf..9cc895c757fe00b0c8b4db71166eac911ba3b4d9) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Dog Control Amendment Act 2003](../../../act/public/2003/119-dog-control-amendment-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b7a18c54764b9fa2849d778a26d441a473a9869))
-- 1 October 2008: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d464c4a303457c63f22d6bbfd0127830f67c0eec))
+- 3 September 2007: [Dog Control Amendment Act 2003](../../../act/public/2003/119-dog-control-amendment-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/882f306bf18e6f9cb9e28dd3410a2ceea126ff18))
+- 1 October 2008: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e8d46e2dc00d0b0a59192896a71d05630f9fdff))

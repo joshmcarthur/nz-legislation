@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c56e7abd7e6bd0a2fb4686714caf91d437a3eb26/secondary-legislation/pco-drafted/1975/145-consular-immunities-japan-order-1975.md) | first version |  |
+| 20 June 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/875f17b509c4af36af07c520ba8bc4b5f1a7a1f0/secondary-legislation/pco-drafted/1975/145-consular-immunities-japan-order-1975.md) | first version |  |

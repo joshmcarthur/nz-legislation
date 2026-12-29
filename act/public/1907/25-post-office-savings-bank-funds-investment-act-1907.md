@@ -1,6 +1,6 @@
 # Post-Office Savings-Bank Funds Investment Act 1907
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7573ced6ce2ac5b89f18bc8cbf4c5695f6ee3583/25-post-office-savings-bank-funds-investment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/25-post-office-savings-bank-funds-investment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b0822c6bbd37067e1943eace5bb886e592d51961/25-post-office-savings-bank-funds-investment-act-1907.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1907/25-post-office-savings-bank-funds-investment-act-1907.md) · [Official version](https://www.legislation.govt.nz/act/public/1907/25/en/latest/) · [All legislation](../../../README.md)
 
 **1907 No 25** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bb2f749e44d7181a5737dcb27ac4913477a3816/act/public/1907/25-post-office-savings-bank-funds-investment-act-1907.md) | first version |  |
+| 9 November 1907 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d79d25902ab769ed6a1b239a4b2ec0ca4bc45e8/act/public/1907/25-post-office-savings-bank-funds-investment-act-1907.md) | first version |  |
+
+## What this law changed (1)
+
+- 15 September 1993: [Provincial Ordinances Act 1892](../../../act/public/1892/11-provincial-ordinances-act-1892.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeba8fe896fa58b1fd92aac8b0f5c14e939ebdfb))

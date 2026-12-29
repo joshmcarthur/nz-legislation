@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d617ebfb46460671ccd01cf5502d1981e917df29/secondary-legislation/pco-drafted/2014/335-financial-markets-supervisors-regulations-2014.md) | first version |  |
+| 3 November 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/261535b7e41fa8a90ffb7f5d69c6dce3ca465f61/secondary-legislation/pco-drafted/2014/335-financial-markets-supervisors-regulations-2014.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 December 2014: [Securities Trustees and Statutory Supervisors Regulations 2011](../../../secondary-legislation/pco-drafted/2011/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bf19a78d10cfacf15f3172a257ccc448d46a0397))

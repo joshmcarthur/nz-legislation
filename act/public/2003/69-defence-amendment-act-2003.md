@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bfb3886dbaa1b85e9c659610dcc66c361a006aa/act/public/2003/69-defence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bfb3886dbaa1b85e9c659610dcc66c361a006aa) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3164d9f92ae78d9f68eefe01fd7246e9ad9566f6/act/public/2003/69-defence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2a58f91253759e3a23c9fdfd7e2a0ca9012ed2b4..95d3ac686640f55e50d9b4ddb350d42a16903b51) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be2cae75c80b476a8c0c67250c9805ec72c49b85/act/public/2003/69-defence-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/be2cae75c80b476a8c0c67250c9805ec72c49b85) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a997d3785f83631bf34c25da90ebada659b6e4f9/act/public/2003/69-defence-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2adc4d457b2f33f5cfd3027456f6f90c64709ae1..3e1f392c129ab22e6ecab3c83185f2f4b0a2b063) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0663eecb3ffd2489e22b7dacb6df8ae7ad5cb7))

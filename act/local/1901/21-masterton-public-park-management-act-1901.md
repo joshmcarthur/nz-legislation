@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f47ab810346480a9eedc3dd9904bd950ef6b2de4/act/local/1901/21-masterton-public-park-management-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f47ab810346480a9eedc3dd9904bd950ef6b2de4) |  |
-| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64507ad5550c318801527ed31e1e99f9d17f88f6/act/local/1901/21-masterton-public-park-management-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/57debf94ad188d18244e4ffcc30bc547aff7e794..83705420aedeeed06999c9e1fcfca23ad0cae730) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d63d843f7baaeca8031c21ec2c3553b4b70fde6a/act/local/1901/21-masterton-public-park-management-act-1901.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d63d843f7baaeca8031c21ec2c3553b4b70fde6a) |  |
+| 2 November 1901 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/315eca7a95a2366fd98d0a6ce74a2440e48aaca2/act/local/1901/21-masterton-public-park-management-act-1901.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e95b1e12da75b550958e61fbb4f2c5917a200cbc..0b2e1e65d00af0c098f2fc78a4222caa8626e482) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Greytown and Masterton Public Park and Cemetery Reserve Management Act 1875](../../../act/public/1875/56-greytown-and-masterton-public-park-and-cemetery-reserve-management-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deeeb8f3f79449e617b445b83e651aec9155dc87))
+- 3 September 2007: [Greytown and Masterton Public Park and Cemetery Reserve Management Act 1875](../../../act/public/1875/56-greytown-and-masterton-public-park-and-cemetery-reserve-management-act-1875.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db424aff6978e7819dec6c685b05e12ca5bf56cb))

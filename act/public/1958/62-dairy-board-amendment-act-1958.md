@@ -1,6 +1,6 @@
 # Dairy Board Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/09ccd35833607a564a2528b9ca7b1dee827ee5cd/62-dairy-board-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/62-dairy-board-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/62/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8d57e3beb740de92eb02565f9248d247abea21db/62-dairy-board-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/62-dairy-board-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/62/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 62** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95b8047412e7673a6723c299104643f023f293a9/act/public/1958/62-dairy-board-amendment-act-1958.md) | first version |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce0bae472b93b02e7f255fa5351344f1eeb2391f/act/public/1958/62-dairy-board-amendment-act-1958.md) | first version |  |

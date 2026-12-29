@@ -8,12 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b69f9db4727070dbcbd4aa596a82c4e19dd13265/act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md) | first version |  |
+| 20 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/008d9dfcc241136580148d714aa09ff5e9d8775f/act/public/2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md) | first version |  |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 1 January 2011: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99f9f186b9bf49c34e4e57ba2e9940b87524c499))
-- 1 January 2011: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f86885a3a1f814fe93c10f2cbfaee8f8eda661f))
-- 1 January 2011: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e9be7d860e465e88b263f806efa15d1df69a280))
-- 1 January 2011: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a60445c9b3c2d48f1dcd90632ba31974112da667))
-- 1 January 2011: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f6ddd9efd7f1d24ded61210862d0aa3f579c6103))
+- 1 January 2011: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/245e2896811482f15133e9c9cf0f2da6126b24ee))
+- 1 January 2011: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/008cd85c65f2f804dcdad09f1557313c6e28b537))
+- 1 January 2011: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f739f02de4f70f3f5dd1d26b8303f7d25ad06052))
+- 1 January 2011: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/137db6645ef34941f4d9586aa7d9ac620d808454))
+- 1 January 2011: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/42becc5dbfdc16a86c72f1f0eac572af5807db22))
+- 1 January 2011: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75b5de2c36aa0e366deab308dd337efba48fefc5))

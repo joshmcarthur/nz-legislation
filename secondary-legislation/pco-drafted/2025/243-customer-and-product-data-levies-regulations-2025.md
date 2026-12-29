@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/871ea24e585db42b784f6b6613f641191b29ae15/secondary-legislation/pco-drafted/2025/243-customer-and-product-data-levies-regulations-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/594bb10ed7b8f97b7befc91e0645a0836f30c73d/secondary-legislation/pco-drafted/2025/243-customer-and-product-data-levies-regulations-2025.md) | first version |  |

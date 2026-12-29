@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dea111d4ee4ccf93e07380db346d06a23bf8c1c/secondary-legislation/pco-drafted/2007/251-fisheries-registers-amendment-regulations-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29e51443f6fbe6a672144980d6cf6a4849cd37da/secondary-legislation/pco-drafted/2007/251-fisheries-registers-amendment-regulations-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/723d02addf4a989ebfed201ce0b3b71d54f2215a))
+- 1 October 2007: [Fisheries (Registers) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/187-fisheries-registers-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43715121b5ee557229dc89934e8c6decb7a4aa30))

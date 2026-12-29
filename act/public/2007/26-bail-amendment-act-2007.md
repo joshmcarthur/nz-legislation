@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/83ec74508e8b7cd8299664534193deec8846b498/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/83ec74508e8b7cd8299664534193deec8846b498) |  |
-| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7385eecb68292681b58d7d5dfc8cfdd683b994c2/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bc618184caf14f9f42b8ac92f84c6c077a47ee1f..1034b3474dabdb72dfa85a4c7f09cff0079a3ec4) |
+| 1 October 2007 | [Bail Amendment Act 2007 Commencement Order 2007](../../../secondary-legislation/pco-drafted/2007/258-bail-amendment-act-2007-commencement-order-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/61fb3704ef8fd15be68bee83b8590cd6d0455d32/act/public/2007/26-bail-amendment-act-2007.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/61fb3704ef8fd15be68bee83b8590cd6d0455d32) |  |
+| 18 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a385020872361945290021fc572d74f3cf1ae09a/act/public/2007/26-bail-amendment-act-2007.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/deaebbfcec46ec8fd4f4b459d576f25ece9afbb0..933f73f73a93074b373e4f373b4c67c9909bdc0f) |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/867b366532f8a1ec1f3e3ee5f83e783d5682ace6))
+- 1 October 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da8c3ea3887385c54567e05140cb6cc1e7440316))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0340a526717c354ea7f06e45ce7858f2bf95f47c/secondary-legislation/pco-drafted/2024/268-health-practitioners-protected-quality-assurance-activityte-whatu-orate-toka.md) | first version |  |
+| 12 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e656ad8beb067bec864e277451ede6aac78cd25f/secondary-legislation/pco-drafted/2024/268-health-practitioners-protected-quality-assurance-activityte-whatu-orate-toka.md) | first version |  |

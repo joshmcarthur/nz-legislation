@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d998ae9e4992408e6563bbd3c92d99810c323b3/act/public/2019/75-dog-control-category-1-offences-amendment-act-2019.md) | first version |  |
+| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c937bd5492acd6eac9057cd9e3e162bb145971b0/act/public/2019/75-dog-control-category-1-offences-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 December 2019: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cd8a894138698c58fe3c236dd6fb20cb8da91df))
+- 14 December 2019: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8205ddce65b3dc0bd9ceac09830ddb6a3e20aedb))

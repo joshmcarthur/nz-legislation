@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/521e14677a2718b0ff576cce1c9a004e60a6633a/secondary-legislation/pco-drafted/2019/157-fisheries-notification-of-tangata-kaitiaki-tiaki-for-raukokere-mataitai-reserve.md) | first version |  |
+| 17 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/428ff71fa73a8c709188e97f7f0d113117ddab02/secondary-legislation/pco-drafted/2019/157-fisheries-notification-of-tangata-kaitiaki-tiaki-for-raukokere-mataitai-reserve.md) | first version |  |

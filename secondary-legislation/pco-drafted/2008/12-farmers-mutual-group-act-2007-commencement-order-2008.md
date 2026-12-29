@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb9a413912bdcf5679896e5e02230770f22588bb/secondary-legislation/pco-drafted/2008/12-farmers-mutual-group-act-2007-commencement-order-2008.md) | first version |  |
+| 18 February 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51380023077930662b06a140f3caebcf488fc509/secondary-legislation/pco-drafted/2008/12-farmers-mutual-group-act-2007-commencement-order-2008.md) | first version |  |

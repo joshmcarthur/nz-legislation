@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9edbbb37104b70c09f21ec659dd92d33f9883c4d/secondary-legislation/pco-drafted/2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md) | first version |  |
+| 5 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8a4dbc4b18297c9851330809b0b5f31614b023/secondary-legislation/pco-drafted/2012/33-building-building-code-fire-safety-and-signs-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 April 2012: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7d46393cde4589b9dc9af6850a66af6d3efbc0b4))
+- 10 April 2012: [Building Regulations 1992](../../../secondary-legislation/pco-drafted/1992/150-building-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8aebda9be4e74c331e6b0d307eee38e60b1e688))

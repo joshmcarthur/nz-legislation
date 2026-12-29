@@ -1,6 +1,6 @@
 # Educational Endowments and Reserves Exchange Act 1891
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ec92263ddda5d17a6dc4d79f4e0f867efb84cf7a/48-educational-endowments-and-reserves-exchange-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1891/48-educational-endowments-and-reserves-exchange-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/public/1891/48/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc331090c98ad9e4539c87b976e5535c4de2ff9a/48-educational-endowments-and-reserves-exchange-act-1891.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1891/48-educational-endowments-and-reserves-exchange-act-1891.md) · [Official version](https://www.legislation.govt.nz/act/public/1891/48/en/latest/) · [All legislation](../../../README.md)
 
 **1891 No 48** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/46ac61998e6d0c19578d437b6b29144735dc1cac/act/public/1891/48-educational-endowments-and-reserves-exchange-act-1891.md) | first version |  |
+| 25 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8b52e51e5603ffe174d8e68233fa6a6ea995d82/act/public/1891/48-educational-endowments-and-reserves-exchange-act-1891.md) | first version |  |

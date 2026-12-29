@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d402f5adc533edf8adffb84c98e1835d65cb710/secondary-legislation/pco-drafted/2026/56-financial-markets-conduct-green-social-sustainability-and-sustainability-linked.md) | first version |  |
+| 24 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51b9daae3525c22f81ad9e409cec9435eaeb8d00/secondary-legislation/pco-drafted/2026/56-financial-markets-conduct-green-social-sustainability-and-sustainability-linked.md) | first version |  |

@@ -1,6 +1,6 @@
 # Wanganui Church Acre Amendment Act 1917
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/465b950c71c89928afbd2ef20c7c3d5d06ec3d3a/1-wanganui-church-acre-amendment-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1917/1-wanganui-church-acre-amendment-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/private/1917/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2768b81ef8c7937eb20c92b5d81a201f2710e975/1-wanganui-church-acre-amendment-act-1917.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1917/1-wanganui-church-acre-amendment-act-1917.md) · [Official version](https://www.legislation.govt.nz/act/private/1917/1/en/latest/) · [All legislation](../../../README.md)
 
 **1917 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20f8c4766a45aa246ffc880f3fa5e92ec4ee2c34/act/private/1917/1-wanganui-church-acre-amendment-act-1917.md) | first version |  |
+| 18 August 1917 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9a7316b24b420b4e01cc1df50c6e0b89024e42/act/private/1917/1-wanganui-church-acre-amendment-act-1917.md) | first version |  |

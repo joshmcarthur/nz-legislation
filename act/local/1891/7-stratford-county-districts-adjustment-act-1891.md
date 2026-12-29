@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fde906a7c5c22a12fff2ce83558610893f79adad/act/local/1891/7-stratford-county-districts-adjustment-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fde906a7c5c22a12fff2ce83558610893f79adad) |  |
-| 8 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/532c24149126ed06cfdf9887db5364a9874add68/act/local/1891/7-stratford-county-districts-adjustment-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b6c128a0c54c826c213fd85d4e14af61e51c9b1..b47a169c320e733591ef77daaef9a188a8c2bfa4) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8587fef86f855cdcc016ad672f82c2032564da2/act/local/1891/7-stratford-county-districts-adjustment-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8587fef86f855cdcc016ad672f82c2032564da2) |  |
+| 8 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d1cb661b4c47038de0139578b5a8ce2097af76c/act/local/1891/7-stratford-county-districts-adjustment-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41633bb4354801f057936cd4d3bf90a573022ec2..42d772e4a1e3e9418e2bffd4f0f32a7fc5c2771e) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bde7bbb47d196b4fc70cc7675b5b070b3a0b923/act/public/2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8bde7bbb47d196b4fc70cc7675b5b070b3a0b923) |  |
-| 18 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9375abbda75c398ab2f39972c0306e822ab74dd/act/public/2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5598f1ca5080ac959b222d88d49d452814de941f..331959660138084e60c7d440409d132503b55aa9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12db46d00f6726a9b46ba4dd808f885a151240db/act/public/2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12db46d00f6726a9b46ba4dd808f885a151240db) |  |
+| 18 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4dea603bd9589a434358898b8f02c02e42a87eac/act/public/2004/5-resource-management-aquaculture-moratorium-extension-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7cecc4e97ab8bf26c7ec4e9e8b05edfec2b48c1f..f706477c9d036e5576ac7937676e34d0bad55070) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))

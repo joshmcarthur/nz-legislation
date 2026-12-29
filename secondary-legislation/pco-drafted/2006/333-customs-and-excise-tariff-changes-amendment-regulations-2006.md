@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88f13b17a38d344ab0ae17d2f8d8d31a6d218783/secondary-legislation/pco-drafted/2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8924a2895bb9ebc5860cf12cb25e50fd263fc1c/secondary-legislation/pco-drafted/2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md) | first version |  |

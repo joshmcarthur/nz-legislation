@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05feb2ed7d965505ee774968d059796055019203/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05feb2ed7d965505ee774968d059796055019203) |  |
-| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d220e3fcd6fd9676d24759a2cda5f8c9049b366a/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b99b1496da25e67dd2047cd099e59ca80148ba8c..19ca21bc8376c59076934b6f3bc3624b58774bb2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f7b7a658ffaf8d978385558881648558b0f06a6/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2f7b7a658ffaf8d978385558881648558b0f06a6) |  |
+| 28 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54805a7be518436d08eb1b5cec08b0308275dd33/act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23964f9dd7be28a8c1a3f4c33695d4f90fb4e208..f20a3d59e6c83fe512f2d80b5ac975540d959da9) |

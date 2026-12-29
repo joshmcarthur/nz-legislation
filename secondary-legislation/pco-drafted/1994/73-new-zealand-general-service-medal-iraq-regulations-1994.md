@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48d86a9bc9a664cd4d3e56a4b98e299d4f198d4d/secondary-legislation/pco-drafted/1994/73-new-zealand-general-service-medal-iraq-regulations-1994.md) | first version |  |
+| 6 May 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/114fcbd5c5fcdaf7ca8834f98a7947c676be4165/secondary-legislation/pco-drafted/1994/73-new-zealand-general-service-medal-iraq-regulations-1994.md) | first version |  |

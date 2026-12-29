@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8098ca955da36e3518def268a69ab6515eaf99e9/secondary-legislation/pco-drafted/2019/3-land-transport-blood-specimen-collecting-instrument-and-procedure-amendment.md) | first version |  |
+| 30 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16bd3226748b1ba7421c9f5b1f3cedd0a504e97c/secondary-legislation/pco-drafted/2019/3-land-transport-blood-specimen-collecting-instrument-and-procedure-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 November 2018: [Land Transport (Blood Specimen Collecting Instrument and Procedure) Notice 2014](../../../secondary-legislation/pco-drafted/2014/319-land-transport-blood-specimen-collecting-instrument-and-procedure-notice-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8137f0ca62eb657d1f2f54a235eb410ce4968dcb))
+- 7 November 2018: [Land Transport (Blood Specimen Collecting Instrument and Procedure) Notice 2014](../../../secondary-legislation/pco-drafted/2014/319-land-transport-blood-specimen-collecting-instrument-and-procedure-notice-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9eb848143c310931bcd6ea9cb85f1ea74f8b74fe))

@@ -1,11 +1,16 @@
 # Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010 Amendment Notice 2010
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c81101736564a2a599bc7cc4750d90853cf39a26/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/473/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/324db8bc273fc072b13184e426cfab1d183267c7/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/473/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2010/473** · Ended on 1 December 2016. Not on `main` · Financial Markets Authority
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c81101736564a2a599bc7cc4750d90853cf39a26/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) | first version |  |
+| 1 December 2016 | [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/324db8bc273fc072b13184e426cfab1d183267c7/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/48a8aaa6291766ce15fc2821dcd64e3cbe0421f1) |  |
+| 14 December 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27d0665b7cf2a0b701ba3809c9eaa8ef4eae9c91/secondary-legislation/pco-drafted/2010/473-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/614e5e4083f6bb4dcc6bab45fb0db47c6311437a..324db8bc273fc072b13184e426cfab1d183267c7) |
+
+## What this law changed (1)
+
+- 17 December 2010: [Securities Act (Transition to Securities Regulations 2009) Exemption Notice 2010](../../../secondary-legislation/pco-drafted/2010/181-securities-act-transition-to-securities-regulations-2009-exemption-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e792caa7461b12b84a86747e7bbcfb75c2534ae8))

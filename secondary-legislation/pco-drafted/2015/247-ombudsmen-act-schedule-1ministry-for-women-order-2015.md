@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/278a71f8ca91932471d8d194bfb3153316d04f5d/secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md) | first version |  |
+| 27 October 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d2e6ca1886ad64751238119bc57b886482753cb/secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b49ba5ed9923876f99ad7615088aed54878aef56))
+- 1 December 2015: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a26e5d2cbf8a3ff766b010ce8b457a1156b79be))

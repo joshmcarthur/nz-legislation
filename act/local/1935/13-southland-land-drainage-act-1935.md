@@ -4,8 +4,9 @@
 
 **1935 No 13** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9966f1d5b23bb99d7875a958f27536c17954a04a/act/local/1935/13-southland-land-drainage-act-1935.md) | first version |  |
+| 26 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39bc91d5ec8c7f2ffbc42d796b366cca0a8e949/act/local/1935/13-southland-land-drainage-act-1935.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e39bc91d5ec8c7f2ffbc42d796b366cca0a8e949) |  |
+| 25 October 1935 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f8933b50b62e0ead8b2a16c9997c338413fb201/act/local/1935/13-southland-land-drainage-act-1935.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/659413a0ec244430b347ecf93aec776ae5ed1821..47bfacef7f9b5cef9b4314dadf81d0b020a812e6) |

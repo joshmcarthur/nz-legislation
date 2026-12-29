@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/097bc575008ac0f5d4944d77d3b6694c74a3249e/secondary-legislation/pco-drafted/2013/301-property-relationships-model-form-of-agreement-amendment-regulations-2013.md) | first version |  |
+| 15 July 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8301a69dc0c6c4afa8e768a6f17ab523dd563409/secondary-legislation/pco-drafted/2013/301-property-relationships-model-form-of-agreement-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 August 2013: [Property (Relationships) Model Form of Agreement Regulations 2001](../../../secondary-legislation/pco-drafted/2001/177-property-relationships-model-form-of-agreement-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/437e3a6cdf1f5528e434aae440b6135b4d956595))
+- 19 August 2013: [Property (Relationships) Model Form of Agreement Regulations 2001](../../../secondary-legislation/pco-drafted/2001/177-property-relationships-model-form-of-agreement-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e01d8d75086c3d71998e305cdd0d435d4933dfb))

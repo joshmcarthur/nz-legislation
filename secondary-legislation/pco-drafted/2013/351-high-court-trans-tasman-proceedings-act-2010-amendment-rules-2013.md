@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed3909cd97537c1c42417f3e99d6835e0b3667fa/secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |
+| 2 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3fbae5d27740888b515bcff5cb730a83a36e931f/secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | first version |  |
+
+## What this law changed (1)
+
+- 11 October 2013: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e77ed1960a1bfd37e07aef24c3f404440473057))

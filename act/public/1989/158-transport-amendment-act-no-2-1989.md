@@ -1,6 +1,6 @@
 # Transport Amendment Act (No. 2) 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e96c15fcd594d32dca3515d333cd90a13a2500d6/158-transport-amendment-act-no-2-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/158-transport-amendment-act-no-2-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/158/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/937c58f8b8d8f047a8953964c4e113d16ebb1c0d/158-transport-amendment-act-no-2-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/158-transport-amendment-act-no-2-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/158/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 158** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/535d93d7d354aac3f79c9f33b313dc9373534d93/act/public/1989/158-transport-amendment-act-no-2-1989.md) | first version |  |
+| 20 December 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/422b4ffaaeb103efc27c27f66f3d0ede2e4ce7ad/act/public/1989/158-transport-amendment-act-no-2-1989.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Transport Act 1962](../../../act/public/1962/135-transport-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0418eb03715fff910e4b25d8f975e0850b03aac3))

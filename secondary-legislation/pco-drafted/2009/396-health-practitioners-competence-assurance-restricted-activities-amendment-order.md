@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/230ac11109673444fb3ed60f6ac34cde17a1420e/secondary-legislation/pco-drafted/2009/396-health-practitioners-competence-assurance-restricted-activities-amendment-order.md) | first version |  |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc5f1103da82ccc2e44a47d154852f4e01d3ac60/secondary-legislation/pco-drafted/2009/396-health-practitioners-competence-assurance-restricted-activities-amendment-order.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 January 2010: [Health Practitioners Competence Assurance (Restricted Activities) Order 2005](../../../secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/deb0334f9d74c911b7833355a97568f58dc7be22))
+- 15 January 2010: [Health Practitioners Competence Assurance (Restricted Activities) Order 2005](../../../secondary-legislation/pco-drafted/2005/182-health-practitioners-competence-assurance-restricted-activities-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e465e47ed56bcc0381461b0ecbd2f9ddfc1cd191))

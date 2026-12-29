@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bee32b6fd7732eeaed5952ba947f382cfcca0d0/secondary-legislation/pco-drafted/2005/157-civil-aviation-safety-levies-amendment-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/533eb5f183e4f7554636ab0bccd39235a83d26e1/secondary-legislation/pco-drafted/2005/157-civil-aviation-safety-levies-amendment-order-2005.md) | first version |  |

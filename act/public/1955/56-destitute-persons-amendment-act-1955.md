@@ -1,6 +1,6 @@
 # Destitute Persons Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b06113ad6e28fea0658b12201e25176b88fe5d05/56-destitute-persons-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/56-destitute-persons-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/56/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c3cadf2f925ba528f5be93f381aef60afaba7c1b/56-destitute-persons-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/56-destitute-persons-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/56/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 56** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6c29273295b1cc4f12947e6f9c6bf184497f14d/act/public/1955/56-destitute-persons-amendment-act-1955.md) | first version |  |
+| 21 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49017eb818f633d9f9eece1a6ef7961568e24d9e/act/public/1955/56-destitute-persons-amendment-act-1955.md) | first version |  |

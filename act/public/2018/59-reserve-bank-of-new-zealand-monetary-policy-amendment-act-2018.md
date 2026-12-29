@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09cfd07a9864654054d0f6cd95c105f07888a5ef/act/public/2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md) | first version |  |
+| 20 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86027abe8c039d26811d55764e7d490085b1da79/act/public/2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (2)
 
-- 21 December 2018: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36f3b64699d834f4eef6cef530de3ba0d679b012))
-- 1 April 2019: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a77d872e850e5da176b0d9fb709ac6d5e27d29c8))
+- 21 December 2018: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f182a7600a8b1005ee8433c9361d6625a4284d03))
+- 1 April 2019: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16b5dcbc34af76ef494d5d3858289eba8d38e22d))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c39b329c365c91c61f1957b3e81850eba931278/secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05214bc9688fb2d956526695fa7ccad91d50be48/secondary-legislation/pco-drafted/2003/151-climate-change-response-act-commencement-order-2003.md) | first version |  |

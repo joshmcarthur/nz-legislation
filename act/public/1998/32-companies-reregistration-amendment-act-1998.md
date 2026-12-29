@@ -10,5 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993b2adadd1fdde078f8ee2fa90096a57f1c6f1a/act/public/1998/32-companies-reregistration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/993b2adadd1fdde078f8ee2fa90096a57f1c6f1a) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b46b672544d0f18de98646fe51eac1d7fcdd556f/act/public/1998/32-companies-reregistration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98a661b49addbe1812fb4ae3812201a93e2c0345..0ee9cc9e74c43349f30d058708c8ab4553783368) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78497b4e320b186a259293ec65f6fceb51d7fb5e/act/public/1998/32-companies-reregistration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78497b4e320b186a259293ec65f6fceb51d7fb5e) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f5144a250b13309b34c36a5cf1021cdf410d26c/act/public/1998/32-companies-reregistration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/43f35eccef02ac933253f8131c76f88cb37559a5..d60d9716b3e74b1351b47667227882272eb3dff5) |
+
+## What this law changed (1)
+
+- 3 June 1998: [Companies Reregistration Act 1993](../../../act/public/1993/121-companies-reregistration-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24d489b64519ce8fb5b031b6d6ce0254055fa82f))

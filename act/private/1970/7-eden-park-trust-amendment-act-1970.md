@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/648eed2a60876d4c1f3dbc9a97b130d314a2e829/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/648eed2a60876d4c1f3dbc9a97b130d314a2e829) |  |
-| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b33ed495593c373b244d8300f9815c06a33de69/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a9e42a2d6eb94b56c0d7ee9f31be58bb337c6dc..b927af9e788304575b4fd327bc54ff155df8a887) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e99bc43960285f9913e2d9d65d7d1fe9f3102058/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e99bc43960285f9913e2d9d65d7d1fe9f3102058) |  |
+| 3 December 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49a96187df8e3438e132cf80c5b2796eab8d31dd/act/private/1970/7-eden-park-trust-amendment-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a1333a9fb88cb4a5ec40356b67250e65d2e19a81..6382c92a1ab997be053af086cfc5a86cd5c5c827) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0e6ba7426b88047ecc534bf50535df3728d752a))
+- 3 September 2007: [Eden Park Trust Act 1955](../../../act/private/1955/3-eden-park-trust-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13b6af8e38583bdfc43b9c36da61c670123cf944))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8ad20c556438753b8bb0f9dc29487769d73719a/act/private/2011/1-westpac-new-zealand-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8ad20c556438753b8bb0f9dc29487769d73719a) |  |
-| 17 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dea7e009099f20bb135107b57ddb04b288b25fff/act/private/2011/1-westpac-new-zealand-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c89a97a8dc503b0336701905613136a069e0713..704cb3097c2d37e48e9d2faa864e66e577866881) |
+| 1 December 2020 | [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4d97d8d3089b66438f8f1060e77bdff0f48748b/act/private/2011/1-westpac-new-zealand-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4d97d8d3089b66438f8f1060e77bdff0f48748b) |  |
+| 17 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf9fc6004c7c40c2cdfb0473958f94b3beb7abc6/act/private/2011/1-westpac-new-zealand-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9108763a3aaff3f913fe9c66398df2f7c05d92f5..38b3519aadafdf2f22a9a680f65828e39e74a2bb) |
 
 ## What this law changed (1)
 
-- 18 June 2011: [Westpac New Zealand Act 2006](../../../act/private/2006/3-westpac-new-zealand-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f25e50bc0451f168a523986978689b305afbc66f))
+- 18 June 2011: [Westpac New Zealand Act 2006](../../../act/private/2006/3-westpac-new-zealand-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0c0dfc4a417d39a15f4be1b2b52ab648baf0101))

@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8298ed5ccdb21aed958e909291dc8ca248c1173/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8298ed5ccdb21aed958e909291dc8ca248c1173) |  |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa1da6f1d642d0d0225c40a33976c1de197418ef/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/47f010e347f0021240c7e4bd8b9ae3ebe19dbbd5..877b526785f89ca824330b912c958c7389b774a2) |
+| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fceff36f5279a82d818ad8a04d0154b226ce3af/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fceff36f5279a82d818ad8a04d0154b226ce3af) |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdcc6adae443990d3723614c810b14e15b314a3e/secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/901edc3347d818540252ac4976ea5cff75608e1e..1a4d385729a3f9eb3d05543ed58d8839ad01e3c2) |
+
+## What this law changed (1)
+
+- 15 October 2021: [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2015) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/64-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9387fdfcae18d31f0a105e0be283c565d8c03f44))

@@ -1,6 +1,6 @@
 # Petone Borough Empowering Act 1924
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8c89355f2e1b43894c5bfb67b29565fcba37c80c/18-petone-borough-empowering-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/18-petone-borough-empowering-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d5f0891b9a9f72d45131d15b769be760e5b63bdf/18-petone-borough-empowering-act-1924.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1924/18-petone-borough-empowering-act-1924.md) · [Official version](https://www.legislation.govt.nz/act/local/1924/18/en/latest/) · [All legislation](../../../README.md)
 
 **1924 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0934d683de090ae5262ce3e4a1578acd3cecbab0/act/local/1924/18-petone-borough-empowering-act-1924.md) | first version |  |
+| 6 November 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7258d8ae2ee5e15aad804c855923c0ba5385bbb8/act/local/1924/18-petone-borough-empowering-act-1924.md) | first version |  |

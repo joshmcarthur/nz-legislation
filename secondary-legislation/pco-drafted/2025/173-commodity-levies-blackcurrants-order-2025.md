@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d6722cb5bcaed13a830b89f60bce3e8af1f2ad5/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d6722cb5bcaed13a830b89f60bce3e8af1f2ad5) |  |
-| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2cf0844dd711070fe09733bdab8be1618ba7f358/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ce8b53e9647a22776accf2d0c9a7fcc54e4f7d90..86b50656de59edbf3524c80148532c5dcd5ed13a) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7120c02bc5e2c2e25400f27a2e1850b2c381deb0/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7120c02bc5e2c2e25400f27a2e1850b2c381deb0) |  |
+| 18 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/240c8cf796f41ae816bc6b42a2115365ee0c2e42/secondary-legislation/pco-drafted/2025/173-commodity-levies-blackcurrants-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ac0ce1825dd2549222481a19dda427b2216b0bef..0ff22b468800d32cb39bbed1e6a9533e14169549) |
+
+## What this law changed (1)
+
+- 30 September 2025: [Commodity Levies (Blackcurrants) Order 2019](../../../secondary-legislation/pco-drafted/2019/213-commodity-levies-blackcurrants-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a8bc4edb7caac4d6f7474091027b1c86ab473f6))

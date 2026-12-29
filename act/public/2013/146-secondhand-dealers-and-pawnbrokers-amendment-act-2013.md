@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b970521a165b7e1e2bbc0863bf890242fd05f3b/act/public/2013/146-secondhand-dealers-and-pawnbrokers-amendment-act-2013.md) | first version |  |
+| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/00dbdbdb4f91d902d2100387fff300a9f1764e45/act/public/2013/146-secondhand-dealers-and-pawnbrokers-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2013: [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/112b06615e582d4d768dfebfd9a2acfe64fade6a))
+- 18 December 2013: [Secondhand Dealers and Pawnbrokers Act 2004](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77409002695af07ab4c61a253ec68b65c4bf2d12))

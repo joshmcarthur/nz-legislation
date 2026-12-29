@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51e53382e801c23bbbea39a8a3dcd75c310e5683/secondary-legislation/pco-drafted/1995/225-paynes-ford-scenic-reserve-bylaws-1995.md) | first version |  |
+| 20 October 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2a83d6da4c4f2036daf5913498fd2e379a247dd/secondary-legislation/pco-drafted/1995/225-paynes-ford-scenic-reserve-bylaws-1995.md) | first version |  |

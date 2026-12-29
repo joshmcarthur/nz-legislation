@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7189f9ea4ee5dc65b98ab91a15f68347ceebfd84/secondary-legislation/pco-drafted/2011/302-telecommunications-structural-separationapproval-of-asset-allocation-plan-order.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5664e8201fa763beaf940c5baefed408fe2be36d/secondary-legislation/pco-drafted/2011/302-telecommunications-structural-separationapproval-of-asset-allocation-plan-order.md) | first version |  |

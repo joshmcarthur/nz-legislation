@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5705914a139614f07a41bb98342a5fca1e55f92/act/public/1976/25-international-finance-agreements-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f5705914a139614f07a41bb98342a5fca1e55f92) |  |
-| 30 September 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6f9b77749c365d87222a256e0bd7197afb8a517/act/public/1976/25-international-finance-agreements-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b97848f66e54010da6658164ea02175b4f185955..b70a7acd3f3e5e1a25916b2d11933d0b4cb023a1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca18b1c549546bc4dfe29ebe587843adefc9585d/act/public/1976/25-international-finance-agreements-amendment-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18b1c549546bc4dfe29ebe587843adefc9585d) |  |
+| 30 September 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/672df91bb62f4a38a0cef598886a22328b8ddab3/act/public/1976/25-international-finance-agreements-amendment-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9eeffb9dbff322e9d0e7cd461493edc318c4cc75..b027677d29d859e06f2dce48d9f3889e9931639a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/844a8d94d9f5ef4f479cda8cc289a4eb7bc869ac))
+- 3 September 2007: [International Finance Agreements Act 1961](../../../act/public/1961/3-international-finance-agreements-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/10c8cd9271e9affc1446b4fe0178c6a064a881f8))

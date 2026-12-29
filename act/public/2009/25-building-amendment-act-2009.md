@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c7f97100b87bd04f344b2ec3a3bcfc3d8aafcc07/act/public/2009/25-building-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c7f97100b87bd04f344b2ec3a3bcfc3d8aafcc07) |  |
-| 31 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09736f9f01f544fd1fbdc847f930210063c2fe6a/act/public/2009/25-building-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d19eb20de68ce99ae15b4dcecc7aa9eb0c2a235d..cea78068238c99118b3b8b6fd4f3b0e17d16af81) |
+| 1 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a095d9a3143920e2a67e4e3235a3292ae259d7b/act/public/2009/25-building-amendment-act-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7a095d9a3143920e2a67e4e3235a3292ae259d7b) |  |
+| 31 July 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89d627deb54491d9e5e9f27993b5cabd12e3db01/act/public/2009/25-building-amendment-act-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a91192409056e739e08ab179ff52eed85fd5a5bc..11852af914b7ee6500105a55f210a67b3bb63298) |
 
 ## What this law changed (2)
 
-- 1 August 2009: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/434a9b88fa7daf23883f9da476ecff459f39781c))
-- 1 February 2010: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1c59b495d2c746a78a1e1be01b274bc51a62cb5))
+- 1 August 2009: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f8ff1a0b1235e322285be6dbe26d531847fe1c8c))
+- 1 February 2010: [Building Act 2004](../../../act/public/2004/72-building-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/280a8b3c43e4d8fac9e6a0926a7b6ec0a531bb97))

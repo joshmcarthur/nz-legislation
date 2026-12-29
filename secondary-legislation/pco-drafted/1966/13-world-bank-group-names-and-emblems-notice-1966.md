@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 February 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9987dd9425d792afe1ffe7d3446f52c6ba7488c/secondary-legislation/pco-drafted/1966/13-world-bank-group-names-and-emblems-notice-1966.md) | first version |  |
+| 25 February 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a88ad6bdb49a7de59a163742e89a587a25654a6c/secondary-legislation/pco-drafted/1966/13-world-bank-group-names-and-emblems-notice-1966.md) | first version |  |

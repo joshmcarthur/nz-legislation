@@ -1,6 +1,6 @@
 # Subordinate Legislation (Confirmation and Validation) Act 1992
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4591a2149621168fe3536e5f64fbae89f1947b39/140-subordinate-legislation-confirmation-and-validation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/140-subordinate-legislation-confirmation-and-validation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/140/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f3a2f2a0a70904703f1cf1b048123d6d27d756f9/140-subordinate-legislation-confirmation-and-validation-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/140-subordinate-legislation-confirmation-and-validation-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/140/en/latest/) · [All legislation](../../../README.md)
 
 **1992 No 140** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b79623d51a7007d92f43187820106f84e37eda5/act/public/1992/140-subordinate-legislation-confirmation-and-validation-act-1992.md) | first version |  |
+| 18 December 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83e1ec5281a1a766ae5a59b746445934b6d5768c/act/public/1992/140-subordinate-legislation-confirmation-and-validation-act-1992.md) | first version |  |

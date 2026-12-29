@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/643aac56151c6c0162377aa3683b2cffdc353eba/act/public/1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/643aac56151c6c0162377aa3683b2cffdc353eba) |  |
-| 27 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a25f4f4f9750c23279f80207bea77fff692d9a/act/public/1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/14737c7e9a9e84e5c0d5025acdc0cafdb95bc338..5e8857b549b7ddfa66b778782f6801270bd93ed1) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92d7d72d79806b0f2e3368aa6b6f3b928028c92d/act/public/1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/92d7d72d79806b0f2e3368aa6b6f3b928028c92d) |  |
+| 27 March 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0d19c0bedc8b92062a5fa0ead9d3fb82870c0bc/act/public/1998/12-biosecurity-rabbit-calicivirus-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7d6ede3b5e35f0429fce3c5c40a5f0fbd9da0b9..db9e7f3ec90de0b8032cf3a14fc4917652667444) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be80199dbaf2dd2cec2ebbe18b52ceb495beb7af))
+- 3 September 2007: [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1411b354abce3e0a0ae3aa5ff1fcfe704e970fe))

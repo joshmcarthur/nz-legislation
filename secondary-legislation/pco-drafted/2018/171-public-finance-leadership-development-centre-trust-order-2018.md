@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f351087cd2e133b6392c02f372c199d1ed929610/secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md) | first version |  |
+| 24 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f97638facfd3c90ea5ee8ae769eec3efd2680b37/secondary-legislation/pco-drafted/2018/171-public-finance-leadership-development-centre-trust-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 September 2018: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b32874afd26d7eaee9367ff1ffbe618d831f3a9f))
+- 28 September 2018: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/25c5ca075adc304cb5ecd301bfbcfb23f807410a))

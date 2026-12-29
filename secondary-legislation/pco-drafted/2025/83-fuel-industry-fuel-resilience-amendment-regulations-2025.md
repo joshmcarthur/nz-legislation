@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5437aff2b05db46dfd7e94168837e01c9e70d8f0/secondary-legislation/pco-drafted/2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md) | first version |  |
+| 12 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f1bee5f5f8f9596d2a1c1bc435c1a0aaa8710fd/secondary-legislation/pco-drafted/2025/83-fuel-industry-fuel-resilience-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2026: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99907b9ec6857f3a550522af20ce6501f7448c9d))
+- 1 November 2026: [Fuel Industry Regulations 2021](../../../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e93f93d70e29f571fffd647ac059ae3b37be1f9))

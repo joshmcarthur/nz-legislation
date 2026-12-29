@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fa2862ff7ba8bf89239cdbe918b83cf2ce07eba/act/public/2004/64-local-government-act-1974-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4fa2862ff7ba8bf89239cdbe918b83cf2ce07eba) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4d76ae703ae1e0c867d81f333edaf06e714eeb/act/public/2004/64-local-government-act-1974-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a6eaf60c940a5910292d766b63dd224192398675..48ead58ec8cd5abf36f52ab4774a35252b5d9b50) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79841630cdce629f2f93ebf21a4a5c5fd4c0a1fe/act/public/2004/64-local-government-act-1974-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79841630cdce629f2f93ebf21a4a5c5fd4c0a1fe) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f02496800078a79d2b58d3e7a2941d3f40612a9/act/public/2004/64-local-government-act-1974-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cb6520a0d072b2e1bc7ae18c5b119b8b78e01a5a..f18e13a4e0c860d597672b33d7af8356147cd89a) |
 
 ## What this law changed (3)
 
-- 7 July 2004: [Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cccbd1234d9d08b49f9d45b5dad9f093644d0ea))
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 7 July 2004: [Public Bodies Leases Act 1969](../../../act/public/1969/141-public-bodies-leases-act-1969.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a28abd50d3575ced090add429e1e6a254f15b00f))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))

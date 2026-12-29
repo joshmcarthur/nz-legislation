@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e4ce820f7d76e9ae92387a60a691056c06e30a1/secondary-legislation/pco-drafted/1985/244-misuse-of-drugs-detention-regulations-1985.md) | first version |  |
+| 27 September 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e57539bab3e7d51f574b26c3198869f58959b959/secondary-legislation/pco-drafted/1985/244-misuse-of-drugs-detention-regulations-1985.md) | first version |  |

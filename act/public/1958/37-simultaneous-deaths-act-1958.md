@@ -10,6 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2007 | [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7207a9f4cb2676b6bb757abf080e876c7cf4f07/act/public/1958/37-simultaneous-deaths-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e7207a9f4cb2676b6bb757abf080e876c7cf4f07) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca8f25e0f8f9a4233f600eff14a53c5c9b2630ee/act/public/1958/37-simultaneous-deaths-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ca8f25e0f8f9a4233f600eff14a53c5c9b2630ee) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/db04ea0b3e6c0bf1956dadc562541297d37ca4c9..bf45a64495c16ec25108afe7d95b96f755fdc122) |
-| 25 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78c0914127df432efee0fd9e4e143acf5fd38eb5/act/public/1958/37-simultaneous-deaths-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/13269abe09e6a3869d7e1bc5d80999a26b27d831..bf45a64495c16ec25108afe7d95b96f755fdc122) |
+| 1 November 2007 | [Wills Act 2007](../../../act/public/2007/36-wills-act-2007.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f52916de48b437c8fa7936cca49ad835b466de1/act/public/1958/37-simultaneous-deaths-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4f52916de48b437c8fa7936cca49ad835b466de1) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c75898f052ae8242eaac6ae95a06239f482afcb/act/public/1958/37-simultaneous-deaths-act-1958.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8c75898f052ae8242eaac6ae95a06239f482afcb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7afe1ab9e49473078d944f9a043357182e7bc612..2d894ae64584434043eebe42c50d899fa48b00c4) |
+| 25 September 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a25687937d16cc00f7352772197bc9e7eae64a6f/act/public/1958/37-simultaneous-deaths-act-1958.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1593ae48823dc3171e9a4a18a8316038880b764b..2d894ae64584434043eebe42c50d899fa48b00c4) |
+
+## What this law changed (1)
+
+- 3 September 2007: [Property Law Act 1952](../../../act/public/1952/51-property-law-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43cb9d7b2a5f98c94513e38afdb1b55035becbf1))

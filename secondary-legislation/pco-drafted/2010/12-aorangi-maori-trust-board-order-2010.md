@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0116e673bd66a690255e07d2292d29185d62783/secondary-legislation/pco-drafted/2010/12-aorangi-maori-trust-board-order-2010.md) | first version |  |
+| 15 February 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/651e74e1c34a1eabbfbb4c03a54863e377cc47a2/secondary-legislation/pco-drafted/2010/12-aorangi-maori-trust-board-order-2010.md) | first version |  |

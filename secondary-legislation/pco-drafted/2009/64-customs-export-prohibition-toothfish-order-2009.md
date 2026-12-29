@@ -1,11 +1,14 @@
 # Customs Export Prohibition (Toothfish) Order 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d228b79b4060130341492dc452729805c2c1f282/64-customs-export-prohibition-toothfish-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/64/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/32ae5890c81454cab14a26481d698823b6b7d49b/64-customs-export-prohibition-toothfish-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/64/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/64** · Ended on 11 May 2015. Not on `main` · New Zealand Customs Service
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d228b79b4060130341492dc452729805c2c1f282/64-customs-export-prohibition-toothfish-order-2009.md) | first version |  |
+| 11 May 2015 | [Customs Export Prohibition (Toothfish) Order 2015](../../../secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ae5890c81454cab14a26481d698823b6b7d49b/64-customs-export-prohibition-toothfish-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/275b3816482b3175b07acf68ed81cb166bf3d1cb) |  |
+| 10 May 2012 | [Customs Export Prohibition (Toothfish) Amendment Order 2012](../../../secondary-legislation/pco-drafted/2012/64-customs-export-prohibition-toothfish-amendment-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3598117a226181822acc9009c0a2b5eddff18c86/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3598117a226181822acc9009c0a2b5eddff18c86) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/05c2c54b82d9ec86ebf5b77e085c0b2e0a6d3f82..32ae5890c81454cab14a26481d698823b6b7d49b) |
+| 18 December 2009 | [Subordinate Legislation (Confirmation and Validation) Act 2009](../../../act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9fda9a1580be47cc785cc3973632e50a41a672fb/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9fda9a1580be47cc785cc3973632e50a41a672fb) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/58c15641787a5d308298afbcfa6f447592a49408..32ae5890c81454cab14a26481d698823b6b7d49b) |
+| 30 March 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2401a6872944c5878e1d82a719f108adea2581b/secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b6b74bb63d3dcba5090ce0cbd09049712ed76f0..32ae5890c81454cab14a26481d698823b6b7d49b) |

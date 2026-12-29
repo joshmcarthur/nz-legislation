@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec7763462b719d65c7dedf6b53eb902205539841/secondary-legislation/pco-drafted/2023/233-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2023.md) | first version |  |
+| 4 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c17cf0e8a91995601199cd2659d89dbb8a70474/secondary-legislation/pco-drafted/2023/233-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 October 2023: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/384946eb2958df03eea84aa78a5a1ff449b3909f))
+- 5 October 2023: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/acf323cb2271d9b0c291778d6e0f53f5f562bd0e))

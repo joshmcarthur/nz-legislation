@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc076f9736590dbca25ef66c19962dc432d497c6/secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md) | first version |  |
+| 18 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/803b3bd1129c76c38baddefd20b2b89b4790d34b/secondary-legislation/pco-drafted/2024/236-dog-control-schedule-5-order-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 December 2024: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/265bc4501295dd93290379ace4c0fd2ae378499a))
+- 20 December 2024: [Dog Control Act 1996](../../../act/public/1996/13-dog-control-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62e7bd3388c2a45ce9fa1114bf87437281d32a0e))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c24f66b1f857b0e1831287b3d7d60c8d4948b21/act/public/2013/135-tariff-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e5ad9b34b30710280d1b0b506a6188dafd2f7e9/act/public/2013/135-tariff-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3f8d747f7ecc0a26877638eca1552963a408fbe))
+- 5 December 2013: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ede1f8b701e8a5a893749be2c17f44664180ce25))

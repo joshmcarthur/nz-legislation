@@ -4,8 +4,9 @@
 
 **1959 No 9** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/599aaf5fbc3f95657d2cfbd5b1bec491f7d67346/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version |  |
+| 12 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b71f49809c14b931b60ea91ddc13e3ec53b4dd41/act/local/1959/9-nelson-city-empowering-act-1959.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b71f49809c14b931b60ea91ddc13e3ec53b4dd41) |  |
+| 11 September 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2347e98ded9dca3f12f78212d1bfee7042575988/act/local/1959/9-nelson-city-empowering-act-1959.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8e5c4a91a26fdd09e81689cfebb7cd3bee80a5f..d61608b528f50f28ad4e88bae4b726a3555d618b) |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9199b7aa478c486d52fafee11a93d9c0cfeb52b0/act/public/1987/145-industrial-societies-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9199b7aa478c486d52fafee11a93d9c0cfeb52b0) |  |
-| 10 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/705133a887f0819e3780684d258f2f622ff7e764/act/public/1987/145-industrial-societies-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0a5e4ea184c67f68bb6e3472860782cf95045ccb..82564a3b0c4ec426938812d0d9f16eebe5d13d96) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad3a1c5fea423b4f85e8358c2f4459f273e2a10a/act/public/1987/145-industrial-societies-amendment-act-1987.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad3a1c5fea423b4f85e8358c2f4459f273e2a10a) |  |
+| 10 July 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1155aa7b0a7fb9fd38afe619aa033ab1ee29d12/act/public/1987/145-industrial-societies-amendment-act-1987.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/399f51d2d64f2ac97b2619bf6f66cbe2e6cac21d..8886abc1d7075b22d79d108cd0cab1c782454d62) |

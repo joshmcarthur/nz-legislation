@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41fed55e579e0fb829cbfdcc96907e87aab03105/secondary-legislation/pco-drafted/2024/148-building-forms-amendment-regulations-2024.md) | first version |  |
+| 29 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cff93c97ab56c613a30d73f781812aeb8902eab/secondary-legislation/pco-drafted/2024/148-building-forms-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 September 2024: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05ea951e5ad56b2f344517798487e0679122500e))
+- 30 September 2024: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ea1e2c2879df6dbb6edd45f4d1446651ef7c928))

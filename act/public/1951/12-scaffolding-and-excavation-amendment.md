@@ -1,6 +1,6 @@
 # Scaffolding and Excavation Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16220f08a6e07eac99cb61c702707096398f1964/12-scaffolding-and-excavation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/12-scaffolding-and-excavation-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28200eabcfc8a3cf1ce2c566a83eee41bf36f2dc/12-scaffolding-and-excavation-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1951/12-scaffolding-and-excavation-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1951/12/en/latest/) · [All legislation](../../../README.md)
 
 **1951 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ca13e231d707531c2feb4b6e12bad73d4ff84e0/act/public/1951/12-scaffolding-and-excavation-amendment.md) | first version |  |
+| 19 October 1951 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b955c5510def5e85c26054c0261a7049fd12e6bc/act/public/1951/12-scaffolding-and-excavation-amendment.md) | first version |  |

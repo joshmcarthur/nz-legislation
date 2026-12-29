@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6233cf9de695e589ae29560aa5c8ff1b3c760a28/secondary-legislation/pco-drafted/2013/197-corrections-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d68bfbaf92b9fc39f0d180eedbd63ef84b265c33/secondary-legislation/pco-drafted/2013/197-corrections-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 4 June 2013: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b68097d45742e3043d1a0adf286f5e020148458c))
+- 4 June 2013: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fc5e97d2fef70d8323643fdb65d0852dbbbb32))

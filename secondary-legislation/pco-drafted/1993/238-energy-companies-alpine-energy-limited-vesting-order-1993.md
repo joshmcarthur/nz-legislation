@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89cf24f2515bf63e0bab5db6a1241085a7b00dd7/secondary-legislation/pco-drafted/1993/238-energy-companies-alpine-energy-limited-vesting-order-1993.md) | first version |  |
+| 16 July 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bcdc681f318fd231d990fc5ce7f77a9fb047739a/secondary-legislation/pco-drafted/1993/238-energy-companies-alpine-energy-limited-vesting-order-1993.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66d269472140cbc78f0231571cfd8c40331d7e47/secondary-legislation/pco-drafted/1997/130-marine-reserve-te-angiangi-order-1997.md) | first version |  |
+| 11 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af8e3416d181488d2de24f5b4892602476be3288/secondary-legislation/pco-drafted/1997/130-marine-reserve-te-angiangi-order-1997.md) | first version |  |

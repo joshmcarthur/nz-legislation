@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4575ee9182e78168c389f4ad73bdc539f8dffe4a/act/public/2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md) | first version |  |
+| 17 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6c27ac66f6074012fccbbd5853e7d14dc55b2b8/act/public/2024/54-sentencing-reinstating-three-strikes-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (6)
 
-- 18 December 2024: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3304d4c240489e9be25bf7fc3d599e3680232957))
-- 17 June 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02714f2f990ebec1c59b588bd262438ec7b61fbe))
-- 17 June 2025: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05a89586c99675d24ee89e2b697227ee977460d0))
-- 17 June 2025: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e0295438b89ec123d4ef4a9b8dd2e04f1fd9c58c))
-- 17 June 2025: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/885724f5dd3946fb4a5d40e6c35eb8c59aba767c))
-- 17 June 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dee34de968dec4bdd3dcd3003d7682b3087bdd6a))
+- 18 December 2024: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/841cf5596876bc74b89cf4841f13091ea4db2b13))
+- 17 June 2025: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c3c0658893058a8d21ef69236cb3ddd233c91be))
+- 17 June 2025: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b16df7d5497624071046d2685e348f84b9a23e2))
+- 17 June 2025: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35c984520bd7715e90b549be4301d06a461d1d77))
+- 17 June 2025: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f57854afd302d8005ef3ee028886463856ed159a))
+- 17 June 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fc7681a8730f3ed5efc56b300a1a0a8cbdde7bb8))

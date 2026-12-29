@@ -1,6 +1,6 @@
 # Holidays Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/abaaa7bfea76417344155488cab584629583dc4e/26-holidays-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/26-holidays-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/26/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ccc09a96d6bba0d9be6d56b26430f723d468a0c6/26-holidays-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/26-holidays-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/26/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 26** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90b36724e4768675f774a337b3fbca9fe8d37bed/act/public/1991/26-holidays-amendment-act-1991.md) | first version |  |
+| 7 May 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4000fd790b373ef654abb2085cc72da46fc25a60/act/public/1991/26-holidays-amendment-act-1991.md) | first version |  |

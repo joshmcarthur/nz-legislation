@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c86e4d9f352896bf986cfd175153ea16a8094bcc/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c86e4d9f352896bf986cfd175153ea16a8094bcc) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9df2db8c3d9d907a4ba50c2ca43546c52c9b5e67/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/523f64e4819487c121c2de2ddadf19c1226266c2..5261d83ccf0b96fc53e3661bab372d395f114596) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e01ee83625090d6d7eb60cfb9e7d7c59aecd394/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6e01ee83625090d6d7eb60cfb9e7d7c59aecd394) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b30c07a3f9aa359cd06bc5cbd50a62d562580433/act/public/2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbc4ad03f25d469673814d2837628221076a5b2d..8cf8e1806062c0a94732f2809c008abc7a96f164) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c42400fbcbd1f3a41fa9ed6aafb5d6e4be794810))
+- 3 September 2007: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a74cb7f42710d7bbb044a8e40b3dab80a3250e9b))

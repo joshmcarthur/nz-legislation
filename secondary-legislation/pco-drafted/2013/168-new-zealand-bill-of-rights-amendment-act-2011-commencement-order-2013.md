@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f07600a138cf9e9574a51a5ae261852abd071747/secondary-legislation/pco-drafted/2013/168-new-zealand-bill-of-rights-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10799d4ef4fb224fc6ccd778c29515018c3a8567/secondary-legislation/pco-drafted/2013/168-new-zealand-bill-of-rights-amendment-act-2011-commencement-order-2013.md) | first version |  |

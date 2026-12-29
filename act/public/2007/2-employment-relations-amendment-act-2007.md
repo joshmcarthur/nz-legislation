@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efbf2d707ab127892df40c90278cc3a1b3ee2b16/act/public/2007/2-employment-relations-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc3b788911d65e9c382295cc9ef859a84b1fbadb/act/public/2007/2-employment-relations-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/448d51fa4c43759ca73d50b721f0fe8c25fa10f0))

@@ -1,6 +1,6 @@
 # Public Debts Act 1867
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c30cc7b681d0aba4f73a42dd541e8a729ab4cbe7/89-public-debts-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/89-public-debts-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/89/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e00e04a56b3c9734252cab2ea0e59a7b17b5bcb/89-public-debts-act-1867.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1867/89-public-debts-act-1867.md) · [Official version](https://www.legislation.govt.nz/act/public/1867/89/en/latest/) · [All legislation](../../../README.md)
 
 **1867 No 89** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/676a2cf0b3e93472b0889a95b1524d9c0022939a/act/public/1867/89-public-debts-act-1867.md) | first version |  |
+| 10 October 1867 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bea92b906fdaf238ccceec975963ec54ec3faf7/act/public/1867/89-public-debts-act-1867.md) | first version |  |

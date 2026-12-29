@@ -1,11 +1,17 @@
 # Mercantile Law Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ddea1fcba075d4b9f8bb07e45dd2abd3857d88b8/117-mercantile-law-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/117-mercantile-law-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/117/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c4ac407be5071109295c7b3ca4ac05e19eadc04e/117-mercantile-law-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/117-mercantile-law-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/117/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 117** · Ended on 1 October 2018. Not on `main` · Ministry of Business, Innovation, and Employment
 
-## 1 version
+## 5 versions
+
+> There is no text between 4 August 1908 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddea1fcba075d4b9f8bb07e45dd2abd3857d88b8/117-mercantile-law-act-1908.md) | first version |  |
+| 1 October 2018 | [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4ac407be5071109295c7b3ca4ac05e19eadc04e/117-mercantile-law-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/45ef886356e7fe0aca81f2d1054b098c5353b28c) |  |
+| 1 September 2017 | [Contract and Commercial Law Act 2017](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/884348065a84a9849edb123ed03ffc453b6754a1/act/public/1908/117-mercantile-law-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/884348065a84a9849edb123ed03ffc453b6754a1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1dae18077f5b9308355794020b83e2f4cbc08de1..c4ac407be5071109295c7b3ca4ac05e19eadc04e) |
+| 17 June 2014 | [Fair Trading Amendment Act 2013](../../../act/public/2013/143-fair-trading-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/329cd6c7dc17a9c9778c4fbd3afaf4912972bcc4/act/public/1908/117-mercantile-law-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/329cd6c7dc17a9c9778c4fbd3afaf4912972bcc4) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8310adf989796ae858602d36ae276c3c847ca8e9..c4ac407be5071109295c7b3ca4ac05e19eadc04e) |
+| 3 September 2007 | [Motor Vehicle Securities Act 1989](../../../act/public/1989/14-motor-vehicle-securities-act-1989.md)<br>[Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md)<br>[Telecommunications Act 2001](../../../act/public/2001/103-telecommunications-act-2001.md)<br>[Mercantile Law Amendment Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/270-mercantile-law-amendment-act-commencement-order-1994.md)<br>[Mercantile Law Amendment Act 1922](../../../act/public/1922/25-mercantile-law-amendment-act-1922.md)<br>and 2 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/09832e598c425ce27c99695ec80c0c98829e0203/act/public/1908/117-mercantile-law-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09832e598c425ce27c99695ec80c0c98829e0203) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/24ddb34d0142d57f8456a40bc0a429c97e555775..c4ac407be5071109295c7b3ca4ac05e19eadc04e) |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e011d98ef315064d45485f2c6e0b124f436458d/act/public/1908/117-mercantile-law-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/193f9bc22bf4435ce629ddbc588dffd70939f14b..c4ac407be5071109295c7b3ca4ac05e19eadc04e) |

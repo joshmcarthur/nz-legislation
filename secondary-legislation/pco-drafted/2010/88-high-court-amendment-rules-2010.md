@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6062e03d70306fceba5e459f39abebe3c6720b25/secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md) | first version |  |
+| 19 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/187c9c2a2c5841c116b83b3e62c469b0bfacd4e9/secondary-legislation/pco-drafted/2010/88-high-court-amendment-rules-2010.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9ec6925ffa5e1ee68e02bbee0d161a5d1312613/secondary-legislation/pco-drafted/1999/168-accident-insurance-prescribed-rate-of-interest-regulations-1999.md) | first version |  |
+| 4 June 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bb2f3322f70b470797573a189ec430ac0ca2ae9/secondary-legislation/pco-drafted/1999/168-accident-insurance-prescribed-rate-of-interest-regulations-1999.md) | first version |  |

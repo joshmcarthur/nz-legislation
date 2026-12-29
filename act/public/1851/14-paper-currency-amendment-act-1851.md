@@ -1,6 +1,6 @@
 # Paper Currency Amendment Act 1851
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c89d3f7465d22a1066bc9857e58c6a4e47b4a2f9/14-paper-currency-amendment-act-1851.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1851/14-paper-currency-amendment-act-1851.md) · [Official version](https://www.legislation.govt.nz/act/public/1851/14/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f2b8b4b9a6aea8a3be2cfd50bc7e1b242c4160b2/14-paper-currency-amendment-act-1851.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1851/14-paper-currency-amendment-act-1851.md) · [Official version](https://www.legislation.govt.nz/act/public/1851/14/en/latest/) · [All legislation](../../../README.md)
 
 **1851 No 14** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 1851 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dc6509e7cd02a184b38dc5f4c1f5d682d1c8769/act/public/1851/14-paper-currency-amendment-act-1851.md) | first version |  |
+| 31 July 1851 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8a08886c250458a5d1894f275e24a3bde82d7b8/act/public/1851/14-paper-currency-amendment-act-1851.md) | first version |  |

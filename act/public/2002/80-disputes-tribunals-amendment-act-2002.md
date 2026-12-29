@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12da2cb27124a4b9b59f22e9175c84acab17c73f/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12da2cb27124a4b9b59f22e9175c84acab17c73f) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d62db247a896cfa42195dc57f183789c08baea17/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c1e503bb8022a852b3dc1db4d3fb66238e5b62b9..72b5c7813caa5ea5dd3bb4cf60665c183baf6922) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12dbe4764e0d3a9d4a00afe08bc0317643d8f471/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12dbe4764e0d3a9d4a00afe08bc0317643d8f471) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de2679d7b375af2878632c5f2ee9b8b303ab6e28/act/public/2002/80-disputes-tribunals-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/96faaf1a10c09c001e1a12a50a2b98053af4da3c..d74892c3b9b95871c11ddf8f8f0c8e70e4db0665) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df75d89e53d5116f4bdb2de43126abc322af3eb6))
+- 3 September 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4446403f841945a25da20f00f62ebd6164a39a2f))

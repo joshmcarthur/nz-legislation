@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4676db38e738fcba1f4907e1ebc00e02780e52d/secondary-legislation/pco-drafted/2015/227-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) | first version |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/def6cb8ea79da09eaf8f46d0982e7e0d2ba45d77/secondary-legislation/pco-drafted/2015/227-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) | first version |  |

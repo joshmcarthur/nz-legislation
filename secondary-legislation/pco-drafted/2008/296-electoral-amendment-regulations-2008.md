@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f9a094e45e752f416803662c63fe834e80ae1a5/secondary-legislation/pco-drafted/2008/296-electoral-amendment-regulations-2008.md) | first version |  |
+| 8 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ff5f7c8e91f26dd28da000fdbe0660bf883a4b6/secondary-legislation/pco-drafted/2008/296-electoral-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 September 2008: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5687abea9b11b9a9b80502d02104ee79de6b0ab))
+- 12 September 2008: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/289fb53d2003a35863ef488bd70bdb5d6e56d2d7))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7934ad932bb540b6576bf97d264389fb02fc082c/act/local/1920/19-nelson-harbour-amendment-act-1920.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7934ad932bb540b6576bf97d264389fb02fc082c) |  |
-| 11 November 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/055461a6fac5ca64dab8597c3e146383358923e7/act/local/1920/19-nelson-harbour-amendment-act-1920.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fb6977db62d1e13d9ba161456d47a4d197b1107..ca48ec9acdde5a8652eb17bbab05f915986859bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9686aeb6ffcfd2421d4b4040492f1f0c9c57d849/act/local/1920/19-nelson-harbour-amendment-act-1920.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9686aeb6ffcfd2421d4b4040492f1f0c9c57d849) |  |
+| 11 November 1920 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79249d7ee0d17b12cce037e1de206170a29fdad2/act/local/1920/19-nelson-harbour-amendment-act-1920.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b9cf833ad2c9364877f6e95dfbba08d39406ef6..c3936df6194687e776bd477883f86462d218c606) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Nelson Harbour Act 1905](../../../act/local/1905/36-nelson-harbour-act-1905.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de5570eabd1748b5c0943926fd408be127db3069))
+- 3 September 2007: [Nelson Harbour Act 1905](../../../act/local/1905/36-nelson-harbour-act-1905.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee2606375c56ca9c9a490e06ef6a36e36959c30f))

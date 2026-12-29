@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1e477ebdfeaa6cf2b1d2b40fd359bf8d1f62c20/act/public/2004/43-employment-relations-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1e477ebdfeaa6cf2b1d2b40fd359bf8d1f62c20) |  |
-| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c1bb9c6331a4e664298415074326810aba9c118/act/public/2004/43-employment-relations-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7a816cffa69864bbd409ba3c8abe48397b0d14cc..62261f267415c5d7118fde5424f0341c692aac71) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f770b5b230fedd77ce6aa3ca933a86dc8aa05d00/act/public/2004/43-employment-relations-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f770b5b230fedd77ce6aa3ca933a86dc8aa05d00) |  |
+| 19 May 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9d3b8e3808cd299414e9f165f90a77aa93054b0/act/public/2004/43-employment-relations-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/86610c0679f912e7dc890f7230fa5689fef4c911..d62e2f76fe5db40030b71f266bf6be70d6eb60bc) |
 
 ## What this law changed (2)
 
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))
-- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9739020e981b2b475b3a409c33d5a8ecc78d7677))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/448d51fa4c43759ca73d50b721f0fe8c25fa10f0))
+- 10 September 2007: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/448d51fa4c43759ca73d50b721f0fe8c25fa10f0))

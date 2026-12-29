@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cce1493f938ba85f9dcf096ddff86550e99f6908/secondary-legislation/pco-drafted/1983/131-restricted-drugs-amendment-act-commencement-order-1983.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64f710bfa554b3184661913d89f023791528c1ae/secondary-legislation/pco-drafted/1983/131-restricted-drugs-amendment-act-commencement-order-1983.md) | first version |  |

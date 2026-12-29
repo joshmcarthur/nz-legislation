@@ -4,8 +4,9 @@
 
 **1939 No 9** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a80cc39964fa0d0fe75127d320d3db0072f12aac/act/local/1939/9-otago-harbour-board-empowering-act-1939.md) | first version |  |
+| 23 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9800f6e33de06e0bd45a218bc2b790def26b83c9/act/local/1939/9-otago-harbour-board-empowering-act-1939.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9800f6e33de06e0bd45a218bc2b790def26b83c9) |  |
+| 22 September 1939 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3dd370bae5f559d08ed8821d2ed0ae75f924026c/act/local/1939/9-otago-harbour-board-empowering-act-1939.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45a0fb5ec4f6d3388c6698439518cceb38b85ce0..2fbc50a95e65805d0c04f6341fd5bbb5acd65e1c) |

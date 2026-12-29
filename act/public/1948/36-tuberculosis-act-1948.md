@@ -1,11 +1,17 @@
 # Tuberculosis Act 1948
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3ae81f6bfea81b89d26ac621b18de5aff421da65/36-tuberculosis-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/36-tuberculosis-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/36/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/388e73b7c2d651ef67dee065dec2c89727c80b4d/36-tuberculosis-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/36-tuberculosis-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/36/en/latest/) · [All legislation](../../../README.md)
 
 **1948 No 36** · Ended on 4 January 2017. Not on `main` · Ministry of Health
 
-## 1 version
+## 5 versions
+
+> There is no text between 12 November 1948 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 January 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ae81f6bfea81b89d26ac621b18de5aff421da65/36-tuberculosis-act-1948.md) | first version |  |
+| 4 January 2017 | [Health (Protection) Amendment Act 2016](../../../act/public/2016/35-health-protection-amendment-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/388e73b7c2d651ef67dee065dec2c89727c80b4d/36-tuberculosis-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57790a81195b9ac353149e535e392e0213a56844) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd590747a2d33551dd9716734660b0a0348be0bf/act/public/1948/36-tuberculosis-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd590747a2d33551dd9716734660b0a0348be0bf) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f1416b09548e785935918a061c1782f038446b5..388e73b7c2d651ef67dee065dec2c89727c80b4d) |
+| 24 January 2009 | [Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008](../../../act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bb16e441a3006fc11700bd3f4b04dafafa18b01/act/public/1948/36-tuberculosis-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0bb16e441a3006fc11700bd3f4b04dafafa18b01) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/994993fdd3fe63a4eb25ebbfcc73c8f7987d9bc6..388e73b7c2d651ef67dee065dec2c89727c80b4d) |
+| 3 September 2007 | [Area Health Boards Act 1983](../../../act/public/1983/134-area-health-boards-act-1983.md)<br>[Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md)<br>[Hospitals Act 1957](../../../act/public/1957/40-hospitals-act-1957.md)<br>[Health Sector (Transfers) Act 1993](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md)<br>[Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md)<br>and 19 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/04521c85d30f22d175ff613986f6e91de947f28c/act/public/1948/36-tuberculosis-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04521c85d30f22d175ff613986f6e91de947f28c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/45e38840bc562674894cc41cc1af822f326b9c05..388e73b7c2d651ef67dee065dec2c89727c80b4d) |
+| 12 November 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18435930ab26eec143b9a8a376c08f1dcbbd6a4b/act/public/1948/36-tuberculosis-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2bef1c85c969a43d8df7fa17ff389b60708f6679..388e73b7c2d651ef67dee065dec2c89727c80b4d) |

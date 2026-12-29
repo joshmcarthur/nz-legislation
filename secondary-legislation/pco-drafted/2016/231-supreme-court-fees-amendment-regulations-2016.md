@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1bf997551717f2222911d21da28e3d89b82fa81/secondary-legislation/pco-drafted/2016/231-supreme-court-fees-amendment-regulations-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5a13ea179e81fadb042cfd5d6cf7023170f334c/secondary-legislation/pco-drafted/2016/231-supreme-court-fees-amendment-regulations-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2016: [Supreme Court Fees Regulations 2003](../../../secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/37e209937fa0ddcd6e6ad1af87c94fd2f242c158))
+- 21 November 2016: [Supreme Court Fees Regulations 2003](../../../secondary-legislation/pco-drafted/2003/359-supreme-court-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c79a621d78c383f7c679dea00eda6f0bf515527f))

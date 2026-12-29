@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d14540565f2a7e208276c1b40692d3b463733205/secondary-legislation/pco-drafted/1998/394-community-work-centre-fort-richard-road-otahuhu-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/078c66d3a9716df3c79b660030026efb78eb24ac/secondary-legislation/pco-drafted/1998/394-community-work-centre-fort-richard-road-otahuhu-notice-1998.md) | first version |  |

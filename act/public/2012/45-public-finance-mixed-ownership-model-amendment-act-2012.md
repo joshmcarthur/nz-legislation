@@ -8,21 +8,22 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606ad805c71472098bacc17c97cfe5b0ca4af419/act/public/2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md) | first version |  |
+| 29 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/725afc714fbca08afba4fa64ccb20b3ff20bbd3e/act/public/2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md) | first version |  |
 
-## What this law changed (14)
+## What this law changed (15)
 
-- 30 June 2012: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0c2546c033cf8970539df85344141336a4dd72e))
-- 30 June 2012: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a57efb69ef7b01d8c2ed9e3993fa92570bf0114c))
-- 30 June 2012: [Manapouri - Te Anau Development Act 1963](../../../act/public/1963/23-manapouri-te-anau-development-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b25d26cd775e7b3eeb2e47bef64493e7b682e061))
-- 30 June 2012: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b9d14794f207dda4109168f4ff75c1449282ac3))
-- 30 June 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60ae98e23cc9a49dd3571b39cc0653bbe7f40375))
-- 30 June 2012: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1bead3eb67b7ed5d10b323aaba1b901234cf88d0))
-- 30 June 2012: [Ngāi Tahu Claims Settlement Act 1998](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7f4aa429ee1c10c39e847db848bf9a65edc8de5))
-- 30 June 2012: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73b0303eedbcfc7d9025c75d81d32d3da8aee540))
-- 30 June 2012: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62a35dd365d9245cdccdb69822034c715ef71827))
-- 30 June 2012: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a22a0c6e8301dba55871da2d3893ad21739cb77))
-- 30 June 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14ef758808befb6167c4f29aece473043839f24c))
-- 30 June 2012: [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f71664836b40e79c8f5bc54612e98a09494799dc))
-- 30 June 2012: [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5e24ed3dd80e907d8d6cc9d03647f92d33ca8f0))
-- 1 July 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbaa982a270563461940fb87540730e7b80598ee))
+- 30 June 2012: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6505cf717afccebba5aa678507957da33de5eb1))
+- 30 June 2012: [Maori Purposes Act 1959](../../../act/public/1959/90-maori-purposes-act-1959.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6fb0ccb2171dddd9d0d26264681122755141a356))
+- 30 June 2012: [Manapouri - Te Anau Development Act 1963](../../../act/public/1963/23-manapouri-te-anau-development-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9bdb885332e9db2598e9e525bc307ce77fd29796))
+- 30 June 2012: [Public Works Act 1981](../../../act/public/1981/35-public-works-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b092e1febeea6262c88f2976e6b3731e31f500a))
+- 30 June 2012: [Finance Act (No 2) 1988](../../../act/public/1988/128-finance-act-no-2-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3da99de62ff4bc661d53ca1a1fdab3133a03c5ee))
+- 30 June 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6def402c59bc579bf9b79726f06fa51b0c07be07))
+- 30 June 2012: [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cefa77ae77daa3706b613435265ffa775cc329c))
+- 30 June 2012: [Ngāi Tahu Claims Settlement Act 1998](../../../act/public/1998/97-ngai-tahu-claims-settlement-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2a8be9632c2378dba64b21cc5999857f00263aff))
+- 30 June 2012: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96a52be6f9fe760f9f3e8cb4eed04287e3c97570))
+- 30 June 2012: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/34f6c78525b75ee68dedc6ccc7eb896e236469e1))
+- 30 June 2012: [Public Records Act 2005](../../../act/public/2005/40-public-records-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d549fe24422a9bf51ade6ade41c445c8d38c56c4))
+- 30 June 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/054bf359d80ab9d965cbd75b6fbf00973ffdb201))
+- 30 June 2012: [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../../../act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9647204f5726e014a3ee9f41bdfbfac5cbefe88))
+- 30 June 2012: [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/544d1b77c2e82376e486e4a274fd46ff13154eba))
+- 1 July 2012: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8756bf2f73033fb2ae596e52cd505ec70be8afa1))

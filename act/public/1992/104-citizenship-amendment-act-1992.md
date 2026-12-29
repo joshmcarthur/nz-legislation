@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/118be94d7722e7630709e00ecfe022e31e30a61a/act/public/1992/104-citizenship-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/118be94d7722e7630709e00ecfe022e31e30a61a) |  |
-| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190006e66c0facf9c14c3a7aed0cc6828ef35ed0/act/public/1992/104-citizenship-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/761d31ce7ba338b914b0752cd938596f0ee0e3d0..3ced7a5aa79a7300d9b6a5bdf513a56d3581cc57) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1d8e4433dd91182895fbbabc2b4060075c0c969/act/public/1992/104-citizenship-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d1d8e4433dd91182895fbbabc2b4060075c0c969) |  |
+| 18 November 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c09959eedbe0232d06b3defbc4265c2b30e24479/act/public/1992/104-citizenship-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9015203333bb0aadf9d391b3e00e527a7a8a864e..3255ed4b486d4421ec99ef502855349f95e6d12d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f311ad43d6d3ed0b659816d57e1e446261bf1307))

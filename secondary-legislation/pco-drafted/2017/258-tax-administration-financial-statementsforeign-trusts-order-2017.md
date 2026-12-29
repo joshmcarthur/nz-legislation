@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/259ecfb8c8531fc2f38e5acb3ace1344b8b1a3d0/secondary-legislation/pco-drafted/2017/258-tax-administration-financial-statementsforeign-trusts-order-2017.md) | first version |  |
+| 21 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f974c79261d895c0e0f3ffc87ed19f3eb0ed215/secondary-legislation/pco-drafted/2017/258-tax-administration-financial-statementsforeign-trusts-order-2017.md) | first version |  |

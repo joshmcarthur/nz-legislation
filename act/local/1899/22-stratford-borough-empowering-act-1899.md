@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/17f5d84a622b14a35601a63d51f17d2955219268/act/local/1899/22-stratford-borough-empowering-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/17f5d84a622b14a35601a63d51f17d2955219268) |  |
-| 13 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c2dab3b74ac1d06cbf2cc9487f5c675c2f2d8db/act/local/1899/22-stratford-borough-empowering-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc7d68334cd2e70e0392f455a246211ea9e7343e..9b061073c890a903813e86369287ca0ba7b103cf) |
+| 3 September 2007 | [Decimal Currency Act 1964](../../../act/public/1964/27-decimal-currency-act-1964.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d417bf9b4c1d9af97dcc22448f007e90b6ac2cf/act/local/1899/22-stratford-borough-empowering-act-1899.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d417bf9b4c1d9af97dcc22448f007e90b6ac2cf) |  |
+| 13 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73e8d7add6e80240ab81c28cef408dadb518efc1/act/local/1899/22-stratford-borough-empowering-act-1899.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d5dbe365c0de8901cbdd823c942dd859bfa48438..1a89434dcc7d0ec834a86d4a3b86459386908786) |

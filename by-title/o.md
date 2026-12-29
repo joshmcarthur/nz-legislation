@@ -7,7 +7,7 @@
 | [Oamaru Athenæum and Mechanics' Institute Act 1878](../act/local/1878/7-oamaru-athenum-and-mechanics-institute-act-1878.md) | 1878 No 7 | 1 | 1878-10-17 |  |
 | [Oamaru Athenæum and Mechanics' Institute Reserves Act 1877](../act/local/1877/5-oamaru-athenum-and-mechanics-institute-reserves-act-1877.md) | 1877 No 5 | 1 | 1877-10-09 |  |
 | [Oamaru Athenæum and Mechanics’ Institute Act 1905](../act/local/1905/6-oamaru-athenum-and-mechanics-institute-act-1905.md) | 1905 No 6 | 1 | 1905-09-07 |  |
-| [Oamaru Borough Council and Oamaru Harbour Board Empowering Act 1951](../act/local/1951/20-oamaru-borough-council-and-oamaru-harbour-board-empowering-act-1951.md) | 1951 No 20 | 1 | 1951-12-02 | yes |
+| [Oamaru Borough Council and Oamaru Harbour Board Empowering Act 1951](../act/local/1951/20-oamaru-borough-council-and-oamaru-harbour-board-empowering-act-1951.md) | 1951 No 20 | 2 | 1951-12-02 | yes |
 | [Oamaru Borough Council Loan Act 1905](../act/local/1905/27-oamaru-borough-council-loan-act-1905.md) | 1905 No 27 | 1 | 1905-10-23 |  |
 | [Oamaru Dock Trust Land Act 1872](../act/public/1872/11-oamaru-dock-trust-land-act-1872.md) | 1872 No 11 | 1 | 1872-09-27 |  |
 | [Oamaru Gasworks Act 1875](../act/public/1875/30-oamaru-gasworks-act-1875.md) | 1875 No 30 | 1 | 1875-10-12 |  |
@@ -30,9 +30,9 @@
 | [Oamaru Hospital Reserves Act 1874](../act/public/1874/57-oamaru-hospital-reserves-act-1874.md) | 1874 No 57 | 1 | 1874-08-22 |  |
 | [Oamaru King George’s Park Reserve Vesting Act 1912](../act/local/1912/16-oamaru-king-georges-park-reserve-vesting-act-1912.md) | 1912 No 16 | 1 | 1912-10-26 |  |
 | [Oamaru Licensing Trust (Abolition of Wards) Order 2016](../secondary-legislation/pco-drafted/2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md) | LI 2016/141 | 1 | 2016-06-20 | yes |
-| [Oamaru Licensing Trust (Loans) Act 1990](../act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | 1990 No 2 | 1 | 1990-03-29 | yes |
-| [Oamaru Licensing Trust Amendment Order 1998](../secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) | SR 1998/231 | 1 | 2016-08-01 |  |
-| [Oamaru Licensing Trust Order 1961](../secondary-legislation/pco-drafted/1961/145-oamaru-licensing-trust-order-1961.md) | SR 1961/145 | 1 | 2016-08-01 |  |
+| [Oamaru Licensing Trust (Loans) Act 1990](../act/local/1990/2-oamaru-licensing-trust-loans-act-1990.md) | 1990 No 2 | 2 | 1990-03-29 | yes |
+| [Oamaru Licensing Trust Amendment Order 1998](../secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) | SR 1998/231 | 2 | 2016-08-01 |  |
+| [Oamaru Licensing Trust Order 1961](../secondary-legislation/pco-drafted/1961/145-oamaru-licensing-trust-order-1961.md) | SR 1961/145 | 2 | 2016-08-01 |  |
 | [Oamaru Loans Consolidation Act 1893](../act/private/1893/2-oamaru-loans-consolidation-act-1893.md) | 1893 No 2 | 1 | 1893-09-14 |  |
 | [Oamaru Market Reserve Act 1878](../act/local/1878/60-oamaru-market-reserve-act-1878.md) | 1878 No 60 | 2 | 2007-09-03 | yes |
 | [Oamaru Municipal and Education Reserves Exchange Act 1888](../act/local/1888/20-oamaru-municipal-and-education-reserves-exchange-act-1888.md) | 1888 No 20 | 1 | 1888-08-09 |  |
@@ -74,8 +74,8 @@
 | [Occupational Therapy Amendment Act 1980](../act/public/1980/128-occupational-therapy-amendment-act-1980.md) | 1980 No 128 | 1 | 1981-01-21 |  |
 | [Occupational Therapy Amendment Act 1994](../act/public/1994/90-occupational-therapy-amendment-act-1994.md) | 1994 No 90 | 1 | 1994-10-20 |  |
 | [Occupational Therapy Amendment Act 1999](../act/public/1999/134-occupational-therapy-amendment-act-1999.md) | 1999 No 134 | 1 | 1999-10-14 |  |
-| [Occupiers' Liability Act 1962](../act/public/1962/31-occupiers-liability-act-1962.md) | 1962 No 31 | 1 | 1962-11-29 | yes |
-| [Ocean Beach Public Domain (Repeal and Vesting) Act 1992](../act/local/1992/7-ocean-beach-public-domain-repeal-and-vesting-act-1992.md) | 1992 No 7 | 1 | 1992-12-19 | yes |
+| [Occupiers' Liability Act 1962](../act/public/1962/31-occupiers-liability-act-1962.md) | 1962 No 31 | 2 | 1962-11-29 | yes |
+| [Ocean Beach Public Domain (Repeal and Vesting) Act 1992](../act/local/1992/7-ocean-beach-public-domain-repeal-and-vesting-act-1992.md) | 1992 No 7 | 2 | 1992-12-19 | yes |
 | [Ocean Beach Public Domain Act 1892](../act/local/1892/13-ocean-beach-public-domain-act-1892.md) | 1892 No 13 | 1 | 1892-10-01 |  |
 | [Ocean Beach Public Domain Act 1892 Amendment Act 1894](../act/local/1894/8-ocean-beach-public-domain-act-1892-amendment-act-1894.md) | 1894 No 8 | 1 | 1894-09-08 |  |
 | [Ocean Beach Public Domain Act 1892 Amendment Act 1901](../act/local/1901/23-ocean-beach-public-domain-act-1892-amendment-act-1901.md) | 1901 No 23 | 1 | 1901-11-02 |  |
@@ -94,7 +94,7 @@
 | [Offensive Publications Act 1905](../act/public/1905/14-offensive-publications-act-1905.md) | 1905 No 14 | 1 | 1905-10-17 |  |
 | [Offensive Publications Act 1906](../act/public/1906/35-offensive-publications-act-1906.md) | 1906 No 35 | 1 | 1906-10-29 |  |
 | [Offensive Publications Act Amendment Act 1894](../act/public/1894/27-offensive-publications-act-amendment-act-1894.md) | 1894 No 27 | 1 | 1894-10-18 |  |
-| [Offensive Trades Order 1959](../secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) | SR 1959/79 | 1 | 2026-09-10 |  |
+| [Offensive Trades Order 1959](../secondary-legislation/pco-drafted/1959/79-offensive-trades-order-1959.md) | SR 1959/79 | 2 | 2026-09-10 |  |
 | [Official Administrator's Act 1861](../act/public/1861/30-official-administrators-act-1861.md) | 1861 No 30 | 1 | 1861-09-06 |  |
 | [Official and Colonial Defences Secrets Act 1891](../act/public/1891/3-official-and-colonial-defences-secrets-act-1891.md) | 1891 No 3 | 1 | 1891-08-04 |  |
 | [Official and Defence Secrets Act 1908](../act/public/1908/135-official-and-defence-secrets-act-1908.md) | 1908 No 135 | 1 | 1908-08-04 |  |
@@ -111,7 +111,7 @@
 | [Official Information Amendment Act 1993](../act/public/1993/36-official-information-amendment-act-1993.md) | 1993 No 36 | 2 | 2007-09-03 | yes |
 | [Official Information Amendment Act 2003](../act/public/2003/90-official-information-amendment-act-2003.md) | 2003 No 90 | 2 | 2007-09-03 | yes |
 | [Official Information Amendment Act 2015](../act/public/2015/29-official-information-amendment-act-2015.md) | 2015 No 29 | 1 | 2015-03-25 | yes |
-| [Official Information Order 1991](../secondary-legislation/pco-drafted/1991/130-official-information-order-1991.md) | SR 1991/130 | 1 | 2011-05-12 |  |
+| [Official Information Order 1991](../secondary-legislation/pco-drafted/1991/130-official-information-order-1991.md) | SR 1991/130 | 2 | 2011-05-12 |  |
 | [Official Secrets](../act/public/1951/77-official-secrets.md) | 1951 No 77 | 1 | 1951-12-06 |  |
 | [Offshore Renewable Energy (Levies) Regulations 2026](../secondary-legislation/pco-drafted/2026/219-offshore-renewable-energy-levies-regulations-2026.md) | SL 2026/219 | 1 | 2026-08-03 | yes |
 | [Offshore Renewable Energy Act 2026](../act/public/2026/39-offshore-renewable-energy-act-2026.md) | 2026 No 39 | 3 | 2026-10-01 | yes |
@@ -134,9 +134,9 @@
 | [Oil Fuel Emergency Regulations Revocation Order 1950](../secondary-legislation/pco-drafted/1950/93-oil-fuel-emergency-regulations-revocation-order-1950.md) | SR 1950/93 | 1 | 1954-01-01 |  |
 | [Oil in Navigable Waters Act 1965](../act/public/1965/65-oil-in-navigable-waters-act-1965.md) | 1965 No 65 | 1 | 1965-10-22 |  |
 | [Oil in Territorial Waters Act 1926](../act/public/1926/27-oil-in-territorial-waters-act-1926.md) | 1926 No 27 | 1 | 1926-08-31 |  |
-| [Oil Pollution Levies Amendment Order 2004](../secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) | SR 2004/208 | 1 | 2013-07-01 |  |
-| [Oil Pollution Levies Order 1998](../secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) | SR 1998/356 | 1 | 2013-07-01 |  |
-| [Okarito Harbour Act 1932–33](../act/public/1932/39-okarito-harbour-act-193233.md) | 1932 No 39 | 1 | 2017-06-03 |  |
+| [Oil Pollution Levies Amendment Order 2004](../secondary-legislation/pco-drafted/2004/208-oil-pollution-levies-amendment-order-2004.md) | SR 2004/208 | 2 | 2013-07-01 |  |
+| [Oil Pollution Levies Order 1998](../secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md) | SR 1998/356 | 2 | 2013-07-01 |  |
+| [Okarito Harbour Act 1932–33](../act/public/1932/39-okarito-harbour-act-193233.md) | 1932 No 39 | 3 | 2017-06-03 |  |
 | [Old Metal and Marine Store Dealers Act 1867](../act/public/1867/10-old-metal-and-marine-store-dealers-act-1867.md) | 1867 No 10 | 1 | 1867-10-10 |  |
 | [Old-age Pensions Act 1898](../act/public/1898/14-old-age-pensions-act-1898.md) | 1898 No 14 | 1 | 1898-11-01 |  |
 | [Old-age Pensions Act 1905](../act/public/1905/2-old-age-pensions-act-1905.md) | 1905 No 2 | 1 | 1905-07-29 |  |
@@ -150,7 +150,7 @@
 | [Old-age Pensions Amendment Act 1911](../act/public/1911/14-old-age-pensions-amendment-act-1911.md) | 1911 No 14 | 1 | 1911-10-21 |  |
 | [Old-age Pensions Reciprocity Act 1913](../act/public/1913/3-old-age-pensions-reciprocity-act-1913.md) | 1913 No 3 | 1 | 1913-08-28 |  |
 | [Omaka Recreation Reserve Sale Act 1890](../act/local/1890/2-omaka-recreation-reserve-sale-act-1890.md) | 1890 No 2 | 1 | 1890-08-22 |  |
-| [Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/33 | 1 | 2025-08-01 |  |
+| [Ombudsmen (Aroturuki Tamariki—Independent Children’s Monitor) Order 2023](../secondary-legislation/pco-drafted/2023/33-ombudsmen-aroturuki-tamarikiindependent-childrens-monitor-order-2023.md) | SL 2023/33 | 2 | 2025-08-01 |  |
 | [Ombudsmen (Auckland Light Rail Limited) Order 2022](../secondary-legislation/pco-drafted/2022/272-ombudsmen-auckland-light-rail-limited-order-2022.md) | SL 2022/272 | 1 | 2022-10-03 | yes |
 | [Ombudsmen (Border Executive Board) Order 2020](../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md) | LI 2020/306 | 1 | 2020-12-14 | yes |
 | [Ombudsmen (Border Executive Board) Order 2025](../secondary-legislation/pco-drafted/2025/269-ombudsmen-border-executive-board-order-2025.md) | SL 2025/269 | 1 | 2025-11-24 | yes |
@@ -170,7 +170,7 @@
 | [Ombudsmen (New Zealand Institute for Advanced Technology Limited) Order 2026](../secondary-legislation/pco-drafted/2026/14-ombudsmen-new-zealand-institute-for-advanced-technology-limited-order-2026.md) | SL 2026/14 | 1 | 2026-02-16 | yes |
 | [Ombudsmen (Office of Treaty Settlements and Takutai Moana—Te Tari Whakatau) Order 2025](../secondary-legislation/pco-drafted/2025/82-ombudsmen-office-of-treaty-settlements-and-takutai-moanate-tari-whakatau-order.md) | SL 2025/82 | 1 | 2025-05-12 | yes |
 | [Ombudsmen (Protection of Name) Amendment Act 2020](../act/public/2020/3-ombudsmen-protection-of-name-amendment-act-2020.md) | 2020 No 3 | 1 | 2020-03-10 | yes |
-| [Ombudsmen (Schedule 1) Order 2004](../secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) | SR 2004/351 | 1 | 2012-07-01 |  |
+| [Ombudsmen (Schedule 1) Order 2004](../secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) | SR 2004/351 | 2 | 2012-07-01 |  |
 | [Ombudsmen (Social Investment Agency) Order 2024](../secondary-legislation/pco-drafted/2024/74-ombudsmen-social-investment-agency-order-2024.md) | SL 2024/74 | 1 | 2024-05-27 | yes |
 | [Ombudsmen (Spatial Planning Board Disestablishment) Order 2024](../secondary-legislation/pco-drafted/2024/63-ombudsmen-spatial-planning-board-disestablishment-order-2024.md) | SL 2024/63 | 1 | 2024-05-13 | yes |
 | [Ombudsmen (Spatial Planning Board) Order 2023](../secondary-legislation/pco-drafted/2023/73-ombudsmen-spatial-planning-board-order-2023.md) | SL 2023/73 | 1 | 2023-05-08 | yes |
@@ -182,11 +182,11 @@
 | [Ombudsmen Act (Schedule 1) Order (No 3) 2006](../secondary-legislation/pco-drafted/2006/322-ombudsmen-act-schedule-1-order-no-3-2006.md) | SR 2006/322 | 1 | 2007-09-04 | yes |
 | [Ombudsmen Act (Schedule 1) Order 2005](../secondary-legislation/pco-drafted/2005/47-ombudsmen-act-schedule-1-order-2005.md) | SR 2005/47 | 1 | 2007-09-04 | yes |
 | [Ombudsmen Act (Schedule 1) Order 2006](../secondary-legislation/pco-drafted/2006/95-ombudsmen-act-schedule-1-order-2006.md) | SR 2006/95 | 1 | 2007-09-04 | yes |
-| [Ombudsmen Act (Schedule 1) Order 2007](../secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) | SR 2007/164 | 1 | 2010-07-01 |  |
+| [Ombudsmen Act (Schedule 1) Order 2007](../secondary-legislation/pco-drafted/2007/164-ombudsmen-act-schedule-1-order-2007.md) | SR 2007/164 | 2 | 2010-07-01 |  |
 | [Ombudsmen Act (Schedule 1) Order 2008](../secondary-legislation/pco-drafted/2008/264-ombudsmen-act-schedule-1-order-2008.md) | SR 2008/264 | 1 | 2008-08-25 | yes |
 | [Ombudsmen Act (Schedule 1) Order 2009](../secondary-legislation/pco-drafted/2009/354-ombudsmen-act-schedule-1-order-2009.md) | SR 2009/354 | 1 | 2009-11-23 | yes |
 | [Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012](../secondary-legislation/pco-drafted/2012/14-ombudsmen-act-schedule-1crown-asset-management-limited-order-2012.md) | SR 2012/14 | 1 | 2012-02-27 | yes |
-| [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](../secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) | SR 2011/66 | 1 | 2015-02-01 |  |
+| [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011](../secondary-legislation/pco-drafted/2011/66-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2011.md) | SR 2011/66 | 2 | 2015-02-01 |  |
 | [Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2014](../secondary-legislation/pco-drafted/2014/373-ombudsmen-act-schedule-1canterbury-earthquake-recovery-authority-order-2014.md) | LI 2014/373 | 1 | 2014-12-08 | yes |
 | [Ombudsmen Act (Schedule 1—Crown Irrigation Investments Limited) Order 2013](../secondary-legislation/pco-drafted/2013/291-ombudsmen-act-schedule-1crown-irrigation-investments-limited-order-2013.md) | SR 2013/291 | 1 | 2013-07-08 | yes |
 | [Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011](../secondary-legislation/pco-drafted/2011/229-ombudsmen-act-schedule-1dispute-resolution-services-limited-order-2011.md) | SR 2011/229 | 1 | 2011-07-27 | yes |
@@ -194,12 +194,12 @@
 | [Ombudsmen Act (Schedule 1—Learning State Limited) Order 2010](../secondary-legislation/pco-drafted/2010/132-ombudsmen-act-schedule-1learning-state-limited-order-2010.md) | SR 2010/132 | 1 | 2010-05-31 | yes |
 | [Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015](../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md) | LI 2015/246 | 1 | 2015-10-27 | yes |
 | [Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012](../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md) | SR 2012/56 | 1 | 2012-03-26 | yes |
-| [Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](../secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) | LI 2016/178 | 1 | 2018-01-18 |  |
+| [Ombudsmen Act (Schedule 1—Ministry for Vulnerable Children, Oranga Tamariki) Order 2016](../secondary-legislation/pco-drafted/2016/178-ombudsmen-act-schedule-1ministry-for-vulnerable-children-oranga-tamariki-order.md) | LI 2016/178 | 2 | 2018-01-18 |  |
 | [Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015](../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md) | LI 2015/247 | 1 | 2015-10-27 | yes |
 | [Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012](../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md) | SR 2012/90 | 1 | 2012-05-14 | yes |
 | [Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011](../secondary-legislation/pco-drafted/2011/137-ombudsmen-act-schedule-1ministry-of-fisheries-order-2011.md) | SR 2011/137 | 1 | 2011-05-16 | yes |
 | [Ombudsmen Act (Schedule 1—Ministry of Housing and Urban Development) Order 2018](../secondary-legislation/pco-drafted/2018/106-ombudsmen-act-schedule-1ministry-of-housing-and-urban-development-order-2018.md) | LI 2018/106 | 1 | 2018-06-26 | yes |
-| [Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](../secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) | SR 2010/246 | 1 | 2012-07-01 |  |
+| [Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010](../secondary-legislation/pco-drafted/2010/246-ombudsmen-act-schedule-1ministry-of-science-and-innovation-order-2010.md) | SR 2010/246 | 2 | 2012-07-01 |  |
 | [Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010](../secondary-legislation/pco-drafted/2010/92-ombudsmen-act-schedule-1new-zealand-food-safety-authority-order-2010.md) | SR 2010/92 | 1 | 2010-04-26 | yes |
 | [Ombudsmen Act (Schedule 1—Oranga Tamariki—Ministry for Children) Order 2017](../secondary-legislation/pco-drafted/2017/301-ombudsmen-act-schedule-1oranga-tamarikiministry-for-children-order-2017.md) | LI 2017/301 | 1 | 2017-12-18 | yes |
 | [Ombudsmen Act (Schedule 1—Southern Response Earthquake Services Limited) Order 2012](../secondary-legislation/pco-drafted/2012/69-ombudsmen-act-schedule-1southern-response-earthquake-services-limited-order-2012.md) | SR 2012/69 | 1 | 2012-04-16 | yes |
@@ -209,7 +209,7 @@
 | [Ombudsmen Act 1975](../act/public/1975/9-ombudsmen-act-1975.md) | 1975 No 9 | 134 | 2026-11-02 | yes |
 | [Ombudsmen Act Commencement Order 1975](../secondary-legislation/pco-drafted/1975/260-ombudsmen-act-commencement-order-1975.md) | SR 1975/260 | 1 | 2007-09-03 | yes |
 | [Ombudsmen Act First Schedule Order 1989](../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md) | SR 1989/406 | 1 | 1992-01-01 | yes |
-| [Ombudsmen Act First Schedule Order 1990](../secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) | SR 1990/260 | 1 | 2015-12-01 |  |
+| [Ombudsmen Act First Schedule Order 1990](../secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) | SR 1990/260 | 2 | 2015-12-01 |  |
 | [Ombudsmen Act First Schedule Order 1992](../secondary-legislation/pco-drafted/1992/148-ombudsmen-act-first-schedule-order-1992.md) | SR 1992/148 | 1 | 1992-06-11 | yes |
 | [Ombudsmen Act First Schedule Order 1993](../secondary-legislation/pco-drafted/1993/421-ombudsmen-act-first-schedule-order-1993.md) | SR 1993/421 | 1 | 1993-12-22 | yes |
 | [Ombudsmen Amendment](../act/public/1991/121-ombudsmen-amendment.md) | 1991 No 121 | 1 | 1991-12-09 |  |
@@ -236,7 +236,7 @@
 | [Onehunga Water Reserves Act 1879](../act/local/1879/6-onehunga-water-reserves-act-1879.md) | 1879 No 6 | 2 | 2007-09-03 | yes |
 | [Onekaka Inlet Recreation Reserve Bylaws 1995](../secondary-legislation/pco-drafted/1995/224-onekaka-inlet-recreation-reserve-bylaws-1995.md) | SR 1995/224 | 1 | 1995-10-20 | yes |
 | [Onerahi Town Board Empowering Act 1954](../act/local/1954/5-onerahi-town-board-empowering-act-1954.md) | 1954 No 5 | 1 | 1954-09-02 |  |
-| [Onerahi Water Reserve Enabling Act 1928](../act/local/1928/9-onerahi-water-reserve-enabling-act-1928.md) | 1928 No 9 | 1 | 2024-02-17 |  |
+| [Onerahi Water Reserve Enabling Act 1928](../act/local/1928/9-onerahi-water-reserve-enabling-act-1928.md) | 1928 No 9 | 3 | 2024-02-17 |  |
 | [Onewhero Grant Empowering Act 1879](../act/local/1879/7-onewhero-grant-empowering-act-1879.md) | 1879 No 7 | 1 | 1879-12-19 |  |
 | [Online Casino Gambling Act 2026](../act/public/2026/14-online-casino-gambling-act-2026.md) | 2026 No 14 | 1 | 2026-04-28 | yes |
 | [Online Casino Gambling Regulations 2026](../secondary-legislation/pco-drafted/2026/169-online-casino-gambling-regulations-2026.md) | SL 2026/169 | 1 | 2026-06-02 | yes |
@@ -247,7 +247,7 @@
 | [Opium Prohibition Act 1901](../act/public/1901/26-opium-prohibition-act-1901.md) | 1901 No 26 | 1 | 1901-10-25 |  |
 | [Opium Prohibition Act Amendment Act 1902](../act/public/1902/15-opium-prohibition-act-amendment-act-1902.md) | 1902 No 15 | 1 | 1902-10-01 |  |
 | [Opium Prohibition Act Amendment Act 1906](../act/public/1906/3-opium-prohibition-act-amendment-act-1906.md) | 1906 No 3 | 1 | 1906-09-24 |  |
-| [Opossum Regulations 1953](../secondary-legislation/pco-drafted/1953/147-opossum-regulations-1953.md) | SR 1953/147 | 1 | 2008-11-06 |  |
+| [Opossum Regulations 1953](../secondary-legislation/pco-drafted/1953/147-opossum-regulations-1953.md) | SR 1953/147 | 2 | 2008-11-06 |  |
 | [Opotiki Hospital District Act 1924](../act/local/1924/7-opotiki-hospital-district-act-1924.md) | 1924 No 7 | 1 | 1924-10-06 |  |
 | [Opticians Act 1928](../act/public/1928/40-opticians-act-1928.md) | 1928 No 40 | 1 | 1928-10-09 |  |
 | [Opticians Amendment Act 1934](../act/public/1934/4-opticians-amendment-act-1934.md) | 1934 No 4 | 1 | 1934-08-24 |  |
@@ -262,10 +262,10 @@
 | [Optometrists and Dispensing Opticians Amendment Act 1996](../act/public/1996/138-optometrists-and-dispensing-opticians-amendment-act-1996.md) | 1996 No 138 | 1 | 1996-09-02 |  |
 | [Optometrists and Dispensing Opticians Amendment Act 1999](../act/public/1999/135-optometrists-and-dispensing-opticians-amendment-act-1999.md) | 1999 No 135 | 1 | 1999-10-14 |  |
 | [Opunake Harbour Act 1908](../act/local/1908/14-opunake-harbour-act-1908.md) | 1908 No 14 | 1 | 1908-09-25 |  |
-| [Opunake Harbour Act 1938](../act/local/1938/9-opunake-harbour-act-1938.md) | 1938 No 9 | 1 | 1954-09-02 | yes |
+| [Opunake Harbour Act 1938](../act/local/1938/9-opunake-harbour-act-1938.md) | 1938 No 9 | 2 | 1954-09-02 | yes |
 | [Opunake Harbour Amendment Act 1909](../act/local/1909/27-opunake-harbour-amendment-act-1909.md) | 1909 No 27 | 1 | 1909-12-24 |  |
 | [Opunake Harbour Amendment Act 1912](../act/local/1912/30-opunake-harbour-amendment-act-1912.md) | 1912 No 30 | 1 | 1912-11-07 |  |
-| [Orakei Act 1991](../act/public/1991/122-orakei-act-1991.md) | 1991 No 122 | 1 | 2013-02-01 |  |
+| [Orakei Act 1991](../act/public/1991/122-orakei-act-1991.md) | 1991 No 122 | 4 | 2013-02-01 |  |
 | [Orakei Block (Vesting and Use) Act 1978](../act/public/1978/47-orakei-block-vesting-and-use-act-1978.md) | 1978 No 47 | 1 | 1978-10-12 |  |
 | [Orakei Block (Vesting and Use) Amendment Act 1979](../act/public/1979/102-orakei-block-vesting-and-use-amendment-act-1979.md) | 1979 No 102 | 1 | 1979-12-13 |  |
 | [Orakei Maori Reserve Act 1882](../act/private/1882/5-orakei-native-reserve-act-1882.md) | 1882 No 5 | 2 | 2007-09-03 | yes |
@@ -274,15 +274,15 @@
 | [Oranga Tamariki (Forms) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/344-oranga-tamariki-forms-amendment-regulations-2026.md) | SL 2026/344 | 1 | 2026-10-27 | yes |
 | [Oranga Tamariki (Forms) Regulations 1989](../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) | SR 1989/296 | 5 | 2026-10-30 | yes |
 | [Oranga Tamariki (Military-style Academy Programmes) Regulations 2026](../secondary-legislation/pco-drafted/2026/342-oranga-tamariki-military-style-academy-programmes-regulations-2026.md) | SL 2026/342 | 1 | 2026-10-27 | yes |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017](../secondary-legislation/pco-drafted/2017/35-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2017.md) | LI 2017/35 | 1 | 2018-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2018](../secondary-legislation/pco-drafted/2018/26-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2018.md) | LI 2018/26 | 1 | 2019-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2019](../secondary-legislation/pco-drafted/2019/32-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2019.md) | LI 2019/32 | 1 | 2020-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2020](../secondary-legislation/pco-drafted/2020/19-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2020.md) | LI 2020/19 | 1 | 2021-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2021](../secondary-legislation/pco-drafted/2021/21-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2021.md) | LI 2021/21 | 1 | 2022-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2022](../secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | SL 2022/24 | 1 | 2023-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2023](../secondary-legislation/pco-drafted/2023/39-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2023.md) | SL 2023/39 | 1 | 2024-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2024](../secondary-legislation/pco-drafted/2024/15-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2024.md) | SL 2024/15 | 1 | 2025-04-01 |  |
-| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2025](../secondary-legislation/pco-drafted/2025/14-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2025.md) | SL 2025/14 | 1 | 2026-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2017](../secondary-legislation/pco-drafted/2017/35-children-young-persons-and-their-families-minimum-rates-of-payment-for-board.md) | LI 2017/35 | 3 | 2018-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2018](../secondary-legislation/pco-drafted/2018/26-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2018.md) | LI 2018/26 | 2 | 2019-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2019](../secondary-legislation/pco-drafted/2019/32-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2019.md) | LI 2019/32 | 2 | 2020-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2020](../secondary-legislation/pco-drafted/2020/19-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2020.md) | LI 2020/19 | 2 | 2021-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2021](../secondary-legislation/pco-drafted/2021/21-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2021.md) | LI 2021/21 | 2 | 2022-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2022](../secondary-legislation/pco-drafted/2022/24-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2022.md) | SL 2022/24 | 2 | 2023-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2023](../secondary-legislation/pco-drafted/2023/39-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2023.md) | SL 2023/39 | 2 | 2024-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2024](../secondary-legislation/pco-drafted/2024/15-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2024.md) | SL 2024/15 | 2 | 2025-04-01 |  |
+| [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2025](../secondary-legislation/pco-drafted/2025/14-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2025.md) | SL 2025/14 | 2 | 2026-04-01 |  |
 | [Oranga Tamariki (Minimum Rates of Payment for Board and Lodgings) Order 2026](../secondary-legislation/pco-drafted/2026/41-oranga-tamariki-minimum-rates-of-payment-for-board-and-lodgings-order-2026.md) | SL 2026/41 | 1 | 2026-03-02 | yes |
 | [Oranga Tamariki (National Care Standards and Related Matters) (Family Violence) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/97-oranga-tamariki-national-care-standards-and-related-matters-family-violence.md) | LI 2019/97 | 1 | 2019-05-13 | yes |
 | [Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md) | LI 2019/118 | 1 | 2019-05-27 | yes |
@@ -311,7 +311,7 @@
 | [Orchard and Garden Pests Act 1896](../act/public/1896/45-orchard-and-garden-pests-act-1896.md) | 1896 No 45 | 1 | 1896-10-17 |  |
 | [Orchard and Garden Pests Act 1903](../act/public/1903/67-orchard-and-garden-pests-act-1903.md) | 1903 No 67 | 1 | 1903-11-23 |  |
 | [Orchard Levy Act 1953](../act/public/1953/68-orchard-levy-act-1953.md) | 1953 No 68 | 1 | 1953-11-26 |  |
-| [Orchard Levy Act Extension Order 1981](../secondary-legislation/pco-drafted/1981/351-orchard-levy-act-extension-order-1981.md) | SR 1981/351 | 1 | 2008-11-06 |  |
+| [Orchard Levy Act Extension Order 1981](../secondary-legislation/pco-drafted/1981/351-orchard-levy-act-extension-order-1981.md) | SR 1981/351 | 2 | 2008-11-06 |  |
 | [Orchard Levy Amendment Act 1969](../act/public/1969/56-orchard-levy-amendment-act-1969.md) | 1969 No 56 | 1 | 1969-10-02 |  |
 | [Orchard Levy Amendment Act 1972](../act/public/1972/90-orchard-levy-amendment-act-1972.md) | 1972 No 90 | 1 | 1972-10-20 |  |
 | [Orchard Levy Amendment Act 1976](../act/public/1976/111-orchard-levy-amendment-act-1976.md) | 1976 No 111 | 1 | 1976-12-09 |  |
@@ -329,7 +329,7 @@
 | [Ordinary Revenue Act 1858](../act/public/1858/33-ordinary-revenue-act-1858.md) | 1858 No 33 | 1 | 1858-08-04 |  |
 | [Oreti Bridge and Ferry Reserves Act 1879](../act/local/1879/37-oreti-bridge-and-ferry-reserves-act-1879.md) | 1879 No 37 | 1 | 1879-12-19 |  |
 | [Organ Donors and Related Matters Act 2019](../act/public/2019/65-organ-donors-and-related-matters-act-2019.md) | 2019 No 65 | 2 | 2020-11-30 | yes |
-| [Organ Donors and Related Matters Act 2019 Commencement Order 2020](../secondary-legislation/pco-drafted/2020/192-organ-donors-and-related-matters-act-2019-commencement-order-2020.md) | LI 2020/192 | 1 | 2022-07-01 |  |
+| [Organ Donors and Related Matters Act 2019 Commencement Order 2020](../secondary-legislation/pco-drafted/2020/192-organ-donors-and-related-matters-act-2019-commencement-order-2020.md) | LI 2020/192 | 2 | 2022-07-01 |  |
 | [Organic Products and Production (Fees, Charges, and Levies) Regulations 2026](../secondary-legislation/pco-drafted/2026/273-organic-products-and-production-fees-charges-and-levies-regulations-2026.md) | SL 2026/273 | 1 | 2026-09-07 | yes |
 | [Organic Products and Production Act 2023](../act/public/2023/14-organic-products-and-production-act-2023.md) | 2023 No 14 | 2 | 2026-07-10 | yes |
 | [Organic Products and Production Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/274-organic-products-and-production-amendment-regulations-2026.md) | SL 2026/274 | 1 | 2026-09-07 | yes |
@@ -361,7 +361,7 @@
 | [Otago Education Reserves Abandonment Act 1868](../act/public/1868/43-otago-education-reserves-abandonment-act-1868.md) | 1868 No 43 | 1 | 1868-10-20 |  |
 | [Otago Education Reserves Abandonment Act 1870](../act/public/1870/4-otago-education-reserves-abandonment-act-1870.md) | 1870 No 4 | 1 | 1870-07-23 |  |
 | [Otago Education Reserves Abandonment Act 1871](../act/public/1871/20-otago-education-reserves-abandonment-act-1871.md) | 1871 No 20 | 1 | 1871-11-14 |  |
-| [Otago Foundation Trust Board Act 1992](../act/private/1992/2-otago-foundation-trust-board-act-1992.md) | 1992 No 2 | 1 | 1992-12-04 | yes |
+| [Otago Foundation Trust Board Act 1992](../act/private/1992/2-otago-foundation-trust-board-act-1992.md) | 1992 No 2 | 2 | 1992-12-04 | yes |
 | [Otago Foundation Trust Board Amendment Act 1968](../act/private/1968/5-otago-foundation-trust-board-amendment-act-1968.md) | 1968 No 5 | 1 | 1968-11-25 |  |
 | [Otago Foundation Trust Board Amendment Act 1986](../act/private/1986/1-otago-foundation-trust-board-amendment-act-1986.md) | 1986 No 1 | 1 | 1986-06-13 |  |
 | [Otago Gold Fields Judicial Officers Act 1867](../act/public/1867/70-otago-gold-fields-judicial-officers-act-1867.md) | 1867 No 70 | 1 | 1867-10-10 |  |
@@ -381,17 +381,17 @@
 | [Otago Harbour Board Empowering Act 1915](../act/local/1915/17-otago-harbour-board-empowering-act-1915.md) | 1915 No 17 | 1 | 1915-10-12 |  |
 | [Otago Harbour Board Empowering Act 1926](../act/local/1926/8-otago-harbour-board-empowering-act-1926.md) | 1926 No 8 | 2 | 2007-09-03 | yes |
 | [Otago Harbour Board Empowering Act 1929](../act/local/1929/11-otago-harbour-board-empowering-act-1929.md) | 1929 No 11 | 2 | 2007-09-03 | yes |
-| [Otago Harbour Board Empowering Act 1932–33](../act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | 1932 No 6 | 1 | 1933-03-05 | yes |
+| [Otago Harbour Board Empowering Act 1932–33](../act/local/1932/6-otago-harbour-board-empowering-act-193233.md) | 1932 No 6 | 2 | 1933-03-05 | yes |
 | [Otago Harbour Board Empowering Act 1938](../act/local/1938/7-otago-harbour-board-empowering-act-1938.md) | 1938 No 7 | 1 | 1938-09-14 |  |
-| [Otago Harbour Board Empowering Act 1939](../act/local/1939/9-otago-harbour-board-empowering-act-1939.md) | 1939 No 9 | 1 | 1939-09-23 | yes |
+| [Otago Harbour Board Empowering Act 1939](../act/local/1939/9-otago-harbour-board-empowering-act-1939.md) | 1939 No 9 | 2 | 1939-09-23 | yes |
 | [Otago Harbour Board Empowering Act 1944](../act/local/1944/6-otago-harbour-board-empowering-act-1944.md) | 1944 No 6 | 1 | 1944-09-29 |  |
 | [Otago Harbour Board Empowering Act 1950](../act/local/1950/8-otago-harbour-board-empowering-act-1950.md) | 1950 No 8 | 1 | 1950-09-29 |  |
 | [Otago Harbour Board Empowering Act 1952](../act/local/1952/19-otago-harbour-board-empowering-act-1952.md) | 1952 No 19 | 1 | 1952-10-22 |  |
 | [Otago Harbour Board Empowering Act 1958](../act/local/1958/15-otago-harbour-board-empowering-act-1958.md) | 1958 No 15 | 1 | 1958-09-19 |  |
-| [Otago Harbour Board Empowering Act 1959](../act/local/1959/10-otago-harbour-board-empowering-act-1959.md) | 1959 No 10 | 1 | 1959-09-19 | yes |
+| [Otago Harbour Board Empowering Act 1959](../act/local/1959/10-otago-harbour-board-empowering-act-1959.md) | 1959 No 10 | 2 | 1959-09-19 | yes |
 | [Otago Harbour Board Empowering Act 1960](../act/local/1960/2-otago-harbour-board-empowering-act-1960.md) | 1960 No 2 | 1 | 1960-08-22 |  |
 | [Otago Harbour Board Empowering Act 1965](../act/local/1965/13-otago-harbour-board-empowering-act-1965.md) | 1965 No 13 | 1 | 1965-09-23 |  |
-| [Otago Harbour Board Empowering Act 1966](../act/local/1966/15-otago-harbour-board-empowering-act-1966.md) | 1966 No 15 | 1 | 1966-09-03 | yes |
+| [Otago Harbour Board Empowering Act 1966](../act/local/1966/15-otago-harbour-board-empowering-act-1966.md) | 1966 No 15 | 2 | 1966-09-03 | yes |
 | [Otago Harbour Board Further Empowering Act 1882](../act/local/1882/24-otago-harbour-board-further-empowering-act-1882.md) | 1882 No 24 | 1 | 1882-09-13 |  |
 | [Otago Harbour Board Further Empowering Act 1882 Amendment Act 1894](../act/local/1894/31-otago-harbour-board-further-empowering-act-1882-amendment-act-1894.md) | 1894 No 31 | 1 | 1894-10-23 |  |
 | [Otago Harbour Board Indemnity and Lands Vesting Act 1888](../act/local/1888/21-otago-harbour-board-indemnity-and-lands-vesting-act-1888.md) | 1888 No 21 | 1 | 1888-08-28 |  |
@@ -400,7 +400,7 @@
 | [Otago Harbour Board Leasing Act 1885 Amendment Act 1886](../act/local/1886/12-otago-harbour-board-leasing-act-1885-amendment-act-1886.md) | 1886 No 12 | 1 | 1886-08-17 |  |
 | [Otago Harbour Board Loans Consolidation Act 1884](../act/local/1884/20-otago-harbour-board-loans-consolidation-act-1884.md) | 1884 No 20 | 2 | 2007-09-03 | yes |
 | [Otago Harbour Board Loans Consolidation Act 1884 Amendment Act 1897](../act/local/1897/2-otago-harbour-board-loans-consolidation-act-1884-amendment-act-1897.md) | 1897 No 2 | 1 | 1897-12-18 |  |
-| [Otago Harbour Board Vesting, Reclamation, and Empowering Act 1981](../act/local/1981/9-otago-harbour-board-vesting-reclamation-and-empowering-act-1981.md) | 1981 No 9 | 1 | 2003-07-01 | yes |
+| [Otago Harbour Board Vesting, Reclamation, and Empowering Act 1981](../act/local/1981/9-otago-harbour-board-vesting-reclamation-and-empowering-act-1981.md) | 1981 No 9 | 2 | 2003-07-01 | yes |
 | [Otago Harbour Bridge Act 1886](../act/local/1886/13-otago-harbour-bridge-act-1886.md) | 1886 No 13 | 2 | 2007-09-03 | yes |
 | [Otago Harbour Trust Leasing Ordinance 1862 (O)](../act/provincial/1862/69-otago-harbour-trust-leasing-ordinance-1862-o.md) | 1862 No 69 | 1 | 2007-09-03 | yes |
 | [Otago Heads Native Reserve Road Act 1908](../act/local/1908/35-otago-heads-native-reserve-road-act-1908.md) | 1908 No 35 | 1 | 1908-10-10 |  |
@@ -442,7 +442,7 @@
 | [Otago Settlements Act 1871](../act/public/1871/15-otago-settlements-act-1871.md) | 1871 No 15 | 1 | 1871-11-14 |  |
 | [Otago Southern Trunk Railway Act 1866](../act/local/1866/3-otago-southern-trunk-railway-act-1866.md) | 1866 No 3 | 1 | 1866-10-08 |  |
 | [Otago Southern Trunk Railway Amendment Act 1867](../act/local/1867/1-otago-southern-trunk-railway-amendment-act-1867.md) | 1867 No 1 | 1 | 1867-10-10 |  |
-| [Otago Southland Flood Relief Committee Empowering Act 1980](../act/private/1980/1-otago-southland-flood-relief-committee-empowering-act-1980.md) | 1980 No 1 | 1 | 1980-11-18 | yes |
+| [Otago Southland Flood Relief Committee Empowering Act 1980](../act/private/1980/1-otago-southland-flood-relief-committee-empowering-act-1980.md) | 1980 No 1 | 2 | 1980-11-18 | yes |
 | [Otago Supreme Court Offices Act 1871](../act/public/1871/58-otago-supreme-court-offices-act-1871.md) | 1871 No 58 | 1 | 1871-11-14 |  |
 | [Otago Surveys Correction Act 1868](../act/public/1868/68-otago-surveys-correction-act-1868.md) | 1868 No 68 | 1 | 1868-10-20 |  |
 | [Otago University Act 1878](../act/local/1878/21-otago-university-act-1878.md) | 1878 No 21 | 2 | 2007-09-03 | yes |
@@ -478,7 +478,7 @@
 | [Outlying Districts Sale of Spirits Act 1870 Orders in Council Validation Act 1874](../act/public/1874/80-outlying-districts-sale-of-spirits-act-1870-orders-in-council-validation-act.md) | 1874 No 80 | 1 | 1874-08-31 |  |
 | [Outlying Districts Sale of Spirits Act 1874](../act/public/1874/79-outlying-districts-sale-of-spirits-act-1874.md) | 1874 No 79 | 1 | 1874-08-31 |  |
 | [Outram Electric Telegraph Station Reserve Act 1875](../act/public/1875/71-outram-electric-telegraph-station-reserve-act-1875.md) | 1875 No 71 | 1 | 1875-10-18 |  |
-| [Overseas Adoptions Order 1967](../secondary-legislation/pco-drafted/1967/68-overseas-adoptions-order-1967.md) | SR 1967/68 | 1 | 2025-09-18 |  |
+| [Overseas Adoptions Order 1967](../secondary-legislation/pco-drafted/1967/68-overseas-adoptions-order-1967.md) | SR 1967/68 | 2 | 2025-09-18 |  |
 | [Overseas Investment (Australia) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md) | SR 2013/4 | 1 | 2013-02-04 | yes |
 | [Overseas Investment (Build-to-rent and Similar Rental Developments) Amendment Act 2025](../act/public/2025/4-overseas-investment-build-to-rent-and-similar-rental-developments-amendment-act.md) | 2025 No 4 | 2 | 2025-02-24 | yes |
 | [Overseas Investment (Commencement of Permanent Call-in Regime) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/116-overseas-investment-commencement-of-permanent-call-in-regime-amendment.md) | LI 2021/116 | 1 | 2021-05-24 | yes |
@@ -495,7 +495,7 @@
 | [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025](../act/public/2025/81-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | 2025 No 81 | 2 | 2025-12-19 | yes |
 | [Overseas Investment (National Interest Test and Other Matters) Amendment Act 2025 Commencement Order 2026](../secondary-legislation/pco-drafted/2026/2-overseas-investment-national-interest-test-and-other-matters-amendment-act-2025.md) | SL 2026/2 | 1 | 2026-02-02 | yes |
 | [Overseas Investment (PACER Plus) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/47-overseas-investment-pacer-plus-amendment-regulations-2024.md) | SL 2024/47 | 1 | 2024-04-15 | yes |
-| [Overseas Investment (Transitional Matters) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) | LI 2020/117 | 1 | 2021-06-17 |  |
+| [Overseas Investment (Transitional Matters) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md) | LI 2020/117 | 2 | 2021-06-17 |  |
 | [Overseas Investment (Urgent Measures) Amendment Act 2020](../act/public/2020/21-overseas-investment-urgent-measures-amendment-act-2020.md) | 2020 No 21 | 3 | 2021-06-07 | yes |
 | [Overseas Investment (Urgent Measures) Amendment Act Commencement Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/130-overseas-investment-urgent-measures-amendment-act-commencement-order-no-2-2021.md) | LI 2021/130 | 1 | 2021-05-24 | yes |
 | [Overseas Investment (Urgent Measures) Amendment Act Commencement Order 2021](../secondary-legislation/pco-drafted/2021/8-overseas-investment-urgent-measures-amendment-act-commencement-order-2021.md) | LI 2021/8 | 1 | 2021-02-15 | yes |
@@ -506,12 +506,12 @@
 | [Overseas Investment Amendment Act 1986](../act/public/1986/62-overseas-investment-amendment-act-1986.md) | 1986 No 62 | 1 | 1986-08-14 |  |
 | [Overseas Investment Amendment Act 1995](../act/public/1995/50-overseas-investment-amendment-act-1995.md) | 1995 No 50 | 1 | 1995-08-17 |  |
 | [Overseas Investment Amendment Act 1998](../act/public/1998/11-overseas-investment-amendment-act-1998.md) | 1998 No 11 | 1 | 1998-03-27 |  |
-| [Overseas Investment Amendment Act 1998 Commencement Order 2001](../secondary-legislation/pco-drafted/2001/402-overseas-investment-amendment-act-1998-commencement-order-2001.md) | SR 2001/402 | 1 | 2008-11-06 |  |
+| [Overseas Investment Amendment Act 1998 Commencement Order 2001](../secondary-legislation/pco-drafted/2001/402-overseas-investment-amendment-act-1998-commencement-order-2001.md) | SR 2001/402 | 2 | 2008-11-06 |  |
 | [Overseas Investment Amendment Act 2018](../act/public/2018/25-overseas-investment-amendment-act-2018.md) | 2018 No 25 | 1 | 2018-08-22 | yes |
 | [Overseas Investment Amendment Act 2021](../act/public/2021/17-overseas-investment-amendment-act-2021.md) | 2021 No 17 | 2 | 2021-11-24 | yes |
 | [Overseas Investment Amendment Act 2021 Commencement Order (Benefit Test and Fisheries) 2021](../secondary-legislation/pco-drafted/2021/331-overseas-investment-amendment-act-2021-commencement-order-benefit-test-and.md) | LI 2021/331 | 1 | 2021-10-26 | yes |
-| [Overseas Investment Amendment Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/78-overseas-investment-amendment-act-commencement-order-1978.md) | SR 1978/78 | 1 | 2008-11-06 |  |
-| [Overseas Investment Amendment Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/293-overseas-investment-amendment-act-commencement-order-1995.md) | SR 1995/293 | 1 | 2008-11-06 |  |
+| [Overseas Investment Amendment Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/78-overseas-investment-amendment-act-commencement-order-1978.md) | SR 1978/78 | 2 | 2008-11-06 |  |
+| [Overseas Investment Amendment Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/293-overseas-investment-amendment-act-commencement-order-1995.md) | SR 1995/293 | 2 | 2008-11-06 |  |
 | [Overseas Investment Amendment Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/231-overseas-investment-amendment-regulations-no-2-2006.md) | SR 2006/231 | 1 | 2007-09-04 | yes |
 | [Overseas Investment Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/120-overseas-investment-amendment-regulations-no-2-2008.md) | SR 2008/120 | 1 | 2008-05-19 | yes |
 | [Overseas Investment Amendment Regulations (No 2) 2009](../secondary-legislation/pco-drafted/2009/210-overseas-investment-amendment-regulations-no-2-2009.md) | SR 2009/210 | 1 | 2009-08-03 | yes |
@@ -529,10 +529,10 @@
 | [Overseas Investment Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/170-overseas-investment-amendment-regulations-2021.md) | LI 2021/170 | 1 | 2021-06-28 | yes |
 | [Overseas Investment Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/154-overseas-investment-amendment-regulations-2023.md) | SL 2023/154 | 1 | 2023-06-26 | yes |
 | [Overseas Investment Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/3-overseas-investment-amendment-regulations-2026.md) | SL 2026/3 | 1 | 2026-02-02 | yes |
-| [Overseas Investment Exemption Notice (No 2) 1990](../secondary-legislation/pco-drafted/1990/203-overseas-investment-exemption-notice-no-2-1990.md) | SR 1990/203 | 1 | 2008-11-06 |  |
-| [Overseas Investment Exemption Notice 1988](../secondary-legislation/pco-drafted/1988/155-overseas-investment-exemption-notice-1988.md) | SR 1988/155 | 1 | 2008-11-06 |  |
-| [Overseas Investment Exemption Notice 1989](../secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) | SR 1989/57 | 1 | 2008-11-06 |  |
-| [Overseas Investment Exemption Notice 1990](../secondary-legislation/pco-drafted/1990/62-overseas-investment-exemption-notice-1990.md) | SR 1990/62 | 1 | 2008-11-06 |  |
+| [Overseas Investment Exemption Notice (No 2) 1990](../secondary-legislation/pco-drafted/1990/203-overseas-investment-exemption-notice-no-2-1990.md) | SR 1990/203 | 2 | 2008-11-06 |  |
+| [Overseas Investment Exemption Notice 1988](../secondary-legislation/pco-drafted/1988/155-overseas-investment-exemption-notice-1988.md) | SR 1988/155 | 2 | 2008-11-06 |  |
+| [Overseas Investment Exemption Notice 1989](../secondary-legislation/pco-drafted/1989/57-overseas-investment-exemption-notice-1989.md) | SR 1989/57 | 2 | 2008-11-06 |  |
+| [Overseas Investment Exemption Notice 1990](../secondary-legislation/pco-drafted/1990/62-overseas-investment-exemption-notice-1990.md) | SR 1990/62 | 2 | 2008-11-06 |  |
 | [Overseas Investment Regulations 2005](../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) | SR 2005/220 | 41 | 2026-10-20 | yes |
 | [Overseas Representatives Act 1942](../act/public/1942/1-overseas-representatives-act-1942.md) | 1942 No 1 | 1 | 1942-02-13 |  |
 | [Oversight of Oranga Tamariki System Act 2022](../act/public/2022/43-oversight-of-oranga-tamariki-system-act-2022.md) | 2022 No 43 | 6 | 2026-09-26 | yes |

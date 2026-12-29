@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3cb1db87168ccae3e3e4a677c7d74d2d53bf6a4b/secondary-legislation/pco-drafted/2008/410-cremation-amendment-regulations-2008.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c42cb3373a2f15355a2e202d65549e3680b3e2d/secondary-legislation/pco-drafted/2008/410-cremation-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (2)
 
-- 20 November 2008: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b26c4adf13629b892ed944bde9748df0291a8da2))
-- 25 January 2009: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2f7109cb379bafe40e71568e8fce1c8ef80c0a))
+- 20 November 2008: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4dfc65deb54399a3665d3ea131e8ecac42c9e1dd))
+- 25 January 2009: [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee387ce3778281afc6d59c4aceee89be6ce761f6))

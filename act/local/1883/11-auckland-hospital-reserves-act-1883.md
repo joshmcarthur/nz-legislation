@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Auckland Hospitals Acts Amendment Act 1905](../../../act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4a5fcded656f1bed9a6ee88dd5338779de9fa37/act/local/1883/11-auckland-hospital-reserves-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4a5fcded656f1bed9a6ee88dd5338779de9fa37) |  |
-| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d394800e4bbdacb7033345f47e2503f28a283d8/act/local/1883/11-auckland-hospital-reserves-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e77af4dd35bb816b6c9a8f4f7bbfd181599943e3..e0f2cfcaa0859c75e2e6fba88ed1ee39036f979d) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md)<br>[Auckland Hospitals Acts Amendment Act 1905](../../../act/local/1905/40-auckland-hospitals-acts-amendment-act-1905.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3748ab05aa3b012ba044edd43c3ab0bd1bf27a67/act/local/1883/11-auckland-hospital-reserves-act-1883.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3748ab05aa3b012ba044edd43c3ab0bd1bf27a67) |  |
+| 8 September 1883 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3148807d6b9ae11d938381e026b801764e71bef/act/local/1883/11-auckland-hospital-reserves-act-1883.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/88c71f230e4e63917b5bd104eaf61afc7e5c004a..3a9e8874a77f8f17621b33a0c655572be4a76541) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Public Buildings Act 1876](../../../act/public/1876/72-auckland-public-buildings-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4804f7c2afa86678038b0097f620760d3704184a))
+- 3 September 2007: [Auckland Public Buildings Act 1876](../../../act/public/1876/72-auckland-public-buildings-act-1876.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/093a5f0f32d70ad9f0be47ede1a918aa7adee569))

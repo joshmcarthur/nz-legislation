@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/da94a595a4bdc7d994a307d1b0d8a7ec66ac8650/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/da94a595a4bdc7d994a307d1b0d8a7ec66ac8650) |  |
-| 15 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/095a271dac0f7a31efea0a399e97e3a84af69032/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/685027d42d37ade5afea56ef69e6675c63a18919..e6675c6d78d24898b9c3fbb1d9cedf6afaed38c0) |
+| 1 August 2020 | [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/78ad1ff3ec50bc3c08c4634dd5ad626745f337ca/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78ad1ff3ec50bc3c08c4634dd5ad626745f337ca) |  |
+| 15 April 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a2d4c118e6a2ee501e3715979b48fb0d31743a/secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c9dfe0f604bddba164234312b3b5ab3cb73f503..d9b365e59548925c8346a52c65c5a189f6e2f91b) |
+
+## What this law changed (1)
+
+- 20 May 2019: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c01c1e5fca21d8c8ff59f2ae1137c4e4a825209f))

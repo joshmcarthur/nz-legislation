@@ -1,6 +1,6 @@
 # Land Valuation Proceedings Amendment Act 1970
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3974dae1abdb6d01437523d2e793ac3891e4d460/25-land-valuation-proceedings-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/25-land-valuation-proceedings-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/25/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2606ccbcb4550af977fc030628f458b6f8ef5e49/25-land-valuation-proceedings-amendment-act-1970.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1970/25-land-valuation-proceedings-amendment-act-1970.md) · [Official version](https://www.legislation.govt.nz/act/public/1970/25/en/latest/) · [All legislation](../../../README.md)
 
 **1970 No 25** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/965d04091e1b0ce9028030c32705188c789e59b5/act/public/1970/25-land-valuation-proceedings-amendment-act-1970.md) | first version |  |
+| 8 October 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8755e8acd3c50a90551559170a20a8a2350b9013/act/public/1970/25-land-valuation-proceedings-amendment-act-1970.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2002: [Land Valuation Proceedings Act 1948](../../../act/public/1948/50-land-valuation-court-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5003c5f986e7d0668f3426446a2b9bbaaa04ac72))
+- 1 January 2002: [Land Valuation Proceedings Act 1948](../../../act/public/1948/50-land-valuation-court-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc5bcea1013de18ba06def7abd2cdfead2daaf50))

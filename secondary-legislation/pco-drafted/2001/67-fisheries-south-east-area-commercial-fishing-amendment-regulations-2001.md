@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68f174ad37769c00dfdc36036970d6916654fe83/secondary-legislation/pco-drafted/2001/67-fisheries-south-east-area-commercial-fishing-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a9c79f4c829bce129afb5e583fdec53777680db/secondary-legislation/pco-drafted/2001/67-fisheries-south-east-area-commercial-fishing-amendment-regulations-2001.md) | first version |  |

@@ -1,11 +1,14 @@
 # Penal Institutions (Dunedin Prison) Notice 2004
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8a7e184a567c3fc2cc20e5d96da71937e2da4467/295-penal-institutions-dunedin-prison-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/295-penal-institutions-dunedin-prison-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/295/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e881c24ddc1c20de9e6a457f804a8777d99cc822/295-penal-institutions-dunedin-prison-notice-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/295-penal-institutions-dunedin-prison-notice-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/295/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2004/295** · Ended on 16 July 2010. Not on `main`
 
-## 1 version
+## 2 versions
+
+> There is no text between 8 September 2004 and 16 July 2010, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a7e184a567c3fc2cc20e5d96da71937e2da4467/295-penal-institutions-dunedin-prison-notice-2004.md) | first version |  |
+| 16 July 2010 | Penal Institutions (Dunedin Prison) Revocation Notice 2010 | [text](https://github.com/joshmcarthur/nz-legislation/blob/e881c24ddc1c20de9e6a457f804a8777d99cc822/295-penal-institutions-dunedin-prison-notice-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72cd6ca4926557358284ce32133e0411b26f6907) |  |
+| 8 September 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66ec0ee403da6d524ae3be4cb6a637e3d40c8653/secondary-legislation/pco-drafted/2004/295-penal-institutions-dunedin-prison-notice-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3f1bcda89855ead905eae998794bb5e1087ba25..e881c24ddc1c20de9e6a457f804a8777d99cc822) |

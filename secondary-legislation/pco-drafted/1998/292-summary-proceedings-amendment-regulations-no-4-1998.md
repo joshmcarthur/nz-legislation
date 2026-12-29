@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/348e662ecae796ae3ad0b768001ac5bb7dd3c86e/secondary-legislation/pco-drafted/1998/292-summary-proceedings-amendment-regulations-no-4-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8032e7c98a51d9704741bf671d6e6cb5a1fd139/secondary-legislation/pco-drafted/1998/292-summary-proceedings-amendment-regulations-no-4-1998.md) | first version |  |

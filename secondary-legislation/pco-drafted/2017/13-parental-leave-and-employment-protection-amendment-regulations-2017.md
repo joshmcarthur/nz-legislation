@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa63c9ce26502dbff50d38f65150bc20278b22bb/secondary-legislation/pco-drafted/2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da8d223762ff827447a6ccfedb483ab6dd166e47/secondary-legislation/pco-drafted/2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 17 March 2017: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc1e4cf0fa61a5f1488852ceae6e4e46c4f388c3))
+- 17 March 2017: [Parental Leave and Employment Protection Regulations 2016](../../../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/068996e9d6d6b2fda9d90987faae0a5a44a2df3c))

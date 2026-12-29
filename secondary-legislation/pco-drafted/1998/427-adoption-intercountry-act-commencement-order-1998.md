@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0230a78cbc74323d2949bd0aeadf89582e714bba/secondary-legislation/pco-drafted/1998/427-adoption-intercountry-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f52341890a5a2d81a0e19c27352a456e4e9723f4/secondary-legislation/pco-drafted/1998/427-adoption-intercountry-act-commencement-order-1998.md) | first version |  |

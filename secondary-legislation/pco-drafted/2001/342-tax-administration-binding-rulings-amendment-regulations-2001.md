@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6426b68221ac4f23d60f8f0f2d41442d4acf04b1/secondary-legislation/pco-drafted/2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70d4c4ad52d5d89ee3f394100571e6945a268fdc/secondary-legislation/pco-drafted/2001/342-tax-administration-binding-rulings-amendment-regulations-2001.md) | first version |  |

@@ -4,8 +4,9 @@
 
 **1978 No 7** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6fd9a28cb94d3228b17a818ce37974781ec6016/act/local/1978/7-dunedin-waterworks-extension-repeal-act-1978.md) | first version |  |
+| 26 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e18d18000a60cec5bc2cc8ed1dc1dc2ff67ff12a/act/local/1978/7-dunedin-waterworks-extension-repeal-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e18d18000a60cec5bc2cc8ed1dc1dc2ff67ff12a) |  |
+| 25 August 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/560a82aff607366275ce60ac1a7b302bfa51a475/act/local/1978/7-dunedin-waterworks-extension-repeal-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/87af5b7a81aa880eb177d2179d1f07bacba78f55..7b79835826b9fef4f1b6a1eb9d869a4c360e32a5) |

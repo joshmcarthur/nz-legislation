@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4fc4137e08f6a7186e29c2d98600c2bc4225164/secondary-legislation/pco-drafted/2006/268-resource-management-waitaki-catchment-water-allocation-board-dissolution-order.md) | first version |  |
+| 1 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ff233e268e0b312254138c11739f5a2c9b147b4/secondary-legislation/pco-drafted/2006/268-resource-management-waitaki-catchment-water-allocation-board-dissolution-order.md) | first version |  |

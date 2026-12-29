@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc2515e6a1f59afa021f103143b33fb6a34b2078/secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f2e61d25fa05043e443d085a6a4fb284d4a3167/secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 July 2020: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/86340987413b483416921635a4d26eaff118c80d))
+- 10 July 2020: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a67ee0231ad192775e6f86d313cd074ffa89012))

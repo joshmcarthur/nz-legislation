@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e98c7e57440ddd02bf6bbf1bfd032a673065e6b8/secondary-legislation/pco-drafted/2026/316-local-government-system-improvements-amendment-act-2026-commencement-order-2026.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc8b97f9ddbd42c2267a1b9a1f41b98010d8d483/secondary-legislation/pco-drafted/2026/316-local-government-system-improvements-amendment-act-2026-commencement-order-2026.md) | first version |  |

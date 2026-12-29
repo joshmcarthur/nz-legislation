@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2008eb27dd22f21fd3ea1c404ea6f56ac951dd2/secondary-legislation/pco-drafted/1991/255-airport-authorities-chatham-islands-airport-limited-order-1991.md) | first version |  |
+| 29 November 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e3d0b6b0472a981e187789f12757c0bc8058da2/secondary-legislation/pco-drafted/1991/255-airport-authorities-chatham-islands-airport-limited-order-1991.md) | first version |  |

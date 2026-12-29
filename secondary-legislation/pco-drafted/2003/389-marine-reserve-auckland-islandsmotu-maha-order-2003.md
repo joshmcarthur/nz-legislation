@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cc0c45b7537fb790abe1dfe081b7f9f5450b914/secondary-legislation/pco-drafted/2003/389-marine-reserve-auckland-islandsmotu-maha-order-2003.md) | first version |  |
+| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93ddc43584c67cc47a8f010cdb17fe91001a9a6b/secondary-legislation/pco-drafted/2003/389-marine-reserve-auckland-islandsmotu-maha-order-2003.md) | first version |  |

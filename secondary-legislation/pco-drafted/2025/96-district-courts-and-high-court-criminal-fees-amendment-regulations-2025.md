@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f91947acea7b2ae4bb69ad0ca48d06ac05bcb378/secondary-legislation/pco-drafted/2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c3d269d89be37707771df14e1f4bf65a6d9d8dc/secondary-legislation/pco-drafted/2025/96-district-courts-and-high-court-criminal-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 July 2025: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05baf51b27b1dc68fa9a7f09476d1a7fdad66538))
-- 1 July 2026: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22440603be4a7dad1617ef933dd45b0eb667796a))
+- 1 July 2025: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9bfc5e573f2fb234dcd2774144c4f4853f4fa145))
+- 1 July 2026: [District Courts and High Court (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6449e5cf9a542d387a68896e521ed1fffd99ed9a))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4de7b1d0928097274698344cb148675352192a1f/secondary-legislation/pco-drafted/2025/116-maori-land-court-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f4cdf0a0023f5e4f23a7585efee53294a50cbf1/secondary-legislation/pco-drafted/2025/116-maori-land-court-fees-amendment-regulations-2025.md) | first version |  |

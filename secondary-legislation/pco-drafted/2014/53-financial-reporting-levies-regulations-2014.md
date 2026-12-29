@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2017 | [Financial Reporting (Levies) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/142-financial-reporting-levies-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba46028be822b242ddf6e64de8aeeefa13e7db03/secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba46028be822b242ddf6e64de8aeeefa13e7db03) |  |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a3fd495fe54d5983e9305dcbcaa399b602ca90/secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbed1fd281cd5bfb9b0366d67504818380007e30..b9667f856e4775ce741be860ab326ae0374ad8a4) |
+| 1 July 2017 | [Financial Reporting (Levies) Amendment Regulations 2017](../../../secondary-legislation/pco-drafted/2017/142-financial-reporting-levies-amendment-regulations-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4ec1cda763ea251387c8ff89136639507d483fd/secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4ec1cda763ea251387c8ff89136639507d483fd) |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d34d6592b0eb322f864c5df6399362911f18500/secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ebb6c76651b640a3560e9e9f700a2600ef4fd54..5c21f5e298ac33f534685b0b6e2e91290b1a7e22) |
+
+## What this law changed (1)
+
+- 1 April 2014: [Financial Reporting (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/643dcb591565b588106276865042173a4920bb2e))

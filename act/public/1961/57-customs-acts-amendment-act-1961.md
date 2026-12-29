@@ -1,6 +1,6 @@
 # Customs Acts Amendment Act 1961
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc79b90eea2e8b4a9397a7e1b417530292aefb0b/57-customs-acts-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/57-customs-acts-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3cbc592307f86f8539246c8a50d0508e828dd635/57-customs-acts-amendment-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/57-customs-acts-amendment-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/57/en/latest/) · [All legislation](../../../README.md)
 
 **1961 No 57** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/645e9f8d6347449397e3be2186d867ee0a8794f1/act/public/1961/57-customs-acts-amendment-act-1961.md) | first version |  |
+| 10 November 1961 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44655be6141216f754817dc02e4c28892b5a9f84/act/public/1961/57-customs-acts-amendment-act-1961.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 October 1986: [Finance Act 1954](../../../act/public/1954/90-finance-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fd474b88b87b0840b91133f04b9ce60c2ce11c9))

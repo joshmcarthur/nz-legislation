@@ -10,12 +10,17 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee9ac664f0effa1b4e302faa54d3434d0561d6e0/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ee9ac664f0effa1b4e302faa54d3434d0561d6e0) |  |
-| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d0d03cc36cf72685ce08426a34e35ee432ef96d/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9f9c8ffaaab2d0861ce46dd70af806510c09ed8c..162002969f6ba9813e74c9215a4485606aa44149) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52a7c8bbf9f024d418c899dbf73ac8299d27810f/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52a7c8bbf9f024d418c899dbf73ac8299d27810f) |  |
+| 30 June 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b2261336c2881fd57d474625b14af9240fd04d/act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19c87cdf27866dc1ba94b06765515e27349d8ed0..9cff291808c8f0a28260da6b1b62ed9f1a07f9e7) |
 
-## What this law changed (4)
+## What this law changed (9)
 
-- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d41894c4ebd51b56c1675b3b84568ab7be19a29))
-- 1 July 2007: [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aadab81410eb0967e13d8d305354436d7aafe675))
-- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44cd2b89d200c07e8b9e84dd937b0dbb1f936a94))
-- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cdf8644b1064bb1e667cacbd19bfa5c495b6021))
+- 1 July 2006: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a799187650ece653db54afa1ae334f12066fa9b))
+- 1 July 2007: [Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb665e60362599239836d14af99d123f4aa61909))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc6efe08cdc54ea1e63a8b3a1104f5860c7e3b27))
+- 3 September 2007: [Housing Corporation Act 1974](../../../act/public/1974/19-housing-corporation-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60745c8820764b2873fa91d8e6836ceba2fd2d0a))
+- 3 September 2007: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d3cae2a26fc6779e70240a41f943bc1e2d2632b))
+- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfda4d4bb193351c2f3a635785607feda1dda2dd))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
+- 3 September 2007: [Legal Services Act 2000](../../../act/public/2000/42-legal-services-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92baf33e62f34e1ee6c1af4eff1717ec68cee7b0))
+- 3 September 2007: [Housing Corporation Amendment Act 2001](../../../act/public/2001/37-housing-corporation-amendment-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f465b2e0674fa55d2edf1e5b204c1249f6d90bcc))

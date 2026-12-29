@@ -8,12 +8,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58574431883b023a2f6b0c243cfed6e2abdb82d6/act/public/2018/53-employment-relations-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/58574431883b023a2f6b0c243cfed6e2abdb82d6) |  |
-| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f613ab24b40894ef854a25301063402057c006c2/act/public/2018/53-employment-relations-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2ce63289bb8781e2f024416588d570f7767a1d6a..5edb1245a74b63eb3cdd38384012e74dc74c5f42) |
+| 11 December 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a91e8c9987be504a50ca823a76991ba7cebf69/act/public/2018/53-employment-relations-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/12a91e8c9987be504a50ca823a76991ba7cebf69) |  |
+| 11 December 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ae2967a753bb21acbc9a2f475638ec7feb09344/act/public/2018/53-employment-relations-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/98fa576e5faab0c28f50cbf964614f69a5fb36a6..f946b4de350a87df6f8d1c8bb3b09e7920548684) |
 
 ## What this law changed (4)
 
-- 12 December 2018: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367768f6e519d34046f0d392e0605c0709034c9f))
-- 12 December 2018: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe5263c6de9882a82599b299fa555d2fda0ee064))
-- 6 May 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82cf7801706acad78c7e00b3a4a534f7bff14072))
-- 11 June 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dca4bc4a9b884734ceb923f2547b12778bf6581e))
+- 12 December 2018: [Wages Protection Act 1983](../../../act/public/1983/143-wages-protection-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c38bfe38a7c4f0ccfc7a7f0b8e8a2ad976d20a3c))
+- 12 December 2018: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dee4b70ab897bb06fa8dce6d22a80c5bc89c7f5a))
+- 6 May 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e2e6841c1f6332ba1b9e9ec2a30156d4da6bc23))
+- 11 June 2019: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0950209ac03a1f5fc060805258aa2f56a525fd65))

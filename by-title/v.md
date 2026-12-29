@@ -11,7 +11,7 @@
 | [Vagrant Act 1866 Amendment Act 1882](../act/public/1882/9-vagrant-act-1866-amendment-act-1882.md) | 1882 No 9 | 1 | 1882-08-07 |  |
 | [Validation Court Empowering Act 1908](../act/public/1908/256-validation-court-empowering-act-1908.md) | 1908 No 256 | 1 | 1908-10-10 |  |
 | [Valpy Crown Grant Boundary Definition Act 1890](../act/local/1890/20-valpy-crown-grant-boundary-definition-act-1890.md) | 1890 No 20 | 1 | 1890-09-10 |  |
-| [Valuation Department (Restructuring) Act 1998](../act/public/1998/70-valuation-department-restructuring-act-1998.md) | 1998 No 70 | 1 | 2005-01-25 | yes |
+| [Valuation Department (Restructuring) Act 1998](../act/public/1998/70-valuation-department-restructuring-act-1998.md) | 1998 No 70 | 2 | 2005-01-25 | yes |
 | [Valuation Equalisation Act 1957](../act/public/1957/17-valuation-equalisation-act-1957.md) | 1957 No 17 | 1 | 1957-10-04 |  |
 | [Valuation of Land Act 1908](../act/public/1908/203-valuation-of-land-act-1908.md) | 1908 No 203 | 1 | 1908-08-04 |  |
 | [Valuation of Land Act 1925](../act/public/1925/31-valuation-of-land-act-1925.md) | 1925 No 31 | 1 | 1925-10-01 |  |
@@ -67,38 +67,38 @@
 | [Vegetables Levy Amendment Act 1980](../act/public/1981/151-vegetables-levy-amendment-act-1980.md) | 1981 No 151 | 1 | 1981-01-13 |  |
 | [Vegetables Levy Amendment Act 1981](../act/public/1981/103-vegetables-levy-amendment-act-1981.md) | 1981 No 103 | 1 | 1981-10-22 |  |
 | [Vegetables Levy Extension Order 1979](../secondary-legislation/pco-drafted/1979/90-vegetables-levy-extension-order-1979.md) | SR 1979/90 | 1 | 2008-11-06 |  |
-| [Vegetables Levy Extension Order 1987](../secondary-legislation/pco-drafted/1987/240-vegetables-levy-extension-order-1987.md) | SR 1987/240 | 1 | 2011-05-12 |  |
-| [Vegetables Levy Regulations 1958](../secondary-legislation/pco-drafted/1958/19-vegetables-levy-regulations-1958.md) | SR 1958/19 | 1 | 2008-11-06 |  |
-| [Venereal Diseases Regulations 1982](../secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md) | SR 1982/215 | 1 | 2017-01-04 |  |
+| [Vegetables Levy Extension Order 1987](../secondary-legislation/pco-drafted/1987/240-vegetables-levy-extension-order-1987.md) | SR 1987/240 | 2 | 2011-05-12 |  |
+| [Vegetables Levy Regulations 1958](../secondary-legislation/pco-drafted/1958/19-vegetables-levy-regulations-1958.md) | SR 1958/19 | 2 | 2008-11-06 |  |
+| [Venereal Diseases Regulations 1982](../secondary-legislation/pco-drafted/1982/215-venereal-diseases-regulations-1982.md) | SR 1982/215 | 2 | 2017-01-04 |  |
 | [Venture Capital Fund Act 2019](../act/public/2019/76-venture-capital-fund-act-2019.md) | 2019 No 76 | 2 | 2025-11-27 | yes |
-| [Veterans' Affairs Act 1999](../act/public/1999/76-veterans-affairs-act-1999.md) | 1999 No 76 | 1 | 2014-12-07 |  |
-| [Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015](../secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) | LI 2015/51 | 1 | 2015-12-07 |  |
+| [Veterans' Affairs Act 1999](../act/public/1999/76-veterans-affairs-act-1999.md) | 1999 No 76 | 3 | 2014-12-07 |  |
+| [Veterans' Support (Rates of War Pensions Act 1954 Allowances) Order 2015](../secondary-legislation/pco-drafted/2015/51-veterans-support-rates-of-war-pensions-act-1954-allowances-order-2015.md) | LI 2015/51 | 2 | 2015-12-07 |  |
 | [Veterans' Support (Treatment Providers) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/169-veterans-support-treatment-providers-amendment-regulations-2025.md) | SL 2025/169 | 1 | 2025-08-04 | yes |
 | [Veterans' Support Act 2014](../act/public/2014/56-veterans-support-act-2014.md) | 2014 No 56 | 32 | 2026-11-02 | yes |
 | [Veterans' Support Amendment Act 2019](../act/public/2019/31-veterans-support-amendment-act-2019.md) | 2019 No 31 | 1 | 2019-06-24 | yes |
-| [Veterans' Support Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/240-veterans-support-amendment-regulations-no-2-2015.md) | LI 2015/240 | 1 | 2017-04-01 |  |
-| [Veterans' Support Amendment Regulations (No 2) 2016](../secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) | LI 2016/56 | 1 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/240-veterans-support-amendment-regulations-no-2-2015.md) | LI 2015/240 | 2 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 2) 2016](../secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) | LI 2016/56 | 2 | 2017-04-01 |  |
 | [Veterans' Support Amendment Regulations (No 2) 2017](../secondary-legislation/pco-drafted/2017/87-veterans-support-amendment-regulations-no-2-2017.md) | LI 2017/87 | 1 | 2017-05-08 | yes |
 | [Veterans' Support Amendment Regulations (No 2) 2018](../secondary-legislation/pco-drafted/2018/95-veterans-support-amendment-regulations-no-2-2018.md) | LI 2018/95 | 1 | 2018-05-28 | yes |
 | [Veterans' Support Amendment Regulations (No 2) 2019](../secondary-legislation/pco-drafted/2019/73-veterans-support-amendment-regulations-no-2-2019.md) | LI 2019/73 | 1 | 2019-04-08 | yes |
-| [Veterans' Support Amendment Regulations (No 3) 2015](../secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) | LI 2015/251 | 1 | 2017-04-01 |  |
-| [Veterans' Support Amendment Regulations (No 3) 2016](../secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) | LI 2016/115 | 1 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 3) 2015](../secondary-legislation/pco-drafted/2015/251-veterans-support-amendment-regulations-no-3-2015.md) | LI 2015/251 | 2 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 3) 2016](../secondary-legislation/pco-drafted/2016/115-veterans-support-amendment-regulations-no-3-2016.md) | LI 2016/115 | 2 | 2017-04-01 |  |
 | [Veterans' Support Amendment Regulations (No 3) 2017](../secondary-legislation/pco-drafted/2017/179-veterans-support-amendment-regulations-no-3-2017.md) | LI 2017/179 | 1 | 2017-07-31 | yes |
 | [Veterans' Support Amendment Regulations (No 3) 2019](../secondary-legislation/pco-drafted/2019/173-veterans-support-amendment-regulations-no-3-2019.md) | LI 2019/173 | 1 | 2019-07-29 | yes |
 | [Veterans' Support Amendment Regulations (No 3) 2021](../secondary-legislation/pco-drafted/2021/106-veterans-support-amendment-regulations-no-3-2021.md) | LI 2021/106 | 1 | 2021-05-10 | yes |
 | [Veterans' Support Amendment Regulations (No 3) 2024](../secondary-legislation/pco-drafted/2024/213-veterans-support-amendment-regulations-no-3-2024.md) | SL 2024/213 | 1 | 2024-09-30 | yes |
 | [Veterans' Support Amendment Regulations (No 3) 2025](../secondary-legislation/pco-drafted/2025/217-veterans-support-amendment-regulations-no-3-2025.md) | SL 2025/217 | 1 | 2025-09-22 | yes |
 | [Veterans' Support Amendment Regulations (No 3) 2026](../secondary-legislation/pco-drafted/2026/268-veterans-support-amendment-regulations-no-3-2026.md) | SL 2026/268 | 1 | 2026-09-07 | yes |
-| [Veterans' Support Amendment Regulations (No 4) 2016](../secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) | LI 2016/181 | 1 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 4) 2016](../secondary-legislation/pco-drafted/2016/181-veterans-support-amendment-regulations-no-4-2016.md) | LI 2016/181 | 2 | 2017-04-01 |  |
 | [Veterans' Support Amendment Regulations (No 4) 2017](../secondary-legislation/pco-drafted/2017/310-veterans-support-amendment-regulations-no-4-2017.md) | LI 2017/310 | 1 | 2017-12-18 | yes |
 | [Veterans' Support Amendment Regulations (No 4) 2019](../secondary-legislation/pco-drafted/2019/312-veterans-support-amendment-regulations-no-4-2019.md) | LI 2019/312 | 1 | 2019-12-09 | yes |
 | [Veterans' Support Amendment Regulations (No 4) 2021](../secondary-legislation/pco-drafted/2021/181-veterans-support-amendment-regulations-no-4-2021.md) | LI 2021/181 | 1 | 2021-07-05 | yes |
 | [Veterans' Support Amendment Regulations (No 4) 2022](../secondary-legislation/pco-drafted/2022/329-veterans-support-amendment-regulations-no-4-2022.md) | SL 2022/329 | 1 | 2022-12-12 | yes |
-| [Veterans' Support Amendment Regulations (No 5) 2016](../secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) | LI 2016/263 | 1 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations (No 5) 2016](../secondary-legislation/pco-drafted/2016/263-veterans-support-amendment-regulations-no-5-2016.md) | LI 2016/263 | 2 | 2017-04-01 |  |
 | [Veterans' Support Amendment Regulations (No 5) 2021](../secondary-legislation/pco-drafted/2021/260-veterans-support-amendment-regulations-no-5-2021.md) | LI 2021/260 | 1 | 2021-09-13 | yes |
-| [Veterans' Support Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) | LI 2015/50 | 1 | 2017-04-01 |  |
-| [Veterans' Support Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) | LI 2016/32 | 1 | 2017-04-01 |  |
-| [Veterans' Support Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) | LI 2017/37 | 1 | 2017-05-02 |  |
+| [Veterans' Support Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) | LI 2015/50 | 2 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) | LI 2016/32 | 2 | 2017-04-01 |  |
+| [Veterans' Support Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/37-veterans-support-amendment-regulations-2017.md) | LI 2017/37 | 2 | 2017-05-02 |  |
 | [Veterans' Support Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/28-veterans-support-amendment-regulations-2018.md) | LI 2018/28 | 1 | 2018-02-26 | yes |
 | [Veterans' Support Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/44-veterans-support-amendment-regulations-2019.md) | LI 2019/44 | 1 | 2019-02-25 | yes |
 | [Veterans' Support Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/26-veterans-support-amendment-regulations-2020.md) | LI 2020/26 | 1 | 2020-02-24 | yes |
@@ -172,7 +172,7 @@
 | [Victoria University of Wellington Amendment Act 1977](../act/public/1977/39-victoria-university-of-wellington-amendment-act-1977.md) | 1977 No 39 | 1 | 1977-10-12 |  |
 | [Victoria University of Wellington Amendment Act 1978](../act/public/1978/134-victoria-university-of-wellington-amendment-act-1978.md) | 1978 No 134 | 1 | 1978-10-20 |  |
 | [Victoria University of Wellington Amendment Act 1987](../act/public/1987/163-victoria-university-of-wellington-amendment-act-1987.md) | 1987 No 163 | 1 | 1987-07-10 |  |
-| [Victory Park Act 1919](../act/local/1919/4-victory-park-act-1919.md) | 1919 No 4 | 1 | 2008-08-30 |  |
+| [Victory Park Act 1919](../act/local/1919/4-victory-park-act-1919.md) | 1919 No 4 | 3 | 2008-08-30 |  |
 | [Video Camera Surveillance (Temporary Measures) Act 2011](../act/public/2011/97-video-camera-surveillance-temporary-measures-act-2011.md) | 2011 No 97 | 1 | 2011-10-17 | yes |
 | [Video Recordings Act 1987](../act/public/1987/85-video-recordings-act-1987.md) | 1987 No 85 | 1 | 1987-06-03 |  |
 | [Video Recordings Amendment Act 1990](../act/public/1990/59-video-recordings-amendment-act-1990.md) | 1990 No 59 | 1 | 1990-07-03 |  |
@@ -214,7 +214,7 @@
 | [Volunteers Employment Protection Amendment Act 2007](../act/public/2007/86-volunteers-employment-protection-amendment-act-2007.md) | 2007 No 86 | 1 | 2007-11-05 | yes |
 | [Volunteers Land Act 1865 Amendment Act 1873](../act/public/1873/64-volunteers-land-act-1865-amendment-act-1873.md) | 1873 No 64 | 1 | 1873-10-02 |  |
 | [Volunteers Land Act Amendment Act 1867](../act/public/1867/65-volunteers-land-act-amendment-act-1867.md) | 1867 No 65 | 1 | 1867-10-10 |  |
-| [Vulnerable Children (Children's Agencies) Order 2017](../secondary-legislation/pco-drafted/2017/202-vulnerable-children-childrens-agencies-order-2017.md) | LI 2017/202 | 1 | 2018-12-21 |  |
+| [Vulnerable Children (Children's Agencies) Order 2017](../secondary-legislation/pco-drafted/2017/202-vulnerable-children-childrens-agencies-order-2017.md) | LI 2017/202 | 3 | 2018-12-21 |  |
 | [Vulnerable Children (Children’s Worker Safety Checking—Indecency Offence) Amendment Act 2015](../act/public/2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md) | 2015 No 46 | 1 | 2015-04-09 | yes |
 | [Vulnerable Children (Regulated Services) Regulations 2018](../secondary-legislation/pco-drafted/2018/45-vulnerable-children-regulated-services-regulations-2018.md) | LI 2018/45 | 1 | 2018-03-26 | yes |
 | [Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016](../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md) | LI 2016/164 | 1 | 2016-07-11 | yes |

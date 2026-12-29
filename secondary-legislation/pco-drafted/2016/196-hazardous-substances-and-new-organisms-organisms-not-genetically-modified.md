@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2016 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f671b9dc9d9a4464df8d95873bc8e3c648649457/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f671b9dc9d9a4464df8d95873bc8e3c648649457) |  |
-| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b12c482c8129f0e0a2446ce13eab9b969add114/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e01edd92d1c5e8543cf3279803591b387287fb5d..20bf9689756610524c356eb8694773144ba5af2d) |
+| 29 August 2016 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed2f3e8386bf615690410e4020a4d0a0581fd31c/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed2f3e8386bf615690410e4020a4d0a0581fd31c) |  |
+| 29 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4370268c36931a8de33501bb4f8257b5f5cfdb5/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2186e79e45dbfe1939ee42adf4c084939cd2550b..b1a090711614a4faa73cca2522f29af37e4cc936) |
 
 ## What this law changed (1)
 
-- 29 September 2016: [Hazardous Substances and New Organisms (Organisms Not Genetically Modified) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/219-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36dd7631acbe1abdf727b1a574b4a65e2be9b57c))
+- 29 September 2016: [Hazardous Substances and New Organisms (Organisms Not Genetically Modified) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/219-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/889a66501e51f24533073155d4003593345a1443))

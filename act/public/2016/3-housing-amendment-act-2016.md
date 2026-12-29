@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/115757410191769d0753971e86362f9941c58d77/act/public/2016/3-housing-amendment-act-2016.md) | first version |  |
+| 24 February 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09e65b33adda13d0f9de46b8f21c72356dafa4a8/act/public/2016/3-housing-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2016: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8697acbea65441673c5396d47593a290484fa02c))
+- 25 February 2016: [Housing Act 1955](../../../act/public/1955/51-housing-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c9f4fd2cb0609d4a1536d403cfd9c54a3be92e9))

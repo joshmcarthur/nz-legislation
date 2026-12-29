@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c8a4cc766928e84429d26ca821e92e9afbe32e0/secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md) | first version |  |
+| 26 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d04847f4bf17a9e13659144b126bf89f67755a98/secondary-legislation/pco-drafted/2010/212-public-finance-health-benefits-limited-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f7fa5360cb5c0e6ee1cd78469d0782f8c6119cc))
+- 30 July 2010: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0ebae7d2c80262cdd1f96b655a8c078149533fd))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ecc4094ec214c8ab6887a12bc2345cce1b41b56/secondary-legislation/pco-drafted/2024/65-lawyers-and-conveyancers-act-lawyers-kings-counsel-amendment-regulations-2024.md) | first version |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05e171a347eaec87110c0cf78ae6a1ac2b2da21f/secondary-legislation/pco-drafted/2024/65-lawyers-and-conveyancers-act-lawyers-kings-counsel-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 June 2024: [Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97fc65f2633a76789e7de9bca115798431b16d96))
+- 14 June 2024: [Lawyers and Conveyancers Act (Lawyers: King's Counsel) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/416-lawyers-and-conveyancers-act-lawyers-queens-counsel-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67011ee072c9ae99eb011b3291bb178b91e5512e))

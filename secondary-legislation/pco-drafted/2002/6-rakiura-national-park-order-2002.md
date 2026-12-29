@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/779f045ab9facd17dc930ce735b6599d85288507/secondary-legislation/pco-drafted/2002/6-rakiura-national-park-order-2002.md) | first version |  |
+| 1 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/847560621449a97c45c52aacdc953721fa816ded/secondary-legislation/pco-drafted/2002/6-rakiura-national-park-order-2002.md) | first version |  |

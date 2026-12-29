@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae584a4d42dfa9d0e5ff9f7ec8d99b3e130ddacf/act/public/1971/96-diplomatic-privileges-and-immunities-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae584a4d42dfa9d0e5ff9f7ec8d99b3e130ddacf) |  |
-| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/666240875382350b00d92a2b156c4bd87e76389b/act/public/1971/96-diplomatic-privileges-and-immunities-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6915d45df96ef0be25c16975c3b83f27a091ff03..f44e2b5dabaa6415d20ea75655db0c65108480b8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8526a518b34befa35ce1f03bd62d340b5c4597e8/act/public/1971/96-diplomatic-privileges-and-immunities-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8526a518b34befa35ce1f03bd62d340b5c4597e8) |  |
+| 8 December 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9050236809674231154af0317d0066f267ac43b8/act/public/1971/96-diplomatic-privileges-and-immunities-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0511c702e0b7e9ae6e6b7791dfda78c141f3a64..871709f9b5976f8f7e40ea6a9947bf8de12537ab) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9131ac5722513fd8df0cd51c683bc0f5c4dfb574))
+- 25 January 2005: [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d123cc5dc037d8a6ceb79537c62f237594509ac6))

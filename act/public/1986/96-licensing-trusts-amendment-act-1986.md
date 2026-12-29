@@ -1,6 +1,6 @@
 # Licensing Trusts Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f8f5922bb4fef9506b733e593582738f0ab74c81/96-licensing-trusts-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/96-licensing-trusts-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/96/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d167262cee6cdffeb5fb2c4104f705051a34907/96-licensing-trusts-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/96-licensing-trusts-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/96/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 96** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2987280ffa9ad8949229b5fcc304144e54eee9f3/act/public/1986/96-licensing-trusts-amendment-act-1986.md) | first version |  |
+| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ce4f8e8855d4b763750a8a09376ca03e2b11b56d/act/public/1986/96-licensing-trusts-amendment-act-1986.md) | first version |  |

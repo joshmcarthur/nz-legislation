@@ -1,6 +1,6 @@
 # Life Insurance Amendment Act 1958
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1984aab0fd4c0bd489fc6b285f0edaca465fbebf/77-life-insurance-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/77-life-insurance-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/16d1397101c0f93bb7f170139a55050a46f24dc6/77-life-insurance-amendment-act-1958.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1958/77-life-insurance-amendment-act-1958.md) · [Official version](https://www.legislation.govt.nz/act/public/1958/77/en/latest/) · [All legislation](../../../README.md)
 
 **1958 No 77** · Repealed. Not on `main`
 
@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dac4b299ef791f7e3832715805da63430e62bcda/act/public/1958/77-life-insurance-amendment-act-1958.md) | first version |  |
+| 2 October 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2fc860413a0e6684921938990dd104461cd1d0e2/act/public/1958/77-life-insurance-amendment-act-1958.md) | first version |  |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/114a04a0474f925cd1bb509a534d8471b1da8ebf))
-- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73db0b0c16a5c0acbdf8e4f8c5ea098ee9ffb9b9))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e02d2c856b80717c87d2962b9e99080a4900946))
+- 3 September 2007: [Life Insurance Amendment Act 1920](../../../act/public/1920/84-life-insurance-amendment-act-1920.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efbbfda8cebbb72d04d8239e02afefd0ff03f6d0))

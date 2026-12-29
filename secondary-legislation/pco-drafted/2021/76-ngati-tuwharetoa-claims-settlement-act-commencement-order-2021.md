@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22206dfcace423b421c0e1cc2c35684c53ab171c/secondary-legislation/pco-drafted/2021/76-ngati-tuwharetoa-claims-settlement-act-commencement-order-2021.md) | first version |  |
+| 19 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2f05c4ff4f768cd9312c0b321ba827a2f91d891/secondary-legislation/pco-drafted/2021/76-ngati-tuwharetoa-claims-settlement-act-commencement-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 April 2021: [Ngāti Tūwharetoa Claims Settlement Act 2018](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ab61f6506f1ebe3f396876c99829a200c902b98))
+- 26 April 2021: [Ngāti Tūwharetoa Claims Settlement Act 2018](../../../act/public/2018/55-ngati-tuwharetoa-claims-settlement-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb6057b6f4f1f1a062e1085e1ce287bf4e8450a4))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e2ad0d9bbe6ef503b2e6215aa80e5f229538a52/secondary-legislation/pco-drafted/2003/368-diplomatic-privileges-oiv-order-2003.md) | first version |  |
+| 19 December 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f757876c2a7dc2e6143588edc7561091f85c4759/secondary-legislation/pco-drafted/2003/368-diplomatic-privileges-oiv-order-2003.md) | first version |  |

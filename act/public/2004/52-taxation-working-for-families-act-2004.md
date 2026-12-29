@@ -10,11 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7105cbd53a1589fd3cb03fb1d9e9e3059302f9df/act/public/2004/52-taxation-working-for-families-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7105cbd53a1589fd3cb03fb1d9e9e3059302f9df) |  |
-| 3 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/efcb36a30ae4bd78648f087c1847291ac3673be5/act/public/2004/52-taxation-working-for-families-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/44a85205d053c476841e44990822c40e50b7774f..6c05b6992539bd7707cc41c3bddd714e7269fcc2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ac6a0dbb1069669c09bf06f4573f94621f3cde0/act/public/2004/52-taxation-working-for-families-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ac6a0dbb1069669c09bf06f4573f94621f3cde0) |  |
+| 3 June 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c980199929d95d4bae054e3991b4c5379fe585cb/act/public/2004/52-taxation-working-for-families-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9808d646c344f0e71cb5989782ad8926f4fbb000..2dfa26934b03b4642870d55fc834ebe0ee243345) |
 
-## What this law changed (3)
+## What this law changed (6)
 
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))
-- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cdf8644b1064bb1e667cacbd19bfa5c495b6021))
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfeb270d02bf05d65d57aa998008e31360434ef))
+- 3 September 2007: [Public and Community Housing Management Act 1992](../../../act/public/1992/76-housing-restructuring-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfda4d4bb193351c2f3a635785607feda1dda2dd))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))

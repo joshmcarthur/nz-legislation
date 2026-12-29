@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d813f6b3e226b5470a4e12f175168e378f00d26c/secondary-legislation/pco-drafted/2025/117-immigration-and-protection-tribunal-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d4be0a044af77674af9d854718ddab5a6c1acc2/secondary-legislation/pco-drafted/2025/117-immigration-and-protection-tribunal-amendment-regulations-2025.md) | first version |  |

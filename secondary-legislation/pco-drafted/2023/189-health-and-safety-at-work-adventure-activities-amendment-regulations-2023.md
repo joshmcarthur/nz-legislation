@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9753e4269966d91b3ec17d0163ff284a5273fb04/secondary-legislation/pco-drafted/2023/189-health-and-safety-at-work-adventure-activities-amendment-regulations-2023.md) | first version |  |
+| 11 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0f8c0935398a14b0f801ad443588c7759698be0/secondary-legislation/pco-drafted/2023/189-health-and-safety-at-work-adventure-activities-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2024: [Health and Safety at Work (Adventure Activities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80eaa6ffb3a76aaf1b27ce98e068265455849883))
+- 1 April 2024: [Health and Safety at Work (Adventure Activities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/19-health-and-safety-at-work-adventure-activities-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7dce241925eff2559fb31fd4e2092064e7277ead))

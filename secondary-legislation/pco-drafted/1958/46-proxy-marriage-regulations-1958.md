@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0f06a842a2bd1300d3fb1995cc941fe1f0722e9/secondary-legislation/pco-drafted/1958/46-proxy-marriage-regulations-1958.md) | first version |  |
+| 1 October 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/88a98a38ce386793c5f72d1fb7dbd0ae3d8e744c/secondary-legislation/pco-drafted/1958/46-proxy-marriage-regulations-1958.md) | first version |  |

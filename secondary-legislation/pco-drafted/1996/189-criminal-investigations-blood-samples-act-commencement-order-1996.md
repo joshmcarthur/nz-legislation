@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14862bde0d5c7d324b325169aed4ac3375e9678d/secondary-legislation/pco-drafted/1996/189-criminal-investigations-blood-samples-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8afdce14fcc8af6ff6e8cd933504c5d81ce69eb1/secondary-legislation/pco-drafted/1996/189-criminal-investigations-blood-samples-act-commencement-order-1996.md) | first version |  |

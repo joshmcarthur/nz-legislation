@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a31f2dc1da89c8449046fcf39b243969e175f89/act/public/2019/37-residential-tenancies-amendment-act-2019.md) | first version |  |
+| 30 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/327ec2b2f5978c635f1d6aabadf0304806121208/act/public/2019/37-residential-tenancies-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (4)
 
-- 31 July 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03b3c29a72d921b6802c16f88998845a09f491f5))
-- 27 August 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaf351ec9840a71962c4da51d50c564c8bfeb36f))
-- 27 August 2019: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f79a5ae691b210f780e5bb668d85cb4adb00dac9))
-- 30 January 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b09e228987776a7d3a6f7e1905449c0654d93f97))
+- 31 July 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6571632514d5417ad39b31746272dad00233b5e))
+- 27 August 2019: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7726afaaec6c88e940f6e4d9a716d25d8033f9d))
+- 27 August 2019: [Unit Titles Act 2010](../../../act/public/2010/22-unit-titles-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e145ae7027c13788109080cc9b2647ad94e32cf))
+- 30 January 2021: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62b0b847c2dbddbbfcac535fce39cca1715d39bb))

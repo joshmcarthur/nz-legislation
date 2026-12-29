@@ -1,6 +1,6 @@
 # Magistrates' Courts Amendment Act 1956
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e9f59380404c89d1b9f37112a53e633f9fde9c8/84-magistrates-courts-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/84-magistrates-courts-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a925f4b98f367e704ee7a3cc0a3cbcc46f0711b7/84-magistrates-courts-amendment-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/84-magistrates-courts-amendment-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/84/en/latest/) · [All legislation](../../../README.md)
 
 **1956 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25849de424a9132f8b838058622d1dff1af56a64/act/public/1956/84-magistrates-courts-amendment-act-1956.md) | first version |  |
+| 26 October 1956 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab21b7f16c24fd6b3de93f26074e5b3bd99bb5e/act/public/1956/84-magistrates-courts-amendment-act-1956.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 October 1986: [Finance Act 1954](../../../act/public/1954/90-finance-act-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fd474b88b87b0840b91133f04b9ce60c2ce11c9))

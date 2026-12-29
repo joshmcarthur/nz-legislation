@@ -6,9 +6,9 @@
 | --- | --- | --- | --- | --- |
 | [Iceland (Extradition: New Zealand) Order in Council 1940](../secondary-legislation/pco-drafted/1940/69-iceland-extradition-new-zealand-order-in-council-1940.md) | SR 1940/69 | 1 | 1940-04-19 | yes |
 | [Identity Information Confirmation Act 2012](../act/public/2012/124-identity-information-confirmation-act-2012.md) | 2012 No 124 | 3 | 2023-06-15 | yes |
-| [Illegal Contracts Act 1970](../act/public/1970/129-illegal-contracts-act-1970.md) | 1970 No 129 | 1 | 2017-09-01 |  |
+| [Illegal Contracts Act 1970](../act/public/1970/129-illegal-contracts-act-1970.md) | 1970 No 129 | 4 | 2017-09-01 |  |
 | [Illegal Contracts Amendment Act 1985](../act/public/1985/24-illegal-contracts-amendment-act-1985.md) | 1985 No 24 | 1 | 1985-03-08 |  |
-| [Illegal Contracts Amendment Act 2002](../act/public/2002/82-illegal-contracts-amendment-act-2002.md) | 2002 No 82 | 1 | 2017-09-01 |  |
+| [Illegal Contracts Amendment Act 2002](../act/public/2002/82-illegal-contracts-amendment-act-2002.md) | 2002 No 82 | 3 | 2017-09-01 |  |
 | [Imbecile Passengers Act 1873](../act/public/1873/70-imbecile-passengers-act-1873.md) | 1873 No 70 | 1 | 1873-10-02 |  |
 | [Imbecile Passengers Act 1882](../act/public/1882/58-imbecile-passengers-act-1882.md) | 1882 No 58 | 1 | 1882-09-15 |  |
 | [Imbecile Passengers Act Amendment Act 1875](../act/public/1875/93-imbecile-passengers-act-amendment-act-1875.md) | 1875 No 93 | 1 | 1875-10-18 |  |
@@ -34,18 +34,18 @@
 | [Immigration (Infringement Offences, Fees, and Forms) Regulations 2012](../secondary-legislation/pco-drafted/2012/106-immigration-carriers-infringement-offences-fees-and-forms-regulations-2012.md) | SR 2012/106 | 4 | 2024-04-11 | yes |
 | [Immigration (International Visitor Conservation and Tourism Levy) Amendment Act 2019](../act/public/2019/24-immigration-international-visitor-conservation-and-tourism-levy-amendment-act.md) | 2019 No 24 | 1 | 2019-06-05 | yes |
 | [Immigration (Mass Arrivals) Amendment Act 2024](../act/public/2024/17-immigration-mass-arrivals-amendment-act-2024.md) | 2024 No 17 | 1 | 2024-06-04 | yes |
-| [Immigration (Migrant Levy) Amendment Act 1998](../act/public/1998/23-immigration-migrant-levy-amendment-act-1998.md) | 1998 No 23 | 1 | 2010-11-29 |  |
+| [Immigration (Migrant Levy) Amendment Act 1998](../act/public/1998/23-immigration-migrant-levy-amendment-act-1998.md) | 1998 No 23 | 3 | 2010-11-29 |  |
 | [Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md) | LI 2015/232 | 1 | 2015-09-28 | yes |
 | [Immigration (Refugee and Protection Status Processing) Regulations 2010](../secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) | SR 2010/240 | 2 | 2015-11-06 | yes |
-| [Immigration (Refugee Processing) Regulations 1999](../secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) | SR 1999/285 | 1 | 2010-11-29 |  |
-| [Immigration (Special Regularisation) Regulations 2000](../secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) | SR 2000/187 | 1 | 2010-11-29 |  |
+| [Immigration (Refugee Processing) Regulations 1999](../secondary-legislation/pco-drafted/1999/285-immigration-refugee-processing-regulations-1999.md) | SR 1999/285 | 2 | 2010-11-29 |  |
+| [Immigration (Special Regularisation) Regulations 2000](../secondary-legislation/pco-drafted/2000/187-immigration-special-regularisation-regulations-2000.md) | SR 2000/187 | 2 | 2010-11-29 |  |
 | [Immigration (Transit Visas) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/349-immigration-transit-visas-amendment-regulations-2003.md) | SR 2003/349 | 1 | 2005-03-31 |  |
-| [Immigration (Transit Visas) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/260-immigration-transit-visas-amendment-regulations-2005.md) | SR 2005/260 | 1 | 2008-03-28 |  |
-| [Immigration (Transit Visas) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) | SR 2008/94 | 1 | 2010-11-29 |  |
-| [Immigration (Transit Visas) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) | SR 2009/319 | 1 | 2010-11-29 |  |
-| [Immigration (Transit Visas) Regulations 2005](../secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md) | SR 2005/78 | 1 | 2008-03-28 |  |
-| [Immigration (Transit Visas) Regulations 2008](../secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) | SR 2008/38 | 1 | 2010-11-29 |  |
-| [Immigration (Transitional Provisions) Regulations 2010](../secondary-legislation/pco-drafted/2010/381-immigration-transitional-provisions-regulations-2010.md) | SR 2010/381 | 1 | 2012-11-29 |  |
+| [Immigration (Transit Visas) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/260-immigration-transit-visas-amendment-regulations-2005.md) | SR 2005/260 | 2 | 2008-03-28 |  |
+| [Immigration (Transit Visas) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/94-immigration-transit-visas-amendment-regulations-2008.md) | SR 2008/94 | 2 | 2010-11-29 |  |
+| [Immigration (Transit Visas) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/319-immigration-transit-visas-amendment-regulations-2009.md) | SR 2009/319 | 2 | 2010-11-29 |  |
+| [Immigration (Transit Visas) Regulations 2005](../secondary-legislation/pco-drafted/2005/78-immigration-transit-visas-regulations-2005.md) | SR 2005/78 | 2 | 2008-03-28 |  |
+| [Immigration (Transit Visas) Regulations 2008](../secondary-legislation/pco-drafted/2008/38-immigration-transit-visas-regulations-2008.md) | SR 2008/38 | 4 | 2010-11-29 |  |
+| [Immigration (Transitional Provisions) Regulations 2010](../secondary-legislation/pco-drafted/2010/381-immigration-transitional-provisions-regulations-2010.md) | SR 2010/381 | 2 | 2012-11-29 |  |
 | [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020](../secondary-legislation/pco-drafted/2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md) | LI 2020/277 | 1 | 2020-10-05 | yes |
 | [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020](../secondary-legislation/pco-drafted/2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md) | LI 2020/323 | 1 | 2020-12-16 | yes |
 | [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020](../secondary-legislation/pco-drafted/2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md) | LI 2020/173 | 1 | 2020-07-27 | yes |
@@ -96,7 +96,7 @@
 | [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) | SR 2010/241 | 62 | 2026-10-20 | yes |
 | [Immigration Act 1868](../act/public/1868/42-immigration-act-1868.md) | 1868 No 42 | 1 | 1868-10-20 |  |
 | [Immigration Act 1964](../act/public/1964/43-immigration-act-1964.md) | 1964 No 43 | 1 | 1964-11-11 |  |
-| [Immigration Act 1987](../act/public/1987/74-immigration-act-1987.md) | 1987 No 74 | 1 | 2010-11-29 |  |
+| [Immigration Act 1987](../act/public/1987/74-immigration-act-1987.md) | 1987 No 74 | 7 | 2010-11-29 |  |
 | [Immigration Act 2009](../act/public/2009/51-immigration-act-2009.md) | 2009 No 51 | 52 | 2026-11-27 | yes |
 | [Immigration Act 2009 Amendment Act 2010](../act/public/2010/10-immigration-act-2009-amendment-act-2010.md) | 2010 No 10 | 1 | 2010-04-08 | yes |
 | [Immigration Act 2009 Commencement Order (No 2) 2010](../secondary-legislation/pco-drafted/2010/410-immigration-act-2009-commencement-order-no-2-2010.md) | SR 2010/410 | 1 | 2010-11-15 | yes |
@@ -112,9 +112,9 @@
 | [Immigration Amendment Act (No 2)](../act/public/1991/134-immigration-amendment-act-no-2.md) | 1991 No 134 | 1 | 1991-12-18 |  |
 | [Immigration Amendment Act (No 2) 1978](../act/public/1978/54-immigration-amendment-act-no-2-1978.md) | 1978 No 54 | 1 | 1978-10-12 |  |
 | [Immigration Amendment Act (No 2) 1996](../act/public/1996/129-immigration-amendment-act-no-2-1996.md) | 1996 No 129 | 1 | 1996-09-02 |  |
-| [Immigration Amendment Act (No 2) 1999](../act/public/1999/71-immigration-amendment-act-no-2-1999.md) | 1999 No 71 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act (No 2) 2003](../act/public/2003/47-immigration-amendment-act-no-2-2003.md) | 2003 No 47 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act (No 2) 2006](../act/public/2006/87-immigration-amendment-act-no-2-2006.md) | 2006 No 87 | 1 | 2010-11-29 |  |
+| [Immigration Amendment Act (No 2) 1999](../act/public/1999/71-immigration-amendment-act-no-2-1999.md) | 1999 No 71 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act (No 2) 2003](../act/public/2003/47-immigration-amendment-act-no-2-2003.md) | 2003 No 47 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act (No 2) 2006](../act/public/2006/87-immigration-amendment-act-no-2-2006.md) | 2006 No 87 | 3 | 2010-11-29 |  |
 | [Immigration Amendment Act (No. 2) 1989](../act/public/1989/144-immigration-amendment-act-no-2-1989.md) | 1989 No 144 | 1 | 1989-12-19 |  |
 | [Immigration Amendment Act 1965](../act/public/1965/87-immigration-amendment-act-1965.md) | 1965 No 87 | 1 | 1965-10-27 |  |
 | [Immigration Amendment Act 1966](../act/public/1966/65-immigration-amendment-act-1966.md) | 1966 No 65 | 1 | 1966-10-19 |  |
@@ -128,57 +128,57 @@
 | [Immigration Amendment Act 1988](../act/public/1988/191-immigration-amendment-act-1988.md) | 1988 No 191 | 1 | 1988-12-16 |  |
 | [Immigration Amendment Act 1989](../act/public/1989/87-immigration-amendment-act-1989.md) | 1989 No 87 | 1 | 1989-10-16 |  |
 | [Immigration Amendment Act 1990](../act/public/1990/90-immigration-amendment-act-1990.md) | 1990 No 90 | 1 | 1990-08-08 |  |
-| [Immigration Amendment Act 1991](../act/public/1991/113-immigration-amendment-act-1991.md) | 1991 No 113 | 1 | 2010-11-29 |  |
+| [Immigration Amendment Act 1991](../act/public/1991/113-immigration-amendment-act-1991.md) | 1991 No 113 | 3 | 2010-11-29 |  |
 | [Immigration Amendment Act 1992](../act/public/1992/88-immigration-amendment-act-1992.md) | 1992 No 88 | 1 | 1992-09-25 |  |
 | [Immigration Amendment Act 1993](../act/public/1993/100-immigration-amendment-act-1993.md) | 1993 No 100 | 1 | 1993-09-15 |  |
 | [Immigration Amendment Act 1996](../act/public/1996/75-immigration-amendment-act-1996.md) | 1996 No 75 | 1 | 1996-07-26 |  |
-| [Immigration Amendment Act 1999](../act/public/1999/16-immigration-amendment-act-1999.md) | 1999 No 16 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act 2002](../act/public/2002/22-immigration-amendment-act-2002.md) | 2002 No 22 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act 2003](../act/public/2003/30-immigration-amendment-act-2003.md) | 2003 No 30 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act 2004](../act/public/2004/56-immigration-amendment-act-2004.md) | 2004 No 56 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Act 2006](../act/public/2006/9-immigration-amendment-act-2006.md) | 2006 No 9 | 1 | 2010-11-29 |  |
+| [Immigration Amendment Act 1999](../act/public/1999/16-immigration-amendment-act-1999.md) | 1999 No 16 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act 2002](../act/public/2002/22-immigration-amendment-act-2002.md) | 2002 No 22 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act 2003](../act/public/2003/30-immigration-amendment-act-2003.md) | 2003 No 30 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act 2004](../act/public/2004/56-immigration-amendment-act-2004.md) | 2004 No 56 | 3 | 2010-11-29 |  |
+| [Immigration Amendment Act 2006](../act/public/2006/9-immigration-amendment-act-2006.md) | 2006 No 9 | 3 | 2010-11-29 |  |
 | [Immigration Amendment Act 2011](../act/public/2011/39-immigration-amendment-act-2011.md) | 2011 No 39 | 2 | 2012-02-13 | yes |
 | [Immigration Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/387-immigration-amendment-act-2011-commencement-order-2011.md) | SR 2011/387 | 1 | 2011-10-31 | yes |
 | [Immigration Amendment Act 2013](../act/public/2013/39-immigration-amendment-act-2013.md) | 2013 No 39 | 1 | 2013-06-18 | yes |
 | [Immigration Amendment Act 2015](../act/public/2015/48-immigration-amendment-act-2015.md) | 2015 No 48 | 2 | 2015-12-07 | yes |
 | [Immigration Amendment Act 2015 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/273-immigration-amendment-act-2015-commencement-order-2015.md) | LI 2015/273 | 1 | 2015-11-16 | yes |
-| [Immigration Amendment Regulations (No 2) 2000](../secondary-legislation/pco-drafted/2000/219-immigration-amendment-regulations-no-2-2000.md) | SR 2000/219 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) | SR 2001/94 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) | SR 2002/417 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) | SR 2003/119 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) | SR 2004/223 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) | SR 2005/135 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/286-immigration-amendment-regulations-no-2-2006.md) | SR 2006/286 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) | SR 2007/169 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) | SR 2008/173 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2009](../secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) | SR 2009/363 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) | SR 2010/158 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2000](../secondary-legislation/pco-drafted/2000/259-immigration-amendment-regulations-no-3-2000.md) | SR 2000/259 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) | SR 2001/222 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2003](../secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) | SR 2003/211 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2004](../secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) | SR 2004/326 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2005](../secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) | SR 2005/204 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2007](../secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) | SR 2007/179 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 3) 2008](../secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) | SR 2008/302 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 4) 2001](../secondary-legislation/pco-drafted/2001/237-immigration-amendment-regulations-no-4-2001.md) | SR 2001/237 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 4) 2003](../secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) | SR 2003/348 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 4) 2005](../secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) | SR 2005/270 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 4) 2007](../secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) | SR 2007/316 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 5) 1999](../secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) | SR 1999/362 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations (No 6) 1999](../secondary-legislation/pco-drafted/1999/397-immigration-amendment-regulations-no-6-1999.md) | SR 1999/397 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2000](../secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) | SR 2000/91 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/56-immigration-amendment-regulations-2001.md) | SR 2001/56 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) | SR 2002/72 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) | SR 2003/13 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) | SR 2004/156 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) | SR 2005/63 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/148-immigration-amendment-regulations-2006.md) | SR 2006/148 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/12-immigration-amendment-regulations-2007.md) | SR 2007/12 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) | SR 2008/16 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) | SR 2009/179 | 1 | 2010-11-29 |  |
-| [Immigration Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) | SR 2010/30 | 1 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2000](../secondary-legislation/pco-drafted/2000/219-immigration-amendment-regulations-no-2-2000.md) | SR 2000/219 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/94-immigration-amendment-regulations-no-2-2001.md) | SR 2001/94 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/417-immigration-amendment-regulations-no-2-2002.md) | SR 2002/417 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/119-immigration-amendment-regulations-no-2-2003.md) | SR 2003/119 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/223-immigration-amendment-regulations-no-2-2004.md) | SR 2004/223 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/135-immigration-amendment-regulations-no-2-2005.md) | SR 2005/135 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/286-immigration-amendment-regulations-no-2-2006.md) | SR 2006/286 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/169-immigration-amendment-regulations-no-2-2007.md) | SR 2007/169 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/173-immigration-amendment-regulations-no-2-2008.md) | SR 2008/173 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2009](../secondary-legislation/pco-drafted/2009/363-immigration-amendment-regulations-no-2-2009.md) | SR 2009/363 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) | SR 2010/158 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2000](../secondary-legislation/pco-drafted/2000/259-immigration-amendment-regulations-no-3-2000.md) | SR 2000/259 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/222-immigration-amendment-regulations-no-3-2001.md) | SR 2001/222 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2003](../secondary-legislation/pco-drafted/2003/211-immigration-amendment-regulations-no-3-2003.md) | SR 2003/211 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2004](../secondary-legislation/pco-drafted/2004/326-immigration-amendment-regulations-no-3-2004.md) | SR 2004/326 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2005](../secondary-legislation/pco-drafted/2005/204-immigration-amendment-regulations-no-3-2005.md) | SR 2005/204 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2007](../secondary-legislation/pco-drafted/2007/179-immigration-amendment-regulations-no-3-2007.md) | SR 2007/179 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 3) 2008](../secondary-legislation/pco-drafted/2008/302-immigration-amendment-regulations-no-3-2008.md) | SR 2008/302 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 4) 2001](../secondary-legislation/pco-drafted/2001/237-immigration-amendment-regulations-no-4-2001.md) | SR 2001/237 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 4) 2003](../secondary-legislation/pco-drafted/2003/348-immigration-amendment-regulations-no-4-2003.md) | SR 2003/348 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 4) 2005](../secondary-legislation/pco-drafted/2005/270-immigration-amendment-regulations-no-4-2005.md) | SR 2005/270 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 4) 2007](../secondary-legislation/pco-drafted/2007/316-immigration-amendment-regulations-no-4-2007.md) | SR 2007/316 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 5) 1999](../secondary-legislation/pco-drafted/1999/362-immigration-amendment-regulations-no-5-1999.md) | SR 1999/362 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 6) 1999](../secondary-legislation/pco-drafted/1999/397-immigration-amendment-regulations-no-6-1999.md) | SR 1999/397 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2000](../secondary-legislation/pco-drafted/2000/91-immigration-amendment-regulations-2000.md) | SR 2000/91 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/56-immigration-amendment-regulations-2001.md) | SR 2001/56 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/72-immigration-amendment-regulations-2002.md) | SR 2002/72 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/13-immigration-amendment-regulations-2003.md) | SR 2003/13 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/156-immigration-amendment-regulations-2004.md) | SR 2004/156 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/63-immigration-amendment-regulations-2005.md) | SR 2005/63 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/148-immigration-amendment-regulations-2006.md) | SR 2006/148 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/12-immigration-amendment-regulations-2007.md) | SR 2007/12 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/16-immigration-amendment-regulations-2008.md) | SR 2008/16 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/179-immigration-amendment-regulations-2009.md) | SR 2009/179 | 2 | 2010-11-29 |  |
+| [Immigration Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/30-immigration-amendment-regulations-2010.md) | SR 2010/30 | 2 | 2010-11-29 |  |
 | [Immigration and Protection Tribunal (Fees) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/215-immigration-and-protection-tribunal-fees-amendment-regulations-2013.md) | SR 2013/215 | 1 | 2013-05-20 | yes |
-| [Immigration and Protection Tribunal (Transitional Provisions) Regulations 2010](../secondary-legislation/pco-drafted/2010/356-immigration-and-protection-tribunal-transitional-provisions-regulations-2010.md) | SR 2010/356 | 1 | 2012-11-29 |  |
+| [Immigration and Protection Tribunal (Transitional Provisions) Regulations 2010](../secondary-legislation/pco-drafted/2010/356-immigration-and-protection-tribunal-transitional-provisions-regulations-2010.md) | SR 2010/356 | 2 | 2012-11-29 |  |
 | [Immigration and Protection Tribunal Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/228-immigration-and-protection-tribunal-amendment-regulations-2019.md) | LI 2019/228 | 1 | 2019-09-23 | yes |
 | [Immigration and Protection Tribunal Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/109-immigration-and-protection-tribunal-amendment-regulations-2024.md) | SL 2024/109 | 1 | 2024-05-27 | yes |
 | [Immigration and Protection Tribunal Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/117-immigration-and-protection-tribunal-amendment-regulations-2025.md) | SL 2025/117 | 1 | 2025-05-19 | yes |
@@ -202,10 +202,10 @@
 | [Immigration and Public Works Appropriation Act 1884](../act/public/1884/53-immigration-and-public-works-appropriation-act-1884.md) | 1884 No 53 | 1 | 1884-11-10 |  |
 | [Immigration and Public Works Appropriation Act 1885](../act/public/1885/60-immigration-and-public-works-appropriation-act-1885.md) | 1885 No 60 | 1 | 1885-09-22 |  |
 | [Immigration and Public Works Loan Act 1870](../act/public/1870/80-immigration-and-public-works-loan-act-1870.md) | 1870 No 80 | 1 | 1870-09-13 |  |
-| [Immigration and Public Works Loan Act 1873](../act/public/1873/49-immigration-and-public-works-loan-act-1873.md) | 1873 No 49 | 1 | 1908-08-04 |  |
+| [Immigration and Public Works Loan Act 1873](../act/public/1873/49-immigration-and-public-works-loan-act-1873.md) | 1873 No 49 | 2 | 1908-08-04 |  |
 | [Immigration and Public Works Loan Act 1874](../act/public/1874/25-immigration-and-public-works-loan-act-1874.md) | 1874 No 25 | 1 | 1874-08-31 |  |
 | [Immigration Expenditure Indemnity Act 1875](../act/public/1875/2-immigration-expenditure-indemnity-act-1875.md) | 1875 No 2 | 1 | 1875-08-28 |  |
-| [Immigration Regulations 1999](../secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) | SR 1999/284 | 1 | 2010-11-29 |  |
+| [Immigration Regulations 1999](../secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) | SR 1999/284 | 10 | 2010-11-29 |  |
 | [Immigration Restriction Act 1908](../act/public/1908/78-immigration-restriction-act-1908.md) | 1908 No 78 | 1 | 1908-08-04 |  |
 | [Immigration Restriction Amendment](../act/public/1920/23-immigration-restriction-amendment.md) | 1920 No 23 | 1 | 1920-11-09 |  |
 | [Immigration Restriction Amendment](../act/public/1951/14-immigration-restriction-amendment.md) | 1951 No 14 | 1 | 1951-10-26 |  |
@@ -267,25 +267,25 @@
 | [Imprest Supply (First for 2005-06) Act 2005](../act/public/2005/76-imprest-supply-first-for-2005-06-act-2005.md) | 2005 No 76 | 1 | 2005-06-16 |  |
 | [Imprest Supply (First for 2006-07) Act 2006](../act/public/2006/22-imprest-supply-first-for-2006-07-act-2006.md) | 2006 No 22 | 1 | 2006-06-22 |  |
 | [Imprest Supply (First for 2007/08) Act 2007](../act/public/2007/23-imprest-supply-first-for-2007-08-act-2007.md) | 2007 No 23 | 1 | 2007-08-18 |  |
-| [Imprest Supply (First for 2008/09) Act 2008](../act/public/2008/45-imprest-supply-first-for-2008-09-act-2008.md) | 2008 No 45 | 1 | 2008-08-13 |  |
-| [Imprest Supply (First for 2009/10) Act 2009](../act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) | 2009 No 16 | 1 | 2010-07-01 |  |
-| [Imprest Supply (First for 2010/11) Act 2010](../act/public/2010/39-imprest-supply-first-for-2010-11-act-2010.md) | 2010 No 39 | 1 | 2011-07-01 |  |
-| [Imprest Supply (First for 2011/12) Act 2011](../act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) | 2011 No 26 | 1 | 2012-07-01 |  |
-| [Imprest Supply (First for 2012/13) Act 2012](../act/public/2012/47-imprest-supply-first-for-2012-13-act-2012.md) | 2012 No 47 | 1 | 2013-07-01 |  |
-| [Imprest Supply (First for 2013/14) Act 2013](../act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) | 2013 No 42 | 1 | 2014-07-01 |  |
-| [Imprest Supply (First for 2014/15) Act 2014](../act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) | 2014 No 44 | 1 | 2015-07-01 |  |
-| [Imprest Supply (First for 2015/16) Act 2015](../act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) | 2015 No 60 | 1 | 2016-07-01 |  |
-| [Imprest Supply (First for 2016/17) Act 2016](../act/public/2016/32-imprest-supply-first-for-2016-17-act-2016.md) | 2016 No 32 | 1 | 2017-07-01 |  |
-| [Imprest Supply (First for 2017/18) Act 2017](../act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) | 2017 No 26 | 1 | 2018-07-01 |  |
-| [Imprest Supply (First for 2018/19) Act 2018](../act/public/2018/13-imprest-supply-first-for-2018-19-act-2018.md) | 2018 No 13 | 1 | 2018-08-21 |  |
-| [Imprest Supply (First for 2019/20) Act 2019](../act/public/2019/35-imprest-supply-first-for-2019-20-act-2019.md) | 2019 No 35 | 1 | 2019-09-24 |  |
-| [Imprest Supply (First for 2020/21) Act 2020](../act/public/2020/25-imprest-supply-first-for-2020-21-act-2020.md) | 2020 No 25 | 1 | 2020-08-07 |  |
-| [Imprest Supply (First for 2021/22) Act 2021](../act/public/2021/23-imprest-supply-first-for-2021-22-act-2021.md) | 2021 No 23 | 1 | 2021-09-14 |  |
-| [Imprest Supply (First for 2022/23) Act 2022](../act/public/2022/34-imprest-supply-first-for-2022-23-act-2022.md) | 2022 No 34 | 1 | 2022-09-22 |  |
-| [Imprest Supply (First for 2023/24) Act 2023](../act/public/2023/33-imprest-supply-first-for-2023-24-act-2023.md) | 2023 No 33 | 1 | 2023-08-25 |  |
-| [Imprest Supply (First for 2024/25) Act 2024](../act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) | 2024 No 23 | 1 | 2024-10-01 |  |
-| [Imprest Supply (First for 2025/26) Act 2025](../act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) | 2025 No 29 | 1 | 2025-09-18 |  |
-| [Imprest Supply (First for 2026/27) Act 2026](../act/public/2026/34-imprest-supply-first-for-2026-27-act-2026.md) | 2026 No 34 | 1 | 2026-09-12 |  |
+| [Imprest Supply (First for 2008/09) Act 2008](../act/public/2008/45-imprest-supply-first-for-2008-09-act-2008.md) | 2008 No 45 | 2 | 2008-08-13 |  |
+| [Imprest Supply (First for 2009/10) Act 2009](../act/public/2009/16-imprest-supply-first-for-2009-10-act-2009.md) | 2009 No 16 | 3 | 2010-07-01 |  |
+| [Imprest Supply (First for 2010/11) Act 2010](../act/public/2010/39-imprest-supply-first-for-2010-11-act-2010.md) | 2010 No 39 | 3 | 2011-07-01 |  |
+| [Imprest Supply (First for 2011/12) Act 2011](../act/public/2011/26-imprest-supply-first-for-2011-12-act-2011.md) | 2011 No 26 | 3 | 2012-07-01 |  |
+| [Imprest Supply (First for 2012/13) Act 2012](../act/public/2012/47-imprest-supply-first-for-2012-13-act-2012.md) | 2012 No 47 | 3 | 2013-07-01 |  |
+| [Imprest Supply (First for 2013/14) Act 2013](../act/public/2013/42-imprest-supply-first-for-2013-14-act-2013.md) | 2013 No 42 | 3 | 2014-07-01 |  |
+| [Imprest Supply (First for 2014/15) Act 2014](../act/public/2014/44-imprest-supply-first-for-2014-15-act-2014.md) | 2014 No 44 | 3 | 2015-07-01 |  |
+| [Imprest Supply (First for 2015/16) Act 2015](../act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) | 2015 No 60 | 3 | 2016-07-01 |  |
+| [Imprest Supply (First for 2016/17) Act 2016](../act/public/2016/32-imprest-supply-first-for-2016-17-act-2016.md) | 2016 No 32 | 3 | 2017-07-01 |  |
+| [Imprest Supply (First for 2017/18) Act 2017](../act/public/2017/26-imprest-supply-first-for-2017-18-act-2017.md) | 2017 No 26 | 3 | 2018-07-01 |  |
+| [Imprest Supply (First for 2018/19) Act 2018](../act/public/2018/13-imprest-supply-first-for-2018-19-act-2018.md) | 2018 No 13 | 2 | 2018-08-21 |  |
+| [Imprest Supply (First for 2019/20) Act 2019](../act/public/2019/35-imprest-supply-first-for-2019-20-act-2019.md) | 2019 No 35 | 2 | 2019-09-24 |  |
+| [Imprest Supply (First for 2020/21) Act 2020](../act/public/2020/25-imprest-supply-first-for-2020-21-act-2020.md) | 2020 No 25 | 2 | 2020-08-07 |  |
+| [Imprest Supply (First for 2021/22) Act 2021](../act/public/2021/23-imprest-supply-first-for-2021-22-act-2021.md) | 2021 No 23 | 2 | 2021-09-14 |  |
+| [Imprest Supply (First for 2022/23) Act 2022](../act/public/2022/34-imprest-supply-first-for-2022-23-act-2022.md) | 2022 No 34 | 2 | 2022-09-22 |  |
+| [Imprest Supply (First for 2023/24) Act 2023](../act/public/2023/33-imprest-supply-first-for-2023-24-act-2023.md) | 2023 No 33 | 2 | 2023-08-25 |  |
+| [Imprest Supply (First for 2024/25) Act 2024](../act/public/2024/23-imprest-supply-first-for-2024-25-act-2024.md) | 2024 No 23 | 2 | 2024-10-01 |  |
+| [Imprest Supply (First for 2025/26) Act 2025](../act/public/2025/29-imprest-supply-first-for-2025-26-act-2025.md) | 2025 No 29 | 2 | 2025-09-18 |  |
+| [Imprest Supply (First for 2026/27) Act 2026](../act/public/2026/34-imprest-supply-first-for-2026-27-act-2026.md) | 2026 No 34 | 2 | 2026-09-12 |  |
 | [Imprest Supply (No 2) Act 1963](../act/public/1963/4-imprest-supply-no-2-act-1963.md) | 1963 No 4 | 1 | 1963-08-30 |  |
 | [Imprest Supply (No 2) Act 1976](../act/public/1976/23-imprest-supply-no-2-act-1976.md) | 1976 No 23 | 1 | 1976-09-26 |  |
 | [Imprest Supply (No 3)](../act/public/1920/11-imprest-supply-no-3.md) | 1920 No 11 | 1 | 1920-08-28 |  |
@@ -304,31 +304,31 @@
 | [Imprest Supply (Second for 2004-05) Act 2004](../act/public/2004/74-imprest-supply-second-for-2004-05-act-2004.md) | 2004 No 74 | 1 | 2004-08-30 |  |
 | [Imprest Supply (Second for 2005-06) Act 2005](../act/public/2005/86-imprest-supply-second-for-2005-06-act-2005.md) | 2005 No 86 | 1 | 2005-08-09 |  |
 | [Imprest Supply (Second for 2006-07) Act 2006](../act/public/2006/36-imprest-supply-second-for-2006-07-act-2006.md) | 2006 No 36 | 1 | 2006-08-03 |  |
-| [Imprest Supply (Second for 2007/08) Act 2007](../act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) | 2007 No 32 | 1 | 2008-06-30 |  |
-| [Imprest Supply (Second for 2008/09) Act 2008](../act/public/2008/56-imprest-supply-second-for-2008-09-act-2008.md) | 2008 No 56 | 1 | 2009-07-01 |  |
-| [Imprest Supply (Second for 2009/10) Act 2009](../act/public/2009/29-imprest-supply-second-for-2009-10-act-2009.md) | 2009 No 29 | 1 | 2010-07-01 |  |
-| [Imprest Supply (Second for 2010/11) Act 2010](../act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) | 2010 No 97 | 1 | 2011-07-01 |  |
-| [Imprest Supply (Second for 2011/12) Act 2011](../act/public/2011/56-imprest-supply-second-for-2011-12-act-2011.md) | 2011 No 56 | 1 | 2012-07-01 |  |
-| [Imprest Supply (Second for 2012/13) Act 2012](../act/public/2012/57-imprest-supply-second-for-2012-13-act-2012.md) | 2012 No 57 | 1 | 2013-07-01 |  |
-| [Imprest Supply (Second for 2013/14) Act 2013](../act/public/2013/55-imprest-supply-second-for-2013-14-act-2013.md) | 2013 No 55 | 1 | 2014-07-01 |  |
-| [Imprest Supply (Second for 2014/15) Act 2014](../act/public/2014/54-imprest-supply-second-for-2014-15-act-2014.md) | 2014 No 54 | 1 | 2015-07-01 |  |
-| [Imprest Supply (Second for 2015/16) Act 2015](../act/public/2015/68-imprest-supply-second-for-2015-16-act-2015.md) | 2015 No 68 | 1 | 2016-07-01 |  |
-| [Imprest Supply (Second for 2016/17) Act 2016](../act/public/2016/38-imprest-supply-second-for-2016-17-act-2016.md) | 2016 No 38 | 1 | 2017-07-01 |  |
-| [Imprest Supply (Second for 2017/18) Act 2017](../act/public/2017/37-imprest-supply-second-for-2017-18-act-2017.md) | 2017 No 37 | 1 | 2018-07-01 |  |
-| [Imprest Supply (Second for 2018/19) Act 2018](../act/public/2018/24-imprest-supply-second-for-2018-19-act-2018.md) | 2018 No 24 | 1 | 2019-07-01 |  |
-| [Imprest Supply (Second for 2019/20) Act 2019](../act/public/2019/49-imprest-supply-second-for-2019-20-act-2019.md) | 2019 No 49 | 1 | 2020-07-01 |  |
-| [Imprest Supply (Second for 2020/21) Act 2020](../act/public/2020/56-imprest-supply-second-for-2020-21-act-2020.md) | 2020 No 56 | 1 | 2021-07-01 |  |
-| [Imprest Supply (Second for 2021/22) Act 2021](../act/public/2021/35-imprest-supply-second-for-2021-22-act-2021.md) | 2021 No 35 | 1 | 2022-07-01 |  |
-| [Imprest Supply (Second for 2022/23) Act 2022](../act/public/2022/48-imprest-supply-second-for-2022-23-act-2022.md) | 2022 No 48 | 1 | 2023-07-01 |  |
-| [Imprest Supply (Second for 2023/24) Act 2023](../act/public/2023/51-imprest-supply-second-for-2023-24-act-2023.md) | 2023 No 51 | 1 | 2024-07-01 |  |
-| [Imprest Supply (Second for 2024/25) Act 2024](../act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | 2024 No 39 | 1 | 2025-07-01 |  |
-| [Imprest Supply (Second for 2025/26) Act 2025](../act/public/2025/48-imprest-supply-second-for-2025-26-act-2025.md) | 2025 No 48 | 1 | 2026-07-01 |  |
+| [Imprest Supply (Second for 2007/08) Act 2007](../act/public/2007/32-imprest-supply-second-for-2007-08-act-2007.md) | 2007 No 32 | 2 | 2008-06-30 |  |
+| [Imprest Supply (Second for 2008/09) Act 2008](../act/public/2008/56-imprest-supply-second-for-2008-09-act-2008.md) | 2008 No 56 | 2 | 2009-07-01 |  |
+| [Imprest Supply (Second for 2009/10) Act 2009](../act/public/2009/29-imprest-supply-second-for-2009-10-act-2009.md) | 2009 No 29 | 2 | 2010-07-01 |  |
+| [Imprest Supply (Second for 2010/11) Act 2010](../act/public/2010/97-imprest-supply-second-for-2010-11-act-2010.md) | 2010 No 97 | 2 | 2011-07-01 |  |
+| [Imprest Supply (Second for 2011/12) Act 2011](../act/public/2011/56-imprest-supply-second-for-2011-12-act-2011.md) | 2011 No 56 | 2 | 2012-07-01 |  |
+| [Imprest Supply (Second for 2012/13) Act 2012](../act/public/2012/57-imprest-supply-second-for-2012-13-act-2012.md) | 2012 No 57 | 2 | 2013-07-01 |  |
+| [Imprest Supply (Second for 2013/14) Act 2013](../act/public/2013/55-imprest-supply-second-for-2013-14-act-2013.md) | 2013 No 55 | 2 | 2014-07-01 |  |
+| [Imprest Supply (Second for 2014/15) Act 2014](../act/public/2014/54-imprest-supply-second-for-2014-15-act-2014.md) | 2014 No 54 | 2 | 2015-07-01 |  |
+| [Imprest Supply (Second for 2015/16) Act 2015](../act/public/2015/68-imprest-supply-second-for-2015-16-act-2015.md) | 2015 No 68 | 2 | 2016-07-01 |  |
+| [Imprest Supply (Second for 2016/17) Act 2016](../act/public/2016/38-imprest-supply-second-for-2016-17-act-2016.md) | 2016 No 38 | 2 | 2017-07-01 |  |
+| [Imprest Supply (Second for 2017/18) Act 2017](../act/public/2017/37-imprest-supply-second-for-2017-18-act-2017.md) | 2017 No 37 | 2 | 2018-07-01 |  |
+| [Imprest Supply (Second for 2018/19) Act 2018](../act/public/2018/24-imprest-supply-second-for-2018-19-act-2018.md) | 2018 No 24 | 2 | 2019-07-01 |  |
+| [Imprest Supply (Second for 2019/20) Act 2019](../act/public/2019/49-imprest-supply-second-for-2019-20-act-2019.md) | 2019 No 49 | 2 | 2020-07-01 |  |
+| [Imprest Supply (Second for 2020/21) Act 2020](../act/public/2020/56-imprest-supply-second-for-2020-21-act-2020.md) | 2020 No 56 | 2 | 2021-07-01 |  |
+| [Imprest Supply (Second for 2021/22) Act 2021](../act/public/2021/35-imprest-supply-second-for-2021-22-act-2021.md) | 2021 No 35 | 2 | 2022-07-01 |  |
+| [Imprest Supply (Second for 2022/23) Act 2022](../act/public/2022/48-imprest-supply-second-for-2022-23-act-2022.md) | 2022 No 48 | 2 | 2023-07-01 |  |
+| [Imprest Supply (Second for 2023/24) Act 2023](../act/public/2023/51-imprest-supply-second-for-2023-24-act-2023.md) | 2023 No 51 | 2 | 2024-07-01 |  |
+| [Imprest Supply (Second for 2024/25) Act 2024](../act/public/2024/39-imprest-supply-second-for-2024-25-act-2024.md) | 2024 No 39 | 2 | 2025-07-01 |  |
+| [Imprest Supply (Second for 2025/26) Act 2025](../act/public/2025/48-imprest-supply-second-for-2025-26-act-2025.md) | 2025 No 48 | 3 | 2026-07-01 |  |
 | [Imprest Supply (Second for 2026/27) Act 2026](../act/public/2026/61-imprest-supply-second-for-2026-27-act-2026.md) | 2026 No 61 | 2 | 2026-09-11 | yes |
 | [Imprest Supply (Third for 1996-97) Act 1997](../act/public/1997/1-imprest-supply-third-for-1996-97-act-1997.md) | 1997 No 1 | 1 | 1997-03-21 |  |
 | [Imprest Supply (Third for 1999-2000) Act 2000](../act/public/2000/12-imprest-supply-third-for-1999-2000-act-2000.md) | 2000 No 12 | 1 | 2000-05-05 |  |
 | [Imprest Supply (Third for 2001/02) Act 2001](../act/public/2001/94-imprest-supply-third-for-2001-02-act-2001.md) | 2001 No 94 | 1 | 2001-12-09 |  |
 | [Imprest Supply (Third for 2005-06) Act 2005](../act/public/2005/89-imprest-supply-third-for-2005-06-act-2005.md) | 2005 No 89 | 1 | 2005-11-28 |  |
-| [Imprest Supply (Third for 2019/20) Act 2020](../act/public/2020/7-imprest-supply-third-for-2019-20-act-2020.md) | 2020 No 7 | 1 | 2020-07-01 |  |
+| [Imprest Supply (Third for 2019/20) Act 2020](../act/public/2020/7-imprest-supply-third-for-2019-20-act-2020.md) | 2020 No 7 | 2 | 2020-07-01 |  |
 | [Imprest Supply Act (No 2)](../act/public/1979/16-imprest-supply-act-no-2.md) | 1979 No 16 | 1 | 1979-09-06 |  |
 | [Imprest Supply Act (No 2)](../act/public/1991/112-imprest-supply-act-no-2.md) | 1991 No 112 | 1 | 1991-10-30 |  |
 | [Imprest Supply Act (No 2) 1876](../act/public/1876/15-imprest-supply-act-no-2-1876.md) | 1876 No 15 | 1 | 1876-09-23 |  |
@@ -720,10 +720,10 @@
 | [Inch-Clutha Road, River, and Drainage Act 1901](../act/local/1901/14-inch-clutha-road-river-and-drainage-act-1901.md) | 1901 No 14 | 1 | 1901-11-02 |  |
 | [Inch-Clutha Road, River, and Drainage Act 1901 Amendment Act 1903](../act/local/1903/33-inch-clutha-road-river-and-drainage-act-1901-amendment-act-1903.md) | 1903 No 33 | 1 | 1903-11-20 |  |
 | [Inch-Clutha Road, River, and Drainage Amendment Act 1921–22](../act/local/1921/15-inch-clutha-road-river-and-drainage-amendment-act-192122.md) | 1921 No 15 | 1 | 1922-01-13 |  |
-| [Income Insurance Scheme (Enabling Development) Act 2022](../act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md) | 2022 No 26 | 1 | 2025-04-01 |  |
+| [Income Insurance Scheme (Enabling Development) Act 2022](../act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md) | 2022 No 26 | 2 | 2025-04-01 |  |
 | [Income Tax (Accommodation Expenditure—North Island Flooding Events) Order 2023](../secondary-legislation/pco-drafted/2023/119-income-tax-accommodation-expenditurenorth-island-flooding-events-order-2023.md) | SL 2023/119 | 1 | 2023-06-06 | yes |
-| [Income Tax (Adverse Event Income Equalisation Scheme Rate of Interest) Regulations 1995](../secondary-legislation/pco-drafted/1995/57-income-tax-adverse-event-income-equalisation-scheme-rate-of-interest.md) | SR 1995/57 | 1 | 2020-03-23 |  |
-| [Income Tax (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](../secondary-legislation/pco-drafted/1996/346-income-tax-alternative-arrangement-for-overseas-pensions-commencement-order-1996.md) | SR 1996/346 | 1 | 2011-05-12 |  |
+| [Income Tax (Adverse Event Income Equalisation Scheme Rate of Interest) Regulations 1995](../secondary-legislation/pco-drafted/1995/57-income-tax-adverse-event-income-equalisation-scheme-rate-of-interest.md) | SR 1995/57 | 3 | 2020-03-23 |  |
+| [Income Tax (Alternative Arrangement for Overseas Pensions) Commencement Order 1996](../secondary-legislation/pco-drafted/1996/346-income-tax-alternative-arrangement-for-overseas-pensions-commencement-order-1996.md) | SR 1996/346 | 2 | 2011-05-12 |  |
 | [Income Tax (Annual) Act 1977](../act/public/1977/34-income-tax-annual-act-1977.md) | 1977 No 34 | 1 | 1977-10-12 |  |
 | [Income Tax (Annual) Act 1978](../act/public/1978/27-income-tax-annual-act-1978.md) | 1978 No 27 | 1 | 1978-09-29 |  |
 | [Income Tax (Annual) Act 1979](../act/public/1979/19-income-tax-annual-act-1979.md) | 1979 No 19 | 1 | 1979-10-01 |  |
@@ -738,20 +738,20 @@
 | [Income Tax (Approved Territories for Qualifying Foreign Equity Investor Definition) Order 2004](../secondary-legislation/pco-drafted/2004/475-income-tax-approved-territories-for-qualifying-foreign-equity-investor.md) | SR 2004/475 | 1 | 2004-12-24 | yes |
 | [Income Tax (Approved Territories for Qualifying Foreign Equity Investor Definition) Order 2006](../secondary-legislation/pco-drafted/2006/361-income-tax-approved-territories-for-qualifying-foreign-equity-investor.md) | SR 2006/361 | 2 | 2008-04-01 | yes |
 | [Income Tax (Approved Territories for Qualifying Foreign Equity Investor Definition) Order 2008](../secondary-legislation/pco-drafted/2008/290-income-tax-approved-territories-for-qualifying-foreign-equity-investor.md) | SR 2008/290 | 1 | 2008-09-01 | yes |
-| [Income Tax (Calculation of Interest on Fringe Benefit Tax) Regulations 1993](../secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md) | SR 1993/144 | 1 | 2025-10-28 |  |
+| [Income Tax (Calculation of Interest on Fringe Benefit Tax) Regulations 1993](../secondary-legislation/pco-drafted/1993/144-income-tax-calculation-of-interest-on-fringe-benefit-tax-regulations-1993.md) | SR 1993/144 | 3 | 2025-10-28 |  |
 | [Income Tax (Compensatory Export Incentive Allowance) Act 1977](../act/public/1977/9-income-tax-compensatory-export-incentive-allowance-act-1977.md) | 1977 No 9 | 1 | 1977-07-29 |  |
 | [Income Tax (Cook Islands Development Projects) Order 1986](../secondary-legislation/pco-drafted/1986/27-income-tax-cook-islands-development-projects-order-1986.md) | SR 1986/27 | 2 | 2008-04-01 | yes |
 | [Income Tax (Crown Regional Holdings Limited) Order 2021](../secondary-legislation/pco-drafted/2021/178-income-tax-crown-regional-holdings-limited-order-2021.md) | LI 2021/178 | 1 | 2021-07-05 | yes |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2007–08 Income Year) Order 2008](../secondary-legislation/pco-drafted/2008/209-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2008/209 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2008–09 Income Year) Order 2009](../secondary-legislation/pco-drafted/2009/320-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2009/320 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2009–10 Income Year) Order 2010](../secondary-legislation/pco-drafted/2010/242-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2010/242 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2010–11 Income Year) Order 2011](../secondary-legislation/pco-drafted/2011/133-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2011/133 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2011–12 Income Year) Order 2012](../secondary-legislation/pco-drafted/2012/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2012/154 | 1 | 2013-08-30 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2012–13 Income Year) Order 2013](../secondary-legislation/pco-drafted/2013/338-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2013/338 | 1 | 2014-06-27 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2013–14 Income Year) Order 2014](../secondary-legislation/pco-drafted/2014/210-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2014/210 | 1 | 2015-11-14 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2014–15 Income Year) Order 2015](../secondary-legislation/pco-drafted/2015/265-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2015/265 | 1 | 2016-08-26 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2015–16 Income Year) Order 2016](../secondary-legislation/pco-drafted/2016/190-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2016/190 | 1 | 2017-08-04 |  |
-| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017](../secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2017/178 | 1 | 2018-06-22 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2007–08 Income Year) Order 2008](../secondary-legislation/pco-drafted/2008/209-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2008/209 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2008–09 Income Year) Order 2009](../secondary-legislation/pco-drafted/2009/320-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2009/320 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2009–10 Income Year) Order 2010](../secondary-legislation/pco-drafted/2010/242-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2010/242 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2010–11 Income Year) Order 2011](../secondary-legislation/pco-drafted/2011/133-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2011/133 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2011–12 Income Year) Order 2012](../secondary-legislation/pco-drafted/2012/154-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2012/154 | 2 | 2013-08-30 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2012–13 Income Year) Order 2013](../secondary-legislation/pco-drafted/2013/338-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SR 2013/338 | 2 | 2014-06-27 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2013–14 Income Year) Order 2014](../secondary-legislation/pco-drafted/2014/210-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2014/210 | 2 | 2015-11-14 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2014–15 Income Year) Order 2015](../secondary-legislation/pco-drafted/2015/265-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2015/265 | 2 | 2016-08-26 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2015–16 Income Year) Order 2016](../secondary-legislation/pco-drafted/2016/190-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2016/190 | 2 | 2017-08-04 |  |
+| [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017](../secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2017/178 | 2 | 2018-06-22 |  |
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2017–18 Income Year) Order 2018](../secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2018/100 | 1 | 2018-06-18 | yes |
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2018–19 Income Year) Order 2019](../secondary-legislation/pco-drafted/2019/204-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2019/204 | 1 | 2019-08-26 | yes |
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020](../secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | LI 2020/151 | 1 | 2020-07-06 | yes |
@@ -760,98 +760,98 @@
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2022–23 Income Year) Order 2023](../secondary-legislation/pco-drafted/2023/134-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SL 2023/134 | 1 | 2023-06-12 | yes |
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2023–24 Income Year) Order 2024](../secondary-legislation/pco-drafted/2024/119-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SL 2024/119 | 1 | 2024-06-04 | yes |
 | [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2024–25 Income Year) Order 2025](../secondary-legislation/pco-drafted/2025/150-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | SL 2025/150 | 1 | 2025-07-21 | yes |
-| [Income Tax (Deemed Rate of Return, 2003–04 Income Year) Regulations 2004](../secondary-legislation/pco-drafted/2004/225-income-tax-deemed-rate-of-return-200304-income-year-regulations-2004.md) | SR 2004/225 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return, 2004–05 Income Year) Regulations 2005](../secondary-legislation/pco-drafted/2005/131-income-tax-deemed-rate-of-return-200405-income-year-regulations-2005.md) | SR 2005/131 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return, 2005–06 Income Year) Regulations 2006](../secondary-legislation/pco-drafted/2006/199-income-tax-deemed-rate-of-return-200506-income-year-regulations-2006.md) | SR 2006/199 | 1 | 2012-06-29 |  |
-| [Income Tax (Deemed Rate of Return, 2006–07 Income Year) Regulations 2007](../secondary-legislation/pco-drafted/2007/210-income-tax-deemed-rate-of-return-200607-income-year-regulations-2007.md) | SR 2007/210 | 1 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return, 2003–04 Income Year) Regulations 2004](../secondary-legislation/pco-drafted/2004/225-income-tax-deemed-rate-of-return-200304-income-year-regulations-2004.md) | SR 2004/225 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return, 2004–05 Income Year) Regulations 2005](../secondary-legislation/pco-drafted/2005/131-income-tax-deemed-rate-of-return-200405-income-year-regulations-2005.md) | SR 2005/131 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return, 2005–06 Income Year) Regulations 2006](../secondary-legislation/pco-drafted/2006/199-income-tax-deemed-rate-of-return-200506-income-year-regulations-2006.md) | SR 2006/199 | 2 | 2012-06-29 |  |
+| [Income Tax (Deemed Rate of Return, 2006–07 Income Year) Regulations 2007](../secondary-legislation/pco-drafted/2007/210-income-tax-deemed-rate-of-return-200607-income-year-regulations-2007.md) | SR 2007/210 | 2 | 2012-06-29 |  |
 | [Income Tax (Depreciation Determinations) Regulations 1993](../secondary-legislation/pco-drafted/1993/232-income-tax-depreciation-determinations-regulations-1993.md) | SR 1993/232 | 4 | 2012-11-02 | yes |
 | [Income Tax (Determinations) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/234-income-tax-determinations-amendment-regulations-2001.md) | SR 2001/234 | 1 | 2007-09-03 | yes |
 | [Income Tax (Determinations) Regulations 1987](../secondary-legislation/pco-drafted/1987/114-income-tax-determinations-regulations-1987.md) | SR 1987/114 | 4 | 2022-04-12 | yes |
 | [Income Tax (Development Companies in Niue) Order 2012](../secondary-legislation/pco-drafted/2012/410-income-tax-development-companies-in-niue-order-2012.md) | SR 2012/410 | 1 | 2012-12-10 | yes |
 | [Income Tax (Employment Income—Meaning of Accommodation) Regulations 2021](../secondary-legislation/pco-drafted/2021/78-income-tax-employment-incomemeaning-of-accommodation-regulations-2021.md) | LI 2021/78 | 1 | 2021-04-19 | yes |
-| [Income Tax (Employment-related Remedial Payments) Regulations 2017](../secondary-legislation/pco-drafted/2017/241-income-tax-employment-related-remedial-payments-regulations-2017.md) | LI 2017/241 | 1 | 2018-03-29 |  |
-| [Income Tax (Family Tax Credit) Order 2005](../secondary-legislation/pco-drafted/2005/264-income-tax-family-tax-credit-order-2005.md) | SR 2005/264 | 1 | 2011-05-12 |  |
-| [Income Tax (Family Tax Credit) Order 2006](../secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | SR 2006/344 | 1 | 2011-05-12 |  |
-| [Income Tax (Family Tax Credit) Order 2007](../secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) | SR 2007/349 | 1 | 2012-04-01 |  |
+| [Income Tax (Employment-related Remedial Payments) Regulations 2017](../secondary-legislation/pco-drafted/2017/241-income-tax-employment-related-remedial-payments-regulations-2017.md) | LI 2017/241 | 2 | 2018-03-29 |  |
+| [Income Tax (Family Tax Credit) Order 2005](../secondary-legislation/pco-drafted/2005/264-income-tax-family-tax-credit-order-2005.md) | SR 2005/264 | 2 | 2011-05-12 |  |
+| [Income Tax (Family Tax Credit) Order 2006](../secondary-legislation/pco-drafted/2006/344-income-tax-family-tax-credit-order-2006.md) | SR 2006/344 | 3 | 2011-05-12 |  |
+| [Income Tax (Family Tax Credit) Order 2007](../secondary-legislation/pco-drafted/2007/349-income-tax-family-tax-credit-order-2007.md) | SR 2007/349 | 3 | 2012-04-01 |  |
 | [Income Tax (Family Tax Credit) Order 2011](../secondary-legislation/pco-drafted/2011/403-income-tax-family-tax-credit-order-2011.md) | SR 2011/403 | 1 | 2011-10-31 | yes |
 | [Income Tax (FamilyBoost) Amendment Act 2025](../act/public/2025/50-income-tax-familyboost-amendment-act-2025.md) | 2025 No 50 | 1 | 2025-09-23 | yes |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/214-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2003.md) | SR 2003/214 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/130-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2004.md) | SR 2004/130 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/132-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2005.md) | SR 2005/132 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/262-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2007.md) | SR 2007/262 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/284-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2008.md) | SR 2008/284 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2009](../secondary-legislation/pco-drafted/2009/182-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2009.md) | SR 2009/182 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/284-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2014.md) | LI 2014/284 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) | LI 2015/293 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2022](../secondary-legislation/pco-drafted/2022/306-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2022.md) | SL 2022/306 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2023](../secondary-legislation/pco-drafted/2023/184-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2023.md) | SL 2023/184 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2025](../secondary-legislation/pco-drafted/2025/151-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2025.md) | SL 2025/151 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2004](../secondary-legislation/pco-drafted/2004/247-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2004.md) | SR 2004/247 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2009](../secondary-legislation/pco-drafted/2009/366-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2009.md) | SR 2009/366 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2025](../secondary-legislation/pco-drafted/2025/271-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2025.md) | SL 2025/271 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 4) 2004](../secondary-legislation/pco-drafted/2004/406-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-4-2004.md) | SR 2004/406 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/14-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2004.md) | SR 2004/14 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2005.md) | SR 2005/23 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) | SR 2006/23 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/140-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2007.md) | SR 2007/140 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/43-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2008.md) | SR 2008/43 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/8-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2009.md) | SR 2009/8 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/300-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2010.md) | SR 2010/300 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/192-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2011.md) | SR 2011/192 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/183-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2014.md) | LI 2014/183 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/200-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2015.md) | LI 2015/200 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/31-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2016.md) | LI 2016/31 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/291-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2019.md) | LI 2019/291 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/129-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2020.md) | LI 2020/129 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/98-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2022.md) | SL 2022/98 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/22-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2023.md) | SL 2023/22 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/64-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2025.md) | SL 2025/64 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/25-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2026.md) | SL 2026/25 | 1 | 2026-03-31 |  |
-| [Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995](../secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) | SR 1995/41 | 1 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/214-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2003.md) | SR 2003/214 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/130-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2004.md) | SR 2004/130 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2005](../secondary-legislation/pco-drafted/2005/132-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2005.md) | SR 2005/132 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2007](../secondary-legislation/pco-drafted/2007/262-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2007.md) | SR 2007/262 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2008](../secondary-legislation/pco-drafted/2008/284-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2008.md) | SR 2008/284 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2009](../secondary-legislation/pco-drafted/2009/182-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2009.md) | SR 2009/182 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/284-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2014.md) | LI 2014/284 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/293-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2015.md) | LI 2015/293 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2022](../secondary-legislation/pco-drafted/2022/306-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2022.md) | SL 2022/306 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2023](../secondary-legislation/pco-drafted/2023/184-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2023.md) | SL 2023/184 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 2) 2025](../secondary-legislation/pco-drafted/2025/151-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-2-2025.md) | SL 2025/151 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2004](../secondary-legislation/pco-drafted/2004/247-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2004.md) | SR 2004/247 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2009](../secondary-legislation/pco-drafted/2009/366-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2009.md) | SR 2009/366 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 3) 2025](../secondary-legislation/pco-drafted/2025/271-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-3-2025.md) | SL 2025/271 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations (No 4) 2004](../secondary-legislation/pco-drafted/2004/406-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-no-4-2004.md) | SR 2004/406 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/14-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2004.md) | SR 2004/14 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2005.md) | SR 2005/23 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/23-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2006.md) | SR 2006/23 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/140-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2007.md) | SR 2007/140 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/43-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2008.md) | SR 2008/43 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/8-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2009.md) | SR 2009/8 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/300-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2010.md) | SR 2010/300 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/192-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2011.md) | SR 2011/192 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/183-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2014.md) | LI 2014/183 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/200-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2015.md) | LI 2015/200 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/31-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2016.md) | LI 2016/31 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/291-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2019.md) | LI 2019/291 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/129-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2020.md) | LI 2020/129 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/98-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2022.md) | SL 2022/98 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/22-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2023.md) | SL 2023/22 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/64-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2025.md) | SL 2025/64 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/25-income-tax-fringe-benefit-tax-interest-on-loans-amendment-regulations-2026.md) | SL 2026/25 | 2 | 2026-03-31 |  |
+| [Income Tax (Fringe Benefit Tax, Interest on Loans) Regulations 1995](../secondary-legislation/pco-drafted/1995/41-income-tax-fringe-benefit-tax-interest-on-loans-regulations-1995.md) | SR 1995/41 | 25 | 2026-03-31 |  |
 | [Income Tax (Maximum Pooling Value) Order 2015](../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md) | LI 2015/141 | 1 | 2015-06-02 | yes |
-| [Income Tax (Minimum Family Tax Credit) Order 2008](../secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) | SR 2008/384 | 1 | 2012-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2009](../secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md) | SR 2009/367 | 1 | 2011-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2010](../secondary-legislation/pco-drafted/2010/418-income-tax-minimum-family-tax-credit-order-2010.md) | SR 2010/418 | 1 | 2013-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2011](../secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md) | SR 2011/404 | 1 | 2014-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2012](../secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) | SR 2012/325 | 1 | 2015-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2013](../secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md) | SR 2013/438 | 1 | 2016-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2014](../secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md) | LI 2014/350 | 1 | 2017-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2015](../secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md) | LI 2015/294 | 1 | 2019-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2016](../secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md) | LI 2016/282 | 1 | 2019-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2018](../secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) | LI 2018/239 | 1 | 2020-04-01 |  |
-| [Income Tax (Minimum Family Tax Credit) Order 2019](../secondary-legislation/pco-drafted/2019/290-income-tax-minimum-family-tax-credit-order-2019.md) | LI 2019/290 | 1 | 2023-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2008](../secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md) | SR 2008/384 | 3 | 2012-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2009](../secondary-legislation/pco-drafted/2009/367-income-tax-minimum-family-tax-credit-order-2009.md) | SR 2009/367 | 2 | 2011-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2010](../secondary-legislation/pco-drafted/2010/418-income-tax-minimum-family-tax-credit-order-2010.md) | SR 2010/418 | 3 | 2013-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2011](../secondary-legislation/pco-drafted/2011/404-income-tax-minimum-family-tax-credit-order-2011.md) | SR 2011/404 | 3 | 2014-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2012](../secondary-legislation/pco-drafted/2012/325-income-tax-minimum-family-tax-credit-order-2012.md) | SR 2012/325 | 3 | 2015-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2013](../secondary-legislation/pco-drafted/2013/438-income-tax-minimum-family-tax-credit-order-2013.md) | SR 2013/438 | 3 | 2016-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2014](../secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md) | LI 2014/350 | 3 | 2017-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2015](../secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md) | LI 2015/294 | 3 | 2019-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2016](../secondary-legislation/pco-drafted/2016/282-income-tax-minimum-family-tax-credit-order-2016.md) | LI 2016/282 | 2 | 2019-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2018](../secondary-legislation/pco-drafted/2018/239-income-tax-minimum-family-tax-credit-order-2018.md) | LI 2018/239 | 2 | 2020-04-01 |  |
+| [Income Tax (Minimum Family Tax Credit) Order 2019](../secondary-legislation/pco-drafted/2019/290-income-tax-minimum-family-tax-credit-order-2019.md) | LI 2019/290 | 2 | 2023-04-01 |  |
 | [Income Tax (Minimum Family Tax Credit) Order 2026](../secondary-legislation/pco-drafted/2026/340-income-tax-minimum-family-tax-credit-order-2026.md) | SL 2026/340 | 1 | 2026-10-27 | yes |
 | [Income Tax (New Zealand Green Investment Finance Limited) Order 2019](../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md) | LI 2019/119 | 1 | 2019-05-27 | yes |
 | [Income Tax (Ngāpuhi Investment Fund Limited) Order 2020](../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md) | LI 2020/308 | 1 | 2020-12-14 | yes |
-| [Income Tax (Non-Resident Investment Companies) Order (No 2) 1972](../secondary-legislation/pco-drafted/1972/248-income-tax-non-resident-investment-companies-order-no-2-1972.md) | SR 1972/248 | 1 | 2013-07-17 |  |
-| [Income Tax (Non-Resident Investment Companies) Order (No 3) 1974](../secondary-legislation/pco-drafted/1974/277-income-tax-non-resident-investment-companies-order-no-3-1974.md) | SR 1974/277 | 1 | 2013-07-17 |  |
-| [Income Tax (Non-Resident Investment Companies) Order 1970](../secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) | SR 1970/138 | 1 | 2013-07-17 |  |
-| [Income Tax (Non-Resident Investment Companies) Order 1972](../secondary-legislation/pco-drafted/1972/19-income-tax-non-resident-investment-companies-order-1972.md) | SR 1972/19 | 1 | 2013-07-17 |  |
-| [Income Tax (Payroll Subsidy) Regulations 2006](../secondary-legislation/pco-drafted/2006/159-income-tax-payroll-subsidy-regulations-2006.md) | SR 2006/159 | 1 | 2020-04-01 |  |
+| [Income Tax (Non-Resident Investment Companies) Order (No 2) 1972](../secondary-legislation/pco-drafted/1972/248-income-tax-non-resident-investment-companies-order-no-2-1972.md) | SR 1972/248 | 2 | 2013-07-17 |  |
+| [Income Tax (Non-Resident Investment Companies) Order (No 3) 1974](../secondary-legislation/pco-drafted/1974/277-income-tax-non-resident-investment-companies-order-no-3-1974.md) | SR 1974/277 | 2 | 2013-07-17 |  |
+| [Income Tax (Non-Resident Investment Companies) Order 1970](../secondary-legislation/pco-drafted/1970/138-income-tax-non-resident-investment-companies-order-1970.md) | SR 1970/138 | 2 | 2013-07-17 |  |
+| [Income Tax (Non-Resident Investment Companies) Order 1972](../secondary-legislation/pco-drafted/1972/19-income-tax-non-resident-investment-companies-order-1972.md) | SR 1972/19 | 2 | 2013-07-17 |  |
+| [Income Tax (Payroll Subsidy) Regulations 2006](../secondary-legislation/pco-drafted/2006/159-income-tax-payroll-subsidy-regulations-2006.md) | SR 2006/159 | 2 | 2020-04-01 |  |
 | [Income Tax (Provincial Growth Fund Limited) Order 2019](../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md) | LI 2019/240 | 1 | 2019-09-30 | yes |
-| [Income Tax (Provisional Tax Interest Rates) Regulations 1997](../secondary-legislation/pco-drafted/1997/9-income-tax-provisional-tax-interest-rates-regulations-1997.md) | SR 1997/9 | 1 | 2025-10-28 |  |
-| [Income Tax (Refund of Excess Tax) Order 2003](../secondary-legislation/pco-drafted/2003/74-income-tax-refund-of-excess-tax-order-2003.md) | SR 2003/74 | 1 | 2012-11-02 |  |
+| [Income Tax (Provisional Tax Interest Rates) Regulations 1997](../secondary-legislation/pco-drafted/1997/9-income-tax-provisional-tax-interest-rates-regulations-1997.md) | SR 1997/9 | 2 | 2025-10-28 |  |
+| [Income Tax (Refund of Excess Tax) Order 2003](../secondary-legislation/pco-drafted/2003/74-income-tax-refund-of-excess-tax-order-2003.md) | SR 2003/74 | 3 | 2012-11-02 |  |
 | [Income Tax (SafetyNet Critical Communications Limited) Order 2026](../secondary-legislation/pco-drafted/2026/138-income-tax-safetynet-critical-communications-limited-order-2026.md) | SL 2026/138 | 1 | 2026-05-25 | yes |
 | [Income Tax (Social Assistance Suspensory Loans) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/99-income-tax-social-assistance-suspensory-loans-amendment-order-2010.md) | SR 2010/99 | 1 | 2010-04-26 | yes |
 | [Income Tax (Social Assistance Suspensory Loans) Order 1995](../secondary-legislation/pco-drafted/1995/79-income-tax-social-assistance-suspensory-loans-order-1995.md) | SR 1995/79 | 5 | 2018-11-26 | yes |
-| [Income Tax (Tax Credit) Order 2022](../secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) | SL 2022/296 | 1 | 2024-04-01 |  |
-| [Income Tax (Tax Credit) Order 2023](../secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) | SL 2023/288 | 1 | 2026-04-01 |  |
+| [Income Tax (Tax Credit) Order 2022](../secondary-legislation/pco-drafted/2022/296-income-tax-tax-credit-order-2022.md) | SL 2022/296 | 2 | 2024-04-01 |  |
+| [Income Tax (Tax Credit) Order 2023](../secondary-legislation/pco-drafted/2023/288-income-tax-tax-credit-order-2023.md) | SL 2023/288 | 2 | 2026-04-01 |  |
 | [Income Tax (Tax Credit) Order 2025](../secondary-legislation/pco-drafted/2025/260-income-tax-tax-credit-order-2025.md) | SL 2025/260 | 1 | 2025-11-17 | yes |
-| [Income Tax (Withholding Payments) Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/215-income-tax-withholding-payments-amendment-regulations-no-2-2003.md) | SR 2003/215 | 1 | 2008-04-01 |  |
-| [Income Tax (Withholding Payments) Amendment Regulations (No 3) 2003](../secondary-legislation/pco-drafted/2003/279-income-tax-withholding-payments-amendment-regulations-no-3-2003.md) | SR 2003/279 | 1 | 2008-04-01 |  |
-| [Income Tax (Withholding Payments) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/35-income-tax-withholding-payments-amendment-regulations-2002.md) | SR 2002/35 | 1 | 2008-04-01 |  |
-| [Income Tax (Withholding Payments) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) | SR 2005/253 | 1 | 2008-04-01 |  |
-| [Income Tax (Withholding Payments) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/19-income-tax-withholding-payments-amendment-regulations-2006.md) | SR 2006/19 | 1 | 2008-04-01 |  |
-| [Income Tax (Withholding Payments) Regulations 1979](../secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) | SR 1979/259 | 1 | 2008-07-01 |  |
+| [Income Tax (Withholding Payments) Amendment Regulations (No 2) 2003](../secondary-legislation/pco-drafted/2003/215-income-tax-withholding-payments-amendment-regulations-no-2-2003.md) | SR 2003/215 | 2 | 2008-04-01 |  |
+| [Income Tax (Withholding Payments) Amendment Regulations (No 3) 2003](../secondary-legislation/pco-drafted/2003/279-income-tax-withholding-payments-amendment-regulations-no-3-2003.md) | SR 2003/279 | 2 | 2008-04-01 |  |
+| [Income Tax (Withholding Payments) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/35-income-tax-withholding-payments-amendment-regulations-2002.md) | SR 2002/35 | 2 | 2008-04-01 |  |
+| [Income Tax (Withholding Payments) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/253-income-tax-withholding-payments-amendment-regulations-2005.md) | SR 2005/253 | 2 | 2008-04-01 |  |
+| [Income Tax (Withholding Payments) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/19-income-tax-withholding-payments-amendment-regulations-2006.md) | SR 2006/19 | 2 | 2008-04-01 |  |
+| [Income Tax (Withholding Payments) Regulations 1979](../secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) | SR 1979/259 | 3 | 2008-07-01 |  |
 | [Income Tax (Working for Families Indexation—Budget Measures) Amendment Act 2012](../act/public/2012/80-income-tax-working-for-families-indexationbudget-measures-amendment-act-2012.md) | 2012 No 80 | 1 | 2012-10-23 | yes |
 | [Income Tax Act (Exempt Unit Trusts) Order 1990](../secondary-legislation/pco-drafted/1990/254-income-tax-act-exempt-unit-trusts-order-1990.md) | SR 1990/254 | 2 | 2008-04-01 | yes |
-| [Income Tax Act 1976](../act/public/1976/65-income-tax-act-1976.md) | 1976 No 65 | 1 | 2020-03-23 |  |
+| [Income Tax Act 1976](../act/public/1976/65-income-tax-act-1976.md) | 1976 No 65 | 7 | 2020-03-23 |  |
 | [Income Tax Act 1976 Amendment (No. 2) Act 1995](../act/public/1995/20-income-tax-act-1976-amendment-no-2-act-1995.md) | 1995 No 20 | 1 | 1995-04-10 |  |
 | [Income Tax Act 1976 Amendment Act (No 3) 1995](../act/public/1995/74-income-tax-act-1976-amendment-act-no-3-1995.md) | 1995 No 74 | 1 | 1995-12-12 |  |
 | [Income Tax Act 1976 Amendment Act (No. 2) 1996](../act/public/1996/51-income-tax-act-1976-amendment-act-no-2-1996.md) | 1996 No 51 | 1 | 1996-07-01 |  |
 | [Income Tax Act 1976 Amendment Act 1995](../act/public/1995/17-income-tax-act-1976-amendment-act-1995.md) | 1995 No 17 | 1 | 1995-03-31 |  |
 | [Income Tax Act 1976 Amendment Act 1996](../act/public/1996/18-income-tax-act-1976-amendment-act-1996.md) | 1996 No 18 | 1 | 1996-05-10 |  |
-| [Income Tax Act 1994](../act/public/1994/164-income-tax-act-1994.md) | 1994 No 164 | 1 | 2020-03-23 |  |
+| [Income Tax Act 1994](../act/public/1994/164-income-tax-act-1994.md) | 1994 No 164 | 12 | 2020-03-23 |  |
 | [Income Tax Act 1994 Amendment Act (No 3) 1995](../act/public/1995/71-income-tax-act-1994-amendment-act-no-3-1995.md) | 1995 No 71 | 1 | 1995-12-12 |  |
 | [Income Tax Act 1994 Amendment Act (No 3) 1996](../act/public/1996/58-income-tax-act-1994-amendment-act-no-3-1996.md) | 1996 No 58 | 1 | 1996-07-26 |  |
 | [Income Tax Act 1994 Amendment Act (No 4) 1995](../act/public/1995/73-income-tax-act-1994-amendment-act-no-4-1995.md) | 1995 No 73 | 1 | 1995-12-12 |  |
@@ -862,7 +862,7 @@
 | [Income Tax Act 1994 Amendment Act 1995](../act/public/1995/18-income-tax-act-1994-amendment-act-1995.md) | 1995 No 18 | 1 | 1995-03-31 |  |
 | [Income Tax Act 1994 Amendment Act 1996](../act/public/1996/17-income-tax-act-1994-amendment-act-1996.md) | 1996 No 17 | 1 | 1996-05-10 |  |
 | [Income Tax Act 1994 Amendment Act 1997](../act/public/1997/25-income-tax-act-1994-amendment-act-1997.md) | 1997 No 25 | 1 | 1997-06-30 |  |
-| [Income Tax Act 2004](../act/public/2004/35-income-tax-act-2004.md) | 2004 No 35 | 1 | 2025-03-29 |  |
+| [Income Tax Act 2004](../act/public/2004/35-income-tax-act-2004.md) | 2004 No 35 | 30 | 2025-03-29 |  |
 | [Income Tax Act 2007](../act/public/2007/97-income-tax-act-2007.md) | 2007 No 97 | 206 | 2026-09-04 | yes |
 | [Income Tax Amendment Act (No 2) 1977](../act/public/1977/81-income-tax-amendment-act-no-2-1977.md) | 1977 No 81 | 1 | 1977-12-23 |  |
 | [Income Tax Amendment Act (No 2) 1979](../act/public/1979/138-income-tax-amendment-act-no-2-1979.md) | 1979 No 138 | 1 | 1979-12-14 |  |
@@ -925,25 +925,25 @@
 | [Income Tax Assessment Act 1957](../act/public/1957/93-income-tax-assessment-act-1957.md) | 1957 No 93 | 1 | 1957-10-24 |  |
 | [Income-tax Act 1894](../act/public/1894/66-income-tax-act-1894.md) | 1894 No 66 | 1 | 1894-10-24 |  |
 | [Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md) | SL 2025/324 | 1 | 2025-12-15 | yes |
-| [Incorporated Societies Act 1908](../act/public/1908/212-incorporated-societies-act-1908.md) | 1908 No 212 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Act 1908](../act/public/1908/212-incorporated-societies-act-1908.md) | 1908 No 212 | 14 | 2026-04-05 |  |
 | [Incorporated Societies Act 2022](../act/public/2022/12-incorporated-societies-act-2022.md) | 2022 No 12 | 3 | 2025-11-27 | yes |
-| [Incorporated Societies Amendment Act 1920](../act/public/1920/50-incorporated-societies-amendment-act-1920.md) | 1920 No 50 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Act 1922](../act/public/1922/27-incorporated-societies-amendment-act-1922.md) | 1922 No 27 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 1920](../act/public/1920/50-incorporated-societies-amendment-act-1920.md) | 1920 No 50 | 4 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 1922](../act/public/1922/27-incorporated-societies-amendment-act-1922.md) | 1922 No 27 | 3 | 2026-04-05 |  |
 | [Incorporated Societies Amendment Act 1930](../act/public/1930/17-incorporated-societies-amendment-act-1930.md) | 1930 No 17 | 1 | 1930-10-11 |  |
 | [Incorporated Societies Amendment Act 1951](../act/public/1951/38-incorporated-societies-amendment-act-1951.md) | 1951 No 38 | 1 | 1951-12-01 |  |
-| [Incorporated Societies Amendment Act 1953](../act/public/1953/80-incorporated-societies-amendment-act-1953.md) | 1953 No 80 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 1953](../act/public/1953/80-incorporated-societies-amendment-act-1953.md) | 1953 No 80 | 4 | 2026-04-05 |  |
 | [Incorporated Societies Amendment Act 1965](../act/public/1965/88-incorporated-societies-amendment-act-1965.md) | 1965 No 88 | 1 | 1965-10-27 |  |
 | [Incorporated Societies Amendment Act 1971](../act/public/1971/43-incorporated-societies-amendment-act-1971.md) | 1971 No 43 | 1 | 1971-11-05 |  |
 | [Incorporated Societies Amendment Act 1976](../act/public/1976/93-incorporated-societies-amendment-act-1976.md) | 1976 No 93 | 1 | 1976-12-10 |  |
 | [Incorporated Societies Amendment Act 1981](../act/public/1981/41-incorporated-societies-amendment-act-1981.md) | 1981 No 41 | 1 | 1981-10-14 |  |
 | [Incorporated Societies Amendment Act 1983](../act/public/1983/54-incorporated-societies-amendment-act-1983.md) | 1983 No 54 | 1 | 1983-12-06 |  |
-| [Incorporated Societies Amendment Act 1993](../act/public/1993/114-incorporated-societies-amendment-act-1993.md) | 1993 No 114 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Act 2005](../act/public/2005/106-incorporated-societies-amendment-act-2005.md) | 2005 No 106 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Act 2010](../act/public/2010/68-incorporated-societies-amendment-act-2010.md) | 2010 No 68 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/151-incorporated-societies-amendment-regulations-1999.md) | SR 1999/151 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) | LI 2019/167 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 1993](../act/public/1993/114-incorporated-societies-amendment-act-1993.md) | 1993 No 114 | 4 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 2005](../act/public/2005/106-incorporated-societies-amendment-act-2005.md) | 2005 No 106 | 3 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 2010](../act/public/2010/68-incorporated-societies-amendment-act-2010.md) | 2010 No 68 | 2 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/151-incorporated-societies-amendment-regulations-1999.md) | SR 1999/151 | 2 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) | LI 2019/167 | 2 | 2026-04-05 |  |
 | [Incorporated Societies Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/273-incorporated-societies-amendment-regulations-2023.md) | SL 2023/273 | 1 | 2023-10-02 | yes |
-| [Incorporated Societies Regulations 1979](../secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) | SR 1979/93 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Regulations 1979](../secondary-legislation/pco-drafted/1979/93-incorporated-societies-regulations-1979.md) | SR 1979/93 | 4 | 2026-04-05 |  |
 | [Incorporated Societies Regulations 2023](../secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) | SL 2023/240 | 4 | 2026-01-15 | yes |
 | [Incorporation of Campbelltown Act 1878](../act/local/1878/12-incorporation-of-campbelltown-act-1878.md) | 1878 No 12 | 1 | 1878-10-29 |  |
 | [Indecent Publications Act 1910](../act/public/1910/19-indecent-publications-act-1910.md) | 1910 No 19 | 1 | 1910-10-25 |  |
@@ -978,7 +978,7 @@
 | [Indictable Offences Summary Jurisdiction Amendment Act 1900](../act/public/1900/23-indictable-offences-summary-jurisdiction-amendment-act-1900.md) | 1900 No 23 | 1 | 1900-10-13 |  |
 | [Indictable Offences Summary Jurisdiction Amendment Act 1907](../act/public/1907/28-indictable-offences-summary-jurisdiction-amendment-act-1907.md) | 1907 No 28 | 1 | 1907-11-13 |  |
 | [Indictable Offences Trials Act 1866](../act/public/1866/8-indictable-offences-trials-act-1866.md) | 1866 No 8 | 1 | 1866-09-06 |  |
-| [Indigenous Forest Timber Advisory Committee Regulations 1966](../secondary-legislation/pco-drafted/1966/30-indigenous-forest-timber-advisory-committee-regulations-1966.md) | SR 1966/30 | 1 | 2008-11-06 |  |
+| [Indigenous Forest Timber Advisory Committee Regulations 1966](../secondary-legislation/pco-drafted/1966/30-indigenous-forest-timber-advisory-committee-regulations-1966.md) | SR 1966/30 | 2 | 2008-11-06 |  |
 | [Industrial and Provident Societies Act 1877](../act/public/1877/11-industrial-and-provident-societies-act-1877.md) | 1877 No 11 | 1 | 1877-10-09 |  |
 | [Industrial and Provident Societies Act 1908](../act/public/1908/81-industrial-and-provident-societies-act-1908.md) | 1908 No 81 | 17 | 2025-03-30 | yes |
 | [Industrial and Provident Societies Amendment Act 1919](../act/public/1919/41-industrial-and-provident-societies-amendment-act-1919.md) | 1919 No 41 | 3 | 2013-12-05 | yes |
@@ -1096,10 +1096,10 @@
 | [Industries Development Commission Amendment Act 1982](../act/public/1982/80-industries-development-commission-amendment-act-1982.md) | 1982 No 80 | 1 | 1982-11-23 |  |
 | [Industry New Zealand Act 2000](../act/public/2000/27-industry-new-zealand-act-2000.md) | 2000 No 27 | 1 | 2000-09-06 |  |
 | [Industry Training Amendment Act 1993](../act/public/1993/52-industry-training-amendment-act-1993.md) | 1993 No 52 | 1 | 1993-06-25 |  |
-| [Industry Training Amendment Act 2002](../act/public/2002/51-industry-training-amendment-act-2002.md) | 2002 No 51 | 1 | 2020-04-01 |  |
-| [Industry Training Amendment Act 2003](../act/public/2003/79-industry-training-amendment-act-2003.md) | 2003 No 79 | 1 | 2020-04-01 |  |
-| [Industry Training and Apprenticeships Act 1992](../act/public/1992/55-industry-training-and-apprenticeships-act-1992.md) | 1992 No 55 | 1 | 2020-04-01 |  |
-| [Industry Training and Apprenticeships Amendment Act 2014](../act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) | 2014 No 16 | 1 | 2020-04-01 |  |
+| [Industry Training Amendment Act 2002](../act/public/2002/51-industry-training-amendment-act-2002.md) | 2002 No 51 | 3 | 2020-04-01 |  |
+| [Industry Training Amendment Act 2003](../act/public/2003/79-industry-training-amendment-act-2003.md) | 2003 No 79 | 3 | 2020-04-01 |  |
+| [Industry Training and Apprenticeships Act 1992](../act/public/1992/55-industry-training-act-1992.md) | 1992 No 55 | 10 | 2020-04-01 |  |
+| [Industry Training and Apprenticeships Amendment Act 2014](../act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) | 2014 No 16 | 2 | 2020-04-01 |  |
 | [Inebriates Institutions Act 1898](../act/public/1898/8-inebriates-institutions-act-1898.md) | 1898 No 8 | 1 | 1898-10-15 |  |
 | [Inebriates Institutions Act 1908](../act/public/1908/85-inebriates-institutions-act-1908.md) | 1908 No 85 | 1 | 1908-08-04 |  |
 | [Inebriates Institutions Amendment Act 1902](../act/public/1902/47-inebriates-institutions-amendment-act-1902.md) | 1902 No 47 | 1 | 1902-10-03 |  |
@@ -1108,7 +1108,7 @@
 | [Infant Life Protection Act 1896](../act/public/1896/23-infant-life-protection-act-1896.md) | 1896 No 23 | 1 | 1896-10-12 |  |
 | [Infant Life Protection Act 1907](../act/public/1907/42-infant-life-protection-act-1907.md) | 1907 No 42 | 1 | 1907-11-20 |  |
 | [Infants Act 1908](../act/public/1908/86-infants-act-1908.md) | 1908 No 86 | 1 | 1908-08-04 |  |
-| [Infants Act Repeal Act 1989](../act/public/1989/145-infants-act-repeal-act-1989.md) | 1989 No 145 | 1 | 2017-06-03 |  |
+| [Infants Act Repeal Act 1989](../act/public/1989/145-infants-act-repeal-act-1989.md) | 1989 No 145 | 3 | 2017-06-03 |  |
 | [Infants Amendment Act 1908](../act/public/1908/233-infants-amendment-act-1908.md) | 1908 No 233 | 1 | 1908-10-10 |  |
 | [Infants Amendment Act 1950](../act/public/1950/18-infants-amendment-act-1950.md) | 1950 No 18 | 1 | 1950-09-04 |  |
 | [Infants Amendment Act 1957](../act/public/1957/55-infants-amendment-act-1957.md) | 1957 No 55 | 1 | 1957-10-24 |  |
@@ -1132,7 +1132,7 @@
 | [Inferior Courts Procedure Act 1909](../act/public/1909/13-inferior-courts-procedure-act-1909.md) | 1909 No 13 | 6 | 2023-04-05 | yes |
 | [Inferior Courts Procedure Amendment Act 1979](../act/public/1979/129-inferior-courts-procedure-amendment-act-1979.md) | 1979 No 129 | 1 | 1979-12-14 |  |
 | [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../act/public/2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md) | 2010 No 99 | 1 | 2010-08-05 | yes |
-| [Infrastructure Funding and Financing (Monitor and Recommender) Order 2020](../secondary-legislation/pco-drafted/2020/191-infrastructure-funding-and-financing-monitor-and-recommender-order-2020.md) | LI 2020/191 | 1 | 2026-07-01 |  |
+| [Infrastructure Funding and Financing (Monitor and Recommender) Order 2020](../secondary-legislation/pco-drafted/2020/191-infrastructure-funding-and-financing-monitor-and-recommender-order-2020.md) | LI 2020/191 | 2 | 2026-07-01 |  |
 | [Infrastructure Funding and Financing (Monitor and Recommender) Order 2026](../secondary-legislation/pco-drafted/2026/9-infrastructure-funding-and-financing-monitor-and-recommender-order-2026.md) | SL 2026/9 | 1 | 2026-02-16 | yes |
 | [Infrastructure Funding and Financing (Te Awa Lakes Project Levy) Order 2026](../secondary-legislation/pco-drafted/2026/52-infrastructure-funding-and-financing-te-awa-lakes-project-levy-order-2026.md) | SL 2026/52 | 1 | 2026-03-23 | yes |
 | [Infrastructure Funding and Financing (Wellington Sludge Minimisation Facility Levy) Order 2023](../secondary-legislation/pco-drafted/2023/190-infrastructure-funding-and-financing-wellington-sludge-minimisation-facility.md) | SL 2023/190 | 1 | 2023-08-07 | yes |
@@ -1151,14 +1151,14 @@
 | [Injury Prevention, Rehabilitation, and Compensation (Ancillary Services) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/328-injury-prevention-rehabilitation-and-compensation-ancillary-services-amendment.md) | SR 2010/328 | 1 | 2010-09-20 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Applications to Determine Previous and Subsequent Injury Entitlements) Regulations 2003](../secondary-legislation/pco-drafted/2003/291-injury-prevention-rehabilitation-and-compensation-applications-to-determine.md) | SR 2003/291 | 1 | 2003-10-24 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Code of ACC Claimants' Rights) Notice 2002](../secondary-legislation/pco-drafted/2002/390-injury-prevention-rehabilitation-and-compensation-code-of-acc-claimants-rights.md) | SR 2002/390 | 2 | 2021-10-28 | yes |
-| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy and Earners' Account Residual Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/19-injury-prevention-rehabilitation-and-compensation-earners-levy-and-earners.md) | SR 2009/19 | 1 | 2010-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/71-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2007.md) | SR 2007/71 | 1 | 2008-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2008](../secondary-legislation/pco-drafted/2008/40-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2008.md) | SR 2008/40 | 1 | 2009-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy and Earners' Account Residual Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/19-injury-prevention-rehabilitation-and-compensation-earners-levy-and-earners.md) | SR 2009/19 | 2 | 2010-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/71-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2007.md) | SR 2007/71 | 2 | 2008-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2008](../secondary-legislation/pco-drafted/2008/40-injury-prevention-rehabilitation-and-compensation-earners-levy-regulations-2008.md) | SR 2008/40 | 2 | 2009-04-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Employer Levy) Regulations 2006](../secondary-legislation/pco-drafted/2006/61-injury-prevention-rehabilitation-and-compensation-employer-levy-regulations-2006.md) | SR 2006/61 | 1 | 2007-04-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Indexation of Maximum Weekly Compensation) Regulations 2004](../secondary-legislation/pco-drafted/2004/187-injury-prevention-rehabilitation-and-compensation-indexation-of-maximum-weekly.md) | SR 2004/187 | 2 | 2022-09-01 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Indexation) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/186-injury-prevention-rehabilitation-and-compensation-indexation-amendment.md) | SR 2004/186 | 1 | 2007-09-04 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Indexation) Regulations 2002](../secondary-legislation/pco-drafted/2002/127-injury-prevention-rehabilitation-and-compensation-indexation-regulations-2002.md) | SR 2002/127 | 2 | 2022-09-01 | yes |
-| [Injury Prevention, Rehabilitation, and Compensation (Interim Indexation of Weekly Abatement Amounts) Regulations 2002](../secondary-legislation/pco-drafted/2002/21-injury-prevention-rehabilitation-and-compensation-interim-indexation-of-weekly.md) | SR 2002/21 | 1 | 2008-11-06 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Interim Indexation of Weekly Abatement Amounts) Regulations 2002](../secondary-legislation/pco-drafted/2002/21-injury-prevention-rehabilitation-and-compensation-interim-indexation-of-weekly.md) | SR 2002/21 | 2 | 2008-11-06 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/424-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | SR 2004/424 | 1 | 2007-09-04 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/318-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | SR 2004/318 | 1 | 2007-09-04 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/29-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | SR 2005/29 | 1 | 2007-09-04 | yes |
@@ -1168,26 +1168,26 @@
 | [Injury Prevention, Rehabilitation, and Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | SR 2012/11 | 1 | 2012-02-20 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Lump Sum and Independence Allowance) Regulations 2002](../secondary-legislation/pco-drafted/2002/22-injury-prevention-rehabilitation-and-compensation-lump-sum-and-independence.md) | SR 2002/22 | 1 | 2002-02-22 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Minimum Weekly Earnings) Regulations Revocation Order 2006](../secondary-legislation/pco-drafted/2006/116-injury-prevention-rehabilitation-and-compensation-minimum-weekly-earnings.md) | SR 2006/116 | 1 | 2007-09-04 | yes |
-| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/338-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2008/338 | 1 | 2009-05-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007](../secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2007/20 | 1 | 2008-04-30 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008](../secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2008/105 | 1 | 2009-05-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009](../secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2009/60 | 1 | 2010-05-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/338-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2008/338 | 2 | 2009-05-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2007](../secondary-legislation/pco-drafted/2007/20-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2007/20 | 2 | 2008-04-30 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2008](../secondary-legislation/pco-drafted/2008/105-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2008/105 | 3 | 2009-05-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Motor Vehicles Levies) Regulations 2009](../secondary-legislation/pco-drafted/2009/60-injury-prevention-rehabilitation-and-compensation-motor-vehicles-levies.md) | SR 2009/60 | 3 | 2010-05-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Occupational Diseases) Order 2007](../secondary-legislation/pco-drafted/2007/402-injury-prevention-rehabilitation-and-compensation-occupational-diseases-order.md) | SR 2007/402 | 1 | 2007-12-21 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Public Health Acute Services) Regulations 2002](../secondary-legislation/pco-drafted/2002/71-injury-prevention-rehabilitation-and-compensation-public-health-acute-services.md) | SR 2002/71 | 4 | 2026-07-10 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Refund of Fuel Levy) Regulations 2003](../secondary-legislation/pco-drafted/2003/213-injury-prevention-rehabilitation-and-compensation-refund-of-fuel-levy.md) | SR 2003/213 | 2 | 2008-08-01 | yes |
-| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006](../secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2006/21 | 1 | 2007-09-04 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2007/72 | 1 | 2008-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2008](../secondary-legislation/pco-drafted/2008/41-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2008/41 | 1 | 2009-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/18-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2009/18 | 1 | 2010-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2006](../secondary-legislation/pco-drafted/2006/21-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2006/21 | 2 | 2007-09-04 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/72-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2007/72 | 2 | 2008-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2008](../secondary-legislation/pco-drafted/2008/41-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2008/41 | 2 | 2009-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Residual Claims Levy) Regulations 2009](../secondary-legislation/pco-drafted/2009/18-injury-prevention-rehabilitation-and-compensation-residual-claims-levy.md) | SR 2009/18 | 2 | 2010-04-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/273-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | SR 2003/273 | 1 | 2007-09-03 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/303-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | SR 2008/303 | 1 | 2008-09-08 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/330-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | SR 2010/330 | 1 | 2010-09-20 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Review Costs and Appeals) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/162-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | LI 2014/162 | 1 | 2014-05-26 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006](../secondary-legislation/pco-drafted/2006/62-injury-prevention-rehabilitation-and-compensation-self-employed-work-account.md) | SR 2006/62 | 1 | 2007-04-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation (Social Assistance) Amendment Act 2008](../act/public/2008/26-injury-prevention-rehabilitation-and-compensation-social-assistance-amendment.md) | 2008 No 26 | 1 | 2008-04-08 | yes |
-| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007](../secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2007/70 | 1 | 2008-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008](../secondary-legislation/pco-drafted/2008/42-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2008/42 | 1 | 2009-04-01 |  |
-| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2009](../secondary-legislation/pco-drafted/2009/17-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2009/17 | 1 | 2010-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007](../secondary-legislation/pco-drafted/2007/70-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2007/70 | 2 | 2008-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2008](../secondary-legislation/pco-drafted/2008/42-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2008/42 | 2 | 2009-04-01 |  |
+| [Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2009](../secondary-legislation/pco-drafted/2009/17-injury-prevention-rehabilitation-and-compensation-work-account-levies.md) | SR 2009/17 | 2 | 2010-04-01 |  |
 | [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003](../act/public/2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md) | 2003 No 80 | 2 | 2007-09-03 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005](../act/public/2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | 2005 No 45 | 3 | 2019-10-01 | yes |
 | [Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 Commencement Order 2019](../secondary-legislation/pco-drafted/2019/195-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md) | LI 2019/195 | 1 | 2019-08-12 | yes |
@@ -1226,28 +1226,28 @@
 | [Inquiries (Public Inquiry into Disappearance of Phillips Children) Order 2025](../secondary-legislation/pco-drafted/2025/267-inquiries-public-inquiry-into-disappearance-of-phillips-children-order-2025.md) | SL 2025/267 | 1 | 2025-11-24 | yes |
 | [Inquiries (Public Inquiry into Earthquake Commission) Amendment Order 2019](../secondary-legislation/pco-drafted/2019/141-inquiries-public-inquiry-into-earthquake-commission-amendment-order-2019.md) | LI 2019/141 | 1 | 2019-06-24 | yes |
 | [Inquiries (Public Inquiry into Earthquake Commission) Order 2018](../secondary-legislation/pco-drafted/2018/225-inquiries-public-inquiry-into-earthquake-commission-order-2018.md) | LI 2018/225 | 2 | 2019-06-28 | yes |
-| [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care) Order 2018](../secondary-legislation/pco-drafted/2018/3-inquiries-royal-commission-of-inquiry-into-historical-abuse-in-state-care-order.md) | LI 2018/3 | 1 | 2018-11-13 |  |
+| [Inquiries (Royal Commission of Inquiry into Historical Abuse in State Care) Order 2018](../secondary-legislation/pco-drafted/2018/3-inquiries-royal-commission-of-inquiry-into-historical-abuse-in-state-care-order.md) | LI 2018/3 | 2 | 2018-11-13 |  |
 | [Inquiries Act 2013](../act/public/2013/60-inquiries-act-2013.md) | 2013 No 60 | 14 | 2026-11-02 | yes |
-| [Insider Trading (Approved Procedure for Company Officers) Notice 1996](../secondary-legislation/pco-drafted/1996/53-insider-trading-approved-procedure-for-company-officers-notice-1996.md) | SR 1996/53 | 1 | 2008-11-06 |  |
-| [Insider Trading (Approved Procedures for Fonterra Officers) Notice 2001](../secondary-legislation/pco-drafted/2001/416-insider-trading-approved-procedures-for-fonterra-officers-notice-2001.md) | SR 2001/416 | 1 | 2008-11-06 |  |
+| [Insider Trading (Approved Procedure for Company Officers) Notice 1996](../secondary-legislation/pco-drafted/1996/53-insider-trading-approved-procedure-for-company-officers-notice-1996.md) | SR 1996/53 | 2 | 2008-11-06 |  |
+| [Insider Trading (Approved Procedures for Fonterra Officers) Notice 2001](../secondary-legislation/pco-drafted/2001/416-insider-trading-approved-procedures-for-fonterra-officers-notice-2001.md) | SR 2001/416 | 2 | 2008-11-06 |  |
 | [Insolvency (CPI Adjustments) Amendment Order 2016](../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md) | LI 2016/33 | 1 | 2016-02-22 | yes |
 | [Insolvency (Cross-border) Act 2006](../act/public/2006/57-insolvency-cross-border-act-2006.md) | 2006 No 57 | 7 | 2022-07-01 | yes |
 | [Insolvency (Cross-border) Act Commencement Order 2008](../secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md) | SR 2008/171 | 1 | 2008-06-23 | yes |
-| [Insolvency (Maximum Priority Amount) Order 2006](../secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) | SR 2006/285 | 1 | 2009-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2009](../secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) | SR 2009/228 | 1 | 2012-09-28 |  |
-| [Insolvency (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) | SR 2012/253 | 1 | 2015-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md) | LI 2015/202 | 1 | 2018-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) | LI 2018/147 | 1 | 2021-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) | LI 2021/257 | 1 | 2024-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2006](../secondary-legislation/pco-drafted/2006/285-insolvency-maximum-priority-amount-order-2006.md) | SR 2006/285 | 2 | 2009-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2009](../secondary-legislation/pco-drafted/2009/228-insolvency-maximum-priority-amount-order-2009.md) | SR 2009/228 | 2 | 2012-09-28 |  |
+| [Insolvency (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) | SR 2012/253 | 2 | 2015-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md) | LI 2015/202 | 2 | 2018-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) | LI 2018/147 | 2 | 2021-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) | LI 2021/257 | 2 | 2024-09-30 |  |
 | [Insolvency (Maximum Priority Amount) Order 2024](../secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md) | SL 2024/170 | 1 | 2024-08-26 | yes |
 | [Insolvency (Personal Insolvency) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md) | LI 2016/34 | 1 | 2016-02-22 | yes |
 | [Insolvency (Personal Insolvency) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md) | LI 2019/164 | 1 | 2019-07-29 | yes |
 | [Insolvency (Personal Insolvency) Regulations 2007](../secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) | SR 2007/333 | 7 | 2023-05-01 | yes |
-| [Insolvency (Priorities) Order 1988](../secondary-legislation/pco-drafted/1988/199-insolvency-priorities-order-1988.md) | SR 1988/199 | 1 | 2007-12-03 |  |
-| [Insolvency Act 1967](../act/public/1967/54-insolvency-act-1967.md) | 1967 No 54 | 1 | 2009-11-24 |  |
+| [Insolvency (Priorities) Order 1988](../secondary-legislation/pco-drafted/1988/199-insolvency-priorities-order-1988.md) | SR 1988/199 | 2 | 2007-12-03 |  |
+| [Insolvency Act 1967](../act/public/1967/54-insolvency-act-1967.md) | 1967 No 54 | 4 | 2009-11-24 |  |
 | [Insolvency Act 2006](../act/public/2006/55-insolvency-act-2006.md) | 2006 No 55 | 44 | 2026-04-05 | yes |
 | [Insolvency Act 2006 Commencement Order 2007](../secondary-legislation/pco-drafted/2007/332-insolvency-act-2006-commencement-order-2007.md) | SR 2007/332 | 1 | 2007-11-09 | yes |
-| [Insolvency Act Commencement Order 1970](../secondary-legislation/pco-drafted/1970/244-insolvency-act-commencement-order-1970.md) | SR 1970/244 | 1 | 2011-05-12 |  |
+| [Insolvency Act Commencement Order 1970](../secondary-legislation/pco-drafted/1970/244-insolvency-act-commencement-order-1970.md) | SR 1970/244 | 2 | 2011-05-12 |  |
 | [Insolvency Amendment Act 1972](../act/public/1972/71-insolvency-amendment-act-1972.md) | 1972 No 71 | 1 | 1972-10-20 |  |
 | [Insolvency Amendment Act 1976](../act/public/1976/94-insolvency-amendment-act-1976.md) | 1976 No 94 | 1 | 1976-12-10 |  |
 | [Insolvency Amendment Act 1978](../act/public/1978/99-insolvency-amendment-act-1978.md) | 1978 No 99 | 1 | 1978-10-19 |  |
@@ -1255,26 +1255,26 @@
 | [Insolvency Amendment Act 1985](../act/public/1985/87-insolvency-amendment-act-1985.md) | 1985 No 87 | 1 | 1985-06-11 |  |
 | [Insolvency Amendment Act 1986](../act/public/1986/91-insolvency-amendment-act-1986.md) | 1986 No 91 | 1 | 1986-11-06 |  |
 | [Insolvency Amendment Act 1987](../act/public/1987/146-insolvency-amendment-act-1987.md) | 1987 No 146 | 1 | 1987-07-10 |  |
-| [Insolvency Amendment Act 1990](../act/public/1990/7-insolvency-amendment-act-1990.md) | 1990 No 7 | 1 | 2007-12-03 |  |
+| [Insolvency Amendment Act 1990](../act/public/1990/7-insolvency-amendment-act-1990.md) | 1990 No 7 | 3 | 2007-12-03 |  |
 | [Insolvency Amendment Act 1993](../act/public/1993/116-insolvency-amendment-act-1993.md) | 1993 No 116 | 1 | 1993-09-28 |  |
-| [Insolvency Amendment Act 1994](../act/public/1994/40-insolvency-amendment-act-1994.md) | 1994 No 40 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Act 1998](../act/public/1998/50-insolvency-amendment-act-1998.md) | 1998 No 50 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Act 1999](../act/public/1999/21-insolvency-amendment-act-1999.md) | 1999 No 21 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Act 2001](../act/public/2001/22-insolvency-amendment-act-2001.md) | 2001 No 22 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Act 2004](../act/public/2004/11-insolvency-amendment-act-2004.md) | 2004 No 11 | 1 | 2007-12-03 |  |
+| [Insolvency Amendment Act 1994](../act/public/1994/40-insolvency-amendment-act-1994.md) | 1994 No 40 | 3 | 2007-12-03 |  |
+| [Insolvency Amendment Act 1998](../act/public/1998/50-insolvency-amendment-act-1998.md) | 1998 No 50 | 3 | 2007-12-03 |  |
+| [Insolvency Amendment Act 1999](../act/public/1999/21-insolvency-amendment-act-1999.md) | 1999 No 21 | 3 | 2007-12-03 |  |
+| [Insolvency Amendment Act 2001](../act/public/2001/22-insolvency-amendment-act-2001.md) | 2001 No 22 | 3 | 2007-12-03 |  |
+| [Insolvency Amendment Act 2004](../act/public/2004/11-insolvency-amendment-act-2004.md) | 2004 No 11 | 3 | 2007-12-03 |  |
 | [Insolvency Amendment Act 2009](../act/public/2009/52-insolvency-amendment-act-2009.md) | 2009 No 52 | 1 | 2009-11-16 | yes |
 | [Insolvency Amendment Act 2010](../act/public/2010/69-insolvency-amendment-act-2010.md) | 2010 No 69 | 1 | 2010-07-06 | yes |
 | [Insolvency Amendment Act 2013](../act/public/2013/121-insolvency-amendment-act-2013.md) | 2013 No 121 | 1 | 2013-12-04 | yes |
 | [Insolvency Amendment Act 2016](../act/public/2016/64-insolvency-amendment-act-2016.md) | 2016 No 64 | 1 | 2016-10-17 | yes |
-| [Insolvency Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/292-insolvency-amendment-regulations-no-3-2001.md) | SR 2001/292 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/105-insolvency-amendment-regulations-2001.md) | SR 2001/105 | 1 | 2007-12-03 |  |
-| [Insolvency Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/33-insolvency-amendment-regulations-2004.md) | SR 2004/33 | 1 | 2007-12-03 |  |
+| [Insolvency Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/292-insolvency-amendment-regulations-no-3-2001.md) | SR 2001/292 | 2 | 2007-12-03 |  |
+| [Insolvency Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/105-insolvency-amendment-regulations-2001.md) | SR 2001/105 | 2 | 2007-12-03 |  |
+| [Insolvency Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/33-insolvency-amendment-regulations-2004.md) | SR 2004/33 | 2 | 2007-12-03 |  |
 | [Insolvency Practitioners Regulation (Amendments) Act 2019](../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) | 2019 No 28 | 4 | 2020-09-01 | yes |
 | [Insolvency Practitioners Regulation (Amendments) Act Commencement Order 2020](../secondary-legislation/pco-drafted/2020/145-insolvency-practitioners-regulation-amendments-act-commencement-order-2020.md) | LI 2020/145 | 1 | 2020-06-29 | yes |
 | [Insolvency Practitioners Regulation Act 2019](../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) | 2019 No 29 | 6 | 2022-05-25 | yes |
 | [Insolvency Practitioners Regulation Act Commencement Order 2020](../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md) | LI 2020/144 | 1 | 2020-06-29 | yes |
 | [Insolvency Practitioners Regulations 2020](../secondary-legislation/pco-drafted/2020/146-insolvency-practitioners-regulations-2020.md) | LI 2020/146 | 1 | 2020-06-29 | yes |
-| [Insolvency Regulations 1970](../secondary-legislation/pco-drafted/1970/260-insolvency-regulations-1970.md) | SR 1970/260 | 1 | 2007-12-03 |  |
+| [Insolvency Regulations 1970](../secondary-legislation/pco-drafted/1970/260-insolvency-regulations-1970.md) | SR 1970/260 | 2 | 2007-12-03 |  |
 | [Inspection of Boilers Order 1958](../secondary-legislation/pco-drafted/1959/116-inspection-of-boilers-order-1958.md) | SR 1959/116 | 1 | 1959-07-24 | yes |
 | [Inspection of Machinery Act 1874](../act/public/1874/61-inspection-of-machinery-act-1874.md) | 1874 No 61 | 1 | 1874-08-31 |  |
 | [Inspection of Machinery Act 1882](../act/public/1882/59-inspection-of-machinery-act-1882.md) | 1882 No 59 | 1 | 1882-09-15 |  |
@@ -1295,8 +1295,8 @@
 | [Inspection of Machinery Amendment Act 1931](../act/public/1931/48-inspection-of-machinery-amendment-act-1931.md) | 1931 No 48 | 1 | 1931-11-11 |  |
 | [Inspection of Machinery Extension Act 1883](../act/public/1883/12-inspection-of-machinery-extension-act-1883.md) | 1883 No 12 | 1 | 1883-09-08 |  |
 | [Inspector-General of Defence Act 2023](../act/public/2023/42-inspector-general-of-defence-act-2023.md) | 2023 No 42 | 3 | 2025-11-27 | yes |
-| [Inspector-General of Intelligence and Security Act 1996](../act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) | 1996 No 47 | 1 | 2017-09-28 |  |
-| [Inspector-General of Intelligence and Security Amendment Act 2013](../act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) | 2013 No 58 | 1 | 2017-09-28 |  |
+| [Inspector-General of Intelligence and Security Act 1996](../act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) | 1996 No 47 | 11 | 2017-09-28 |  |
+| [Inspector-General of Intelligence and Security Amendment Act 2013](../act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) | 2013 No 58 | 2 | 2017-09-28 |  |
 | [Instant Kiwi (Instant Game) Amendment Rules 2006](../secondary-legislation/pco-drafted/2006/273-instant-kiwi-instant-game-amendment-rules-2006.md) | SR 2006/273 | 1 | 2007-09-04 | yes |
 | [Instant Kiwi (Instant Game) Amendment Rules 2014](../secondary-legislation/pco-drafted/2014/317-instant-kiwi-instant-game-amendment-rules-2014.md) | LI 2014/317 | 1 | 2014-09-24 | yes |
 | [Instant Kiwi (Instant Game) Rules 1992](../secondary-legislation/pco-drafted/1992/38-instant-kiwi-instant-game-rules-1992.md) | SR 1992/38 | 2 | 2014-11-01 | yes |
@@ -1311,21 +1311,21 @@
 | [Insurance (Prudential Supervision) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/196-insurance-prudential-supervision-amendment-regulations-2012.md) | SR 2012/196 | 1 | 2012-07-30 | yes |
 | [Insurance (Prudential Supervision) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/24-insurance-prudential-supervision-amendment-regulations-2014.md) | LI 2014/24 | 1 | 2014-02-24 | yes |
 | [Insurance (Prudential Supervision) Regulations 2010](../secondary-legislation/pco-drafted/2010/454-insurance-prudential-supervision-regulations-2010.md) | SR 2010/454 | 4 | 2014-04-01 | yes |
-| [Insurance Companies (Ratings and Inspections) Act 1994](../act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) | 1994 No 117 | 1 | 2012-03-07 |  |
-| [Insurance Companies (Ratings) Regulations 1995](../secondary-legislation/pco-drafted/1995/112-insurance-companies-ratings-regulations-1995.md) | SR 1995/112 | 1 | 2012-03-07 |  |
+| [Insurance Companies (Ratings and Inspections) Act 1994](../act/public/1994/117-insurance-companies-ratings-and-inspections-act-1994.md) | 1994 No 117 | 4 | 2012-03-07 |  |
+| [Insurance Companies (Ratings) Regulations 1995](../secondary-legislation/pco-drafted/1995/112-insurance-companies-ratings-regulations-1995.md) | SR 1995/112 | 2 | 2012-03-07 |  |
 | [Insurance Companies Act 1940](../act/public/1940/27-insurance-companies-act-1940.md) | 1940 No 27 | 1 | 1940-10-11 |  |
 | [Insurance Companies' Deposits Act 1921–22](../act/public/1921/40-insurance-companies-deposits-act-192122.md) | 1921 No 40 | 1 | 1922-02-06 |  |
 | [Insurance Companies' Deposits Act 1923](../act/public/1923/3-insurance-companies-deposits-act-1923.md) | 1923 No 3 | 1 | 1923-07-30 |  |
-| [Insurance Companies' Deposits Act 1953](../act/public/1953/50-insurance-companies-deposits-act-1953.md) | 1953 No 50 | 1 | 2012-03-07 |  |
+| [Insurance Companies' Deposits Act 1953](../act/public/1953/50-insurance-companies-deposits-act-1953.md) | 1953 No 50 | 5 | 2012-03-07 |  |
 | [Insurance Companies' Deposits Amendment Act 1950](../act/public/1950/82-insurance-companies-deposits-amendment-act-1950.md) | 1950 No 82 | 1 | 1950-12-01 |  |
 | [Insurance Companies' Deposits Amendment Act 1958](../act/public/1958/71-insurance-companies-deposits-amendment-act-1958.md) | 1958 No 71 | 1 | 1958-10-02 |  |
 | [Insurance Companies' Deposits Amendment Act 1971](../act/public/1971/102-insurance-companies-deposits-amendment-act-1971.md) | 1971 No 102 | 1 | 1971-12-08 |  |
 | [Insurance Companies' Deposits Amendment Act 1972](../act/public/1972/72-insurance-companies-deposits-amendment-act-1972.md) | 1972 No 72 | 1 | 1972-10-20 |  |
-| [Insurance Companies' Deposits Amendment Act 1974](../act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) | 1974 No 145 | 1 | 2012-03-07 |  |
+| [Insurance Companies' Deposits Amendment Act 1974](../act/public/1974/145-insurance-companies-deposits-amendment-act-1974.md) | 1974 No 145 | 3 | 2012-03-07 |  |
 | [Insurance Companies' Deposits Amendment Act 1977](../act/public/1977/156-insurance-companies-deposits-amendment-act-1977.md) | 1977 No 156 | 1 | 1977-12-23 |  |
 | [Insurance Companies' Deposits Amendment Act 1982](../act/public/1982/117-insurance-companies-deposits-amendment-act-1982.md) | 1982 No 117 | 1 | 1982-11-30 |  |
-| [Insurance Companies' Deposits Amendment Act 1983](../act/public/1983/51-insurance-companies-deposits-amendment-act-1983.md) | 1983 No 51 | 1 | 2012-03-07 |  |
-| [Insurance Companies' Deposits Amendment Act 2006](../act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) | 2006 No 66 | 1 | 2012-03-07 |  |
+| [Insurance Companies' Deposits Amendment Act 1983](../act/public/1983/51-insurance-companies-deposits-amendment-act-1983.md) | 1983 No 51 | 3 | 2012-03-07 |  |
+| [Insurance Companies' Deposits Amendment Act 2006](../act/public/2006/66-insurance-companies-deposits-amendment-act-2006.md) | 2006 No 66 | 3 | 2012-03-07 |  |
 | [Insurance Companies' Desposits Amendment Act 1927](../act/public/1927/71-insurance-companies-desposits-amendment-act-1927.md) | 1927 No 71 | 1 | 1927-12-05 |  |
 | [Insurance Companies’ Deposits Amendment Act 1922](../act/public/1922/15-insurance-companies-deposits-amendment-act-1922.md) | 1922 No 15 | 1 | 1922-09-28 |  |
 | [Insurance Intermediaries Act 1994](../act/public/1994/41-insurance-intermediaries-act-1994.md) | 1994 No 41 | 9 | 2022-07-01 | yes |
@@ -1339,8 +1339,8 @@
 | [Intellectual Disability (Compulsory Care and Rehabilitation) Regulations 2004](../secondary-legislation/pco-drafted/2004/149-intellectual-disability-compulsory-care-and-rehabilitation-regulations-2004.md) | SR 2004/149 | 2 | 2008-10-01 | yes |
 | [Intelligence and Security (Review) Amendment Act 2021](../act/public/2021/24-intelligence-and-security-review-amendment-act-2021.md) | 2021 No 24 | 1 | 2021-06-28 | yes |
 | [Intelligence and Security Act 2017](../act/public/2017/10-intelligence-and-security-act-2017.md) | 2017 No 10 | 18 | 2026-09-23 | yes |
-| [Intelligence and Security Committee Act 1996](../act/public/1996/46-intelligence-and-security-committee-act-1996.md) | 1996 No 46 | 1 | 2017-09-28 |  |
-| [Intelligence and Security Committee Amendment Act 2013](../act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) | 2013 No 59 | 1 | 2017-09-28 |  |
+| [Intelligence and Security Committee Act 1996](../act/public/1996/46-intelligence-and-security-committee-act-1996.md) | 1996 No 46 | 8 | 2017-09-28 |  |
+| [Intelligence and Security Committee Amendment Act 2013](../act/public/2013/59-intelligence-and-security-committee-amendment-act-2013.md) | 2013 No 59 | 2 | 2017-09-28 |  |
 | [Intercolonial Probate Act 1879](../act/public/1879/38-intercolonial-probate-act-1879.md) | 1879 No 38 | 1 | 1879-12-19 |  |
 | [Interest on Deposits Regulations Revocation Order 1976](../secondary-legislation/pco-drafted/1976/60-interest-on-deposits-regulations-revocation-order-1976.md) | SR 1976/60 | 1 | 2008-11-06 |  |
 | [Interest on Money Act 1868](../act/public/1868/3-interest-on-money-act-1868.md) | 1868 No 3 | 1 | 1868-08-17 |  |
@@ -1350,7 +1350,7 @@
 | [International Air Services Licensing Amendment Act 1951](../act/public/1951/26-international-air-services-licensing-amendment-act-1951.md) | 1951 No 26 | 1 | 1951-12-01 |  |
 | [International Air Services Licensing Amendment Act 1965](../act/public/1965/119-international-air-services-licensing-amendment-act-1965.md) | 1965 No 119 | 1 | 1965-10-28 |  |
 | [International Atomic Energy Agency Name and Emblem Notice 1961](../secondary-legislation/pco-drafted/1961/93-international-atomic-energy-agency-name-and-emblem-notice-1961.md) | SR 1961/93 | 1 | 1961-08-18 | yes |
-| [International Convention for the Safety of Life at Sea](../secondary-legislation/pco-drafted/1950/157-international-convention-for-the-safety-of-life-at-sea.md) | SR 1950/157 | 1 | 2008-11-06 |  |
+| [International Convention for the Safety of Life at Sea](../secondary-legislation/pco-drafted/1950/157-international-convention-for-the-safety-of-life-at-sea.md) | SR 1950/157 | 2 | 2008-11-06 |  |
 | [International Crimes and International Criminal Court Act 2000](../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) | 2000 No 26 | 15 | 2021-10-28 | yes |
 | [International Crimes and International Criminal Court Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/131-international-crimes-and-international-criminal-court-act-commencement-order.md) | SR 2002/131 | 1 | 2007-09-03 | yes |
 | [International Crimes and International Criminal Court Amendment Act 2002](../act/public/2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md) | 2002 No 67 | 2 | 2007-09-03 | yes |
@@ -1364,7 +1364,7 @@
 | [International Finance Agreements Act 1961](../act/public/1961/3-international-finance-agreements-act-1961.md) | 1961 No 3 | 10 | 2022-11-24 | yes |
 | [International Finance Agreements Amendment Act 1966](../act/public/1966/25-international-finance-agreements-amendment-act-1966.md) | 1966 No 25 | 3 | 2018-09-08 | yes |
 | [International Finance Agreements Amendment Act 1968](../act/public/1968/7-international-finance-agreements-amendment-act-1968.md) | 1968 No 7 | 1 | 1968-09-06 |  |
-| [International Finance Agreements Amendment Act 1975](../act/public/1975/54-international-finance-agreements-amendment-act-1975.md) | 1975 No 54 | 1 | 2013-02-27 |  |
+| [International Finance Agreements Amendment Act 1975](../act/public/1975/54-international-finance-agreements-amendment-act-1975.md) | 1975 No 54 | 3 | 2013-02-27 |  |
 | [International Finance Agreements Amendment Act 1976](../act/public/1976/25-international-finance-agreements-amendment-act-1976.md) | 1976 No 25 | 2 | 2007-09-03 | yes |
 | [International Finance Agreements Amendment Act 1992](../act/public/1992/132-international-finance-agreements-amendment-act-1992.md) | 1992 No 132 | 1 | 1992-12-18 |  |
 | [International Finance Agreements Amendment Act 1998](../act/public/1998/115-international-finance-agreements-amendment-act-1998.md) | 1998 No 115 | 3 | 2010-10-01 | yes |
@@ -1377,8 +1377,8 @@
 | [International Finance Agreements Amendment Act Commencement Order 1978](../secondary-legislation/pco-drafted/1978/114-international-finance-agreements-amendment-act-commencement-order-1978.md) | SR 1978/114 | 1 | 2007-09-03 | yes |
 | [International Finance Agreements Amendment Act Commencement Order 1993](../secondary-legislation/pco-drafted/1993/98-international-finance-agreements-amendment-act-commencement-order-1993.md) | SR 1993/98 | 1 | 2007-09-03 | yes |
 | [International Finance Agreements Order 2022](../secondary-legislation/pco-drafted/2022/280-international-finance-agreements-order-2022.md) | SL 2022/280 | 1 | 2022-10-25 | yes |
-| [International Student Contract Dispute Resolution Scheme Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) | LI 2017/75 | 1 | 2024-01-01 |  |
-| [International Student Contract Dispute Resolution Scheme Rules 2016](../secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) | LI 2016/42 | 1 | 2024-01-01 |  |
+| [International Student Contract Dispute Resolution Scheme Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/75-international-student-contract-dispute-resolution-scheme-amendment-rules-2017.md) | LI 2017/75 | 2 | 2024-01-01 |  |
+| [International Student Contract Dispute Resolution Scheme Rules 2016](../secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) | LI 2016/42 | 7 | 2024-01-01 |  |
 | [International Terrorism (Emergency Powers) Act 1987](../act/public/1987/179-international-terrorism-emergency-powers-act-1987.md) | 1987 No 179 | 5 | 2021-10-28 | yes |
 | [International War Crimes Tribunals Act 1995](../act/public/1995/27-international-war-crimes-tribunals-act-1995.md) | 1995 No 27 | 10 | 2021-10-28 | yes |
 | [International War Crimes Tribunals Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/239-international-war-crimes-tribunals-amendment-regulations-2012.md) | SR 2012/239 | 1 | 2012-08-27 | yes |
@@ -1389,11 +1389,11 @@
 | [Interpretation Act 1878](../act/public/1878/14-interpretation-act-1878.md) | 1878 No 14 | 1 | 1878-10-17 |  |
 | [Interpretation Act 1887](../act/public/1887/8-interpretation-act-1887.md) | 1887 No 8 | 1 | 1887-06-10 |  |
 | [Interpretation Act 1888](../act/public/1888/15-interpretation-act-1888.md) | 1888 No 15 | 1 | 1888-08-28 |  |
-| [Interpretation Act 1999](../act/public/1999/85-interpretation-act-1999.md) | 1999 No 85 | 1 | 2021-10-28 |  |
+| [Interpretation Act 1999](../act/public/1999/85-interpretation-act-1999.md) | 1999 No 85 | 7 | 2021-10-28 |  |
 | [Interpretation Act Amendment Act 1872](../act/public/1872/8-interpretation-act-amendment-act-1872.md) | 1872 No 8 | 1 | 1872-09-26 |  |
 | [Interpretation Act Amendment Act 1873](../act/public/1873/76-interpretation-act-amendment-act-1873.md) | 1873 No 76 | 1 | 1873-10-02 |  |
 | [Interpretation Act Amendment Act 1903](../act/public/1903/18-interpretation-act-amendment-act-1903.md) | 1903 No 18 | 1 | 1903-10-30 |  |
-| [Interpretation Amendment Act 2005](../act/public/2005/13-interpretation-amendment-act-2005.md) | 2005 No 13 | 1 | 2021-10-28 |  |
+| [Interpretation Amendment Act 2005](../act/public/2005/13-interpretation-amendment-act-2005.md) | 2005 No 13 | 3 | 2021-10-28 |  |
 | [Intestate Estates Act 1865](../act/public/1865/56-intestate-estates-act-1865.md) | 1865 No 56 | 1 | 1865-10-30 |  |
 | [Intestate Estates Act Amendment Act 1866](../act/public/1866/66-intestate-estates-act-amendment-act-1866.md) | 1866 No 66 | 1 | 1866-10-08 |  |
 | [Intestate Estates Act Amendment Act 1869](../act/public/1869/21-intestate-estates-act-amendment-act-1869.md) | 1869 No 21 | 1 | 1869-08-21 |  |
@@ -1412,11 +1412,11 @@
 | [Invercargill Borough Council Special Rate Empowering Act 1928](../act/local/1928/6-invercargill-borough-council-special-rate-empowering-act-1928.md) | 1928 No 6 | 1 | 1928-09-19 |  |
 | [Invercargill Borough Council Special Rate Empowering Amendment Act 1921](../act/local/1921/3-invercargill-borough-council-special-rate-empowering-amendment-act-1921.md) | 1921 No 3 | 1 | 1921-12-22 |  |
 | [Invercargill Cemetery Vesting Act 1905](../act/local/1905/34-invercargill-cemetery-vesting-act-1905.md) | 1905 No 34 | 2 | 2007-09-03 | yes |
-| [Invercargill City Aluminium Smelter Water Supply Act 1971](../act/local/1971/1-invercargill-city-aluminium-smelter-water-supply-act-1971.md) | 1971 No 1 | 1 | 1971-07-17 | yes |
+| [Invercargill City Aluminium Smelter Water Supply Act 1971](../act/local/1971/1-invercargill-city-aluminium-smelter-water-supply-act-1971.md) | 1971 No 1 | 2 | 1971-07-17 | yes |
 | [Invercargill City Council (Differential Rating Validation) Act 1986](../act/local/1986/8-invercargill-city-council-differential-rating-validation-act-1986.md) | 1986 No 8 | 1 | 1986-11-06 |  |
-| [Invercargill City Council (Reclamations) Empowering Act 1973](../act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) | 1973 No 1 | 1 | 2002-06-01 | yes |
+| [Invercargill City Council (Reclamations) Empowering Act 1973](../act/local/1973/1-invercargill-city-council-reclamations-empowering-act-1973.md) | 1973 No 1 | 2 | 2002-06-01 | yes |
 | [Invercargill City Council Tramway Depreciation Fund Empowering Act 1940](../act/local/1940/3-invercargill-city-council-tramway-depreciation-fund-empowering-act-1940.md) | 1940 No 3 | 1 | 1940-08-30 |  |
-| [Invercargill City Council Vesting and Empowering (Gasworks Site) Act 1992](../act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | 1992 No 3 | 1 | 1992-10-02 | yes |
+| [Invercargill City Council Vesting and Empowering (Gasworks Site) Act 1992](../act/local/1992/3-invercargill-city-council-vesting-and-empowering-gasworks-site-act-1992.md) | 1992 No 3 | 2 | 1992-10-02 | yes |
 | [Invercargill City Council Vesting and Empowering Act 1982](../act/local/1982/5-invercargill-city-council-vesting-and-empowering-act-1982.md) | 1982 No 5 | 1 | 1982-10-26 |  |
 | [Invercargill City Fire and Accident Insurance Fund Empowering Act 1930](../act/local/1930/5-invercargill-city-fire-and-accident-insurance-fund-empowering-act-1930.md) | 1930 No 5 | 1 | 1930-09-29 |  |
 | [Invercargill City Fire and Accident Insurance Fund Empowering Amendment Act 1952](../act/local/1952/5-invercargill-city-fire-and-accident-insurance-fund-empowering-amendment-act-1952.md) | 1952 No 5 | 1 | 1952-08-29 |  |
@@ -1461,8 +1461,8 @@
 | [Invercargill Waterworks Loan Act 1878](../act/local/1878/11-invercargill-waterworks-loan-act-1878.md) | 1878 No 11 | 1 | 1878-10-29 |  |
 | [Invercargill Waterworks Reserve Act 1887](../act/local/1887/15-invercargill-waterworks-reserve-act-1887.md) | 1887 No 15 | 2 | 2007-09-03 | yes |
 | [Invest New Zealand Act 2025](../act/public/2025/33-invest-new-zealand-act-2025.md) | 2025 No 33 | 1 | 2025-06-27 | yes |
-| [Investment Advisers (Disclosure) Act 1996](../act/public/1996/104-investment-advisers-disclosure-act-1996.md) | 1996 No 104 | 1 | 2008-04-01 |  |
-| [Investment Advisers (Disclosure) Amendment Act 1998](../act/public/1998/51-investment-advisers-disclosure-amendment-act-1998.md) | 1998 No 51 | 1 | 2008-02-29 |  |
+| [Investment Advisers (Disclosure) Act 1996](../act/public/1996/104-investment-advisers-disclosure-act-1996.md) | 1996 No 104 | 4 | 2008-04-01 |  |
+| [Investment Advisers (Disclosure) Amendment Act 1998](../act/public/1998/51-investment-advisers-disclosure-amendment-act-1998.md) | 1998 No 51 | 3 | 2008-02-29 |  |
 | [Iron and Steel Industries Act 1914](../act/public/1914/58-iron-and-steel-industries-act-1914.md) | 1914 No 58 | 1 | 1914-11-05 |  |
 | [Iron and Steel Industries Amendment Act 1920](../act/public/1920/51-iron-and-steel-industries-amendment-act-1920.md) | 1920 No 51 | 1 | 1920-11-05 |  |
 | [Iron and Steel Industries Amendment Act 1925](../act/public/1925/3-iron-and-steel-industries-amendment-act-1925.md) | 1925 No 3 | 1 | 1925-07-31 |  |

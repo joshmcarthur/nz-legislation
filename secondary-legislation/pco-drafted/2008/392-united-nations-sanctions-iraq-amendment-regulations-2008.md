@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04ac788293074db729182b6915ad4dbd4d91a87a/secondary-legislation/pco-drafted/2008/392-united-nations-sanctions-iraq-amendment-regulations-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04ac788293074db729182b6915ad4dbd4d91a87a) |  |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218199821c0ab32efa1bf59cd03aff023e51022c/secondary-legislation/pco-drafted/2008/392-united-nations-sanctions-iraq-amendment-regulations-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/949a8ae79b536e9c5f5c771bebfa7efb38b671c1..3f2b0cd12702e135bf58053e01b9cdd84eb7e53a) |
+| 20 October 2008 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c8fec5969923cfc8f837b3bc6f2156da86337f5/secondary-legislation/pco-drafted/2008/392-united-nations-sanctions-iraq-amendment-regulations-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c8fec5969923cfc8f837b3bc6f2156da86337f5) |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02cd68e87432f55d3d5b34b8fe0fc6b7e77d53d9/secondary-legislation/pco-drafted/2008/392-united-nations-sanctions-iraq-amendment-regulations-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e263520777544f59532476b0adf575bd322537ac..9b8baddd1da751304e95997b2c013b4cb749eda1) |
 
 ## What this law changed (1)
 
-- 20 November 2008: [United Nations Sanctions (Iraq) Regulations 1991](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2237222f6cac89614b5e2e2c084aa66907113cc1))
+- 20 November 2008: [United Nations Sanctions (Iraq) Regulations 1991](../../../secondary-legislation/pco-drafted/1991/92-united-nations-sanctions-iraq-regulations-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a9b884e5c91ae5079e32b80e4e3dca3b99310b4))

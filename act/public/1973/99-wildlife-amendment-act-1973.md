@@ -1,6 +1,6 @@
 # Wildlife Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6eb76fabcb18ec21b682f88b7d231bf781b7690a/99-wildlife-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/99-wildlife-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/99/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7bed88ea03bcc64678a52679c804401a6492be57/99-wildlife-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/99-wildlife-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/99/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 99** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a58b1027759798df3de72fd1548d315fb48043f/act/public/1973/99-wildlife-amendment-act-1973.md) | first version |  |
+| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd14c61cb9a7013ae79c746fd2c433d27a5af32f/act/public/1973/99-wildlife-amendment-act-1973.md) | first version |  |

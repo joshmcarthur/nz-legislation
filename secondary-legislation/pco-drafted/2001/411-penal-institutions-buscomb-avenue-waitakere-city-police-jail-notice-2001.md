@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/776a4a10177046ac41a1f7ed897c61a6d97e44a6/secondary-legislation/pco-drafted/2001/411-penal-institutions-buscomb-avenue-waitakere-city-police-jail-notice-2001.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62f7cb0b40ebeb09facb2be321810ed0395da98a/secondary-legislation/pco-drafted/2001/411-penal-institutions-buscomb-avenue-waitakere-city-police-jail-notice-2001.md) | first version |  |

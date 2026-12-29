@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38cc18d82592074c9ef5e2b971a5aa799335e870/act/public/2005/121-taxation-urgent-measures-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/38cc18d82592074c9ef5e2b971a5aa799335e870) |  |
-| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d214ffbb22fb91316d7e0cf2167217689343671/act/public/2005/121-taxation-urgent-measures-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/93ce87088030adf927ae2028d733de03563c167f..745dd6acc3d50734143216708d110fa0a2986b5b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80b2843d4d5434a878cf05a9a6ca8ffacc9a5bf7/act/public/2005/121-taxation-urgent-measures-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80b2843d4d5434a878cf05a9a6ca8ffacc9a5bf7) |  |
+| 21 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49b45914d7bd14f5848e7b96b48ef425e6aa7eae/act/public/2005/121-taxation-urgent-measures-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fcefb03da57129a6864d2aca1e7ea6189df30d58..403e9fc22e7e042d9e8b267427cfc666a4fbd6b6) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))

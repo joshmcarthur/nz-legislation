@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/842530e0d0d5ec8e2f8dd121cc73222cf132308d/secondary-legislation/pco-drafted/2011/371-gas-safety-and-measurement-amendment-regulations-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8ae7e43f4e2bde88380a443d176edad0971824d/secondary-legislation/pco-drafted/2011/371-gas-safety-and-measurement-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 November 2011: [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/402df5740f9cc45c45bacef8db020d386f0592f5))
+- 10 November 2011: [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d75da4c5c2d0d4b3ffd759d50999e8262c031fe3))

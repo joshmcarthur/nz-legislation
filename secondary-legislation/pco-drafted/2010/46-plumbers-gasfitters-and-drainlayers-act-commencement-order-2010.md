@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3ba605b9ee8873d7a50bdcb671c7fb8556b7c26/secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70aac5a301d6a5a32b9b7568675507929ab0e82a/secondary-legislation/pco-drafted/2010/46-plumbers-gasfitters-and-drainlayers-act-commencement-order-2010.md) | first version |  |

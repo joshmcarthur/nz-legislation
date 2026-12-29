@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/221f169253b24f02cb328762d87814550aae5a8b/act/public/2000/84-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/221f169253b24f02cb328762d87814550aae5a8b) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e62d45ff93ab41a449cf3eb4ead4ec34108f779/act/public/2000/84-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1584c1a81025f9576e216c47b19cabe0717c62f0..26a146528d9f2a19c6a739d736f447177d210917) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9074cb34b5db00ccc73444c35d6bbe170e1f084/act/public/2000/84-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a9074cb34b5db00ccc73444c35d6bbe170e1f084) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5886c17820a82f986dad21db03c46784211320ee/act/public/2000/84-territorial-sea-contiguous-zone-and-exclusive-economic-zone-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d3c0f17525dbb654770e1471d734a2353f31e8f..b6ea8bb6b205adcc8251c046ae98cfde6b72671a) |
 
 ## What this law changed (1)
 
-- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cf8afc8238d128e3aa44f94202be494b7b3dfe1))
+- 15 December 2005: [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90bd22a2c5fad9d0bb1dfb747c3cff05bdb4c107))

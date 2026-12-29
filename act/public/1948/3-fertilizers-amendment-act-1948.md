@@ -1,6 +1,6 @@
 # Fertilizers Amendment Act 1948
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/866c9a89e9c53f9f1e182ab30e0033296c80f5ca/3-fertilizers-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/3-fertilizers-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7d1816f1fffcaa577358d817ba013a0ee39cac29/3-fertilizers-amendment-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/3-fertilizers-amendment-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/3/en/latest/) · [All legislation](../../../README.md)
 
 **1948 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 July 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2febf84009fb209996aeef1c43c37eee7efbec4f/act/public/1948/3-fertilizers-amendment-act-1948.md) | first version |  |
+| 14 July 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24b27e7477e812181cd638984c5078165f2d375d/act/public/1948/3-fertilizers-amendment-act-1948.md) | first version |  |

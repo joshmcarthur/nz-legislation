@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40388bef1535be7f8e68ee300292d5ee96b13a9c/act/public/2010/36-local-government-auckland-council-amendment-act-2010.md) | first version |  |
+| 14 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f26afd74dbc0df727ad0461b8777ff28f2d7bf7/act/public/2010/36-local-government-auckland-council-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (3)
 
-- 15 June 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1976dc0790843d27ccb77f98ab4cf3d8ca589509))
-- 1 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dcd12381f7f05cb01b0df145084a8d716ea338e))
-- 27 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb5c35d0d77dbb1ba031b3ffedb2af8cd53121ee))
+- 15 June 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1b63aa8e24c968384ecad143f55a8888bc9e9b04))
+- 1 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/24784b55a47bc4b06f36126aedc78779f154d23b))
+- 27 November 2010: [Local Government (Auckland Council) Act 2009](../../../act/public/2009/32-local-government-auckland-council-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e703d6d446825ffe180589012f9cc8877b4839e))

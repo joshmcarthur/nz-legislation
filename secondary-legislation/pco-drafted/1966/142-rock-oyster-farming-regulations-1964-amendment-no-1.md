@@ -1,6 +1,6 @@
 # Rock Oyster Farming Regulations 1964, Amendment No 1
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fe9e4805dd4d57b220373abbc89f720dc8ac0f44/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/142/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8767f32b9235c2ad38cec6d3bf75bc9e12d18be1/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1966/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1966/142/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1966/142** · Ended on 1 January 2005. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe9e4805dd4d57b220373abbc89f720dc8ac0f44/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) | first version |  |
+| 1 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8767f32b9235c2ad38cec6d3bf75bc9e12d18be1/142-rock-oyster-farming-regulations-1964-amendment-no-1.md) | first version |  |

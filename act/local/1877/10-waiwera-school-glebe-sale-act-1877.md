@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d003b85505511babb6d39a1c10481d55dbed7a2b/act/local/1877/10-waiwera-school-glebe-sale-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d003b85505511babb6d39a1c10481d55dbed7a2b) |  |
-| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee48c3e8bbec7bb21b5cd1edd879741af528bd44/act/local/1877/10-waiwera-school-glebe-sale-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4e480c463280c998da3322cb27e2268ee229995a..ade8ddf2c928bb6e676e109a7a7789a863d62b2d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51402a8e877415faae39c6dde53e18bec7ab5175/act/local/1877/10-waiwera-school-glebe-sale-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/51402a8e877415faae39c6dde53e18bec7ab5175) |  |
+| 14 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c4ba9ff7025c90719b93b307222be32e8090255/act/local/1877/10-waiwera-school-glebe-sale-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8dd2b5a647c078aa66c4d88d8b9f1db6e7c162f5..192296b9f1da6e7c570c37c6cc1510859f7bca69) |

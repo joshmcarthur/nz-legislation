@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a4e3c2a551c40c399f0cdc5f93ae3af9ea95212/secondary-legislation/pco-drafted/2010/366-civil-aviation-cape-town-convention-and-aircraft-protocol-declarations-order.md) | first version |  |
+| 18 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2bf3d11456317baebbdcb1698d5405e1161dea3/secondary-legislation/pco-drafted/2010/366-civil-aviation-cape-town-convention-and-aircraft-protocol-declarations-order.md) | first version |  |

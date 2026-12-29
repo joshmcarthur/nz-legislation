@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ee232024626b09c8358aeb2cbc9f659e973162f/secondary-legislation/pco-drafted/2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md) | first version |  |
+| 16 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d5996ec16bf9a80c8f193ea24e139afc917d4f9/secondary-legislation/pco-drafted/2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 March 2020: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/720758a45116d1923e916966086bde609d101a7d))
+- 18 March 2020: [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f22e06750542f1c6a0581027e0cea24f7fb3b64))

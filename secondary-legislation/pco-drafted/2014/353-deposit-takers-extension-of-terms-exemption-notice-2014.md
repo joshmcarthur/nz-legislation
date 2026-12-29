@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6e7cbf2b4433feef0a626e26151e7e424b81b4f/secondary-legislation/pco-drafted/2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md) | first version |  |
+| 5 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/446fb0ee05c11685da7c102a6e5ca911ee29d53f/secondary-legislation/pco-drafted/2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md) | first version |  |
+
+## What this law changed (2)
+
+- 1 September 2014: [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](../../../secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb92ddafc9fcf1abd819b42fbf4ac2a2cb93823e))
+- 1 September 2014: [Deposit Takers (Funding Conduits) Exemption Notice 2010](../../../secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27bfd744b836c1cfe729b4489829befd6012ef86))

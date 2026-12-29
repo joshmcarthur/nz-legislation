@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0c1208e70581800c76fcb884b7d913a9c904d89/secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md) | first version |  |
+| 11 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c72d03c0db313f6f2f5aee0b5e0a0e927d23032b/secondary-legislation/pco-drafted/2008/248-crown-entities-new-zealand-fast-forward-fund-limited-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 August 2008: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfce92d12df87b4160d401e93845c2e88fc573ef))
+- 15 August 2008: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35eca2b6d10663ffe7ea7472a3ce15eb727468a1))

@@ -10,17 +10,20 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Family Courts Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bc317aac91509f784acb0a899738b2aa521e03c/act/public/2000/65-family-courts-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bc317aac91509f784acb0a899738b2aa521e03c) |  |
-| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d1abfeb4ba7f0615557c1826f9828aa64c995bb/act/public/2000/65-family-courts-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07b5c27d9c6f6829e124d6aa217af5bbd9dc530f..67529703e85df474cd7142059aeb6ae6c2fa886a) |
+| 3 September 2007 | [Family Courts Amendment Act Commencement Order 2002](../../../secondary-legislation/pco-drafted/2002/254-family-courts-amendment-act-commencement-order-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/80031aa58c1f3068fdb20a49cd8a2868635ab418/act/public/2000/65-family-courts-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80031aa58c1f3068fdb20a49cd8a2868635ab418) |  |
+| 14 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef1f3b983ee2c47bba202b40a34caa6e2937f317/act/public/2000/65-family-courts-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6123071e97a2d589a5d457161fe913880c34c4e4..3ef3cad75aee32fa8d407434e573037b930eb660) |
 
-## What this law changed (9)
+## What this law changed (12)
 
-- 13 September 2002: [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd8032f120a6dcde5e42654e012bdc0b818c8ac8))
-- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92b302a2b48e03e7b61bcb280014bfad50bf77a9))
-- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f67b8f8c8a00bfe4fbc24166dee85983eb0ae12))
-- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a8c0d9fbdde27d3311960e44b84353b43fd207b))
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))
-- 3 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c21ed67e6bc0522eac246271962a4fd3ebdd424))
-- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ce0b79d27bc800500720fdcd00b919d642d7c30))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c5632f6c208fe91c2d672cf24c7263d8cc9f21))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))
+- 13 September 2002: [Domestic Actions Act 1975](../../../act/public/1975/53-domestic-actions-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/560f8b39ca6f7935f46f24789bed5760f8c20307))
+- 1 August 2007: [Evidence Amendment Act (No 2) 1980](../../../act/public/1980/27-evidence-amendment-act-no-2-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45a7ce42da8e74f97c9a4dbe9f1586150622904e))
+- 3 September 2007: [Marriage Act 1955](../../../act/public/1955/92-marriage-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ee7f33f0c901046c23cbe86b309829f0c155ada))
+- 3 September 2007: [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/47812b3ac2c26f49e27a1ce0d290e12829dcbf2c))
+- 3 September 2007: [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8aa7ae85f9718c11eff28d7a41a74623ef79148d))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))
+- 3 September 2007: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f33b571c554933fab18c713fea1a361e63a0de3c))
+- 3 September 2007: [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00f4dbc2837a54b4cfa0b04a6f2b9e2877723e84))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfeb270d02bf05d65d57aa998008e31360434ef))
+- 3 September 2007: [Domestic Violence Act 1995](../../../act/public/1995/86-domestic-violence-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d3c1e904d40099dc558bd3ad7d60ff52c0788985))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebcc735e4dfb47fd9e987ac343cf20d3242f8d26))

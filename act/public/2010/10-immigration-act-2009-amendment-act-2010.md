@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16b88a7fa5f08dba2fb706584201807985ae9649/act/public/2010/10-immigration-act-2009-amendment-act-2010.md) | first version |  |
+| 8 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d020fc0487bbeb0f16cf21a4f37bbecf718a1a9/act/public/2010/10-immigration-act-2009-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 April 2010: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e80fc308dfa82e8d5d5bbb1aeaa07a2cf76fbc6b))
+- 9 April 2010: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90bd642cb9aedcafa755ac50fbd49444cb7768f0))

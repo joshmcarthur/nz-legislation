@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4cd3ff374ff64958909278a50142607f94c378c/act/provincial/1875/487-university-of-otago-lands-trust-ordinance-1875-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b93005c1418c1b086d80f6f868eb141c91fc3930/act/provincial/1875/487-university-of-otago-lands-trust-ordinance-1875-o.md) | first version |  |

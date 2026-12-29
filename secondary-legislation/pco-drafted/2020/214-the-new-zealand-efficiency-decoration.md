@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64bb64b30f947b7b94521cc608425c42acb876a4/secondary-legislation/pco-drafted/2020/214-the-new-zealand-efficiency-decoration.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acc9c2ef98df26eb33268abcaff3efff336d7968/secondary-legislation/pco-drafted/2020/214-the-new-zealand-efficiency-decoration.md) | first version |  |

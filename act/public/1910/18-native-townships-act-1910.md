@@ -1,6 +1,6 @@
 # Native Townships Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7e894f5c4a835e26e2f7528944b77ab3914d739c/18-native-townships-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/18-native-townships-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/18/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/546bcc21639a178010a56da5add0bc74f63975cd/18-native-townships-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/18-native-townships-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/18/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 18** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b89998cbae3327d17714106de4df3ffd466e0284/act/public/1910/18-native-townships-act-1910.md) | first version |  |
+| 25 October 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5095ab5e570f991ec775b84107bbe93a8a90f7f/act/public/1910/18-native-townships-act-1910.md) | first version |  |

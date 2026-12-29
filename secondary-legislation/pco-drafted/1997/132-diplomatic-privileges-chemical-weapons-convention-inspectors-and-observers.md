@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d07030ec13df1f27e3c7efebd2c87cd03f3417ae/secondary-legislation/pco-drafted/1997/132-diplomatic-privileges-chemical-weapons-convention-inspectors-and-observers.md) | first version |  |
+| 18 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/611fcbba542f02db3b714e3a53cac6aa8318c171/secondary-legislation/pco-drafted/1997/132-diplomatic-privileges-chemical-weapons-convention-inspectors-and-observers.md) | first version |  |

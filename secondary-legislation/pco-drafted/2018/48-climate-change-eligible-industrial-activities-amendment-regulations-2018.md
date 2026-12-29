@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2881fe4f7eae378ee25c0fe180adf5caacb0324/secondary-legislation/pco-drafted/2018/48-climate-change-eligible-industrial-activities-amendment-regulations-2018.md) | first version |  |
+| 26 March 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920edce8ef4850f5973f27543749a901a2b8cb0e/secondary-legislation/pco-drafted/2018/48-climate-change-eligible-industrial-activities-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 April 2018: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9025ac9bd4fde9c35c12d708161914a41fbbaf22))
+- 26 April 2018: [Climate Change (Eligible Industrial Activities) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1a848dfe2eb1648c4516c5b4963116a6e8117f4))

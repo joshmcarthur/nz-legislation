@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a71ea47c960a0be55be80e9c3c20124c58866db7/secondary-legislation/pco-drafted/2018/127-taxation-review-authorities-amendment-regulations-2018.md) | first version |  |
+| 30 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f2d1802d187adc0779e57c3033949ebc574bf15/secondary-legislation/pco-drafted/2018/127-taxation-review-authorities-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 August 2018: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9712cd86146dcf9a729274287447f294308bd0))
+- 30 August 2018: [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2881f22cc6b12117e6c2d01f2f04f5a2ce65d22c))

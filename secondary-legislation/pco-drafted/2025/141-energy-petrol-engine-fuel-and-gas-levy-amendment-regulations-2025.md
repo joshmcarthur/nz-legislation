@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0bf1caa589781586c0a84c7cd1183405360401f/secondary-legislation/pco-drafted/2025/141-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2025.md) | first version |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d97b87eabd81f7cb507fbaa0cd4d903a0a12b4c/secondary-legislation/pco-drafted/2025/141-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017](../../../secondary-legislation/pco-drafted/2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7cedc0b81748ebed86684e70b66b5f6a2f5da61))
+- 1 July 2025: [Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017](../../../secondary-legislation/pco-drafted/2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32ac54dcc001e3ebd6a7109e06482360f0eba9e2))

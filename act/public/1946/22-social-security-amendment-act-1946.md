@@ -1,6 +1,6 @@
 # Social Security Amendment Act 1946
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5d66c6e9060cd567f02cc1a5a64889c4d6e2cb4/22-social-security-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/22-social-security-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/22/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dab4a5f71cd7f0a880e9348dfce7acca57c7db52/22-social-security-amendment-act-1946.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1946/22-social-security-amendment-act-1946.md) · [Official version](https://www.legislation.govt.nz/act/public/1946/22/en/latest/) · [All legislation](../../../README.md)
 
 **1946 No 22** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cab3338e0f13b5f4bb73a41547b86c5040399b4/act/public/1946/22-social-security-amendment-act-1946.md) | first version |  |
+| 9 October 1946 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89f488b5a9376feee3f0c715c7168b9532fc084b/act/public/1946/22-social-security-amendment-act-1946.md) | first version |  |

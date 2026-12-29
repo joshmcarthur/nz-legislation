@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94e0fe868e69cd8f6029a4ca661a176484462992/act/public/2013/145-weights-and-measures-amendment-act-2013.md) | first version |  |
+| 17 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb6625e551d661c82f2976dd9b722e8835752864/act/public/2013/145-weights-and-measures-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2013: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a06ffb3788e375805855cc2f9c1e5b36a6fa0e0))
+- 18 December 2013: [Weights and Measures Act 1987](../../../act/public/1987/15-weights-and-measures-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ec0f06231e50ea28d4b1025264b52d4f052ac9e))

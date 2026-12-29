@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/51409f12ce38cae401308cb74517e9e50163f761/act/public/2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md) | first version |  |
+| 3 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9dce4c066346e02817403d3130d5471618b090b/act/public/2026/54-social-security-jobseeker-support-and-accommodation-supplement-amendment-act.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 November 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/012b3dfa36bc8b1646ba369b82b7758253cf5f5d))
+- 2 November 2026: [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cea36afbcca34b608b6e0316a7ffb9cd9d115c08))

@@ -1,6 +1,6 @@
 # Sheep Acts Amendment Act 1887
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fdf4e55f0f06bbbf9d8ae009617e25ff560da532/28-sheep-acts-amendment-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1887/28-sheep-acts-amendment-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/public/1887/28/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/219b96c3bc81c242d051eb557ae0488dcc273728/28-sheep-acts-amendment-act-1887.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1887/28-sheep-acts-amendment-act-1887.md) · [Official version](https://www.legislation.govt.nz/act/public/1887/28/en/latest/) · [All legislation](../../../README.md)
 
 **1887 No 28** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b64231f9cd71b1a0450e34dfedd36c5055c550e/act/public/1887/28-sheep-acts-amendment-act-1887.md) | first version |  |
+| 23 December 1887 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2162465ac721cb3aeb75366da3f88a82ab8ca458/act/public/1887/28-sheep-acts-amendment-act-1887.md) | first version |  |

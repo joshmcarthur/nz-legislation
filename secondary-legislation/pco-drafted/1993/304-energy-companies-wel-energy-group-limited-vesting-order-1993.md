@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a632ac2ccfc775e3239dd9273ad252c5017f23d/secondary-legislation/pco-drafted/1993/304-energy-companies-wel-energy-group-limited-vesting-order-1993.md) | first version |  |
+| 24 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/66f82cb45bd2d15c99c0144154934fb43e403661/secondary-legislation/pco-drafted/1993/304-energy-companies-wel-energy-group-limited-vesting-order-1993.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d58df8c1c1c087d1165e730083484480913f2bb4/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d58df8c1c1c087d1165e730083484480913f2bb4) |  |
-| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb5f4f6dc95ff441fa382e9545ebcf774406328b/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0ad5bee19247a22624a6521b00e7031ebd5ceb2..a3330e2b85008a79bf337e62d07edfb2e7d5c780) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93e02b8185319788e6087c868da1cb3cf7b49bb2/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93e02b8185319788e6087c868da1cb3cf7b49bb2) |  |
+| 21 November 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bae854e3f8da0f6a907422c66f87edc12971d6b/act/local/1910/13-waikouaiti-county-council-reserve-vesting-act-1910.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5e439ae028e0c17bca34cb967e32bb69f11e16ef..2f18f6d5b67ebf3bfea2cf702c71379bb5c22342) |

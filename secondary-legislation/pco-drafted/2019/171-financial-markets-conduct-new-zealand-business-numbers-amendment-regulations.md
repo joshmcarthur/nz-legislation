@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0aad3e4969c2691f6c35c55e07f120ed62faa55/secondary-legislation/pco-drafted/2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5694d16047c6191d5752be51e59064fe09c1e74a/secondary-legislation/pco-drafted/2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 September 2019: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67aafa726c5280f21a9a4a80b1d857f2051bc0d1))
+- 2 September 2019: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/823fedee4b71a03c4f78e90665e902df7a3fa334))

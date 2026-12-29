@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acc68ded9ad3ff40fd09bdf8b3069358cffa4bab/secondary-legislation/pco-drafted/2026/307-climate-change-auctions-limits-and-price-controls-for-units-amendment.md) | first version |  |
+| 28 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9671c3e2e38f80a256f8dbe25c6960452f68217a/secondary-legislation/pco-drafted/2026/307-climate-change-auctions-limits-and-price-controls-for-units-amendment.md) | first version |  |

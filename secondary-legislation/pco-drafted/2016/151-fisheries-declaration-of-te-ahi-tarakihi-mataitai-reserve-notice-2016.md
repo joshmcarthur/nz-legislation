@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56bc57e79f361129f9725b0c42f86150c2c28d10/secondary-legislation/pco-drafted/2016/151-fisheries-declaration-of-te-ahi-tarakihi-mataitai-reserve-notice-2016.md) | first version |  |
+| 18 June 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e199e7b022e38a691f309ae7d68ada71879d8d65/secondary-legislation/pco-drafted/2016/151-fisheries-declaration-of-te-ahi-tarakihi-mataitai-reserve-notice-2016.md) | first version |  |

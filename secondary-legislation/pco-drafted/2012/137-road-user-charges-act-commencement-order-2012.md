@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20b0dd95be219bcdff2105d5072ee281511426ce/secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md) | first version |  |
+| 11 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8cbee58ea1a2e5ce8474c78b1c00afb7fd7ba538/secondary-legislation/pco-drafted/2012/137-road-user-charges-act-commencement-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0fcaea4e9b9c3b658c300cc3297423a0349b36e8))
+- 1 August 2012: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a4624ba9c1747ec7c4070a56a673a64e5af571))

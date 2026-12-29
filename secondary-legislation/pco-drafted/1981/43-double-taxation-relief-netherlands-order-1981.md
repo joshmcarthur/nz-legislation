@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a62411798e32c3ed34b93b3ce4786988e57ae9d7/secondary-legislation/pco-drafted/1981/43-double-taxation-relief-netherlands-order-1981.md) | first version |  |
+| 22 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c624ecfcab34fce45899f3d0b1a0a13b9c49db83/secondary-legislation/pco-drafted/1981/43-double-taxation-relief-netherlands-order-1981.md) | first version |  |

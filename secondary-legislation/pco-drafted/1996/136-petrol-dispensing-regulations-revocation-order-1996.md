@@ -1,6 +1,6 @@
 # Petrol Dispensing Regulations Revocation Order 1996
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/843bc00753ddb6e50cbe1a7956886b69d20bc243/136-petrol-dispensing-regulations-revocation-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/136-petrol-dispensing-regulations-revocation-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/136/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e26d22b5e4592fc96c7e81899f17e69007687e4b/136-petrol-dispensing-regulations-revocation-order-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/136-petrol-dispensing-regulations-revocation-order-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/136/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1996/136** · Ended on 6 November 2008. Not on `main` · Ministry of Commerce
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/843bc00753ddb6e50cbe1a7956886b69d20bc243/136-petrol-dispensing-regulations-revocation-order-1996.md) | first version |  |
+| 6 November 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e26d22b5e4592fc96c7e81899f17e69007687e4b/136-petrol-dispensing-regulations-revocation-order-1996.md) | first version |  |

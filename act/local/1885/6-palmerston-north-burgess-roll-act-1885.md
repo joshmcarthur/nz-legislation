@@ -1,6 +1,6 @@
 # Palmerston North Burgess Roll Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/92427df134ffebe5bb92dd5a3b6d08e8810e8371/6-palmerston-north-burgess-roll-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/6-palmerston-north-burgess-roll-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1480d1ba13c6d224952c39b02c9dc82c3de343c2/6-palmerston-north-burgess-roll-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1885/6-palmerston-north-burgess-roll-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/local/1885/6/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 6** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad0ae87388e1591d2ef0bf57fe6506cf9e139d47/act/local/1885/6-palmerston-north-burgess-roll-act-1885.md) | first version |  |
+| 22 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74574c3fe51d97e74646eea458e808fa5445a239/act/local/1885/6-palmerston-north-burgess-roll-act-1885.md) | first version |  |

@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c7e593a80e8a39f5127c0b0bac020fa9c42c9f4/act/public/1997/91-crown-minerals-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c7e593a80e8a39f5127c0b0bac020fa9c42c9f4) |  |
-| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/310f504f580a561e3d96c3895d7c07a9e337cf61/act/public/1997/91-crown-minerals-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5fe0678c5bc3499245607c21e5773b1d9ea84d88..3d47ccd4161b9e98588b2918d7fae62c5b2158da) |
+| 3 September 2007 | [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bafc5cad12a171143fe167169a47c13d2a20c00/act/public/1997/91-crown-minerals-amendment-act-no-2-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4bafc5cad12a171143fe167169a47c13d2a20c00) |  |
+| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f70a20562c6bfc3471d7a3cd13def795e0fa7920/act/public/1997/91-crown-minerals-amendment-act-no-2-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0e354770bc051e5fe57233f62c6ab962c26fa5cb..e1934db942bb83a7da1650f728e7d29bc0c1dae4) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))
-- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f1ec68b365e11f1ef818432afed2cde6424b1df))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))
+- 3 September 2007: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f76f276a606e23b525b6947840e2606759de0567))

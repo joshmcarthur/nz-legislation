@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14f139c50be0150a8bfcd6292623066d6086d5e6/act/public/2026/4-employment-relations-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14f139c50be0150a8bfcd6292623066d6086d5e6) |  |
-| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/afac5d659ec9ab0f76ece7c4c1599c8e2d404260/act/public/2026/4-employment-relations-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b96a919fb0c2be251cc16ba6e6b60b99c5e65a5c..2b9e777bb4eae1f571a8fa30a1c44cc36ada7bcb) |
+| 20 February 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d23ab504116b4f3b9f9904a39336921ad13da018/act/public/2026/4-employment-relations-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d23ab504116b4f3b9f9904a39336921ad13da018) |  |
+| 20 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e5af93d7e409c96e564f9426a599015534684cc/act/public/2026/4-employment-relations-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f7b91c52485606e1250ba48779bf6fa4fb18c7cf..cc6b955e9efe32589d13a18e1c2bf126fc884748) |
 
 ## What this law changed (1)
 
-- 21 February 2026: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/04f0a197a50028850112ceaeb9f6bc84c13f55e3))
+- 21 February 2026: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/032609ec22435126e7c83eb3aec020bc760db5ae))

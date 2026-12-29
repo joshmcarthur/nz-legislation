@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22d44fdd1f8ce754d7fc89530d3157c116c2a684/secondary-legislation/pco-drafted/2025/246-land-transport-approved-oral-fluid-screening-device-notice-2025.md) | first version |  |
+| 11 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b6d44b03e22a5c718bdabcd66ba48e9ed7f3a3b/secondary-legislation/pco-drafted/2025/246-land-transport-approved-oral-fluid-screening-device-notice-2025.md) | first version |  |

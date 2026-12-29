@@ -10,5 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/944a8ad92a83eef27474e04eb61149ce2463f0ef/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/944a8ad92a83eef27474e04eb61149ce2463f0ef) |  |
-| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f78668dcb471a252960415b338af2ef5341e93ac/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a059d232874c0a1706209bbcde713a7aa60d1e59..6c1cbda1ae9b8c5f5d4d4e032ee944f5ebd11fe3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/384e15749ea4d5d95e1f1b3f0a255089d3e626b8/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/384e15749ea4d5d95e1f1b3f0a255089d3e626b8) |  |
+| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa755a1101c84dfce7b0340cba5748e3f1ec6fb8/act/public/1995/45-transport-vehicle-and-driver-registration-and-licensing-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f35438541294dc136b872738424ed91b884b6e04..b3eed6bdd4493b30d173ec57aa556d33ad35c620) |
+
+## What this law changed (1)
+
+- 3 September 2007: [Transport (Vehicle and Driver Registration and Licensing) Act 1986](../../../act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d518d84a0f1b3dc63def85312ad724ee90d7cbe1))

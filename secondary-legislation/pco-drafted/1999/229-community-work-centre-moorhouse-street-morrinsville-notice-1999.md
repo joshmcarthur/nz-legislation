@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c741e1fdb84a827fdf4269529f455bace97c9af/secondary-legislation/pco-drafted/1999/229-community-work-centre-moorhouse-street-morrinsville-notice-1999.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ca8f67acaf1b3a59ce411f82221be4cbd77f09b8/secondary-legislation/pco-drafted/1999/229-community-work-centre-moorhouse-street-morrinsville-notice-1999.md) | first version |  |

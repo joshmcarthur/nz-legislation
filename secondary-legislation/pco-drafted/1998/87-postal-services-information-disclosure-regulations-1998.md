@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/661f3a8f10ec4a4f9c1405bf7da4ee6a1c6a4b3e/secondary-legislation/pco-drafted/1998/87-postal-services-information-disclosure-regulations-1998.md) | first version |  |
+| 15 May 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59e3abf88833e83cf970b32bc14ec2e42ed46031/secondary-legislation/pco-drafted/1998/87-postal-services-information-disclosure-regulations-1998.md) | first version |  |

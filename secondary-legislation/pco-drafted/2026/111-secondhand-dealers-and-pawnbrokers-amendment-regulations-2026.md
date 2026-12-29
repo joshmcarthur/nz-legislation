@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14782d8628713847bd1557cf6d856f06f6b2af1b/secondary-legislation/pco-drafted/2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad7784ffa81e1c670e565c83610f9d3de96bda43/secondary-legislation/pco-drafted/2026/111-secondhand-dealers-and-pawnbrokers-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5043f404e338c1e11ef6c23349fe3eca0390833b))
+- 1 July 2026: [Secondhand Dealers and Pawnbrokers Regulations 2005](../../../secondary-legislation/pco-drafted/2005/24-secondhand-dealers-and-pawnbrokers-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/310e3f33599b5783bc44ba432005faba54392d14))

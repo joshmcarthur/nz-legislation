@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a505190a0f25dfe100db48b7a6ff5d22d7cbf4b1/secondary-legislation/pco-drafted/2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md) | first version |  |
+| 25 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78cc879ae6bae35901655dbe4ad7aeb0a4daadb0/secondary-legislation/pco-drafted/2026/151-customer-and-product-data-general-requirements-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 May 2026: [Customer and Product Data (General Requirements) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20f028d9de59dadd45bb6a31622d6502441d7670))
+- 29 May 2026: [Customer and Product Data (General Requirements) Regulations 2025](../../../secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd6efd677b777531a2ba2efc9063ff38f5fc5222))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc9aeb290d3b4f62a2cfe213a067ccef9ded2505/act/local/1882/9-tauranga-east-coast-and-hot-lakes-district-railway-company-limited-empowering.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc9aeb290d3b4f62a2cfe213a067ccef9ded2505) |  |
-| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/920e418e2cdb874714b519a84d158d63a3334f52/act/local/1882/9-tauranga-east-coast-and-hot-lakes-district-railway-company-limited-empowering.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ccbfe0a5712ded0255faa3583d45ebd7f79a20df..0e5847cc5fa854631daca2cf3e69ffbde3c6c2f2) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a394ed169813f304349304fa950fac56df7fe6a3/act/local/1882/9-tauranga-east-coast-and-hot-lakes-district-railway-company-limited-empowering.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a394ed169813f304349304fa950fac56df7fe6a3) |  |
+| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf0c1d9df0416b20bf85618dfcb65351e0970099/act/local/1882/9-tauranga-east-coast-and-hot-lakes-district-railway-company-limited-empowering.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f3f89e36664f7b66459f3f21b15fd6d60fd6abe5..deb4f67db1ec9bd29b9033f3a35c0fb148d55682) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f6e111045882d41295d087c6d03b78180079e774/secondary-legislation/pco-drafted/2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09530435dbabb27b270a604caf0e3706d14e0b05/secondary-legislation/pco-drafted/2011/363-climate-change-other-removal-activities-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2012: [Climate Change (Other Removal Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27ea023fa00ba3117babd836ae64ced522515852))
+- 1 February 2012: [Climate Change (Other Removal Activities) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/284-climate-change-other-removal-activities-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/705f491d6e8fb04d10643ad15a59e0eb3b8af711))

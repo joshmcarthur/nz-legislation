@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fce8e799f2cf87d8e165634b1187314ffd38fe21/act/local/1877/47-port-chalmers-compensation-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fce8e799f2cf87d8e165634b1187314ffd38fe21) |  |
-| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/690429d8670ead01c5f491f5667861c4c92ad977/act/local/1877/47-port-chalmers-compensation-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a07ebde3ea0b7dc66e34fa9da80a9593bd735102..241cf268a9ec512f6e43764d600dac5a1ef8f8e0) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c041c23a44c524dc61b11890fdcb7379fc48d732/act/local/1877/47-port-chalmers-compensation-act-1877.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c041c23a44c524dc61b11890fdcb7379fc48d732) |  |
+| 29 November 1877 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b81dd6332f190a02f6b37c25af0d70f6e5c30419/act/local/1877/47-port-chalmers-compensation-act-1877.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c15acdc595e691eda354b90265057b1800e52d63..3d85e5dd7c39c16cc18c8af543e37b3e44adf0bb) |

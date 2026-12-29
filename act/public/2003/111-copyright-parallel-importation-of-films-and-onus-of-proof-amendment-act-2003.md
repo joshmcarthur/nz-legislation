@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e50622ad94964378d1d6ca62a1493b63fdf3e0be/act/public/2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e50622ad94964378d1d6ca62a1493b63fdf3e0be) |  |
-| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9cb161d7b4cfd3973ab9a1f028510ad8ce41a31/act/public/2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b30f11113a01c0a6b1b400d47ea1813fc2f96fc5..c2fc37c79879d31cd0562626ec55103d0b7a47dc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/258efd26ec345ac21da565abb578797a1162886a/act/public/2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/258efd26ec345ac21da565abb578797a1162886a) |  |
+| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dec289707d063c29f7ad50677558d7e1ac0b2d8d/act/public/2003/111-copyright-parallel-importation-of-films-and-onus-of-proof-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e54624746f5b4d0ea10c65cf13fc5b0d74da4868..ac27147c85f52ab9e042f8947fac1ce5b0aeda8b) |
 
 ## What this law changed (2)
 
-- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfd1eb64f965baad474692361f82cbf6ffd16a04))
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e52e85a1a2b9a08089cb589cf5ddf4a6d358c3))
+- 15 December 2005: [Trade Marks Act 2002](../../../act/public/2002/49-trade-marks-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/375da63c03df9809d3baaacd4c697f456696fd70))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69b9b55482ffdd017d018e82ff5268889899030e))

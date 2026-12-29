@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f1e51b47d1d5627b1dbbfcac1e4a5303b51b337/act/public/2025/7-bail-electronic-monitoring-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5f1e51b47d1d5627b1dbbfcac1e4a5303b51b337) |  |
-| 12 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f7f78bfafa1e4913a910cf7e9add66eeedae22e/act/public/2025/7-bail-electronic-monitoring-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c5d6cfd834a1bbf01e2316773aafa33f90d23a9..cf578f365e42317ab41f579e673e05902da9d89d) |
+| 12 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39e31848d00e3fa451a721e076f3afab481a1f5c/act/public/2025/7-bail-electronic-monitoring-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39e31848d00e3fa451a721e076f3afab481a1f5c) |  |
+| 12 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13f07914a6cd3029defdb09ad6699601a1a42ac4/act/public/2025/7-bail-electronic-monitoring-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/94f78956af452fb18823878eac275cb3c35fbffb..edcd29ab17aded66d7e508beb5cfcc42d8d7c49b) |
 
 ## What this law changed (1)
 
-- 13 March 2025: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4635f4e1d3b1c1288d18a5beac9e9a4eca238ce))
+- 13 March 2025: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2fc73397b87b1cd2671f061e2c313639b0e71d2f))

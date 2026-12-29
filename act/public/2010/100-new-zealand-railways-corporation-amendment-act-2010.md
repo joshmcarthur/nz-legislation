@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a4e97df71aa41e6365ecfc670f2f77fd1789075/act/public/2010/100-new-zealand-railways-corporation-amendment-act-2010.md) | first version |  |
+| 6 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/263e1047f801797f11bd5e4e3da4abf97a2eb81d/act/public/2010/100-new-zealand-railways-corporation-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 August 2010: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1c1ade7a346a17ca1f5026fc674036aa3dc95641))
+- 6 August 2010: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a9c78831e49ac834c3d57d1c08dcc763bdaebe0))

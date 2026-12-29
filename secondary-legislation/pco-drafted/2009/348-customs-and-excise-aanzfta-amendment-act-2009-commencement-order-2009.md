@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1405f73e2d2c5dc1e5a22d249949b0afaf6b074/secondary-legislation/pco-drafted/2009/348-customs-and-excise-aanzfta-amendment-act-2009-commencement-order-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdac91481f7cd01ecbdb48a27f7607df53d46b96/secondary-legislation/pco-drafted/2009/348-customs-and-excise-aanzfta-amendment-act-2009-commencement-order-2009.md) | first version |  |

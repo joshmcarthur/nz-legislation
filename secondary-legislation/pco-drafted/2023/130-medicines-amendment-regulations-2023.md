@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9f1626953efc7fb9c24c03afe4db268b4054b6/secondary-legislation/pco-drafted/2023/130-medicines-amendment-regulations-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb4b0fdbf9013bb69ff94f4c990f0f544e43318a/secondary-legislation/pco-drafted/2023/130-medicines-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 June 2023: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/614749bceeaefdcc1c2236995d6391f277050c96))
+- 16 June 2023: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57a6ffc61fcb38dc8b1edf597e0d3c0fcbf2607a))

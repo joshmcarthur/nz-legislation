@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d3c218538b182e24bd255e9d6335868b01eebf5a/secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01f79b2939ea1404a475064910c000d3d60397ae/secondary-legislation/pco-drafted/2007/21-weathertight-homes-resolution-services-act-2006-commencement-order-2007.md) | first version |  |

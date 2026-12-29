@@ -1,6 +1,6 @@
 # Commercial Gardens Registration Act 1943
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f90d04ce3b35eb1b906ebb8a91caecf0f585e9ce/1-commercial-gardens-registration-act-1943.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1943/1-commercial-gardens-registration-act-1943.md) · [Official version](https://www.legislation.govt.nz/act/public/1943/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dbfb841680fb65975a36b3e9234f6dee8d140ae5/1-commercial-gardens-registration-act-1943.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1943/1-commercial-gardens-registration-act-1943.md) · [Official version](https://www.legislation.govt.nz/act/public/1943/1/en/latest/) · [All legislation](../../../README.md)
 
 **1943 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 March 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ca1d2e42a90c6bbf5e1800537e256f79c11d927/act/public/1943/1-commercial-gardens-registration-act-1943.md) | first version |  |
+| 16 March 1943 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d94b6da44314c041210b24ca0a8a9f80e9c2818d/act/public/1943/1-commercial-gardens-registration-act-1943.md) | first version |  |

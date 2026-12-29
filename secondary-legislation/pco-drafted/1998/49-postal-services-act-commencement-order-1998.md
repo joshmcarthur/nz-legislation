@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c21ba79b1e9196c2004cd7bef727193dfd72846f/secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d1a351a6ce7b6340d21a2e32a703a81bf471b1d/secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md) | first version |  |

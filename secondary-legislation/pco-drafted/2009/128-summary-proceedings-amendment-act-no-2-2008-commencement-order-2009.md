@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a40fc590b0824c0924e4cd1aa54811f83823601/secondary-legislation/pco-drafted/2009/128-summary-proceedings-amendment-act-no-2-2008-commencement-order-2009.md) | first version |  |
+| 11 May 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f865e698c2f94a974ac4d28ab634b3bb017794fc/secondary-legislation/pco-drafted/2009/128-summary-proceedings-amendment-act-no-2-2008-commencement-order-2009.md) | first version |  |

@@ -1,15 +1,23 @@
 # Radiation Protection Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b47bc2af9013b45c15452fbbb09b7c13206fdac4/23-radiation-protection-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/23-radiation-protection-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/23/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/54aa14d6c73ebad1765cc7317ddd1de2da838ab8/23-radiation-protection-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/23-radiation-protection-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/23/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 23** · Ended on 7 March 2017. Not on `main` · Ministry of Health
 
-## 1 version
+## 6 versions
+
+> There is no text between 24 September 1965 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b47bc2af9013b45c15452fbbb09b7c13206fdac4/23-radiation-protection-act-1965.md) | first version |  |
+| 7 March 2017 | [Radiation Safety Act 2016](../../../act/public/2016/6-radiation-safety-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/54aa14d6c73ebad1765cc7317ddd1de2da838ab8/23-radiation-protection-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/38c6ed7fc33d35fa91f98fe8dcd54d5356bebcce) |  |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/162527a35a65f157d32aa3ba0aefcf685475ff0d/act/public/1965/23-radiation-protection-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/162527a35a65f157d32aa3ba0aefcf685475ff0d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c50a2a7323664bf23582c2fb7c0ffd89153358d2..54aa14d6c73ebad1765cc7317ddd1de2da838ab8) |
+| 1 October 2012 | [Search and Surveillance Act 2012](../../../act/public/2012/24-search-and-surveillance-act-2012.md)<br>[Search and Surveillance Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/229-search-and-surveillance-act-commencement-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/474463e8aa63ff653fbee4e5ba0a5cceda91a5c6/act/public/1965/23-radiation-protection-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/474463e8aa63ff653fbee4e5ba0a5cceda91a5c6) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/015a058d48a244d7f885a1c4e87087a814fb17b7..54aa14d6c73ebad1765cc7317ddd1de2da838ab8) |
+| 1 July 2011 | [Environmental Protection Authority Act 2011](../../../act/public/2011/14-environmental-protection-authority-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b0b50d46f639e88e40d8bdacc9ea471e0503c44/act/public/1965/23-radiation-protection-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b0b50d46f639e88e40d8bdacc9ea471e0503c44) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/568e75038bcf00d3f542183a12f29e0de18d80a0..54aa14d6c73ebad1765cc7317ddd1de2da838ab8) |
+| 3 September 2007 | [Health Practitioners Competence Assurance Act 2003](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md)<br>[Radiation Protection Amendment Act 1977](../../../act/public/1977/171-radiation-protection-amendment-act-1977.md)<br>[Radiation Protection Amendment Act 1981](../../../act/public/1981/90-radiation-protection-amendment-act-1981.md)<br>[Radiation Protection Act 1965](../../../act/public/1965/23-radiation-protection-act-1965.md)<br>Area Health Boards Act 1983<br>and 15 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/844ba2588d57c2c8f745ecabdd62258d91da8db5/act/public/1965/23-radiation-protection-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/844ba2588d57c2c8f745ecabdd62258d91da8db5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49badfa9a8086ddac7f95bb9579fc415bee60ee6..54aa14d6c73ebad1765cc7317ddd1de2da838ab8) |
+| 24 September 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c53633cef6f869fc7723835820fc3d82ece86bc5/act/public/1965/23-radiation-protection-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d74ee38cf345ebe206c96388f7ade8331b9cf0b9..54aa14d6c73ebad1765cc7317ddd1de2da838ab8) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f64298e44bd3b856b7045793b139a599c9de2618))
+- 25 March 2005: [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a166159a3a42945b5dee3e312442588a86d66982))
+- 3 September 2007: [Radiation Protection Act 1965](../../../act/public/1965/23-radiation-protection-act-1965.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/844ba2588d57c2c8f745ecabdd62258d91da8db5))

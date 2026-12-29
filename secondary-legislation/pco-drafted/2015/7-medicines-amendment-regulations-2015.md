@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 January 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f6607a59a38dc572d3be62d000fa764116bfa63/secondary-legislation/pco-drafted/2015/7-medicines-amendment-regulations-2015.md) | first version |  |
+| 27 January 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c725e0fa052a3db031d5380c9061fe503a06fb8/secondary-legislation/pco-drafted/2015/7-medicines-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 January 2015: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45d47a47b47eca6d8c014ce5c409a721048b9aa4))
+- 30 January 2015: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed9ce16a653165c7e11e1fd572f3385079ebca1f))

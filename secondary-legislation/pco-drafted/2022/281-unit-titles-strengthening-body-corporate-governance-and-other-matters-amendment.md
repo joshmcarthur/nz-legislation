@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5d0c986f9ebc5fa41e59dd6e45bcd0c63fe6b2f3/secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) | first version |  |
+| 25 October 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/47a539b30e1eacd1d9cf51f7c2d487b70feffb94/secondary-legislation/pco-drafted/2022/281-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) | first version |  |
 
 ## What this law changed (2)
 
-- 9 December 2022: [Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ed8d0ae538e4567bd19ac641e1c6fc379f32305))
-- 9 May 2023: [Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14bb4d58a183153925a5422f2ef481f84b8a7fe8))
+- 9 December 2022: [Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9309b1b73c4edf56300cf46e7d66bab31f53cba2))
+- 9 May 2023: [Unit Titles (Strengthening Body Corporate Governance and Other Matters) Amendment Act 2022](../../../act/public/2022/19-unit-titles-strengthening-body-corporate-governance-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cfa5e6a9d118f52cd817057b051ea7807a567e1))

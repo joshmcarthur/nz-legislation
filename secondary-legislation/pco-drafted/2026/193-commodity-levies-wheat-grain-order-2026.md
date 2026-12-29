@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a906e7bbb396ebb7af13fefb46de2b630346a4a6/secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a906e7bbb396ebb7af13fefb46de2b630346a4a6) |  |
-| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01e6209177bde9804291fa52627a8b39d84d804c/secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bac60bfde8b4fbc0fc7a07655ec67bf7b10b2cf7..a25f53f50f71766ce250c8d9ab2b687954c46a10) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/964568d0277202c4f231bb86e26cf92eef5456b8/secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/964568d0277202c4f231bb86e26cf92eef5456b8) |  |
+| 22 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/500ff2815890d8329471c1ec127e4ecc5aa04c22/secondary-legislation/pco-drafted/2026/193-commodity-levies-wheat-grain-order-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c9fda716007cdcfe8613b21ea48d78e211019bf0..ea06da4e7676ac41f253541eb4fe38303c1a435e) |
+
+## What this law changed (1)
+
+- 11 August 2026: [Commodity Levies (Wheat Grain) Order 2020](../../../secondary-legislation/pco-drafted/2020/86-commodity-levies-wheat-grain-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/925ddcb0683ed83639e22e16d585da55af17c6c8))

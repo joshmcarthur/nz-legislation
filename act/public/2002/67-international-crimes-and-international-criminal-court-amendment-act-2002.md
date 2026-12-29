@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/622b992d7c90c18d1075c943d1a3e8fcdae0885b/act/public/2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/622b992d7c90c18d1075c943d1a3e8fcdae0885b) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7292f708299279ad1cfaf521b26443dfd4f7c36/act/public/2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa8c295daaefe1105842f4282c60065115741e43..930d8f7f1a6bbae5cd0065a33c88c5f30971856c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/180082253622a4ae2085b790823d454162b03987/act/public/2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/180082253622a4ae2085b790823d454162b03987) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2a9bcbc97166dca938e3eef2cac67699ad8245f/act/public/2002/67-international-crimes-and-international-criminal-court-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f00ea96cdabcf61a8f64911e8a39ab68f193347..c7e7eee1a7db8e4dc14e7044a2702e38c81aa741) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [International Crimes and International Criminal Court Act 2000](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/834e1b29b931574fbf760890e41665434e3a9bca))
+- 3 September 2007: [International Crimes and International Criminal Court Act 2000](../../../act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c98a5ddf5b3669575258cd54fd9ce0244e0a7a08))

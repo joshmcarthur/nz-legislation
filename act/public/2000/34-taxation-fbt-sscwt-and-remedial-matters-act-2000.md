@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5dd3988fef409acfa6ec9659a6601a57c96365f/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5dd3988fef409acfa6ec9659a6601a57c96365f) |  |
-| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e16f9965af70bd67d51707555b20ad23edb6e90c/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/570e9dbe3de5b7fb33e1a11cb71925d1369fbb2d..31c30eb52d623443819eaba16938bed10fbbd73d) |
+| 3 September 2007 | [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b67cc831478a255a8df3e640bbdc66fba4e4685d/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b67cc831478a255a8df3e640bbdc66fba4e4685d) |  |
+| 25 September 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a427ae20ae6dc62086119db2ddbbe88ebb81d652/act/public/2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6fa0d39906932378457e32d71f65cd2bc04df4ad..9785ade3d1a742562fedd6e79bf5e19bb11a250c) |
 
 ## What this law changed (1)
 
-- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/607d0f592886146d26be5c6484eb8f83d5c9bfc3))
+- 11 September 2007: [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd8c09eaaceae887d85f8b2f63eaf01df1517ac6))

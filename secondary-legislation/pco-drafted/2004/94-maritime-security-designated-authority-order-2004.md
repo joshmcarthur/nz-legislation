@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45707afd6f6518ed120000edbf25783ce3b7f447/secondary-legislation/pco-drafted/2004/94-maritime-security-designated-authority-order-2004.md) | first version |  |
+| 1 July 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4af4630675e5fa51ecdd4b5f5fb9890fdc1bf64b/secondary-legislation/pco-drafted/2004/94-maritime-security-designated-authority-order-2004.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa769ce9455b160ebe8b5621b320696d72e10524/secondary-legislation/pco-drafted/2026/261-resource-management-national-environmental-standards-for-telecommunication.md) | first version |  |
+| 7 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ef47dcf2f098984c7fba21931c9f2d755f7a1e27/secondary-legislation/pco-drafted/2026/261-resource-management-national-environmental-standards-for-telecommunication.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 October 2026: [Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52cc4a5a6bedb3621b5cfa7d43f0fdfc7b025143))
+- 8 October 2026: [Resource Management (National Environmental Standards for Telecommunication Facilities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/281-resource-management-national-environmental-standards-for-telecommunication.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cd84f78ec6f1bc5f967cc4431a8afdf5b4eae48))

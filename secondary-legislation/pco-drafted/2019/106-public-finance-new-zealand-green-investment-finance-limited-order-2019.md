@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/375071921b96635ac8105c0c5994b141d6319483/secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md) | first version |  |
+| 27 May 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8420311aabc4c2e93922d8b8f4dc3d2bde02d8c/secondary-legislation/pco-drafted/2019/106-public-finance-new-zealand-green-investment-finance-limited-order-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 31 May 2019: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5449b5463dc669c339e0d229aef182665cf33987))
+- 31 May 2019: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b6902deea19c4d04a86d0e003d99c8e8cf1ff91))

@@ -1,6 +1,6 @@
 # Otago Provincial Public Offices Site Trusts Act 1865
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5784b259776766ad549058805886c1f1c3642f1e/5-otago-provincial-public-offices-site-trusts-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/5-otago-provincial-public-offices-site-trusts-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7f49f0b74c38c37c6774c62675d3728d7619272d/5-otago-provincial-public-offices-site-trusts-act-1865.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1865/5-otago-provincial-public-offices-site-trusts-act-1865.md) · [Official version](https://www.legislation.govt.nz/act/public/1865/5/en/latest/) · [All legislation](../../../README.md)
 
 **1865 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fc5ed349556684ef11f9b880423e45103e1dd7f/act/public/1865/5-otago-provincial-public-offices-site-trusts-act-1865.md) | first version |  |
+| 26 September 1865 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff4eb638aa9c4adf240113e25d9b1188ed6d98e1/act/public/1865/5-otago-provincial-public-offices-site-trusts-act-1865.md) | first version |  |

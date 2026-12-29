@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 February 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5fe4f6b876cc240949dfd905c5d4a0972f116fc/secondary-legislation/pco-drafted/1958/23-reciprocal-enforcement-of-judgments-ceylon-order-1958.md) | first version |  |
+| 28 February 1958 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05addf99fa67a17946cde7251490efebfc3f9355/secondary-legislation/pco-drafted/1958/23-reciprocal-enforcement-of-judgments-ceylon-order-1958.md) | first version |  |

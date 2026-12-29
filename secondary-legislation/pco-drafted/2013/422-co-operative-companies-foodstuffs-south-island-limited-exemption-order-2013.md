@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a3ca6f163c8ed4a12ec9913e82e41ab2402e847/secondary-legislation/pco-drafted/2013/422-co-operative-companies-foodstuffs-south-island-limited-exemption-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7196cb587320d0b9f388199bb941c0893a140eee/secondary-legislation/pco-drafted/2013/422-co-operative-companies-foodstuffs-south-island-limited-exemption-order-2013.md) | first version |  |
+
+## What this law changed (1)
+
+- 4 November 2013: [Co-operative Companies (Foodstuffs (South Island) Limited) Exemption Order 1998](../../../secondary-legislation/pco-drafted/1998/252-co-operative-companies-foodstuffs-south-island-limited-exemption-order-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0523eaec8f283fd8f837287b5095f196ebe1499))

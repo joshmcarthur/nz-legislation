@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2ad4ece943dd044266e1fb8f1681fb14731133b/secondary-legislation/pco-drafted/2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfad76f58eeb2da0bbf24d5383dcc194d17e6653/secondary-legislation/pco-drafted/2012/231-children-young-persons-and-their-families-forms-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Oranga Tamariki (Forms) Regulations 1989](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9b06102e1a3ac7d429ab67b61b5bdf00a4d6d302))
+- 1 October 2012: [Oranga Tamariki (Forms) Regulations 1989](../../../secondary-legislation/pco-drafted/1989/296-children-young-persons-and-their-families-forms-regulations-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5872555582b87e0d46e30dd7aa3e78095eb4165f))

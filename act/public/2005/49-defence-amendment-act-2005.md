@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b061bd7d7afc8576faa5b5378187fb09fd857bf/act/public/2005/49-defence-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2b061bd7d7afc8576faa5b5378187fb09fd857bf) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0acedf16f7c12557ca846e3cb88b625f89726f6c/act/public/2005/49-defence-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bf4ca4dba7b07a831474b0bd5cfebcb3e6f6a567..1eb455e391579f2f0a28384918efd642183fe206) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8b79ab2d140d9cffa37b621a0ce3a02e8a01aa9/act/public/2005/49-defence-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8b79ab2d140d9cffa37b621a0ce3a02e8a01aa9) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4cba10e4e4301f2cfcef35e8e46d30315ac3dad/act/public/2005/49-defence-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77cc46819e4924de535e75c99b0e1580056d337d..0627c83c88e96e5221bfe714237227ae1a14a9f3) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56393734bddeae2a9497e781b6d4b67e69140f91))
-- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/926789f5241e387a7cd01eb05cbc1c196b03f5e4))
+- 3 September 2007: [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7f107fdaccd920984656fb966614f856936e41f))
+- 3 September 2007: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0663eecb3ffd2489e22b7dacb6df8ae7ad5cb7))

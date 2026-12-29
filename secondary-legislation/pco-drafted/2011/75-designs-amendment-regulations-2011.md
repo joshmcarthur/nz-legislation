@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7545530f99a1d068ae7d00bbc0a16263784b3202/secondary-legislation/pco-drafted/2011/75-designs-amendment-regulations-2011.md) | first version |  |
+| 28 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/70faa98585aa08957e252ce05e4587d6895f10d0/secondary-legislation/pco-drafted/2011/75-designs-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 April 2011: [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f8db2b493dd47b90a1cca1a97de033a2caeb4a6))
+- 19 April 2011: [Designs Regulations 1954](../../../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8cc2aecb255c93bc5dbd2e09513468cdfb1a6da3))

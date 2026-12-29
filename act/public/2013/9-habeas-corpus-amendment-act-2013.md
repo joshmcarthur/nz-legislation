@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a3e00e2826354b1473c81bcd21948929085c56ed/act/public/2013/9-habeas-corpus-amendment-act-2013.md) | first version |  |
+| 29 March 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a217d3f8e0516c6f753a8bc0836961fce0506a0/act/public/2013/9-habeas-corpus-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 March 2013: [Habeas Corpus Act 2001](../../../act/public/2001/31-habeas-corpus-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e17a185938acb0a476e27fa6254f168225d7774e))
+- 30 March 2013: [Habeas Corpus Act 2001](../../../act/public/2001/31-habeas-corpus-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ceb9b03670e6009b0daaac42353968497f8d92a))

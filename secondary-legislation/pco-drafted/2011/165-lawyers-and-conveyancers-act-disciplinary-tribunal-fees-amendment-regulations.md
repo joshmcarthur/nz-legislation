@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/597d00d31d5a26508685699f343833bbb80012a0/secondary-legislation/pco-drafted/2011/165-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md) | first version |  |
+| 23 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73593ce7431f57bc3693ef62a913cb5360b40b9f/secondary-legislation/pco-drafted/2011/165-lawyers-and-conveyancers-act-disciplinary-tribunal-fees-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2011: [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1df5231ede4af83be22382811a94364d4b4f492))
+- 1 July 2011: [Lawyers and Conveyancers Act (Disciplinary Tribunal) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/184-lawyers-and-conveyancers-act-disciplinary-tribunal-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8866a91132bc879486d699f42858064050cd634f))

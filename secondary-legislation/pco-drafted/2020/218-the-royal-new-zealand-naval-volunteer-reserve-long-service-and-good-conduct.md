@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b84d71f5d9adaf10c0360c8b2735266771d3c45/secondary-legislation/pco-drafted/2020/218-the-royal-new-zealand-naval-volunteer-reserve-long-service-and-good-conduct.md) | first version |  |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44e261bab487ec66c27b37d208fe02763ffef60d/secondary-legislation/pco-drafted/2020/218-the-royal-new-zealand-naval-volunteer-reserve-long-service-and-good-conduct.md) | first version |  |

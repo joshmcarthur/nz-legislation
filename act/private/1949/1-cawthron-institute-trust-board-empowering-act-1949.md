@@ -4,8 +4,9 @@
 
 **1949 No 1** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa98cc5b2973c258a0c30af0ab60b606123a8673/act/private/1949/1-cawthron-institute-trust-board-empowering-act-1949.md) | first version |  |
+| 21 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5d3eea7f55cc886b0a3337227fc95e1941e1838/act/private/1949/1-cawthron-institute-trust-board-empowering-act-1949.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5d3eea7f55cc886b0a3337227fc95e1941e1838) |  |
+| 20 October 1949 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c19fcc18c803614e82788f3c80fff565bf048a9/act/private/1949/1-cawthron-institute-trust-board-empowering-act-1949.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/223c4a5dc6011dc7f13227a3e3baf8d81de1ed07..c89bfc5196a4110335de065c4123b7aa85a06bb0) |

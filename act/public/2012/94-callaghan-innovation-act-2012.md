@@ -8,9 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/851f4117142b8edc344c86ce43bd535a6d22ea09/act/public/2012/94-callaghan-innovation-act-2012.md) | first version |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bff4d7d1a8de5e9103524f8416d6cb651a018489/act/public/2012/94-callaghan-innovation-act-2012.md) | first version |  |
 
-## What this law changed (2)
+## What this law changed (3)
 
-- 1 February 2013: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4069058241ed4834fde36c3681f2ed904e8039e))
-- 1 February 2013: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ea1a88be3dfbc301b18dd63c7c11c12782c23047))
+- 1 February 2013: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f8572c40d3609fb2842a07a34b1922e761b3f79))
+- 1 February 2013: [Crown Entities Act 2004](../../../act/public/2004/115-crown-entities-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ca32a648440be84ef626f82371d5ff3759e35eb))
+- 1 February 2013: [National Standards Regulations 1976](../../../secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a612b7e13b4d0da9eaa48f3f6a63d12818fd5920))

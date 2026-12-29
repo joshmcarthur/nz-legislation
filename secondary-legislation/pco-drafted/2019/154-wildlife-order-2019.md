@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 May 2022 | [Wildlife Order 2022](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/548d5f519dc722804a26e663cc61616a7470b69f/secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/548d5f519dc722804a26e663cc61616a7470b69f) |  |
-| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/768cfbb0c028d064c825f95ab1b19eec217ad421/secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7376f956f364ce681da36fbb36315ba38b8fe374..8c0c43ae442cad10eb7c08b60db7b4e02fc7bb43) |
+| 6 May 2022 | [Wildlife Order 2022](../../../secondary-legislation/pco-drafted/2022/122-wildlife-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a11942ef51ed7ecbf98c2c59a003f31b140a8be9/secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a11942ef51ed7ecbf98c2c59a003f31b140a8be9) |  |
+| 1 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4c05314d01db0932f0e1d2d5477b63443d2c84af/secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/013ac6bde1c2e3a3623a20b41a1ef1434b081dee..d98cba1274c643f9a03d9b37d6d75205587fa2b5) |
 
 ## What this law changed (1)
 
-- 2 August 2019: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e52712d88e8c5fd37e45e47eef85e107d0dc89d))
+- 2 August 2019: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b745b1b1b8202194cf6fec28abb37cef916534f))

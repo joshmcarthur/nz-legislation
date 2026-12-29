@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/aca9d2c53faeb6c63a4efb87c6cd893ce10bc805/secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/aca9d2c53faeb6c63a4efb87c6cd893ce10bc805) |  |
-| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dce230e75bf997f31f76ec421e1b38a5c366d54a/secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/afc0b489e0bd7b9195aff1cfec5ff077f5c605c8..5ffb630e18adc711201a63dd74b5208a00a83bdc) |
+| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b3f7ba546431eafd0a9055f0505ad0fc98eafb07/secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b3f7ba546431eafd0a9055f0505ad0fc98eafb07) |  |
+| 28 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20ebec8b09561392a28cd2976a3f5464927fc04a/secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/40f88078bcf1beda14c59b1276d769d97d6f0f35..55ba3c9c689f6df1b8c0ddfa8e20459a79bfb96a) |
+
+## What this law changed (1)
+
+- 28 September 2023: [Local Government (Infringement Fees for Offences: Central Otago District Council Lake Dunstan Navigation Safety Bylaws 2006) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/415-local-government-infringement-fees-for-offences-central-otago-district-council.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8204334b679cc06011d107eb77929a721140a772))

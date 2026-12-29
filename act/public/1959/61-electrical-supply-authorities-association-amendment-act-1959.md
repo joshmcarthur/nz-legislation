@@ -1,6 +1,6 @@
 # Electrical Supply Authorities Association Amendment Act 1959
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/606fd7485e42970da31051bca60693c2ba0d58a0/61-electrical-supply-authorities-association-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/61-electrical-supply-authorities-association-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18bb86c6a8a532109bcf3d50e97f5399d5af4cfb/61-electrical-supply-authorities-association-amendment-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/61-electrical-supply-authorities-association-amendment-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/61/en/latest/) · [All legislation](../../../README.md)
 
 **1959 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a62ce1fd9b12bc26295c4553b91d01f14b9b8860/act/public/1959/61-electrical-supply-authorities-association-amendment-act-1959.md) | first version |  |
+| 22 October 1959 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/699ecdef481688e0b054965884afd0ad362ed91b/act/public/1959/61-electrical-supply-authorities-association-amendment-act-1959.md) | first version |  |

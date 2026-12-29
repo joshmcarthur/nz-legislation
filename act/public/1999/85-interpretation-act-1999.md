@@ -1,17 +1,30 @@
 # Interpretation Act 1999
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d23a039124b6d5185713089aeab809fc2aa73b24/85-interpretation-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/85-interpretation-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/85/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d5efaa4654bcd6dbcb9a8965af789fcedc57452f/85-interpretation-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/85-interpretation-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/85/en/latest/) · [All legislation](../../../README.md)
 
 **1999 No 85** · Ended on 28 October 2021. Not on `main` · Ministry of Justice
 
-## 1 version
+## 7 versions
+
+> There is no text between 3 August 1999 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d23a039124b6d5185713089aeab809fc2aa73b24/85-interpretation-act-1999.md) | first version |  |
+| 28 October 2021 | [Legislation (Repeals and Amendments) Act 2019](../../../act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5efaa4654bcd6dbcb9a8965af789fcedc57452f/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a34335f8239a92ddf8dd6ce194d2b273a775a8b4) |  |
+| 1 January 2014 | [Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df8c1b72553d043938ab2abd7d09da909f495b0a/act/public/1999/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df8c1b72553d043938ab2abd7d09da909f495b0a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/529514819fcd02542088cc895274956886599ab8..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
+| 5 August 2013 | [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4894c4781fcdb5699279211b98071867bc3922a/act/public/1999/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4894c4781fcdb5699279211b98071867bc3922a) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/84cfd109758d4415d43a8805f30c447a14d30b69..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
+| 1 July 2013 | [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0784882d57050e8a1cf03b034188c640c15f9625/act/public/1999/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0784882d57050e8a1cf03b034188c640c15f9625) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c92aa2b7bd2d2ab9b107bbcf2ce3f2e0a6fbfb79..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
+| 1 October 2008 | [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/16f5bfc142c1d2e66e8b43906981dd7332fc8ca5/act/public/1999/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/16f5bfc142c1d2e66e8b43906981dd7332fc8ca5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9dd1c028890ba3bdaa747d311b69a5a8206dbdfe..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
+| 3 September 2007 | [Interpretation Amendment Act 2005](../../../act/public/2005/13-interpretation-amendment-act-2005.md)<br>[Electronic Transactions Act 2002](../../../act/public/2002/35-electronic-transactions-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/af395e64afcc8677e734a79146d379cf8fca538d/act/public/1999/85-interpretation-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af395e64afcc8677e734a79146d379cf8fca538d) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fcb746d9639a4ce0cea680c1802fc6e92bd9a058..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
+| 3 August 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a9a58ca2feb3e11c0240cc951f03f65fe79cb05/act/public/1999/85-interpretation-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4874641bd8744608235727eafa4691743a4ce14..d5efaa4654bcd6dbcb9a8965af789fcedc57452f) |
 
-## What this law changed (3)
+## What this law changed (8)
 
-- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9b2c004204379368b37ae7bc0e7f177a24286b9))
-- 3 September 2007: [Statutes Amendment Act 1945](../../../act/public/1945/40-statutes-amendment-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/080a11b60e1003b27c24cb35416409bcc220d92b))
-- 3 September 2007: [Imperial Laws Application Act 1988](../../../act/public/1988/112-imperial-laws-application-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ec0ce41e4dbf66a7c090ad79467c342a47bdd7c))
+- 1 November 1999: [Regulations (Disallowance) Act 1989](../../../act/public/1989/143-regulations-disallowance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13ee6565664fd94df28470eead82e3cf8d1188a0))
+- 1 November 1999: [Acts Interpretation Act 1924](../../../act/public/1924/11-acts-interpretation-act-1924.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a340f425af8714601978f56df5e44346b56e2c90))
+- 30 April 2003: [Finance Act (No 2) 1952](../../../act/public/1952/81-finance-act-act-no-2-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71f59c7f9b2d1b9a3625f52006c3293dff7bf260))
+- 1 January 2005: [Fisheries Act 1983](../../../act/public/1983/14-fisheries-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/228767ade573408f341df2b7aeddfd330d3bec9d))
+- 1 August 2007: [Acts and Regulations Publication Act 1989](../../../act/public/1989/142-acts-and-regulations-publication-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb46fd3678b39fde55f63e35b97379f0a5c44119))
+- 3 September 2007: [Statutes Amendment Act 1936](../../../act/public/1936/58-statutes-amendment-act-1936.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a03d0584bbbdeb72f931c2aa63ed3223d2416a4d))
+- 3 September 2007: [Statutes Amendment Act 1945](../../../act/public/1945/40-statutes-amendment-act-1945.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e4a9db62818dd69a1c340fdf4ad948a06f06e12))
+- 3 September 2007: [Imperial Laws Application Act 1988](../../../act/public/1988/112-imperial-laws-application-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2c5b05ea71aa62df35de96ba0c1d5c3a0731da8))

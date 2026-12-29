@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b485a3b97696fccf856fcb98014f438a2606c0e/secondary-legislation/pco-drafted/1982/216-westpac-banking-corporation-act-commencement-order-1982.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c92665f7a3b28c34ef01968ab2ed1c60509ffe0/secondary-legislation/pco-drafted/1982/216-westpac-banking-corporation-act-commencement-order-1982.md) | first version |  |

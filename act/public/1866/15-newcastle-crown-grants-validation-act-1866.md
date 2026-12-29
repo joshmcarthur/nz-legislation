@@ -1,6 +1,6 @@
 # Newcastle Crown Grants Validation Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb9e1baffe492729fd9caa15ae97426abc852002/15-newcastle-crown-grants-validation-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/15-newcastle-crown-grants-validation-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/15/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e48cf8976864fa242e6c4722e82c293191a258fb/15-newcastle-crown-grants-validation-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/15-newcastle-crown-grants-validation-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/15/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 15** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 September 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa3d03f7c353a70c100ab41f00a402209c0ed74c/act/public/1866/15-newcastle-crown-grants-validation-act-1866.md) | first version |  |
+| 6 September 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36a3be10c7520b57838dbeb13603c76e58cd273a/act/public/1866/15-newcastle-crown-grants-validation-act-1866.md) | first version |  |

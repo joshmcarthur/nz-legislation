@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/29f7a2a17bb05e937871b7d4284b0f6b23498c5c/act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md) | first version |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84a69d251d7bdf9d7ab90ec818f32fa6da4729b7/act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (4)
 
-- 13 July 2021: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a53bda3bec2b74edd23a0037ad243d7a0f44c66b))
-- 12 January 2022: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/84372d6d91bfff71cbdbc7178e6873ffff91bf71))
-- 12 January 2022: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a94e7cdcd9214c90ba2ba8b73ac53fee2571eba7))
-- 12 January 2022: [Gas Governance (Critical Contingency Management) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0efdd5da8585a89ad84d22aaa98cf17cedce317))
+- 13 July 2021: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a1fa16a367e58dbb94f561990b8df818e73a66))
+- 12 January 2022: [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e396fd9bd752abd8b63e5081c572b8fb5e87471))
+- 12 January 2022: [Gas Governance (Compliance) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/253-gas-governance-compliance-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2d9bb6de7bedc318c0148f2497b0c8502346f836))
+- 12 January 2022: [Gas Governance (Critical Contingency Management) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65067c028411cca2508c4d9f170d5257fd3d41f8))

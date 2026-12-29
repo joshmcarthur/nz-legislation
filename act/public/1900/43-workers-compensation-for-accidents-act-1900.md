@@ -1,6 +1,6 @@
 # Workers’ Compensation for Accidents Act 1900
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8dc0125b77109c859fc6c7d469bec8d468d34b8c/43-workers-compensation-for-accidents-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/43-workers-compensation-for-accidents-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/43/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3c222d54a5f0ecfa25d9c6ce5936f4583787c91f/43-workers-compensation-for-accidents-act-1900.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1900/43-workers-compensation-for-accidents-act-1900.md) · [Official version](https://www.legislation.govt.nz/act/public/1900/43/en/latest/) · [All legislation](../../../README.md)
 
 **1900 No 43** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53ca89f1aac5c4b14c29736b11832babefdb4f29/act/public/1900/43-workers-compensation-for-accidents-act-1900.md) | first version |  |
+| 18 October 1900 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06dce3e79033b57f6322158bfa2057e390ced80d/act/public/1900/43-workers-compensation-for-accidents-act-1900.md) | first version |  |

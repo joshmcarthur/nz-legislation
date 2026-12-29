@@ -1,6 +1,6 @@
 # Defence Amendment Act 1974
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3949c928224d8f6778c09f0e968b0e38a8d36bca/24-defence-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/24-defence-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/24/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fd343a380d06406e5e8a3fea418fe52c0f9bbd7e/24-defence-amendment-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/24-defence-amendment-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/24/en/latest/) · [All legislation](../../../README.md)
 
 **1974 No 24** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b6a874f2d7b533b00959a82fc6645f6b935e5a6/act/public/1974/24-defence-amendment-act-1974.md) | first version |  |
+| 3 July 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b885886d5a6b00b66904b2d19f76b05d3bb0f900/act/public/1974/24-defence-amendment-act-1974.md) | first version |  |

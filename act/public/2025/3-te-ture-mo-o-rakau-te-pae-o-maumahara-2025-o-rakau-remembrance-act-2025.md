@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f55886c4d41fd6ada765d6c896bcc60d5ec0669/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8f55886c4d41fd6ada765d6c896bcc60d5ec0669) |  |
-| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccfc49f772396aaa2a2a8a4d5b72a609e12c8473/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/36a26c3ee3be4fe607021e12a98951b80f937020..0717a2a260784cdf28578b47f948e1d7c220754c) |
+| 24 February 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78f7e7f4586c84c24af0b81dc2aac4226316d24d/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/78f7e7f4586c84c24af0b81dc2aac4226316d24d) |  |
+| 24 February 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d85635399ced36e409d4a9e87015cacaa3a7ee97/act/public/2025/3-te-ture-mo-o-rakau-te-pae-o-maumahara-2025-o-rakau-remembrance-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e17714b2185a0020dc4c0ebdebb338d03486658c..2d7c48fe484a3ca5d021f108a219e3585cec2d3a) |

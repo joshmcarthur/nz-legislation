@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1c5a7a2d7235337b73b0f230588c9cd31d7b65c/secondary-legislation/pco-drafted/1997/357-fisheries-waikare-inlet-taiapure-order-1997.md) | first version |  |
+| 19 December 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c01d8075a911b3c2cfd6199391a2342e7530f336/secondary-legislation/pco-drafted/1997/357-fisheries-waikare-inlet-taiapure-order-1997.md) | first version |  |

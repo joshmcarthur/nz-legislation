@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a5bb1594503c2066b25b501fa6e34a453c0922e6/secondary-legislation/pco-drafted/2023/27-nga-rohe-moana-o-nga-hapu-o-ngati-porou-recognition-of-customary-marine-title.md) | first version |  |
+| 13 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f7b8a334f3e3482a1bc74ea387e7cc01ccce4c58/secondary-legislation/pco-drafted/2023/27-nga-rohe-moana-o-nga-hapu-o-ngati-porou-recognition-of-customary-marine-title.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 April 2023: [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou (Recognition of Customary Marine Title) Order 2020](../../../secondary-legislation/pco-drafted/2020/263-nga-rohe-moana-o-nga-hapu-o-ngati-porou-recognition-of-customary-marine-title.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5cb11566621884b318e81ccd092ae458229a04d))
+- 13 April 2023: [Ngā Rohe Moana o Ngā Hapū o Ngāti Porou (Recognition of Customary Marine Title) Order 2020](../../../secondary-legislation/pco-drafted/2020/263-nga-rohe-moana-o-nga-hapu-o-ngati-porou-recognition-of-customary-marine-title.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a0899453e6463f2d9261fb62ac43dce66ad534c))

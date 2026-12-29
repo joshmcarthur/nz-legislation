@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ebcf717c39b6e11a8ee653f0e272950430454c8/secondary-legislation/pco-drafted/2003/200-electricity-commencement-of-electricity-governance-board-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3733872e8cc1b00c1a805a54f47ee53fe6d2510/secondary-legislation/pco-drafted/2003/200-electricity-commencement-of-electricity-governance-board-order-2003.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b55864193d51f6c56ddd6dc8596f93b258c8067/secondary-legislation/pco-drafted/2017/307-health-practitioners-competence-assurance-designation-of-oral-health-therapy-as.md) | first version |  |
+| 18 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbc925e4627d22923155597f07d2d6ab500f01d7/secondary-legislation/pco-drafted/2017/307-health-practitioners-competence-assurance-designation-of-oral-health-therapy-as.md) | first version |  |

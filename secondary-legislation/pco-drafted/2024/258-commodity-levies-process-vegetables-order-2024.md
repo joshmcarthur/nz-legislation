@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8263f2beb9ccf695f61dd188bef6f1b8a62eee9/secondary-legislation/pco-drafted/2024/258-commodity-levies-process-vegetables-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e8263f2beb9ccf695f61dd188bef6f1b8a62eee9) |  |
-| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec83390cd0b33f4ea4cb47a06cb60ef390ea7f96/secondary-legislation/pco-drafted/2024/258-commodity-levies-process-vegetables-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/81311b0bf714f7d45a8933b82999acc428041701..2c0f4405b7f91ce9a3ae39803e9281c8bf4bef4d) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b52f0e6c613d14ac7647f5cc949b5ac81294d085/secondary-legislation/pco-drafted/2024/258-commodity-levies-process-vegetables-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b52f0e6c613d14ac7647f5cc949b5ac81294d085) |  |
+| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dee98cbd93b07ff8d0c9b6631dbbf75eb6030a11/secondary-legislation/pco-drafted/2024/258-commodity-levies-process-vegetables-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f37aaf08cea875cd71fb9fbfd7aaeac55e6c6cf6..9e71a639e07a9d1b3f390609a643592b515c5d34) |
+
+## What this law changed (1)
+
+- 1 April 2025: [Commodity Levies (Process Vegetables) Order 2019](../../../secondary-legislation/pco-drafted/2019/40-commodity-levies-process-vegetables-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3a1331318e0ed1a547594a55590fac9e88da4ac6))

@@ -1,6 +1,6 @@
 # Secondhand Dealers Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/55386d5c991df83fe334b1b92a0aec6b2f509903/117-secondhand-dealers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/117-secondhand-dealers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/117/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94d67d978145e8add8476039ed56a05a5f96632f/117-secondhand-dealers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/117-secondhand-dealers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/117/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 117** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ed6f245db76c02eb3fd9c0f60e81ed571540bba/act/public/1967/117-secondhand-dealers-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52279841749d886e8cba0f99625b3b4fd96c83bf/act/public/1967/117-secondhand-dealers-amendment-act-1967.md) | first version |  |

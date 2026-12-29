@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa6bdf848d816e142c56925d4baecd50ee028e2e/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa6bdf848d816e142c56925d4baecd50ee028e2e) |  |
-| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83b8397a797c524b9ebbf4a521a836e43066325b/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de33fb5a2659aef56bbb174b918a2998f19d61e0..fe9a4a0301792d48fd6fd16b10e66724c2afb1ea) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed7aa55c9468507f790da81b5fa4185f0ae1e473/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ed7aa55c9468507f790da81b5fa4185f0ae1e473) |  |
+| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993da7bad35b5327f878ebd477dd4c12732ea87a/act/local/1948/7-christchurch-city-empowering-repeal-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b6cce6c9237b5a9f0b59fd8ec7a584bcbc1a48f..5a9ca652a4dd7cdeb8df663fd4a98f4fc47a304f) |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0af3921ea73af37f7f6c947e15c6201a8625e852/act/public/2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0af3921ea73af37f7f6c947e15c6201a8625e852) |  |
-| 23 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4762bb03135aaaf3c6af95c583c527ff5c6f9c1c/act/public/2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49f95d4bb6eb0af80536f23c8fbd4ecd0e8c0fd4..800c1a866ff3b7b61d561bd8330233a286f6d03e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d217d4d8f72c1e9f990d61708c7a382187de50be/act/public/2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d217d4d8f72c1e9f990d61708c7a382187de50be) |  |
+| 23 March 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e385c0f386f4244f6f14afa0d4d947da7af51b2/act/public/2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/efc175f35d87ac2e63ddf79785c1daf0fe201bcc..a184597ee2c5ee0926cd07f5c93181c6e17597cb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e37bfdb832a806da182ef14eab46b1503cf3d401))
+- 3 September 2007: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c3c05454b9f1cebfc7759e6602194030449e445))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49f744c102c501cf935a17b855f1aeaeae40b4e7/secondary-legislation/pco-drafted/2014/374-radiocommunications-amendment-regulations-2014.md) | first version |  |
+| 8 December 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e6877e891d24042af1b96bbf6e17ef6d6e9cd3b/secondary-legislation/pco-drafted/2014/374-radiocommunications-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2015: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5e53be0b17a70bf5664c1e8d28b0b69c42c6302))
+- 1 February 2015: [Radiocommunications Regulations 2001](../../../secondary-legislation/pco-drafted/2001/240-radiocommunications-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/763c3b4e774b2be3f50e94f9da11826944496c01))

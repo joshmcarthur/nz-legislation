@@ -1,6 +1,6 @@
 # Municipal Reserves Act 1874
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/25667d2504ea83ffb6b401bc7c62d3f04ab5ca74/39-municipal-reserves-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/39-municipal-reserves-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/39/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/28ab4a9b5cc37525928b37dc3e29367d0c18b5f9/39-municipal-reserves-act-1874.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1874/39-municipal-reserves-act-1874.md) · [Official version](https://www.legislation.govt.nz/act/public/1874/39/en/latest/) · [All legislation](../../../README.md)
 
 **1874 No 39** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33407744eb029f3dbe4dc7a06c8568eb8678a9d3/act/public/1874/39-municipal-reserves-act-1874.md) | first version |  |
+| 31 August 1874 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40f505375b69fe513253a773daf9173a4a66003a/act/public/1874/39-municipal-reserves-act-1874.md) | first version |  |

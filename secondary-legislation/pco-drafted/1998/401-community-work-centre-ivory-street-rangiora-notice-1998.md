@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6cf2f0841c233a84d32c713d2b9be7658840793d/secondary-legislation/pco-drafted/1998/401-community-work-centre-ivory-street-rangiora-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1a9805aac6d9a8beb90a5aa73ed6c0e51ed6a99/secondary-legislation/pco-drafted/1998/401-community-work-centre-ivory-street-rangiora-notice-1998.md) | first version |  |

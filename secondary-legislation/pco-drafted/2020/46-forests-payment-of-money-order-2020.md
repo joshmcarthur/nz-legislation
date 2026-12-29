@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/258cb9bb1eed006e82ab1bbf4b787599ba67261b/secondary-legislation/pco-drafted/2020/46-forests-payment-of-money-order-2020.md) | first version |  |
+| 23 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32e9432260348efb3743be318d86d34b354ddec3/secondary-legislation/pco-drafted/2020/46-forests-payment-of-money-order-2020.md) | first version |  |

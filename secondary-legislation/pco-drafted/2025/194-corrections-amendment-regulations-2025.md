@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c812ae2fe58bb3407cbe0ccb9c2ce311dacb6c6/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c812ae2fe58bb3407cbe0ccb9c2ce311dacb6c6) |  |
-| 1 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d305248fd4e0ceae174d4c38782df1cf365b4139/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0b2ad5886ccddb337d981e396ae4ef384b1f6af5..9af0294ffcf4a6be6f8053cdc0c518367c61e907) |
+| 1 September 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ca567e09d9cf5ca587a2e45fcf5cf90eaf40409/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ca567e09d9cf5ca587a2e45fcf5cf90eaf40409) |  |
+| 1 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5f7e21337f976747c3c9bed0c02392248363c73/secondary-legislation/pco-drafted/2025/194-corrections-amendment-regulations-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/41efba7db9254c00f9bb9619e6de2a3cf633a5fa..1f8b654b1a6bbe69412f45ca01e563d00812b0ae) |
 
 ## What this law changed (1)
 
-- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da467657b135797ab35796171a53a91aff287ef3))
+- 30 September 2025: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4a2e200116363e6ec3c3399086904ce912321dec))

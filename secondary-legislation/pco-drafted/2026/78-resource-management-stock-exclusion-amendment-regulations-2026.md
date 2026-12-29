@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61a3ce363f4738e262935dd0316cbf227cf36c67/secondary-legislation/pco-drafted/2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md) | first version |  |
+| 7 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e6d06b19426c5f0bc6f74a2e45b4b99e2657003/secondary-legislation/pco-drafted/2026/78-resource-management-stock-exclusion-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 7 May 2026: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b9a3c1eb39b9ffb07c2751fd9c5aac3cdad10369))
-- 7 May 2026: [Resource Management (Stock Exclusion) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44b0e96107cf54a2d9c81ed6ef4b5bc51f68fcb1))
+- 7 May 2026: [Resource Management (Infringement Offences) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f13aecc462dc0ba4a7a9f40e8c0680ec0d9aeb01))
+- 7 May 2026: [Resource Management (Stock Exclusion) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b1a295932bf0ac69c84fee6fe5a03fd04c724cd))

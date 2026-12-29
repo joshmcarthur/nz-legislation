@@ -1,6 +1,6 @@
 # Appropriation Act 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1ac56110d58355842b8507bb5d4211a9f4aa08dd/100-appropriation-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/100-appropriation-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/100/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/79f3a79da9c3f7156927a66c7617b361aff5c29a/100-appropriation-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/100-appropriation-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/100/en/latest/) · [All legislation](../../../README.md)
 
 **1977 No 100** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bf66c25b2b6b628188e434046029bf670f860a2/act/public/1977/100-appropriation-act-1977.md) | first version |  |
+| 9 December 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1dba0bf922ff813b606054036fae6aaaa4db3195/act/public/1977/100-appropriation-act-1977.md) | first version |  |

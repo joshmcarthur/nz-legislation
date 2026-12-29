@@ -10,13 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/42d73a5bd160e7abdbd6a3864eb86de20c0202cb/act/public/1996/1-conservation-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/42d73a5bd160e7abdbd6a3864eb86de20c0202cb) |  |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04ebd950868c670779a9116064a1534215ef48dd/act/public/1996/1-conservation-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04ebd950868c670779a9116064a1534215ef48dd) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b4e1c2d28f05ffd8950c270051524f7e50b912fb..05ea11cb9a9617ba937d7281cbdfb6f7d8d87eb4) |
-| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b595912a32e73a99fe7fca225ff42cefd3a4c7cb/act/public/1996/1-conservation-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/68a1f78c7c71256b998ccfe287caf65957758cbf..05ea11cb9a9617ba937d7281cbdfb6f7d8d87eb4) |
+| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/27492c77d12b3653f9ad4d104c4831cc8e38a6c3/act/public/1996/1-conservation-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/27492c77d12b3653f9ad4d104c4831cc8e38a6c3) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d501619208298078718f0aa73527a94107626a7c/act/public/1996/1-conservation-amendment-act-1996.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d501619208298078718f0aa73527a94107626a7c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6c8f99fe24b6922d7394a3fdbd4c938eee41999c..a2feaabe9b723b962f4d46255f61fc38be4b466e) |
+| 13 March 1996 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/250864e6cddddd2460505d0d15bb315498ba83a9/act/public/1996/1-conservation-amendment-act-1996.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dcc0a8f4b2d9c0e711c44b1905eb67541795ea6d..a2feaabe9b723b962f4d46255f61fc38be4b466e) |
 
-## What this law changed (4)
+## What this law changed (5)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))
-- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33aa335c40586328b06a7cc9cbed5537f86c4f46))
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))
+- 22 October 1998: [Maori Purposes Act 1979](../../../act/public/1979/136-maori-purposes-act-1979.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be544c756953d183d46da10864fe57636afe3a7d))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))
+- 3 September 2007: [Conservation Law Reform Act 1990](../../../act/public/1990/31-conservation-law-reform-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ec09a9d237195e79dab97e79c55472ea980341))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))

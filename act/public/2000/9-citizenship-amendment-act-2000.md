@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9006cd2fc7a7541e3d94162f659f592113b88b9/act/public/2000/9-citizenship-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f9006cd2fc7a7541e3d94162f659f592113b88b9) |  |
-| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24751d749b9f4e4ea3aaeb3c92a6badde9b2b0b1/act/public/2000/9-citizenship-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b68527cd8e455d25fd08f931fc6cdfe044ffec90..e4d8b74bdd1f1984e47f3ca4efeae98d011618dd) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0f7aedba31e59bd248a0762811e8b838dd7cf2/act/public/2000/9-citizenship-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f0f7aedba31e59bd248a0762811e8b838dd7cf2) |  |
+| 7 April 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c41fbba4a72c1683f396f99affea524f766d639f/act/public/2000/9-citizenship-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f2ffb063d420271dd806ff067432003e49773e0d..68232db30972c32be21e155f937a4bd819b45512) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8d4eb0b9da69300d41c98d43353c4a5f26f7001c))
+- 3 September 2007: [Citizenship Act 1977](../../../act/public/1977/61-citizenship-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f311ad43d6d3ed0b659816d57e1e446261bf1307))

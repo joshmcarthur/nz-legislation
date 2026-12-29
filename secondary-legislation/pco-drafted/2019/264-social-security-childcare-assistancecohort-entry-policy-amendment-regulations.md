@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f73566b8b25955287f7eed826e15766d4c4a7415/secondary-legislation/pco-drafted/2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md) | first version |  |
+| 11 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d2d481ff1364000ceb8d60f3c3953d2e3257f60d/secondary-legislation/pco-drafted/2019/264-social-security-childcare-assistancecohort-entry-policy-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5057e5704b47943384d9a5d6113fe6f396ab81ed))
+- 1 January 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5dd2a7eac9572ad134f7928664561d3a434100bb))

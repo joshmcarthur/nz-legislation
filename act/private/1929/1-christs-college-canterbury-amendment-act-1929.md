@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2ee04084f856b059d1f81c74682f6a049a7e286/act/private/1929/1-christs-college-canterbury-amendment-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ee04084f856b059d1f81c74682f6a049a7e286) |  |
-| 31 August 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7176124a93a25c175fd2cf9c89fc5fc7c1f12892/act/private/1929/1-christs-college-canterbury-amendment-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6fee69d73913bd37051c676691219916d3868bed..6a9db6fc3c1ad011ee8fb56bb439218f57e5c9d3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72904136d7e954b266f3280a6efd2948b2cbfe52/act/private/1929/1-christs-college-canterbury-amendment-act-1929.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/72904136d7e954b266f3280a6efd2948b2cbfe52) |  |
+| 31 August 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1078a9d95332338c1739011919934f15a2f7c639/act/private/1929/1-christs-college-canterbury-amendment-act-1929.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2eba84a27a89cd6b89c0488d283bca725eb29319..98868c06576cb89bf9ec7c0483f3d48d0f334247) |

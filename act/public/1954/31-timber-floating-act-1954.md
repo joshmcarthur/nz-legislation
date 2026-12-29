@@ -1,6 +1,6 @@
 # Timber Floating Act 1954
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c69e80cfe96650d3eb4271605941ff56147a049/31-timber-floating-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/31-timber-floating-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/31/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/29a0d3965cd86c4bf8169bd4e414c6e2cfde12d2/31-timber-floating-act-1954.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1954/31-timber-floating-act-1954.md) · [Official version](https://www.legislation.govt.nz/act/public/1954/31/en/latest/) · [All legislation](../../../README.md)
 
 **1954 No 31** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5739e86daf4ed75de789a8ccaefb845e46d9e6df/act/public/1954/31-timber-floating-act-1954.md) | first version |  |
+| 23 September 1954 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d65dc6895c5f4c9dbbe2592719a707b581f3d96d/act/public/1954/31-timber-floating-act-1954.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d841dd3bfe9be7955e46125a81c4ebdd8b23d7d3/act/public/1999/45-public-finance-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d841dd3bfe9be7955e46125a81c4ebdd8b23d7d3) |  |
-| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e78f47da1085e5c58c65a82d2fe14abf0072b8c/act/public/1999/45-public-finance-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4f6b2ad579359c4281b47377843194f330f7d493..c1f1212a427a53dc654a6e0eedb466817b4f2055) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/288f3acea4f55845bf0a8083ab31f914edd434d4/act/public/1999/45-public-finance-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/288f3acea4f55845bf0a8083ab31f914edd434d4) |  |
+| 7 May 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/779fd969bf1e5c50b4f42ce62751c18879ad32a2/act/public/1999/45-public-finance-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/966c9d9cd317897d9721d038f74fb836d5d532ab..720832d122937c69142c6abcb04e45d424154247) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bad731c0fb7ddd884ce883e8e3ba8deb09f17e0e))
+- 3 September 2007: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c6ca6ea6f975ee1967be6ff33517a5ab8f495ef))

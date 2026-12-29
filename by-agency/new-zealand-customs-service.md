@@ -6,25 +6,25 @@
 | --- | --- | --- | --- | --- |
 | [Cook Islands Ports of Entry Order 1960](../secondary-legislation/pco-drafted/1960/129-cook-islands-ports-of-entry-order-1960.md) | SR 1960/129 | 1 | 1960-09-02 | yes |
 | [Customs (Levies and Other Matters) Amendment Act 2025](../act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | 2025 No 51 | 2 | 2025-09-23 | yes |
-| [Customs and Excise (AANZFTA) Amendment Act 2009](../act/public/2009/21-customs-and-excise-aanzfta-amendment-act-2009.md) | 2009 No 21 | 1 | 2018-10-01 |  |
+| [Customs and Excise (AANZFTA) Amendment Act 2009](../act/public/2009/21-customs-and-excise-aanzfta-amendment-act-2009.md) | 2009 No 21 | 3 | 2018-10-01 |  |
 | [Customs and Excise (AANZFTA) Amendment Act 2009 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/348-customs-and-excise-aanzfta-amendment-act-2009-commencement-order-2009.md) | SR 2009/348 | 1 | 2009-11-23 | yes |
 | [Customs and Excise (AANZFTA) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/42-customs-and-excise-aanzfta-amendment-regulations-2025.md) | SL 2025/42 | 1 | 2025-03-10 | yes |
-| [Customs and Excise (Alcoholic Beverages) Amendment Act 2003](../act/public/2003/22-customs-and-excise-alcoholic-beverages-amendment-act-2003.md) | 2003 No 22 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Alcoholic Beverages) Amendment Act 2003](../act/public/2003/22-customs-and-excise-alcoholic-beverages-amendment-act-2003.md) | 2003 No 22 | 3 | 2018-10-01 |  |
 | [Customs and Excise (Arrival Information) Amendment Act 2023](../act/public/2023/21-customs-and-excise-arrival-information-amendment-act-2023.md) | 2023 No 21 | 1 | 2023-05-19 | yes |
 | [Customs and Excise (Arrival Information) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/87-customs-and-excise-arrival-information-amendment-regulations-2023.md) | SL 2023/87 | 1 | 2023-05-22 | yes |
 | [Customs and Excise (Border Processing Levy) Amendment Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/337-customs-and-excise-border-processing-levy-amendment-order-no-2-2021.md) | LI 2021/337 | 1 | 2021-10-26 | yes |
 | [Customs and Excise (Border Processing Levy) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md) | LI 2021/26 | 1 | 2021-02-22 | yes |
 | [Customs and Excise (Border Processing Levy) Amendment Order 2024](../secondary-legislation/pco-drafted/2024/218-customs-and-excise-border-processing-levy-amendment-order-2024.md) | SL 2024/218 | 1 | 2024-10-21 | yes |
 | [Customs and Excise (Border Processing Levy) Order 2015](../secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) | LI 2015/262 | 6 | 2025-04-05 | yes |
-| [Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014](../act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) | 2014 No 10 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014](../act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) | 2014 No 10 | 2 | 2018-10-01 |  |
 | [Customs and Excise (Border Processing—Trade Single Window) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/157-customs-and-excise-border-processingtrade-single-window-amendment-regulations.md) | LI 2014/157 | 1 | 2014-05-19 | yes |
-| [Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013](../act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) | 2013 No 24 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Budget Measures—Motor Spirits) Amendment Act 2013](../act/public/2013/24-customs-and-excise-budget-measuresmotor-spirits-amendment-act-2013.md) | 2013 No 24 | 2 | 2018-10-01 |  |
 | [Customs and Excise (Customs Appeal Authority Fee) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/211-customs-and-excise-customs-appeal-authority-fee-amendment-regulations-2013.md) | SR 2013/211 | 1 | 2013-05-20 | yes |
 | [Customs and Excise (Entry of Excisable Goods) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/114-customs-and-excise-entry-of-excisable-goods-amendment-regulations-2017.md) | LI 2017/114 | 1 | 2017-05-29 | yes |
-| [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) | SR 2011/201 | 1 | 2012-07-01 |  |
+| [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/201-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) | SR 2011/201 | 2 | 2012-07-01 |  |
 | [Customs and Excise (Excise Duty—Time for Entry and Payment) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/148-customs-and-excise-excise-dutytime-for-entry-and-payment-amendment-regulations.md) | SR 2012/148 | 1 | 2012-06-18 | yes |
-| [Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015](../secondary-legislation/pco-drafted/2015/112-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) | LI 2015/112 | 1 | 2016-07-29 |  |
-| [Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016](../secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) | LI 2016/148 | 1 | 2017-09-01 |  |
+| [Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015](../secondary-legislation/pco-drafted/2015/112-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) | LI 2015/112 | 2 | 2016-07-29 |  |
+| [Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016](../secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) | LI 2016/148 | 2 | 2017-09-01 |  |
 | [Customs and Excise (Fees) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/140-customs-and-excise-fees-amendment-regulations-2008.md) | SR 2008/140 | 1 | 2008-05-26 | yes |
 | [Customs and Excise (Fees) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/230-customs-and-excise-fees-amendment-regulations-2023.md) | SL 2023/230 | 1 | 2023-08-28 | yes |
 | [Customs and Excise (Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/122-customs-and-excise-fees-amendment-regulations-2024.md) | SL 2024/122 | 1 | 2024-06-10 | yes |
@@ -32,9 +32,9 @@
 | [Customs and Excise (Fees) Regulations 2004](../secondary-legislation/pco-drafted/2004/367-customs-and-excise-fees-regulations-2004.md) | SR 2004/367 | 1 | 2007-09-04 | yes |
 | [Customs and Excise (Goods Management Levies) Amendment Order 2026](../secondary-legislation/pco-drafted/2026/33-customs-and-excise-goods-management-levies-amendment-order-2026.md) | SL 2026/33 | 1 | 2026-02-23 | yes |
 | [Customs and Excise (Goods Management Levies) Order 2025](../secondary-legislation/pco-drafted/2025/272-customs-and-excise-goods-management-levies-order-2025.md) | SL 2025/272 | 2 | 2026-03-31 | yes |
-| [Customs and Excise (Motor Spirits) Amendment Act 2005](../act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) | 2005 No 1 | 1 | 2018-10-01 |  |
-| [Customs and Excise (Motor Spirits) Amendment Act Commencement Order 2005](../secondary-legislation/pco-drafted/2005/41-customs-and-excise-motor-spirits-amendment-act-commencement-order-2005.md) | SR 2005/41 | 1 | 2018-10-01 |  |
-| [Customs and Excise (Objectionable Publications) Amendment Act 2015](../act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) | 2015 No 43 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Motor Spirits) Amendment Act 2005](../act/public/2005/1-customs-and-excise-motor-spirits-amendment-act-2005.md) | 2005 No 1 | 3 | 2018-10-01 |  |
+| [Customs and Excise (Motor Spirits) Amendment Act Commencement Order 2005](../secondary-legislation/pco-drafted/2005/41-customs-and-excise-motor-spirits-amendment-act-commencement-order-2005.md) | SR 2005/41 | 2 | 2018-10-01 |  |
+| [Customs and Excise (Objectionable Publications) Amendment Act 2015](../act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) | 2015 No 43 | 2 | 2018-10-01 |  |
 | [Customs and Excise (Postal Articles) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/273-customs-and-excise-postal-articles-amendment-regulations-2025.md) | SL 2025/273 | 1 | 2025-11-24 | yes |
 | [Customs and Excise (Refunds and Remissions) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md) | LI 2020/99 | 1 | 2020-05-25 | yes |
 | [Customs and Excise (Refunds and Remissions) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/129-customs-and-excise-refunds-and-remissions-amendment-regulations-2022.md) | SL 2022/129 | 1 | 2022-05-09 | yes |
@@ -62,8 +62,8 @@
 | [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/395-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2013.md) | SR 2013/395 | 1 | 2013-09-26 | yes |
 | [Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md) | LI 2016/283 | 1 | 2016-11-21 | yes |
 | [Customs and Excise (Rules of Origin—Product-specific Rules for Australian Goods) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/276-customs-and-excise-rules-of-originproduct-specific-rules-for-australian-goods.md) | SR 2011/276 | 1 | 2011-08-15 | yes |
-| [Customs and Excise (Severe Weather—Refunds and Remissions of Interest) Regulations 2023](../secondary-legislation/pco-drafted/2023/71-customs-and-excise-severe-weatherrefunds-and-remissions-of-interest-regulations.md) | SL 2023/71 | 1 | 2023-11-11 |  |
-| [Customs and Excise (Social Assistance) Amendment Act 2008](../act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) | 2008 No 25 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Severe Weather—Refunds and Remissions of Interest) Regulations 2023](../secondary-legislation/pco-drafted/2023/71-customs-and-excise-severe-weatherrefunds-and-remissions-of-interest-regulations.md) | SL 2023/71 | 2 | 2023-11-11 |  |
+| [Customs and Excise (Social Assistance) Amendment Act 2008](../act/public/2008/25-customs-and-excise-social-assistance-amendment-act-2008.md) | 2008 No 25 | 2 | 2018-10-01 |  |
 | [Customs and Excise (Specified AANZFTA Parties) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/423-customs-and-excise-specified-aanzfta-parties-amendment-order-2009.md) | SR 2009/423 | 1 | 2009-12-17 | yes |
 | [Customs and Excise (Specified AANZFTA Parties) Order 2009](../secondary-legislation/pco-drafted/2009/352-customs-and-excise-specified-aanzfta-parties-order-2009.md) | SR 2009/352 | 7 | 2018-10-01 | yes |
 | [Customs and Excise (Specified AANZFTA Parties—Indonesia) Amendment Order 2011](../secondary-legislation/pco-drafted/2011/427-customs-and-excise-specified-aanzfta-partiesindonesia-amendment-order-2011.md) | SR 2011/427 | 1 | 2011-12-15 | yes |
@@ -76,35 +76,35 @@
 | [Customs and Excise (Specified RCEP Parties—Republic of Korea) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/436-customs-and-excise-specified-rcep-partiesrepublic-of-korea-amendment-order-2021.md) | SL 2021/436 | 1 | 2021-12-20 | yes |
 | [Customs and Excise (Tariff Changes) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/333-customs-and-excise-tariff-changes-amendment-regulations-2006.md) | SR 2006/333 | 1 | 2007-09-04 | yes |
 | [Customs and Excise (Tobacco Products) Amendment Act 2022](../act/public/2022/28-customs-and-excise-tobacco-products-amendment-act-2022.md) | 2022 No 28 | 1 | 2022-05-24 | yes |
-| [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](../act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) | 2012 No 77 | 1 | 2018-10-01 |  |
-| [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016](../act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) | 2016 No 25 | 1 | 2018-10-01 |  |
+| [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012](../act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) | 2012 No 77 | 2 | 2018-10-01 |  |
+| [Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016](../act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) | 2016 No 25 | 3 | 2018-10-01 |  |
 | [Customs and Excise (Tobacco) Amendment Act 2020](../act/public/2020/16-customs-and-excise-tobacco-amendment-act-2020.md) | 2020 No 16 | 1 | 2020-05-15 | yes |
-| [Customs and Excise Act 1996](../act/public/1996/27-customs-and-excise-act-1996.md) | 1996 No 27 | 1 | 2018-10-01 |  |
+| [Customs and Excise Act 1996](../act/public/1996/27-customs-and-excise-act-1996.md) | 1996 No 27 | 56 | 2018-10-01 |  |
 | [Customs and Excise Act 2018](../act/public/2018/4-customs-and-excise-act-2018.md) | 2018 No 4 | 28 | 2026-11-02 | yes |
 | [Customs and Excise Act 2018 Commencement Order 2018](../secondary-legislation/pco-drafted/2018/148-customs-and-excise-act-2018-commencement-order-2018.md) | LI 2018/148 | 1 | 2018-08-20 | yes |
 | [Customs And Excise Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/229-customs-and-excise-act-commencement-order-1996.md) | SR 1996/229 | 1 | 2007-09-03 | yes |
-| [Customs and Excise Amendment Act (No 2) 1998](../act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) | 1998 No 38 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 2) 2000](../act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) | 2000 No 58 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 2) 2002](../act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) | 2002 No 31 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 2) 2008](../act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) | 2008 No 61 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 2) 2015](../act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) | 2015 No 100 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 3) 1998](../act/public/1998/83-customs-and-excise-amendment-act-no-3-1998.md) | 1998 No 83 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 3) 2008](../act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) | 2008 No 68 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act (No 3) 2008 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/252-customs-and-excise-amendment-act-no-3-2008-commencement-order-2009.md) | SR 2009/252 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 1998](../act/public/1998/18-customs-and-excise-amendment-act-1998.md) | 1998 No 18 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2000](../act/public/2000/13-customs-and-excise-amendment-act-2000.md) | 2000 No 13 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2001](../act/public/2001/61-customs-and-excise-amendment-act-2001.md) | 2001 No 61 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2002](../act/public/2002/2-customs-and-excise-amendment-act-2002.md) | 2002 No 2 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2004](../act/public/2004/55-customs-and-excise-amendment-act-2004.md) | 2004 No 55 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2006](../act/public/2006/7-customs-and-excise-amendment-act-2006.md) | 2006 No 7 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2007](../act/public/2007/9-customs-and-excise-amendment-act-2007.md) | 2007 No 9 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2008](../act/public/2008/50-customs-and-excise-amendment-act-2008.md) | 2008 No 50 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2009](../act/public/2009/61-customs-and-excise-amendment-act-2009.md) | 2009 No 61 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2011](../act/public/2011/36-customs-and-excise-amendment-act-2011.md) | 2011 No 36 | 1 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 2) 1998](../act/public/1998/38-customs-and-excise-amendment-act-no-2-1998.md) | 1998 No 38 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 2) 2000](../act/public/2000/58-customs-and-excise-amendment-act-no-2-2000.md) | 2000 No 58 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 2) 2002](../act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) | 2002 No 31 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 2) 2008](../act/public/2008/61-customs-and-excise-amendment-act-no-2-2008.md) | 2008 No 61 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 2) 2015](../act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) | 2015 No 100 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 3) 1998](../act/public/1998/83-customs-and-excise-amendment-act-no-3-1998.md) | 1998 No 83 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 3) 2008](../act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) | 2008 No 68 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act (No 3) 2008 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/252-customs-and-excise-amendment-act-no-3-2008-commencement-order-2009.md) | SR 2009/252 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 1998](../act/public/1998/18-customs-and-excise-amendment-act-1998.md) | 1998 No 18 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2000](../act/public/2000/13-customs-and-excise-amendment-act-2000.md) | 2000 No 13 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2001](../act/public/2001/61-customs-and-excise-amendment-act-2001.md) | 2001 No 61 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2002](../act/public/2002/2-customs-and-excise-amendment-act-2002.md) | 2002 No 2 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2004](../act/public/2004/55-customs-and-excise-amendment-act-2004.md) | 2004 No 55 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2006](../act/public/2006/7-customs-and-excise-amendment-act-2006.md) | 2006 No 7 | 3 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2007](../act/public/2007/9-customs-and-excise-amendment-act-2007.md) | 2007 No 9 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2008](../act/public/2008/50-customs-and-excise-amendment-act-2008.md) | 2008 No 50 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2009](../act/public/2009/61-customs-and-excise-amendment-act-2009.md) | 2009 No 61 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2011](../act/public/2011/36-customs-and-excise-amendment-act-2011.md) | 2011 No 36 | 3 | 2018-10-01 |  |
 | [Customs and Excise Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/385-customs-and-excise-amendment-act-2011-commencement-order-2011.md) | SR 2011/385 | 1 | 2011-10-31 | yes |
-| [Customs and Excise Amendment Act 2012](../act/public/2012/25-customs-and-excise-amendment-act-2012.md) | 2012 No 25 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2014](../act/public/2014/72-customs-and-excise-amendment-act-2014.md) | 2014 No 72 | 1 | 2018-10-01 |  |
-| [Customs and Excise Amendment Act 2015](../act/public/2015/57-customs-and-excise-amendment-act-2015.md) | 2015 No 57 | 1 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2012](../act/public/2012/25-customs-and-excise-amendment-act-2012.md) | 2012 No 25 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2014](../act/public/2014/72-customs-and-excise-amendment-act-2014.md) | 2014 No 72 | 2 | 2018-10-01 |  |
+| [Customs and Excise Amendment Act 2015](../act/public/2015/57-customs-and-excise-amendment-act-2015.md) | 2015 No 57 | 2 | 2018-10-01 |  |
 | [Customs and Excise Amendment Regulations (No 2) 1999](../secondary-legislation/pco-drafted/1999/309-customs-and-excise-amendment-regulations-no-2-1999.md) | SR 1999/309 | 1 | 2007-09-03 | yes |
 | [Customs and Excise Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/420-customs-and-excise-amendment-regulations-no-2-2002.md) | SR 2002/420 | 1 | 2007-09-03 | yes |
 | [Customs and Excise Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/163-customs-and-excise-amendment-regulations-no-2-2004.md) | SR 2004/163 | 1 | 2007-09-04 | yes |
@@ -137,74 +137,74 @@
 | [Customs and Excise Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/95-customs-and-excise-amendment-regulations-2025.md) | SL 2025/95 | 1 | 2025-05-19 | yes |
 | [Customs and Excise Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/117-customs-and-excise-amendment-regulations-2026.md) | SL 2026/117 | 1 | 2026-05-18 | yes |
 | [Customs and Excise Regulations 1996](../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) | SR 1996/232 | 68 | 2026-10-20 | yes |
-| [Customs Export Prohibition (Green-lipped Mussel Spat) Order 2019](../secondary-legislation/pco-drafted/2019/209-customs-export-prohibition-green-lipped-mussel-spat-order-2019.md) | LI 2019/209 | 1 | 2022-10-01 |  |
+| [Customs Export Prohibition (Green-lipped Mussel Spat) Order 2019](../secondary-legislation/pco-drafted/2019/209-customs-export-prohibition-green-lipped-mussel-spat-order-2019.md) | LI 2019/209 | 3 | 2022-10-01 |  |
 | [Customs Export Prohibition (Green-lipped Mussel Spat) Order 2022](../secondary-legislation/pco-drafted/2022/248-customs-export-prohibition-green-lipped-mussel-spat-order-2022.md) | SL 2022/248 | 2 | 2023-12-23 | yes |
-| [Customs Export Prohibition (Livestock for Slaughter) Order 2007](../secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) | SR 2007/400 | 1 | 2010-12-21 |  |
-| [Customs Export Prohibition (Livestock for Slaughter) Order 2010](../secondary-legislation/pco-drafted/2010/396-customs-export-prohibition-livestock-for-slaughter-order-2010.md) | SR 2010/396 | 1 | 2013-12-20 |  |
-| [Customs Export Prohibition (Livestock for Slaughter) Order 2013](../secondary-legislation/pco-drafted/2013/457-customs-export-prohibition-livestock-for-slaughter-order-2013.md) | SR 2013/457 | 1 | 2016-12-21 |  |
+| [Customs Export Prohibition (Livestock for Slaughter) Order 2007](../secondary-legislation/pco-drafted/2007/400-customs-export-prohibition-livestock-for-slaughter-order-2007.md) | SR 2007/400 | 2 | 2010-12-21 |  |
+| [Customs Export Prohibition (Livestock for Slaughter) Order 2010](../secondary-legislation/pco-drafted/2010/396-customs-export-prohibition-livestock-for-slaughter-order-2010.md) | SR 2010/396 | 3 | 2013-12-20 |  |
+| [Customs Export Prohibition (Livestock for Slaughter) Order 2013](../secondary-legislation/pco-drafted/2013/457-customs-export-prohibition-livestock-for-slaughter-order-2013.md) | SR 2013/457 | 3 | 2016-12-21 |  |
 | [Customs Export Prohibition (Pounamu) Order 2021](../secondary-legislation/pco-drafted/2021/214-customs-export-prohibition-pounamu-order-2021.md) | LI 2021/214 | 2 | 2022-12-17 | yes |
 | [Customs Export Prohibition (Strategic Goods) Order 2021](../secondary-legislation/pco-drafted/2021/216-customs-export-prohibition-strategic-goods-order-2021.md) | LI 2021/216 | 2 | 2022-12-17 | yes |
-| [Customs Export Prohibition (Toothfish) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/64-customs-export-prohibition-toothfish-amendment-order-2012.md) | SR 2012/64 | 1 | 2015-05-11 |  |
-| [Customs Export Prohibition (Toothfish) Order 2006](../secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) | SR 2006/73 | 1 | 2009-05-11 |  |
-| [Customs Export Prohibition (Toothfish) Order 2009](../secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) | SR 2009/64 | 1 | 2015-05-11 |  |
-| [Customs Export Prohibition (Toothfish) Order 2015](../secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) | LI 2015/65 | 1 | 2018-05-11 |  |
-| [Customs Export Prohibition (Toothfish) Order 2018](../secondary-legislation/pco-drafted/2018/58-customs-export-prohibition-toothfish-order-2018.md) | LI 2018/58 | 1 | 2019-10-01 |  |
+| [Customs Export Prohibition (Toothfish) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/64-customs-export-prohibition-toothfish-amendment-order-2012.md) | SR 2012/64 | 3 | 2015-05-11 |  |
+| [Customs Export Prohibition (Toothfish) Order 2006](../secondary-legislation/pco-drafted/2006/73-customs-export-prohibition-toothfish-order-2006.md) | SR 2006/73 | 2 | 2009-05-11 |  |
+| [Customs Export Prohibition (Toothfish) Order 2009](../secondary-legislation/pco-drafted/2009/64-customs-export-prohibition-toothfish-order-2009.md) | SR 2009/64 | 4 | 2015-05-11 |  |
+| [Customs Export Prohibition (Toothfish) Order 2015](../secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md) | LI 2015/65 | 3 | 2018-05-11 |  |
+| [Customs Export Prohibition (Toothfish) Order 2018](../secondary-legislation/pco-drafted/2018/58-customs-export-prohibition-toothfish-order-2018.md) | LI 2018/58 | 3 | 2019-10-01 |  |
 | [Customs Export Prohibition Amendment Order 1997](../secondary-legislation/pco-drafted/1997/315-customs-export-prohibition-amendment-order-1997.md) | SR 1997/315 | 1 | 2007-09-03 |  |
 | [Customs Export Prohibition Amendment Order 1998](../secondary-legislation/pco-drafted/1998/324-customs-export-prohibition-amendment-order-1998.md) | SR 1998/324 | 1 | 2007-09-03 |  |
 | [Customs Export Prohibition Amendment Order 1999](../secondary-legislation/pco-drafted/1999/270-customs-export-prohibition-amendment-order-1999.md) | SR 1999/270 | 1 | 2007-09-03 |  |
 | [Customs Export Prohibition Order 1996](../secondary-legislation/pco-drafted/1996/233-customs-export-prohibition-order-1996.md) | SR 1996/233 | 1 | 2007-09-03 |  |
-| [Customs Export Prohibition Order 2005](../secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) | SR 2005/158 | 1 | 2008-10-01 |  |
-| [Customs Export Prohibition Order 2008](../secondary-legislation/pco-drafted/2008/240-customs-export-prohibition-order-2008.md) | SR 2008/240 | 1 | 2011-10-01 |  |
-| [Customs Export Prohibition Order 2011](../secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | SR 2011/235 | 1 | 2014-10-01 |  |
-| [Customs Export Prohibition Order 2014](../secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md) | LI 2014/256 | 1 | 2017-10-01 |  |
-| [Customs Export Prohibition Order 2017](../secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) | LI 2017/213 | 1 | 2021-10-01 |  |
+| [Customs Export Prohibition Order 2005](../secondary-legislation/pco-drafted/2005/158-customs-export-prohibition-order-2005.md) | SR 2005/158 | 2 | 2008-10-01 |  |
+| [Customs Export Prohibition Order 2008](../secondary-legislation/pco-drafted/2008/240-customs-export-prohibition-order-2008.md) | SR 2008/240 | 3 | 2011-10-01 |  |
+| [Customs Export Prohibition Order 2011](../secondary-legislation/pco-drafted/2011/235-customs-export-prohibition-order-2011.md) | SR 2011/235 | 3 | 2014-10-01 |  |
+| [Customs Export Prohibition Order 2014](../secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md) | LI 2014/256 | 3 | 2017-10-01 |  |
+| [Customs Export Prohibition Order 2017](../secondary-legislation/pco-drafted/2017/213-customs-export-prohibition-order-2017.md) | LI 2017/213 | 4 | 2021-10-01 |  |
 | [Customs Import Prohibition (Coins and Bank Notes) Order 2019](../secondary-legislation/pco-drafted/2019/210-customs-import-prohibition-coins-and-bank-notes-order-2019.md) | LI 2019/210 | 3 | 2022-07-01 | yes |
 | [Customs Import Prohibition (Goods Produced by Prison Labour) Order 2019](../secondary-legislation/pco-drafted/2019/211-customs-import-prohibition-goods-produced-by-prison-labour-order-2019.md) | LI 2019/211 | 2 | 2020-12-12 | yes |
-| [Customs Import Prohibition (High-power Laser Pointers) Order 2013](../secondary-legislation/pco-drafted/2013/485-customs-import-prohibition-high-power-laser-pointers-order-2013.md) | SR 2013/485 | 1 | 2017-03-01 |  |
-| [Customs Import Prohibition (High-power Laser Pointers) Order 2017](../secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) | LI 2017/15 | 1 | 2020-03-01 |  |
+| [Customs Import Prohibition (High-power Laser Pointers) Order 2013](../secondary-legislation/pco-drafted/2013/485-customs-import-prohibition-high-power-laser-pointers-order-2013.md) | SR 2013/485 | 3 | 2017-03-01 |  |
+| [Customs Import Prohibition (High-power Laser Pointers) Order 2017](../secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md) | LI 2017/15 | 3 | 2020-03-01 |  |
 | [Customs Import Prohibition (High-power Laser Pointers) Order 2019](../secondary-legislation/pco-drafted/2019/294-customs-import-prohibition-high-power-laser-pointers-order-2019.md) | LI 2019/294 | 2 | 2020-12-12 | yes |
 | [Customs Import Prohibition (Motor Vehicles) Order 2021](../secondary-legislation/pco-drafted/2021/213-customs-import-prohibition-motor-vehicles-order-2021.md) | LI 2021/213 | 2 | 2022-12-17 | yes |
 | [Customs Import Prohibition (Nitrous Oxide) Order 2026](../secondary-legislation/pco-drafted/2026/170-customs-import-prohibition-nitrous-oxide-order-2026.md) | SL 2026/170 | 2 | 2026-10-01 | yes |
 | [Customs Import Prohibition (Offensive Weapons) Order 2021](../secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md) | LI 2021/215 | 3 | 2026-09-23 | yes |
-| [Customs Import Prohibition (Southern Bluefin Tuna) Order 2013](../secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) | SR 2013/337 | 1 | 2016-10-02 |  |
-| [Customs Import Prohibition (Southern Bluefin Tuna) Order 2016](../secondary-legislation/pco-drafted/2016/198-customs-import-prohibition-southern-bluefin-tuna-order-2016.md) | LI 2016/198 | 1 | 2019-10-01 |  |
-| [Customs Import Prohibition (Toothfish) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/65-customs-import-prohibition-toothfish-amendment-order-2012.md) | SR 2012/65 | 1 | 2015-05-11 |  |
-| [Customs Import Prohibition (Toothfish) Order 2006](../secondary-legislation/pco-drafted/2006/74-customs-import-prohibition-toothfish-order-2006.md) | SR 2006/74 | 1 | 2009-05-11 |  |
-| [Customs Import Prohibition (Toothfish) Order 2009](../secondary-legislation/pco-drafted/2009/65-customs-import-prohibition-toothfish-order-2009.md) | SR 2009/65 | 1 | 2015-05-11 |  |
-| [Customs Import Prohibition (Toothfish) Order 2015](../secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) | LI 2015/64 | 1 | 2018-05-11 |  |
-| [Customs Import Prohibition (Toothfish) Order 2018](../secondary-legislation/pco-drafted/2018/57-customs-import-prohibition-toothfish-order-2018.md) | LI 2018/57 | 1 | 2019-10-01 |  |
-| [Customs Import Prohibition (Trout) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/368-customs-import-prohibition-trout-amendment-order-2004.md) | SR 2004/368 | 1 | 2015-11-08 |  |
-| [Customs Import Prohibition (Trout) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md) | SR 2012/311 | 1 | 2015-11-08 |  |
-| [Customs Import Prohibition (Trout) Order 2001](../secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) | SR 2001/329 | 1 | 2015-11-08 |  |
-| [Customs Import Prohibition (Trout) Order 2007](../secondary-legislation/pco-drafted/2007/298-customs-import-prohibition-trout-order-2007.md) | SR 2007/298 | 1 | 2015-11-08 |  |
-| [Customs Import Prohibition (Trout) Order 2010](../secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) | SR 2010/357 | 1 | 2015-11-08 |  |
-| [Customs Import Prohibition (Trout) Order 2015](../secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md) | LI 2015/241 | 1 | 2018-09-30 |  |
-| [Customs Import Prohibition (Trout) Order 2018](../secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md) | LI 2018/165 | 1 | 2021-09-30 |  |
+| [Customs Import Prohibition (Southern Bluefin Tuna) Order 2013](../secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) | SR 2013/337 | 3 | 2016-10-02 |  |
+| [Customs Import Prohibition (Southern Bluefin Tuna) Order 2016](../secondary-legislation/pco-drafted/2016/198-customs-import-prohibition-southern-bluefin-tuna-order-2016.md) | LI 2016/198 | 3 | 2019-10-01 |  |
+| [Customs Import Prohibition (Toothfish) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/65-customs-import-prohibition-toothfish-amendment-order-2012.md) | SR 2012/65 | 3 | 2015-05-11 |  |
+| [Customs Import Prohibition (Toothfish) Order 2006](../secondary-legislation/pco-drafted/2006/74-customs-import-prohibition-toothfish-order-2006.md) | SR 2006/74 | 3 | 2009-05-11 |  |
+| [Customs Import Prohibition (Toothfish) Order 2009](../secondary-legislation/pco-drafted/2009/65-customs-import-prohibition-toothfish-order-2009.md) | SR 2009/65 | 4 | 2015-05-11 |  |
+| [Customs Import Prohibition (Toothfish) Order 2015](../secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md) | LI 2015/64 | 3 | 2018-05-11 |  |
+| [Customs Import Prohibition (Toothfish) Order 2018](../secondary-legislation/pco-drafted/2018/57-customs-import-prohibition-toothfish-order-2018.md) | LI 2018/57 | 3 | 2019-10-01 |  |
+| [Customs Import Prohibition (Trout) Amendment Order 2004](../secondary-legislation/pco-drafted/2004/368-customs-import-prohibition-trout-amendment-order-2004.md) | SR 2004/368 | 2 | 2015-11-08 |  |
+| [Customs Import Prohibition (Trout) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/311-customs-import-prohibition-trout-amendment-order-2012.md) | SR 2012/311 | 3 | 2015-11-08 |  |
+| [Customs Import Prohibition (Trout) Order 2001](../secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) | SR 2001/329 | 3 | 2015-11-08 |  |
+| [Customs Import Prohibition (Trout) Order 2007](../secondary-legislation/pco-drafted/2007/298-customs-import-prohibition-trout-order-2007.md) | SR 2007/298 | 3 | 2015-11-08 |  |
+| [Customs Import Prohibition (Trout) Order 2010](../secondary-legislation/pco-drafted/2010/357-customs-import-prohibition-trout-order-2010.md) | SR 2010/357 | 4 | 2015-11-08 |  |
+| [Customs Import Prohibition (Trout) Order 2015](../secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md) | LI 2015/241 | 3 | 2018-09-30 |  |
+| [Customs Import Prohibition (Trout) Order 2018](../secondary-legislation/pco-drafted/2018/165-customs-import-prohibition-trout-order-2018.md) | LI 2018/165 | 3 | 2021-09-30 |  |
 | [Customs Import Prohibition (Trout) Order 2021](../secondary-legislation/pco-drafted/2021/217-customs-import-prohibition-trout-order-2021.md) | LI 2021/217 | 2 | 2022-12-17 | yes |
-| [Customs Import Prohibition Order 2005](../secondary-legislation/pco-drafted/2005/159-customs-import-prohibition-order-2005.md) | SR 2005/159 | 1 | 2008-10-01 |  |
-| [Customs Import Prohibition Order 2008](../secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | SR 2008/241 | 1 | 2011-10-01 |  |
-| [Customs Import Prohibition Order 2011](../secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md) | SR 2011/236 | 1 | 2014-10-01 |  |
-| [Customs Import Prohibition Order 2014](../secondary-legislation/pco-drafted/2014/255-customs-import-prohibition-order-2014.md) | LI 2014/255 | 1 | 2017-10-01 |  |
-| [Customs Import Prohibition Order 2017](../secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) | LI 2017/214 | 1 | 2021-10-01 |  |
-| [Epidemic Preparedness (Customs and Excise Act 2018—Appeals) Immediate Modification Order 2020](../secondary-legislation/pco-drafted/2020/75-epidemic-preparedness-customs-and-excise-act-2018appeals-immediate-modification.md) | LI 2020/75 | 1 | 2023-06-22 |  |
-| [Epidemic Preparedness (Customs and Excise Act 2018—Appeals) Immediate Modification Revocation Order 2023](../secondary-legislation/pco-drafted/2023/106-epidemic-preparedness-customs-and-excise-act-2018appeals-immediate-modification.md) | SL 2023/106 | 1 | 2023-07-20 |  |
-| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2007/123 | 1 | 2008-07-01 |  |
-| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2008/124 | 1 | 2009-07-01 |  |
-| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/146-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2009/146 | 1 | 2010-07-01 |  |
-| [Excise and Excise-Equivalent Duties (Flavour Bases) Modification Order 2000](../secondary-legislation/pco-drafted/2000/198-excise-and-excise-equivalent-duties-flavour-bases-modification-order-2000.md) | SR 2000/198 | 1 | 2026-09-10 |  |
+| [Customs Import Prohibition Order 2005](../secondary-legislation/pco-drafted/2005/159-customs-import-prohibition-order-2005.md) | SR 2005/159 | 2 | 2008-10-01 |  |
+| [Customs Import Prohibition Order 2008](../secondary-legislation/pco-drafted/2008/241-customs-import-prohibition-order-2008.md) | SR 2008/241 | 3 | 2011-10-01 |  |
+| [Customs Import Prohibition Order 2011](../secondary-legislation/pco-drafted/2011/236-customs-import-prohibition-order-2011.md) | SR 2011/236 | 3 | 2014-10-01 |  |
+| [Customs Import Prohibition Order 2014](../secondary-legislation/pco-drafted/2014/255-customs-import-prohibition-order-2014.md) | LI 2014/255 | 3 | 2017-10-01 |  |
+| [Customs Import Prohibition Order 2017](../secondary-legislation/pco-drafted/2017/214-customs-import-prohibition-order-2017.md) | LI 2017/214 | 3 | 2021-10-01 |  |
+| [Epidemic Preparedness (Customs and Excise Act 2018—Appeals) Immediate Modification Order 2020](../secondary-legislation/pco-drafted/2020/75-epidemic-preparedness-customs-and-excise-act-2018appeals-immediate-modification.md) | LI 2020/75 | 2 | 2023-06-22 |  |
+| [Epidemic Preparedness (Customs and Excise Act 2018—Appeals) Immediate Modification Revocation Order 2023](../secondary-legislation/pco-drafted/2023/106-epidemic-preparedness-customs-and-excise-act-2018appeals-immediate-modification.md) | SL 2023/106 | 2 | 2023-07-20 |  |
+| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/123-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2007/123 | 2 | 2008-07-01 |  |
+| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/124-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2008/124 | 2 | 2009-07-01 |  |
+| [Excise and Excise-equivalent Duties (Alcoholic Beverages Indexation) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/146-excise-and-excise-equivalent-duties-alcoholic-beverages-indexation-amendment.md) | SR 2009/146 | 3 | 2010-07-01 |  |
+| [Excise and Excise-Equivalent Duties (Flavour Bases) Modification Order 2000](../secondary-legislation/pco-drafted/2000/198-excise-and-excise-equivalent-duties-flavour-bases-modification-order-2000.md) | SR 2000/198 | 3 | 2026-09-10 |  |
 | [Excise and Excise-Equivalent Duties (Flavour Bases) Modification Order Revocation Order 2026](../secondary-legislation/pco-drafted/2026/232-excise-and-excise-equivalent-duties-flavour-bases-modification-order-revocation.md) | SL 2026/232 | 1 | 2026-08-10 | yes |
-| [Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) | SR 2001/401 | 1 | 2018-10-01 |  |
-| [Excise and Excise-Equivalent Duties (Motor Spirits Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/44-excise-and-excise-equivalent-duties-motor-spirits-indexation-amendment-order.md) | SR 2007/44 | 1 | 2018-10-01 |  |
-| [Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/221-excise-and-excise-equivalent-duties-motor-spirits-amendment-order-2009.md) | SR 2009/221 | 1 | 2018-10-01 |  |
-| [Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) | SR 2008/260 | 1 | 2018-10-01 |  |
-| [Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 2006](../secondary-legislation/pco-drafted/2006/351-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2006/351 | 1 | 2008-01-01 |  |
-| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2007/345 | 1 | 2009-01-01 |  |
-| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2008/441 | 1 | 2010-01-01 |  |
-| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/339-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2009/339 | 1 | 2018-10-01 |  |
+| [Excise and Excise-Equivalent Duties (Harmonised System) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/401-excise-and-excise-equivalent-duties-harmonised-system-amendment-order-2001.md) | SR 2001/401 | 2 | 2018-10-01 |  |
+| [Excise and Excise-Equivalent Duties (Motor Spirits Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/44-excise-and-excise-equivalent-duties-motor-spirits-indexation-amendment-order.md) | SR 2007/44 | 2 | 2018-10-01 |  |
+| [Excise and Excise-equivalent Duties (Motor Spirits) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/221-excise-and-excise-equivalent-duties-motor-spirits-amendment-order-2009.md) | SR 2009/221 | 3 | 2018-10-01 |  |
+| [Excise and Excise-equivalent Duties (Other Spirits Restructure) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/260-excise-and-excise-equivalent-duties-other-spirits-restructure-amendment-order.md) | SR 2008/260 | 2 | 2018-10-01 |  |
+| [Excise and Excise-Equivalent Duties (Tobacco Products Indexation) Amendment Order 2006](../secondary-legislation/pco-drafted/2006/351-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2006/351 | 2 | 2008-01-01 |  |
+| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2007](../secondary-legislation/pco-drafted/2007/345-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2007/345 | 2 | 2009-01-01 |  |
+| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2008](../secondary-legislation/pco-drafted/2008/441-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2008/441 | 3 | 2010-01-01 |  |
+| [Excise and Excise-equivalent Duties (Tobacco Products Indexation) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/339-excise-and-excise-equivalent-duties-tobacco-products-indexation-amendment-order.md) | SR 2009/339 | 3 | 2018-10-01 |  |
 | [Excise and Excise-Equivalent Duties Exemption (Inter-Governmental Agreements) Order 1996](../secondary-legislation/pco-drafted/1996/234-excise-and-excise-equivalent-duties-exemption-inter-governmental-agreements.md) | SR 1996/234 | 3 | 2018-10-01 | yes |
-| [Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/135-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2012.md) | SR 2012/135 | 1 | 2018-10-01 |  |
+| [Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/135-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2012.md) | SR 2012/135 | 3 | 2018-10-01 |  |
 | [Excise and Excise-equivalent Duties Table (Motor Spirits) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/136-excise-and-excise-equivalent-duties-table-motor-spirits-amendment-order-2018.md) | LI 2018/136 | 2 | 2019-12-20 | yes |
-| [Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010](../act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) | 2010 No 23 | 1 | 2018-10-01 |  |
+| [Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010](../act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) | 2010 No 23 | 2 | 2018-10-01 |  |
 | [Excise Duty Amendment Order 1996](../secondary-legislation/pco-drafted/1996/231-excise-duty-amendment-order-1996.md) | SR 1996/231 | 1 | 2007-09-03 | yes |
 | [General Agreement on Tariffs and Trade Act Repeal Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/315-general-agreement-on-tariffs-and-trade-act-repeal-act-commencement-order-1994.md) | SR 1994/315 | 1 | 2007-09-03 | yes |
 | [Maritime Powers Extension Act 2018](../act/public/2018/38-maritime-powers-extension-act-2018.md) | 2018 No 38 | 1 | 2018-09-28 | yes |

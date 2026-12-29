@@ -1,6 +1,6 @@
 # Airport Authorities Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/80767493a7d8a43e0b42b0a1db6fe815b4b7e56e/57-airport-authorities-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/57-airport-authorities-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/25a44282dc7f3c68239a3b40e45acb20c553db5d/57-airport-authorities-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/57-airport-authorities-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/57/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 57** · Repealed. Not on `main`
 
@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d67cc56a1f25b5a5d026773c335a3d381544fc62/act/public/1982/57-airport-authorities-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edb22d0d4ca7ea86aef784f1509ec6ff40d361e9/act/public/1982/57-airport-authorities-amendment-act-1982.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88ae1b1ffd660637a12f465a8b090133f45b7d2f))
+- 3 September 2007: [Transport Act 1962](../../../act/public/1962/135-transport-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0418eb03715fff910e4b25d8f975e0850b03aac3))
+- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ce9c3d79869a422fa688b4ae2e8a112c26068e3))

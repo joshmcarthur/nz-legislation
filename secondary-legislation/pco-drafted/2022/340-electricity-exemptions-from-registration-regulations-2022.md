@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dfd45659b0e6c1b39605e34d64e1e7e922d9836/secondary-legislation/pco-drafted/2022/340-electricity-exemptions-from-registration-regulations-2022.md) | first version |  |
+| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cb312fa3fc0bd3f0bc0f4311097341d0f729dd1/secondary-legislation/pco-drafted/2022/340-electricity-exemptions-from-registration-regulations-2022.md) | first version |  |

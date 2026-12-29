@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43c8e58cad9babf99aeaf6a1d935fe4b4ee4a794/secondary-legislation/pco-drafted/2012/128-criminal-proceeds-recovery-amendment-act-2011-commencement-order-2012.md) | first version |  |
+| 5 June 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ba125abd9e229e4ea607e6bb92081c886a7cf43/secondary-legislation/pco-drafted/2012/128-criminal-proceeds-recovery-amendment-act-2011-commencement-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Criminal Proceeds (Recovery) Amendment Act 2011](../../../act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/268e315b21a9dcf9c10743d6db195205282a10b3))
+- 1 August 2012: [Criminal Proceeds (Recovery) Amendment Act 2011](../../../act/public/2011/35-criminal-proceeds-recovery-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f67ed83b29b88732df5a47eac2cc6a35c2aacf74))

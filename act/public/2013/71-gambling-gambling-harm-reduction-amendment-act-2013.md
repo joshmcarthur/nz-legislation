@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba8c972d4348da97f7439560cc28d2f5281eb255/act/public/2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md) | first version |  |
+| 13 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/198bf979f03b81fa6fcbca027c8a75ff7c6f9b79/act/public/2013/71-gambling-gambling-harm-reduction-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 September 2013: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7c09e494163ed14461c53f004bb2bf6482b6af25))
+- 14 September 2013: [Gambling Act 2003](../../../act/public/2003/51-gambling-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aeb7473f8336fb59438f4d73f607c38a7ac23a59))

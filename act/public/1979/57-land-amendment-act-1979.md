@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0566768235f386b212206eb35aee544ad7478b5/act/public/1979/57-land-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0566768235f386b212206eb35aee544ad7478b5) |  |
-| 30 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5229358dca924cbbedb25817b362acd949a983b6/act/public/1979/57-land-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/872a3767573874390efe8ec4c48229f18b57b34a..8c439f1ba0ecebc2d2f8076be02cfc4218d59ce4) |
+| 3 September 2007 | [Crown Pastoral Land Act 1998](../../../act/public/1998/65-crown-pastoral-land-act-1998.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fafa40fb83a526039ade8ba004f2593f6cb690ec/act/public/1979/57-land-amendment-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fafa40fb83a526039ade8ba004f2593f6cb690ec) |  |
+| 30 November 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/719416fffe7c961317f6a64cd9d557fc7e8d4f75/act/public/1979/57-land-amendment-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ce3cd2b09ddec8866c501b756c8eacf88b71789..870b5f61c14d849bc6027ff784c2f5296f3bc529) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
-- 3 September 2007: [Land Amendment Act 1970](../../../act/public/1970/122-land-amendment-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cb66cecfb31a2c3b6e042f536c1706d2ee8e630b))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e9ccdf793754ee564f69dc8f53863823ff7f64))
+- 3 September 2007: [Land Amendment Act 1970](../../../act/public/1970/122-land-amendment-act-1970.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cbc9fd3874e3c942c477089cd6c650fa582cc392))

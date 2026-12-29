@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06084ca09a2b8a77159e224cf456b289c9b59c4d/act/public/2004/104-fisheries-amendment-act-no-3-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/06084ca09a2b8a77159e224cf456b289c9b59c4d) |  |
-| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be161a473091608a459e82af973f8f83dfe4a59e/act/public/2004/104-fisheries-amendment-act-no-3-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9e1c8c7cbeaa743b4ee19db5d72c15a37c998fe4..338546c507a86979ab51f516cc2b4241c3fe895e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a008a8a4fd39c216ae743d520b3a26eb3bde37b/act/public/2004/104-fisheries-amendment-act-no-3-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a008a8a4fd39c216ae743d520b3a26eb3bde37b) |  |
+| 21 December 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdb39baf0cb60c5b58449e0f9c2fc7fe28ec56d1/act/public/2004/104-fisheries-amendment-act-no-3-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b5a31053800d9fe376e23ca0647581bbc7e9781..c1e29114ac01d4e3e9cf3f4e188ea0458f9053c3) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Environment Act 1986](../../../act/public/1986/127-environment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8dfe0678fc7957a749c5089c65f1217ff6f06496))
-- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd342beb9e1fba7d787a278696e9537297bcf551))
-- 3 September 2007: [Resource Management (Aquaculture Moratorium) Amendment Act 2002](../../../act/public/2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c00f82eff61002ca48b7d3e33a090be3d7e52c5))
+- 3 September 2007: [Environment Act 1986](../../../act/public/1986/127-environment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f720a7cb7f8938ce32d5da97c44dcf7eaf7b746b))
+- 3 September 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6336423eb76b69060896465723ff6219e33da214))
+- 3 September 2007: [Resource Management (Aquaculture Moratorium) Amendment Act 2002](../../../act/public/2002/5-resource-management-aquaculture-moratorium-amendment-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f62c08ffe0e814e9647af5c22a25bada801a3143))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62da8953851a6e39512ee8f9d7f1f7513a0e73ad/act/public/2021/14-immigration-covid-19-response-amendment-act-2021.md) | first version |  |
+| 10 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cd55d0ec3039d3186ab030cb076e9214f93db43/act/public/2021/14-immigration-covid-19-response-amendment-act-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 11 May 2021: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f51263c625896dc204ab9d705bb293bbe66f35cb))
+- 11 May 2021: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d80775b6d8c66c5819920a2d16e86f64224e549c))

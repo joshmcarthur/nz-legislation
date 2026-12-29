@@ -1,6 +1,6 @@
 # Industrial Training Levies Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c5854b6ea6e98dfcf364f4d5d4e97eedcb1eb233/90-industrial-training-levies-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/90-industrial-training-levies-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f597c8236dca6b2298dad933e965f8f6e5ac389d/90-industrial-training-levies-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/90-industrial-training-levies-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/90/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d481533d7655e03dd1f96905db816906d8d0123f/act/public/1989/90-industrial-training-levies-amendment-act-1989.md) | first version |  |
+| 16 October 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dcdffc7a9cce9212ded331160a7b2f3323ffff0/act/public/1989/90-industrial-training-levies-amendment-act-1989.md) | first version |  |

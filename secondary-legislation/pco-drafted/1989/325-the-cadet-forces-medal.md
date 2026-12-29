@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/577cd5ec178e3793caacffbc3c013af3821ca8f9/secondary-legislation/pco-drafted/1989/325-the-cadet-forces-medal.md) | first version |  |
+| 3 November 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e89802f6e9cbb10ddfbe0bfe9d5be814bae6eae/secondary-legislation/pco-drafted/1989/325-the-cadet-forces-medal.md) | first version |  |

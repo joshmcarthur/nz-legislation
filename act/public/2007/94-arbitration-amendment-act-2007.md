@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/16edd4236ac3e1aee5af8ab3b6c567321360b6d3/act/public/2007/94-arbitration-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5c6fad1a1bcdcc7690ec64c1689879fa9129e8ba/act/public/2007/94-arbitration-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 18 October 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/db47fcea173d041a413a83f7ff3f9658d39ef07e))
-- 18 October 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b18fd945cf69b72278919395bbe0fabdaeec094c))
+- 18 October 2007: [Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdd7d98f8abe20be0bd5cb80efb484711be0fbe0))
+- 18 October 2007: [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b71d33edfd5924c751d8a53d16e39c272f14da41))

@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a721729aed04bbdb679b692d746bd150465e414/secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
+| 18 June 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c90d7ce375bf3f41f2197c2e6a7e6f73df84a038/secondary-legislation/pco-drafted/2018/100-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 22 June 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45c4fce37b570ac3f11b816cc75cd3be4daabb90))
+- 22 June 2018: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6713235e71de7b8a7e0f68eaf7e950aaa096682e))
+- 22 June 2018: [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2016–17 Income Year) Order 2017](../../../secondary-legislation/pco-drafted/2017/178-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01d1f88f80c60eb53d0bddc55f3eefac68d6e893))

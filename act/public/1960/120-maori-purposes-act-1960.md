@@ -10,12 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1967](../../../act/public/1967/145-maori-purposes-act-1967.md)<br>[Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md)<br>[Maori Purposes Act 1961](../../../act/public/1961/129-maori-purposes-act-1961.md)<br>Maori Affairs Amendment Act 1967 | [text](https://github.com/joshmcarthur/nz-legislation/blob/d05f748bae9e92157454f9f162f17e985f09d0a0/act/public/1960/120-maori-purposes-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d05f748bae9e92157454f9f162f17e985f09d0a0) |  |
-| 28 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2751d1231f226a9fed75feab32932ccd3014d4b9/act/public/1960/120-maori-purposes-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2d0f0a7717a83e81197b9d4d83699e2a3d8f07ed..3fdd0811b2eb3819e06d69598faf8b141b4cc037) |
+| 3 September 2007 | [Maori Purposes Act 1967](../../../act/public/1967/145-maori-purposes-act-1967.md)<br>[Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md)<br>[Maori Purposes Act 1961](../../../act/public/1961/129-maori-purposes-act-1961.md)<br>Maori Affairs Amendment Act 1967 | [text](https://github.com/joshmcarthur/nz-legislation/blob/847593080804d4202a80bc1a449afb3ea33ac38f/act/public/1960/120-maori-purposes-act-1960.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/847593080804d4202a80bc1a449afb3ea33ac38f) |  |
+| 28 October 1960 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/57a8c05c099977a23c41266514fb3694489202bb/act/public/1960/120-maori-purposes-act-1960.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cbca9b4e3122af2a6a162376bec3ba9fa9e88b79..a76e8699b2d4a2dbdff5751b60626c8f9c32858f) |
 
 ## What this law changed (4)
 
-- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/004f2b3b81bf28a898946d4d95ba2c509ab65f75))
-- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/92da935568a4250b770163c2d25bb6f3a6507092))
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03334286d890bbd14c78f6394452fdcdfadd9ee7))
-- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e813f2288f76121ae655a433c1145f638fbb66fb))
+- 26 September 2006: [Maori Purposes Act 1931](../../../act/public/1931/32-native-purposes-act-1931.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09331b596a17566dc421bfeb7cd50cf9cdad8f8e))
+- 3 September 2007: [Maori Housing Amendment Act 1938](../../../act/public/1938/17-native-housing-amendment-act-1938.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/466a819ff0b3893fe960b7de113a05632aeeb44e))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f6dedf2ad984f0ca428a45aec60f1a50e3c3688))
+- 3 September 2007: [Maori Reserved Land Act 1955](../../../act/public/1955/38-maori-reserved-land-act-1955.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7fa408eb66be95934b6ce9a00dbc5705de98fc6b))

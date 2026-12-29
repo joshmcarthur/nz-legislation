@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/695402c5ced510a46d12367b7a22679e58cce511/secondary-legislation/pco-drafted/2023/86-gambling-fees-amendment-regulations-2023.md) | first version |  |
+| 15 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03d9fe5057ebdde0fec0ebcc3920f60d72c7ceea/secondary-legislation/pco-drafted/2023/86-gambling-fees-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2023: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/422b67fba721ec961d1a4a3bc012fc3d58befe41))
+- 1 July 2023: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/615f0e4915d46b6125e979e3539ff6a45b7d1f94))

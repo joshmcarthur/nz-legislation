@@ -16,24 +16,24 @@
 | [Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015](../act/public/2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md) | 2015 No 45 | 1 | 2015-04-09 | yes |
 | [Accident Compensation (Definitions) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/230-accident-compensation-definitions-amendment-regulations-2024.md) | SL 2024/230 | 1 | 2024-11-11 | yes |
 | [Accident Compensation (Definitions) Regulations 2019](../secondary-legislation/pco-drafted/2019/194-accident-compensation-definitions-regulations-2019.md) | LI 2019/194 | 3 | 2024-12-19 | yes |
-| [Accident Compensation (Earners' Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/15-accident-compensation-earners-levy-regulations-2013.md) | SR 2013/15 | 1 | 2014-04-01 |  |
-| [Accident Compensation (Earners' Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/30-accident-compensation-earners-levy-regulations-2014.md) | LI 2014/30 | 1 | 2015-04-01 |  |
-| [Accident Compensation (Earners' Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/37-accident-compensation-earners-levy-regulations-2015.md) | LI 2015/37 | 1 | 2016-04-01 |  |
-| [Accident Compensation (Earners' Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/28-accident-compensation-earners-levy-regulations-2016.md) | LI 2016/28 | 1 | 2017-04-01 |  |
-| [Accident Compensation (Earners’ Levy) Regulations 2017](../secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) | LI 2017/18 | 1 | 2019-04-01 |  |
-| [Accident Compensation (Earners’ Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/36-accident-compensation-earners-levy-regulations-2019.md) | LI 2019/36 | 1 | 2022-04-01 |  |
-| [Accident Compensation (Earners’ Levy) Regulations 2022](../secondary-legislation/pco-drafted/2022/30-accident-compensation-earners-levy-regulations-2022.md) | SL 2022/30 | 1 | 2025-04-01 |  |
+| [Accident Compensation (Earners' Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/15-accident-compensation-earners-levy-regulations-2013.md) | SR 2013/15 | 2 | 2014-04-01 |  |
+| [Accident Compensation (Earners' Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/30-accident-compensation-earners-levy-regulations-2014.md) | LI 2014/30 | 2 | 2015-04-01 |  |
+| [Accident Compensation (Earners' Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/37-accident-compensation-earners-levy-regulations-2015.md) | LI 2015/37 | 2 | 2016-04-01 |  |
+| [Accident Compensation (Earners' Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/28-accident-compensation-earners-levy-regulations-2016.md) | LI 2016/28 | 2 | 2017-04-01 |  |
+| [Accident Compensation (Earners’ Levy) Regulations 2017](../secondary-legislation/pco-drafted/2017/18-accident-compensation-earners-levy-regulations-2017.md) | LI 2017/18 | 3 | 2019-04-01 |  |
+| [Accident Compensation (Earners’ Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/36-accident-compensation-earners-levy-regulations-2019.md) | LI 2019/36 | 2 | 2022-04-01 |  |
+| [Accident Compensation (Earners’ Levy) Regulations 2022](../secondary-legislation/pco-drafted/2022/30-accident-compensation-earners-levy-regulations-2022.md) | SL 2022/30 | 2 | 2025-04-01 |  |
 | [Accident Compensation (Earners’ Levy) Regulations 2025](../secondary-legislation/pco-drafted/2025/18-accident-compensation-earners-levy-regulations-2025.md) | SL 2025/18 | 1 | 2025-02-24 | yes |
 | [Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015](../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md) | LI 2015/221 | 1 | 2015-09-24 | yes |
-| [Accident Compensation (Experience Rating) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) | LI 2020/24 | 1 | 2022-04-01 |  |
-| [Accident Compensation (Experience Rating) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/33-accident-compensation-experience-rating-amendment-regulations-2022.md) | SL 2022/33 | 1 | 2022-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2013](../secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) | SR 2013/16 | 1 | 2014-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2014](../secondary-legislation/pco-drafted/2014/73-accident-compensation-experience-rating-regulations-2014.md) | LI 2014/73 | 1 | 2015-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2015](../secondary-legislation/pco-drafted/2015/38-accident-compensation-experience-rating-regulations-2015.md) | LI 2015/38 | 1 | 2016-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2016](../secondary-legislation/pco-drafted/2016/29-accident-compensation-experience-rating-regulations-2016.md) | LI 2016/29 | 1 | 2017-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2017](../secondary-legislation/pco-drafted/2017/20-accident-compensation-experience-rating-regulations-2017.md) | LI 2017/20 | 1 | 2019-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2019](../secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) | LI 2019/38 | 1 | 2022-04-01 |  |
-| [Accident Compensation (Experience Rating) Regulations 2022](../secondary-legislation/pco-drafted/2022/32-accident-compensation-experience-rating-regulations-2022.md) | SL 2022/32 | 1 | 2025-04-01 |  |
+| [Accident Compensation (Experience Rating) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) | LI 2020/24 | 2 | 2022-04-01 |  |
+| [Accident Compensation (Experience Rating) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/33-accident-compensation-experience-rating-amendment-regulations-2022.md) | SL 2022/33 | 2 | 2022-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2013](../secondary-legislation/pco-drafted/2013/16-accident-compensation-experience-rating-regulations-2013.md) | SR 2013/16 | 2 | 2014-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2014](../secondary-legislation/pco-drafted/2014/73-accident-compensation-experience-rating-regulations-2014.md) | LI 2014/73 | 2 | 2015-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2015](../secondary-legislation/pco-drafted/2015/38-accident-compensation-experience-rating-regulations-2015.md) | LI 2015/38 | 2 | 2016-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2016](../secondary-legislation/pco-drafted/2016/29-accident-compensation-experience-rating-regulations-2016.md) | LI 2016/29 | 2 | 2017-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2017](../secondary-legislation/pco-drafted/2017/20-accident-compensation-experience-rating-regulations-2017.md) | LI 2017/20 | 2 | 2019-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2019](../secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) | LI 2019/38 | 6 | 2022-04-01 |  |
+| [Accident Compensation (Experience Rating) Regulations 2022](../secondary-legislation/pco-drafted/2022/32-accident-compensation-experience-rating-regulations-2022.md) | SL 2022/32 | 2 | 2025-04-01 |  |
 | [Accident Compensation (Experience Rating) Regulations 2025](../secondary-legislation/pco-drafted/2025/19-accident-compensation-experience-rating-regulations-2025.md) | SL 2025/19 | 1 | 2025-02-24 | yes |
 | [Accident Compensation (Experience Rating—Canterbury Adverse Event) Notice 2011](../secondary-legislation/pco-drafted/2011/81-accident-compensation-experience-ratingcanterbury-adverse-event-notice-2011.md) | SR 2011/81 | 1 | 2011-03-28 | yes |
 | [Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015](../act/public/2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md) | 2015 No 85 | 1 | 2015-09-23 | yes |
@@ -53,18 +53,18 @@
 | [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/36-accident-compensation-liability-to-pay-or-contribute-to-cost-of-treatment.md) | SL 2024/36 | 1 | 2024-04-02 | yes |
 | [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | SR 2003/388 | 17 | 2026-07-10 | yes |
 | [Accident Compensation (Maternal Birth Injury and Other Matters) Amendment Act 2022](../act/public/2022/51-accident-compensation-maternal-birth-injury-and-other-matters-amendment-act-2022.md) | 2022 No 51 | 1 | 2022-09-30 | yes |
-| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations (No 2) 2017](../secondary-legislation/pco-drafted/2017/152-accident-compensation-motor-vehicle-account-levies-amendment-regulations-no-2.md) | LI 2017/152 | 1 | 2019-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/170-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2015.md) | LI 2015/170 | 1 | 2016-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/124-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2017.md) | LI 2017/124 | 1 | 2019-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations (No 2) 2017](../secondary-legislation/pco-drafted/2017/152-accident-compensation-motor-vehicle-account-levies-amendment-regulations-no-2.md) | LI 2017/152 | 2 | 2019-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/170-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2015.md) | LI 2015/170 | 2 | 2016-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/124-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2017.md) | LI 2017/124 | 2 | 2019-07-01 |  |
 | [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/29-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2026.md) | SL 2026/29 | 1 | 2026-02-23 | yes |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2012](../secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) | SR 2012/40 | 1 | 2013-12-02 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2013](../secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md) | SR 2013/419 | 1 | 2014-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2014](../secondary-legislation/pco-drafted/2014/161-accident-compensation-motor-vehicle-account-levies-regulations-2014.md) | LI 2014/161 | 1 | 2015-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2015](../secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) | LI 2015/60 | 1 | 2016-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2016](../secondary-legislation/pco-drafted/2016/80-accident-compensation-motor-vehicle-account-levies-regulations-2016.md) | LI 2016/80 | 1 | 2017-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2017](../secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) | LI 2017/71 | 1 | 2019-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2019](../secondary-legislation/pco-drafted/2019/85-accident-compensation-motor-vehicle-account-levies-regulations-2019.md) | LI 2019/85 | 1 | 2022-07-01 |  |
-| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2022](../secondary-legislation/pco-drafted/2022/115-accident-compensation-motor-vehicle-account-levies-regulations-2022.md) | SL 2022/115 | 1 | 2025-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2012](../secondary-legislation/pco-drafted/2012/40-accident-compensation-motor-vehicle-account-levies-regulations-2012.md) | SR 2012/40 | 3 | 2013-12-02 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2013](../secondary-legislation/pco-drafted/2013/419-accident-compensation-motor-vehicle-account-levies-regulations-2013.md) | SR 2013/419 | 2 | 2014-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2014](../secondary-legislation/pco-drafted/2014/161-accident-compensation-motor-vehicle-account-levies-regulations-2014.md) | LI 2014/161 | 2 | 2015-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2015](../secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) | LI 2015/60 | 3 | 2016-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2016](../secondary-legislation/pco-drafted/2016/80-accident-compensation-motor-vehicle-account-levies-regulations-2016.md) | LI 2016/80 | 2 | 2017-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2017](../secondary-legislation/pco-drafted/2017/71-accident-compensation-motor-vehicle-account-levies-regulations-2017.md) | LI 2017/71 | 5 | 2019-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2019](../secondary-legislation/pco-drafted/2019/85-accident-compensation-motor-vehicle-account-levies-regulations-2019.md) | LI 2019/85 | 2 | 2022-07-01 |  |
+| [Accident Compensation (Motor Vehicle Account Levies) Regulations 2022](../secondary-legislation/pco-drafted/2022/115-accident-compensation-motor-vehicle-account-levies-regulations-2022.md) | SL 2022/115 | 2 | 2025-07-01 |  |
 | [Accident Compensation (Motor Vehicle Account Levies) Regulations 2025](../secondary-legislation/pco-drafted/2025/20-accident-compensation-motor-vehicle-account-levies-regulations-2025.md) | SL 2025/20 | 2 | 2026-07-01 | yes |
 | [Accident Compensation (Occupational Diseases) Order 2025](../secondary-legislation/pco-drafted/2025/238-accident-compensation-occupational-diseases-order-2025.md) | SL 2025/238 | 1 | 2025-10-28 | yes |
 | [Accident Compensation (Occupational Hearing Assessment Procedures) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/241-accident-compensation-occupational-hearing-assessment-procedures-amendment.md) | SL 2025/241 | 1 | 2025-10-28 | yes |
@@ -72,15 +72,15 @@
 | [Accident Compensation (Review Costs and Appeals) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/72-accident-compensation-review-costs-and-appeals-amendment-regulations-2017.md) | LI 2017/72 | 1 | 2017-04-18 | yes |
 | [Accident Compensation (Review Costs and Appeals) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/240-accident-compensation-review-costs-and-appeals-amendment-regulations-2025.md) | SL 2025/240 | 1 | 2025-10-28 | yes |
 | [Accident Compensation (Review Costs and Appeals) Regulations 2002](../secondary-legislation/pco-drafted/2002/81-injury-prevention-rehabilitation-and-compensation-review-costs-and-appeals.md) | SR 2002/81 | 6 | 2025-11-27 | yes |
-| [Accident Compensation (Work Account Levies) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/420-accident-compensation-work-account-levies-amendment-regulations-2013.md) | SR 2013/420 | 1 | 2014-04-01 |  |
+| [Accident Compensation (Work Account Levies) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/420-accident-compensation-work-account-levies-amendment-regulations-2013.md) | SR 2013/420 | 2 | 2014-04-01 |  |
 | [Accident Compensation (Work Account Levies) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/30-accident-compensation-work-account-levies-amendment-regulations-2026.md) | SL 2026/30 | 1 | 2026-02-23 | yes |
-| [Accident Compensation (Work Account Levies) Regulations 2013](../secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) | SR 2013/14 | 1 | 2014-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2014](../secondary-legislation/pco-drafted/2014/32-accident-compensation-work-account-levies-regulations-2014.md) | LI 2014/32 | 1 | 2015-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2015](../secondary-legislation/pco-drafted/2015/39-accident-compensation-work-account-levies-regulations-2015.md) | LI 2015/39 | 1 | 2016-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2016](../secondary-legislation/pco-drafted/2016/27-accident-compensation-work-account-levies-regulations-2016.md) | LI 2016/27 | 1 | 2017-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2017](../secondary-legislation/pco-drafted/2017/19-accident-compensation-work-account-levies-regulations-2017.md) | LI 2017/19 | 1 | 2019-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2019](../secondary-legislation/pco-drafted/2019/37-accident-compensation-work-account-levies-regulations-2019.md) | LI 2019/37 | 1 | 2022-04-01 |  |
-| [Accident Compensation (Work Account Levies) Regulations 2022](../secondary-legislation/pco-drafted/2022/31-accident-compensation-work-account-levies-regulations-2022.md) | SL 2022/31 | 1 | 2025-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2013](../secondary-legislation/pco-drafted/2013/14-accident-compensation-work-account-levies-regulations-2013.md) | SR 2013/14 | 3 | 2014-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2014](../secondary-legislation/pco-drafted/2014/32-accident-compensation-work-account-levies-regulations-2014.md) | LI 2014/32 | 2 | 2015-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2015](../secondary-legislation/pco-drafted/2015/39-accident-compensation-work-account-levies-regulations-2015.md) | LI 2015/39 | 2 | 2016-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2016](../secondary-legislation/pco-drafted/2016/27-accident-compensation-work-account-levies-regulations-2016.md) | LI 2016/27 | 2 | 2017-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2017](../secondary-legislation/pco-drafted/2017/19-accident-compensation-work-account-levies-regulations-2017.md) | LI 2017/19 | 2 | 2019-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2019](../secondary-legislation/pco-drafted/2019/37-accident-compensation-work-account-levies-regulations-2019.md) | LI 2019/37 | 3 | 2022-04-01 |  |
+| [Accident Compensation (Work Account Levies) Regulations 2022](../secondary-legislation/pco-drafted/2022/31-accident-compensation-work-account-levies-regulations-2022.md) | SL 2022/31 | 2 | 2025-04-01 |  |
 | [Accident Compensation (Work Account Levies) Regulations 2025](../secondary-legislation/pco-drafted/2025/17-accident-compensation-work-account-levies-regulations-2025.md) | SL 2025/17 | 2 | 2026-04-01 | yes |
 | [Accident Compensation Act 2001](../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) | 2001 No 49 | 72 | 2026-07-10 | yes |
 | [Accident Compensation Amendment Act (No 2) 2013](../act/public/2013/105-accident-compensation-amendment-act-no-2-2013.md) | 2013 No 105 | 1 | 2013-12-04 | yes |
@@ -100,14 +100,14 @@
 | [Accident Insurance (Prescribed Rate of Interest) Regulations 1999](../secondary-legislation/pco-drafted/1999/168-accident-insurance-prescribed-rate-of-interest-regulations-1999.md) | SR 1999/168 | 1 | 1999-06-04 | yes |
 | [Accident Insurance (“Counsellor”) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/207-accident-insurance-counsellor-amendment-regulations-1999.md) | SR 1999/207 | 1 | 2007-09-03 | yes |
 | [Accident Insurance (“Counsellor”) Regulations 1999](../secondary-legislation/pco-drafted/1999/166-accident-insurance-counsellor-regulations-1999.md) | SR 1999/166 | 5 | 2025-10-22 | yes |
-| [America's Cup Road Stopping Act 2018](../act/public/2018/30-americas-cup-road-stopping-act-2018.md) | 2018 No 30 | 1 | 2019-11-01 |  |
+| [America's Cup Road Stopping Act 2018](../act/public/2018/30-americas-cup-road-stopping-act-2018.md) | 2018 No 30 | 2 | 2019-11-01 |  |
 | [Amusement Devices Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/234-amusement-devices-amendment-regulations-2011.md) | SR 2011/234 | 1 | 2011-07-27 | yes |
 | [Amusement Devices Regulations 1978](../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md) | SR 1978/294 | 5 | 2026-04-05 | yes |
 | [Atomic Energy Act 1945](../act/public/1945/41-atomic-energy-act-1945.md) | 1945 No 41 | 5 | 2021-10-28 | yes |
 | [Auctioneers Act 2013](../act/public/2013/148-auctioneers-act-2013.md) | 2013 No 148 | 6 | 2025-03-30 | yes |
 | [Auctioneers Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/286-auctioneers-amendment-regulations-2017.md) | LI 2017/286 | 1 | 2017-11-27 | yes |
 | [Auctioneers Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/172-auctioneers-amendment-regulations-2019.md) | LI 2019/172 | 1 | 2019-07-29 | yes |
-| [Auctioneers Regulations 1958](../secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md) | SR 1958/25 | 1 | 2013-12-18 |  |
+| [Auctioneers Regulations 1958](../secondary-legislation/pco-drafted/1958/25-auctioneers-regulations-1958.md) | SR 1958/25 | 3 | 2013-12-18 |  |
 | [Auctioneers Regulations 2014](../secondary-legislation/pco-drafted/2014/55-auctioneers-regulations-2014.md) | LI 2014/55 | 3 | 2019-09-02 | yes |
 | [Auditor Amendment Regulations (No 2) 2015](../secondary-legislation/pco-drafted/2015/281-auditor-amendment-regulations-no-2-2015.md) | LI 2015/281 | 1 | 2015-11-16 | yes |
 | [Auditor Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/113-auditor-amendment-regulations-2015.md) | LI 2015/113 | 1 | 2015-05-25 | yes |
@@ -145,14 +145,14 @@
 | [Building (Building Products and Methods, Modular Components, and Other Matters) Amendment Act 2021](../act/public/2021/21-building-building-products-and-methods-modular-components-and-other-matters.md) | 2021 No 21 | 1 | 2021-06-07 | yes |
 | [Building (Code of Ethics for Licensed Building Practitioners) Order 2021](../secondary-legislation/pco-drafted/2021/335-building-code-of-ethics-for-licensed-building-practitioners-order-2021.md) | LI 2021/335 | 1 | 2021-10-26 | yes |
 | [Building (Consent Authorities) Amendment Act 2007](../act/public/2007/34-building-consent-authorities-amendment-act-2007.md) | 2007 No 34 | 1 | 2007-11-05 | yes |
-| [Building (Consent Authority Accreditation Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) | SR 2007/102 | 1 | 2017-07-01 |  |
-| [Building (Dam Safety) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) | SR 2012/71 | 1 | 2015-06-30 |  |
-| [Building (Dam Safety) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/200-building-dam-safety-amendment-regulations-2014.md) | LI 2014/200 | 1 | 2015-06-30 |  |
+| [Building (Consent Authority Accreditation Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/102-building-consent-authority-accreditation-fees-regulations-2007.md) | SR 2007/102 | 2 | 2017-07-01 |  |
+| [Building (Dam Safety) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/71-building-dam-safety-amendment-regulations-2012.md) | SR 2012/71 | 2 | 2015-06-30 |  |
+| [Building (Dam Safety) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/200-building-dam-safety-amendment-regulations-2014.md) | LI 2014/200 | 2 | 2015-06-30 |  |
 | [Building (Dam Safety) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/198-building-dam-safety-amendment-regulations-2023.md) | SL 2023/198 | 1 | 2023-08-21 | yes |
 | [Building (Dam Safety) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/58-building-dam-safety-amendment-regulations-2024.md) | SL 2024/58 | 1 | 2024-05-07 | yes |
-| [Building (Dam Safety) Regulations 2008](../secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) | SR 2008/208 | 1 | 2015-06-30 |  |
+| [Building (Dam Safety) Regulations 2008](../secondary-legislation/pco-drafted/2008/208-building-dam-safety-regulations-2008.md) | SR 2008/208 | 6 | 2015-06-30 |  |
 | [Building (Dam Safety) Regulations 2022](../secondary-legislation/pco-drafted/2022/133-building-dam-safety-regulations-2022.md) | SL 2022/133 | 4 | 2026-09-04 | yes |
-| [Building (Dam Safety) Regulations Revocation Order 2015](../secondary-legislation/pco-drafted/2015/150-building-dam-safety-regulations-revocation-order-2015.md) | LI 2015/150 | 1 | 2015-07-31 |  |
+| [Building (Dam Safety) Regulations Revocation Order 2015](../secondary-legislation/pco-drafted/2015/150-building-dam-safety-regulations-revocation-order-2015.md) | LI 2015/150 | 2 | 2015-07-31 |  |
 | [Building (Definition of Restricted Building Work) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/341-building-definition-of-restricted-building-work-amendment-order-2014.md) | LI 2014/341 | 1 | 2014-11-03 | yes |
 | [Building (Definition of Restricted Building Work) Order 2011](../secondary-legislation/pco-drafted/2011/317-building-definition-of-restricted-building-work-order-2011.md) | SR 2011/317 | 4 | 2026-01-15 | yes |
 | [Building (Design Work Declared to be Building Work) Order 2007](../secondary-legislation/pco-drafted/2007/125-building-design-work-declared-to-be-building-work-order-2007.md) | SR 2007/125 | 1 | 2007-05-24 | yes |
@@ -197,10 +197,10 @@
 | [Building (Overseas Building Products, Standards, and Certification Schemes) Amendment Act 2025 Commencement Order 2025](../secondary-legislation/pco-drafted/2025/167-building-overseas-building-products-standards-and-certification-schemes.md) | SL 2025/167 | 1 | 2025-08-04 | yes |
 | [Building (Pools) Amendment Act 2016](../act/public/2016/71-building-pools-amendment-act-2016.md) | 2016 No 71 | 1 | 2016-10-28 | yes |
 | [Building (Pools) Regulations 2016](../secondary-legislation/pco-drafted/2016/304-building-pools-regulations-2016.md) | LI 2016/304 | 1 | 2016-12-12 | yes |
-| [Building (Product Certification) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) | LI 2019/218 | 1 | 2022-09-07 |  |
+| [Building (Product Certification) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) | LI 2019/218 | 3 | 2022-09-07 |  |
 | [Building (Product Certification) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/253-building-product-certification-amendment-regulations-2021.md) | LI 2021/253 | 1 | 2021-09-13 | yes |
 | [Building (Product Certification) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/168-building-product-certification-amendment-regulations-2025.md) | SL 2025/168 | 1 | 2025-08-04 | yes |
-| [Building (Product Certification) Regulations 2008](../secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) | SR 2008/360 | 1 | 2022-09-07 |  |
+| [Building (Product Certification) Regulations 2008](../secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) | SR 2008/360 | 5 | 2022-09-07 |  |
 | [Building (Product Certification) Regulations 2022](../secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) | SL 2022/172 | 2 | 2025-08-08 | yes |
 | [Building (Registration of Building Consent Authorities) Regulations 2007](../secondary-legislation/pco-drafted/2007/300-building-registration-of-building-consent-authorities-regulations-2007.md) | SR 2007/300 | 2 | 2017-07-01 | yes |
 | [Building (Residential Consumer Rights and Remedies) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/174-building-residential-consumer-rights-and-remedies-amendment-regulations-2022.md) | SL 2022/174 | 1 | 2022-06-09 | yes |
@@ -225,7 +225,7 @@
 | [Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025](../act/public/2025/59-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) | 2025 No 59 | 2 | 2025-10-24 | yes |
 | [Building and Construction (Small Stand-alone Dwellings) Amendment Act 2025 Commencement Order 2025](../secondary-legislation/pco-drafted/2025/321-building-and-construction-small-stand-alone-dwellings-amendment-act-2025.md) | SL 2025/321 | 1 | 2025-12-15 | yes |
 | [Building and Construction Sector (Self-certification by Plumbers and Drainlayers) Amendment Act 2026](../act/public/2026/24-building-and-construction-sector-self-certification-by-plumbers-and-drainlayers.md) | 2026 No 24 | 2 | 2026-06-02 | yes |
-| [Building Levy Order 2005](../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) | SR 2005/33 | 1 | 2020-01-10 |  |
+| [Building Levy Order 2005](../secondary-legislation/pco-drafted/2005/33-building-levy-order-2005.md) | SR 2005/33 | 2 | 2020-01-10 |  |
 | [Building Practitioners (Complaints and Disciplinary Procedures) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/220-building-practitioners-complaints-and-disciplinary-procedures-amendment.md) | LI 2014/220 | 1 | 2014-06-30 | yes |
 | [Building Practitioners (Complaints and Disciplinary Procedures) Regulations 2008](../secondary-legislation/pco-drafted/2008/304-building-practitioners-complaints-and-disciplinary-procedures-regulations-2008.md) | SR 2008/304 | 2 | 2014-07-03 | yes |
 | [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/359-building-practitioners-licensing-fees-and-levy-amendment-regulations-2008.md) | SR 2008/359 | 1 | 2008-09-29 | yes |
@@ -241,30 +241,30 @@
 | [Building Societies Amendment Act 2016](../act/public/2016/55-building-societies-amendment-act-2016.md) | 2016 No 55 | 1 | 2016-10-17 | yes |
 | [Building Societies Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/118-building-societies-amendment-regulations-2012.md) | SR 2012/118 | 1 | 2012-06-05 | yes |
 | [Building Societies Regulations 1989](../secondary-legislation/pco-drafted/1989/33-building-societies-regulations-1989.md) | SR 1989/33 | 3 | 2014-04-01 | yes |
-| [Business Payment Practices Act 2023](../act/public/2023/40-business-payment-practices-act-2023.md) | 2023 No 40 | 1 | 2024-03-08 |  |
-| [Business Payment Practices Act Repeal Act 2024](../act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) | 2024 No 8 | 1 | 2024-04-06 |  |
-| [Business Payment Practices Regulations 2023](../secondary-legislation/pco-drafted/2023/218-business-payment-practices-regulations-2023.md) | SL 2023/218 | 1 | 2024-03-08 |  |
+| [Business Payment Practices Act 2023](../act/public/2023/40-business-payment-practices-act-2023.md) | 2023 No 40 | 2 | 2024-03-08 |  |
+| [Business Payment Practices Act Repeal Act 2024](../act/public/2024/8-business-payment-practices-act-repeal-act-2024.md) | 2024 No 8 | 2 | 2024-04-06 |  |
+| [Business Payment Practices Regulations 2023](../secondary-legislation/pco-drafted/2023/218-business-payment-practices-regulations-2023.md) | SL 2023/218 | 2 | 2024-03-08 |  |
 | [Callaghan Innovation Act 2012](../act/public/2012/94-callaghan-innovation-act-2012.md) | 2012 No 94 | 1 | 2012-12-11 | yes |
-| [Canterbury Earthquake (Accident Compensation Act 2001) Order 2011](../secondary-legislation/pco-drafted/2011/37-canterbury-earthquake-accident-compensation-act-2001-order-2011.md) | SR 2011/37 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Building Act) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/466-canterbury-earthquake-building-act-amendment-order-2010.md) | SR 2010/466 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Building Act) Order 2010](../secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) | SR 2010/315 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Building Act) Order 2011](../secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) | SR 2011/311 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Building Act) Order 2013](../secondary-legislation/pco-drafted/2013/390-canterbury-earthquake-building-act-order-2013.md) | SR 2013/390 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Energy Companies Act) Order 2011](../secondary-legislation/pco-drafted/2011/215-canterbury-earthquake-energy-companies-act-order-2011.md) | SR 2011/215 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Financial Advisers Legislation) Order 2011](../secondary-legislation/pco-drafted/2011/74-canterbury-earthquake-financial-advisers-legislation-order-2011.md) | SR 2011/74 | 1 | 2016-04-19 |  |
-| [Carriage of Goods Act 1979](../act/public/1979/43-carriage-of-goods-act-1979.md) | 1979 No 43 | 1 | 2017-09-01 |  |
-| [Carriage of Goods Amendment Act 2013](../act/public/2013/147-carriage-of-goods-amendment-act-2013.md) | 2013 No 147 | 1 | 2017-09-01 |  |
+| [Canterbury Earthquake (Accident Compensation Act 2001) Order 2011](../secondary-legislation/pco-drafted/2011/37-canterbury-earthquake-accident-compensation-act-2001-order-2011.md) | SR 2011/37 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Building Act) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/466-canterbury-earthquake-building-act-amendment-order-2010.md) | SR 2010/466 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Building Act) Order 2010](../secondary-legislation/pco-drafted/2010/315-canterbury-earthquake-building-act-order-2010.md) | SR 2010/315 | 4 | 2016-04-19 |  |
+| [Canterbury Earthquake (Building Act) Order 2011](../secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) | SR 2011/311 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Building Act) Order 2013](../secondary-legislation/pco-drafted/2013/390-canterbury-earthquake-building-act-order-2013.md) | SR 2013/390 | 2 | 2016-04-19 |  |
+| [Canterbury Earthquake (Energy Companies Act) Order 2011](../secondary-legislation/pco-drafted/2011/215-canterbury-earthquake-energy-companies-act-order-2011.md) | SR 2011/215 | 3 | 2016-04-19 |  |
+| [Canterbury Earthquake (Financial Advisers Legislation) Order 2011](../secondary-legislation/pco-drafted/2011/74-canterbury-earthquake-financial-advisers-legislation-order-2011.md) | SR 2011/74 | 4 | 2016-04-19 |  |
+| [Carriage of Goods Act 1979](../act/public/1979/43-carriage-of-goods-act-1979.md) | 1979 No 43 | 7 | 2017-09-01 |  |
+| [Carriage of Goods Amendment Act 2013](../act/public/2013/147-carriage-of-goods-amendment-act-2013.md) | 2013 No 147 | 2 | 2017-09-01 |  |
 | [Carter Observatory Act Repeal Act 2010](../act/public/2010/34-carter-observatory-act-repeal-act-2010.md) | 2010 No 34 | 1 | 2010-05-31 | yes |
 | [Charities Amendment Act 2014 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/352-charities-amendment-act-2014-commencement-order-2014.md) | LI 2014/352 | 1 | 2014-11-17 | yes |
 | [Chartered Professional Engineers of New Zealand (Appeals) Regulations 2002](../secondary-legislation/pco-drafted/2002/378-chartered-professional-engineers-of-new-zealand-appeals-regulations-2002.md) | SR 2002/378 | 1 | 2002-11-22 | yes |
 | [Chartered Professional Engineers of New Zealand Act 2002](../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) | 2002 No 17 | 11 | 2022-07-01 | yes |
-| [Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) | SR 2006/125 | 1 | 2016-04-01 |  |
-| [Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/50-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2013.md) | SR 2013/50 | 1 | 2016-04-01 |  |
-| [Chartered Professional Engineers of New Zealand Levy Regulations 2004](../secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) | SR 2004/230 | 1 | 2016-04-01 |  |
+| [Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) | SR 2006/125 | 2 | 2016-04-01 |  |
+| [Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/50-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2013.md) | SR 2013/50 | 2 | 2016-04-01 |  |
+| [Chartered Professional Engineers of New Zealand Levy Regulations 2004](../secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md) | SR 2004/230 | 3 | 2016-04-01 |  |
 | [Chartered Professional Engineers of New Zealand Levy Regulations 2016](../secondary-legislation/pco-drafted/2016/55-chartered-professional-engineers-of-new-zealand-levy-regulations-2016.md) | LI 2016/55 | 1 | 2016-03-07 | yes |
 | [Cheques Act 1960](../act/public/1960/17-cheques-act-1960.md) | 1960 No 17 | 3 | 2021-10-28 | yes |
-| [Climate Change (The New Zealand Refining Company Limited) Exemption Order 2009](../secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | SR 2009/372 | 1 | 2023-01-01 |  |
-| [Co-operative Companies (Foodstuffs (South Island) Limited) Exemption Order 1998](../secondary-legislation/pco-drafted/1998/252-co-operative-companies-foodstuffs-south-island-limited-exemption-order-1998.md) | SR 1998/252 | 1 | 2013-11-04 |  |
+| [Climate Change (The New Zealand Refining Company Limited) Exemption Order 2009](../secondary-legislation/pco-drafted/2009/372-climate-change-the-new-zealand-refining-company-limited-exemption-order-2009.md) | SR 2009/372 | 2 | 2023-01-01 |  |
+| [Co-operative Companies (Foodstuffs (South Island) Limited) Exemption Order 1998](../secondary-legislation/pco-drafted/1998/252-co-operative-companies-foodstuffs-south-island-limited-exemption-order-1998.md) | SR 1998/252 | 2 | 2013-11-04 |  |
 | [Co-operative Companies (Foodstuffs South Island Limited) Exemption Order 2013](../secondary-legislation/pco-drafted/2013/422-co-operative-companies-foodstuffs-south-island-limited-exemption-order-2013.md) | SR 2013/422 | 1 | 2013-09-30 | yes |
 | [Co-operative Companies (Forms) Amendment Regulations 1998](../secondary-legislation/pco-drafted/1998/253-co-operative-companies-forms-amendment-regulations-1998.md) | SR 1998/253 | 1 | 2007-09-03 | yes |
 | [Co-operative Companies (Forms) Regulations 1996](../secondary-legislation/pco-drafted/1996/212-co-operative-companies-forms-regulations-1996.md) | SR 1996/212 | 1 | 1998-10-01 | yes |
@@ -277,7 +277,7 @@
 | [Commerce (Criminalisation of Cartels) Amendment Act 2019](../act/public/2019/9-commerce-criminalisation-of-cartels-amendment-act-2019.md) | 2019 No 9 | 1 | 2019-04-08 | yes |
 | [Commerce (Grocery Sector Covenants) Amendment Act 2022](../act/public/2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md) | 2022 No 35 | 1 | 2022-06-29 | yes |
 | [Commerce (International Co-operation, and Fees) Amendment Act 2012](../act/public/2012/84-commerce-international-co-operation-and-fees-amendment-act-2012.md) | 2012 No 84 | 1 | 2012-10-23 | yes |
-| [Commerce (Levy for Control of Natural Gas Services) Regulations 2005](../secondary-legislation/pco-drafted/2005/268-commerce-levy-for-control-of-natural-gas-services-regulations-2005.md) | SR 2005/268 | 1 | 2016-09-02 |  |
+| [Commerce (Levy for Control of Natural Gas Services) Regulations 2005](../secondary-legislation/pco-drafted/2005/268-commerce-levy-for-control-of-natural-gas-services-regulations-2005.md) | SR 2005/268 | 2 | 2016-09-02 |  |
 | [Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/458-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | SR 2010/458 | 1 | 2010-12-13 | yes |
 | [Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/172-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | LI 2014/172 | 1 | 2014-05-26 | yes |
 | [Commerce (Levy on Suppliers of Regulated Goods and Services) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/275-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | SL 2025/275 | 1 | 2025-11-24 | yes |
@@ -306,14 +306,14 @@
 | [Commonwealth Games Symbol Protection Act 1974](../act/public/1974/23-commonwealth-games-symbol-protection-act-1974.md) | 1974 No 23 | 3 | 2013-07-01 | yes |
 | [Companies (Address Information) Amendment Act 2025](../act/public/2025/67-companies-address-information-amendment-act-2025.md) | 2025 No 67 | 2 | 2025-11-18 | yes |
 | [Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019](../act/public/2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md) | 2019 No 68 | 1 | 2019-11-16 | yes |
-| [Companies (COVID-19—Business Debt Hibernation) Regulations 2020](../secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) | LI 2020/294 | 1 | 2022-06-01 |  |
+| [Companies (COVID-19—Business Debt Hibernation) Regulations 2020](../secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) | LI 2020/294 | 2 | 2022-06-01 |  |
 | [Companies (Directors’ Duties) Amendment Act 2023](../act/public/2023/43-companies-directors-duties-amendment-act-2023.md) | 2023 No 43 | 1 | 2023-08-03 | yes |
 | [Companies (Levies) Amendment Act 2022](../act/public/2022/70-companies-levies-amendment-act-2022.md) | 2022 No 70 | 1 | 2022-11-28 | yes |
-| [Companies (Maximum Priority Amount) Order 2009](../secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md) | SR 2009/227 | 1 | 2012-09-28 |  |
-| [Companies (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md) | SR 2012/252 | 1 | 2015-09-30 |  |
-| [Companies (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md) | LI 2015/201 | 1 | 2018-09-30 |  |
-| [Companies (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md) | LI 2018/146 | 1 | 2021-09-30 |  |
-| [Companies (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md) | LI 2021/256 | 1 | 2024-09-30 |  |
+| [Companies (Maximum Priority Amount) Order 2009](../secondary-legislation/pco-drafted/2009/227-companies-maximum-priority-amount-order-2009.md) | SR 2009/227 | 2 | 2012-09-28 |  |
+| [Companies (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md) | SR 2012/252 | 2 | 2015-09-30 |  |
+| [Companies (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md) | LI 2015/201 | 2 | 2018-09-30 |  |
+| [Companies (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/146-companies-maximum-priority-amount-order-2018.md) | LI 2018/146 | 2 | 2021-09-30 |  |
+| [Companies (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/256-companies-maximum-priority-amount-order-2021.md) | LI 2021/256 | 2 | 2024-09-30 |  |
 | [Companies (Maximum Priority Amount) Order 2024](../secondary-legislation/pco-drafted/2024/176-companies-maximum-priority-amount-order-2024.md) | SL 2024/176 | 1 | 2024-08-26 | yes |
 | [Companies (Minority Buy-out Rights) Amendment Act 2008](../act/public/2008/69-companies-minority-buy-out-rights-amendment-act-2008.md) | 2008 No 69 | 1 | 2008-09-16 | yes |
 | [Companies (Registration of Charges) Amendment Act 2001](../act/public/2001/19-companies-registration-of-charges-amendment-act-2001.md) | 2001 No 19 | 2 | 2007-09-03 | yes |
@@ -357,15 +357,15 @@
 | [Companies Amendment Act 2015](../act/public/2015/97-companies-amendment-act-2015.md) | 2015 No 97 | 1 | 2015-11-06 | yes |
 | [Companies Amendment Act 2016](../act/public/2016/57-companies-amendment-act-2016.md) | 2016 No 57 | 2 | 2016-10-17 | yes |
 | [Companies Office Registers Funding Validation Act 2022](../act/public/2022/27-companies-office-registers-funding-validation-act-2022.md) | 2022 No 27 | 1 | 2022-05-24 | yes |
-| [Companies Reregistration Act 1993](../act/public/1993/121-companies-reregistration-act-1993.md) | 1993 No 121 | 1 | 2013-12-05 |  |
+| [Companies Reregistration Act 1993](../act/public/1993/121-companies-reregistration-act-1993.md) | 1993 No 121 | 4 | 2013-12-05 |  |
 | [Companies Reregistration Amendment Act 1997](../act/public/1997/29-companies-reregistration-amendment-act-1997.md) | 1997 No 29 | 2 | 2007-09-03 | yes |
 | [Companies Reregistration Amendment Act 1998](../act/public/1998/32-companies-reregistration-amendment-act-1998.md) | 1998 No 32 | 2 | 2007-09-03 | yes |
-| [Companies Reregistration Regulations 1994](../secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) | SR 1994/120 | 1 | 2013-12-05 |  |
-| [Companies Special Investigations Order (No 2) 1995](../secondary-legislation/pco-drafted/1995/189-companies-special-investigations-order-no-2-1995.md) | SR 1995/189 | 1 | 2025-10-28 |  |
-| [Companies Special Investigations Order (No 6) 1989](../secondary-legislation/pco-drafted/1989/71-companies-special-investigations-order-no-6-1989.md) | SR 1989/71 | 1 | 2025-10-28 |  |
-| [Companies Special Investigations Order 1995](../secondary-legislation/pco-drafted/1995/162-companies-special-investigations-order-1995.md) | SR 1995/162 | 1 | 2025-10-28 |  |
-| [Companies Special Investigations Order 2000](../secondary-legislation/pco-drafted/2000/90-companies-special-investigations-order-2000.md) | SR 2000/90 | 1 | 2025-10-28 |  |
-| [Companies Special Investigations Order 2004](../secondary-legislation/pco-drafted/2004/274-companies-special-investigations-order-2004.md) | SR 2004/274 | 1 | 2025-10-28 |  |
+| [Companies Reregistration Regulations 1994](../secondary-legislation/pco-drafted/1994/120-companies-reregistration-regulations-1994.md) | SR 1994/120 | 2 | 2013-12-05 |  |
+| [Companies Special Investigations Order (No 2) 1995](../secondary-legislation/pco-drafted/1995/189-companies-special-investigations-order-no-2-1995.md) | SR 1995/189 | 2 | 2025-10-28 |  |
+| [Companies Special Investigations Order (No 6) 1989](../secondary-legislation/pco-drafted/1989/71-companies-special-investigations-order-no-6-1989.md) | SR 1989/71 | 2 | 2025-10-28 |  |
+| [Companies Special Investigations Order 1995](../secondary-legislation/pco-drafted/1995/162-companies-special-investigations-order-1995.md) | SR 1995/162 | 2 | 2025-10-28 |  |
+| [Companies Special Investigations Order 2000](../secondary-legislation/pco-drafted/2000/90-companies-special-investigations-order-2000.md) | SR 2000/90 | 2 | 2025-10-28 |  |
+| [Companies Special Investigations Order 2004](../secondary-legislation/pco-drafted/2004/274-companies-special-investigations-order-2004.md) | SR 2004/274 | 2 | 2025-10-28 |  |
 | [Conservation Amendment Act 2013 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/123-conservation-amendment-act-2013-commencement-order-2013.md) | SR 2013/123 | 1 | 2013-04-22 | yes |
 | [Construction Contracts (Retention Money) Amendment Act 2023](../act/public/2023/12-construction-contracts-retention-money-amendment-act-2023.md) | 2023 No 12 | 1 | 2023-04-05 | yes |
 | [Construction Contracts Act 2002](../act/public/2002/46-construction-contracts-act-2002.md) | 2002 No 46 | 18 | 2023-10-05 | yes |
@@ -373,7 +373,7 @@
 | [Construction Contracts Amendment Act 2015](../act/public/2015/92-construction-contracts-amendment-act-2015.md) | 2015 No 92 | 1 | 2015-10-22 | yes |
 | [Construction Contracts Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/256-construction-contracts-amendment-regulations-2015.md) | LI 2015/256 | 1 | 2015-11-02 | yes |
 | [Construction Contracts Regulations 2003](../secondary-legislation/pco-drafted/2003/30-construction-contracts-regulations-2003.md) | SR 2003/30 | 2 | 2015-12-01 | yes |
-| [Consumer Council Act Repeal Act 1988](../act/public/1988/144-consumer-council-act-repeal-act-1988.md) | 1988 No 144 | 1 | 2017-06-03 |  |
+| [Consumer Council Act Repeal Act 1988](../act/public/1988/144-consumer-council-act-repeal-act-1988.md) | 1988 No 144 | 3 | 2017-06-03 |  |
 | [Consumer Guarantees Act 1993](../act/public/1993/91-consumer-guarantees-act-1993.md) | 1993 No 91 | 10 | 2026-01-24 | yes |
 | [Consumer Guarantees Amendment Act 1999](../act/public/1999/1-consumer-guarantees-amendment-act-1999.md) | 1999 No 1 | 2 | 2007-09-03 | yes |
 | [Consumer Guarantees Amendment Act 2003](../act/public/2003/33-consumer-guarantees-amendment-act-2003.md) | 2003 No 33 | 2 | 2007-09-03 | yes |
@@ -384,12 +384,12 @@
 | [Consumer Information Standards (Origin of Food) Regulations 2021](../secondary-legislation/pco-drafted/2021/97-consumer-information-standards-origin-of-food-regulations-2021.md) | LI 2021/97 | 2 | 2021-11-03 | yes |
 | [Consumer Information Standards (Unit Pricing for Grocery Products) Regulations 2023](../secondary-legislation/pco-drafted/2023/185-consumer-information-standards-unit-pricing-for-grocery-products-regulations.md) | SL 2023/185 | 1 | 2023-07-31 | yes |
 | [Consumer Information Standards (Used Motor Vehicles) Regulations 2008](../secondary-legislation/pco-drafted/2008/112-consumer-information-standards-used-motor-vehicles-regulations-2008.md) | SR 2008/112 | 4 | 2012-08-01 | yes |
-| [Consumer Information Standards (Water Efficiency) Regulations 2010](../secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) | SR 2010/81 | 1 | 2019-10-01 |  |
+| [Consumer Information Standards (Water Efficiency) Regulations 2010](../secondary-legislation/pco-drafted/2010/81-consumer-information-standards-water-efficiency-regulations-2010.md) | SR 2010/81 | 2 | 2019-10-01 |  |
 | [Consumer Information Standards (Water Efficiency) Regulations 2017](../secondary-legislation/pco-drafted/2017/212-consumer-information-standards-water-efficiency-regulations-2017.md) | LI 2017/212 | 1 | 2017-08-07 | yes |
-| [Consumers’ Right to Know (Country of Origin of Food) Act 2018](../act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) | 2018 No 52 | 1 | 2021-06-04 |  |
+| [Consumers’ Right to Know (Country of Origin of Food) Act 2018](../act/public/2018/52-consumers-right-to-know-country-of-origin-of-food-act-2018.md) | 2018 No 52 | 3 | 2021-06-04 |  |
 | [Continental Shelf Amendment Act 2013 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/122-continental-shelf-amendment-act-2013-commencement-order-2013.md) | SR 2013/122 | 1 | 2013-04-22 | yes |
-| [Contract and Commercial Law (COVID-19—Extension of Modification Relating to Powers of Attorney) Order 2020](../secondary-legislation/pco-drafted/2020/259-contract-and-commercial-law-covid-19extension-of-modification-relating-to.md) | LI 2020/259 | 1 | 2021-07-01 |  |
-| [Contract and Commercial Law (COVID-19—Extension of Modification Relating to Powers of Attorney) Order 2022](../secondary-legislation/pco-drafted/2022/92-contract-and-commercial-law-covid-19extension-of-modification-relating-to.md) | SL 2022/92 | 1 | 2022-12-01 |  |
+| [Contract and Commercial Law (COVID-19—Extension of Modification Relating to Powers of Attorney) Order 2020](../secondary-legislation/pco-drafted/2020/259-contract-and-commercial-law-covid-19extension-of-modification-relating-to.md) | LI 2020/259 | 2 | 2021-07-01 |  |
+| [Contract and Commercial Law (COVID-19—Extension of Modification Relating to Powers of Attorney) Order 2022](../secondary-legislation/pco-drafted/2022/92-contract-and-commercial-law-covid-19extension-of-modification-relating-to.md) | SL 2022/92 | 2 | 2022-12-01 |  |
 | [Contract and Commercial Law (Electronic Transactions) Regulations 2017](../secondary-legislation/pco-drafted/2017/216-contract-and-commercial-law-electronic-transactions-regulations-2017.md) | LI 2017/216 | 1 | 2017-08-14 | yes |
 | [Contract and Commercial Law Act 2017](../act/public/2017/5-contract-and-commercial-law-act-2017.md) | 2017 No 5 | 19 | 2026-11-02 | yes |
 | [Contracts of Insurance (Repeals and Amendments) Act 2024](../act/public/2024/47-contracts-of-insurance-repeals-and-amendments-act-2024.md) | 2024 No 47 | 2 | 2024-11-15 | yes |
@@ -407,8 +407,8 @@
 | [Copyright (General Matters) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/340-copyright-general-matters-amendment-regulations-2011.md) | SR 2011/340 | 1 | 2011-10-03 | yes |
 | [Copyright (General Matters) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/37-copyright-general-matters-amendment-regulations-2018.md) | LI 2018/37 | 1 | 2018-03-05 | yes |
 | [Copyright (General Matters) Regulations 1995](../secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) | SR 1995/146 | 8 | 2020-01-04 | yes |
-| [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](../secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) | SR 2013/336 | 1 | 2015-09-30 |  |
-| [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015](../secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) | LI 2015/208 | 1 | 2015-10-31 |  |
+| [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](../secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) | SR 2013/336 | 2 | 2015-09-30 |  |
+| [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015](../secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) | LI 2015/208 | 2 | 2015-10-31 |  |
 | [Copyright (Infringing File Sharing) Amendment Act 2011](../act/public/2011/11-copyright-infringing-file-sharing-amendment-act-2011.md) | 2011 No 11 | 1 | 2011-04-18 | yes |
 | [Copyright (Infringing File Sharing) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/113-copyright-infringing-file-sharing-amendment-regulations-2024.md) | SL 2024/113 | 1 | 2024-05-27 | yes |
 | [Copyright (Infringing File Sharing) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/98-copyright-infringing-file-sharing-amendment-regulations-2025.md) | SL 2025/98 | 1 | 2025-05-19 | yes |
@@ -441,16 +441,16 @@
 | [Corporations (Investigation and Management) Order (No 2) 1991](../secondary-legislation/pco-drafted/1991/142-corporations-investigation-and-management-order-no-2-1991.md) | SR 1991/142 | 1 | 1991-08-02 | yes |
 | [Corporations (Investigation and Management) Order (No 2) 1992](../secondary-legislation/pco-drafted/1992/149-corporations-investigation-and-management-order-no-2-1992.md) | SR 1992/149 | 1 | 1992-06-12 | yes |
 | [Corporations (Investigation and Management) Order (No 2) 1993](../secondary-legislation/pco-drafted/1993/228-corporations-investigation-and-management-order-no-2-1993.md) | SR 1993/228 | 1 | 1993-07-09 | yes |
-| [Corporations (Investigation and Management) Order (No 2) 1994](../secondary-legislation/pco-drafted/1994/234-corporations-investigation-and-management-order-no-2-1994.md) | SR 1994/234 | 1 | 2024-09-30 |  |
+| [Corporations (Investigation and Management) Order (No 2) 1994](../secondary-legislation/pco-drafted/1994/234-corporations-investigation-and-management-order-no-2-1994.md) | SR 1994/234 | 2 | 2024-09-30 |  |
 | [Corporations (Investigation and Management) Order (No 2) 1999](../secondary-legislation/pco-drafted/1999/130-corporations-investigation-and-management-order-no-2-1999.md) | SR 1999/130 | 1 | 1999-05-28 | yes |
 | [Corporations (Investigation and Management) Order (No 2) 2003](../secondary-legislation/pco-drafted/2003/171-corporations-investigation-and-management-order-no-2-2003.md) | SR 2003/171 | 1 | 2003-07-18 | yes |
-| [Corporations (Investigation and Management) Order (No 2) 2010](../secondary-legislation/pco-drafted/2010/306-corporations-investigation-and-management-order-no-2-2010.md) | SR 2010/306 | 1 | 2014-09-18 |  |
+| [Corporations (Investigation and Management) Order (No 2) 2010](../secondary-legislation/pco-drafted/2010/306-corporations-investigation-and-management-order-no-2-2010.md) | SR 2010/306 | 2 | 2014-09-18 |  |
 | [Corporations (Investigation and Management) Order (No 2) 2014](../secondary-legislation/pco-drafted/2014/282-corporations-investigation-and-management-order-no-2-2014.md) | LI 2014/282 | 1 | 2014-08-18 | yes |
 | [Corporations (Investigation and Management) Order (No 3) 1990](../secondary-legislation/pco-drafted/1990/251-corporations-investigation-and-management-order-no-3-1990.md) | SR 1990/251 | 1 | 1990-09-19 | yes |
 | [Corporations (Investigation and Management) Order (No 3) 1992](../secondary-legislation/pco-drafted/1992/228-corporations-investigation-and-management-order-no-3-1992.md) | SR 1992/228 | 1 | 1992-08-14 | yes |
 | [Corporations (Investigation and Management) Order (No 3) 1993](../secondary-legislation/pco-drafted/1993/229-corporations-investigation-and-management-order-no-3-1993.md) | SR 1993/229 | 1 | 1993-07-09 | yes |
 | [Corporations (Investigation and Management) Order (No 3) 1999](../secondary-legislation/pco-drafted/1999/348-corporations-investigation-and-management-order-no-3-1999.md) | SR 1999/348 | 1 | 1999-10-15 | yes |
-| [Corporations (Investigation and Management) Order (No 3) 2010](../secondary-legislation/pco-drafted/2010/322-corporations-investigation-and-management-order-no-3-2010.md) | SR 2010/322 | 1 | 2015-12-24 |  |
+| [Corporations (Investigation and Management) Order (No 3) 2010](../secondary-legislation/pco-drafted/2010/322-corporations-investigation-and-management-order-no-3-2010.md) | SR 2010/322 | 2 | 2015-12-24 |  |
 | [Corporations (Investigation and Management) Order (No 4) 1989](../secondary-legislation/pco-drafted/1989/186-corporations-investigation-and-management-order-no-4-1989.md) | SR 1989/186 | 1 | 1989-07-05 | yes |
 | [Corporations (Investigation and Management) Order (No 4) 1990](../secondary-legislation/pco-drafted/1990/252-corporations-investigation-and-management-order-no-4-1990.md) | SR 1990/252 | 1 | 1990-09-19 | yes |
 | [Corporations (Investigation and Management) Order (No 4) 1993](../secondary-legislation/pco-drafted/1993/261-corporations-investigation-and-management-order-no-4-1993.md) | SR 1993/261 | 1 | 1993-08-20 | yes |
@@ -464,14 +464,14 @@
 | [Corporations (Investigation and Management) Order 1995](../secondary-legislation/pco-drafted/1995/188-corporations-investigation-and-management-order-1995.md) | SR 1995/188 | 1 | 1995-09-08 | yes |
 | [Corporations (Investigation and Management) Order 1996](../secondary-legislation/pco-drafted/1996/127-corporations-investigation-and-management-order-1996.md) | SR 1996/127 | 1 | 1996-05-31 | yes |
 | [Corporations (Investigation and Management) Order 1998](../secondary-legislation/pco-drafted/1998/247-corporations-investigation-and-management-order-1998.md) | SR 1998/247 | 1 | 1998-09-02 | yes |
-| [Corporations (Investigation and Management) Order 1999](../secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) | SR 1999/72 | 1 | 1999-03-26 | yes |
+| [Corporations (Investigation and Management) Order 1999](../secondary-legislation/pco-drafted/1999/72-corporations-investigation-and-management-order-1999.md) | SR 1999/72 | 2 | 1999-03-26 | yes |
 | [Corporations (Investigation and Management) Order 2001](../secondary-legislation/pco-drafted/2001/365-corporations-investigation-and-management-order-2001.md) | SR 2001/365 | 1 | 2001-11-30 | yes |
 | [Corporations (Investigation and Management) Order 2002](../secondary-legislation/pco-drafted/2002/344-corporations-investigation-and-management-order-2002.md) | SR 2002/344 | 1 | 2002-10-18 | yes |
 | [Corporations (Investigation and Management) Order 2004](../secondary-legislation/pco-drafted/2004/134-corporations-investigation-and-management-order-2004.md) | SR 2004/134 | 1 | 2004-05-28 | yes |
 | [Corporations (Investigation and Management) Order 2005](../secondary-legislation/pco-drafted/2005/152-corporations-investigation-and-management-order-2005.md) | SR 2005/152 | 1 | 2005-06-10 | yes |
 | [Corporations (Investigation and Management) Order 2006](../secondary-legislation/pco-drafted/2006/50-corporations-investigation-and-management-order-2006.md) | SR 2006/50 | 2 | 2008-07-09 | yes |
 | [Corporations (Investigation and Management) Order 2007](../secondary-legislation/pco-drafted/2007/344-corporations-investigation-and-management-order-2007.md) | SR 2007/344 | 1 | 2007-11-15 | yes |
-| [Corporations (Investigation and Management) Order 2010](../secondary-legislation/pco-drafted/2010/166-corporations-investigation-and-management-order-2010.md) | SR 2010/166 | 1 | 2014-09-18 |  |
+| [Corporations (Investigation and Management) Order 2010](../secondary-legislation/pco-drafted/2010/166-corporations-investigation-and-management-order-2010.md) | SR 2010/166 | 2 | 2014-09-18 |  |
 | [Corporations (Investigation and Management) Order 2011](../secondary-legislation/pco-drafted/2011/407-corporations-investigation-and-management-order-2011.md) | SR 2011/407 | 1 | 2011-11-03 | yes |
 | [Corporations (Investigation and Management) Order 2012](../secondary-legislation/pco-drafted/2012/92-corporations-investigation-and-management-order-2012.md) | SR 2012/92 | 1 | 2012-05-14 | yes |
 | [Corporations (Investigation and Management) Order 2013](../secondary-legislation/pco-drafted/2013/423-corporations-investigation-and-management-order-2013.md) | SR 2013/423 | 1 | 2013-09-30 | yes |
@@ -480,32 +480,32 @@
 | [Corporations (Investigation and Management) Order 2024](../secondary-legislation/pco-drafted/2024/171-corporations-investigation-and-management-order-2024.md) | SL 2024/171 | 1 | 2024-08-26 | yes |
 | [Corporations (Investigation and Management) Order 2026](../secondary-legislation/pco-drafted/2026/298-corporations-investigation-and-management-order-2026.md) | SL 2026/298 | 1 | 2026-09-21 | yes |
 | [Corporations (Investigation and Management)(Du Val Group) Order 2024](../secondary-legislation/pco-drafted/2024/169-corporations-investigation-and-management-du-val-group-order-2024.md) | SL 2024/169 | 1 | 2024-08-21 | yes |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021](../secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2021/203 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021](../secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/350 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021](../secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/394 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 5) 2021](../secondary-legislation/pco-drafted/2021/417-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/417 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2020/324 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2021/46 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2022/17 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020](../secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2020/186 | 1 | 2022-11-26 |  |
-| [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/439-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2021.md) | SL 2021/439 | 1 | 2022-03-03 |  |
-| [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2022](../secondary-legislation/pco-drafted/2022/14-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2022.md) | SL 2022/14 | 1 | 2022-03-03 |  |
-| [COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021](../secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) | SL 2021/415 | 1 | 2022-03-03 |  |
-| [COVID-19 Public Health Response (Vaccination Assessment Tool) Regulations 2021](../secondary-legislation/pco-drafted/2021/418-covid-19-public-health-response-vaccination-assessment-tool-regulations-2021.md) | SL 2021/418 | 1 | 2022-05-12 |  |
-| [COVID-19 Public Health Response (Vaccination Assessment Tool) Regulations Revocation Order 2022](../secondary-legislation/pco-drafted/2022/130-covid-19-public-health-response-vaccination-assessment-tool-regulations.md) | SL 2022/130 | 1 | 2022-06-12 |  |
-| [COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021](../act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) | 2021 No 20 | 1 | 2024-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 2) 2021](../secondary-legislation/pco-drafted/2021/203-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2021/203 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 3) 2021](../secondary-legislation/pco-drafted/2021/350-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/350 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 4) 2021](../secondary-legislation/pco-drafted/2021/394-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/394 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations (No 5) 2021](../secondary-legislation/pco-drafted/2021/417-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2021/417 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/324-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2020/324 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/46-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2021/46 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/17-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | SL 2022/17 | 2 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020](../secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) | LI 2020/186 | 13 | 2022-11-26 |  |
+| [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2021](../secondary-legislation/pco-drafted/2021/439-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2021.md) | SL 2021/439 | 2 | 2022-03-03 |  |
+| [COVID-19 Public Health Response (Specified Work Vaccinations) Amendment Order 2022](../secondary-legislation/pco-drafted/2022/14-covid-19-public-health-response-specified-work-vaccinations-amendment-order-2022.md) | SL 2022/14 | 2 | 2022-03-03 |  |
+| [COVID-19 Public Health Response (Specified Work Vaccinations) Order 2021](../secondary-legislation/pco-drafted/2021/415-covid-19-public-health-response-specified-work-vaccinations-order-2021.md) | SL 2021/415 | 4 | 2022-03-03 |  |
+| [COVID-19 Public Health Response (Vaccination Assessment Tool) Regulations 2021](../secondary-legislation/pco-drafted/2021/418-covid-19-public-health-response-vaccination-assessment-tool-regulations-2021.md) | SL 2021/418 | 2 | 2022-05-12 |  |
+| [COVID-19 Public Health Response (Vaccination Assessment Tool) Regulations Revocation Order 2022](../secondary-legislation/pco-drafted/2022/130-covid-19-public-health-response-vaccination-assessment-tool-regulations.md) | SL 2022/130 | 2 | 2022-06-12 |  |
+| [COVID-19 Public Health Response (Validation of Managed Isolation and Quarantine Charges) Amendment Act 2021](../act/public/2021/20-covid-19-public-health-response-validation-of-managed-isolation-and-quarantine.md) | 2021 No 20 | 2 | 2024-11-26 |  |
 | [COVID-19 Response (Management Measures) Legislation Act 2021](../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md) | 2021 No 42 | 1 | 2021-11-02 | yes |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Exemptions from Companies Act 1993) Notice 2021](../secondary-legislation/pco-drafted/2021/3-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | LI 2021/3 | 1 | 2021-04-01 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2020](../secondary-legislation/pco-drafted/2020/258-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | LI 2020/258 | 1 | 2021-04-01 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022](../secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | SL 2022/103 | 1 | 2022-11-01 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2021](../secondary-legislation/pco-drafted/2021/52-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | LI 2021/52 | 1 | 2021-04-01 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022](../secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | SL 2022/278 | 1 | 2022-10-31 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2021](../secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | LI 2021/53 | 1 | 2021-04-01 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2022](../secondary-legislation/pco-drafted/2022/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | SL 2022/279 | 1 | 2022-10-31 |  |
-| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020](../act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) | 2020 No 14 | 1 | 2023-10-01 |  |
-| [Credit (Repossession) Act 1997](../act/public/1997/85-credit-repossession-act-1997.md) | 1997 No 85 | 1 | 2015-06-06 |  |
-| [Credit (Repossession) Amendment Act 1999](../act/public/1999/127-credit-repossession-amendment-act-1999.md) | 1999 No 127 | 1 | 2015-06-06 |  |
-| [Credit (Repossession) Amendment Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/61-credit-repossession-amendment-act-commencement-order-2002.md) | SR 2002/61 | 1 | 2015-06-06 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Exemptions from Companies Act 1993) Notice 2021](../secondary-legislation/pco-drafted/2021/3-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | LI 2021/3 | 2 | 2021-04-01 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2020](../secondary-legislation/pco-drafted/2020/258-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | LI 2020/258 | 2 | 2021-04-01 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Extension) Order 2022](../secondary-legislation/pco-drafted/2022/103-covid-19-response-requirements-for-entitiesmodifications-and-exemptions.md) | SL 2022/103 | 2 | 2022-11-01 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2021](../secondary-legislation/pco-drafted/2021/52-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | LI 2021/52 | 2 | 2021-04-01 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Annual Hui) Notice 2022](../secondary-legislation/pco-drafted/2022/278-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | SL 2022/278 | 2 | 2022-10-31 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2021](../secondary-legislation/pco-drafted/2021/53-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | LI 2021/53 | 2 | 2021-04-01 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) (Māori Trust Boards—Electronic Voting in Elections) Notice 2022](../secondary-legislation/pco-drafted/2022/279-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-maori.md) | SL 2022/279 | 2 | 2022-10-31 |  |
+| [COVID-19 Response (Requirements For Entities—Modifications and Exemptions) Act 2020](../act/public/2020/14-covid-19-response-requirements-for-entitiesmodifications-and-exemptions-act-2020.md) | 2020 No 14 | 7 | 2023-10-01 |  |
+| [Credit (Repossession) Act 1997](../act/public/1997/85-credit-repossession-act-1997.md) | 1997 No 85 | 4 | 2015-06-06 |  |
+| [Credit (Repossession) Amendment Act 1999](../act/public/1999/127-credit-repossession-amendment-act-1999.md) | 1999 No 127 | 3 | 2015-06-06 |  |
+| [Credit (Repossession) Amendment Act Commencement Order 2002](../secondary-legislation/pco-drafted/2002/61-credit-repossession-amendment-act-commencement-order-2002.md) | SR 2002/61 | 2 | 2015-06-06 |  |
 | [Credit Contracts and Consumer Finance (Buy Now, Pay Later Exemptions) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md) | SL 2024/225 | 1 | 2024-10-29 | yes |
 | [Credit Contracts and Consumer Finance (Buy Now, Pay Later) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/221-credit-contracts-and-consumer-finance-buy-now-pay-later-amendment-regulations.md) | SL 2023/221 | 1 | 2023-08-28 | yes |
 | [Credit Contracts and Consumer Finance (Certification) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/88-credit-contracts-and-consumer-finance-certification-amendment-regulations-2021.md) | LI 2021/88 | 1 | 2021-04-19 | yes |
@@ -543,20 +543,20 @@
 | [Crown Minerals (Decommissioning and Other Matters) Amendment Act 2021](../act/public/2021/53-crown-minerals-decommissioning-and-other-matters-amendment-act-2021.md) | 2021 No 53 | 1 | 2021-12-01 | yes |
 | [Crown Minerals (Minerals and Coal) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/127-crown-minerals-minerals-and-coal-amendment-regulations-2009.md) | SR 2009/127 | 1 | 2009-05-11 | yes |
 | [Crown Minerals (Minerals Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/111-crown-minerals-minerals-fees-amendment-regulations-2007.md) | SR 2007/111 | 1 | 2017-01-01 |  |
-| [Crown Minerals (Minerals Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) | LI 2014/381 | 1 | 2017-01-01 |  |
+| [Crown Minerals (Minerals Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/381-crown-minerals-minerals-fees-amendment-regulations-2014.md) | LI 2014/381 | 2 | 2017-01-01 |  |
 | [Crown Minerals (Minerals Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/55-crown-minerals-minerals-fees-amendment-regulations-2024.md) | SL 2024/55 | 1 | 2024-05-07 | yes |
 | [Crown Minerals (Minerals Fees) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/187-crown-minerals-minerals-fees-amendment-regulations-2025.md) | SL 2025/187 | 1 | 2025-08-25 | yes |
-| [Crown Minerals (Minerals Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) | SR 2006/226 | 1 | 2017-01-01 |  |
+| [Crown Minerals (Minerals Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/226-crown-minerals-minerals-fees-regulations-2006.md) | SR 2006/226 | 3 | 2017-01-01 |  |
 | [Crown Minerals (Minerals Fees) Regulations 2016](../secondary-legislation/pco-drafted/2016/275-crown-minerals-minerals-fees-regulations-2016.md) | LI 2016/275 | 3 | 2025-09-25 | yes |
 | [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/205-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2013.md) | SR 2013/205 | 1 | 2013-05-20 | yes |
 | [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/57-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2024.md) | SL 2024/57 | 1 | 2024-05-07 | yes |
 | [Crown Minerals (Minerals Other than Petroleum) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/185-crown-minerals-minerals-other-than-petroleum-amendment-regulations-2025.md) | SL 2025/185 | 1 | 2025-08-25 | yes |
 | [Crown Minerals (Minerals Other than Petroleum) Regulations 2007](../secondary-legislation/pco-drafted/2007/399-crown-minerals-minerals-and-coal-regulations-2007.md) | SR 2007/399 | 6 | 2025-09-25 | yes |
-| [Crown Minerals (Petroleum Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/112-crown-minerals-petroleum-fees-amendment-regulations-2007.md) | SR 2007/112 | 1 | 2017-01-01 |  |
-| [Crown Minerals (Petroleum Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/382-crown-minerals-petroleum-fees-amendment-regulations-2014.md) | LI 2014/382 | 1 | 2017-01-01 |  |
+| [Crown Minerals (Petroleum Fees) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/112-crown-minerals-petroleum-fees-amendment-regulations-2007.md) | SR 2007/112 | 2 | 2017-01-01 |  |
+| [Crown Minerals (Petroleum Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/382-crown-minerals-petroleum-fees-amendment-regulations-2014.md) | LI 2014/382 | 2 | 2017-01-01 |  |
 | [Crown Minerals (Petroleum Fees) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md) | SL 2024/54 | 1 | 2024-05-07 | yes |
 | [Crown Minerals (Petroleum Fees) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/189-crown-minerals-petroleum-fees-amendment-regulations-2025.md) | SL 2025/189 | 1 | 2025-08-25 | yes |
-| [Crown Minerals (Petroleum Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) | SR 2006/227 | 1 | 2017-01-01 |  |
+| [Crown Minerals (Petroleum Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/227-crown-minerals-petroleum-fees-regulations-2006.md) | SR 2006/227 | 3 | 2017-01-01 |  |
 | [Crown Minerals (Petroleum Fees) Regulations 2016](../secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) | LI 2016/274 | 3 | 2025-09-25 | yes |
 | [Crown Minerals (Petroleum) Amendment Act 2018](../act/public/2018/49-crown-minerals-petroleum-amendment-act-2018.md) | 2018 No 49 | 1 | 2018-11-12 | yes |
 | [Crown Minerals (Petroleum) Amendment Regulations (No 2) 2025](../secondary-legislation/pco-drafted/2025/263-crown-minerals-petroleum-amendment-regulations-no-2-2025.md) | SL 2025/263 | 1 | 2025-11-17 | yes |
@@ -595,7 +595,7 @@
 | [Customer and Product Data (General Requirements) Regulations 2025](../secondary-legislation/pco-drafted/2025/229-customer-and-product-data-general-requirements-regulations-2025.md) | SL 2025/229 | 3 | 2026-10-08 | yes |
 | [Customer and Product Data (Levies) Regulations 2025](../secondary-legislation/pco-drafted/2025/243-customer-and-product-data-levies-regulations-2025.md) | SL 2025/243 | 1 | 2025-10-28 | yes |
 | [Customer and Product Data Act 2025](../act/public/2025/14-customer-and-product-data-act-2025.md) | 2025 No 14 | 3 | 2026-01-24 | yes |
-| [Dairy Industry (National Residue Monitoring Programme) Regulations 2002](../secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md) | SR 2002/139 | 1 | 2022-07-01 |  |
+| [Dairy Industry (National Residue Monitoring Programme) Regulations 2002](../secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md) | SR 2002/139 | 3 | 2022-07-01 |  |
 | [Designs Act 1953](../act/public/1953/65-designs-act-1953.md) | 1953 No 65 | 12 | 2021-10-28 | yes |
 | [Designs Amendment Act 1999](../act/public/1999/120-designs-amendment-act-1999.md) | 1999 No 120 | 2 | 2007-09-03 | yes |
 | [Designs Amendment Act 2010](../act/public/2010/15-designs-amendment-act-2010.md) | 2010 No 15 | 1 | 2010-04-19 | yes |
@@ -605,7 +605,7 @@
 | [Designs Regulations 1954](../secondary-legislation/pco-drafted/1954/224-designs-regulations-1954.md) | SR 1954/224 | 4 | 2018-04-05 | yes |
 | [Disabled Persons Employment Promotion Repeal Act 2007](../act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | 2007 No 11 | 2 | 2008-04-01 | yes |
 | [Domestic Violence—Victims' Protection Act 2018](../act/public/2018/21-domestic-violencevictims-protection-act-2018.md) | 2018 No 21 | 1 | 2018-07-30 | yes |
-| [Door to Door Sales Act 1967](../act/public/1967/126-door-to-door-sales-act-1967.md) | 1967 No 126 | 1 | 2014-06-17 |  |
+| [Door to Door Sales Act 1967](../act/public/1967/126-door-to-door-sales-act-1967.md) | 1967 No 126 | 4 | 2014-06-17 |  |
 | [Dumping And Countervailing Duties Amendment Act 1990](../act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | 1990 No 43 | 2 | 2007-09-03 | yes |
 | [Dumping and Countervailing Duties Amendment Act 2006](../act/public/2006/63-dumping-and-countervailing-duties-amendment-act-2006.md) | 2006 No 63 | 2 | 2007-09-03 | yes |
 | [Dumping and Countervailing Duties Amendment Act 2012](../act/public/2012/101-dumping-and-countervailing-duties-amendment-act-2012.md) | 2012 No 101 | 1 | 2012-12-11 | yes |
@@ -655,15 +655,15 @@
 | [Electricity Industry Amendment Act 2012](../act/public/2012/102-electricity-industry-amendment-act-2012.md) | 2012 No 102 | 1 | 2012-12-11 | yes |
 | [Electricity Industry Amendment Act 2022](../act/public/2022/46-electricity-industry-amendment-act-2022.md) | 2022 No 46 | 2 | 2022-08-31 | yes |
 | [Electricity Line Owners (Commerce Commission Costs) Levy Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/200-electricity-line-owners-commerce-commission-costs-levy-amendment-regulations.md) | SR 2002/200 | 1 | 2007-09-03 | yes |
-| [Electricity Line Owners (Commerce Commission Costs) Levy Regulations 2001](../secondary-legislation/pco-drafted/2001/386-electricity-line-owners-commerce-commission-costs-levy-regulations-2001.md) | SR 2001/386 | 1 | 2009-04-01 |  |
+| [Electricity Line Owners (Commerce Commission Costs) Levy Regulations 2001](../secondary-legislation/pco-drafted/2001/386-electricity-line-owners-commerce-commission-costs-levy-regulations-2001.md) | SR 2001/386 | 2 | 2009-04-01 |  |
 | [Electricity Operators Order 2000](../secondary-legislation/pco-drafted/2000/252-electricity-operators-order-2000.md) | SR 2000/252 | 1 | 2000-12-01 | yes |
-| [Electronic Transactions (Amendments to Schedule) Order 2008](../secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) | SR 2008/113 | 1 | 2017-09-01 |  |
-| [Electronic Transactions (Contract Formation) Amendment Act 2014](../act/public/2014/25-electronic-transactions-contract-formation-amendment-act-2014.md) | 2014 No 25 | 1 | 2017-09-01 |  |
-| [Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003](../secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) | SR 2003/290 | 1 | 2017-09-01 |  |
-| [Electronic Transactions Act 2002](../act/public/2002/35-electronic-transactions-act-2002.md) | 2002 No 35 | 1 | 2017-09-01 |  |
-| [Electronic Transactions Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/289-electronic-transactions-act-commencement-order-2003.md) | SR 2003/289 | 1 | 2017-09-01 |  |
-| [Electronic Transactions Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/114-electronic-transactions-amendment-regulations-2008.md) | SR 2008/114 | 1 | 2017-09-01 |  |
-| [Electronic Transactions Regulations 2003](../secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) | SR 2003/288 | 1 | 2017-09-01 |  |
+| [Electronic Transactions (Amendments to Schedule) Order 2008](../secondary-legislation/pco-drafted/2008/113-electronic-transactions-amendments-to-schedule-order-2008.md) | SR 2008/113 | 2 | 2017-09-01 |  |
+| [Electronic Transactions (Contract Formation) Amendment Act 2014](../act/public/2014/25-electronic-transactions-contract-formation-amendment-act-2014.md) | 2014 No 25 | 2 | 2017-09-01 |  |
+| [Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003](../secondary-legislation/pco-drafted/2003/290-electronic-transactions-exclusion-of-enactments-and-provisions-order-2003.md) | SR 2003/290 | 2 | 2017-09-01 |  |
+| [Electronic Transactions Act 2002](../act/public/2002/35-electronic-transactions-act-2002.md) | 2002 No 35 | 13 | 2017-09-01 |  |
+| [Electronic Transactions Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/289-electronic-transactions-act-commencement-order-2003.md) | SR 2003/289 | 2 | 2017-09-01 |  |
+| [Electronic Transactions Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/114-electronic-transactions-amendment-regulations-2008.md) | SR 2008/114 | 2 | 2017-09-01 |  |
+| [Electronic Transactions Regulations 2003](../secondary-legislation/pco-drafted/2003/288-electronic-transactions-regulations-2003.md) | SR 2003/288 | 3 | 2017-09-01 |  |
 | [Employment Court (Fair Pay Agreements) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/67-employment-court-fair-pay-agreements-amendment-regulations-2023.md) | SL 2023/67 | 1 | 2023-05-08 | yes |
 | [Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md) | SR 2013/346 | 1 | 2013-09-02 | yes |
 | [Employment Court Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/422-employment-court-amendment-regulations-2004.md) | SR 2004/422 | 1 | 2007-09-04 | yes |
@@ -682,7 +682,7 @@
 | [Employment Relations (Film Production Work) Amendment Act 2010](../act/public/2010/120-employment-relations-film-production-work-amendment-act-2010.md) | 2010 No 120 | 1 | 2010-10-29 | yes |
 | [Employment Relations (Flexible Working Arrangements) Amendment Act 2007](../act/public/2007/105-employment-relations-flexible-working-arrangements-amendment-act-2007.md) | 2007 No 105 | 1 | 2007-12-03 | yes |
 | [Employment Relations (Infringement and Reminder Notices) Regulations 2016](../secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) | LI 2016/67 | 2 | 2016-03-21 | yes |
-| [Employment Relations (Infringement Offences) Regulations 2019](../secondary-legislation/pco-drafted/2019/63-employment-relations-infringement-offences-regulations-2019.md) | LI 2019/63 | 1 | 2025-03-30 |  |
+| [Employment Relations (Infringement Offences) Regulations 2019](../secondary-legislation/pco-drafted/2019/63-employment-relations-infringement-offences-regulations-2019.md) | LI 2019/63 | 2 | 2025-03-30 |  |
 | [Employment Relations (Pay Deductions for Partial Strikes) Amendment Act 2025](../act/public/2025/35-employment-relations-pay-deductions-for-partial-strikes-amendment-act-2025.md) | 2025 No 35 | 2 | 2025-06-30 | yes |
 | [Employment Relations (Prescribed Matters) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/14-employment-relations-prescribed-matters-amendment-regulations-2015.md) | LI 2015/14 | 1 | 2015-02-02 | yes |
 | [Employment Relations (Prescribed Matters) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/108-employment-relations-prescribed-matters-amendment-regulations-2020.md) | LI 2020/108 | 1 | 2020-06-02 | yes |
@@ -705,7 +705,7 @@
 | [Employment Relations Amendment Act 2016](../act/public/2016/9-employment-relations-amendment-act-2016.md) | 2016 No 9 | 2 | 2017-03-01 | yes |
 | [Employment Relations Amendment Act 2018](../act/public/2018/53-employment-relations-amendment-act-2018.md) | 2018 No 53 | 2 | 2018-12-11 | yes |
 | [Employment Relations Amendment Act 2026](../act/public/2026/4-employment-relations-amendment-act-2026.md) | 2026 No 4 | 2 | 2026-02-20 | yes |
-| [Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) | SL 2023/66 | 1 | 2023-12-20 |  |
+| [Employment Relations Authority (Fair Pay Agreements) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/66-employment-relations-authority-fair-pay-agreements-amendment-regulations-2023.md) | SL 2023/66 | 2 | 2023-12-20 |  |
 | [Employment Relations Authority (Screen Industry Workers) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/298-employment-relations-authority-screen-industry-workers-amendment-regulations.md) | SL 2022/298 | 1 | 2022-11-14 | yes |
 | [Employment Relations Authority Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/423-employment-relations-authority-amendment-regulations-2004.md) | SR 2004/423 | 1 | 2007-09-04 | yes |
 | [Employment Relations Authority Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/13-employment-relations-authority-amendment-regulations-2015.md) | LI 2015/13 | 1 | 2015-02-02 | yes |
@@ -720,7 +720,7 @@
 | [Energy (Petrol, Engine Fuel, and Gas) Levy Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/139-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2019.md) | LI 2019/139 | 2 | 2019-12-20 | yes |
 | [Energy (Petrol, Engine Fuel, and Gas) Levy Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/141-energy-petrol-engine-fuel-and-gas-levy-amendment-regulations-2025.md) | SL 2025/141 | 1 | 2025-06-30 | yes |
 | [Energy (Petrol, Engine Fuel, and Gas) Levy Regulations 2017](../secondary-legislation/pco-drafted/2017/147-energy-petrol-engine-fuel-and-gas-levy-regulations-2017.md) | LI 2017/147 | 4 | 2025-07-01 | yes |
-| [Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) | LI 2015/304 | 1 | 2017-07-01 |  |
+| [Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md) | LI 2015/304 | 3 | 2017-07-01 |  |
 | [Energy Companies (Alpine Energy Limited) Vesting Order 1993](../secondary-legislation/pco-drafted/1993/238-energy-companies-alpine-energy-limited-vesting-order-1993.md) | SR 1993/238 | 1 | 1993-07-16 | yes |
 | [Energy Companies (Bay of Plenty Electricity Limited) Vesting Order 1994](../secondary-legislation/pco-drafted/1994/172-energy-companies-bay-of-plenty-electricity-limited-vesting-order-1994.md) | SR 1994/172 | 1 | 1994-09-01 | yes |
 | [Energy Companies (Buller Electricity Limited) Vesting Order 1993](../secondary-legislation/pco-drafted/1993/101-energy-companies-buller-electricity-limited-vesting-order-1993.md) | SR 1993/101 | 1 | 1993-04-30 | yes |
@@ -773,7 +773,7 @@
 | [Energy Innovation (Electric Vehicles and Other Matters) Amendment Act 2017](../act/public/2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md) | 2017 No 27 | 1 | 2017-06-28 | yes |
 | [Energy Resources Levy Act 1976](../act/public/1976/71-energy-resources-levy-act-1976.md) | 1976 No 71 | 9 | 2023-05-20 | yes |
 | [Energy Resources Levy Amendment Act 2023](../act/public/2023/22-energy-resources-levy-amendment-act-2023.md) | 2023 No 22 | 1 | 2023-05-19 | yes |
-| [Energy Services (Gas) Order 2003](../secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) | SR 2003/57 | 1 | 2010-11-01 |  |
+| [Energy Services (Gas) Order 2003](../secondary-legislation/pco-drafted/2003/57-energy-services-gas-order-2003.md) | SR 2003/57 | 2 | 2010-11-01 |  |
 | [Engine Fuel Specifications Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/259-engine-fuel-specifications-amendment-regulations-2017.md) | LI 2017/259 | 1 | 2017-08-21 | yes |
 | [Engine Fuel Specifications Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/209-engine-fuel-specifications-amendment-regulations-2022.md) | SL 2022/209 | 1 | 2022-07-04 | yes |
 | [Engine Fuel Specifications Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/57-engine-fuel-specifications-amendment-regulations-2026.md) | SL 2026/57 | 1 | 2026-03-30 | yes |
@@ -784,16 +784,16 @@
 | [Engineering Associates Fees Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/51-engineering-associates-fees-amendment-regulations-2013.md) | SR 2013/51 | 1 | 2013-03-25 | yes |
 | [Engineering Associates Fees Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/37-engineering-associates-fees-amendment-regulations-2022.md) | SL 2022/37 | 1 | 2022-02-21 | yes |
 | [Engineering Associates Fees Regulations 2002](../secondary-legislation/pco-drafted/2002/416-engineering-associates-fees-regulations-2002.md) | SR 2002/416 | 3 | 2022-04-01 | yes |
-| [Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order 2020](../secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) | LI 2020/61 | 1 | 2022-05-06 |  |
-| [Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order Revocation Order 2022](../secondary-legislation/pco-drafted/2022/94-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) | SL 2022/94 | 1 | 2023-07-01 |  |
+| [Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order 2020](../secondary-legislation/pco-drafted/2020/61-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) | LI 2020/61 | 2 | 2022-05-06 |  |
+| [Epidemic Preparedness (Employment Relations Act 2000—Collective Bargaining) Immediate Modification Order Revocation Order 2022](../secondary-legislation/pco-drafted/2022/94-epidemic-preparedness-employment-relations-act-2000collective-bargaining.md) | SL 2022/94 | 2 | 2023-07-01 |  |
 | [Equal Pay Act 1972](../act/public/1972/118-equal-pay-act-1972.md) | 1972 No 118 | 12 | 2025-05-14 | yes |
 | [Equal Pay Amendment Act 1976](../act/public/1976/49-equal-pay-amendment-act-1976.md) | 1976 No 49 | 2 | 2007-09-03 | yes |
 | [Equal Pay Amendment Act 2020](../act/public/2020/45-equal-pay-amendment-act-2020.md) | 2020 No 45 | 4 | 2022-11-30 | yes |
 | [Equal Pay Amendment Act 2025](../act/public/2025/21-equal-pay-amendment-act-2025.md) | 2025 No 21 | 2 | 2025-05-13 | yes |
-| [Fair Pay Agreements Act 2022](../act/public/2022/58-fair-pay-agreements-act-2022.md) | 2022 No 58 | 1 | 2023-12-20 |  |
-| [Fair Pay Agreements Act Repeal Act 2023](../act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) | 2023 No 65 | 1 | 2024-01-18 |  |
-| [Fair Pay Agreements Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/68-fair-pay-agreements-amendment-regulations-2023.md) | SL 2023/68 | 1 | 2023-12-20 |  |
-| [Fair Pay Agreements Regulations 2022](../secondary-legislation/pco-drafted/2022/307-fair-pay-agreements-regulations-2022.md) | SL 2022/307 | 1 | 2023-12-20 |  |
+| [Fair Pay Agreements Act 2022](../act/public/2022/58-fair-pay-agreements-act-2022.md) | 2022 No 58 | 4 | 2023-12-20 |  |
+| [Fair Pay Agreements Act Repeal Act 2023](../act/public/2023/65-fair-pay-agreements-act-repeal-act-2023.md) | 2023 No 65 | 2 | 2024-01-18 |  |
+| [Fair Pay Agreements Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/68-fair-pay-agreements-amendment-regulations-2023.md) | SL 2023/68 | 2 | 2023-12-20 |  |
+| [Fair Pay Agreements Regulations 2022](../secondary-legislation/pco-drafted/2022/307-fair-pay-agreements-regulations-2022.md) | SL 2022/307 | 3 | 2023-12-20 |  |
 | [Fair Trading (Gift Card Expiry) Amendment Act 2024](../act/public/2024/35-fair-trading-gift-card-expiry-amendment-act-2024.md) | 2024 No 35 | 1 | 2024-09-16 | yes |
 | [Fair Trading (Infringement Offences) Regulations 2014](../secondary-legislation/pco-drafted/2014/229-fair-trading-infringement-offences-regulations-2014.md) | LI 2014/229 | 2 | 2026-03-16 | yes |
 | [Fair Trading (International Co-operation) Amendment Act 2012](../act/public/2012/86-fair-trading-international-co-operation-amendment-act-2012.md) | 2012 No 86 | 1 | 2012-10-23 | yes |
@@ -815,28 +815,28 @@
 | [Farmers' Mutual Group Act 2007](../act/private/2007/1-farmers-mutual-group-act-2007.md) | 2007 No 1 | 5 | 2021-10-28 | yes |
 | [Farmers' Mutual Group Act 2007 Commencement Order 2008](../secondary-legislation/pco-drafted/2008/12-farmers-mutual-group-act-2007-commencement-order-2008.md) | SR 2008/12 | 1 | 2008-02-18 | yes |
 | [Fast-track Approvals (Waikokowai Wind Farm) Order 2026](../secondary-legislation/pco-drafted/2026/335-fast-track-approvals-waikokowai-wind-farm-order-2026.md) | SL 2026/335 | 1 | 2026-10-27 | yes |
-| [Fencing of Swimming Pools Act 1987](../act/public/1987/178-fencing-of-swimming-pools-act-1987.md) | 1987 No 178 | 1 | 2017-01-01 |  |
-| [Fencing of Swimming Pools Amendment Act 2007](../act/public/2007/57-fencing-of-swimming-pools-amendment-act-2007.md) | 2007 No 57 | 1 | 2017-01-01 |  |
-| [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/329-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) | LI 2014/329 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) | LI 2015/277 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014](../secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) | LI 2014/48 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2014/330 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2011/212 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2013/241 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2014/109 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/278-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2015/278 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2016/116 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](../secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2011/50 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Disclosure) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) | SR 2011/51 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Disclosure) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/331-financial-advisers-disclosure-amendment-regulations-2014.md) | LI 2014/331 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Disclosure) Regulations 2010](../secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) | SR 2010/378 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/52-financial-advisers-fees-amendment-regulations-2011.md) | SR 2011/52 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Fees) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) | SR 2012/76 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/332-financial-advisers-fees-amendment-regulations-2014.md) | LI 2014/332 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Fees) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/280-financial-advisers-fees-amendment-regulations-2015.md) | LI 2015/280 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Fees) Regulations 2010](../secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) | SR 2010/234 | 1 | 2021-03-15 |  |
-| [Financial Advisers (Personalised DIMS) Regulations 2014](../secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) | LI 2014/333 | 1 | 2021-03-15 |  |
-| [Financial Advisers Act 2008](../act/public/2008/91-financial-advisers-act-2008.md) | 2008 No 91 | 1 | 2021-03-15 |  |
+| [Fencing of Swimming Pools Act 1987](../act/public/1987/178-fencing-of-swimming-pools-act-1987.md) | 1987 No 178 | 7 | 2017-01-01 |  |
+| [Fencing of Swimming Pools Amendment Act 2007](../act/public/2007/57-fencing-of-swimming-pools-amendment-act-2007.md) | 2007 No 57 | 2 | 2017-01-01 |  |
+| [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/329-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) | LI 2014/329 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) | LI 2015/277 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014](../secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) | LI 2014/48 | 4 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2014/330 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/212-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2011/212 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2013/241 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/109-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2014/109 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/278-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2015/278 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/116-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | LI 2016/116 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011](../secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) | SR 2011/50 | 9 | 2021-03-15 |  |
+| [Financial Advisers (Disclosure) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/51-financial-advisers-disclosure-amendment-regulations-2011.md) | SR 2011/51 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Disclosure) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/331-financial-advisers-disclosure-amendment-regulations-2014.md) | LI 2014/331 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Disclosure) Regulations 2010](../secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md) | SR 2010/378 | 5 | 2021-03-15 |  |
+| [Financial Advisers (Fees) Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/52-financial-advisers-fees-amendment-regulations-2011.md) | SR 2011/52 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Fees) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/76-financial-advisers-fees-amendment-regulations-2012.md) | SR 2012/76 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Fees) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/332-financial-advisers-fees-amendment-regulations-2014.md) | LI 2014/332 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Fees) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/280-financial-advisers-fees-amendment-regulations-2015.md) | LI 2015/280 | 2 | 2021-03-15 |  |
+| [Financial Advisers (Fees) Regulations 2010](../secondary-legislation/pco-drafted/2010/234-financial-advisers-fees-regulations-2010.md) | SR 2010/234 | 6 | 2021-03-15 |  |
+| [Financial Advisers (Personalised DIMS) Regulations 2014](../secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) | LI 2014/333 | 2 | 2021-03-15 |  |
+| [Financial Advisers Act 2008](../act/public/2008/91-financial-advisers-act-2008.md) | 2008 No 91 | 28 | 2021-03-15 |  |
 | [Financial Markets (Conduct of Institutions) Amendment Act 2022](../act/public/2022/36-financial-markets-conduct-of-institutions-amendment-act-2022.md) | 2022 No 36 | 3 | 2025-03-31 | yes |
 | [Financial Markets (Conduct of Institutions) Amendment Act 2022 Commencement Order 2023](../secondary-legislation/pco-drafted/2023/122-financial-markets-conduct-of-institutions-amendment-act-2022-commencement-order.md) | SL 2023/122 | 1 | 2023-06-06 | yes |
 | [Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019](../act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) | 2019 No 46 | 3 | 2021-03-14 | yes |
@@ -850,7 +850,7 @@
 | [Financial Markets Authority (Levies) Amendment Regulations (No 2) 2020](../secondary-legislation/pco-drafted/2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md) | LI 2020/318 | 1 | 2020-12-14 | yes |
 | [Financial Markets Authority (Levies) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/49-financial-markets-authority-levies-amendment-regulations-2014.md) | LI 2014/49 | 1 | 2014-02-24 | yes |
 | [Financial Markets Authority (Levies) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/143-financial-markets-authority-levies-amendment-regulations-2017.md) | LI 2017/143 | 1 | 2017-06-26 | yes |
-| [Financial Markets Authority (Levies) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/254-financial-markets-authority-levies-amendment-regulations-2019.md) | LI 2019/254 | 1 | 2020-06-26 |  |
+| [Financial Markets Authority (Levies) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/254-financial-markets-authority-levies-amendment-regulations-2019.md) | LI 2019/254 | 2 | 2020-06-26 |  |
 | [Financial Markets Authority (Levies) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/100-financial-markets-authority-levies-amendment-regulations-2020.md) | LI 2020/100 | 1 | 2020-05-25 | yes |
 | [Financial Markets Authority (Levies) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/230-financial-markets-authority-levies-amendment-regulations-2022.md) | SL 2022/230 | 1 | 2022-08-08 | yes |
 | [Financial Markets Authority (Levies) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/280-financial-markets-authority-levies-amendment-regulations-2023.md) | SL 2023/280 | 1 | 2023-10-02 | yes |
@@ -880,15 +880,15 @@
 | [Financial Markets Conduct (Fees) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/124-financial-markets-conduct-fees-amendment-regulations-2023.md) | SL 2023/124 | 1 | 2023-06-06 | yes |
 | [Financial Markets Conduct (Fees) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/178-financial-markets-conduct-fees-amendment-regulations-2026.md) | SL 2026/178 | 1 | 2026-06-22 | yes |
 | [Financial Markets Conduct (Fees) Regulations 2014](../secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) | LI 2014/110 | 15 | 2026-07-01 | yes |
-| [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) | LI 2015/182 | 1 | 2018-09-15 |  |
+| [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) | LI 2015/182 | 2 | 2018-09-15 |  |
 | [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/77-financial-markets-conduct-kiwisaver-amendment-regulations-2017.md) | LI 2017/77 | 1 | 2017-04-18 | yes |
 | [Financial Markets Conduct (Licensing of Administrators of Financial Benchmarks) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/319-financial-markets-conduct-licensing-of-administrators-of-financial-benchmarks.md) | LI 2020/319 | 1 | 2020-12-14 | yes |
 | [Financial Markets Conduct (New Zealand Business Numbers) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md) | LI 2019/171 | 1 | 2019-07-29 | yes |
-| [Financial Markets Conduct (NZX–NXT Market) Regulations 2014](../secondary-legislation/pco-drafted/2014/328-financial-markets-conduct-nzxnxt-market-regulations-2014.md) | LI 2014/328 | 1 | 2022-07-28 |  |
-| [Financial Markets Conduct (Phase 1) Regulations 2014](../secondary-legislation/pco-drafted/2014/50-financial-markets-conduct-phase-1-regulations-2014.md) | LI 2014/50 | 1 | 2014-12-01 |  |
+| [Financial Markets Conduct (NZX–NXT Market) Regulations 2014](../secondary-legislation/pco-drafted/2014/328-financial-markets-conduct-nzxnxt-market-regulations-2014.md) | LI 2014/328 | 2 | 2022-07-28 |  |
+| [Financial Markets Conduct (Phase 1) Regulations 2014](../secondary-legislation/pco-drafted/2014/50-financial-markets-conduct-phase-1-regulations-2014.md) | LI 2014/50 | 2 | 2014-12-01 |  |
 | [Financial Markets Conduct (Regulated Financial Advice Disclosure) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/132-financial-markets-conduct-regulated-financial-advice-disclosure-amendment.md) | LI 2020/132 | 1 | 2020-06-22 | yes |
-| [Financial Markets Conduct (Restricted Schemes) Order 2015](../secondary-legislation/pco-drafted/2015/282-financial-markets-conduct-restricted-schemes-order-2015.md) | LI 2015/282 | 1 | 2016-06-03 |  |
-| [Financial Markets Conduct (Restricted Schemes) Order 2016](../secondary-legislation/pco-drafted/2016/119-financial-markets-conduct-restricted-schemes-order-2016.md) | LI 2016/119 | 1 | 2016-09-02 |  |
+| [Financial Markets Conduct (Restricted Schemes) Order 2015](../secondary-legislation/pco-drafted/2015/282-financial-markets-conduct-restricted-schemes-order-2015.md) | LI 2015/282 | 2 | 2016-06-03 |  |
+| [Financial Markets Conduct (Restricted Schemes) Order 2016](../secondary-legislation/pco-drafted/2016/119-financial-markets-conduct-restricted-schemes-order-2016.md) | LI 2016/119 | 2 | 2016-09-02 |  |
 | [Financial Markets Conduct (Unlisted Market) Regulations 2015](../secondary-legislation/pco-drafted/2015/253-financial-markets-conduct-unlisted-market-regulations-2015.md) | LI 2015/253 | 3 | 2025-03-30 | yes |
 | [Financial Markets Conduct Act 2013](../act/public/2013/69-financial-markets-conduct-act-2013.md) | 2013 No 69 | 39 | 2026-11-02 | yes |
 | [Financial Markets Conduct Amendment Regulations (No 2) 2016](../secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md) | LI 2016/249 | 2 | 2018-09-15 | yes |
@@ -908,14 +908,14 @@
 | [Financial Markets Supervisors Act 2011](../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md) | 2011 No 10 | 7 | 2021-10-28 | yes |
 | [Financial Markets Supervisors Regulations 2014](../secondary-legislation/pco-drafted/2014/335-financial-markets-supervisors-regulations-2014.md) | LI 2014/335 | 1 | 2014-11-03 | yes |
 | [Financial Reporting (Amendments to Other Enactments) Act 2013](../act/public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md) | 2013 No 102 | 3 | 2015-04-01 | yes |
-| [Financial Reporting (Fees and Forms) Regulations 2007](../secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) | SR 2007/109 | 1 | 2014-04-01 |  |
+| [Financial Reporting (Fees and Forms) Regulations 2007](../secondary-legislation/pco-drafted/2007/109-financial-reporting-fees-and-forms-regulations-2007.md) | SR 2007/109 | 3 | 2014-04-01 |  |
 | [Financial Reporting (Inflation Adjustments) Regulations 2021](../secondary-legislation/pco-drafted/2021/307-financial-reporting-inflation-adjustments-regulations-2021.md) | LI 2021/307 | 1 | 2021-10-04 | yes |
 | [Financial Reporting (Levies) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/142-financial-reporting-levies-amendment-regulations-2017.md) | LI 2017/142 | 1 | 2017-06-26 | yes |
-| [Financial Reporting (Levies) Regulations 2012](../secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) | SR 2012/122 | 1 | 2014-04-01 |  |
+| [Financial Reporting (Levies) Regulations 2012](../secondary-legislation/pco-drafted/2012/122-financial-reporting-levies-regulations-2012.md) | SR 2012/122 | 2 | 2014-04-01 |  |
 | [Financial Reporting (Levies) Regulations 2014](../secondary-legislation/pco-drafted/2014/53-financial-reporting-levies-regulations-2014.md) | LI 2014/53 | 2 | 2017-07-01 | yes |
-| [Financial Reporting Act 1993](../act/public/1993/106-financial-reporting-act-1993.md) | 1993 No 106 | 1 | 2014-04-01 |  |
+| [Financial Reporting Act 1993](../act/public/1993/106-financial-reporting-act-1993.md) | 1993 No 106 | 13 | 2014-04-01 |  |
 | [Financial Reporting Act 2013](../act/public/2013/101-financial-reporting-act-2013.md) | 2013 No 101 | 16 | 2026-11-02 | yes |
-| [Financial Reporting Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/284-financial-reporting-act-commencement-order-1995.md) | SR 1995/284 | 1 | 2014-04-01 |  |
+| [Financial Reporting Act Commencement Order 1995](../secondary-legislation/pco-drafted/1995/284-financial-reporting-act-commencement-order-1995.md) | SR 1995/284 | 2 | 2014-04-01 |  |
 | [Financial Reporting Amendment Act (No 2) 1996](../act/public/1996/103-financial-reporting-amendment-act-no-2-1996.md) | 1996 No 103 | 2 | 2007-09-03 | yes |
 | [Financial Reporting Amendment Act (No 2) 1997](../act/public/1997/45-financial-reporting-amendment-act-no-2-1997.md) | 1997 No 45 | 2 | 2007-09-03 | yes |
 | [Financial Reporting Amendment Act 1997](../act/public/1997/17-financial-reporting-amendment-act-1997.md) | 1997 No 17 | 2 | 2007-09-03 | yes |
@@ -926,13 +926,13 @@
 | [Financial Reporting Amendment Act 2011](../act/public/2011/22-financial-reporting-amendment-act-2011.md) | 2011 No 22 | 1 | 2011-05-19 | yes |
 | [Financial Reporting Amendment Act 2014](../act/public/2014/64-financial-reporting-amendment-act-2014.md) | 2014 No 64 | 2 | 2015-07-01 | yes |
 | [Financial Reporting Amendment Act 2014 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/114-financial-reporting-amendment-act-2014-commencement-order-2015.md) | LI 2015/114 | 1 | 2015-05-25 | yes |
-| [Financial Reporting Amendment Order 2007](../secondary-legislation/pco-drafted/2007/137-financial-reporting-amendment-order-2007.md) | SR 2007/137 | 1 | 2014-04-01 |  |
+| [Financial Reporting Amendment Order 2007](../secondary-legislation/pco-drafted/2007/137-financial-reporting-amendment-order-2007.md) | SR 2007/137 | 2 | 2014-04-01 |  |
 | [Financial Reporting Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/117-financial-reporting-amendment-regulations-2016.md) | LI 2016/117 | 1 | 2016-05-30 | yes |
 | [Financial Reporting Legislation Commencement Order 2014](../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md) | LI 2014/52 | 1 | 2014-02-24 | yes |
-| [Financial Reporting Order 1994](../secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md) | SR 1994/134 | 1 | 2014-04-01 |  |
+| [Financial Reporting Order 1994](../secondary-legislation/pco-drafted/1994/134-financial-reporting-order-1994.md) | SR 1994/134 | 3 | 2014-04-01 |  |
 | [Financial Reporting Regulations 2015](../secondary-legislation/pco-drafted/2015/117-financial-reporting-regulations-2015.md) | LI 2015/117 | 2 | 2016-06-30 | yes |
 | [Financial Sector (Climate-related Disclosures and Other Matters) Amendment Act 2021](../act/public/2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md) | 2021 No 39 | 1 | 2021-10-27 | yes |
-| [Financial Service Providers (Appointment of Reserve Scheme) Order 2010](../secondary-legislation/pco-drafted/2010/251-financial-service-providers-appointment-of-reserve-scheme-order-2010.md) | SR 2010/251 | 1 | 2014-07-01 |  |
+| [Financial Service Providers (Appointment of Reserve Scheme) Order 2010](../secondary-legislation/pco-drafted/2010/251-financial-service-providers-appointment-of-reserve-scheme-order-2010.md) | SR 2010/251 | 2 | 2014-07-01 |  |
 | [Financial Service Providers (End of Transitional Period) Order 2021](../secondary-legislation/pco-drafted/2021/282-financial-service-providers-end-of-transitional-period-order-2021.md) | LI 2021/282 | 1 | 2021-09-27 | yes |
 | [Financial Service Providers (Exemptions) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/336-financial-service-providers-exemptions-amendment-regulations-2014.md) | LI 2014/336 | 1 | 2014-11-03 | yes |
 | [Financial Service Providers (Exemptions) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/84-financial-service-providers-exemptions-amendment-regulations-2015.md) | LI 2015/84 | 1 | 2015-05-04 | yes |
@@ -950,19 +950,19 @@
 | [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/202-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | LI 2014/202 | 1 | 2014-06-23 | yes |
 | [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2015](../act/public/2015/102-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | 2015 No 102 | 1 | 2015-11-06 | yes |
 | [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2026](../act/public/2026/30-financial-service-providers-registration-and-dispute-resolution-amendment-act.md) | 2026 No 30 | 2 | 2026-06-05 | yes |
-| [Financial Service Providers (Registration) Amendment Regulations (No 2) 2019](../secondary-legislation/pco-drafted/2019/255-financial-service-providers-registration-amendment-regulations-no-2-2019.md) | LI 2019/255 | 1 | 2021-03-15 |  |
-| [Financial Service Providers (Registration) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) | SR 2012/123 | 1 | 2021-03-15 |  |
-| [Financial Service Providers (Registration) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/337-financial-service-providers-registration-amendment-regulations-2014.md) | LI 2014/337 | 1 | 2021-03-15 |  |
-| [Financial Service Providers (Registration) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) | LI 2017/288 | 1 | 2021-03-15 |  |
-| [Financial Service Providers (Registration) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/170-financial-service-providers-registration-amendment-regulations-2019.md) | LI 2019/170 | 1 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Amendment Regulations (No 2) 2019](../secondary-legislation/pco-drafted/2019/255-financial-service-providers-registration-amendment-regulations-no-2-2019.md) | LI 2019/255 | 2 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) | SR 2012/123 | 2 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/337-financial-service-providers-registration-amendment-regulations-2014.md) | LI 2014/337 | 2 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/288-financial-service-providers-registration-amendment-regulations-2017.md) | LI 2017/288 | 2 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/170-financial-service-providers-registration-amendment-regulations-2019.md) | LI 2019/170 | 2 | 2021-03-15 |  |
 | [Financial Service Providers (Registration) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/89-financial-service-providers-registration-amendment-regulations-2021.md) | LI 2021/89 | 1 | 2021-04-19 | yes |
-| [Financial Service Providers (Registration) Regulations 2010](../secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) | SR 2010/235 | 1 | 2021-03-15 |  |
+| [Financial Service Providers (Registration) Regulations 2010](../secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) | SR 2010/235 | 7 | 2021-03-15 |  |
 | [Financial Service Providers (Registration) Regulations 2020](../secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md) | LI 2020/316 | 4 | 2026-07-01 | yes |
 | [Financial Service Providers (Rules for Approved Dispute Resolution Schemes) Regulations 2024](../secondary-legislation/pco-drafted/2024/31-financial-service-providers-rules-for-approved-dispute-resolution-schemes.md) | SL 2024/31 | 1 | 2024-03-25 | yes |
-| [Financial Service Providers and Financial Advisers Transitional Regulations 2010](../secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) | SR 2010/233 | 1 | 2013-07-01 |  |
+| [Financial Service Providers and Financial Advisers Transitional Regulations 2010](../secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) | SR 2010/233 | 4 | 2013-07-01 |  |
 | [Financial Services Legislation Amendment Act 2019](../act/public/2019/8-financial-services-legislation-amendment-act-2019.md) | 2019 No 8 | 5 | 2021-03-15 | yes |
 | [Financial Services Legislation Amendment Act Commencement Order (No 2) 2019](../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md) | LI 2019/283 | 1 | 2019-11-25 | yes |
-| [Financial Services Legislation Amendment Act Commencement Order 2019](../secondary-legislation/pco-drafted/2019/252-financial-services-legislation-amendment-act-commencement-order-2019.md) | LI 2019/252 | 1 | 2020-05-16 |  |
+| [Financial Services Legislation Amendment Act Commencement Order 2019](../secondary-legislation/pco-drafted/2019/252-financial-services-legislation-amendment-act-commencement-order-2019.md) | LI 2019/252 | 2 | 2020-05-16 |  |
 | [Financial Services Legislation Amendment Act Commencement Order 2020](../secondary-legislation/pco-drafted/2020/131-financial-services-legislation-amendment-act-commencement-order-2020.md) | LI 2020/131 | 1 | 2020-06-22 | yes |
 | [Framework for the Accredited Employers Programme](../secondary-legislation/pco-drafted/2000/111-framework-for-the-accredited-employers-programme-2000.md) | SR 2000/111 | 3 | 2025-04-01 | yes |
 | [Framework for the Accredited Employers Programme Amendment 2024](../secondary-legislation/pco-drafted/2024/22-framework-for-the-accredited-employers-programme-amendment-2024.md) | SL 2024/22 | 1 | 2024-03-19 | yes |
@@ -991,26 +991,26 @@
 | [Fuel Industry Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/432-fuel-industry-amendment-regulations-2021.md) | SL 2021/432 | 1 | 2021-12-20 | yes |
 | [Fuel Industry Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/86-fuel-industry-amendment-regulations-2022.md) | SL 2022/86 | 1 | 2022-03-30 | yes |
 | [Fuel Industry Regulations 2021](../secondary-legislation/pco-drafted/2021/174-fuel-industry-regulations-2021.md) | LI 2021/174 | 7 | 2026-11-01 | yes |
-| [Futures Industry (Client Funds) Regulations 1990](../secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) | SR 1990/227 | 1 | 2014-12-01 |  |
+| [Futures Industry (Client Funds) Regulations 1990](../secondary-legislation/pco-drafted/1990/227-futures-industry-client-funds-regulations-1990.md) | SR 1990/227 | 5 | 2014-12-01 |  |
 | [Gas (Approval of Industry Body) Order 2004](../secondary-legislation/pco-drafted/2004/476-gas-approval-of-industry-body-order-2004.md) | SR 2004/476 | 1 | 2004-12-24 | yes |
 | [Gas (Dispute Resolution Scheme Membership) Class Exemption Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/243-gas-dispute-resolution-scheme-membership-class-exemption-amendment-regulations.md) | LI 2017/243 | 1 | 2017-08-14 | yes |
 | [Gas (Dispute Resolution Scheme Membership) Class Exemption Regulations 2014](../secondary-legislation/pco-drafted/2014/230-gas-dispute-resolution-scheme-membership-class-exemption-regulations-2014.md) | LI 2014/230 | 2 | 2017-12-01 | yes |
 | [Gas (Information Disclosure and Penalties) Amendment Act 2021](../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md) | 2021 No 30 | 1 | 2021-07-12 | yes |
-| [Gas (Information Disclosure) Regulations 1997](../secondary-legislation/pco-drafted/1997/127-gas-information-disclosure-regulations-1997.md) | SR 1997/127 | 1 | 2014-07-24 |  |
-| [Gas (Information Disclosure) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/203-gas-information-disclosure-regulations-revocation-order-2014.md) | LI 2014/203 | 1 | 2015-03-30 |  |
-| [Gas (Levy of Industry Participants) Regulations 2012](../secondary-legislation/pco-drafted/2012/152-gas-levy-of-industry-participants-regulations-2012.md) | SR 2012/152 | 1 | 2013-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2013](../secondary-legislation/pco-drafted/2013/207-gas-levy-of-industry-participants-regulations-2013.md) | SR 2013/207 | 1 | 2015-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2014](../secondary-legislation/pco-drafted/2014/204-gas-levy-of-industry-participants-regulations-2014.md) | LI 2014/204 | 1 | 2016-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2015](../secondary-legislation/pco-drafted/2015/85-gas-levy-of-industry-participants-regulations-2015.md) | LI 2015/85 | 1 | 2017-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2016](../secondary-legislation/pco-drafted/2016/91-gas-levy-of-industry-participants-regulations-2016.md) | LI 2016/91 | 1 | 2018-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2017](../secondary-legislation/pco-drafted/2017/98-gas-levy-of-industry-participants-regulations-2017.md) | LI 2017/98 | 1 | 2019-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2018](../secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md) | LI 2018/75 | 1 | 2020-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2019](../secondary-legislation/pco-drafted/2019/113-gas-levy-of-industry-participants-regulations-2019.md) | LI 2019/113 | 1 | 2021-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2020](../secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) | LI 2020/90 | 1 | 2022-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2021](../secondary-legislation/pco-drafted/2021/119-gas-levy-of-industry-participants-regulations-2021.md) | LI 2021/119 | 1 | 2023-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2022](../secondary-legislation/pco-drafted/2022/138-gas-levy-of-industry-participants-regulations-2022.md) | SL 2022/138 | 1 | 2024-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2023](../secondary-legislation/pco-drafted/2023/92-gas-levy-of-industry-participants-regulations-2023.md) | SL 2023/92 | 1 | 2025-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2024](../secondary-legislation/pco-drafted/2024/64-gas-levy-of-industry-participants-regulations-2024.md) | SL 2024/64 | 1 | 2026-07-01 |  |
+| [Gas (Information Disclosure) Regulations 1997](../secondary-legislation/pco-drafted/1997/127-gas-information-disclosure-regulations-1997.md) | SR 1997/127 | 2 | 2014-07-24 |  |
+| [Gas (Information Disclosure) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/203-gas-information-disclosure-regulations-revocation-order-2014.md) | LI 2014/203 | 2 | 2015-03-30 |  |
+| [Gas (Levy of Industry Participants) Regulations 2012](../secondary-legislation/pco-drafted/2012/152-gas-levy-of-industry-participants-regulations-2012.md) | SR 2012/152 | 2 | 2013-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2013](../secondary-legislation/pco-drafted/2013/207-gas-levy-of-industry-participants-regulations-2013.md) | SR 2013/207 | 2 | 2015-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2014](../secondary-legislation/pco-drafted/2014/204-gas-levy-of-industry-participants-regulations-2014.md) | LI 2014/204 | 2 | 2016-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2015](../secondary-legislation/pco-drafted/2015/85-gas-levy-of-industry-participants-regulations-2015.md) | LI 2015/85 | 2 | 2017-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2016](../secondary-legislation/pco-drafted/2016/91-gas-levy-of-industry-participants-regulations-2016.md) | LI 2016/91 | 2 | 2018-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2017](../secondary-legislation/pco-drafted/2017/98-gas-levy-of-industry-participants-regulations-2017.md) | LI 2017/98 | 2 | 2019-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2018](../secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md) | LI 2018/75 | 2 | 2020-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2019](../secondary-legislation/pco-drafted/2019/113-gas-levy-of-industry-participants-regulations-2019.md) | LI 2019/113 | 2 | 2021-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2020](../secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) | LI 2020/90 | 2 | 2022-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2021](../secondary-legislation/pco-drafted/2021/119-gas-levy-of-industry-participants-regulations-2021.md) | LI 2021/119 | 2 | 2023-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2022](../secondary-legislation/pco-drafted/2022/138-gas-levy-of-industry-participants-regulations-2022.md) | SL 2022/138 | 2 | 2024-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2023](../secondary-legislation/pco-drafted/2023/92-gas-levy-of-industry-participants-regulations-2023.md) | SL 2023/92 | 2 | 2025-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2024](../secondary-legislation/pco-drafted/2024/64-gas-levy-of-industry-participants-regulations-2024.md) | SL 2024/64 | 2 | 2026-07-01 |  |
 | [Gas (Levy of Industry Participants) Regulations 2025](../secondary-legislation/pco-drafted/2025/88-gas-levy-of-industry-participants-regulations-2025.md) | SL 2025/88 | 1 | 2025-05-19 | yes |
 | [Gas (Levy of Industry Participants) Regulations 2026](../secondary-legislation/pco-drafted/2026/97-gas-levy-of-industry-participants-regulations-2026.md) | SL 2026/97 | 1 | 2026-05-18 | yes |
 | [Gas (Market Transparency) Amendment Act 2026](../act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | 2026 No 28 | 2 | 2026-06-05 | yes |
@@ -1046,15 +1046,15 @@
 | [Gas Operator (Rockgas Limited) Order 1996](../secondary-legislation/pco-drafted/1996/60-gas-operator-rockgas-limited-order-1996.md) | SR 1996/60 | 1 | 1996-04-05 | yes |
 | [Gas Operator (Southpark Utilities Limited) Order 2002](../secondary-legislation/pco-drafted/2002/10-gas-operator-southpark-utilities-limited-order-2002.md) | SR 2002/10 | 1 | 2002-02-08 | yes |
 | [Gas Operator (UnitedNetworks Limited) Order 2000](../secondary-legislation/pco-drafted/2000/253-gas-operator-unitednetworks-limited-order-2000.md) | SR 2000/253 | 1 | 2000-12-01 | yes |
-| [General Agreement on Tariffs and Trade Act Repeal Act 1994](../act/public/1994/132-general-agreement-on-tariffs-and-trade-act-repeal-act-1994.md) | 1994 No 132 | 1 | 1995-01-01 | yes |
+| [General Agreement on Tariffs and Trade Act Repeal Act 1994](../act/public/1994/132-general-agreement-on-tariffs-and-trade-act-repeal-act-1994.md) | 1994 No 132 | 2 | 1995-01-01 | yes |
 | [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md) | LI 2017/145 | 1 | 2017-06-26 | yes |
 | [Geographical Indications (Wine and Spirits) Registration Amendment Act 2016](../act/public/2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md) | 2016 No 91 | 1 | 2016-11-25 | yes |
-| [Geographical Indications (Wine and Spirits) Registration Regulations 2017](../secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) | LI 2017/146 | 1 | 2024-05-01 |  |
+| [Geographical Indications (Wine and Spirits) Registration Regulations 2017](../secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) | LI 2017/146 | 4 | 2024-05-01 |  |
 | [Geographical Indications Act 1994 Repeal Order 2008](../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md) | SR 2008/64 | 1 | 2008-03-10 | yes |
 | [Geographical Indications Registration Act 2006](../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) | 2006 No 60 | 12 | 2024-05-01 | yes |
 | [Geographical Indications Registration Regulations 2024](../secondary-legislation/pco-drafted/2024/46-geographical-indications-registration-regulations-2024.md) | SL 2024/46 | 1 | 2024-04-15 | yes |
 | [Geothermal Energy Regulations 1961](../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md) | SR 1961/124 | 3 | 2013-12-16 | yes |
-| [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/220-grocery-industry-competition-grocery-supply-code-amendment-regulations-2023.md) | SL 2023/220 | 1 | 2026-05-01 |  |
+| [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/220-grocery-industry-competition-grocery-supply-code-amendment-regulations-2023.md) | SL 2023/220 | 2 | 2026-05-01 |  |
 | [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/58-grocery-industry-competition-grocery-supply-code-amendment-regulations-2026.md) | SL 2026/58 | 1 | 2026-03-30 | yes |
 | [Grocery Industry Competition Act 2023](../act/public/2023/31-grocery-industry-competition-act-2023.md) | 2023 No 31 | 2 | 2023-09-28 | yes |
 | [Grocery Industry Competition Act Commencement Order 2023](../secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md) | SL 2023/219 | 1 | 2023-08-28 | yes |
@@ -1087,36 +1087,36 @@
 | [Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016](../secondary-legislation/pco-drafted/2016/16-health-and-safety-at-work-worker-engagement-participation-and-representation.md) | LI 2016/16 | 3 | 2023-06-13 | yes |
 | [Health and Safety at Work Act 2015](../act/public/2015/70-health-and-safety-at-work-act-2015.md) | 2015 No 70 | 21 | 2025-04-05 | yes |
 | [Health and Safety at Work Amendment Act 2026](../act/public/2026/38-health-and-safety-at-work-amendment-act-2026.md) | 2026 No 38 | 1 | 2026-07-09 | yes |
-| [Health and Safety in Employment (Adventure Activities) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/343-health-and-safety-in-employment-adventure-activities-amendment-regulations-2012.md) | SR 2012/343 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Adventure Activities) Regulations 2011](../secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) | SR 2011/367 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Asbestos) Regulations 1998](../secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) | SR 1998/443 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Mining Administration) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/258-health-and-safety-in-employment-mining-administration-amendment-regulations-2003.md) | SR 2003/258 | 1 | 2013-12-16 |  |
-| [Health and Safety in Employment (Mining Administration) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) | SR 2010/464 | 1 | 2013-12-16 |  |
-| [Health and Safety in Employment (Mining Administration) Regulations 1996](../secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) | SR 1996/220 | 1 | 2013-12-16 |  |
-| [Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) | LI 2015/292 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](../secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) | SR 2013/483 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Mining—Underground) Regulations 1999](../secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) | SR 1999/331 | 1 | 2013-12-16 |  |
-| [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999](../secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) | SR 1999/349 | 1 | 2013-06-30 |  |
-| [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013](../secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) | SR 2013/208 | 1 | 2016-04-04 |  |
+| [Health and Safety in Employment (Adventure Activities) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/343-health-and-safety-in-employment-adventure-activities-amendment-regulations-2012.md) | SR 2012/343 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment (Adventure Activities) Regulations 2011](../secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) | SR 2011/367 | 4 | 2016-04-04 |  |
+| [Health and Safety in Employment (Asbestos) Regulations 1998](../secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) | SR 1998/443 | 5 | 2016-04-04 |  |
+| [Health and Safety in Employment (Mining Administration) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/258-health-and-safety-in-employment-mining-administration-amendment-regulations-2003.md) | SR 2003/258 | 2 | 2013-12-16 |  |
+| [Health and Safety in Employment (Mining Administration) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/464-health-and-safety-in-employment-mining-administration-amendment-regulations-2010.md) | SR 2010/464 | 2 | 2013-12-16 |  |
+| [Health and Safety in Employment (Mining Administration) Regulations 1996](../secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) | SR 1996/220 | 4 | 2013-12-16 |  |
+| [Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) | LI 2015/292 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](../secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) | SR 2013/483 | 4 | 2016-04-04 |  |
+| [Health and Safety in Employment (Mining—Underground) Regulations 1999](../secondary-legislation/pco-drafted/1999/331-health-and-safety-in-employment-miningunderground-regulations-1999.md) | SR 1999/331 | 3 | 2013-12-16 |  |
+| [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 1999](../secondary-legislation/pco-drafted/1999/349-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) | SR 1999/349 | 2 | 2013-06-30 |  |
+| [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013](../secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) | SR 2013/208 | 4 | 2016-04-04 |  |
 | [Health and Safety in Employment (Pipelines) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/95-health-and-safety-in-employment-pipelines-amendment-regulations-2023.md) | SL 2023/95 | 1 | 2023-05-22 | yes |
 | [Health and Safety in Employment (Pipelines) Regulations 1999](../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) | SR 1999/350 | 6 | 2023-06-22 | yes |
-| [Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) | SR 2006/262 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Prescribed Matters) Regulations 2003](../secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) | SR 2003/90 | 1 | 2016-04-04 |  |
+| [Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) | SR 2006/262 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment (Prescribed Matters) Regulations 2003](../secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) | SR 2003/90 | 3 | 2016-04-04 |  |
 | [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) | SR 2008/314 | 1 | 2008-09-15 | yes |
 | [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/223-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) | LI 2017/223 | 1 | 2017-08-14 | yes |
 | [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) | SR 1999/128 | 7 | 2017-12-01 | yes |
-| [Health and Safety in Employment (Rates of Funding Levy) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/48-health-and-safety-in-employment-rates-of-funding-levy-amendment-regulations-1999.md) | SR 1999/48 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Rates of Funding Levy) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/57-health-and-safety-in-employment-rates-of-funding-levy-amendment-regulations-2014.md) | LI 2014/57 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment (Rates of Funding Levy) Regulations 1994](../secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) | SR 1994/49 | 1 | 2016-04-04 |  |
+| [Health and Safety in Employment (Rates of Funding Levy) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/48-health-and-safety-in-employment-rates-of-funding-levy-amendment-regulations-1999.md) | SR 1999/48 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment (Rates of Funding Levy) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/57-health-and-safety-in-employment-rates-of-funding-levy-amendment-regulations-2014.md) | LI 2014/57 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment (Rates of Funding Levy) Regulations 1994](../secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) | SR 1994/49 | 3 | 2016-04-04 |  |
 | [Health and Safety in Employment (Scaffolding) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/200-health-and-safety-in-employment-scaffolding-amendment-regulations-2025.md) | SL 2025/200 | 1 | 2025-09-15 | yes |
-| [Health and Safety in Employment (Tunnelling Operations—Excluded Operations) Order 2013](../secondary-legislation/pco-drafted/2013/484-health-and-safety-in-employment-tunnelling-operationsexcluded-operations-order.md) | SR 2013/484 | 1 | 2017-05-15 |  |
-| [Health and Safety in Employment Act 1992](../act/public/1992/96-health-and-safety-in-employment-act-1992.md) | 1992 No 96 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 1998](../act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | 1998 No 3 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 2002](../act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) | 2002 No 86 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 2004](../act/public/2004/87-health-and-safety-in-employment-amendment-act-2004.md) | 2004 No 87 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 2006](../act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) | 2006 No 72 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 2010](../act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) | 2010 No 135 | 1 | 2016-04-04 |  |
-| [Health and Safety in Employment Amendment Act 2013](../act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) | 2013 No 95 | 1 | 2016-04-04 |  |
+| [Health and Safety in Employment (Tunnelling Operations—Excluded Operations) Order 2013](../secondary-legislation/pco-drafted/2013/484-health-and-safety-in-employment-tunnelling-operationsexcluded-operations-order.md) | SR 2013/484 | 2 | 2017-05-15 |  |
+| [Health and Safety in Employment Act 1992](../act/public/1992/96-health-and-safety-in-employment-act-1992.md) | 1992 No 96 | 11 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 1998](../act/public/1998/3-health-and-safety-in-employment-amendment-act-1998.md) | 1998 No 3 | 3 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 2002](../act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) | 2002 No 86 | 3 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 2004](../act/public/2004/87-health-and-safety-in-employment-amendment-act-2004.md) | 2004 No 87 | 3 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 2006](../act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) | 2006 No 72 | 3 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 2010](../act/public/2010/135-health-and-safety-in-employment-amendment-act-2010.md) | 2010 No 135 | 2 | 2016-04-04 |  |
+| [Health and Safety in Employment Amendment Act 2013](../act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) | 2013 No 95 | 2 | 2016-04-04 |  |
 | [Health and Safety in Employment Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/257-health-and-safety-in-employment-amendment-regulations-2003.md) | SR 2003/257 | 1 | 2007-09-03 | yes |
 | [Health and Safety in Employment Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/376-health-and-safety-in-employment-amendment-regulations-2008.md) | SR 2008/376 | 1 | 2008-10-06 | yes |
 | [Health and Safety in Employment Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/64-health-and-safety-in-employment-amendment-regulations-2017.md) | LI 2017/64 | 1 | 2017-04-10 | yes |
@@ -1128,9 +1128,9 @@
 | [Heavy Engineering Research Levy Amendment Act 1996](../act/public/1996/128-heavy-engineering-research-levy-amendment-act-1996.md) | 1996 No 128 | 2 | 2007-09-03 | yes |
 | [Heavy Engineering Research Levy Amendment Act 2012](../act/public/2012/104-heavy-engineering-research-levy-amendment-act-2012.md) | 2012 No 104 | 1 | 2012-12-11 | yes |
 | [Heavy Engineering Research Levy Amendment Act 2015](../act/public/2015/15-heavy-engineering-research-levy-amendment-act-2015.md) | 2015 No 15 | 1 | 2015-03-25 | yes |
-| [Heavy Engineering Research Levy Notice 2003](../secondary-legislation/pco-drafted/2003/6-heavy-engineering-research-levy-notice-2003.md) | SR 2003/6 | 1 | 2013-07-01 |  |
-| [Heavy Engineering Research Levy Notice 2013](../secondary-legislation/pco-drafted/2013/227-heavy-engineering-research-levy-notice-2013.md) | SR 2013/227 | 1 | 2019-02-01 |  |
-| [Heavy Engineering Research Levy Notice 2018](../secondary-legislation/pco-drafted/2018/278-heavy-engineering-research-levy-notice-2018.md) | LI 2018/278 | 1 | 2023-12-11 |  |
+| [Heavy Engineering Research Levy Notice 2003](../secondary-legislation/pco-drafted/2003/6-heavy-engineering-research-levy-notice-2003.md) | SR 2003/6 | 2 | 2013-07-01 |  |
+| [Heavy Engineering Research Levy Notice 2013](../secondary-legislation/pco-drafted/2013/227-heavy-engineering-research-levy-notice-2013.md) | SR 2013/227 | 2 | 2019-02-01 |  |
+| [Heavy Engineering Research Levy Notice 2018](../secondary-legislation/pco-drafted/2018/278-heavy-engineering-research-levy-notice-2018.md) | LI 2018/278 | 2 | 2023-12-11 |  |
 | [Heavy Engineering Research Levy Notice 2023](../secondary-legislation/pco-drafted/2023/267-heavy-engineering-research-levy-notice-2023.md) | SL 2023/267 | 1 | 2023-09-18 | yes |
 | [Higher Salaries Commission (Jurisdiction) Order (No 3) 1987](../secondary-legislation/pco-drafted/1987/313-higher-salaries-commission-jurisdiction-order-no-3-1987.md) | SR 1987/313 | 1 | 1987-10-08 | yes |
 | [Higher Salaries Commission (Jurisdiction) Order 1988](../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md) | SR 1988/78 | 1 | 1988-04-21 | yes |
@@ -1148,50 +1148,50 @@
 | [Holidays Amendment Act 2004](../act/public/2004/85-holidays-amendment-act-2004.md) | 2004 No 85 | 2 | 2007-09-03 | yes |
 | [Holidays Amendment Act 2010](../act/public/2010/126-holidays-amendment-act-2010.md) | 2010 No 126 | 1 | 2010-11-29 | yes |
 | [Holidays Amendment Act 2016](../act/public/2016/10-holidays-amendment-act-2016.md) | 2016 No 10 | 2 | 2017-03-01 | yes |
-| [Housing Accords and Special Housing Areas (Auckland) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/492-housing-accords-and-special-housing-areas-auckland-amendment-order-2013.md) | SR 2013/492 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) | LI 2014/219 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland) Order 2013](../secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) | SR 2013/446 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New August 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/192-housing-accords-and-special-housing-areas-aucklandnew-august-2015-areas-order.md) | LI 2015/192 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New December 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/305-housing-accords-and-special-housing-areas-aucklandnew-december-2015-areas-order.md) | LI 2015/305 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New February 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/5-housing-accords-and-special-housing-areas-aucklandnew-february-2016-areas-order.md) | LI 2016/5 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New January 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/10-housing-accords-and-special-housing-areas-aucklandnew-january-2015-areas-order.md) | LI 2015/10 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New June 2015 Area) Order 2015](../secondary-legislation/pco-drafted/2015/165-housing-accords-and-special-housing-areas-aucklandnew-june-2015-area-order-2015.md) | LI 2015/165 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New May 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/92-housing-accords-and-special-housing-areas-aucklandnew-may-2016-areas-order-2016.md) | LI 2016/92 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New October 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/249-housing-accords-and-special-housing-areas-aucklandnew-october-2015-areas-order.md) | LI 2015/249 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Auckland—New September 2014 Areas) Order 2014](../secondary-legislation/pco-drafted/2014/318-housing-accords-and-special-housing-areas-aucklandnew-september-2014-areas.md) | LI 2014/318 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Nelson) Order 2016](../secondary-legislation/pco-drafted/2016/6-housing-accords-and-special-housing-areas-nelson-order-2016.md) | LI 2016/6 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Nelson—New July 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/171-housing-accords-and-special-housing-areas-nelsonnew-july-2016-areas-order-2016.md) | LI 2016/171 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Nelson—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/95-housing-accords-and-special-housing-areas-nelsonnew-may-2016-area-order-2016.md) | LI 2016/95 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Queenstown) Order 2015](../secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md) | LI 2015/136 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Queenstown—New July 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/160-housing-accords-and-special-housing-areas-queenstownnew-july-2016-area-order.md) | LI 2016/160 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Queenstown—New June 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/142-housing-accords-and-special-housing-areas-queenstownnew-june-2016-areas-order.md) | LI 2016/142 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Queenstown—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/96-housing-accords-and-special-housing-areas-queenstownnew-may-2016-area-order-2016.md) | LI 2016/96 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014](../secondary-legislation/pco-drafted/2014/388-housing-accords-and-special-housing-areas-schedule-1-order-no-2-2014.md) | LI 2014/388 | 1 | 2021-09-17 |  |
-| [Housing Accords and Special Housing Areas (Schedule 1) Order 2013](../secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) | SR 2013/493 | 1 | 2021-09-17 |  |
-| [Housing Accords and Special Housing Areas (Schedule 1) Order 2014](../secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) | LI 2014/190 | 1 | 2021-09-17 |  |
-| [Housing Accords and Special Housing Areas (Schedule 1) Order 2017](../secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | LI 2017/257 | 1 | 2021-09-17 |  |
-| [Housing Accords and Special Housing Areas (Selwyn District) Order 2016](../secondary-legislation/pco-drafted/2016/7-housing-accords-and-special-housing-areas-selwyn-district-order-2016.md) | LI 2016/7 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga City) Order 2015](../secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) | LI 2015/11 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga—New February 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/8-housing-accords-and-special-housing-areas-tauranganew-february-2016-area-order.md) | LI 2016/8 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga—New June 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/163-housing-accords-and-special-housing-areas-tauranganew-june-2015-areas-order-2015.md) | LI 2015/163 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga—New March 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/66-housing-accords-and-special-housing-areas-tauranganew-march-2016-area-order-2016.md) | LI 2016/66 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) | LI 2016/93 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Tauranga—New October 2015 Area) Order 2015](../secondary-legislation/pco-drafted/2015/250-housing-accords-and-special-housing-areas-tauranganew-october-2015-area-order.md) | LI 2015/250 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Wellington) Order 2014](../secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md) | LI 2014/349 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Wellington—New December 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/306-housing-accords-and-special-housing-areas-wellingtonnew-december-2015-areas.md) | LI 2015/306 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) | LI 2015/164 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Wellington—New March 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/65-housing-accords-and-special-housing-areas-wellingtonnew-march-2016-area-order.md) | LI 2016/65 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Wellington—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/94-housing-accords-and-special-housing-areas-wellingtonnew-may-2016-area-order-2016.md) | LI 2016/94 | 1 | 2017-10-01 |  |
-| [Housing Accords and Special Housing Areas (Western Bay of Plenty District) Order 2015](../secondary-legislation/pco-drafted/2015/49-housing-accords-and-special-housing-areas-western-bay-of-plenty-district-order.md) | LI 2015/49 | 1 | 2017-03-03 |  |
-| [Housing Accords and Special Housing Areas Orders Revocation Order 2017](../secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) | LI 2017/240 | 1 | 2017-12-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/492-housing-accords-and-special-housing-areas-auckland-amendment-order-2013.md) | SR 2013/492 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland) Amendment Order 2014](../secondary-legislation/pco-drafted/2014/219-housing-accords-and-special-housing-areas-auckland-amendment-order-2014.md) | LI 2014/219 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland) Order 2013](../secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md) | SR 2013/446 | 4 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New August 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/192-housing-accords-and-special-housing-areas-aucklandnew-august-2015-areas-order.md) | LI 2015/192 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New December 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/305-housing-accords-and-special-housing-areas-aucklandnew-december-2015-areas-order.md) | LI 2015/305 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New February 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/5-housing-accords-and-special-housing-areas-aucklandnew-february-2016-areas-order.md) | LI 2016/5 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New January 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/10-housing-accords-and-special-housing-areas-aucklandnew-january-2015-areas-order.md) | LI 2015/10 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New June 2015 Area) Order 2015](../secondary-legislation/pco-drafted/2015/165-housing-accords-and-special-housing-areas-aucklandnew-june-2015-area-order-2015.md) | LI 2015/165 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New May 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/92-housing-accords-and-special-housing-areas-aucklandnew-may-2016-areas-order-2016.md) | LI 2016/92 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New October 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/249-housing-accords-and-special-housing-areas-aucklandnew-october-2015-areas-order.md) | LI 2015/249 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Auckland—New September 2014 Areas) Order 2014](../secondary-legislation/pco-drafted/2014/318-housing-accords-and-special-housing-areas-aucklandnew-september-2014-areas.md) | LI 2014/318 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Nelson) Order 2016](../secondary-legislation/pco-drafted/2016/6-housing-accords-and-special-housing-areas-nelson-order-2016.md) | LI 2016/6 | 3 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Nelson—New July 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/171-housing-accords-and-special-housing-areas-nelsonnew-july-2016-areas-order-2016.md) | LI 2016/171 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Nelson—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/95-housing-accords-and-special-housing-areas-nelsonnew-may-2016-area-order-2016.md) | LI 2016/95 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Queenstown) Order 2015](../secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md) | LI 2015/136 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Queenstown—New July 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/160-housing-accords-and-special-housing-areas-queenstownnew-july-2016-area-order.md) | LI 2016/160 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Queenstown—New June 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/142-housing-accords-and-special-housing-areas-queenstownnew-june-2016-areas-order.md) | LI 2016/142 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Queenstown—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/96-housing-accords-and-special-housing-areas-queenstownnew-may-2016-area-order-2016.md) | LI 2016/96 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014](../secondary-legislation/pco-drafted/2014/388-housing-accords-and-special-housing-areas-schedule-1-order-no-2-2014.md) | LI 2014/388 | 2 | 2021-09-17 |  |
+| [Housing Accords and Special Housing Areas (Schedule 1) Order 2013](../secondary-legislation/pco-drafted/2013/493-housing-accords-and-special-housing-areas-schedule-1-order-2013.md) | SR 2013/493 | 2 | 2021-09-17 |  |
+| [Housing Accords and Special Housing Areas (Schedule 1) Order 2014](../secondary-legislation/pco-drafted/2014/190-housing-accords-and-special-housing-areas-schedule-1-order-2014.md) | LI 2014/190 | 2 | 2021-09-17 |  |
+| [Housing Accords and Special Housing Areas (Schedule 1) Order 2017](../secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) | LI 2017/257 | 2 | 2021-09-17 |  |
+| [Housing Accords and Special Housing Areas (Selwyn District) Order 2016](../secondary-legislation/pco-drafted/2016/7-housing-accords-and-special-housing-areas-selwyn-district-order-2016.md) | LI 2016/7 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga City) Order 2015](../secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) | LI 2015/11 | 3 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga—New February 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/8-housing-accords-and-special-housing-areas-tauranganew-february-2016-area-order.md) | LI 2016/8 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga—New June 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/163-housing-accords-and-special-housing-areas-tauranganew-june-2015-areas-order-2015.md) | LI 2015/163 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga—New March 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/66-housing-accords-and-special-housing-areas-tauranganew-march-2016-area-order-2016.md) | LI 2016/66 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016](../secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) | LI 2016/93 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Tauranga—New October 2015 Area) Order 2015](../secondary-legislation/pco-drafted/2015/250-housing-accords-and-special-housing-areas-tauranganew-october-2015-area-order.md) | LI 2015/250 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Wellington) Order 2014](../secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md) | LI 2014/349 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Wellington—New December 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/306-housing-accords-and-special-housing-areas-wellingtonnew-december-2015-areas.md) | LI 2015/306 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](../secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md) | LI 2015/164 | 3 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Wellington—New March 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/65-housing-accords-and-special-housing-areas-wellingtonnew-march-2016-area-order.md) | LI 2016/65 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Wellington—New May 2016 Area) Order 2016](../secondary-legislation/pco-drafted/2016/94-housing-accords-and-special-housing-areas-wellingtonnew-may-2016-area-order-2016.md) | LI 2016/94 | 2 | 2017-10-01 |  |
+| [Housing Accords and Special Housing Areas (Western Bay of Plenty District) Order 2015](../secondary-legislation/pco-drafted/2015/49-housing-accords-and-special-housing-areas-western-bay-of-plenty-district-order.md) | LI 2015/49 | 2 | 2017-03-03 |  |
+| [Housing Accords and Special Housing Areas Orders Revocation Order 2017](../secondary-legislation/pco-drafted/2017/240-housing-accords-and-special-housing-areas-orders-revocation-order-2017.md) | LI 2017/240 | 2 | 2017-12-01 |  |
 | [Housing Corporation Act Commencement Order 1974](../secondary-legislation/pco-drafted/1974/245-housing-corporation-act-commencement-order-1974.md) | SR 1974/245 | 1 | 2007-09-03 | yes |
 | [Housing Improvement Regulations 1947](../secondary-legislation/pco-drafted/1947/200-housing-improvement-regulations-1947.md) | SR 1947/200 | 4 | 2025-09-25 | yes |
-| [Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2013](../secondary-legislation/pco-drafted/2013/476-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) | SR 2013/476 | 1 | 2018-10-01 |  |
+| [Housing Restructuring and Tenancy Matters (Appointment of Agency and Regulatory Authority) Order 2013](../secondary-legislation/pco-drafted/2013/476-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) | SR 2013/476 | 2 | 2018-10-01 |  |
 | [Housing Restructuring and Tenancy Matters (Community Housing Provider) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md) | LI 2015/42 | 1 | 2015-03-02 | yes |
 | [Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006](../act/public/2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md) | 2006 No 34 | 2 | 2007-09-03 | yes |
-| [Housing Restructuring and Tenancy Matters (Transitional) Regulations 2014](../secondary-legislation/pco-drafted/2014/119-housing-restructuring-and-tenancy-matters-transitional-regulations-2014.md) | LI 2014/119 | 1 | 2017-04-15 |  |
-| [Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) | LI 2018/33 | 1 | 2018-04-01 |  |
-| [Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017](../secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) | LI 2017/25 | 1 | 2018-04-01 |  |
+| [Housing Restructuring and Tenancy Matters (Transitional) Regulations 2014](../secondary-legislation/pco-drafted/2014/119-housing-restructuring-and-tenancy-matters-transitional-regulations-2014.md) | LI 2014/119 | 2 | 2017-04-15 |  |
+| [Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Amendment Order 2018](../secondary-legislation/pco-drafted/2018/33-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-amendment.md) | LI 2018/33 | 2 | 2018-04-01 |  |
+| [Hurunui/Kaikōura Earthquakes Recovery (Unreinforced Masonry Buildings) Order 2017](../secondary-legislation/pco-drafted/2017/25-hurunui-kaikoura-earthquakes-recovery-unreinforced-masonry-buildings-order-2017.md) | LI 2017/25 | 3 | 2018-04-01 |  |
 | [Immigration (Carriers' Information Obligations) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/105-immigration-carriers-information-obligations-amendment-regulations-2012.md) | SR 2012/105 | 1 | 2012-05-28 | yes |
 | [Immigration (Carriers' Information Obligations) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md) | LI 2015/231 | 1 | 2015-09-28 | yes |
 | [Immigration (Carriers' Information Obligations) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md) | LI 2017/53 | 1 | 2017-03-27 | yes |
@@ -1279,7 +1279,7 @@
 | [Immigration Amendment Act 2013](../act/public/2013/39-immigration-amendment-act-2013.md) | 2013 No 39 | 1 | 2013-06-18 | yes |
 | [Immigration Amendment Act 2015](../act/public/2015/48-immigration-amendment-act-2015.md) | 2015 No 48 | 2 | 2015-12-07 | yes |
 | [Immigration Amendment Act 2015 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/273-immigration-amendment-act-2015-commencement-order-2015.md) | LI 2015/273 | 1 | 2015-11-16 | yes |
-| [Immigration Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) | SR 2010/158 | 1 | 2010-11-29 |  |
+| [Immigration Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/158-immigration-amendment-regulations-no-2-2010.md) | SR 2010/158 | 2 | 2010-11-29 |  |
 | [Import Control (Tyres) Conditional Prohibition Order 1996](../secondary-legislation/pco-drafted/1996/384-import-control-tyres-conditional-prohibition-order-1996.md) | SR 1996/384 | 1 | 1996-12-20 | yes |
 | [Imports and Exports (Living Modified Organisms) Prohibition Order 2005](../secondary-legislation/pco-drafted/2005/12-imports-and-exports-living-modified-organisms-prohibition-order-2005.md) | SR 2005/12 | 2 | 2018-10-01 | yes |
 | [Imports and Exports (Restrictions) Act 1988](../act/public/1988/157-import-control-act-1988.md) | 1988 No 157 | 6 | 2021-10-28 | yes |
@@ -1294,15 +1294,15 @@
 | [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2023](../secondary-legislation/pco-drafted/2023/234-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | SL 2023/234 | 1 | 2023-09-04 | yes |
 | [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2024](../secondary-legislation/pco-drafted/2024/155-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | SL 2024/155 | 1 | 2024-07-29 | yes |
 | [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2025](../secondary-legislation/pco-drafted/2025/45-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md) | SL 2025/45 | 1 | 2025-03-10 | yes |
-| [Income Insurance Scheme (Enabling Development) Act 2022](../act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md) | 2022 No 26 | 1 | 2025-04-01 |  |
+| [Income Insurance Scheme (Enabling Development) Act 2022](../act/public/2022/26-income-insurance-scheme-enabling-development-act-2022.md) | 2022 No 26 | 2 | 2025-04-01 |  |
 | [Incorporated Societies (Transitional Arrangements—Disposal of Surplus Assets to Members) Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/324-incorporated-societies-transitional-arrangementsdisposal-of-surplus-assets-to.md) | SL 2025/324 | 1 | 2025-12-15 | yes |
-| [Incorporated Societies Act 1908](../act/public/1908/212-incorporated-societies-act-1908.md) | 1908 No 212 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Act 1908](../act/public/1908/212-incorporated-societies-act-1908.md) | 1908 No 212 | 14 | 2026-04-05 |  |
 | [Incorporated Societies Act 2022](../act/public/2022/12-incorporated-societies-act-2022.md) | 2022 No 12 | 3 | 2025-11-27 | yes |
-| [Incorporated Societies Amendment Act 1920](../act/public/1920/50-incorporated-societies-amendment-act-1920.md) | 1920 No 50 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Act 2005](../act/public/2005/106-incorporated-societies-amendment-act-2005.md) | 2005 No 106 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Act 2010](../act/public/2010/68-incorporated-societies-amendment-act-2010.md) | 2010 No 68 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/151-incorporated-societies-amendment-regulations-1999.md) | SR 1999/151 | 1 | 2026-04-05 |  |
-| [Incorporated Societies Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) | LI 2019/167 | 1 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 1920](../act/public/1920/50-incorporated-societies-amendment-act-1920.md) | 1920 No 50 | 4 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 2005](../act/public/2005/106-incorporated-societies-amendment-act-2005.md) | 2005 No 106 | 3 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Act 2010](../act/public/2010/68-incorporated-societies-amendment-act-2010.md) | 2010 No 68 | 2 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/151-incorporated-societies-amendment-regulations-1999.md) | SR 1999/151 | 2 | 2026-04-05 |  |
+| [Incorporated Societies Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/167-incorporated-societies-amendment-regulations-2019.md) | LI 2019/167 | 2 | 2026-04-05 |  |
 | [Incorporated Societies Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/273-incorporated-societies-amendment-regulations-2023.md) | SL 2023/273 | 1 | 2023-10-02 | yes |
 | [Incorporated Societies Regulations 2023](../secondary-legislation/pco-drafted/2023/240-incorporated-societies-regulations-2023.md) | SL 2023/240 | 4 | 2026-01-15 | yes |
 | [Industrial and Provident Societies Act 1908](../act/public/1908/81-industrial-and-provident-societies-act-1908.md) | 1908 No 81 | 17 | 2025-03-30 | yes |
@@ -1346,10 +1346,10 @@
 | [Insolvency (CPI Adjustments) Amendment Order 2016](../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md) | LI 2016/33 | 1 | 2016-02-22 | yes |
 | [Insolvency (Cross-border) Act 2006](../act/public/2006/57-insolvency-cross-border-act-2006.md) | 2006 No 57 | 7 | 2022-07-01 | yes |
 | [Insolvency (Cross-border) Act Commencement Order 2008](../secondary-legislation/pco-drafted/2008/171-insolvency-cross-border-act-commencement-order-2008.md) | SR 2008/171 | 1 | 2008-06-23 | yes |
-| [Insolvency (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) | SR 2012/253 | 1 | 2015-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md) | LI 2015/202 | 1 | 2018-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) | LI 2018/147 | 1 | 2021-09-30 |  |
-| [Insolvency (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) | LI 2021/257 | 1 | 2024-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2012](../secondary-legislation/pco-drafted/2012/253-insolvency-maximum-priority-amount-order-2012.md) | SR 2012/253 | 2 | 2015-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2015](../secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md) | LI 2015/202 | 2 | 2018-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2018](../secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md) | LI 2018/147 | 2 | 2021-09-30 |  |
+| [Insolvency (Maximum Priority Amount) Order 2021](../secondary-legislation/pco-drafted/2021/257-insolvency-maximum-priority-amount-order-2021.md) | LI 2021/257 | 2 | 2024-09-30 |  |
 | [Insolvency (Maximum Priority Amount) Order 2024](../secondary-legislation/pco-drafted/2024/170-insolvency-maximum-priority-amount-order-2024.md) | SL 2024/170 | 1 | 2024-08-26 | yes |
 | [Insolvency (Personal Insolvency) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md) | LI 2016/34 | 1 | 2016-02-22 | yes |
 | [Insolvency (Personal Insolvency) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/164-insolvency-personal-insolvency-amendment-regulations-2019.md) | LI 2019/164 | 1 | 2019-07-29 | yes |
@@ -1365,7 +1365,7 @@
 | [Insolvency Practitioners Regulation Act 2019](../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) | 2019 No 29 | 6 | 2022-05-25 | yes |
 | [Insolvency Practitioners Regulation Act Commencement Order 2020](../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md) | LI 2020/144 | 1 | 2020-06-29 | yes |
 | [Insolvency Practitioners Regulations 2020](../secondary-legislation/pco-drafted/2020/146-insolvency-practitioners-regulations-2020.md) | LI 2020/146 | 1 | 2020-06-29 | yes |
-| [Insurance Companies (Ratings) Regulations 1995](../secondary-legislation/pco-drafted/1995/112-insurance-companies-ratings-regulations-1995.md) | SR 1995/112 | 1 | 2012-03-07 |  |
+| [Insurance Companies (Ratings) Regulations 1995](../secondary-legislation/pco-drafted/1995/112-insurance-companies-ratings-regulations-1995.md) | SR 1995/112 | 2 | 2012-03-07 |  |
 | [Insurance Intermediaries Act 1994](../act/public/1994/41-insurance-intermediaries-act-1994.md) | 1994 No 41 | 9 | 2022-07-01 | yes |
 | [Insurance Law Reform Act 1977](../act/public/1977/14-insurance-law-reform-act-1977.md) | 1977 No 14 | 4 | 2013-07-01 | yes |
 | [Insurance Law Reform Act 1985](../act/public/1985/117-insurance-law-reform-act-1985.md) | 1985 No 117 | 3 | 2008-01-01 | yes |
@@ -1374,8 +1374,8 @@
 | [Invest New Zealand Act 2025](../act/public/2025/33-invest-new-zealand-act-2025.md) | 2025 No 33 | 1 | 2025-06-27 | yes |
 | [KiwiSaver (HomeStart) Amendment Act 2015](../act/public/2015/53-kiwisaver-homestart-amendment-act-2015.md) | 2015 No 53 | 1 | 2015-05-27 | yes |
 | [KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md) | LI 2021/25 | 1 | 2021-02-22 | yes |
-| [KiwiSaver (Periodic Disclosure) Regulations 2013](../secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) | SR 2013/47 | 1 | 2014-12-01 |  |
-| [KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021](../secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) | LI 2021/283 | 1 | 2022-12-01 |  |
+| [KiwiSaver (Periodic Disclosure) Regulations 2013](../secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) | SR 2013/47 | 2 | 2014-12-01 |  |
+| [KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021](../secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) | LI 2021/283 | 2 | 2022-12-01 |  |
 | [KiwiSaver (Vulnerable Children) Amendment Act 2014](../act/public/2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md) | 2014 No 42 | 1 | 2014-06-30 | yes |
 | [KiwiSaver Act 2006](../act/public/2006/40-kiwisaver-act-2006.md) | 2006 No 40 | 67 | 2026-04-01 | yes |
 | [KiwiSaver Amendment Act 2011](../act/public/2011/8-kiwisaver-amendment-act-2011.md) | 2011 No 8 | 3 | 2014-01-01 | yes |
@@ -1386,13 +1386,13 @@
 | [KiwiSaver Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/183-kiwisaver-amendment-regulations-2015.md) | LI 2015/183 | 1 | 2015-07-27 | yes |
 | [KiwiSaver Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/109-kiwisaver-amendment-regulations-2016.md) | LI 2016/109 | 1 | 2016-05-30 | yes |
 | [KiwiSaver Regulations 2006](../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) | SR 2006/358 | 16 | 2021-11-01 | yes |
-| [Labour Department Act Repeal Act 1989](../act/public/1989/82-labour-department-act-repeal-act-1989.md) | 1989 No 82 | 1 | 2017-06-03 |  |
-| [Lake Taupo Compensation Claims Act 1947](../act/public/1947/18-lake-taupo-compensation-claims-act-1947.md) | 1947 No 18 | 1 | 1990-01-02 | yes |
+| [Labour Department Act Repeal Act 1989](../act/public/1989/82-labour-department-act-repeal-act-1989.md) | 1989 No 82 | 3 | 2017-06-03 |  |
+| [Lake Taupo Compensation Claims Act 1947](../act/public/1947/18-lake-taupo-compensation-claims-act-1947.md) | 1947 No 18 | 2 | 1990-01-02 | yes |
 | [Land Transport (Approved Laboratory and Analyst in Charge) Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/234-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2013.md) | SR 2013/234 | 1 | 2013-05-23 | yes |
 | [Land Transport (Approved Laboratory and Analyst in Charge) Amendment Notice 2021](../secondary-legislation/pco-drafted/2021/309-land-transport-approved-laboratory-and-analyst-in-charge-amendment-notice-2021.md) | LI 2021/309 | 1 | 2021-09-29 | yes |
 | [Law Reform Act 1936](../act/public/1936/31-law-reform-act-1936.md) | 1936 No 31 | 4 | 2017-03-01 | yes |
 | [Law Reform Amendment Act 1996](../act/public/1996/130-law-reform-amendment-act-1996.md) | 1996 No 130 | 2 | 2007-09-03 | yes |
-| [Layby Sales Act 1971](../act/public/1971/80-layby-sales-act-1971.md) | 1971 No 80 | 1 | 2014-06-17 |  |
+| [Layby Sales Act 1971](../act/public/1971/80-layby-sales-act-1971.md) | 1971 No 80 | 5 | 2014-06-17 |  |
 | [Layout Designs (Eligible Countries) Amendment Order 2012](../secondary-legislation/pco-drafted/2012/188-layout-designs-eligible-countries-amendment-order-2012.md) | SR 2012/188 | 1 | 2012-07-23 | yes |
 | [Layout Designs (Eligible Countries) Order 2000](../secondary-legislation/pco-drafted/2000/237-layout-designs-eligible-countries-order-2000.md) | SR 2000/237 | 2 | 2012-08-23 | yes |
 | [Layout Designs Act 1994](../act/public/1994/116-layout-designs-act-1994.md) | 1994 No 116 | 4 | 2026-09-04 | yes |
@@ -1414,8 +1414,8 @@
 | [Limited Partnerships Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/250-limited-partnerships-amendment-regulations-2018.md) | LI 2018/250 | 1 | 2018-12-03 | yes |
 | [Limited Partnerships Regulations 2008](../secondary-legislation/pco-drafted/2008/93-limited-partnerships-regulations-2008.md) | SR 2008/93 | 5 | 2020-01-13 | yes |
 | [Local Government (Water Services Preliminary Arrangements) (Wellington Water Limited) Order 2025](../secondary-legislation/pco-drafted/2025/69-local-government-water-services-preliminary-arrangements-wellington-water.md) | SL 2025/69 | 2 | 2025-04-14 | yes |
-| [Machinery (Exclusion of Some Pressure Equipment, Cranes, and Passenger Ropeways) Order 1999](../secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | SR 1999/127 | 1 | 2016-04-04 |  |
-| [Machinery Act 1950](../act/public/1950/52-machinery-act-1950.md) | 1950 No 52 | 1 | 2016-04-04 |  |
+| [Machinery (Exclusion of Some Pressure Equipment, Cranes, and Passenger Ropeways) Order 1999](../secondary-legislation/pco-drafted/1999/127-machinery-exclusion-of-some-pressure-equipment-cranes-and-passenger-ropeways.md) | SR 1999/127 | 2 | 2016-04-04 |  |
+| [Machinery Act 1950](../act/public/1950/52-machinery-act-1950.md) | 1950 No 52 | 6 | 2016-04-04 |  |
 | [Major Event Emblems and Words (FIFA U-17 Women's World Cup 2008) Order 2008](../secondary-legislation/pco-drafted/2008/324-major-event-emblems-and-words-fifa-u-17-womens-world-cup-2008-order-2008.md) | SR 2008/324 | 1 | 2008-09-22 | yes |
 | [Major Event Emblems and Words (Rugby World Cup 2011) Amendment Order 2011](../secondary-legislation/pco-drafted/2011/285-major-event-emblems-and-words-rugby-world-cup-2011-amendment-order-2011.md) | SR 2011/285 | 1 | 2011-08-22 | yes |
 | [Major Event Emblems and Words (Rugby World Cup 2011) Order 2008](../secondary-legislation/pco-drafted/2008/250-major-event-emblems-and-words-rugby-world-cup-2011-order-2008.md) | SR 2008/250 | 2 | 2011-09-09 | yes |
@@ -1436,8 +1436,8 @@
 | [Major Events Management (Rugby League World Cup 2017) Order 2016](../secondary-legislation/pco-drafted/2016/262-major-events-management-rugby-league-world-cup-2017-order-2016.md) | LI 2016/262 | 1 | 2016-11-14 | yes |
 | [Major Events Management (Rugby World Cup 2011) Order 2007](../secondary-legislation/pco-drafted/2007/291-major-events-management-rugby-world-cup-2011-order-2007.md) | SR 2007/291 | 1 | 2007-09-28 | yes |
 | [Major Events Management (Rugby World Cup 2021 (Playing in 2022)) Order 2022](../secondary-legislation/pco-drafted/2022/134-major-events-management-rugby-world-cup-2021-playing-in-2022-order-2022.md) | SL 2022/134 | 1 | 2022-05-09 | yes |
-| [Major Events Management (Rugby World Cup 2021) Order 2020](../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) | LI 2020/190 | 1 | 2021-05-14 |  |
-| [Major Events Management (Rugby World Cup 2021) Order Revocation Order 2021](../secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | LI 2021/105 | 1 | 2021-05-22 |  |
+| [Major Events Management (Rugby World Cup 2021) Order 2020](../secondary-legislation/pco-drafted/2020/190-major-events-management-rugby-world-cup-2021-order-2020.md) | LI 2020/190 | 2 | 2021-05-14 |  |
+| [Major Events Management (Rugby World Cup 2021) Order Revocation Order 2021](../secondary-legislation/pco-drafted/2021/105-major-events-management-rugby-world-cup-2021-order-revocation-order-2021.md) | LI 2021/105 | 2 | 2021-05-22 |  |
 | [Major Events Management (Triathlon World Cup 2011 Series Event and Triathlon World Championship Grand Final 2012) Order 2011](../secondary-legislation/pco-drafted/2011/382-major-events-management-triathlon-world-cup-2011-series-event-and-triathlon.md) | SR 2011/382 | 1 | 2011-10-31 | yes |
 | [Major Events Management (U19 Cricket World Cup 2010) Order 2009](../secondary-legislation/pco-drafted/2009/421-major-events-management-u19-cricket-world-cup-2010-order-2009.md) | SR 2009/421 | 1 | 2009-12-17 | yes |
 | [Major Events Management (Volvo Ocean Race Auckland Stopover) Order 2012](../secondary-legislation/pco-drafted/2012/7-major-events-management-volvo-ocean-race-auckland-stopover-order-2012.md) | SR 2012/7 | 1 | 2012-02-20 | yes |
@@ -1447,15 +1447,15 @@
 | [Major Events Management Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/240-major-events-management-amendment-regulations-2012.md) | SR 2012/240 | 1 | 2012-08-27 | yes |
 | [Major Events Management Regulations 2008](../secondary-legislation/pco-drafted/2008/425-major-events-management-regulations-2008.md) | SR 2008/425 | 2 | 2012-10-01 | yes |
 | [Manapouri - Te Anau Development Act 1963](../act/public/1963/23-manapouri-te-anau-development-act-1963.md) | 1963 No 23 | 3 | 2012-06-30 | yes |
-| [Marine and Power Engineers' Institute Industrial Disputes Act 1974](../act/public/1974/28-marine-and-power-engineers-institute-industrial-disputes-act-1974.md) | 1974 No 28 | 1 | 2017-06-03 |  |
+| [Marine and Power Engineers' Institute Industrial Disputes Act 1974](../act/public/1974/28-marine-and-power-engineers-institute-industrial-disputes-act-1974.md) | 1974 No 28 | 3 | 2017-06-03 |  |
 | [Marine Insurance Act 1908](../act/public/1908/112-marine-insurance-act-1908.md) | 1908 No 112 | 3 | 2013-07-01 | yes |
 | [Measurement Standards Act 1992](../act/public/1992/52-measurement-standards-act-1992.md) | 1992 No 52 | 3 | 2021-10-28 | yes |
 | [Measurement Standards Regulations 2019](../secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) | LI 2019/91 | 2 | 2020-08-07 | yes |
-| [Mercantile Law Act 1908](../act/public/1908/117-mercantile-law-act-1908.md) | 1908 No 117 | 1 | 2018-10-01 |  |
-| [Mercantile Law Amendment Act 1922](../act/public/1922/25-mercantile-law-amendment-act-1922.md) | 1922 No 25 | 1 | 2017-09-01 |  |
+| [Mercantile Law Act 1908](../act/public/1908/117-mercantile-law-act-1908.md) | 1908 No 117 | 5 | 2018-10-01 |  |
+| [Mercantile Law Amendment Act 1922](../act/public/1922/25-mercantile-law-amendment-act-1922.md) | 1922 No 25 | 3 | 2017-09-01 |  |
 | [Mines Rescue (Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) | LI 2014/21 | 2 | 2016-04-04 | yes |
 | [Mines Rescue Act 2013](../act/public/2013/96-mines-rescue-act-2013.md) | 2013 No 96 | 4 | 2025-03-30 | yes |
-| [Mines Rescue Trust Act 1992](../act/public/1992/97-mines-rescue-trust-act-1992.md) | 1992 No 97 | 1 | 2013-12-16 |  |
+| [Mines Rescue Trust Act 1992](../act/public/1992/97-mines-rescue-trust-act-1992.md) | 1992 No 97 | 4 | 2013-12-16 |  |
 | [Minimum Wage (New Entrants) Amendment Act 2007](../act/public/2007/37-minimum-wage-new-entrants-amendment-act-2007.md) | 2007 No 37 | 1 | 2007-11-05 | yes |
 | [Minimum Wage (Starting-out Wage) Amendment Act 2013](../act/public/2013/8-minimum-wage-starting-out-wage-amendment-act-2013.md) | 2013 No 8 | 1 | 2013-03-25 | yes |
 | [Minimum Wage Act 1983](../act/public/1983/115-minimum-wage-act-1983.md) | 1983 No 115 | 12 | 2023-12-20 | yes |
@@ -1463,26 +1463,26 @@
 | [Minimum Wage Amendment Act 2003](../act/public/2003/24-minimum-wage-amendment-act-2003.md) | 2003 No 24 | 2 | 2007-09-03 | yes |
 | [Minimum Wage Amendment Act 2007](../act/public/2007/12-minimum-wage-amendment-act-2007.md) | 2007 No 12 | 1 | 2007-09-03 | yes |
 | [Minimum Wage Amendment Act 2016](../act/public/2016/11-minimum-wage-amendment-act-2016.md) | 2016 No 11 | 1 | 2016-03-17 | yes |
-| [Minimum Wage Amendment Order 2014](../secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) | LI 2014/173 | 1 | 2015-04-01 |  |
-| [Minimum Wage Amendment Order 2019](../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) | LI 2019/131 | 1 | 2020-04-01 |  |
-| [Minimum Wage Order (No 2) 2013](../secondary-legislation/pco-drafted/2013/95-minimum-wage-order-no-2-2013.md) | SR 2013/95 | 1 | 2014-04-01 |  |
-| [Minimum Wage Order (No 2) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/147-minimum-wage-order-no-2-amendment-order-2013.md) | SR 2013/147 | 1 | 2014-04-01 |  |
-| [Minimum Wage Order 2012](../secondary-legislation/pco-drafted/2012/13-minimum-wage-order-2012.md) | SR 2012/13 | 1 | 2013-04-01 |  |
-| [Minimum Wage Order 2013](../secondary-legislation/pco-drafted/2013/29-minimum-wage-order-2013.md) | SR 2013/29 | 1 | 2013-05-01 |  |
-| [Minimum Wage Order 2014](../secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) | LI 2014/58 | 1 | 2015-04-01 |  |
-| [Minimum Wage Order 2015](../secondary-legislation/pco-drafted/2015/40-minimum-wage-order-2015.md) | LI 2015/40 | 1 | 2016-04-01 |  |
-| [Minimum Wage Order 2016](../secondary-legislation/pco-drafted/2016/38-minimum-wage-order-2016.md) | LI 2016/38 | 1 | 2017-04-01 |  |
-| [Minimum Wage Order 2017](../secondary-legislation/pco-drafted/2017/11-minimum-wage-order-2017.md) | LI 2017/11 | 1 | 2018-04-01 |  |
-| [Minimum Wage Order 2018](../secondary-legislation/pco-drafted/2018/10-minimum-wage-order-2018.md) | LI 2018/10 | 1 | 2019-04-01 |  |
-| [Minimum Wage Order 2019](../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) | LI 2019/22 | 1 | 2020-04-01 |  |
-| [Minimum Wage Order 2020](../secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | LI 2020/9 | 1 | 2021-04-01 |  |
-| [Minimum Wage Order 2021](../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | LI 2021/24 | 1 | 2022-04-01 |  |
-| [Minimum Wage Order 2022](../secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | SL 2022/44 | 1 | 2023-04-01 |  |
-| [Minimum Wage Order 2023](../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | SL 2023/13 | 1 | 2024-04-01 |  |
-| [Minimum Wage Order 2024](../secondary-legislation/pco-drafted/2024/16-minimum-wage-order-2024.md) | SL 2024/16 | 1 | 2025-04-01 |  |
-| [Minimum Wage Order 2025](../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) | SL 2025/16 | 1 | 2026-04-01 |  |
+| [Minimum Wage Amendment Order 2014](../secondary-legislation/pco-drafted/2014/173-minimum-wage-amendment-order-2014.md) | LI 2014/173 | 2 | 2015-04-01 |  |
+| [Minimum Wage Amendment Order 2019](../secondary-legislation/pco-drafted/2019/131-minimum-wage-amendment-order-2019.md) | LI 2019/131 | 2 | 2020-04-01 |  |
+| [Minimum Wage Order (No 2) 2013](../secondary-legislation/pco-drafted/2013/95-minimum-wage-order-no-2-2013.md) | SR 2013/95 | 3 | 2014-04-01 |  |
+| [Minimum Wage Order (No 2) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/147-minimum-wage-order-no-2-amendment-order-2013.md) | SR 2013/147 | 2 | 2014-04-01 |  |
+| [Minimum Wage Order 2012](../secondary-legislation/pco-drafted/2012/13-minimum-wage-order-2012.md) | SR 2012/13 | 2 | 2013-04-01 |  |
+| [Minimum Wage Order 2013](../secondary-legislation/pco-drafted/2013/29-minimum-wage-order-2013.md) | SR 2013/29 | 2 | 2013-05-01 |  |
+| [Minimum Wage Order 2014](../secondary-legislation/pco-drafted/2014/58-minimum-wage-order-2014.md) | LI 2014/58 | 3 | 2015-04-01 |  |
+| [Minimum Wage Order 2015](../secondary-legislation/pco-drafted/2015/40-minimum-wage-order-2015.md) | LI 2015/40 | 2 | 2016-04-01 |  |
+| [Minimum Wage Order 2016](../secondary-legislation/pco-drafted/2016/38-minimum-wage-order-2016.md) | LI 2016/38 | 2 | 2017-04-01 |  |
+| [Minimum Wage Order 2017](../secondary-legislation/pco-drafted/2017/11-minimum-wage-order-2017.md) | LI 2017/11 | 2 | 2018-04-01 |  |
+| [Minimum Wage Order 2018](../secondary-legislation/pco-drafted/2018/10-minimum-wage-order-2018.md) | LI 2018/10 | 2 | 2019-04-01 |  |
+| [Minimum Wage Order 2019](../secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md) | LI 2019/22 | 3 | 2020-04-01 |  |
+| [Minimum Wage Order 2020](../secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) | LI 2020/9 | 3 | 2021-04-01 |  |
+| [Minimum Wage Order 2021](../secondary-legislation/pco-drafted/2021/24-minimum-wage-order-2021.md) | LI 2021/24 | 2 | 2022-04-01 |  |
+| [Minimum Wage Order 2022](../secondary-legislation/pco-drafted/2022/44-minimum-wage-order-2022.md) | SL 2022/44 | 3 | 2023-04-01 |  |
+| [Minimum Wage Order 2023](../secondary-legislation/pco-drafted/2023/13-minimum-wage-order-2023.md) | SL 2023/13 | 2 | 2024-04-01 |  |
+| [Minimum Wage Order 2024](../secondary-legislation/pco-drafted/2024/16-minimum-wage-order-2024.md) | SL 2024/16 | 2 | 2025-04-01 |  |
+| [Minimum Wage Order 2025](../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) | SL 2025/16 | 2 | 2026-04-01 |  |
 | [Minimum Wage Order 2026](../secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | SL 2026/16 | 1 | 2026-02-16 | yes |
-| [Ministry of Economic Development Act 2000](../act/public/2000/28-ministry-of-economic-development-act-2000.md) | 2000 No 28 | 1 | 2017-06-03 |  |
+| [Ministry of Economic Development Act 2000](../act/public/2000/28-ministry-of-economic-development-act-2000.md) | 2000 No 28 | 3 | 2017-06-03 |  |
 | [Ministry of Energy (Abolition) Act Commencement Order 1990](../secondary-legislation/pco-drafted/1990/355-ministry-of-energy-abolition-act-commencement-order-1990.md) | SR 1990/355 | 1 | 2007-09-03 | yes |
 | [Ministry of Energy (Abolition) Amendment Act 1997](../act/public/1997/50-ministry-of-energy-abolition-amendment-act-1997.md) | 1997 No 50 | 2 | 2007-09-03 | yes |
 | [Ministry of Energy (Abolition) Amendment Act 1998](../act/public/1998/68-ministry-of-energy-abolition-amendment-act-1998.md) | 1998 No 68 | 2 | 2007-09-03 | yes |
@@ -1491,7 +1491,7 @@
 | [Ministry of Energy (Abolition) Amendment Act 2001](../act/public/2001/43-ministry-of-energy-abolition-amendment-act-2001.md) | 2001 No 43 | 2 | 2007-09-03 | yes |
 | [Ministry of Energy (Abolition) Amendment Act 2006](../act/public/2006/73-ministry-of-energy-abolition-amendment-act-2006.md) | 2006 No 73 | 2 | 2007-09-03 | yes |
 | [Ministry of Energy (Levies) Regulations 2000](../secondary-legislation/pco-drafted/2000/183-ministry-of-energy-levies-regulations-2000.md) | SR 2000/183 | 2 | 2007-09-20 | yes |
-| [Motor Vehicle Sales (Abolition of Motor Vehicle Dealers Licensing Board) Order 2004](../secondary-legislation/pco-drafted/2004/409-motor-vehicle-sales-abolition-of-motor-vehicle-dealers-licensing-board-order.md) | SR 2004/409 | 1 | 2019-10-24 |  |
+| [Motor Vehicle Sales (Abolition of Motor Vehicle Dealers Licensing Board) Order 2004](../secondary-legislation/pco-drafted/2004/409-motor-vehicle-sales-abolition-of-motor-vehicle-dealers-licensing-board-order.md) | SR 2004/409 | 2 | 2019-10-24 |  |
 | [Motor Vehicle Sales (Fees) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/220-motor-vehicle-sales-fees-amendment-regulations-2013.md) | SR 2013/220 | 1 | 2013-05-20 | yes |
 | [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/190-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-amendment.md) | SL 2022/190 | 1 | 2022-06-13 | yes |
 | [Motor Vehicle Sales (Motor Vehicle Disputes Tribunals Funding Levy) Regulations 2003](../secondary-legislation/pco-drafted/2003/328-motor-vehicle-sales-motor-vehicle-disputes-tribunals-funding-levy-regulations.md) | SR 2003/328 | 2 | 2022-08-01 | yes |
@@ -1506,8 +1506,8 @@
 | [Motor Vehicle Sales Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/106-motor-vehicle-sales-amendment-regulations-2025.md) | SL 2025/106 | 1 | 2025-05-19 | yes |
 | [Motor Vehicle Sales Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/115-motor-vehicle-sales-amendment-regulations-2026.md) | SL 2026/115 | 1 | 2026-05-18 | yes |
 | [Motor Vehicle Sales Regulations 2003](../secondary-legislation/pco-drafted/2003/327-motor-vehicle-sales-regulations-2003.md) | SR 2003/327 | 12 | 2026-07-01 | yes |
-| [National Development Act Repeal Act 1986](../act/public/1986/122-national-development-act-repeal-act-1986.md) | 1986 No 122 | 1 | 2017-06-03 |  |
-| [National Standards Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/68-national-standards-amendment-regulations-2014.md) | LI 2014/68 | 1 | 2019-05-20 |  |
+| [National Development Act Repeal Act 1986](../act/public/1986/122-national-development-act-repeal-act-1986.md) | 1986 No 122 | 3 | 2017-06-03 |  |
+| [National Standards Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/68-national-standards-amendment-regulations-2014.md) | LI 2014/68 | 2 | 2019-05-20 |  |
 | [New Zealand Business Number (Authority to Require NZBN) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/11-new-zealand-business-number-authority-to-require-nzbn-amendment-regulations-2021.md) | LI 2021/11 | 1 | 2021-02-22 | yes |
 | [New Zealand Business Number (Authority to Require NZBN) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/99-new-zealand-business-number-authority-to-require-nzbn-amendment-regulations-2022.md) | SL 2022/99 | 1 | 2022-04-04 | yes |
 | [New Zealand Business Number (Authority to Require NZBN) Regulations 2020](../secondary-legislation/pco-drafted/2020/89-new-zealand-business-number-authority-to-require-nzbn-regulations-2020.md) | LI 2020/89 | 3 | 2022-05-23 | yes |
@@ -1524,7 +1524,7 @@
 | [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/351-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | LI 2014/351 | 1 | 2014-11-17 | yes |
 | [New Zealand Institute of Chartered Accountants Amendment Act 2014 Commencement Order 2015](../secondary-legislation/pco-drafted/2015/116-new-zealand-institute-of-chartered-accountants-amendment-act-2014-commencement.md) | LI 2015/116 | 1 | 2015-05-25 | yes |
 | [New Zealand International Convention Centre Act 2013](../act/public/2013/92-new-zealand-international-convention-centre-act-2013.md) | 2013 No 92 | 1 | 2013-11-18 | yes |
-| [New Zealand Maori Arts and Crafts Institute Act 1963](../act/public/1963/51-new-zealand-maori-arts-and-crafts-institute-act-1963.md) | 1963 No 51 | 1 | 2020-07-25 |  |
+| [New Zealand Maori Arts and Crafts Institute Act 1963](../act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) | 1963 No 51 | 5 | 2020-07-25 |  |
 | [New Zealand Stock Exchange (Conduct Rules, Control Limit, and Restructuring Day) Order 2002](../secondary-legislation/pco-drafted/2002/377-new-zealand-stock-exchange-conduct-rules-control-limit-and-restructuring-day.md) | SR 2002/377 | 1 | 2002-11-22 | yes |
 | [New Zealand Tourism Board Act 1991](../act/public/1991/110-new-zealand-tourism-board-act-1991.md) | 1991 No 110 | 4 | 2014-07-01 | yes |
 | [New Zealand Trade and Enterprise Act 2003](../act/public/2003/27-new-zealand-trade-and-enterprise-act-2003.md) | 2003 No 27 | 3 | 2025-07-01 | yes |
@@ -1541,11 +1541,11 @@
 | [Outer Space and High-altitude Activities Amendment Act 2025](../act/public/2025/38-outer-space-and-high-altitude-activities-amendment-act-2025.md) | 2025 No 38 | 1 | 2025-07-25 | yes |
 | [Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006](../act/public/2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md) | 2006 No 20 | 2 | 2007-09-03 | yes |
 | [Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002](../act/public/2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md) | 2002 No 7 | 2 | 2007-09-03 | yes |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012](../secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2012/104 | 1 | 2013-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2013](../secondary-legislation/pco-drafted/2013/233-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2013/233 | 1 | 2014-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014](../secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2014/174 | 1 | 2015-07-01 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015](../secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2015/109 | 1 | 2017-03-17 |  |
-| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations Revocation Order 2017](../secondary-legislation/pco-drafted/2017/12-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2017/12 | 1 | 2017-04-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2012](../secondary-legislation/pco-drafted/2012/104-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2012/104 | 2 | 2013-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2013](../secondary-legislation/pco-drafted/2013/233-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | SR 2013/233 | 2 | 2014-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2014](../secondary-legislation/pco-drafted/2014/174-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2014/174 | 2 | 2015-07-01 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015](../secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2015/109 | 2 | 2017-03-17 |  |
+| [Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations Revocation Order 2017](../secondary-legislation/pco-drafted/2017/12-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) | LI 2017/12 | 2 | 2017-04-01 |  |
 | [Parental Leave and Employment Protection Act 1987](../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) | 1987 No 129 | 34 | 2026-07-01 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2004](../act/public/2004/89-parental-leave-and-employment-protection-amendment-act-2004.md) | 2004 No 89 | 2 | 2007-09-03 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2005](../act/public/2005/18-parental-leave-and-employment-protection-amendment-act-2005.md) | 2005 No 18 | 2 | 2007-09-03 | yes |
@@ -1553,27 +1553,27 @@
 | [Parental Leave and Employment Protection Amendment Act 2014](../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) | 2014 No 27 | 2 | 2016-03-18 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2016](../act/public/2016/8-parental-leave-and-employment-protection-amendment-act-2016.md) | 2016 No 8 | 1 | 2016-03-17 | yes |
 | [Parental Leave and Employment Protection Amendment Act 2017](../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md) | 2017 No 45 | 1 | 2017-12-04 | yes |
-| [Parental Leave and Employment Protection Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) | SR 2006/131 | 1 | 2016-04-01 |  |
-| [Parental Leave and Employment Protection Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) | SR 2010/98 | 1 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) | SR 2006/131 | 2 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) | SR 2010/98 | 2 | 2016-04-01 |  |
 | [Parental Leave and Employment Protection Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/13-parental-leave-and-employment-protection-amendment-regulations-2017.md) | LI 2017/13 | 1 | 2017-02-13 | yes |
 | [Parental Leave and Employment Protection Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md) | LI 2021/9 | 1 | 2021-02-15 | yes |
-| [Parental Leave and Employment Protection Regulations 2002](../secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) | SR 2002/98 | 1 | 2016-04-01 |  |
+| [Parental Leave and Employment Protection Regulations 2002](../secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) | SR 2002/98 | 5 | 2016-04-01 |  |
 | [Parental Leave and Employment Protection Regulations 2016](../secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) | LI 2016/68 | 6 | 2021-03-01 | yes |
-| [Partnership Act 1908](../act/public/1908/139-partnership-act-1908.md) | 1908 No 139 | 1 | 2020-04-21 |  |
+| [Partnership Act 1908](../act/public/1908/139-partnership-act-1908.md) | 1908 No 139 | 7 | 2020-04-21 |  |
 | [Partnership Law Act 2019](../act/public/2019/53-partnership-law-act-2019.md) | 2019 No 53 | 5 | 2026-11-02 | yes |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/156-patents-patent-cooperation-treaty-amendment-regulations-1999.md) | SR 1999/156 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/357-patents-patent-cooperation-treaty-amendment-regulations-2001.md) | SR 2001/357 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/42-patents-patent-cooperation-treaty-amendment-regulations-2002.md) | SR 2002/42 | 1 | 2014-09-13 |  |
-| [Patents (Patent Cooperation Treaty) Regulations 1992](../secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) | SR 1992/316 | 1 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/156-patents-patent-cooperation-treaty-amendment-regulations-1999.md) | SR 1999/156 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/357-patents-patent-cooperation-treaty-amendment-regulations-2001.md) | SR 2001/357 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/42-patents-patent-cooperation-treaty-amendment-regulations-2002.md) | SR 2002/42 | 2 | 2014-09-13 |  |
+| [Patents (Patent Cooperation Treaty) Regulations 1992](../secondary-legislation/pco-drafted/1992/316-patents-patent-cooperation-treaty-regulations-1992.md) | SR 1992/316 | 2 | 2014-09-13 |  |
 | [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016](../act/public/2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | 2016 No 89 | 2 | 2017-02-24 | yes |
 | [Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 Commencement Order 2017](../secondary-legislation/pco-drafted/2017/2-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md) | LI 2017/2 | 1 | 2017-01-24 | yes |
 | [Patents (United States of America) Regulations 1956](../secondary-legislation/pco-drafted/1956/159-patents-united-states-of-america-regulations-1956.md) | SR 1956/159 | 2 | 2014-09-13 | yes |
-| [Patents Act 1953](../act/public/1953/64-patents-act-1953.md) | 1953 No 64 | 1 | 2017-02-24 |  |
+| [Patents Act 1953](../act/public/1953/64-patents-act-1953.md) | 1953 No 64 | 7 | 2017-02-24 |  |
 | [Patents Act 2013](../act/public/2013/68-patents-act-2013.md) | 2013 No 68 | 13 | 2026-09-04 | yes |
-| [Patents Amendment Act 1992](../act/public/1992/81-patents-amendment-act-1992.md) | 1992 No 81 | 1 | 2017-02-24 |  |
-| [Patents Amendment Act 1994](../act/public/1994/122-patents-amendment-act-1994.md) | 1994 No 122 | 1 | 2017-02-24 |  |
-| [Patents Amendment Act 1999](../act/public/1999/119-patents-amendment-act-1999.md) | 1999 No 119 | 1 | 2017-02-24 |  |
-| [Patents Amendment Act 2002](../act/public/2002/72-patents-amendment-act-2002.md) | 2002 No 72 | 1 | 2017-02-24 |  |
+| [Patents Amendment Act 1992](../act/public/1992/81-patents-amendment-act-1992.md) | 1992 No 81 | 3 | 2017-02-24 |  |
+| [Patents Amendment Act 1994](../act/public/1994/122-patents-amendment-act-1994.md) | 1994 No 122 | 3 | 2017-02-24 |  |
+| [Patents Amendment Act 1999](../act/public/1999/119-patents-amendment-act-1999.md) | 1999 No 119 | 3 | 2017-02-24 |  |
+| [Patents Amendment Act 2002](../act/public/2002/72-patents-amendment-act-2002.md) | 2002 No 72 | 3 | 2017-02-24 |  |
 | [Patents Amendment Act 2026](../act/public/2026/31-patents-amendment-act-2026.md) | 2026 No 31 | 2 | 2026-06-05 | yes |
 | [Patents Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/302-patents-amendment-act-commencement-order-1994.md) | SR 1994/302 | 1 | 2007-09-03 | yes |
 | [Patents Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/154-patents-amendment-regulations-1999.md) | SR 1999/154 | 1 | 2007-09-03 | yes |
@@ -1604,22 +1604,22 @@
 | [Personal Property Securities Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/141-personal-property-securities-amendment-regulations-2018.md) | LI 2018/141 | 1 | 2018-08-13 | yes |
 | [Personal Property Securities Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/169-personal-property-securities-amendment-regulations-2019.md) | LI 2019/169 | 1 | 2019-07-29 | yes |
 | [Personal Property Securities Regulations 2001](../secondary-legislation/pco-drafted/2001/79-personal-property-securities-regulations-2001.md) | SR 2001/79 | 10 | 2025-04-05 | yes |
-| [Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981](../act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) | 1981 No 116 | 1 | 2012-08-31 |  |
+| [Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981](../act/public/1981/116-petroleum-demand-restraint-regulations-validation-and-revocation-act-1981.md) | 1981 No 116 | 3 | 2012-08-31 |  |
 | [Petroleum Demand Restraint Act 1981](../act/public/1981/12-petroleum-demand-restraint-act-1981.md) | 1981 No 12 | 13 | 2026-09-04 | yes |
-| [Petroleum Sector Reform Act 1988](../act/public/1988/95-petroleum-sector-reform-act-1988.md) | 1988 No 95 | 1 | 2012-08-31 |  |
-| [Plant Variety Rights (Commencement) Order 1988](../secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | SR 1988/111 | 1 | 2023-01-24 | yes |
-| [Plant Variety Rights (Fees) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/360-plant-variety-rights-fees-amendment-order-2001.md) | SR 2001/360 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights (Fees) Order 1999](../secondary-legislation/pco-drafted/1999/159-plant-variety-rights-fees-order-1999.md) | SR 1999/159 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights (Grantees' Rights) Order 1997](../secondary-legislation/pco-drafted/1997/358-plant-variety-rights-grantees-rights-order-1997.md) | SR 1997/358 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Act 1987](../act/public/1987/5-plant-variety-rights-act-1987.md) | 1987 No 5 | 1 | 2023-01-24 |  |
+| [Petroleum Sector Reform Act 1988](../act/public/1988/95-petroleum-sector-reform-act-1988.md) | 1988 No 95 | 4 | 2012-08-31 |  |
+| [Plant Variety Rights (Commencement) Order 1988](../secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) | SR 1988/111 | 2 | 2023-01-24 | yes |
+| [Plant Variety Rights (Fees) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/360-plant-variety-rights-fees-amendment-order-2001.md) | SR 2001/360 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights (Fees) Order 1999](../secondary-legislation/pco-drafted/1999/159-plant-variety-rights-fees-order-1999.md) | SR 1999/159 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights (Grantees' Rights) Order 1997](../secondary-legislation/pco-drafted/1997/358-plant-variety-rights-grantees-rights-order-1997.md) | SR 1997/358 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Act 1987](../act/public/1987/5-plant-variety-rights-act-1987.md) | 1987 No 5 | 9 | 2023-01-24 |  |
 | [Plant Variety Rights Act 2022](../act/public/2022/61-plant-variety-rights-act-2022.md) | 2022 No 61 | 3 | 2025-07-29 | yes |
 | [Plant Variety Rights Act 2022 Commencement Order 2022](../secondary-legislation/pco-drafted/2022/345-plant-variety-rights-act-2022-commencement-order-2022.md) | SL 2022/345 | 1 | 2022-12-19 | yes |
-| [Plant Variety Rights Amendment Act 1990](../act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | 1990 No 82 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Act 1999](../act/public/1999/122-plant-variety-rights-amendment-act-1999.md) | 1999 No 122 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/67-plant-variety-rights-amendment-regulations-1997.md) | SR 1997/67 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) | SR 1999/160 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/359-plant-variety-rights-amendment-regulations-2001.md) | SR 2001/359 | 1 | 2023-01-24 |  |
-| [Plant Variety Rights Regulations 1988](../secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) | SR 1988/101 | 1 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Act 1990](../act/public/1990/82-plant-variety-rights-amendment-act-1990.md) | 1990 No 82 | 3 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Act 1999](../act/public/1999/122-plant-variety-rights-amendment-act-1999.md) | 1999 No 122 | 3 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/67-plant-variety-rights-amendment-regulations-1997.md) | SR 1997/67 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/160-plant-variety-rights-amendment-regulations-1999.md) | SR 1999/160 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/359-plant-variety-rights-amendment-regulations-2001.md) | SR 2001/359 | 2 | 2023-01-24 |  |
+| [Plant Variety Rights Regulations 1988](../secondary-legislation/pco-drafted/1988/101-plant-variety-rights-regulations-1988.md) | SR 1988/101 | 3 | 2023-01-24 |  |
 | [Plant Variety Rights Regulations 2022](../secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | SL 2022/346 | 2 | 2022-12-19 | yes |
 | [Plumbers, Gasfitters, and Drainlayers (Self-certification and Certificate of Compliance Information) Regulations 2026](../secondary-legislation/pco-drafted/2026/171-plumbers-gasfitters-and-drainlayers-self-certification-and-certificate-of.md) | SL 2026/171 | 1 | 2026-06-08 | yes |
 | [Plumbers, Gasfitters, and Drainlayers (Self-Contained Vehicles) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/144-plumbers-gasfitters-and-drainlayers-self-contained-vehicles-amendment.md) | SL 2024/144 | 1 | 2024-07-29 | yes |
@@ -1630,15 +1630,15 @@
 | [Plumbers, Gasfitters, and Drainlayers Amendment Act 2013](../act/public/2013/73-plumbers-gasfitters-and-drainlayers-amendment-act-2013.md) | 2013 No 73 | 1 | 2013-09-13 | yes |
 | [Plumbers, Gasfitters, and Drainlayers Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/323-plumbers-gasfitters-and-drainlayers-amendment-regulations-2025.md) | SL 2025/323 | 1 | 2025-12-15 | yes |
 | [Plumbers, Gasfitters, and Drainlayers Regulations 2010](../secondary-legislation/pco-drafted/2010/47-plumbers-gasfitters-and-drainlayers-regulations-2010.md) | SR 2010/47 | 2 | 2026-01-15 | yes |
-| [Post Office Act Repeal Act 1987](../act/public/1987/115-post-office-act-repeal-act-1987.md) | 1987 No 115 | 1 | 2017-06-03 |  |
+| [Post Office Act Repeal Act 1987](../act/public/1987/115-post-office-act-repeal-act-1987.md) | 1987 No 115 | 3 | 2017-06-03 |  |
 | [Postal Services (Fees) Regulations 1998](../secondary-legislation/pco-drafted/1998/50-postal-services-fees-regulations-1998.md) | SR 1998/50 | 1 | 1998-03-27 | yes |
 | [Postal Services (Information Disclosure) Regulations 1998](../secondary-legislation/pco-drafted/1998/87-postal-services-information-disclosure-regulations-1998.md) | SR 1998/87 | 1 | 1998-05-15 | yes |
 | [Postal Services Act 1998](../act/public/1998/2-postal-services-act-1998.md) | 1998 No 2 | 10 | 2022-04-12 | yes |
 | [Postal Services Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/49-postal-services-act-commencement-order-1998.md) | SR 1998/49 | 1 | 2007-09-03 | yes |
 | [Product Safety Standards (Baby Walkers) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/211-product-safety-standards-baby-walkers-amendment-regulations-2005.md) | SR 2005/211 | 1 | 2007-09-04 | yes |
 | [Product Safety Standards (Baby Walkers) Regulations 2001](../secondary-legislation/pco-drafted/2001/348-product-safety-standards-baby-walkers-regulations-2001.md) | SR 2001/348 | 1 | 2005-08-18 | yes |
-| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2009/52 | 1 | 2017-04-18 |  |
-| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2008/199 | 1 | 2017-04-18 |  |
+| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/52-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2009/52 | 3 | 2017-04-18 |  |
+| [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2008](../secondary-legislation/pco-drafted/2008/199-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | SR 2008/199 | 4 | 2017-04-18 |  |
 | [Product Safety Standards (Children's Nightwear and Limited Daywear Having Reduced Fire Hazard) Regulations 2016](../secondary-legislation/pco-drafted/2016/58-product-safety-standards-childrens-nightwear-and-limited-daywear-having-reduced.md) | LI 2016/58 | 1 | 2016-03-14 | yes |
 | [Product Safety Standards (Children's Toys) Regulations 2005](../secondary-legislation/pco-drafted/2005/236-product-safety-standards-childrens-toys-regulations-2005.md) | SR 2005/236 | 1 | 2005-08-12 | yes |
 | [Product Safety Standards (Cigarette Lighters) Regulations 1998](../secondary-legislation/pco-drafted/1998/451-product-safety-standards-cigarette-lighters-regulations-1998.md) | SR 1998/451 | 2 | 2018-10-01 | yes |
@@ -1730,94 +1730,94 @@
 | [Retirement Villages Act Commencement Order 2006](../secondary-legislation/pco-drafted/2006/197-retirement-villages-act-commencement-order-2006.md) | SR 2006/197 | 1 | 2007-09-04 | yes |
 | [Retirement Villages Amendment Act 2007](../act/public/2007/78-retirement-villages-amendment-act-2007.md) | 2007 No 78 | 1 | 2007-11-05 | yes |
 | [Riccarton Racecourse Development Enabling Order 2017](../secondary-legislation/pco-drafted/2017/89-riccarton-racecourse-development-enabling-order-2017.md) | LI 2017/89 | 1 | 2017-05-15 | yes |
-| [Rugby World Cup 2011 (Dissolution) Regulations 2014](../secondary-legislation/pco-drafted/2014/342-rugby-world-cup-2011-dissolution-regulations-2014.md) | LI 2014/342 | 1 | 2017-06-03 |  |
-| [Rugby World Cup 2011 (Empowering) Act 2010](../act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) | 2010 No 123 | 1 | 2017-06-03 |  |
-| [Rugby World Cup 2011 (Empowering) Regulations 2010](../secondary-legislation/pco-drafted/2010/461-rugby-world-cup-2011-empowering-regulations-2010.md) | SR 2010/461 | 1 | 2017-06-03 |  |
-| [Sale of Goods (United Nations Convention) Act 1994](../act/public/1994/60-sale-of-goods-united-nations-convention-act-1994.md) | 1994 No 60 | 1 | 2017-09-01 |  |
-| [Sale of Goods Act 1908](../act/public/1908/168-sale-of-goods-act-1908.md) | 1908 No 168 | 1 | 2017-09-01 |  |
-| [Sale of Goods Amendment Act 2003](../act/public/2003/35-sale-of-goods-amendment-act-2003.md) | 2003 No 35 | 1 | 2017-09-01 |  |
+| [Rugby World Cup 2011 (Dissolution) Regulations 2014](../secondary-legislation/pco-drafted/2014/342-rugby-world-cup-2011-dissolution-regulations-2014.md) | LI 2014/342 | 2 | 2017-06-03 |  |
+| [Rugby World Cup 2011 (Empowering) Act 2010](../act/public/2010/123-rugby-world-cup-2011-empowering-act-2010.md) | 2010 No 123 | 6 | 2017-06-03 |  |
+| [Rugby World Cup 2011 (Empowering) Regulations 2010](../secondary-legislation/pco-drafted/2010/461-rugby-world-cup-2011-empowering-regulations-2010.md) | SR 2010/461 | 2 | 2017-06-03 |  |
+| [Sale of Goods (United Nations Convention) Act 1994](../act/public/1994/60-sale-of-goods-united-nations-convention-act-1994.md) | 1994 No 60 | 3 | 2017-09-01 |  |
+| [Sale of Goods Act 1908](../act/public/1908/168-sale-of-goods-act-1908.md) | 1908 No 168 | 5 | 2017-09-01 |  |
+| [Sale of Goods Amendment Act 2003](../act/public/2003/35-sale-of-goods-amendment-act-2003.md) | 2003 No 35 | 3 | 2017-09-01 |  |
 | [Screen Industry Workers (Registrar Functions and Other Prescribed Matters) Regulations 2022](../secondary-legislation/pco-drafted/2022/299-screen-industry-workers-registrar-functions-and-other-prescribed-matters.md) | SL 2022/299 | 1 | 2022-11-14 | yes |
 | [Screen Industry Workers Act 2022](../act/public/2022/52-screen-industry-workers-act-2022.md) | 2022 No 52 | 1 | 2022-09-30 | yes |
-| [Seamen's Union Funds Act 1971](../act/public/1971/71-seamens-union-funds-act-1971.md) | 1971 No 71 | 1 | 2017-06-03 |  |
-| [Securities (Disclosure) Amendment Act 2009](../act/public/2009/23-securities-disclosure-amendment-act-2009.md) | 2009 No 23 | 1 | 2014-12-01 |  |
-| [Securities (Fees) Regulations 1998](../secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) | SR 1998/461 | 1 | 2014-12-01 |  |
-| [Securities (Local Authority Exemption) Amendment Act 2008](../act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) | 2008 No 23 | 1 | 2014-12-01 |  |
-| [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](../secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) | SR 2008/153 | 1 | 2014-12-01 |  |
-| [Securities Act (Contributory Mortgage) Regulations 1988](../secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) | SR 1988/143 | 1 | 2014-12-01 |  |
-| [Securities Act (Sharebrokers) Exemption Notice 1984](../secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) | SR 1984/333 | 1 | 2012-10-01 |  |
-| [Securities Act 1978](../act/public/1978/103-securities-act-1978.md) | 1978 No 103 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act (No 2) 1994](../act/public/1994/158-securities-amendment-act-no-2-1994.md) | 1994 No 158 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act (No 2) 1997](../act/public/1997/54-securities-amendment-act-no-2-1997.md) | 1997 No 54 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act (No 2) 2001](../act/public/2001/29-securities-amendment-act-no-2-2001.md) | 2001 No 29 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 1986](../act/public/1986/109-securities-amendment-act-1986.md) | 1986 No 109 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 1996](../act/public/1996/100-securities-amendment-act-1996.md) | 1996 No 100 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 1997](../act/public/1997/16-securities-amendment-act-1997.md) | 1997 No 16 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 1998](../act/public/1998/59-securities-amendment-act-1998.md) | 1998 No 59 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2000](../act/public/2000/35-securities-amendment-act-2000.md) | 2000 No 35 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2001](../act/public/2001/25-securities-amendment-act-2001.md) | 2001 No 25 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2002](../act/public/2002/43-securities-amendment-act-2002.md) | 2002 No 43 | 1 | 2014-12-01 |  |
+| [Seamen's Union Funds Act 1971](../act/public/1971/71-seamens-union-funds-act-1971.md) | 1971 No 71 | 5 | 2017-06-03 |  |
+| [Securities (Disclosure) Amendment Act 2009](../act/public/2009/23-securities-disclosure-amendment-act-2009.md) | 2009 No 23 | 2 | 2014-12-01 |  |
+| [Securities (Fees) Regulations 1998](../secondary-legislation/pco-drafted/1998/461-securities-fees-regulations-1998.md) | SR 1998/461 | 5 | 2014-12-01 |  |
+| [Securities (Local Authority Exemption) Amendment Act 2008](../act/public/2008/23-securities-local-authority-exemption-amendment-act-2008.md) | 2008 No 23 | 2 | 2014-12-01 |  |
+| [Securities (Mutual Recognition of Securities Offerings—Australia) Regulations 2008](../secondary-legislation/pco-drafted/2008/153-securities-mutual-recognition-of-securities-offeringsaustralia-regulations-2008.md) | SR 2008/153 | 5 | 2014-12-01 |  |
+| [Securities Act (Contributory Mortgage) Regulations 1988](../secondary-legislation/pco-drafted/1988/143-securities-act-contributory-mortgage-regulations-1988.md) | SR 1988/143 | 4 | 2014-12-01 |  |
+| [Securities Act (Sharebrokers) Exemption Notice 1984](../secondary-legislation/pco-drafted/1984/333-securities-act-sharebrokers-exemption-notice-1984.md) | SR 1984/333 | 3 | 2012-10-01 |  |
+| [Securities Act 1978](../act/public/1978/103-securities-act-1978.md) | 1978 No 103 | 25 | 2014-12-01 |  |
+| [Securities Amendment Act (No 2) 1994](../act/public/1994/158-securities-amendment-act-no-2-1994.md) | 1994 No 158 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act (No 2) 1997](../act/public/1997/54-securities-amendment-act-no-2-1997.md) | 1997 No 54 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act (No 2) 2001](../act/public/2001/29-securities-amendment-act-no-2-2001.md) | 2001 No 29 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 1986](../act/public/1986/109-securities-amendment-act-1986.md) | 1986 No 109 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 1996](../act/public/1996/100-securities-amendment-act-1996.md) | 1996 No 100 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 1997](../act/public/1997/16-securities-amendment-act-1997.md) | 1997 No 16 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 1998](../act/public/1998/59-securities-amendment-act-1998.md) | 1998 No 59 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 2000](../act/public/2000/35-securities-amendment-act-2000.md) | 2000 No 35 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 2001](../act/public/2001/25-securities-amendment-act-2001.md) | 2001 No 25 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 2002](../act/public/2002/43-securities-amendment-act-2002.md) | 2002 No 43 | 4 | 2014-12-01 |  |
 | [Securities Amendment Act 2002 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/10-securities-amendment-act-2002-commencement-order-2009.md) | SR 2009/10 | 1 | 2009-02-09 | yes |
-| [Securities Amendment Act 2004](../act/public/2004/31-securities-amendment-act-2004.md) | 2004 No 31 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2006](../act/public/2006/46-securities-amendment-act-2006.md) | 2006 No 46 | 1 | 2014-12-01 |  |
+| [Securities Amendment Act 2004](../act/public/2004/31-securities-amendment-act-2004.md) | 2004 No 31 | 3 | 2014-12-01 |  |
+| [Securities Amendment Act 2006](../act/public/2006/46-securities-amendment-act-2006.md) | 2006 No 46 | 4 | 2014-12-01 |  |
 | [Securities Amendment Act 2006 Commencement Order 2007](../secondary-legislation/pco-drafted/2007/369-securities-amendment-act-2006-commencement-order-2007.md) | SR 2007/369 | 1 | 2007-12-14 | yes |
-| [Securities Amendment Act 2007](../act/public/2007/79-securities-amendment-act-2007.md) | 2007 No 79 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2009](../act/public/2009/56-securities-amendment-act-2009.md) | 2009 No 56 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2010](../act/public/2010/83-securities-amendment-act-2010.md) | 2010 No 83 | 1 | 2014-12-01 |  |
-| [Securities Amendment Act 2011](../act/public/2011/6-securities-amendment-act-2011.md) | 2011 No 6 | 1 | 2014-12-01 |  |
-| [Securities Amendment Regulations (No 2) 2011](../secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) | SR 2011/281 | 1 | 2014-12-01 |  |
-| [Securities Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) | LI 2014/339 | 1 | 2014-12-01 |  |
-| [Securities Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) | SR 2011/226 | 1 | 2014-12-01 |  |
-| [Securities Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/54-securities-amendment-regulations-2014.md) | LI 2014/54 | 1 | 2014-12-01 |  |
-| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2004/90 | 1 | 2014-12-01 |  |
-| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/22-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2004/22 | 1 | 2014-12-01 |  |
-| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/300-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2008/300 | 1 | 2014-12-01 |  |
-| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003](../secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2003/382 | 1 | 2014-12-01 |  |
-| [Securities Markets (Fees) Regulations 2003](../secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) | SR 2003/383 | 1 | 2014-12-01 |  |
-| [Securities Markets (Insider Trading Exemption—Fonterra Co-operative Group Limited) Regulations 2012](../secondary-legislation/pco-drafted/2012/322-securities-markets-insider-trading-exemptionfonterra-co-operative-group-limited.md) | SR 2012/322 | 1 | 2014-12-01 |  |
-| [Securities Markets (Insider Trading Exemption—Futures Contracts) Regulations 2010](../secondary-legislation/pco-drafted/2010/354-securities-markets-insider-trading-exemptionfutures-contracts-regulations-2010.md) | SR 2010/354 | 1 | 2014-12-01 |  |
-| [Securities Markets (Market Manipulation) Regulations 2007](../secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) | SR 2007/373 | 1 | 2014-12-01 |  |
+| [Securities Amendment Act 2007](../act/public/2007/79-securities-amendment-act-2007.md) | 2007 No 79 | 2 | 2014-12-01 |  |
+| [Securities Amendment Act 2009](../act/public/2009/56-securities-amendment-act-2009.md) | 2009 No 56 | 2 | 2014-12-01 |  |
+| [Securities Amendment Act 2010](../act/public/2010/83-securities-amendment-act-2010.md) | 2010 No 83 | 2 | 2014-12-01 |  |
+| [Securities Amendment Act 2011](../act/public/2011/6-securities-amendment-act-2011.md) | 2011 No 6 | 4 | 2014-12-01 |  |
+| [Securities Amendment Regulations (No 2) 2011](../secondary-legislation/pco-drafted/2011/281-securities-amendment-regulations-no-2-2011.md) | SR 2011/281 | 2 | 2014-12-01 |  |
+| [Securities Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/339-securities-amendment-regulations-no-2-2014.md) | LI 2014/339 | 2 | 2014-12-01 |  |
+| [Securities Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/226-securities-amendment-regulations-2011.md) | SR 2011/226 | 2 | 2014-12-01 |  |
+| [Securities Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/54-securities-amendment-regulations-2014.md) | LI 2014/54 | 2 | 2014-12-01 |  |
+| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/90-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2004/90 | 2 | 2014-12-01 |  |
+| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/22-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2004/22 | 2 | 2014-12-01 |  |
+| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/300-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2008/300 | 2 | 2014-12-01 |  |
+| [Securities Markets (Disclosure of Relevant Interests by Directors and Officers) Regulations 2003](../secondary-legislation/pco-drafted/2003/382-securities-markets-disclosure-of-relevant-interests-by-directors-and-officers.md) | SR 2003/382 | 4 | 2014-12-01 |  |
+| [Securities Markets (Fees) Regulations 2003](../secondary-legislation/pco-drafted/2003/383-securities-markets-fees-regulations-2003.md) | SR 2003/383 | 4 | 2014-12-01 |  |
+| [Securities Markets (Insider Trading Exemption—Fonterra Co-operative Group Limited) Regulations 2012](../secondary-legislation/pco-drafted/2012/322-securities-markets-insider-trading-exemptionfonterra-co-operative-group-limited.md) | SR 2012/322 | 2 | 2014-12-01 |  |
+| [Securities Markets (Insider Trading Exemption—Futures Contracts) Regulations 2010](../secondary-legislation/pco-drafted/2010/354-securities-markets-insider-trading-exemptionfutures-contracts-regulations-2010.md) | SR 2010/354 | 2 | 2014-12-01 |  |
+| [Securities Markets (Market Manipulation) Regulations 2007](../secondary-legislation/pco-drafted/2007/373-securities-markets-market-manipulation-regulations-2007.md) | SR 2007/373 | 4 | 2014-12-01 |  |
 | [Securities Markets (NZAX Conduct Rules Approval ) Order 2003](../secondary-legislation/pco-drafted/2003/286-securities-markets-nzax-conduct-rules-approval-order-2003.md) | SR 2003/286 | 1 | 2003-10-24 | yes |
-| [Securities Markets (Substantial Security Holders) Regulations 2007](../secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) | SR 2007/372 | 1 | 2014-12-01 |  |
-| [Securities Markets (Unsolicited Offers) Regulations 2012](../secondary-legislation/pco-drafted/2012/331-securities-markets-unsolicited-offers-regulations-2012.md) | SR 2012/331 | 1 | 2014-12-01 |  |
-| [Securities Markets Act 1988](../act/public/1988/234-securities-markets-act-1988.md) | 1988 No 234 | 1 | 2014-12-01 |  |
-| [Securities Markets Act Commencement Order 2004](../secondary-legislation/pco-drafted/2004/21-securities-markets-act-commencement-order-2004.md) | SR 2004/21 | 1 | 2014-12-01 |  |
-| [Securities Markets Amendment Act 2002](../act/public/2002/44-securities-markets-amendment-act-2002.md) | 2002 No 44 | 1 | 2014-12-01 |  |
-| [Securities Markets Amendment Act 2004](../act/public/2004/32-securities-markets-amendment-act-2004.md) | 2004 No 32 | 1 | 2014-12-01 |  |
-| [Securities Markets Amendment Act 2006](../act/public/2006/47-securities-markets-amendment-act-2006.md) | 2006 No 47 | 1 | 2014-12-01 |  |
+| [Securities Markets (Substantial Security Holders) Regulations 2007](../secondary-legislation/pco-drafted/2007/372-securities-markets-substantial-security-holders-regulations-2007.md) | SR 2007/372 | 3 | 2014-12-01 |  |
+| [Securities Markets (Unsolicited Offers) Regulations 2012](../secondary-legislation/pco-drafted/2012/331-securities-markets-unsolicited-offers-regulations-2012.md) | SR 2012/331 | 2 | 2014-12-01 |  |
+| [Securities Markets Act 1988](../act/public/1988/234-securities-amendment-act-1988.md) | 1988 No 234 | 11 | 2014-12-01 |  |
+| [Securities Markets Act Commencement Order 2004](../secondary-legislation/pco-drafted/2004/21-securities-markets-act-commencement-order-2004.md) | SR 2004/21 | 2 | 2014-12-01 |  |
+| [Securities Markets Amendment Act 2002](../act/public/2002/44-securities-markets-amendment-act-2002.md) | 2002 No 44 | 5 | 2014-12-01 |  |
+| [Securities Markets Amendment Act 2004](../act/public/2004/32-securities-markets-amendment-act-2004.md) | 2004 No 32 | 3 | 2014-12-01 |  |
+| [Securities Markets Amendment Act 2006](../act/public/2006/47-securities-markets-amendment-act-2006.md) | 2006 No 47 | 4 | 2014-12-01 |  |
 | [Securities Markets Amendment Act 2006 Commencement Order 2007](../secondary-legislation/pco-drafted/2007/367-securities-markets-amendment-act-2006-commencement-order-2007.md) | SR 2007/367 | 1 | 2007-12-14 | yes |
-| [Securities Markets Amendment Act 2009](../act/public/2009/54-securities-markets-amendment-act-2009.md) | 2009 No 54 | 1 | 2014-12-01 |  |
-| [Securities Markets Amendment Act 2011](../act/public/2011/7-securities-markets-amendment-act-2011.md) | 2011 No 7 | 1 | 2014-12-01 |  |
-| [Securities Regulations 2009](../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) | SR 2009/230 | 1 | 2014-12-01 |  |
+| [Securities Markets Amendment Act 2009](../act/public/2009/54-securities-markets-amendment-act-2009.md) | 2009 No 54 | 2 | 2014-12-01 |  |
+| [Securities Markets Amendment Act 2011](../act/public/2011/7-securities-markets-amendment-act-2011.md) | 2011 No 7 | 2 | 2014-12-01 |  |
+| [Securities Regulations 2009](../secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md) | SR 2009/230 | 12 | 2014-12-01 |  |
 | [Securities Transfer (Approval of Austraclear New Zealand Electronic Registries Interface System) Order 2010](../secondary-legislation/pco-drafted/2010/4-securities-transfer-approval-of-austraclear-new-zealand-electronic-registries.md) | SR 2010/4 | 2 | 2014-12-01 | yes |
 | [Securities Transfer (Approval of FASTER System) Order 2001](../secondary-legislation/pco-drafted/2001/238-securities-transfer-approval-of-faster-system-order-2001.md) | SR 2001/238 | 2 | 2014-12-01 | yes |
 | [Securities Transfer (Approval of System for Electronic Transfer of Securities on Australian Stock Exchange) Amendment Order 1998](../secondary-legislation/pco-drafted/1998/20-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | SR 1998/20 | 1 | 2007-09-03 | yes |
 | [Securities Transfer (Approval of System for Electronic Transfer of Securities on Australian Stock Exchange) Order 1997](../secondary-legislation/pco-drafted/1997/102-securities-transfer-approval-of-system-for-electronic-transfer-of-securities-on.md) | SR 1997/102 | 2 | 2014-12-01 | yes |
-| [Securities Transfer Act 1991](../act/public/1991/119-securities-transfer-act-1991.md) | 1991 No 119 | 1 | 2014-12-01 |  |
-| [Securities Trustees and Statutory Supervisors Regulations 2011](../secondary-legislation/pco-drafted/2011/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) | SR 2011/282 | 1 | 2014-12-01 |  |
+| [Securities Transfer Act 1991](../act/public/1991/119-securities-transfer-act-1991.md) | 1991 No 119 | 9 | 2014-12-01 |  |
+| [Securities Trustees and Statutory Supervisors Regulations 2011](../secondary-legislation/pco-drafted/2011/282-securities-trustees-and-statutory-supervisors-regulations-2011.md) | SR 2011/282 | 2 | 2014-12-01 |  |
 | [Self-contained Motor Vehicles Legislation Act 2023](../act/public/2023/24-self-contained-motor-vehicles-legislation-act-2023.md) | 2023 No 24 | 2 | 2023-07-13 | yes |
 | [Self-contained Motor Vehicles Legislation Act 2023 Commencement Order 2023](../secondary-legislation/pco-drafted/2023/135-self-contained-motor-vehicles-legislation-act-2023-commencement-order-2023.md) | SL 2023/135 | 1 | 2023-06-12 | yes |
-| [Sharebrokers Act (Increase in Fees) Order 1987](../secondary-legislation/pco-drafted/1987/57-sharebrokers-act-increase-in-fees-order-1987.md) | SR 1987/57 | 1 | 2011-07-01 |  |
-| [Sharebrokers Act (Increase in Fees) Order 1991](../secondary-legislation/pco-drafted/1991/192-sharebrokers-act-increase-in-fees-order-1991.md) | SR 1991/192 | 1 | 2011-07-01 |  |
+| [Sharebrokers Act (Increase in Fees) Order 1987](../secondary-legislation/pco-drafted/1987/57-sharebrokers-act-increase-in-fees-order-1987.md) | SR 1987/57 | 2 | 2011-07-01 |  |
+| [Sharebrokers Act (Increase in Fees) Order 1991](../secondary-legislation/pco-drafted/1991/192-sharebrokers-act-increase-in-fees-order-1991.md) | SR 1991/192 | 2 | 2011-07-01 |  |
 | [Sharemilking Agreements Act 1937](../act/public/1937/37-share-milking-agreements-act-1937.md) | 1937 No 37 | 9 | 2023-12-23 | yes |
 | [Sharemilking Agreements Order 2011](../secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md) | SR 2011/295 | 4 | 2023-12-23 | yes |
 | [Shop Trading Hours Act 1990](../act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) | 1990 No 57 | 7 | 2022-04-12 | yes |
 | [Shop Trading Hours Act Repeal Amendment Act 2001](../act/public/2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md) | 2001 No 16 | 2 | 2007-09-03 | yes |
 | [Shop Trading Hours Amendment Act 2016](../act/public/2016/39-shop-trading-hours-amendment-act-2016.md) | 2016 No 39 | 1 | 2016-08-29 | yes |
-| [Southland Electricity Act 1993](../act/public/1993/147-southland-electricity-act-1993.md) | 1993 No 147 | 1 | 2017-06-03 |  |
-| [Spray Coating Regulations 1962](../secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) | SR 1962/54 | 1 | 2025-10-28 |  |
-| [Standards Act 1988](../act/public/1988/5-standards-act-1988.md) | 1988 No 5 | 1 | 2016-03-01 |  |
-| [Standards Amendment Act 2003](../act/public/2003/97-standards-amendment-act-2003.md) | 2003 No 97 | 1 | 2016-03-01 |  |
-| [Standards Amendment Act 2006](../act/public/2006/44-standards-amendment-act-2006.md) | 2006 No 44 | 1 | 2016-03-01 |  |
-| [Standards Amendment Act 2006 Commencement Order 2006](../secondary-legislation/pco-drafted/2006/326-standards-amendment-act-2006-commencement-order-2006.md) | SR 2006/326 | 1 | 2016-03-01 |  |
+| [Southland Electricity Act 1993](../act/public/1993/147-southland-electricity-act-1993.md) | 1993 No 147 | 3 | 2017-06-03 |  |
+| [Spray Coating Regulations 1962](../secondary-legislation/pco-drafted/1962/54-spray-coating-regulations-1962.md) | SR 1962/54 | 3 | 2025-10-28 |  |
+| [Standards Act 1988](../act/public/1988/5-standards-act-1988.md) | 1988 No 5 | 3 | 2016-03-01 |  |
+| [Standards Amendment Act 2003](../act/public/2003/97-standards-amendment-act-2003.md) | 2003 No 97 | 3 | 2016-03-01 |  |
+| [Standards Amendment Act 2006](../act/public/2006/44-standards-amendment-act-2006.md) | 2006 No 44 | 3 | 2016-03-01 |  |
+| [Standards Amendment Act 2006 Commencement Order 2006](../secondary-legislation/pco-drafted/2006/326-standards-amendment-act-2006-commencement-order-2006.md) | SR 2006/326 | 2 | 2016-03-01 |  |
 | [Standards and Accreditation Act 2015](../act/public/2015/91-standards-and-accreditation-act-2015.md) | 2015 No 91 | 5 | 2025-03-30 | yes |
 | [Standards and Accreditation Act Commencement Order 2015](../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md) | LI 2015/312 | 1 | 2015-12-07 | yes |
-| [Standards Regulations 2006](../secondary-legislation/pco-drafted/2006/327-standards-regulations-2006.md) | SR 2006/327 | 1 | 2016-03-01 |  |
+| [Standards Regulations 2006](../secondary-legislation/pco-drafted/2006/327-standards-regulations-2006.md) | SR 2006/327 | 2 | 2016-03-01 |  |
 | [Stratford Electric Lighting Act 1898](../act/private/1898/1-stratford-electric-lighting-act-1898.md) | 1898 No 1 | 3 | 2021-10-28 | yes |
 | [Sunscreen (Product Safety Standard) Act 2022](../act/public/2022/4-sunscreen-product-safety-standard-act-2022.md) | 2022 No 4 | 1 | 2022-03-08 | yes |
-| [Superannuation Schemes (Fees) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) | SR 2001/358 | 1 | 2014-12-01 |  |
-| [Superannuation Schemes (Fees) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/359-superannuation-schemes-fees-amendment-regulations-2006.md) | SR 2006/359 | 1 | 2014-12-01 |  |
-| [Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983](../act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) | 1983 No 38 | 1 | 2012-08-31 |  |
-| [Takeovers (Fees) Regulations 2001](../secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) | SR 2001/160 | 1 | 2018-10-29 |  |
+| [Superannuation Schemes (Fees) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/358-superannuation-schemes-fees-amendment-regulations-2001.md) | SR 2001/358 | 2 | 2014-12-01 |  |
+| [Superannuation Schemes (Fees) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/359-superannuation-schemes-fees-amendment-regulations-2006.md) | SR 2006/359 | 2 | 2014-12-01 |  |
+| [Synthetic Fuels Plant (Effluent Disposal) Empowering Act 1983](../act/public/1983/38-synthetic-fuels-plant-effluent-disposal-empowering-act-1983.md) | 1983 No 38 | 3 | 2012-08-31 |  |
+| [Takeovers (Fees) Regulations 2001](../secondary-legislation/pco-drafted/2001/160-takeovers-fees-regulations-2001.md) | SR 2001/160 | 5 | 2018-10-29 |  |
 | [Takeovers Act 1993](../act/public/1993/107-takeovers-act-1993.md) | 1993 No 107 | 24 | 2026-11-02 | yes |
 | [Takeovers Amendment Act 2001](../act/public/2001/30-takeovers-amendment-act-2001.md) | 2001 No 30 | 2 | 2007-09-03 | yes |
 | [Takeovers Amendment Act 2002](../act/public/2002/45-takeovers-amendment-act-2002.md) | 2002 No 45 | 2 | 2007-09-03 | yes |
@@ -1847,8 +1847,8 @@
 | [Tariff (Harmonised System) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/389-tariff-harmonised-system-amendment-order-2001.md) | SR 2001/389 | 2 | 2010-01-01 | yes |
 | [Tariff (Harmonised System) Amendment Order 2002](../secondary-legislation/pco-drafted/2002/83-tariff-harmonised-system-amendment-order-2002.md) | SR 2002/83 | 1 | 2007-09-03 | yes |
 | [Tariff (Least Developed Countries Duty Removal) Amendment Order 2001](../secondary-legislation/pco-drafted/2001/109-tariff-least-developed-countries-duty-removal-amendment-order-2001.md) | SR 2001/109 | 1 | 2007-09-03 | yes |
-| [Tariff (Less Developed Countries and Least Developed Countries) Amendment Order 2005](../secondary-legislation/pco-drafted/2005/258-tariff-less-developed-countries-and-least-developed-countries-amendment-order.md) | SR 2005/258 | 1 | 2023-10-01 |  |
-| [Tariff (Less Developed Countries and Least Developed Countries) Order 2005](../secondary-legislation/pco-drafted/2005/18-tariff-less-developed-countries-and-least-developed-countries-order-2005.md) | SR 2005/18 | 1 | 2023-10-01 |  |
+| [Tariff (Less Developed Countries and Least Developed Countries) Amendment Order 2005](../secondary-legislation/pco-drafted/2005/258-tariff-less-developed-countries-and-least-developed-countries-amendment-order.md) | SR 2005/258 | 2 | 2023-10-01 |  |
+| [Tariff (Less Developed Countries and Least Developed Countries) Order 2005](../secondary-legislation/pco-drafted/2005/18-tariff-less-developed-countries-and-least-developed-countries-order-2005.md) | SR 2005/18 | 2 | 2023-10-01 |  |
 | [Tariff (Less Developed Countries and Least Developed Countries) Order 2023](../secondary-legislation/pco-drafted/2023/140-tariff-less-developed-countries-and-least-developed-countries-order-2023.md) | SL 2023/140 | 1 | 2023-06-12 | yes |
 | [Tariff (Malaysia Free Trade Agreement) Amendment Act 2010](../act/public/2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md) | 2010 No 45 | 2 | 2010-08-01 | yes |
 | [Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 Commencement Order 2010](../secondary-legislation/pco-drafted/2010/188-tariff-malaysia-free-trade-agreement-amendment-act-2010-commencement-order-2010.md) | SR 2010/188 | 1 | 2010-07-05 | yes |
@@ -1894,7 +1894,7 @@
 | [Tariff Amendment Order 2008](../secondary-legislation/pco-drafted/2008/221-tariff-amendment-order-2008.md) | SR 2008/221 | 3 | 2010-01-01 | yes |
 | [Tariff Exemption (Inter-Governmental Agreements) Order 1996](../secondary-legislation/pco-drafted/1996/227-tariff-exemption-inter-governmental-agreements-order-1996.md) | SR 1996/227 | 1 | 1997-12-11 | yes |
 | [Telecommunications (Approval of Code for Access to Multi-Unit Complexes) Order 2013](../secondary-legislation/pco-drafted/2013/119-telecommunications-approval-of-code-for-access-to-multi-unit-complexes-order.md) | SR 2013/119 | 1 | 2013-04-22 | yes |
-| [Telecommunications (Call Data Warrant) Regulations 1997](../secondary-legislation/pco-drafted/1997/348-telecommunications-call-data-warrant-regulations-1997.md) | SR 1997/348 | 1 | 2012-10-01 |  |
+| [Telecommunications (Call Data Warrant) Regulations 1997](../secondary-legislation/pco-drafted/1997/348-telecommunications-call-data-warrant-regulations-1997.md) | SR 1997/348 | 2 | 2012-10-01 |  |
 | [Telecommunications (Declaration of TSO Instrument) Order 2011](../secondary-legislation/pco-drafted/2011/301-telecommunications-declaration-of-tso-instrument-order-2011.md) | SR 2011/301 | 1 | 2011-08-29 | yes |
 | [Telecommunications (Development Levy) Amendment Act 2015](../act/public/2015/54-telecommunications-development-levy-amendment-act-2015.md) | 2015 No 54 | 1 | 2015-05-27 | yes |
 | [Telecommunications (Interception Capability and Security) Act 2013](../act/public/2013/91-telecommunications-interception-capability-and-security-act-2013.md) | 2013 No 91 | 7 | 2025-10-01 | yes |
@@ -1909,14 +1909,14 @@
 | [Telecommunications (Regulated Fibre Service Providers) Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/156-telecommunications-regulated-fibre-service-providers-amendment-regulations-2022.md) | SL 2022/156 | 1 | 2022-05-23 | yes |
 | [Telecommunications (Regulated Fibre Service Providers) Regulations 2019](../secondary-legislation/pco-drafted/2019/275-telecommunications-regulated-fibre-service-providers-regulations-2019.md) | LI 2019/275 | 3 | 2022-07-01 | yes |
 | [Telecommunications (Regulated Fibre Services) Regulations 2021](../secondary-legislation/pco-drafted/2021/259-telecommunications-regulated-fibre-services-regulations-2021.md) | LI 2021/259 | 1 | 2021-09-13 | yes |
-| [Telecommunications (Residual Provisions) Act 1987](../act/public/1987/116-telecommunications-residual-provisions-act-1987.md) | 1987 No 116 | 1 | 2012-10-01 |  |
+| [Telecommunications (Residual Provisions) Act 1987](../act/public/1987/116-telecommunications-act-1987.md) | 1987 No 116 | 4 | 2012-10-01 |  |
 | [Telecommunications (Retail Services and Bundle of Retail Services) Order 2011](../secondary-legislation/pco-drafted/2011/200-telecommunications-retail-services-and-bundle-of-retail-services-order-2011.md) | SR 2011/200 | 1 | 2011-05-30 | yes |
 | [Telecommunications (Spark’s Resale Services) Order 2020](../secondary-legislation/pco-drafted/2020/182-telecommunications-sparks-resale-services-order-2020.md) | LI 2020/182 | 1 | 2020-08-03 | yes |
 | [Telecommunications (Structural Separation—Approval of Asset Allocation Plan) Order 2011](../secondary-legislation/pco-drafted/2011/302-telecommunications-structural-separationapproval-of-asset-allocation-plan-order.md) | SR 2011/302 | 1 | 2011-08-29 | yes |
 | [Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011](../act/public/2011/27-telecommunications-tso-broadband-and-other-matters-amendment-act-2011.md) | 2011 No 27 | 2 | 2011-11-30 | yes |
 | [Telecommunications Act 2001](../act/public/2001/103-telecommunications-act-2001.md) | 2001 No 103 | 37 | 2026-11-02 | yes |
 | [Telecommunications Amendment Act (No 2) 2006](../act/public/2006/83-telecommunications-amendment-act-no-2-2006.md) | 2006 No 83 | 4 | 2018-11-13 | yes |
-| [Telecommunications Amendment Act 2001](../act/public/2001/80-telecommunications-amendment-act-2001.md) | 2001 No 80 | 1 | 2012-10-01 |  |
+| [Telecommunications Amendment Act 2001](../act/public/2001/80-telecommunications-amendment-act-2001.md) | 2001 No 80 | 3 | 2012-10-01 |  |
 | [Telecommunications Amendment Act 2005](../act/public/2005/70-telecommunications-amendment-act-2005.md) | 2005 No 70 | 2 | 2007-09-03 | yes |
 | [Telecommunications Amendment Act 2006](../act/public/2006/53-telecommunications-amendment-act-2006.md) | 2006 No 53 | 2 | 2007-09-03 | yes |
 | [Telecommunications Amendment Act 2010](../act/public/2010/90-telecommunications-amendment-act-2010.md) | 2010 No 90 | 1 | 2010-07-06 | yes |
@@ -1939,17 +1939,17 @@
 | [Telecommunications Network Operators Order 1995](../secondary-legislation/pco-drafted/1995/84-telecommunications-network-operators-order-1995.md) | SR 1995/84 | 2 | 2008-09-18 | yes |
 | [Telecommunications Network Operators Order 1996](../secondary-legislation/pco-drafted/1996/177-telecommunications-network-operators-order-1996.md) | SR 1996/177 | 2 | 2008-09-18 | yes |
 | [Telecommunications Network Operators Order 1997](../secondary-legislation/pco-drafted/1997/41-telecommunications-network-operators-order-1997.md) | SR 1997/41 | 2 | 2008-09-18 | yes |
-| [Telecommunications Network Operators Order 2000](../secondary-legislation/pco-drafted/2000/188-telecommunications-network-operators-order-2000.md) | SR 2000/188 | 1 | 2001-12-20 | yes |
+| [Telecommunications Network Operators Order 2000](../secondary-legislation/pco-drafted/2000/188-telecommunications-network-operators-order-2000.md) | SR 2000/188 | 2 | 2001-12-20 | yes |
 | [Telecommunications Operators (Commerce Commission Costs) Levy Amendment Regulations 2022](../secondary-legislation/pco-drafted/2022/157-telecommunications-operators-commerce-commission-costs-levy-amendment.md) | SL 2022/157 | 1 | 2022-05-23 | yes |
-| [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011](../secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) | SR 2011/325 | 1 | 2019-10-31 |  |
+| [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2011](../secondary-legislation/pco-drafted/2011/325-telecommunications-operators-commerce-commission-costs-levy-regulations-2011.md) | SR 2011/325 | 2 | 2019-10-31 |  |
 | [Telecommunications Operators (Commerce Commission Costs) Levy Regulations 2019](../secondary-legislation/pco-drafted/2019/233-telecommunications-operators-commerce-commission-costs-levy-regulations-2019.md) | LI 2019/233 | 2 | 2022-07-01 | yes |
-| [Temporary Safeguard Authorities Act 1987](../act/public/1987/88-temporary-safeguard-authorities-act-1987.md) | 1987 No 88 | 1 | 2014-11-12 |  |
-| [Testing Laboratory Registration Act 1972](../act/public/1972/36-testing-laboratory-registration-act-1972.md) | 1972 No 36 | 1 | 2015-10-21 |  |
-| [Testing Laboratory Registration Amendment Act 1988](../act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) | 1988 No 167 | 1 | 2015-10-21 |  |
-| [Testing Laboratory Registration Amendment Act 2006](../act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) | 2006 No 45 | 1 | 2015-10-21 |  |
-| [Tobacco Growing Industry Repeal Act 1987](../act/public/1987/6-tobacco-growing-industry-repeal-act-1987.md) | 1987 No 6 | 1 | 2017-06-03 |  |
+| [Temporary Safeguard Authorities Act 1987](../act/public/1987/88-temporary-safeguard-authorities-act-1987.md) | 1987 No 88 | 4 | 2014-11-12 |  |
+| [Testing Laboratory Registration Act 1972](../act/public/1972/36-testing-laboratory-registration-act-1972.md) | 1972 No 36 | 4 | 2015-10-21 |  |
+| [Testing Laboratory Registration Amendment Act 1988](../act/public/1988/167-testing-laboratory-registration-amendment-act-1988.md) | 1988 No 167 | 3 | 2015-10-21 |  |
+| [Testing Laboratory Registration Amendment Act 2006](../act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) | 2006 No 45 | 3 | 2015-10-21 |  |
+| [Tobacco Growing Industry Repeal Act 1987](../act/public/1987/6-tobacco-growing-industry-repeal-act-1987.md) | 1987 No 6 | 3 | 2017-06-03 |  |
 | [Tourist and Health Resorts Control Act 1908](../act/public/1908/194-tourist-and-health-resorts-control-act-1908.md) | 1908 No 194 | 5 | 2013-08-05 | yes |
-| [Tourist Hotel Corporation of New Zealand Act (Vesting and Commencement) Order 1990](../secondary-legislation/pco-drafted/1990/60-tourist-hotel-corporation-of-new-zealand-act-vesting-and-commencement-order-1990.md) | SR 1990/60 | 1 | 2017-06-03 |  |
+| [Tourist Hotel Corporation of New Zealand Act (Vesting and Commencement) Order 1990](../secondary-legislation/pco-drafted/1990/60-tourist-hotel-corporation-of-new-zealand-act-vesting-and-commencement-order-1990.md) | SR 1990/60 | 2 | 2017-06-03 |  |
 | [Trade (Anti-dumping and Countervailing Duties) Act 1988](../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) | 1988 No 158 | 9 | 2026-09-04 | yes |
 | [Trade (Anti-dumping and Countervailing Duties) Amendment Act 2017](../act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | 2017 No 21 | 2 | 2017-05-29 | yes |
 | [Trade (Safeguard Measures) Act 2014](../act/public/2014/66-trade-safeguard-measures-act-2014.md) | 2014 No 66 | 6 | 2024-05-01 | yes |
@@ -1993,33 +1993,33 @@
 | [Trans-Tasman Mutual Recognition Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/61-trans-tasman-mutual-recognition-act-commencement-order-1998.md) | SR 1998/61 | 1 | 2007-09-03 | yes |
 | [Trans-Tasman Mutual Recognition Amendment Act 2010](../act/public/2010/91-trans-tasman-mutual-recognition-amendment-act-2010.md) | 2010 No 91 | 1 | 2010-07-06 | yes |
 | [Trustee Companies Management (Perpetual Trustees) Termination Order 1979](../secondary-legislation/pco-drafted/1979/206-trustee-companies-management-perpetual-trustees-termination-order-1979.md) | SR 1979/206 | 1 | 1979-09-28 | yes |
-| [Trustee Companies Management Act 1975](../act/public/1975/25-trustee-companies-management-act-1975.md) | 1975 No 25 | 1 | 2026-11-02 |  |
-| [Trustee Companies Management Amendment Act 1978](../act/public/1978/39-trustee-companies-management-amendment-act-1978.md) | 1978 No 39 | 1 | 2026-11-02 |  |
+| [Trustee Companies Management Act 1975](../act/public/1975/25-trustee-companies-management-act-1975.md) | 1975 No 25 | 12 | 2026-11-02 |  |
+| [Trustee Companies Management Amendment Act 1978](../act/public/1978/39-trustee-companies-management-amendment-act-1978.md) | 1978 No 39 | 4 | 2026-11-02 |  |
 | [Union Representatives Education Leave Act Repeal Act 1992](../act/public/1992/102-union-representatives-education-leave-act-repeal-act-1992.md) | 1992 No 102 | 3 | 2021-10-28 | yes |
 | [Union Representatives Education Leave Act Repeal Act Commencement Order 1992](../secondary-legislation/pco-drafted/1992/331-union-representatives-education-leave-act-repeal-act-commencement-order-1992.md) | SR 1992/331 | 1 | 2007-09-03 | yes |
 | [Unit Titles Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/97-unit-titles-amendment-regulations-2017.md) | LI 2017/97 | 1 | 2017-05-15 | yes |
 | [Unit Titles Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/52-unit-titles-amendment-regulations-2024.md) | SL 2024/52 | 1 | 2024-05-06 | yes |
 | [Unit Titles Regulations 2011](../secondary-legislation/pco-drafted/2011/122-unit-titles-regulations-2011.md) | SR 2011/122 | 6 | 2024-05-09 | yes |
-| [Unit Trusts (Fees) Regulations 1999](../secondary-legislation/pco-drafted/1999/152-unit-trusts-fees-regulations-1999.md) | SR 1999/152 | 1 | 2014-12-01 |  |
-| [Unit Trusts Act 1960](../act/public/1960/99-unit-trusts-act-1960.md) | 1960 No 99 | 1 | 2014-12-01 |  |
-| [Unit Trusts Amendment Act 1996](../act/public/1996/101-unit-trusts-amendment-act-1996.md) | 1996 No 101 | 1 | 2014-12-01 |  |
-| [Unit Trusts Amendment Act 1998](../act/public/1998/64-unit-trusts-amendment-act-1998.md) | 1998 No 64 | 1 | 2014-12-01 |  |
-| [Unit Trusts Amendment Act 2001](../act/public/2001/27-unit-trusts-amendment-act-2001.md) | 2001 No 27 | 1 | 2014-12-01 |  |
-| [Unit Trusts Amendment Act 2004](../act/public/2004/34-unit-trusts-amendment-act-2004.md) | 2004 No 34 | 1 | 2014-12-01 |  |
-| [Unit Trusts Amendment Act 2012](../act/public/2012/69-unit-trusts-amendment-act-2012.md) | 2012 No 69 | 1 | 2014-12-01 |  |
+| [Unit Trusts (Fees) Regulations 1999](../secondary-legislation/pco-drafted/1999/152-unit-trusts-fees-regulations-1999.md) | SR 1999/152 | 2 | 2014-12-01 |  |
+| [Unit Trusts Act 1960](../act/public/1960/99-unit-trusts-act-1960.md) | 1960 No 99 | 11 | 2014-12-01 |  |
+| [Unit Trusts Amendment Act 1996](../act/public/1996/101-unit-trusts-amendment-act-1996.md) | 1996 No 101 | 3 | 2014-12-01 |  |
+| [Unit Trusts Amendment Act 1998](../act/public/1998/64-unit-trusts-amendment-act-1998.md) | 1998 No 64 | 3 | 2014-12-01 |  |
+| [Unit Trusts Amendment Act 2001](../act/public/2001/27-unit-trusts-amendment-act-2001.md) | 2001 No 27 | 3 | 2014-12-01 |  |
+| [Unit Trusts Amendment Act 2004](../act/public/2004/34-unit-trusts-amendment-act-2004.md) | 2004 No 34 | 3 | 2014-12-01 |  |
+| [Unit Trusts Amendment Act 2012](../act/public/2012/69-unit-trusts-amendment-act-2012.md) | 2012 No 69 | 2 | 2014-12-01 |  |
 | [Unsolicited Electronic Messages Act 2007](../act/public/2007/7-unsolicited-electronic-messages-act-2007.md) | 2007 No 7 | 8 | 2021-10-28 | yes |
 | [Unsolicited Electronic Messages Amendment Act 2013](../act/public/2013/137-unsolicited-electronic-messages-amendment-act-2013.md) | 2013 No 137 | 1 | 2013-12-04 | yes |
 | [Unsolicited Electronic Messages Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/245-unsolicited-electronic-messages-amendment-regulations-2012.md) | SR 2012/245 | 1 | 2012-08-27 | yes |
 | [Unsolicited Electronic Messages Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/184-unsolicited-electronic-messages-amendment-regulations-2018.md) | LI 2018/184 | 1 | 2018-09-24 | yes |
 | [Unsolicited Electronic Messages Order 2011](../secondary-legislation/pco-drafted/2011/326-unsolicited-electronic-messages-order-2011.md) | SR 2011/326 | 1 | 2011-09-19 | yes |
 | [Unsolicited Electronic Messages Regulations 2007](../secondary-legislation/pco-drafted/2007/271-unsolicited-electronic-messages-regulations-2007.md) | SR 2007/271 | 3 | 2018-10-29 | yes |
-| [Unsolicited Goods and Services Act 1975](../act/public/1975/46-unsolicited-goods-and-services-act-1975.md) | 1975 No 46 | 1 | 2014-06-17 |  |
+| [Unsolicited Goods and Services Act 1975](../act/public/1975/46-unsolicited-goods-and-services-act-1975.md) | 1975 No 46 | 4 | 2014-06-17 |  |
 | [Volunteers Employment Protection Act 1973](../act/public/1973/25-volunteers-employment-protection-act-1973.md) | 1973 No 25 | 9 | 2026-09-04 | yes |
 | [Volunteers Employment Protection Amendment Act 2004](../act/public/2004/12-volunteers-employment-protection-amendment-act-2004.md) | 2004 No 12 | 2 | 2007-09-03 | yes |
 | [Volunteers Employment Protection Amendment Act 2007](../act/public/2007/86-volunteers-employment-protection-amendment-act-2007.md) | 2007 No 86 | 1 | 2007-11-05 | yes |
 | [Wages Protection Act 1983](../act/public/1983/143-wages-protection-act-1983.md) | 1983 No 143 | 8 | 2025-11-27 | yes |
 | [Wages Protection Amendment Act 2016](../act/public/2016/12-wages-protection-amendment-act-2016.md) | 2016 No 12 | 1 | 2016-03-17 | yes |
-| [Water Services Economic Efficiency and Consumer Protection Act 2023](../act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) | 2023 No 54 | 1 | 2024-02-17 |  |
+| [Water Services Economic Efficiency and Consumer Protection Act 2023](../act/public/2023/54-water-services-economic-efficiency-and-consumer-protection-act-2023.md) | 2023 No 54 | 2 | 2024-02-17 |  |
 | [Weathertight Homes Resolution Services (Fee) Regulations 2007](../secondary-legislation/pco-drafted/2007/22-weathertight-homes-resolution-services-fee-regulations-2007.md) | SR 2007/22 | 1 | 2007-02-23 | yes |
 | [Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011](../act/public/2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md) | 2011 No 50 | 1 | 2011-07-22 | yes |
 | [Weathertight Homes Resolution Services (Lower-value Ceiling) Regulations 2007](../secondary-legislation/pco-drafted/2007/23-weathertight-homes-resolution-services-lower-value-ceiling-regulations-2007.md) | SR 2007/23 | 1 | 2008-03-26 | yes |
@@ -2049,4 +2049,4 @@
 | [WorkSafe New Zealand Amendment Act 2015](../act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) | 2015 No 74 | 3 | 2017-12-01 | yes |
 | [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2016](../secondary-legislation/pco-drafted/2016/12-worksafe-new-zealand-amendment-act-2015-commencement-order-2016.md) | LI 2016/12 | 1 | 2016-02-15 | yes |
 | [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2017](../secondary-legislation/pco-drafted/2017/130-worksafe-new-zealand-amendment-act-2015-commencement-order-2017.md) | LI 2017/130 | 1 | 2017-05-26 | yes |
-| [Year 2000 Information Disclosure Act 1999](../act/public/1999/25-year-2000-information-disclosure-act-1999.md) | 1999 No 25 | 1 | 2017-06-03 |  |
+| [Year 2000 Information Disclosure Act 1999](../act/public/1999/25-year-2000-information-disclosure-act-1999.md) | 1999 No 25 | 3 | 2017-06-03 |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/922b67dda88bfb4fa803922a808e59cf9bed78b2/secondary-legislation/pco-drafted/1998/178-mutual-assistance-in-criminal-matters-prescribed-foreign-country-united-states.md) | first version |  |
+| 1 July 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7916a60da158fe9ebcafe70b313136863bc0cdd7/secondary-legislation/pco-drafted/1998/178-mutual-assistance-in-criminal-matters-prescribed-foreign-country-united-states.md) | first version |  |

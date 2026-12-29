@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c80b583a96d1a1ec664924a08f405f01b6aca19/secondary-legislation/pco-drafted/2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md) | first version |  |
+| 7 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61fffc244a9a90f3323161733455ac22ff0daaf0/secondary-legislation/pco-drafted/2024/54-crown-minerals-petroleum-fees-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2024: [Crown Minerals (Petroleum Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3af9d2d241407a4990726a51fd19595e1effb169))
+- 6 June 2024: [Crown Minerals (Petroleum Fees) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/274-crown-minerals-petroleum-fees-regulations-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba6449fb90af9dc03152ad4c8d9b1caf7667b4f1))

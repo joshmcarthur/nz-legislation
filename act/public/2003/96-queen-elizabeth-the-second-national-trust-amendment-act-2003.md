@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d8bd5d7311409951252e7e6a7bb8cd87a343243/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6d8bd5d7311409951252e7e6a7bb8cd87a343243) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/27a0727f8a5bf2ea653454ee95a7e8aa620fe669/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76a2d9fffdb08ed452848b5909ce56827c75780f..62bf3cb92a10e5f88e8e753db782152913f1a652) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f734107a8ac50bcf51d1509263b5d016f3f60d9d/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f734107a8ac50bcf51d1509263b5d016f3f60d9d) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e66c07b29fb39811a51690396da6a6835d947741/act/public/2003/96-queen-elizabeth-the-second-national-trust-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/78122ce2ac79301711d75ea9e7d851273ab970a9..673c048dd79ed9ab491933f4facb92d60d4a8b3e) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df3301640a3267444efcef8ed9cee7c92c7451b7))
+- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48e3deb0b08a284f8270f247563b62aede07f1ea))

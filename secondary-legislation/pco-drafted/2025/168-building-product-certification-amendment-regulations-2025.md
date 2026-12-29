@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7694cf63ee46891fa1ce6c741ea5b0d28fe2922e/secondary-legislation/pco-drafted/2025/168-building-product-certification-amendment-regulations-2025.md) | first version |  |
+| 4 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc350e2b63d08d0eccb94b091814ef3518c043f1/secondary-legislation/pco-drafted/2025/168-building-product-certification-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 August 2025: [Building (Product Certification) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/244332d60d20932b76fe90e98e93d6aeb6b500dd))
+- 8 August 2025: [Building (Product Certification) Regulations 2022](../../../secondary-legislation/pco-drafted/2022/172-building-product-certification-regulations-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/71cf6fe061e4e24ece2d1ac1b2641ea737692103))

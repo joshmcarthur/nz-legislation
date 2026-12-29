@@ -1,6 +1,6 @@
 # Transit New Zealand Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4f51f38439e70e8302e2fff078217a8d9bd3e441/57-transit-new-zealand-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/57-transit-new-zealand-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/57/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0e9e98356ffe4831be90234e8d893a6fd24e693/57-transit-new-zealand-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/57-transit-new-zealand-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/57/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 57** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd96bdce29dc6be6d51298c4408cf2bb80ea762f/act/public/1991/57-transit-new-zealand-amendment-act-1991.md) | first version |  |
+| 28 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/100e978afd83fb34cf6edbb5bf10235f0f4a1630/act/public/1991/57-transit-new-zealand-amendment-act-1991.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6def516ae119d3874895dbde4e93a6f3aae094de))
+- 3 September 2007: [Government Roading Powers Act 1989](../../../act/public/1989/75-transit-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f72f0a48d79ac947628d65bc880170bac9c24021))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8b26a750143d1649bf82c567d9575a95d98b6144/secondary-legislation/pco-drafted/2007/180-corrections-prison-spring-hill-corrections-facility-notice-2007.md) | first version |  |
+| 5 July 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4508a7536a4b16b14972cacbf699376ba13d5b56/secondary-legislation/pco-drafted/2007/180-corrections-prison-spring-hill-corrections-facility-notice-2007.md) | first version |  |

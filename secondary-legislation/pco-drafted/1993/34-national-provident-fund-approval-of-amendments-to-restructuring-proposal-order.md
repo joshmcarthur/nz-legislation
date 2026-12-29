@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/262dbea6d0378992a4e63b44c27657818dc24159/secondary-legislation/pco-drafted/1993/34-national-provident-fund-approval-of-amendments-to-restructuring-proposal-order.md) | first version |  |
+| 19 March 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3289e3cf1cb5baf05a6c819789d599ce513f5ab/secondary-legislation/pco-drafted/1993/34-national-provident-fund-approval-of-amendments-to-restructuring-proposal-order.md) | first version |  |

@@ -8,5 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf68f2bc53721697334822f110b7378c37fff8ae/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf68f2bc53721697334822f110b7378c37fff8ae) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e568e33c0ff18ba489c5a0fd3cac9aceb9a42e3/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a136812fb36daea2ae837349be4c19ddce674175..232c227a1c473fba01a267eb7ae7c616f1f7be19) |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40aa28c1953434d99fd438bd104fb011876ef175/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40aa28c1953434d99fd438bd104fb011876ef175) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9e42529fbb49ce0346aa8978c91a006a392230f/act/public/2026/60-appropriation-2026-27-estimates-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/35a498c9659769a6c80cbde2a8670e2b44aa659e..196ecf1568fa2f2f74cf7236a735dee62e607367) |
+
+## What this law changed (3)
+
+- 12 September 2026: [Appropriation (2025/26 Estimates) Act 2025](../../../act/public/2025/47-appropriation-2025-26-estimates-act-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70558d986b719b745ae5cf362a8c43540e9b8cce))
+- 12 September 2026: [Appropriation (2024/25 Confirmation and Validation) Act 2026](../../../act/public/2026/13-appropriation-2024-25-confirmation-and-validation-act-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/39d89d6bf988de894209bbbba5137a1963031fee))
+- 12 September 2026: [Appropriation (2025/26 Supplementary Estimates) Act 2026](../../../act/public/2026/33-appropriation-2025-26-supplementary-estimates-act-2026.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76038007a59b6379fc48538fcea5f2badb937abc))

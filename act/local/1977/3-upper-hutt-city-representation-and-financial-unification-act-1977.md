@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/222770bcb6ee565e912fa95a383bdddbdb5fb97d/act/local/1977/3-upper-hutt-city-representation-and-financial-unification-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/222770bcb6ee565e912fa95a383bdddbdb5fb97d) |  |
-| 21 June 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17258ad443b3b12f472316166712fd89ee41d38e/act/local/1977/3-upper-hutt-city-representation-and-financial-unification-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/20d5749dbe4f22fd56a47e57ab19968bdb08c3f9..c84b7488cb0808f4fffc1ef3ad493648910ff372) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23cb43672c12ebe952cdeecbf29b7e34b02c91ac/act/local/1977/3-upper-hutt-city-representation-and-financial-unification-act-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/23cb43672c12ebe952cdeecbf29b7e34b02c91ac) |  |
+| 21 June 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/77fb31ae0974535ce8c7f98fc322e0db63959f47/act/local/1977/3-upper-hutt-city-representation-and-financial-unification-act-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/56893f745c9083e45eb51ca6f3fc8b87e8f3c49d..2a218064dbbd2ae0cda97282eb785e856fb577c7) |

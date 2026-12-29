@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53fe4ab5c86e7b3bb7bc742e7f16855bae9aa70f/secondary-legislation/pco-drafted/2010/257-residential-tenancies-regulations-revocation-order-2010.md) | first version |  |
+| 23 August 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/db58d959cc403d89e097bec1b1d850375ab0d9a8/secondary-legislation/pco-drafted/2010/257-residential-tenancies-regulations-revocation-order-2010.md) | first version |  |
+
+## What this law changed (2)
+
+- 1 October 2010: [Residential Tenancies Regulations 1998](../../../secondary-legislation/pco-drafted/1998/256-residential-tenancies-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0ba8abd58ea928c7e33be491794521972489de4))
+- 1 October 2010: [Residential Tenancies Amendment Regulations 2006](../../../secondary-legislation/pco-drafted/2006/117-residential-tenancies-amendment-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd972f902f69daf3cd34c932f7a0a014cfbc7da6))

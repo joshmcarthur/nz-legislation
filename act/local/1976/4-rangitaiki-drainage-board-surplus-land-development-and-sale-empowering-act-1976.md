@@ -4,8 +4,9 @@
 
 **1976 No 4** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 October 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe25bf18fd887f8e5a6a3b93871114a35d2b8ab5/act/local/1976/4-rangitaiki-drainage-board-surplus-land-development-and-sale-empowering-act-1976.md) | first version |  |
+| 14 October 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcd66d2081300ca9042fd2a24f319266dccf7dfd/act/local/1976/4-rangitaiki-drainage-board-surplus-land-development-and-sale-empowering-act-1976.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fcd66d2081300ca9042fd2a24f319266dccf7dfd) |  |
+| 13 October 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/979b9ebb05b3fcfaee130fcce9e9b2ae62c935b0/act/local/1976/4-rangitaiki-drainage-board-surplus-land-development-and-sale-empowering-act-1976.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7285697b9e12227907fb1edaa5d8203978e6f3bb..1ac360b0d15bfc37f970b729ebce270ec2bbb88d) |

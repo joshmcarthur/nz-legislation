@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0c4010af9a2bba889757d9c30f41d9f484a16b0/act/private/2026/3-trust-horizon-trust-variation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c0c4010af9a2bba889757d9c30f41d9f484a16b0) |  |
-| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbf2ed38bd5bc61c41c7007f1359fb52cc3f0c7a/act/private/2026/3-trust-horizon-trust-variation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f37584648b8a7d81a98812ba7d92018d34433fb8..e371eedcc77f13cedbe66201b84e1233b6236c1f) |
+| 11 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d99a1c8358e2337152d30617df37d2f8be6bdace/act/private/2026/3-trust-horizon-trust-variation-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d99a1c8358e2337152d30617df37d2f8be6bdace) |  |
+| 11 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1eac3d9720d0ccfd46f78d7e42a29a4eac9a5aa6/act/private/2026/3-trust-horizon-trust-variation-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d3fb216577f988ff351e99f0ae083a3408f04c07..6ec961be2f124d3ff5dca28fab3767ac6575cd3b) |

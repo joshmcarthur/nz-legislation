@@ -1,6 +1,6 @@
 # Pharmacy Amendment Act (No. 2) 1962
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e617054df6b841e229823a0b8a14f613a7ac7aa9/92-pharmacy-amendment-act-no-2-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/92-pharmacy-amendment-act-no-2-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/62b8b6c96c342e2f0753a05979e5b440ac1c904c/92-pharmacy-amendment-act-no-2-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/92-pharmacy-amendment-act-no-2-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/92/en/latest/) · [All legislation](../../../README.md)
 
 **1962 No 92** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ee20d506a97dc35dd76990247b91272af932fb5/act/public/1962/92-pharmacy-amendment-act-no-2-1962.md) | first version |  |
+| 6 December 1962 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c52218c4cdcdfbfbb4a92926bbe45c00f863d57/act/public/1962/92-pharmacy-amendment-act-no-2-1962.md) | first version |  |

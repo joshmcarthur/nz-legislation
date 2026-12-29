@@ -4,8 +4,9 @@
 
 **1936 No 5** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24008991865fb0b8d5c2f5981b75e6b880ff50dd/act/private/1936/5-molyneux-gold-dredging-company-claims-amalgamation-act-1936.md) | first version |  |
+| 12 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbd79dd1c255a77702b8c61ca5f76432ef6443bc/act/private/1936/5-molyneux-gold-dredging-company-claims-amalgamation-act-1936.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cbd79dd1c255a77702b8c61ca5f76432ef6443bc) |  |
+| 11 June 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62d5317287f7528ce4c383e641c76c1f01c17e6b/act/private/1936/5-molyneux-gold-dredging-company-claims-amalgamation-act-1936.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/461680830e5f925eefab3fc7da712c766e1a1454..76d078be3bf4c6d7cc47a0ce8f93c7a2a1d4d227) |

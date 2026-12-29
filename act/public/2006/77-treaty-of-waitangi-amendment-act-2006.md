@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a2ad99a68cf118f74208f4ff0352eb67e1f1551/act/public/2006/77-treaty-of-waitangi-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0a2ad99a68cf118f74208f4ff0352eb67e1f1551) |  |
-| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c5cffe067965924bcebfb3aa91879ce47be060b/act/public/2006/77-treaty-of-waitangi-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3bfe0e28442c6b4e10ae75ad878529cc457b6c61..be9fb3a991150572c5368e135b7694512efa59f9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04d87f2506db9a5f59af322c896a789e40f4af81/act/public/2006/77-treaty-of-waitangi-amendment-act-2006.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/04d87f2506db9a5f59af322c896a789e40f4af81) |  |
+| 12 December 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85870e8936b2b76a1ad8be68c66e75f8ccbe1b6c/act/public/2006/77-treaty-of-waitangi-amendment-act-2006.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b8a32a443cad558322b5173c0b90af9e2876fa35..fcb5661255f6d4d752ce7baceaf970bb3951f501) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/861f2e916189326f4306c5d13845cdf208f2defd))
+- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6643f2fea067263b5fd9e9418ff0572a3e5868f7))

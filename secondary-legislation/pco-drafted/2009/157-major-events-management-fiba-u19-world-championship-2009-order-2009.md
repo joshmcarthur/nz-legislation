@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/34e07b5bb29e3dd1fef832634a96bfbdb98193db/secondary-legislation/pco-drafted/2009/157-major-events-management-fiba-u19-world-championship-2009-order-2009.md) | first version |  |
+| 2 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cda7861647f0d0a3b3915ff40435a049267d8d1/secondary-legislation/pco-drafted/2009/157-major-events-management-fiba-u19-world-championship-2009-order-2009.md) | first version |  |

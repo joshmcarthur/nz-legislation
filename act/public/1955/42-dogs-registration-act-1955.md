@@ -1,6 +1,6 @@
 # Dogs Registration Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/41b20ff72bb22113878bbe9daa72f72e65ae7469/42-dogs-registration-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/42-dogs-registration-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be79a9c3e11ffb61f943b4e8ff02494253eb2197/42-dogs-registration-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/42-dogs-registration-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/42/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 42** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72d8eb5216ff4e7128b3b7669bcb5d9086b451aa/act/public/1955/42-dogs-registration-act-1955.md) | first version |  |
+| 20 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2439726025050e00e9def8f91200768c60007ad5/act/public/1955/42-dogs-registration-act-1955.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e4163760a3b9105cc4aa02386c283d60eac6085))
+- 3 September 2007: [Statutes Amendment Act 1939](../../../act/public/1939/39-statutes-amendment-act-1939.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a9e1d0a46357672239b5e157416beb91765e5eb8))

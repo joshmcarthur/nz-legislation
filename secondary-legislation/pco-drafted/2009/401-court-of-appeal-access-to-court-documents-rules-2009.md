@@ -1,11 +1,14 @@
 # Court of Appeal (Access to Court Documents) Rules 2009
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c627a058d41e4555c91d5fcc40b36f253638f63/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/401/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/69a3a5639ffff517e2cdf581240ca2e456e4bdc4/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/401/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2009/401** · Ended on 1 September 2017. Not on `main` · Ministry of Justice
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c627a058d41e4555c91d5fcc40b36f253638f63/401-court-of-appeal-access-to-court-documents-rules-2009.md) | first version |  |
+| 1 September 2017 | [Senior Courts (Access to Court Documents) Rules 2017](../../../secondary-legislation/pco-drafted/2017/193-senior-courts-access-to-court-documents-rules-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/69a3a5639ffff517e2cdf581240ca2e456e4bdc4/401-court-of-appeal-access-to-court-documents-rules-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/158d8a620aca2a042727895d580b1297e620a61c) |  |
+| 18 October 2016 | [Senior Courts Act 2016](../../../act/public/2016/48-senior-courts-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6eab7a3dd6f43797a74abfb2ce3fb67521f3b94/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d6eab7a3dd6f43797a74abfb2ce3fb67521f3b94) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6fe071c0882e25ec3b96bacf4cfdd5f75ad1b44f..69a3a5639ffff517e2cdf581240ca2e456e4bdc4) |
+| 1 July 2013 | [Court of Appeal (Access to Court Documents) Amendment Rules 2013](../../../secondary-legislation/pco-drafted/2013/174-court-of-appeal-access-to-court-documents-amendment-rules-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/de738b8a3f180eaadb5d36c78faf3d96109ecc0b/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de738b8a3f180eaadb5d36c78faf3d96109ecc0b) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a8c5ee6523473e69ac378427e3d3e8190cecd0f1..69a3a5639ffff517e2cdf581240ca2e456e4bdc4) |
+| 14 December 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/207cc239672533e828afcad0d9a1c098344c287e/secondary-legislation/pco-drafted/2009/401-court-of-appeal-access-to-court-documents-rules-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3f46c8581efefc9365aa7b4ba47d9fe845c2cf6c..69a3a5639ffff517e2cdf581240ca2e456e4bdc4) |

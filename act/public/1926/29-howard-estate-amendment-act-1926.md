@@ -1,6 +1,6 @@
 # Howard Estate Amendment Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ef25406d47f1f9e465f4b69ccf47223906182c65/29-howard-estate-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/29-howard-estate-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/29/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a1b0a8270cbfe2379c3bd502b4f329b95b4f7b1e/29-howard-estate-amendment-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/29-howard-estate-amendment-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/29/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 29** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6a32e0b68a8edb62f22385222b09a3413a0caa7/act/public/1926/29-howard-estate-amendment-act-1926.md) | first version |  |
+| 31 August 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c45584415f5a59703df246535300476c5b3550d1/act/public/1926/29-howard-estate-amendment-act-1926.md) | first version |  |

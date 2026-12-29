@@ -1,11 +1,12 @@
 # Plumbers, Gasfitters, and Drainlayers Regulations 1977
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ed482d081d6c263fcd2642f3ca80ab07bc857bf/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5378107070849b39885b3c17436056989d0a8e6a/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/67/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1977/67** · Ended on 1 April 2010. Not on `main` · Ministry of Health
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ed482d081d6c263fcd2642f3ca80ab07bc857bf/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) | first version |  |
+| 1 April 2010 | [Plumbers, Gasfitters, and Drainlayers Act 2006](../../../act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5378107070849b39885b3c17436056989d0a8e6a/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ba176bb677ef51ea00da435808ea8d6ad07d9478) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8a4b317b90718d23beb5006f112b25e748a0253/secondary-legislation/pco-drafted/1977/67-plumbers-gasfitters-and-drainlayers-regulations-1977.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7076af42cd861908cfbaae5fc529328b64495740..5378107070849b39885b3c17436056989d0a8e6a) |

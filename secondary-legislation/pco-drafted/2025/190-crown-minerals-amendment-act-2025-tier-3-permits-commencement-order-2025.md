@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/049774698848935364829742ad73b4f7560f0732/secondary-legislation/pco-drafted/2025/190-crown-minerals-amendment-act-2025-tier-3-permits-commencement-order-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d54f014ebd801f5ebfda72de74df43a30314616/secondary-legislation/pco-drafted/2025/190-crown-minerals-amendment-act-2025-tier-3-permits-commencement-order-2025.md) | first version |  |

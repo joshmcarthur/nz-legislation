@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7cb226c190923bd13f401b87359bca700547e051/secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md) | first version |  |
+| 3 June 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4819cfec1f4b813bca6941e3e9969c7ebb3f7d06/secondary-legislation/pco-drafted/1982/127-prohibited-marks-order-1982.md) | first version |  |

@@ -1,6 +1,6 @@
 # Imprest Supply Act 1878 (No. 4)
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5ef23241088d49d406c86f6802ad7e438cdeba8b/13-imprest-supply-act-1878-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1878/13-imprest-supply-act-1878-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1878/13/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/073523c74f8582aaf8d98f880ea2639f287e2f47/13-imprest-supply-act-1878-no-4.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1878/13-imprest-supply-act-1878-no-4.md) · [Official version](https://www.legislation.govt.nz/act/public/1878/13/en/latest/) · [All legislation](../../../README.md)
 
 **1878 No 13** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e173583781029f590bc9621d3e59c7bf4a890417/act/public/1878/13-imprest-supply-act-1878-no-4.md) | first version |  |
+| 26 September 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/815e7de06bef390e125524de593a4a133acbb836/act/public/1878/13-imprest-supply-act-1878-no-4.md) | first version |  |

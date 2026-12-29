@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f00e760ea1c635074904c69b025726f396655e9b/secondary-legislation/pco-drafted/2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md) | first version |  |
+| 14 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12cc75035e23edce0745d8b711f14cd19c5ab6b3/secondary-legislation/pco-drafted/2026/275-education-school-planning-and-reporting-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 October 2026: [Education (School Planning and Reporting) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcac2fb279907fc8f4197b137f1a980db032557b))
+- 15 October 2026: [Education (School Planning and Reporting) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/155-education-school-planning-and-reporting-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/435db6862b1b64f40034b2c8edc219880525d828))

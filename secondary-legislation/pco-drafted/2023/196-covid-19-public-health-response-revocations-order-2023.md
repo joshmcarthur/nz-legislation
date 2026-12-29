@@ -1,11 +1,25 @@
 # COVID-19 Public Health Response (Revocations) Order 2023
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d21dad55074e8ecb92da7cfdf075a995377472dd/196-covid-19-public-health-response-revocations-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/196-covid-19-public-health-response-revocations-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/196/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d6c0ae069e1209d486d4f1667c5ca52678f16fad/196-covid-19-public-health-response-revocations-order-2023.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2023/196-covid-19-public-health-response-revocations-order-2023.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/196/en/latest/) · [All legislation](../../../README.md)
 
 **SL 2023/196** · Ended on 15 September 2023. Not on `main` · Ministry of Health
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d21dad55074e8ecb92da7cfdf075a995377472dd/196-covid-19-public-health-response-revocations-order-2023.md) | first version |  |
+| 15 September 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d6c0ae069e1209d486d4f1667c5ca52678f16fad/196-covid-19-public-health-response-revocations-order-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4bf72165e99d6677a179c56f8b610b4542fb941) |  |
+| 14 August 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c80fae7961d66069daf71f03a72fa17123bf2b9b/secondary-legislation/pco-drafted/2023/196-covid-19-public-health-response-revocations-order-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/82a08e2b854889069c1e924acdffef7d6880e24c..d6c0ae069e1209d486d4f1667c5ca52678f16fad) |
+
+## What this law changed (10)
+
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements) Order 2022](../../../secondary-legislation/pco-drafted/2022/46-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4763054bda23a93fe4bdc3912ed292e30e5c36c8))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/53-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8912b3e2d30f541cf4149321a2fbe3a6ce6ae1b8))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 2) 2022](../../../secondary-legislation/pco-drafted/2022/63-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90ac00497bc12456ec1eb3f17f86fce39803faa8))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 3) 2022](../../../secondary-legislation/pco-drafted/2022/106-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c64dfb260f97b30121f7af3e13c45345e11e6d70))
+- 15 August 2023: [COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/125-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2d67645bb4c7781cca3689da5a17d7d97531c2a))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 4) 2022](../../../secondary-legislation/pco-drafted/2022/195-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8db1059cb5b5ecf46c53c9381bf6f42b0b9fcf25))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements and Permitted Work) Amendment Order (No 5) 2022](../../../secondary-legislation/pco-drafted/2022/196-covid-19-public-health-response-self-isolation-requirements-and-permitted-work.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3db17a0c377793a6635757a2e1bab12c4ed74dda))
+- 15 August 2023: [COVID-19 Public Health Response (Maritime Border and Other Matters) Amendment Order (No 2) 2022](../../../secondary-legislation/pco-drafted/2022/213-covid-19-public-health-response-maritime-border-and-other-matters-amendment.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28bdf042b5597234db3a96bfd89f7d45dd147464))
+- 15 August 2023: [COVID-19 Public Health Response (Masks) Order 2022](../../../secondary-legislation/pco-drafted/2022/255-covid-19-public-health-response-masks-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/832646a9be41e5c4b67a3c57249cbbb04d773cd9))
+- 15 August 2023: [COVID-19 Public Health Response (Self-isolation Requirements) Amendment Order 2022](../../../secondary-legislation/pco-drafted/2022/257-covid-19-public-health-response-self-isolation-requirements-amendment-order-2022.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5361c445bde97a87e11c589f0aa2a8ac723a8066))

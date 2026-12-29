@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf856fa44371c02571104a9dc1a01d14d068d818/secondary-legislation/pco-drafted/2023/280-financial-markets-authority-levies-amendment-regulations-2023.md) | first version |  |
+| 2 October 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f717a8fafab8f906de50804162875f1a83549b1/secondary-legislation/pco-drafted/2023/280-financial-markets-authority-levies-amendment-regulations-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2024: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/695f202035460d0902b9bb142eac5855701b1253))
+- 1 January 2024: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e69c4ecc5b6d4abb69cef94988b59b52217d0e4))

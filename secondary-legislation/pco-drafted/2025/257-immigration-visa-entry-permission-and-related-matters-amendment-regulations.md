@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6365e814725b01b93da1dab3e4a3b4964d0d1bab/secondary-legislation/pco-drafted/2025/257-immigration-visa-entry-permission-and-related-matters-amendment-regulations.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e0f6ed9cd7406dd312d711a39862c2d6eebf5c8/secondary-legislation/pco-drafted/2025/257-immigration-visa-entry-permission-and-related-matters-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 November 2025: [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17e6437241e388321f65594de8681bf2c2be6d76))
+- 21 November 2025: [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2025](../../../secondary-legislation/pco-drafted/2025/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61946c753c746ebda2bb80141ed9a43e2fe40566))

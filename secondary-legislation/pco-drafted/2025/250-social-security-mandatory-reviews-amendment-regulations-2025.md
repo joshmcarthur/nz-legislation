@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6217703604fceef6514cae74abeb472da44cd6f9/secondary-legislation/pco-drafted/2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9a4c0088aa6f0072fd8d33e255d1c5658283324/secondary-legislation/pco-drafted/2025/250-social-security-mandatory-reviews-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 March 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ebaf9f7b664c3b80115c4da93c5cd0cb93b7c04))
+- 2 March 2026: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cf7c3870481d484ba864060e70d04339577f7ea))

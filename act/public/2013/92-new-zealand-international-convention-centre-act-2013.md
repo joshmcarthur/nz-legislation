@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ad44d5e900f94ff27810cbc29ebb3b83d827e3f/act/public/2013/92-new-zealand-international-convention-centre-act-2013.md) | first version |  |
+| 18 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e8c0e714a2d92f66ad1d3a820c952dca55464fc/act/public/2013/92-new-zealand-international-convention-centre-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 November 2013: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/866720b8149e0a4070871dd4defd9604785d5eeb))
+- 19 November 2013: [Flags, Emblems, and Names Protection Act 1981](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cdd29ca8fe9606cc4683eea218b04ac29ef4fb2))

@@ -10,7 +10,7 @@
 | [Kaiapoi Borough Corporation Vesting Act 1893](../act/local/1893/7-kaiapoi-borough-corporation-vesting-act-1893.md) | 1893 No 7 | 1 | 1893-09-14 |  |
 | [Kaiapoi Cemetery Act 1877](../act/local/1877/28-kaiapoi-cemetery-act-1877.md) | 1877 No 28 | 1 | 1877-11-20 |  |
 | [Kaiapoi Domain Board Empowering Act 1884](../act/local/1884/8-kaiapoi-domain-board-empowering-act-1884.md) | 1884 No 8 | 1 | 1884-10-18 |  |
-| [Kaiapoi Drill-Shed Act 1888](../act/local/1888/16-kaiapoi-drill-shed-act-1888.md) | 1888 No 16 | 1 | 1888-10-01 |  |
+| [Kaiapoi Drill-Shed Act 1888](../act/local/1888/16-kaiapoi-drill-shed-act-1888.md) | 1888 No 16 | 2 | 1888-10-01 |  |
 | [Kaiapoi Maori Reserve Act 1905](../act/public/1905/19-kaiapoi-native-reserve-act-1905.md) | 1905 No 19 | 2 | 2007-09-03 | yes |
 | [Kaiapoi Native Industrial School Grant Act 1870](../act/public/1870/69-kaiapoi-native-industrial-school-grant-act-1870.md) | 1870 No 69 | 1 | 1870-09-12 |  |
 | [Kaiapoi Native Reserves Act 1877](../act/local/1877/22-kaiapoi-native-reserves-act-1877.md) | 1877 No 22 | 1 | 1877-11-20 |  |
@@ -32,7 +32,7 @@
 | [Kaitaia Borough Empowering Act 1954](../act/local/1954/12-kaitaia-borough-empowering-act-1954.md) | 1954 No 12 | 1 | 1954-09-09 |  |
 | [Kaitaia Land Drainage Act 1913](../act/local/1913/23-kaitaia-land-drainage-act-1913.md) | 1913 No 23 | 1 | 1913-12-11 |  |
 | [Kaitangata Cemetery Site Sale Act 1893](../act/local/1893/21-kaitangata-cemetery-site-sale-act-1893.md) | 1893 No 21 | 1 | 1893-10-02 |  |
-| [Kaitangata Railway and Coal Company Limited Empowering Act 1875](../act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) | 1875 No 2 | 1 | 2026-11-02 |  |
+| [Kaitangata Railway and Coal Company Limited Empowering Act 1875](../act/private/1875/2-kaitangata-railway-and-coal-company-limited-empowering-act-1875.md) | 1875 No 2 | 3 | 2026-11-02 |  |
 | [Kaitangata Relief Fund Transfer Act 1892](../act/local/1892/18-kaitangata-relief-fund-transfer-act-1892.md) | 1892 No 18 | 2 | 2007-09-03 | yes |
 | [Kaitangata Relief Fund Transfer Act 1892 Amendment Act 1894](../act/local/1894/14-kaitangata-relief-fund-transfer-act-1892-amendment-act-1894.md) | 1894 No 14 | 1 | 1894-09-17 |  |
 | [Kaitieke County Act 1910](../act/local/1910/33-kaitieke-county-act-1910.md) | 1910 No 33 | 1 | 1910-12-03 |  |
@@ -40,10 +40,10 @@
 | [Kaituna River District Amendment Act 1959](../act/local/1959/6-kaituna-river-district-amendment-act-1959.md) | 1959 No 6 | 1 | 1959-09-04 |  |
 | [Kaituna River District Amendment Act 1961](../act/local/1961/10-kaituna-river-district-amendment-act-1961.md) | 1961 No 10 | 1 | 1961-11-24 |  |
 | [Kakanui Harbour Board Act 1875](../act/public/1875/17-kakanui-harbour-board-act-1875.md) | 1875 No 17 | 1 | 1875-09-21 |  |
-| [Kakapo Stream Pollution Control Order 1976](../secondary-legislation/pco-drafted/1976/35-kakapo-stream-pollution-control-order-1976.md) | SR 1976/35 | 1 | 2013-07-01 |  |
+| [Kakapo Stream Pollution Control Order 1976](../secondary-legislation/pco-drafted/1976/35-kakapo-stream-pollution-control-order-1976.md) | SR 1976/35 | 2 | 2013-07-01 |  |
 | [Kamo Town Board Empowering Act 1953](../act/local/1953/11-kamo-town-board-empowering-act-1953.md) | 1953 No 11 | 1 | 1953-11-12 |  |
 | [Kapiti Borough (Apportionment of Income and General Expenses) Act 1977](../act/local/1977/10-kapiti-borough-apportionment-of-income-and-general-expenses-act-1977.md) | 1977 No 10 | 1 | 1977-11-25 |  |
-| [Kapiti Borough Council (Rates and Charges Validation and Empowering) Act 1989](../act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | 1989 No 7 | 1 | 1989-11-28 | yes |
+| [Kapiti Borough Council (Rates and Charges Validation and Empowering) Act 1989](../act/local/1989/7-kapiti-borough-council-rates-and-charges-validation-and-empowering-act-1989.md) | 1989 No 7 | 2 | 1989-11-28 | yes |
 | [Kapiti Island Public Reserve Act 1897](../act/public/1897/28-kapiti-island-public-reserve-act-1897.md) | 1897 No 28 | 2 | 2007-09-03 | yes |
 | [Kapuni Petroleum Act 1970](../act/public/1970/144-kapuni-petroleum-act-1970.md) | 1970 No 144 | 1 | 1970-12-02 |  |
 | [Kapuni Petroleum Amendment Act 1976](../act/public/1976/95-kapuni-petroleum-amendment-act-1976.md) | 1976 No 95 | 1 | 1976-12-09 |  |
@@ -65,13 +65,13 @@
 | [Kawhia and Awakino Counties Act 1903](../act/public/1903/90-kawhia-and-awakino-counties-act-1903.md) | 1903 No 90 | 1 | 1903-11-23 |  |
 | [Kawhia Township Sale Act 1883](../act/local/1883/12-kawhia-township-sale-act-1883.md) | 1883 No 12 | 1 | 1883-09-08 |  |
 | [Kayforce Wills Notice 1953](../secondary-legislation/pco-drafted/1953/41-kayforce-wills-notice-1953.md) | SR 1953/41 | 1 | 1953-04-24 | yes |
-| [Keno Amendment Rules 1998](../secondary-legislation/pco-drafted/1998/361-keno-amendment-rules-1998.md) | SR 1998/361 | 1 | 2025-09-29 |  |
-| [Keno Amendment Rules 2004](../secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) | SR 2004/100 | 1 | 2025-09-29 |  |
-| [Keno Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) | SR 2008/80 | 1 | 2025-09-29 |  |
-| [Keno Amendment Rules 2014](../secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) | LI 2015/2 | 1 | 2025-09-29 |  |
-| [Keno Amendment Rules 2018](../secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) | LI 2019/1 | 1 | 2025-09-29 |  |
-| [Keno Rules 1994](../secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | SR 1994/205 | 1 | 2025-09-29 |  |
-| [Keno Rules 1994, Amendment No 1](../secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) | SR 1997/4 | 1 | 2025-09-29 |  |
+| [Keno Amendment Rules 1998](../secondary-legislation/pco-drafted/1998/361-keno-amendment-rules-1998.md) | SR 1998/361 | 2 | 2025-09-29 |  |
+| [Keno Amendment Rules 2004](../secondary-legislation/pco-drafted/2004/100-keno-amendment-rules-2004.md) | SR 2004/100 | 2 | 2025-09-29 |  |
+| [Keno Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/80-keno-amendment-rules-2008.md) | SR 2008/80 | 2 | 2025-09-29 |  |
+| [Keno Amendment Rules 2014](../secondary-legislation/pco-drafted/2015/2-keno-amendment-rules-2014.md) | LI 2015/2 | 2 | 2025-09-29 |  |
+| [Keno Amendment Rules 2018](../secondary-legislation/pco-drafted/2019/1-keno-amendment-rules-2018.md) | LI 2019/1 | 2 | 2025-09-29 |  |
+| [Keno Rules 1994](../secondary-legislation/pco-drafted/1994/205-keno-rules-1994.md) | SR 1994/205 | 5 | 2025-09-29 |  |
+| [Keno Rules 1994, Amendment No 1](../secondary-legislation/pco-drafted/1997/4-keno-rules-1994-amendment-no-1.md) | SR 1997/4 | 2 | 2025-09-29 |  |
 | [Keno Rules 2025](../secondary-legislation/pco-drafted/2025/175-keno-rules-2025.md) | SL 2025/175 | 1 | 2025-08-20 | yes |
 | [Kensington Park Rate Exemption Act 1906](../act/local/1906/16-kensington-park-rate-exemption-act-1906.md) | 1906 No 16 | 1 | 1906-10-23 |  |
 | [Kermadec Islands Act 1887](../act/public/1887/1-kermadec-islands-act-1887.md) | 1887 No 1 | 3 | 2021-10-28 | yes |
@@ -97,9 +97,9 @@
 | [KiwiSaver (HomeStart) Amendment Act 2015](../act/public/2015/53-kiwisaver-homestart-amendment-act-2015.md) | 2015 No 53 | 1 | 2015-05-27 | yes |
 | [KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md) | LI 2021/25 | 1 | 2021-02-22 | yes |
 | [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../act/public/2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md) | 2019 No 45 | 2 | 2019-08-26 | yes |
-| [KiwiSaver (Periodic Disclosure) Regulations 2013](../secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) | SR 2013/47 | 1 | 2014-12-01 |  |
-| [KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021](../secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) | LI 2021/283 | 1 | 2022-12-01 |  |
-| [KiwiSaver (Significant Financial Difficulties—Canterbury Earthquake) Regulations 2011](../secondary-legislation/pco-drafted/2011/101-kiwisaver-significant-financial-difficultiescanterbury-earthquake-regulations.md) | SR 2011/101 | 1 | 2012-01-22 |  |
+| [KiwiSaver (Periodic Disclosure) Regulations 2013](../secondary-legislation/pco-drafted/2013/47-kiwisaver-periodic-disclosure-regulations-2013.md) | SR 2013/47 | 2 | 2014-12-01 |  |
+| [KiwiSaver (Reallocation and Transfer of Default Members) Regulations 2021](../secondary-legislation/pco-drafted/2021/283-kiwisaver-reallocation-and-transfer-of-default-members-regulations-2021.md) | LI 2021/283 | 2 | 2022-12-01 |  |
+| [KiwiSaver (Significant Financial Difficulties—Canterbury Earthquake) Regulations 2011](../secondary-legislation/pco-drafted/2011/101-kiwisaver-significant-financial-difficultiescanterbury-earthquake-regulations.md) | SR 2011/101 | 2 | 2012-01-22 |  |
 | [KiwiSaver (Vulnerable Children) Amendment Act 2014](../act/public/2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md) | 2014 No 42 | 1 | 2014-06-30 | yes |
 | [KiwiSaver Act 2006](../act/public/2006/40-kiwisaver-act-2006.md) | 2006 No 40 | 67 | 2026-04-01 | yes |
 | [KiwiSaver Act Commencement Order 2006](../secondary-legislation/pco-drafted/2006/357-kiwisaver-act-commencement-order-2006.md) | SR 2006/357 | 1 | 2007-09-04 | yes |
@@ -117,12 +117,12 @@
 | [Kiwitea County Act 1893](../act/local/1893/4-kiwitea-county-act-1893.md) | 1893 No 4 | 1 | 1893-09-02 |  |
 | [Kiwitea County Council Offices Act 1901](../act/local/1901/22-kiwitea-county-council-offices-act-1901.md) | 1901 No 22 | 1 | 1901-11-02 |  |
 | [Kiwitea County Validation Act 1909](../act/local/1909/34-kiwitea-county-validation-act-1909.md) | 1909 No 34 | 1 | 1909-12-24 |  |
-| [Knox Presbyterian Church (Lower Hutt) Cemetery Act 1949](../act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | 1949 No 2 | 1 | 1949-10-21 | yes |
+| [Knox Presbyterian Church (Lower Hutt) Cemetery Act 1949](../act/private/1949/2-knox-presbyterian-church-lower-hutt-cemetery-act-1949.md) | 1949 No 2 | 2 | 1949-10-21 | yes |
 | [Kohukohu Foreshore Reclamation Act 1897](../act/local/1897/11-kohukohu-foreshore-reclamation-act-1897.md) | 1897 No 11 | 1 | 1897-12-22 |  |
 | [Kowai Domain Board Empowering Act 1884](../act/local/1884/9-kowai-domain-board-empowering-act-1884.md) | 1884 No 9 | 1 | 1884-11-06 |  |
 | [Kukutai Grant Validation Act 1871](../act/public/1871/66-kukutai-grant-validation-act-1871.md) | 1871 No 66 | 1 | 1871-11-14 |  |
 | [Kumara Education Reserve Act 1879](../act/local/1879/23-kumara-education-reserve-act-1879.md) | 1879 No 23 | 1 | 1879-12-19 |  |
 | [Kumara Sludge-channel Act 1889](../act/local/1889/19-kumara-sludge-channel-act-1889.md) | 1889 No 19 | 1 | 1889-09-16 |  |
 | [Kumara Sludge-channel Act 1889 Amendment Act 1890](../act/public/1890/34-kumara-sludge-channel-act-1889-amendment-act-1890.md) | 1890 No 34 | 1 | 1890-09-17 |  |
-| [Kumeu District Agricultural and Horticultural Society Act 1991](../act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | 1991 No 1 | 1 | 1991-08-30 | yes |
+| [Kumeu District Agricultural and Horticultural Society Act 1991](../act/private/1991/1-kumeu-district-agricultural-and-horticultural-society-act-1991.md) | 1991 No 1 | 2 | 1991-08-30 | yes |
 | [Kyngdon Land-grant Act 1893](../act/local/1893/28-kyngdon-land-grant-act-1893.md) | 1893 No 28 | 1 | 1893-10-06 |  |

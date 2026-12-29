@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/738f6d508a0313eaa5d4d5c6e7ee895fdaeae794/secondary-legislation/pco-drafted/2005/125-civil-unions-recognised-overseas-relationships-regulations-2005.md) | first version |  |
+| 20 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/019341d8281f883e5e9ee61c328680f685f3917b/secondary-legislation/pco-drafted/2005/125-civil-unions-recognised-overseas-relationships-regulations-2005.md) | first version |  |

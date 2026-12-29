@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/911a26ad9356dcb7144a8b58ef027332a75da217/secondary-legislation/pco-drafted/2026/143-marine-reserve-hakinikini-order-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2959fb5f286422dcaa708c82e067d0af310d4529/secondary-legislation/pco-drafted/2026/143-marine-reserve-hakinikini-order-2026.md) | first version |  |

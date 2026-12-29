@@ -1,6 +1,6 @@
 # Income Tax Act 1994 Amendment Act (No 3) 1995
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ca35819f1f0ff63df394e3817efb2870593f76f0/71-income-tax-act-1994-amendment-act-no-3-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/71-income-tax-act-1994-amendment-act-no-3-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e232c266de3872fc20ab91ac0331e632a5e8d3b7/71-income-tax-act-1994-amendment-act-no-3-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/71-income-tax-act-1994-amendment-act-no-3-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/71/en/latest/) · [All legislation](../../../README.md)
 
 **1995 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea2dc3ebfa5e76d13e5276763775c3bd3e933a7/act/public/1995/71-income-tax-act-1994-amendment-act-no-3-1995.md) | first version |  |
+| 12 December 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/705dd7f0eb9c532e38d60900245775aaf91a61bc/act/public/1995/71-income-tax-act-1994-amendment-act-no-3-1995.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Student Loan Scheme Act 1992](../../../act/public/1992/141-student-loan-scheme-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5eb3b405159c0e7e04d1de749074a12e0e99f4bb))

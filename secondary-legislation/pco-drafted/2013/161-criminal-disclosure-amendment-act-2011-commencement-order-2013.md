@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b084ea8aa825a50b9ed7feac65b314c88495c7fb/secondary-legislation/pco-drafted/2013/161-criminal-disclosure-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22b0764535da6d1690e2ad8f9da9af2145b00d5f/secondary-legislation/pco-drafted/2013/161-criminal-disclosure-amendment-act-2011-commencement-order-2013.md) | first version |  |

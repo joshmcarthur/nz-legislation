@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae1dab3731c274a981dd3e618da6f5e7a7e479dd/act/public/1997/90-airport-authorities-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ae1dab3731c274a981dd3e618da6f5e7a7e479dd) |  |
-| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cec3d8afdbad4a8c5f1146f0053a5a5a646206ea/act/public/1997/90-airport-authorities-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/829e0db6d9121d76070e628c66bedfd25593e647..01b603e0870084e59243d439c73be843b26aeb7b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0dcc92b2b451aaf9a42b8cae4fa57ed9fb9c32c6/act/public/1997/90-airport-authorities-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0dcc92b2b451aaf9a42b8cae4fa57ed9fb9c32c6) |  |
+| 26 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/75d35a58f8740b637f70fbb215a89560ae6bdc3d/act/public/1997/90-airport-authorities-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/918df67a81ee64b27969b9ea1ba849c88f5e1e50..6bb5695283bd515db48be133b11a05f879db7828) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/88ae1b1ffd660637a12f465a8b090133f45b7d2f))
+- 3 September 2007: [Airport Authorities Act 1966](../../../act/public/1966/51-airport-authorities-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ce9c3d79869a422fa688b4ae2e8a112c26068e3))
+- 14 September 2007: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48d5ba0edf540c1e4807ba7a73fc7b1c1cab26d0))

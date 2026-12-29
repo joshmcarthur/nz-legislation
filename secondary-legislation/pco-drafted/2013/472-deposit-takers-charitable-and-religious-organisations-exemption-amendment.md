@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f5088fca79c627bcdf0e1cda569be0d997d7a1c9/secondary-legislation/pco-drafted/2013/472-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | first version |  |
+| 26 November 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/956871097dfe3e8476794d13fcf29e209f96b65a/secondary-legislation/pco-drafted/2013/472-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | first version |  |
+
+## What this law changed (1)
+
+- 30 November 2013: [Deposit Takers (Charitable and Religious Organisations) Exemption Notice 2010](../../../secondary-legislation/pco-drafted/2010/112-deposit-takers-charitable-and-religious-organisations-exemption-notice-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60751a142f58f306715fec39572b8b96f3ca2ca6))

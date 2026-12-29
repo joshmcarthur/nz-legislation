@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4c9fe8e74847176980919183324f49231162fb3/secondary-legislation/pco-drafted/2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md) | first version |  |
+| 9 July 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3361e3d8a79525d927186a219e76534d58325579/secondary-legislation/pco-drafted/2018/118-double-tax-agreements-hong-kong-amendment-order-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 August 2018: [Double Tax Agreements (Hong Kong) Order 2011](../../../secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8763d4c1dec832af5e4407da83c5b1b7bd0d4d0b))
+- 9 August 2018: [Double Tax Agreements (Hong Kong) Order 2011](../../../secondary-legislation/pco-drafted/2011/354-double-tax-agreements-hong-kong-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a42269fa6e23f023e0052525d4c93abd79fa6e7d))

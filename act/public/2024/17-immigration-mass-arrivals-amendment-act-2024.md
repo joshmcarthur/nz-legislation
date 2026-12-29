@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/248169629a62b3585b620b38188902044be5fb42/act/public/2024/17-immigration-mass-arrivals-amendment-act-2024.md) | first version |  |
+| 4 June 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bfbce4715af832b87768834e5c0be476219572e/act/public/2024/17-immigration-mass-arrivals-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 June 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ff3c416cf6fd01a9209059848f1d91f2a37281b))
+- 5 June 2024: [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f558047fce26d9a353093fdddc3dcd0a466eeb11))

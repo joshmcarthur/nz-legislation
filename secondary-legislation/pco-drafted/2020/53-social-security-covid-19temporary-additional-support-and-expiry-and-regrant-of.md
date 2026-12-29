@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c02f959397d5f8460cf95c7da75ab646b32aa0ce/secondary-legislation/pco-drafted/2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md) | first version |  |
+| 26 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/067ddc1fe5c37c355c74e0c8d9a2b11430ac8353/secondary-legislation/pco-drafted/2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 March 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e589d68bcb5c5fb49d96e29927211d44577afcee))
+- 30 March 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8377771437f76f5a63d1b0e6fb9103e5cedea352))

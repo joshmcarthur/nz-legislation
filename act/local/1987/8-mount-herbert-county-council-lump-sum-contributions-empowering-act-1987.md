@@ -1,6 +1,6 @@
 # Mount Herbert County Council (Lump Sum Contributions) Empowering Act 1987
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7226e0e041dba6db89d113a681cf01866295680a/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/8/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1cdb364f4a29f33886a47a18067f4ef739ed0a4a/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1987/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/local/1987/8/en/latest/) · [All legislation](../../../README.md)
 
 **1987 No 8** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/123a0ad8074c07896e57f93b4c047d7045b2975c/act/local/1987/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) | first version |  |
+| 16 December 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee7fcc3d1e2853f3abd57aab32812c8d78404eb9/act/local/1987/8-mount-herbert-county-council-lump-sum-contributions-empowering-act-1987.md) | first version |  |

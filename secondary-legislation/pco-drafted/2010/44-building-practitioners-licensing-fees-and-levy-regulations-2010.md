@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 January 2019 | [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/249-building-practitioners-licensing-fees-and-levy-amendment-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d28ba12d74f0e0547c47a5eb08c5752e0f958bbb/secondary-legislation/pco-drafted/2010/44-building-practitioners-licensing-fees-and-levy-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d28ba12d74f0e0547c47a5eb08c5752e0f958bbb) |  |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdcf14d585792bc92bb7fc8d1142e6ba11e392e3/secondary-legislation/pco-drafted/2010/44-building-practitioners-licensing-fees-and-levy-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/91a430fe744cb75a09c1a3cb45b36bbfd92b92ab..faef45a1809080e1eee5349d45dc3bbbc47e1c28) |
+| 21 January 2019 | [Building Practitioners (Licensing Fees and Levy) Amendment Regulations 2018](../../../secondary-legislation/pco-drafted/2018/249-building-practitioners-licensing-fees-and-levy-amendment-regulations-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/415d9002938e91cc457729e07c158e6b915bf4e0/secondary-legislation/pco-drafted/2010/44-building-practitioners-licensing-fees-and-levy-regulations-2010.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/415d9002938e91cc457729e07c158e6b915bf4e0) |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80072cc14ae9c14efee73682bbe97345dbb2b42c/secondary-legislation/pco-drafted/2010/44-building-practitioners-licensing-fees-and-levy-regulations-2010.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a02298d4563eca5a670d89647feae29b615e280b..962404246468527e264f803b16bd348c44bdc4c1) |
+
+## What this law changed (1)
+
+- 1 April 2010: [Building Practitioners (Licensing Fees and Levy) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/410-building-practitioners-licensing-fees-and-levy-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30135267f7d0422c99a2823a259bb1611ebfb0c8))

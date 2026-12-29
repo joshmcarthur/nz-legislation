@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9223a700a8f88c0b354f968638ef26aa536a06fe/act/public/2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md) | first version |  |
+| 4 July 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c34606d42a0abc9e58e4c44ee984079edd7bd97a/act/public/2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 July 2016: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f7802db878c27828e394384607cc78510354d46a))
+- 5 July 2016: [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfa910a8f6a0175a61d445cfafbc85505aa44ff2))

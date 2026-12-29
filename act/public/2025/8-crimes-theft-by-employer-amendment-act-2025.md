@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b5fdf3d8bfd9b964365c382364757c0ab8a2257f/act/public/2025/8-crimes-theft-by-employer-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b5fdf3d8bfd9b964365c382364757c0ab8a2257f) |  |
-| 13 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/da1c0fcf6d0508a9750c9125f2b5847fb93ac85c/act/public/2025/8-crimes-theft-by-employer-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/573d29938259da71ab68dcb768ce6da4dc7dbe40..6ef666af07aa605d2d787883e02b96426e2435d4) |
+| 13 March 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea37e018cd1421555af830d3f121cf6cac568b7/act/public/2025/8-crimes-theft-by-employer-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ea37e018cd1421555af830d3f121cf6cac568b7) |  |
+| 13 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2311665aea3460efc39c877616ef0b6b9a85c5f/act/public/2025/8-crimes-theft-by-employer-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5cd309a642185f303b42e8342de4bddc59b9a9af..64f413dafbcaa1cfcf903d2ad824516b4c19985a) |
 
 ## What this law changed (1)
 
-- 14 March 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ce2410efeeb962305e11944feb8a520ee0ddbcbb))
+- 14 March 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1caae3a3e9d688dd67c69860dd70718b3f74aa4b))

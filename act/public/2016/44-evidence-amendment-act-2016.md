@@ -8,10 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 January 2017 | Evidence Amendment Act 2016 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/8090691880fdf7eb4eace4d6553cba41619cfd76/act/public/2016/44-evidence-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8090691880fdf7eb4eace4d6553cba41619cfd76) |  |
-| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10a2ad1bf018708d766e89d1d20857ee2222c0e2/act/public/2016/44-evidence-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c7133b20086fa3c12b5421e572fa4b3fd23814c3..708990299cf98f2b444df657c8244b068dd14564) |
+| 8 January 2017 | Evidence Amendment Act 2016 Commencement Order 2016 | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f844ac10d271524f09a5c56a7169fc7cd38c561/act/public/2016/44-evidence-amendment-act-2016.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f844ac10d271524f09a5c56a7169fc7cd38c561) |  |
+| 22 September 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e1cd02afee4e2f7681342c37fbed1a7f44b4b0c/act/public/2016/44-evidence-amendment-act-2016.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/55fbdfb1d8cfcfa4a5a250f9f9e046ef7229f5d6..c6a54cd7aa2c609ac56d407f2c293f211c4edbf7) |
 
-## What this law changed (2)
+## What this law changed (3)
 
-- 8 January 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2119873e81dda8ec24de715fd726767520f53569))
-- 8 January 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d829cfea92fceadcefba3169c080b5d74a2994b0))
+- 8 January 2017: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb3cb86de3a2eb1db3bff869025cd4de6677b816))
+- 8 January 2017: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/219f243939527a712292c242aff551744779e41a))
+- 8 January 2017: [Evidence (Recognition of Overseas Practitioners) Order 2008](../../../secondary-legislation/pco-drafted/2008/202-evidence-recognition-of-overseas-practitioners-order-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/62d8ff60b87877e721f23133c2727d61c7484e58))

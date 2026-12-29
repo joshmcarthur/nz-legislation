@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2992208836fc6f28ac32796eb06b3f5fb4ed16c8/secondary-legislation/pco-drafted/2024/238-resource-management-application-of-part-9afreshwater-farm-plans-southland-order.md) | first version |  |
+| 18 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76ba09974d49c0baf37dc6df465686f1ecc9652d/secondary-legislation/pco-drafted/2024/238-resource-management-application-of-part-9afreshwater-farm-plans-southland-order.md) | first version |  |

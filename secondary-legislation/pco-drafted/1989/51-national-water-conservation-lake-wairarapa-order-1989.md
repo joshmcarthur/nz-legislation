@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eeebad559aa5eba9f786a011f4579a5754dc25b/secondary-legislation/pco-drafted/1989/51-national-water-conservation-lake-wairarapa-order-1989.md) | first version |  |
+| 10 March 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43b45512a5c3f5a53e54c31c6f55cddd387e4adb/secondary-legislation/pco-drafted/1989/51-national-water-conservation-lake-wairarapa-order-1989.md) | first version |  |

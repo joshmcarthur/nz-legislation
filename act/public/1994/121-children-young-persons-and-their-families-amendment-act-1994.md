@@ -10,13 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md)<br>[Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/158848420a35256641c91eeaaa54c429b7ed9f2c/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/158848420a35256641c91eeaaa54c429b7ed9f2c) |  |
-| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc3b0d88c501ca089174a4cffd191988fe3cd657/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8f895755697a043f31957e13b227e27cdc8c80c1..4759d926fb80d68c5e5c3689565c2111bbe75ee0) |
+| 3 September 2007 | [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md)<br>[Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ebd4bd2be1fef992ba1ce464d2fb279b117dae1/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5ebd4bd2be1fef992ba1ce464d2fb279b117dae1) |  |
+| 9 December 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/33cb6734dbbaf6e8363db934b2f4fbd155f44e48/act/public/1994/121-children-young-persons-and-their-families-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b82a6044c4a2c61ebf1be3dde17f6012c902061..328860d4c46ace111d20a60c55b4e2b124ca8ce3) |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c5632f6c208fe91c2d672cf24c7263d8cc9f21))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c5632f6c208fe91c2d672cf24c7263d8cc9f21))
-- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73c5632f6c208fe91c2d672cf24c7263d8cc9f21))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))
+- 3 September 2007: [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c7e953c49d10c30de1bedf7ae50f05b531037d))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfeb270d02bf05d65d57aa998008e31360434ef))
+- 3 September 2007: [Coroners Act 1988](../../../act/public/1988/111-coroners-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/580125b75fdec38aa2d2aeac784e9e206ebfc2a8))

@@ -1,11 +1,14 @@
 # United Nations Sanctions (Liberia) Regulations 2001
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/de9707d5cc1a7f777c7599a4c1fe961cb9a1157b/134-united-nations-sanctions-liberia-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/134/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/437a11705be718183ecc5c16f22657277f68478e/134-united-nations-sanctions-liberia-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/134/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2001/134** · Ended on 5 April 2018. Not on `main` · Ministry of Foreign Affairs and Trade
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de9707d5cc1a7f777c7599a4c1fe961cb9a1157b/134-united-nations-sanctions-liberia-regulations-2001.md) | first version |  |
+| 5 April 2018 | [United Nations Sanctions (Liberia) Regulations Revocation Order 2018](../../../secondary-legislation/pco-drafted/2018/31-united-nations-sanctions-liberia-regulations-revocation-order-2018.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/437a11705be718183ecc5c16f22657277f68478e/134-united-nations-sanctions-liberia-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/74ebcedb7b36d4bda7fa37689c8c057113172b5a) |  |
+| 29 November 2010 | [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/db119209b48e734d6f4f320f6276b8aec9d6a3fa/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/db119209b48e734d6f4f320f6276b8aec9d6a3fa) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aabadbd6549b668d0636bd5a6bfb0b78340382c3..437a11705be718183ecc5c16f22657277f68478e) |
+| 20 November 2008 | [United Nations Sanctions (Liberia) Amendment Regulations 2008](../../../secondary-legislation/pco-drafted/2008/394-united-nations-sanctions-liberia-amendment-regulations-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/05397b02beb9a9f29ced5e2ff2ab8f17c68850b5/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/05397b02beb9a9f29ced5e2ff2ab8f17c68850b5) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ee139c269619c8e09fe1ba1b995b38f45736f3f..437a11705be718183ecc5c16f22657277f68478e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/581f933d591e0d597a853140b43a6ab210b5b3dd/secondary-legislation/pco-drafted/2001/134-united-nations-sanctions-liberia-regulations-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d53af1fc67bb119d01ad28b5f6dcb1d5e5997d01..437a11705be718183ecc5c16f22657277f68478e) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d151488d1f5517df6c36734bdb6011d4f230dd16/act/provincial/1873/401-dempsey-trust-ordinance-1873-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20ed8e67a815a8d02699ccd5b4c836956870880f/act/provincial/1873/401-dempsey-trust-ordinance-1873-o.md) | first version |  |

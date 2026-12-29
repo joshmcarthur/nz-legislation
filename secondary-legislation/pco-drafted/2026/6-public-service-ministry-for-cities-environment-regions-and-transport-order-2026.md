@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03e49600780ea04ddb74a4ced6459f126fb8cc40/secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3761c06d88708f933f074c729f230eff3e04e3a3/secondary-legislation/pco-drafted/2026/6-public-service-ministry-for-cities-environment-regions-and-transport-order-2026.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9ddfa200341320fbe9d999a081bee69bde9d66f1))
-- 1 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f071f60346d64d2493bc997758ce38c06a9f26c7))
+- 1 April 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4282f64cd97db6ae0fc2c09fef9ed590d05b28b5))
+- 1 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55aeb762430967cc572cba94ea82b13703c97742))

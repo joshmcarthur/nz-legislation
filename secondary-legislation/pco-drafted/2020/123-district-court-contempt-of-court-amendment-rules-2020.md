@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bb71fbfba1b936a1a570ef0bc6e5ff2acc12df8/secondary-legislation/pco-drafted/2020/123-district-court-contempt-of-court-amendment-rules-2020.md) | first version |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf4de5c17f3b871e0fb3eb6aeb4e8e6a38b3b67d/secondary-legislation/pco-drafted/2020/123-district-court-contempt-of-court-amendment-rules-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 August 2020: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/493ca2ce5ca8bd07e88be410fbe64a6ed46ae477))
+- 26 August 2020: [District Court Rules 2014](../../../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b7ab9bcda9e3aff476847179fdfd223eb77fdb47))

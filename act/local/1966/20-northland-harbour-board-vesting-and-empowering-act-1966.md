@@ -1,6 +1,6 @@
 # Northland Harbour Board Vesting and Empowering Act 1966
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fda49a6c0a595c107da5b930a0cafed5cdc8cdd6/20-northland-harbour-board-vesting-and-empowering-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/20-northland-harbour-board-vesting-and-empowering-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0ad12f2d244c0c8d776ad25a4bf7b0f3842f20a9/20-northland-harbour-board-vesting-and-empowering-act-1966.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1966/20-northland-harbour-board-vesting-and-empowering-act-1966.md) · [Official version](https://www.legislation.govt.nz/act/local/1966/20/en/latest/) · [All legislation](../../../README.md)
 
 **1966 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/729f4189de3a69f8a29f4ed92a64c0573650ae13/act/local/1966/20-northland-harbour-board-vesting-and-empowering-act-1966.md) | first version |  |
+| 7 October 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d9e94e29f44ef9a2da1b2b294d07578defd74411/act/local/1966/20-northland-harbour-board-vesting-and-empowering-act-1966.md) | first version |  |

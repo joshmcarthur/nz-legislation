@@ -8,13 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e14e05b24172e2803d15e4abb4ee28d9db054de1/act/public/2025/82-electoral-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e14e05b24172e2803d15e4abb4ee28d9db054de1) |  |
-| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e87e94688a41044125872c7fbeec054bd3c35832/act/public/2025/82-electoral-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf9c6ac6ace81146a06ebfc873d843449bb049c0..a4f6b4aab6bd09d0ef9ecf0ecd1e12d07b5bec75) |
+| 19 December 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d3a78f5e85aa15448b38d6b9d7b895e1ac2f74e/act/public/2025/82-electoral-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d3a78f5e85aa15448b38d6b9d7b895e1ac2f74e) |  |
+| 19 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2acaea03066e92936b892f2e73b1b6d76565368b/act/public/2025/82-electoral-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aa403d3af4ad385ec86b0c51f40832cd5a2c6d5b..d9db4ca361993f7e9a54fbefd9fb93bc1452a30d) |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 20 December 2025: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7867348b668643d9ace04d9c141961f76cc8010d))
-- 20 December 2025: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f2335326aa09bbf1369d46ca98c4bc323ba8cb1))
-- 20 December 2025: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/22cbf1c9c0a7e9e9466d625625ce18a8939b65ec))
-- 20 December 2025: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c7af313e908ffd18b3b403f5dc8f93ad1d3b24d7))
-- 1 January 2026: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd6dae216f42fa5511a4633b4f2103c17776f780))
+- 20 December 2025: [Juries Act 1981](../../../act/public/1981/23-juries-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2ed0055121ac22d8ab5a9d43d035871b453b453))
+- 20 December 2025: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/737f8d7841bf56084d482348475a3afa2a629c8f))
+- 20 December 2025: [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27f5b44371c28f8361c09c98d24b17a756638e2d))
+- 20 December 2025: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/049703640fd7595a68a0529196d6351671ef5455))
+- 20 December 2025: [Electoral (Expenditure Limit) Order 2025](../../../secondary-legislation/pco-drafted/2025/119-electoral-expenditure-limit-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1c1cdba8b98d34d80e64d4e7cf65a7299ecc7d5))
+- 1 January 2026: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d58dd365a42b42aefcbd037370bff8f44ba26a0))

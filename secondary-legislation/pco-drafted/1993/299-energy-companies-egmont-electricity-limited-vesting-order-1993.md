@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5bfe1ead42c8cd5563f56a34bc6b39be9a551fb4/secondary-legislation/pco-drafted/1993/299-energy-companies-egmont-electricity-limited-vesting-order-1993.md) | first version |  |
+| 17 September 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/241f5a3a2b19ae4e3e71b10fb7f1ca9f271b5e1e/secondary-legislation/pco-drafted/1993/299-energy-companies-egmont-electricity-limited-vesting-order-1993.md) | first version |  |

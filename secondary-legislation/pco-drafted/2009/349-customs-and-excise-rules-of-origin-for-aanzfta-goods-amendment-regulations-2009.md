@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1f4ad6974cd52b0bc530317fc1295574bf20467/secondary-legislation/pco-drafted/2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d79202ec1a18b5d5fa6181febc2a20e7fb31d84/secondary-legislation/pco-drafted/2009/349-customs-and-excise-rules-of-origin-for-aanzfta-goods-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3e7b3f3c85814783b97bb79b5d3b85f71100b72))
+- 1 January 2010: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57ccc4f9b8c43b7c89ba2e513b41ab9f0e43c9cc))

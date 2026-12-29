@@ -1,6 +1,6 @@
 # Bush Workers Amendment Act 1967
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eeda5be76e4a0117a0f58ec6f5f6887bf791e833/125-bush-workers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/125-bush-workers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/125/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e34cee7cadebe29c7ba28f6cc3b730ae950ca525/125-bush-workers-amendment-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/125-bush-workers-amendment-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/125/en/latest/) · [All legislation](../../../README.md)
 
 **1967 No 125** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7982fcfdf4dd28f26a0363829365db674c978850/act/public/1967/125-bush-workers-amendment-act-1967.md) | first version |  |
+| 23 November 1967 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/36fab07cf48f12e7242ac2a6790254b0ad0a9bff/act/public/1967/125-bush-workers-amendment-act-1967.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3655d87024b62541ebcad90f5e34ba7deb954190/secondary-legislation/pco-drafted/2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md) | first version |  |
+| 8 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8db9a53df88c628f732dc564e62af068c7819703/secondary-legislation/pco-drafted/2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 9 June 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/915be205c0677ec9bce1049c2564b07c0047863f))
+- 9 June 2020: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/be3953e0fd31fc81af7feb6f0f18a7e950f0d9d0))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/79aed0c9f36e6d76f5759e88657d4eec400f7275/secondary-legislation/pco-drafted/1970/186-australia-and-new-zealand-banking-group-act-commencement-order-1970.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dacf618a94e72e32f7db30eb53f37ac3eaae9bfc/secondary-legislation/pco-drafted/1970/186-australia-and-new-zealand-banking-group-act-commencement-order-1970.md) | first version |  |

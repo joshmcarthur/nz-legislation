@@ -1,6 +1,6 @@
 # Timber-floating Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/94deb896f9a85343df37967042f9f9c0dd404e01/191-timber-floating-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/191-timber-floating-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/191/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a86b92c7de7d4ef0ca7e3cd7074c4b075ce27dab/191-timber-floating-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/191-timber-floating-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/191/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 191** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/348a0113b67f9eebde89d299370ff8a9318973f3/act/public/1908/191-timber-floating-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11a73c8cafa7b9af028a8c68c6b72c5aec9bbb3c/act/public/1908/191-timber-floating-act-1908.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bed56b12a7f6b787600182825819c32c622151a4/act/public/2003/110-summary-proceedings-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bed56b12a7f6b787600182825819c32c622151a4) |  |
-| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93367241d8bbdd65bead8018a4316529ab3dc84c/act/public/2003/110-summary-proceedings-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/870b152ed12f233acd8af20e540e1ee7017c3f91..bb3cdd97ca0d1621f4babdcbcaf302a08ad8a3e7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d278f7034656fa33edcfe8a9b7207bc2616c8c3/act/public/2003/110-summary-proceedings-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2d278f7034656fa33edcfe8a9b7207bc2616c8c3) |  |
+| 30 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e338c7c8a642be1d1aac381e329324fba31df38/act/public/2003/110-summary-proceedings-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d797433038da93af0713494cc6fb501936bfece3..944fe088d56fa4b8791b80fd9ec9d0cd7b05edf2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))

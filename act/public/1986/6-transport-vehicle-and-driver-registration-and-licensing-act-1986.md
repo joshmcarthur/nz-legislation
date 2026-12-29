@@ -1,15 +1,23 @@
 # Transport (Vehicle and Driver Registration and Licensing) Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/fb746e00e01f36b635cf21f5eb2e831fab7b6f68/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f61250b2022d593f197c7d6132c098f758e7af2d/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/6/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 6** · Ended on 1 May 2011. Not on `main` · Ministry of Transport
 
-## 1 version
+## 5 versions
+
+> There is no text between 30 April 1986 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb746e00e01f36b635cf21f5eb2e831fab7b6f68/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | first version |  |
+| 1 May 2011 | [Land Transport Amendment Act 2009](../../../act/public/2009/17-land-transport-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f61250b2022d593f197c7d6132c098f758e7af2d/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e12f215d782772b4d9eb2d71db905dcbd247b7b3) |  |
+| 1 December 2009 | [Land Transport (Enforcement Powers) Amendment Act 2009](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e896b6c9db843f0e2ca09755c543b3a5549e956f/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e896b6c9db843f0e2ca09755c543b3a5549e956f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/63cbce90b2ffb124f275bac0e6ad647fd13749c1..f61250b2022d593f197c7d6132c098f758e7af2d) |
+| 1 August 2008 | [Land Transport Management Amendment Act 2008](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddd5d1e33e15371d2ed0b6e2e604b63a742abfee/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ddd5d1e33e15371d2ed0b6e2e604b63a742abfee) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6265446b82f95f113ac8fc4c23f2d0dfbe643740..f61250b2022d593f197c7d6132c098f758e7af2d) |
+| 3 September 2007 | [Land Transport Act 1993](../../../act/public/1993/88-land-transport-act-1993.md)<br>[Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md)<br>[Land Transport Management Amendment Act 2004](../../../act/public/2004/97-land-transport-management-amendment-act-2004.md)<br>[Transport Services Licensing Act 1989](../../../act/public/1989/74-transport-services-licensing-act-1989.md)<br>[Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order 1993](../../../secondary-legislation/pco-drafted/1993/256-transport-vehicle-and-driver-registration-and-licensing-amendment-act.md)<br>and 20 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/d518d84a0f1b3dc63def85312ad724ee90d7cbe1/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d518d84a0f1b3dc63def85312ad724ee90d7cbe1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6e5c021eda1aa3fe2e91037d3f781ad0aa4d0f85..f61250b2022d593f197c7d6132c098f758e7af2d) |
+| 30 April 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a4dd6dba221712533167bde4804ca92fc33df57/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f4cfba1a6db03df45e5e10e88691f9f66c0c0f4b..f61250b2022d593f197c7d6132c098f758e7af2d) |
 
-## What this law changed (1)
+## What this law changed (3)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
+- 3 September 2007: [Transport Act 1962](../../../act/public/1962/135-transport-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0418eb03715fff910e4b25d8f975e0850b03aac3))
+- 3 September 2007: [Road User Charges Act 1977](../../../act/public/1977/124-road-user-charges-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c32e7c4bf7334541c30c1b73646a7828da6f16fb))

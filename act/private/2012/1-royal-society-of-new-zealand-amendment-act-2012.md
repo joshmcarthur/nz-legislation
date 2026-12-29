@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f64c29c19896692030aad929051effc867219de/act/private/2012/1-royal-society-of-new-zealand-amendment-act-2012.md) | first version |  |
+| 2 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0cfa530a8546095360de580f0334915b47494aef/act/private/2012/1-royal-society-of-new-zealand-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 March 2012: [Royal Society of New Zealand Act 1997](../../../act/private/1997/2-royal-society-of-new-zealand-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8032df7c434a3404f18c6eddc054e8e34a92f43d))
+- 3 March 2012: [Royal Society of New Zealand Act 1997](../../../act/private/1997/2-royal-society-of-new-zealand-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2162d6de73f94d5257d35133b6269451cdd95756))

@@ -1,6 +1,6 @@
 # Human Rights Commission Amendment Act 1982
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e82b122ae6f582b0db893be383b00f7b0e5afc7a/77-human-rights-commission-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/77-human-rights-commission-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/77/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af1c81a4ecc67c5f0ace18987ddf965ec143982c/77-human-rights-commission-amendment-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/77-human-rights-commission-amendment-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/77/en/latest/) · [All legislation](../../../README.md)
 
 **1982 No 77** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49de3ee3e3944ad09be7d458daf2faca3c89201f/act/public/1982/77-human-rights-commission-amendment-act-1982.md) | first version |  |
+| 23 November 1982 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61c69f558e47ebc050276f7ea0c2438a6cbcb50c/act/public/1982/77-human-rights-commission-amendment-act-1982.md) | first version |  |

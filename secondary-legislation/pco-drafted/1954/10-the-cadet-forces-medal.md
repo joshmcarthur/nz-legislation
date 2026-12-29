@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6226dcb279b8722a26bd81dfb6bca96ef13cf2b2/secondary-legislation/pco-drafted/1954/10-the-cadet-forces-medal.md) | first version |  |
+| 30 November 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/733e0a2986433098900fca0b8740f7b846ebdced/secondary-legislation/pco-drafted/1954/10-the-cadet-forces-medal.md) | first version |  |

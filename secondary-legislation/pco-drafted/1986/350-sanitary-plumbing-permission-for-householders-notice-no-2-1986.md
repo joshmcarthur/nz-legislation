@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f038bd158c9305e4ffa2b8c18b9e34568fe28db1/secondary-legislation/pco-drafted/1986/350-sanitary-plumbing-permission-for-householders-notice-no-2-1986.md) | first version |  |
+| 29 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a0af2ae9185d42b4806aca68cfe58813a9cbb4c/secondary-legislation/pco-drafted/1986/350-sanitary-plumbing-permission-for-householders-notice-no-2-1986.md) | first version |  |

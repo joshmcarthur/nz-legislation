@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2dcc489833dbbea9f2c1de4ab34ca6dd3b4d5dd/secondary-legislation/pco-drafted/2021/72-amendment-of-statutes-of-the-order-of-new-zealand.md) | first version |  |
+| 9 April 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/596b8f63807fe3a294722ae36acd06d4a1d89267/secondary-legislation/pco-drafted/2021/72-amendment-of-statutes-of-the-order-of-new-zealand.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 April 2021: [Statutes of the Order of New Zealand](../../../secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6c1cc4729c279a411054cb8a5d45dd9239f1862))
+- 16 April 2021: [Statutes of the Order of New Zealand](../../../secondary-legislation/pco-drafted/1987/67-statutes-of-the-order-of-new-zealand.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbccf6802758e95671cfd69cd715db576def2f2c))

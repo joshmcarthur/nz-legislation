@@ -1,6 +1,6 @@
 # Co-operative Freezing Companies Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/44564c06b0696a9264a1a9322fd69b15c0f6860b/84-co-operative-freezing-companies-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/84-co-operative-freezing-companies-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a51ed87aedad26f25ee256ae7694c22958be0b36/84-co-operative-freezing-companies-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/84-co-operative-freezing-companies-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/84/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 84** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a455c7c53bc1c799e595163ec32a3054fd375aa/act/public/1976/84-co-operative-freezing-companies-amendment-act-1976.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/74a9039181b2fdfcc653c4f802144f7583c5caf0/act/public/1976/84-co-operative-freezing-companies-amendment-act-1976.md) | first version |  |

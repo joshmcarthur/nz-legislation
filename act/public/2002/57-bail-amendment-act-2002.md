@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3eb190791ed216025a61b045369bd01f70b3e24/act/public/2002/57-bail-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3eb190791ed216025a61b045369bd01f70b3e24) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/546b20797fec6d29034c5d7100918e5c1e91b582/act/public/2002/57-bail-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/828bd6d343fafe776ee9dc87f36a9d1f29ad9b1a..1ac108fd59b6a4c75d017f0e0358667b5b3c4cd6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ee12b88c5e5cfad5625608186e2fb5809197869/act/public/2002/57-bail-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ee12b88c5e5cfad5625608186e2fb5809197869) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a1c2b1f1e1e59a1ecaa12a6d211d5f0706312dc8/act/public/2002/57-bail-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f89f43ce3e6454af8ffcdd9b1b0d46150dc4bbaa..215965024083cfa26117b206f16608a5ef9ed783) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bed960f2ca38c051b6a251e73358705b99f8afe5))
+- 3 September 2007: [Bail Act 2000](../../../act/public/2000/38-bail-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4df1ca084730930747d00b94b83248a1dcbeb91))

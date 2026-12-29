@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5246f13f7aed987ad57b0affa35e154baeb85f31/secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md) | first version |  |
+| 10 March 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c5ad39597f24c43374b62e2145619aa436dbdc8/secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 April 2008: [Geographical Indications Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed49e08953b06b09f3f8a3af42273b7c112860cb))
+- 14 April 2008: [Geographical Indications Registration Act 2006](../../../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16579d5464811a1f1e17f9edb3c4821271d1a997))

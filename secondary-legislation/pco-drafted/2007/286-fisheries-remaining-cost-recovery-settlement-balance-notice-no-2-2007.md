@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4cbe210cd974bc4453b2fed0819d146de0848fc/secondary-legislation/pco-drafted/2007/286-fisheries-remaining-cost-recovery-settlement-balance-notice-no-2-2007.md) | first version |  |
+| 28 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f08e06d3c6fdce58d559efa1acf3c9d021a58465/secondary-legislation/pco-drafted/2007/286-fisheries-remaining-cost-recovery-settlement-balance-notice-no-2-2007.md) | first version |  |

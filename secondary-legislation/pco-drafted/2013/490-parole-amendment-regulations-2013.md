@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b4f9237239d7a1bcdc21d857e73500ed4d04606/secondary-legislation/pco-drafted/2013/490-parole-amendment-regulations-2013.md) | first version |  |
+| 11 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/270e3275d72774a3dacee889f85410d48fa53e93/secondary-legislation/pco-drafted/2013/490-parole-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 January 2014: [Parole Regulations 2002](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8d86f945bde6b3ba89d2a2be7658f9711393851))
+- 22 January 2014: [Parole Regulations 2002](../../../secondary-legislation/pco-drafted/2002/179-parole-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/770b2146a9c87061072541459885ca6f997596bf))

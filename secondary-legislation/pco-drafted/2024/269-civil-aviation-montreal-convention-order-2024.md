@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b6cc24e29bef4af17af6cec11dd1f9ac60a3566/secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md) | first version |  |
+| 16 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e657b5b2f24b90ce93ed26bacea124cc54d8404d/secondary-legislation/pco-drafted/2024/269-civil-aviation-montreal-convention-order-2024.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 28 December 2024: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad73e2a6e0a9e39c83cc4e9cf93e64f4b10a7447))
+- 28 December 2024: [Civil Aviation Act 1990](../../../act/public/1990/98-civil-aviation-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94859f5bc87872fd99fd716f68673c8d0248e07b))
+- 28 December 2024: [Civil Aviation Act 2023](../../../act/public/2023/10-civil-aviation-act-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/becaf6e25e8f2118f7b43ec9b22c204635ff1bd1))

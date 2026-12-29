@@ -1,11 +1,20 @@
 # Education (2014 School Staffing) Order 2013
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6de10cb8f0ed43e292385fd952bf53f9562ed332/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/804b0f14d7d0e424096380ce79ae799ea3538635/314-education-2014-school-staffing-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/314/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2013/314** · Ended on 17 September 2015. Not on `main` · Ministry of Education
 
-## 1 version
+## 5 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6de10cb8f0ed43e292385fd952bf53f9562ed332/314-education-2014-school-staffing-order-2013.md) | first version |  |
+| 17 September 2015 | [Education (2016 School Staffing) Order 2015](../../../secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/804b0f14d7d0e424096380ce79ae799ea3538635/314-education-2014-school-staffing-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/980b65bb6d52efaf45a421aad31fb9f879a74c79) |  |
+| 1 April 2014 | [Education (2014 School Staffing) Amendment Order 2014](../../../secondary-legislation/pco-drafted/2014/35-education-2014-school-staffing-amendment-order-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8db7071db475295220de3b84a9c45915d924800c/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8db7071db475295220de3b84a9c45915d924800c) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7b72cc33e9f38119f05b97cc3de0082dcf7306e6..804b0f14d7d0e424096380ce79ae799ea3538635) |
+| 21 January 2014 | [Education (2014 School Staffing) Amendment Order (No 2) 2013](../../../secondary-legislation/pco-drafted/2013/488-education-2014-school-staffing-amendment-order-no-2-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d60cf8078a67207ad393633f27bdb2a680fbdbb6/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d60cf8078a67207ad393633f27bdb2a680fbdbb6) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8d657612e739ee3cd55f2d9cf8db23e6e651947..804b0f14d7d0e424096380ce79ae799ea3538635) |
+| 13 September 2013 | [Education (2014 School Staffing) Amendment Order 2013](../../../secondary-legislation/pco-drafted/2013/378-education-2014-school-staffing-amendment-order-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/54287677afd5b98e915d2689b1661777f94a8c21/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/54287677afd5b98e915d2689b1661777f94a8c21) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ff2eeccb45a684b75bb24a41d51448e02c7d491..804b0f14d7d0e424096380ce79ae799ea3538635) |
+| 12 August 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fc0fd1b8359980f8664918a98ac01377aa290ee/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fc7884ac04ac6a3c65361db82203e1bd686880e1..804b0f14d7d0e424096380ce79ae799ea3538635) |
+
+## What this law changed (2)
+
+- 13 September 2013: [Education (2012 School Staffing) Order 2011](../../../secondary-legislation/pco-drafted/2011/300-education-2012-school-staffing-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/45fc6dcd3ec1b513d950ec9bfd1be0503f72ff0a))
+- 13 September 2013: [Education (2012 School Staffing) Amendment Order 2011](../../../secondary-legislation/pco-drafted/2011/417-education-2012-school-staffing-amendment-order-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6b8b8d553b6ff5c45bcdeb296502a05b2236aa6))

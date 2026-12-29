@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/952b058e2c9e3f282c079168cbce67eefdd43f73/secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c077ae6b494ded8fe14e94467c1fbcfc43fcb74/secondary-legislation/pco-drafted/1983/232-armed-forces-discipline-act-commencement-order-1983.md) | first version |  |

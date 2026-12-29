@@ -10,12 +10,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Electoral Amendment Act 2002](../../../act/public/2002/85-local-electoral-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa38f256beefef0eca500747dd1ac68dd8541995/act/public/2002/1-electoral-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fa38f256beefef0eca500747dd1ac68dd8541995) |  |
-| 27 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14f9612c06bf93ae0b5dcdf45b20884e39f92832/act/public/2002/1-electoral-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/641b9988f664425458382fbd900526e6c6097afe..5e0f47aa55d28e87004249b89ee6a2dbe3025135) |
+| 3 September 2007 | [Local Electoral Amendment Act 2002](../../../act/public/2002/85-local-electoral-amendment-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/62fa0906a807521050d6eb6259fa674599ebee48/act/public/2002/1-electoral-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/62fa0906a807521050d6eb6259fa674599ebee48) |  |
+| 27 February 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7094830828ed66820025bf4b381206d18e5133f/act/public/2002/1-electoral-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e5e8824ebe36c06c792690cb644c3683c8351220..0cf70bd58bef411b117d9e09cf9f4182418e05cc) |
 
-## What this law changed (4)
+## What this law changed (5)
 
-- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3cd0e4316f5ad9bdbe5c8396397b6082af736b63))
-- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c2e1b4f34cdf58a72ab3d37a810b0030052edf3))
-- 3 September 2007: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0a358c5f1b61f2c66b5a44b20e2c86a2835423f))
-- 3 September 2007: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e3fe5d55096e318a3840e8fa5bc5f2ce2f6a8bd))
+- 3 September 2007: [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2589cd491af44d9d4d61763630517708d713c52e))
+- 3 September 2007: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e0082b7c3171294111298d8bf286f912287e973))
+- 3 September 2007: [Electoral Act 1993](../../../act/public/1993/87-electoral-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9d9f915d64024cd1651e62423aa9e78bcb9592b8))
+- 3 September 2007: [Citizens Initiated Referenda Act 1993](../../../act/public/1993/101-citizens-initiated-referenda-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c982ce38252f89941c3f2d29ef1d40189308c646))
+- 3 September 2007: [Referenda (Postal Voting) Act 2000](../../../act/public/2000/48-referenda-postal-voting-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/272b79369d85a87156867410bcd9b7d208ef5bb2))

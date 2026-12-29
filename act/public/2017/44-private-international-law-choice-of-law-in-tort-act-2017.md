@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dc5024800ce9af95a3112f78f19b70e4d80df58c/act/public/2017/44-private-international-law-choice-of-law-in-tort-act-2017.md) | first version |  |
+| 4 December 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/652fb1d644b9ab2b7269d724d3c02093a5e25cc4/act/public/2017/44-private-international-law-choice-of-law-in-tort-act-2017.md) | first version |  |

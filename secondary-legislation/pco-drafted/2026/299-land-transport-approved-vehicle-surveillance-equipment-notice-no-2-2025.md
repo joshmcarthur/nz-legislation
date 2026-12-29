@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b92ef1b193a182b65fdd068474711d245d6391f3/secondary-legislation/pco-drafted/2026/299-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) | first version |  |
+| 16 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc0620e813c05a83f33e378929e85e5fb6d3aeac/secondary-legislation/pco-drafted/2026/299-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 October 2026: [Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025](../../../secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01fb457100f9003469b5420d5ae5ac344b89ec70))
+- 29 October 2026: [Land Transport (Approved Vehicle Surveillance Equipment) Notice (No 2) 2025](../../../secondary-legislation/pco-drafted/2025/326-land-transport-approved-vehicle-surveillance-equipment-notice-no-2-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/325b63a03314df0685defde1090357dd4b9e69f4))

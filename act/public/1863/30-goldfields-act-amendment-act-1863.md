@@ -1,6 +1,6 @@
 # Goldfields Act Amendment Act 1863
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6405c89ba425419e1d99c810ea299a5bb26b047/30-goldfields-act-amendment-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/30-goldfields-act-amendment-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/30/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/05e8d8a9feee37864eb312bcac9581b1ab5d7393/30-goldfields-act-amendment-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/30-goldfields-act-amendment-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/30/en/latest/) · [All legislation](../../../README.md)
 
 **1863 No 30** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcb0a4b087b5de16c9df9db8844f3df0124f5457/act/public/1863/30-goldfields-act-amendment-act-1863.md) | first version |  |
+| 14 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0ed13ded919f0f0594526fe08b3cb7de17f2b563/act/public/1863/30-goldfields-act-amendment-act-1863.md) | first version |  |

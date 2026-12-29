@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f808700f1da8a08dba3a67785952ef7df62170e2/secondary-legislation/pco-drafted/1981/347-mining-regulations-1981.md) | first version |  |
+| 1 October 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e46c74cb083b0f3074c66b4116406260ced1a98/secondary-legislation/pco-drafted/1981/347-mining-regulations-1981.md) | first version |  |

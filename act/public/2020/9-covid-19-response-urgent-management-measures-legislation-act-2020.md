@@ -8,12 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de39093f6a2167881d0ab108cd78561a25012a4e/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de39093f6a2167881d0ab108cd78561a25012a4e) |  |
-| 25 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf736f2d1a1359498301a2b39ae7a18e49599a71/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/68bd3e82f1973d3d16be190c1a11cd8c73bb885f..f638466a0f0537d3d003a96de323e27324b92fae) |
+| 25 March 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40b502df648656dade7a21ffa395c610fa5a640f/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/40b502df648656dade7a21ffa395c610fa5a640f) |  |
+| 25 March 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9917bae99cf56a5de9e938ce0a2b0e69d4534ffe/act/public/2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/483fd165a40c7938022a574d322fc7ed22321b3f..509699f17e9b0361d57033f2e33e0f411dd933ac) |
 
-## What this law changed (4)
+## What this law changed (5)
 
-- 26 March 2020: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73cccfd14d5358346efacaa4104fa1b4a089e83f))
-- 26 March 2020: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98d1a20e73f175bee1bdd5d81f3eedd7fd923703))
-- 26 March 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5ef6a9d93195fdada8f6fe9c0cdc7fcc54203baa))
-- 26 March 2020: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/56ae0edc3c2ac6758728ac54dc432f2a307baa73))
+- 26 March 2020: [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ee96f96012bb4d976a5c63573e6295edd63bf36))
+- 26 March 2020: [Local Government Official Information and Meetings Act 1987](../../../act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/048c488c2f004494555a81af778e3a1c4bc0789e))
+- 26 March 2020: [Education Act 1989](../../../act/public/1989/80-education-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5482a36a183ebfc55dec98cd040247500b43be94))
+- 26 March 2020: [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/98a4088e9585716a4d1d3c7f2f417919ea695ebe))
+- 26 March 2020: [Epidemic Preparedness Act 2006](../../../act/public/2006/85-epidemic-preparedness-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f989ca9bc830a64ba06f6790354171a0c78ba321))

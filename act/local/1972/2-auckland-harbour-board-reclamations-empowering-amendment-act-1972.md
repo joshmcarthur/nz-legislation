@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0b9fab6b4dfd85ae7344399d585d13e9dcbae43/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0b9fab6b4dfd85ae7344399d585d13e9dcbae43) |  |
-| 29 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f7d67f308a9c202fba3da87836c081a24c76997/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fe2459ffe9c5d528cfa062d0f01e14d19013e19..9b639dafeaa129609a4284a13df9b77640f6dea6) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ee3b26aed9625b6b9e4537e43ba0efc8d12437f/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1ee3b26aed9625b6b9e4537e43ba0efc8d12437f) |  |
+| 29 July 1972 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac049a5c6fa427ddf547a51229783cfa7846e42d/act/local/1972/2-auckland-harbour-board-reclamations-empowering-amendment-act-1972.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9a326d112a0f63740d759fa0fc208d3951565c28..25163303b1e44b647a9b0c345bbde02945c80e8b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Auckland Harbour Board (Reclamations) Empowering Act 1967](../../../act/local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a98ad28ea151183a3b55eccad8f7286e5394da2))
+- 3 September 2007: [Auckland Harbour Board (Reclamations) Empowering Act 1967](../../../act/local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/245eb70c8ea68b08e70cdac8598802d5b22845f6))

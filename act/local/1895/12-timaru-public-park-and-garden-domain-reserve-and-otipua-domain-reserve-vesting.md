@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/350e71a025945b5ad6738c55456181da08db9dbd/act/local/1895/12-timaru-public-park-and-garden-domain-reserve-and-otipua-domain-reserve-vesting.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/350e71a025945b5ad6738c55456181da08db9dbd) |  |
-| 12 September 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b930f6acec3948cd2095751bba28658fbf5c2108/act/local/1895/12-timaru-public-park-and-garden-domain-reserve-and-otipua-domain-reserve-vesting.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a48f1efcf781e8e476dcefdefa80e3111bb27549..f5bdbf8bc699a82fcb31727937ffc5016a68e44f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3368f1bcbd2c5f38281a1f9e0c76ee52510fb2b6/act/local/1895/12-timaru-public-park-and-garden-domain-reserve-and-otipua-domain-reserve-vesting.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3368f1bcbd2c5f38281a1f9e0c76ee52510fb2b6) |  |
+| 12 September 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecadfa800da00bf6a412aa88ef702ae6f4e3d36b/act/local/1895/12-timaru-public-park-and-garden-domain-reserve-and-otipua-domain-reserve-vesting.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f7d7a7fd3159b10993c7971c5add4c092709c738..26b7e881aa2d9743225cb7b82d49c843dd681075) |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b91adbce3a2e754c13cf64e6d6eabd642501d4bf/act/public/2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b91adbce3a2e754c13cf64e6d6eabd642501d4bf) |  |
-| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/caae43c7fbb106c508c36a638a703b03bed62182/act/public/2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/941d3cf08e6d3562b02776308fab21e16a2815da..d55a70f45c11e8d654671478872d77b5abc18d47) |
+| 30 June 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/565fff7b80113fe284c9acb7cc57d7db3450e7b1/act/public/2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/565fff7b80113fe284c9acb7cc57d7db3450e7b1) |  |
+| 30 June 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c68b789214557fa6c2672a4c6b70629a7085fb9f/act/public/2025/36-victims-of-sexual-violence-strengthening-legal-protections-legislation-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5bb9431b5f7a1532f220b22dbdf192fc7b16bda..a1c20c7fb2d2ea43d0d6de5bcecdbc073e2f9694) |
 
 ## What this law changed (2)
 
-- 30 October 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af3fa435ae6b9c6de8c13304bb830a6df4edbd75))
-- 30 October 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0621b088914861ab8105096ea60a9e4f806218f))
+- 30 October 2025: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0677352cf58429a2ae4177d4a75274282f86a6b7))
+- 30 October 2025: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b81e9bd07fdb02e7c957f44fc80ee6dc82c5d3f9))

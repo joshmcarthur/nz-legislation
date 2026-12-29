@@ -1,6 +1,6 @@
 # Waitara Harbour Board Land and Borrowing Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c1674d4ac99eedca505510e52f23e313aeb23aa3/12-waitara-harbour-board-land-and-borrowing-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/12-waitara-harbour-board-land-and-borrowing-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53b3704feb0cdd9574c0350939088d0dc2dbb3e8/12-waitara-harbour-board-land-and-borrowing-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/12-waitara-harbour-board-land-and-borrowing-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/12/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fa4f847e3aaa7aab074c67a6561117588fb67dc/act/local/1879/12-waitara-harbour-board-land-and-borrowing-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc128661ad7dcc7e7b0e0dc122fcc900cef67712/act/local/1879/12-waitara-harbour-board-land-and-borrowing-act-1879.md) | first version |  |

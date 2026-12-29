@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/38ce1c8902efa24862d307d254f1bca3cee47cc7/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/38ce1c8902efa24862d307d254f1bca3cee47cc7) |  |
-| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/546e7a4b3cb0ddaee2e44be358621a77d6772434/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8fa2f93b77cd781bcca100a355be6a7514a97587..1e90d419810ed5c13faaf96afe80edff45314d56) |
+| 30 September 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1da6e03c0ead553843d831d19b812b5e29d2dde1/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1da6e03c0ead553843d831d19b812b5e29d2dde1) |  |
+| 30 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ddbc8a2ae5504aa8e6bd9e51f2a4b384543e16ba/act/public/2026/73-agricultural-compounds-and-veterinary-medicines-amendment-act-2026.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/045d1514964dca939863676e6d9b8ae795b9ccc8..dda963a8bfbf1dcb346edf4baa6dcbf343f7e3db) |
 
 ## What this law changed (1)
 
-- 1 October 2026: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55d3befd6e5d4b306f2ed287e955be2acad4534c))
+- 1 October 2026: [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aec5eee404d7dc2b0a2b782f9fbac117e8ac1c43))

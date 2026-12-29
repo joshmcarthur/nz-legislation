@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/771809de86173d6f668f38fcd554c0648376fa28/secondary-legislation/pco-drafted/1960/162-diplomatic-privileges-iaea-order-1960.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d05408b2fb8c8dde774de6c0fc23cebb29b9ec58/secondary-legislation/pco-drafted/1960/162-diplomatic-privileges-iaea-order-1960.md) | first version |  |

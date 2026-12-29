@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52b45f0ecbb139d3fd0cdb7bb6e64e6b41fa05bf/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
+| 20 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c31c0be011607774f64bdda5bca32fbedcd0d87/secondary-legislation/pco-drafted/2012/11-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd4d4a52b9f00254632d2ac0e7545f5fb5b44bdf))
-- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9b48ca414a1689cbea96c54b8e1a7d4a75fd079))
+- 1 April 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2f37c7068c50bc56601df1d9d7299dbb93fa611e))
+- 1 July 2012: [Accident Compensation (Liability to Pay or Contribute to Cost of Treatment) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/388-injury-prevention-rehabilitation-and-compensation-liability-to-pay-or.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0a288e9c2776e989a5cd4e02357e85683656e2b7))

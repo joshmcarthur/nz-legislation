@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2139819872ace426141f39e634d0d503faa5c1d2/secondary-legislation/pco-drafted/2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md) | first version |  |
+| 28 July 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53049d27012adab99398780c4fc870c043f96f53/secondary-legislation/pco-drafted/2010/224-community-work-centre-north-park-drive-kaitaia-notice-2010.md) | first version |  |
+
+## What this law changed (1)
+
+- 7 August 2010: [Community Work Centre (Matthews Avenue (Kaitaia)) Notice 1999](../../../secondary-legislation/pco-drafted/1999/249-community-work-centre-matthews-avenue-kaitaia-notice-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8942ce89e1b208ef56aa0544d24771d355b62137))

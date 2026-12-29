@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f21b4c183f4d3e5bc44d801df8603d043ae9f1a/secondary-legislation/pco-drafted/2010/109-cadastral-survey-fees-amendment-regulations-2010.md) | first version |  |
+| 3 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7522dec1e14276e10ff90a4b962d2dd24d1a92/secondary-legislation/pco-drafted/2010/109-cadastral-survey-fees-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ed6ac844480f351aa9c2976d60b0a6710b88a990))
+- 1 July 2010: [Cadastral Survey (Fees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/123-cadastral-survey-fees-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c0ee7821be07e156441db9aa6e4e4497a542e75))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/80fd45a3c7058c5055220d027ea8f368f0084ef6/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/80fd45a3c7058c5055220d027ea8f368f0084ef6) |  |
-| 24 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/24efc7f865037b7553d19ad8162a2c85a1371d44/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/77de7f037ccdf519e53311797bb09ea801bdfe69..b111ef69cd5b6476c31af138f36810f2dbc3477d) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd12195cdb311d1f9508bd095b331167a5648200/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fd12195cdb311d1f9508bd095b331167a5648200) |  |
+| 24 May 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2e5d9620008edc305a3cb99e0fd2df03a91cf0c/act/public/2000/15-tariff-zero-duty-removal-amendment-act-2000.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/365db7143e58cdef88e1834381dc52cbcb00ba37..897a5e84b00f0562ffb443e62649ec63d6534e6d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/588024afe29ef29cd8514d722841722ee1fd76c8))
+- 3 September 2007: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d02ffbe71af5633a3709c3c67da4921ab8c759df))

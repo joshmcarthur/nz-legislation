@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f89bbf50b414864788ec9f0799909a072375bfb7/act/public/2005/56-health-and-disability-services-safety-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f89bbf50b414864788ec9f0799909a072375bfb7) |  |
-| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dcd014c8dfd3919608656dd6d4df68808b1bcd2/act/public/2005/56-health-and-disability-services-safety-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0557f8a8dbf4e7deece7b9c891d54140423be299..029bfc157b8f553c743f75a8fb76bd9284cd67bc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/56fa2fb8846fc9586e4dc25ce2ac38f9cf908d24/act/public/2005/56-health-and-disability-services-safety-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/56fa2fb8846fc9586e4dc25ce2ac38f9cf908d24) |  |
+| 16 May 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/22a39d31d79815a9966fec1262d8b473598f2791/act/public/2005/56-health-and-disability-services-safety-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/371afa53b59a93761dd5ad96a83fc931078a62d0..e2c9c433aa0a632424e7cd8ddae14f215e5afbc1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d6d8d36d2a0a8e0f89a91ebbdf709ef66267725d))
+- 3 September 2007: [Health and Disability Services (Safety) Act 2001](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a59cb2cac1e3b806f810485b200930b180346756))

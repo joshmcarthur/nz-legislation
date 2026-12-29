@@ -1,6 +1,6 @@
 # Disqualification Act 1876
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5c80fb884bdb444c7e6f040681cdb38eb098cdaf/70-disqualification-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/70-disqualification-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c026cb996877dfdd8645a2b80abb63bf0400abea/70-disqualification-act-1876.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1876/70-disqualification-act-1876.md) · [Official version](https://www.legislation.govt.nz/act/public/1876/70/en/latest/) · [All legislation](../../../README.md)
 
 **1876 No 70** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/980d81f9eff7808f20ab3492b930c24dd4789a56/act/public/1876/70-disqualification-act-1876.md) | first version |  |
+| 31 October 1876 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab4c88c459fe4e0bc0866837ec2e4f2b336d2d3/act/public/1876/70-disqualification-act-1876.md) | first version |  |

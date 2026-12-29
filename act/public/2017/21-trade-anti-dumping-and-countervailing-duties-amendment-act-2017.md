@@ -8,13 +8,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a37cb4180eb33b611b6c4a8b12e4ec29f8078272/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a37cb4180eb33b611b6c4a8b12e4ec29f8078272) |  |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e9596016540beb5004ed7143ded6bb3e15bcf026/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ef71bb436c701fb69232c71b003a463c03832a2c..8a152bcc9a3e1ab2ca3581bd1d853a087109f8ac) |
+| 29 May 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93246c3bb12a02d14f4fb714343fc69ca60ed0d1/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/93246c3bb12a02d14f4fb714343fc69ca60ed0d1) |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7775ef8280b2043df62ae7b21e5aaac271d51427/act/public/2017/21-trade-anti-dumping-and-countervailing-duties-amendment-act-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b5034348dd0316107106a76d79f8a735e7aa837b..8a241f5bdfd3cd3a8f716123877344e2174383eb) |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 30 May 2017: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c456c470b7897b40cc493ea7b4cef2cdc66ff986))
-- 29 November 2017: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7cd82b4305237886d9f8f2b64285d9df196a7f1))
-- 29 November 2017: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b907d06f7dc61b857e93e10d944398d8a99cc8a1))
-- 29 November 2017: [Trade (Safeguard Measures) Act 2014](../../../act/public/2014/66-trade-safeguard-measures-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e2975e917481b9c13276ce9c33bc80a1d0168335))
-- 29 November 2017: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/639cf1fa7f424b2f30694a00452fb88f3c5dae0f))
+- 30 May 2017: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/957e22acfb663b926b84626f701cef62b587a041))
+- 29 November 2017: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cc31cf0e347e89b5fa38ea745095db7cb3103811))
+- 29 November 2017: [Customs and Excise Act 1996](../../../act/public/1996/27-customs-and-excise-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70cf9ba8e5651dfbaa0f21d7150129ae1cdff6b6))
+- 29 November 2017: [Trans-Tasman Mutual Recognition Act 1997](../../../act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd69f9132ca841312494fdf5d537bd012622330f))
+- 29 November 2017: [Trade (Safeguard Measures) Act 2014](../../../act/public/2014/66-trade-safeguard-measures-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d96bd44567fbc05974129714bfc1e7339780ce0e))
+- 29 November 2017: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69bcbfc4f535c370597d4cbb6e720f5a99bc3b57))

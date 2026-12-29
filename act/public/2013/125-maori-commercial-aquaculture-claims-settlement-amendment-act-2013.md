@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/964a38b1a2473deb22fb722fd661371761bd0549/act/public/2013/125-maori-commercial-aquaculture-claims-settlement-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e8caf4f521edc21d884ea731ad8e312d03b0311b/act/public/2013/125-maori-commercial-aquaculture-claims-settlement-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b6d4f94527cd025b0289bc78eb7267f2bee5d66c))
+- 5 December 2013: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e45b5b8ad850ded5fe3e2bf03f4bfc96d62c9e11))

@@ -1,6 +1,6 @@
 # Government Railways Act Amendment Act 1905
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7613cdc91aa0af14a5248fd6f0527280406885fb/52-government-railways-act-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/52-government-railways-act-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/52/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/870b6a6531034d1b8fcddd4caff6939f42d76b41/52-government-railways-act-amendment-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1905/52-government-railways-act-amendment-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/public/1905/52/en/latest/) · [All legislation](../../../README.md)
 
 **1905 No 52** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ce9ab036e5a58818409eca337917fe33403acaa/act/public/1905/52-government-railways-act-amendment-act-1905.md) | first version |  |
+| 31 October 1905 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbcd55895f618e8acda21898f204d0b03ec87c2c/act/public/1905/52-government-railways-act-amendment-act-1905.md) | first version |  |

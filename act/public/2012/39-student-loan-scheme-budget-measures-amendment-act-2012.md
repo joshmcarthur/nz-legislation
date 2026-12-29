@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 2014 | [Student Loan Scheme Amendment Act 2013](../../../act/public/2013/10-student-loan-scheme-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2701c4d1379a8dd1eee2339738de998fb1607d6d/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2701c4d1379a8dd1eee2339738de998fb1607d6d) |  |
-| 29 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa27901c9c477c03d3e2ad826dd74d1398d5b5f9/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e64a58d583a10f8ca9c60e9383ce9313d3c2a7e7..c551333ec06742d6156a6a62962f1040cf158ccb) |
+| 1 April 2014 | [Student Loan Scheme Amendment Act 2013](../../../act/public/2013/10-student-loan-scheme-amendment-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ddab4540f9691675c165734400bb51878cc04ac/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ddab4540f9691675c165734400bb51878cc04ac) |  |
+| 29 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/86917ddb76fc342bcd0de8dc139b057a495565b2/act/public/2012/39-student-loan-scheme-budget-measures-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/628faf249314a8aa1a674da5ce8ac2972f75322a..e53e0689b36003698ca4d6fb3094882ddc614b68) |
 
 ## What this law changed (3)
 
-- 1 April 2013: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddd7fb17c9e0e089208b17ffdd6cec7b8ddccfb8))
-- 1 April 2013: [Student Loan Scheme Amendment Act 2012](../../../act/public/2012/32-student-loan-scheme-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94fc5a7a0dd1642eaac7af6151f0bc5a1d0c6e54))
-- 1 April 2014: [Student Loan Scheme Amendment Act 2012](../../../act/public/2012/32-student-loan-scheme-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5180f024f708e23117702c3e72c2cf0043dc8100))
+- 1 April 2013: [Student Loan Scheme Act 2011](../../../act/public/2011/62-student-loan-scheme-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec49161d143c77493da1d125e5d836349919e392))
+- 1 April 2013: [Student Loan Scheme Amendment Act 2012](../../../act/public/2012/32-student-loan-scheme-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2af3b812be74de9d69cc1d6bfb9cf3fe8cb575c5))
+- 1 April 2014: [Student Loan Scheme Amendment Act 2012](../../../act/public/2012/32-student-loan-scheme-amendment-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87365052eb5fc382832f4a98d2faa91a426008d6))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28a94ecc2d57a7e95bf70ac0fe2a160755926e5d/secondary-legislation/pco-drafted/2004/73-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32f25da9ea625279ca053037eb474d261128af73/secondary-legislation/pco-drafted/2004/73-fisheries-western-and-central-pacific-ocean-highly-migratory-fish-stocks.md) | first version |  |

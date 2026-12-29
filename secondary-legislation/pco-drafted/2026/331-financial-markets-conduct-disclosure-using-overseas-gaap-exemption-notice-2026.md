@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8d0edfd51155e608a5cbb4f87a9914e5724ff68/secondary-legislation/pco-drafted/2026/331-financial-markets-conduct-disclosure-using-overseas-gaap-exemption-notice-2026.md) | first version |  |
+| 22 October 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6be95feed71d521d9f0ae9a85d8972798683c432/secondary-legislation/pco-drafted/2026/331-financial-markets-conduct-disclosure-using-overseas-gaap-exemption-notice-2026.md) | first version |  |

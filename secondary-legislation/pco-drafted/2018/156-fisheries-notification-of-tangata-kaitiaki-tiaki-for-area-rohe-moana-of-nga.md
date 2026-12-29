@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/039521072f61ad682b88e2acbc578c8ab2243173/secondary-legislation/pco-drafted/2018/156-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-nga.md) | first version |  |
+| 30 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/adbe2f7827257cb9abfcb83f32f53bf073fac339/secondary-legislation/pco-drafted/2018/156-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-nga.md) | first version |  |
+
+## What this law changed (1)
+
+- 8 September 2018: [Fisheries (Notification of Tangata Kaitiaki/Tiaki for Area/Rohe Moana of Ngā Hapū o Taiamai ki Te Marangi) Notice 2018](../../../secondary-legislation/pco-drafted/2018/38-fisheries-notification-of-tangata-kaitiaki-tiaki-for-area-rohe-moana-of-nga.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c01bb03cb4d1f60ba66870a16b911b649d99fd53))

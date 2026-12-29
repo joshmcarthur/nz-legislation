@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f89802eb4cf3701b5e90cefe99601cfef3670f75/act/public/2019/2-crown-minerals-amendment-act-2019.md) | first version |  |
+| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64cd418763a7fe5feeffdd03526d490fb60514e9/act/public/2019/2-crown-minerals-amendment-act-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 February 2019: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/83bf5182baa9095430ba601866754793c4e87733))
+- 19 February 2019: [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f24ec6f776dc234f36d886fa3eb3b84d3b26dfa8))

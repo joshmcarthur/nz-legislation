@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/697b9043e4ff121ef6db2c325813bba08d9b3018/act/public/1998/29-bylaws-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/697b9043e4ff121ef6db2c325813bba08d9b3018) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f8e7fb27bfb5d9a1ffd8fa1b9721c0db7726115/act/public/1998/29-bylaws-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ee9c2ab38cdcdb73fa709abe8d7510a732fd68c..24b9112fd3ca410724a80de36dfa790f6789b546) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03b841e3fd4a0f20c331d6467096f98d0b06b23d/act/public/1998/29-bylaws-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/03b841e3fd4a0f20c331d6467096f98d0b06b23d) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a38c582d6bd781e0fb48e6be4e2e124fa52fba32/act/public/1998/29-bylaws-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07586850e8dfdf19d250c72d9508d2bd939eb196..73894fa72738ea4440c4ebf879ae18aee08ca868) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Bylaws Act 1910](../../../act/public/1910/28-by-laws-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/499e4fc60011f11b72f4e0803cc9fef3bbc0acf1))
+- 3 September 2007: [Bylaws Act 1910](../../../act/public/1910/28-by-laws-act-1910.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/158c23f5e970a3c9c41d9fa7a8ee356f07d9284f))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed9246ee79fda589d8987cac48199471aba57e62/secondary-legislation/pco-drafted/2006/281-marine-reserve-te-paepae-o-aotea-volkner-rocks-order-2006.md) | first version |  |
+| 15 September 2006 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13ca1784ef36e5b7ce7b8ed213d70c98c1d95717/secondary-legislation/pco-drafted/2006/281-marine-reserve-te-paepae-o-aotea-volkner-rocks-order-2006.md) | first version |  |

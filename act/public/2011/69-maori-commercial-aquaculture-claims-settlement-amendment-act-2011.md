@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b88ad0352157f0c87ff0069aa6037cb1325b0ef5/act/public/2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md) | first version |  |
+| 12 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e73c5258176daa2974325466804dce657e96c5f0/act/public/2011/69-maori-commercial-aquaculture-claims-settlement-amendment-act-2011.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 1 October 2011: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/02df8a2f69fab5cf73a792c5c54a0d45bb5546e6))
+- 1 October 2011: [Maori Commercial Aquaculture Claims Settlement Act 2004](../../../act/public/2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ddce152786ca91026145ed05065dbbe2c0c1094d))
+- 1 October 2011: [Maori Commercial Aquaculture Claims Settlement (Additional Allocation of Space) Order 2006](../../../secondary-legislation/pco-drafted/2006/86-maori-commercial-aquaculture-claims-settlement-additional-allocation-of-space.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2488b64bb02303b8f71616a3be11c714c5dc1ea7))

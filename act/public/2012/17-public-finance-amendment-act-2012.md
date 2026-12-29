@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2eb90c1bed67ef8c6b6dd8c3f99e65c1d81419e9/act/public/2012/17-public-finance-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b0e7656b9f86ddd9b0305cc42543c8bc273383e/act/public/2012/17-public-finance-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/17fe8a9a2bb8145b6fa6f3fe12757192d7fac6d4))
+- 25 February 2012: [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b65665c8c9757b6704d47a504368dd96ec82ecd7))

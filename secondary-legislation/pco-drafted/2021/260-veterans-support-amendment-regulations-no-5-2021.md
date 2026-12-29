@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f9ff318ef70375931c822fe39aaf60e85a8d929/secondary-legislation/pco-drafted/2021/260-veterans-support-amendment-regulations-no-5-2021.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76d8516540a7f82fbf71a564c7140d281a38057b/secondary-legislation/pco-drafted/2021/260-veterans-support-amendment-regulations-no-5-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 October 2021: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/59b785385e0c45748eb725bb18a5d8d27153d503))
+- 14 October 2021: [Veterans' Support Regulations 2014](../../../secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fdfe7d85b25ac0522df991ffcff4ecad7aa375c6))

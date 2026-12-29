@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d04279c31c65adba2b33d900d77212efd8ca46cc/secondary-legislation/pco-drafted/1973/273-harts-creek-wildlife-refuge-order-1973.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c67e1f48a847e977e904813e20061b9272c232e4/secondary-legislation/pco-drafted/1973/273-harts-creek-wildlife-refuge-order-1973.md) | first version |  |

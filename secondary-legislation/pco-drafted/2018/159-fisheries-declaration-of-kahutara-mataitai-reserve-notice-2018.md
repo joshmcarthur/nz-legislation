@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d893d8151bd04f54d716f01cf3dd249fd20a6de0/secondary-legislation/pco-drafted/2018/159-fisheries-declaration-of-kahutara-mataitai-reserve-notice-2018.md) | first version |  |
+| 18 August 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11548faca52d9074c858a2ad89cce032e71890f9/secondary-legislation/pco-drafted/2018/159-fisheries-declaration-of-kahutara-mataitai-reserve-notice-2018.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b39a8cbdbd2674aafc180e6962c6664db2a6e89/secondary-legislation/pco-drafted/2001/288-disputes-tribunals-amendment-rules-no-3-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/507ca5eb2650237ebcc2ecb76c417aab369109ab/secondary-legislation/pco-drafted/2001/288-disputes-tribunals-amendment-rules-no-3-2001.md) | first version |  |

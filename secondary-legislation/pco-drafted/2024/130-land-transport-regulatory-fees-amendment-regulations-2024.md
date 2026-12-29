@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ab684670f229154c445093ecca68c1e81239faf/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9ab684670f229154c445093ecca68c1e81239faf) |  |
-| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d94bdf42100ceaab3a61e816181ee636bce871/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/703e92b50931189f048a5c2b32324f224870d098..d8cbab10b170e8560fab0479f16c6eef6bc278fc) |
+| 1 July 2024 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6679963c8fe262a4fdab013c01d62986b5305491/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6679963c8fe262a4fdab013c01d62986b5305491) |  |
+| 1 July 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/255c989b3297c45e56e61059d35d5745716d5116/secondary-legislation/pco-drafted/2024/130-land-transport-regulatory-fees-amendment-regulations-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/52494bef1ff04a7d0f5748da315e3ad23b0cf2f2..c7e883b2f8d4576e9a170ab46cee40675caee156) |
 
 ## What this law changed (1)
 
-- 8 July 2024: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/586463ad9ab69768e98845539a622417dbbb24dc))
+- 8 July 2024: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f1f50ca052a27a0a5d24bd94306a3525fb0dcfd))

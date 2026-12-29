@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d438af2a954861c7f3cafe88cbc48c22ac8e8ec/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7d438af2a954861c7f3cafe88cbc48c22ac8e8ec) |  |
-| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b9e72151076c759e09a9337b5e8a76fedcd9302/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0fa1d22150dad1bbcf71787b20a54e436e9b5290..377ae87d0c944c98cbbc84685518483f27954cd3) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e671cecbd594069c7082b6e67ad68a5cac871fc/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3e671cecbd594069c7082b6e67ad68a5cac871fc) |  |
+| 29 July 1995 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b22fd8a5ef1c7aca007c466e84bf9d0cafad8fa/act/public/1995/48-commissions-of-inquiry-amendment-act-1995.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9c386ab6595a8b02eb05b03e36d9115f15716bc2..84322596aee21296cb7f0d1fdb54a75413d9186e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ebaa5b81d61d04b37777773baf937c181da7c06))
+- 3 September 2007: [Commissions of Inquiry Act 1908](../../../act/public/1908/25-commissions-of-inquiry-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d608bb54b2568a1b07f14679a862dc867a3e47fc))

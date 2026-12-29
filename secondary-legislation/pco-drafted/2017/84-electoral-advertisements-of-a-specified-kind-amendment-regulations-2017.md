@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63a2b6161c93dea3c2d11bc38fe0e58f1c7cbf82/secondary-legislation/pco-drafted/2017/84-electoral-advertisements-of-a-specified-kind-amendment-regulations-2017.md) | first version |  |
+| 8 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e571107e9e779b835e93ae1b00f5947fa4c00ac/secondary-legislation/pco-drafted/2017/84-electoral-advertisements-of-a-specified-kind-amendment-regulations-2017.md) | first version |  |
 
 ## What this law changed (1)
 
-- 23 June 2017: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e50f3d8280972fac82d8496698ff619d9cd84ee4))
+- 23 June 2017: [Electoral (Advertisements of a Specified Kind) Regulations 2005](../../../secondary-legislation/pco-drafted/2005/147-electoral-advertisements-of-a-specified-kind-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28844ea477db3f51132864faa31bef9458d65a64))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d160f1c68e87e43f9c2ab5f32dcd40bf7edaed18/act/public/2007/65-industrial-and-provident-societies-amendment-act-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/17522c33a79df55bf0c507706386160f4fb77113/act/public/2007/65-industrial-and-provident-societies-amendment-act-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/938cbcb074c0edcff02bbf5194c0c715c7d5fba5))
+- 20 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6ca24b7cbcb18999ac7ce8cbc0ccef698dbaf873))

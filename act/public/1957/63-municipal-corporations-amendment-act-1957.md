@@ -1,6 +1,6 @@
 # Municipal Corporations Amendment Act 1957
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6f273b3a732e309f045748fe3dac634d4f15b266/63-municipal-corporations-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/63-municipal-corporations-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/63/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8059e1ec268b8493448e179cc48d6f2edab57456/63-municipal-corporations-amendment-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/63-municipal-corporations-amendment-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/63/en/latest/) · [All legislation](../../../README.md)
 
 **1957 No 63** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f52ce8ac67107dc935ac7f6e72650be958c6617a/act/public/1957/63-municipal-corporations-amendment-act-1957.md) | first version |  |
+| 24 October 1957 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4b93699f1b126e46aecaa58e1daaf0e89847112/act/public/1957/63-municipal-corporations-amendment-act-1957.md) | first version |  |

@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0897027135f853c312294c356762cf8645d2d45f/secondary-legislation/pco-drafted/2011/245-medicines-amendment-regulations-2011.md) | first version |  |
+| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e5f2f6a6c03408bcd989a57b227eb7ea0438c14/secondary-legislation/pco-drafted/2011/245-medicines-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (3)
 
-- 1 August 2011: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/556d70c0715b4da58d10353225e87fd00bb3f37a))
-- 1 August 2011: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9e9cf9a3abc64b6016ba1a731541aeabd188907c))
-- 1 December 2011: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61e3303b8661094309713b8eec36dff3d7d61210))
+- 1 August 2011: [Misuse of Drugs Regulations 1977](../../../secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d342263a3fb45e31a696526b86fbef6a3377b3d1))
+- 1 August 2011: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/397f66927d208e7fe2a40bf670e337f798783f5c))
+- 1 December 2011: [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eeeff421e5331f9c41e016ea387406b7ee9dbf0))

@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/eda12d2ff763a1b7714182538d6b741dec2dc19d/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eda12d2ff763a1b7714182538d6b741dec2dc19d) |  |
-| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/73c5aace01ad2e9366aab0c02d5e366114e65345/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c016a7f615351067aa1c1df3018f76b0a6e19ceb..63c1c64fbad01c3508b0144578faad66575bf81a) |
+| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9b21b71a7c809be3fc302fb2fddadea2f278f28/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9b21b71a7c809be3fc302fb2fddadea2f278f28) |  |
+| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0311e5d8e25ac2cbe7b818f2c25c5dfa62f99dd3/secondary-legislation/pco-drafted/2019/18-maritime-transport-infringement-fees-for-offenceshawkes-bay-regional-council.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6286e47a42111843df5871b6b3787144d66e956f..ceffdce50f4bd8760f787df55f42df3349d05698) |
+
+## What this law changed (1)
+
+- 21 March 2019: [Local Government (Infringement Fees for Offences: Hawke's Bay Regional Council Navigation Safety Bylaws) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/165-local-government-infringement-fees-for-offences-hawkes-bay-regional-council.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4ad108199d7697fe710b6dbad508388a2565c114))

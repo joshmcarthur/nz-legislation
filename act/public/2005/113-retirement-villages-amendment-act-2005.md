@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d40ee1ad0e4845cad9292e591fbbcee1b71620d/act/public/2005/113-retirement-villages-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d40ee1ad0e4845cad9292e591fbbcee1b71620d) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1db8e961017c4096a24fd139aaab109f6c75a5fb/act/public/2005/113-retirement-villages-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fe5e0abe79f692d0ed0c2bedef9a35b96d17a7d4..edcec2e12605e2ca4ef37c858ee6b20d32097b53) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68ccd4c931a8516d1459d172d20be31b7d86a5e6/act/public/2005/113-retirement-villages-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/68ccd4c931a8516d1459d172d20be31b7d86a5e6) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43978aa51e71f1dde2adb624bf3c879b2b956981/act/public/2005/113-retirement-villages-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95316aafdf614297c7a3fffd774f735a224b0e0f..ba5e503b50b0df68da90683549a95e8e924fdc00) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fa49cc86e117659b096232b25ba2889b52b648e))
+- 3 September 2007: [Retirement Villages Act 2003](../../../act/public/2003/112-retirement-villages-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/503268181973da235dd60927e02249fbd2ce30b3))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dfa89c0f1631dc5655d34afba7686df603fbb60/act/public/2001/77-postal-services-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6dfa89c0f1631dc5655d34afba7686df603fbb60) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c879f4cf6ebb93ccc5db0c89818e901201a54124/act/public/2001/77-postal-services-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c860d903b4b307da4981e7b5d67678b8ed5f451a..583d294c05158fdbd9aa61ebdaabafbe0a81f5be) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a047346bec6777b2a727da25bf61d4b54657c03/act/public/2001/77-postal-services-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3a047346bec6777b2a727da25bf61d4b54657c03) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82b6d91a85e2b1d586405e0635ec02abe208586c/act/public/2001/77-postal-services-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/518cc4d6685d2bef2db82d749722a7736e18e518..c7948be5f9f818b28d9d4fa0159001d41424b4a4) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ce5b0fa581fba617987405ea89a81242d6529dd))
+- 3 September 2007: [Postal Services Act 1998](../../../act/public/1998/2-postal-services-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c5cdf8b94777025563a8f6facfc19ee9d16bbc0e))

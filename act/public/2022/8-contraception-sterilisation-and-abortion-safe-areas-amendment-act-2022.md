@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a59e59ef7cf2aad59e2f11e2f126e26283ee3159/act/public/2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md) | first version |  |
+| 18 March 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/20f5a6290af266ac9f9772b116fc1dc221263a77/act/public/2022/8-contraception-sterilisation-and-abortion-safe-areas-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 19 March 2022: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/606f3b9d5c0acadfef85e830bc788a36f649ff24))
+- 19 March 2022: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d323bb18e7f5710c16d3eda487f3f4029008ee5))

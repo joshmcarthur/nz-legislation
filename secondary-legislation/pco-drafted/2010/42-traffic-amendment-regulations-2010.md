@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b181b39b7b49dafbd28acc85ba7661f2f5245607/secondary-legislation/pco-drafted/2010/42-traffic-amendment-regulations-2010.md) | first version |  |
+| 1 March 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06c4f7fef55f10f6611b1d4a7ecb74c1a2007d4f/secondary-legislation/pco-drafted/2010/42-traffic-amendment-regulations-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2010: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33634eb3cc5ef39c0a9f52ee2aeb623427af2374))
+- 1 April 2010: [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d50d71e3519bb67171a6d4937c90b1b3b8f85e62))

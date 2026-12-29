@@ -10,5 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a59147cbe803ee68b4e5fc589ddf23bfd570f0c7/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a59147cbe803ee68b4e5fc589ddf23bfd570f0c7) |  |
-| 12 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd2d16a92dcc83687f207b1a48f73f6121cf43c3/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5795ebd28bd1223fb001e3997cb87e0eb051c9bf..80b7e28c60eac0eaf8d617a47b64f20699197031) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1626d8ed247be55d3bb16f86d01cea6384767bc/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b1626d8ed247be55d3bb16f86d01cea6384767bc) |  |
+| 12 September 1974 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/31d9c683aab18760e214153392ccf39caa3161c3/act/local/1974/5-whangarei-city-council-empowering-amendment-act-1974.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dd179487d2a8a6e59971449c61617038b0655d12..cf351cc814c9578d1673d4e7d6eadbb8be137ce9) |
+
+## What this law changed (1)
+
+- 12 September 1974: [Whangarei Borough Council Empowering Act 1962](../../../act/local/1962/3-whangarei-borough-council-empowering-act-1962.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/19c90a5bc60dc03dc0ed98f005ba1a946cd112ba))

@@ -1,6 +1,6 @@
 # Maori Trustee Amendment Act 1991
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d83e0f0d1503f9906220472504ea9068d76a189f/41-maori-trustee-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/41-maori-trustee-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc433f3067010ff3c01a6521621e0071f229d5b4/41-maori-trustee-amendment-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/41-maori-trustee-amendment-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/41/en/latest/) · [All legislation](../../../README.md)
 
 **1991 No 41** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4df310831f0cc0be3a329833959d43ceb658895f/act/public/1991/41-maori-trustee-amendment-act-1991.md) | first version |  |
+| 20 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/365e0c219cf306b1832029402316f96277d23bfe/act/public/1991/41-maori-trustee-amendment-act-1991.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/03334286d890bbd14c78f6394452fdcdfadd9ee7))
+- 3 September 2007: [Māori Trustee Act 1953](../../../act/public/1953/95-maori-trustee-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f6dedf2ad984f0ca428a45aec60f1a50e3c3688))

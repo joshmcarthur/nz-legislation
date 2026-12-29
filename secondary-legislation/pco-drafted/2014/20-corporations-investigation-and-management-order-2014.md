@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/307e8e25cfed43dc22446d6732380aee124376aa/secondary-legislation/pco-drafted/2014/20-corporations-investigation-and-management-order-2014.md) | first version |  |
+| 17 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/967dc281ca95b8bdbc73544bda7afe67c203c141/secondary-legislation/pco-drafted/2014/20-corporations-investigation-and-management-order-2014.md) | first version |  |

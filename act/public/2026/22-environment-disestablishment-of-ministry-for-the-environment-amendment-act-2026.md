@@ -8,18 +8,18 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bb2724f37f783b718965c227687d6236eea98a7/act/public/2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md) | first version |  |
+| 2 June 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af527a09ef0d559598c313eded924b1bcb4f0978/act/public/2026/22-environment-disestablishment-of-ministry-for-the-environment-amendment-act-2026.md) | first version |  |
 
 ## What this law changed (11)
 
-- 1 July 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d9685c6797dfe26bfabfd18be9e57d1b6c08b8bc))
-- 1 July 2026: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c4bb3e9b09355e8eceab3fb87093148eb95940ef))
-- 1 July 2026: [Environment Act 1986](../../../act/public/1986/127-environment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3997271800fc2d6d8e097931ca85b79ed448a40e))
-- 1 July 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cf7f666ddb9aed1120d0f410b1252e3229a6ed5))
-- 1 July 2026: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f043b7afc0c94ff82552324babcca1e665be029b))
-- 1 July 2026: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4faee0626091c136660f1b4f7d0dad9d193f3fbf))
-- 1 July 2026: [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3ed6f674028782d44f2d396eb4150d8899be298))
-- 1 July 2026: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da18fb32554cd905b8b68c1923c1db54fc1fbc9f))
-- 1 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f071f60346d64d2493bc997758ce38c06a9f26c7))
-- 1 July 2026: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/78541f42e6c0823a6ac875b0e1c15d9a9a02d6e9))
-- 1 July 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a9fbb9ebc9acdb494044309a2c03fbc2d03db2b))
+- 1 July 2026: [Ombudsmen Act 1975](../../../act/public/1975/9-ombudsmen-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a0b24871c6e6d9359eba28e321c4551e2695357))
+- 1 July 2026: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f069e95626ad67bba971927a25aa11fb80fccae9))
+- 1 July 2026: [Environment Act 1986](../../../act/public/1986/127-environment-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c66c3d07523cf215a52cb1c07bde02551c70342))
+- 1 July 2026: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/feb3570ca3df87c05db0842741c08aec797046c7))
+- 1 July 2026: [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ab7cc419427195260bfd5444cb7c7c9fc43c84a8))
+- 1 July 2026: [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d979b8578ad8dc400f470e07f018cb57edd78841))
+- 1 July 2026: [Fiordland (Te Moana o Atawhenua) Marine Management Act 2005](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e069c99cf709b5d9881507d5565c85c0997e11b5))
+- 1 July 2026: [Waste Minimisation Act 2008](../../../act/public/2008/89-waste-minimisation-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e97dcaa01988ec446c66737208c2d7cce92dbec9))
+- 1 July 2026: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/55aeb762430967cc572cba94ea82b13703c97742))
+- 1 July 2026: [Water Services Act 2021](../../../act/public/2021/36-water-services-act-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82c39171da821c6d06fedd0794a62cfafee18685))
+- 1 July 2026: [Fast-track Approvals Act 2024](../../../act/public/2024/56-fast-track-approvals-act-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/362851bf5098e4d1656ad45f564f7a93c1bad4e7))

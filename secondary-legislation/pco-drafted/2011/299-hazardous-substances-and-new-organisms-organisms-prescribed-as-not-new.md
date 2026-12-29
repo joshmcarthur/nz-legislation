@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18fd06384cc60064f01a74a3201de9d8837cd25d/secondary-legislation/pco-drafted/2011/299-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |
+| 29 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/670a0827dd57aa1f1438538fbeb39a662899fa11/secondary-legislation/pco-drafted/2011/299-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 September 2011: [Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ef209274a312640559f52ddff40a0981805a072))
+- 5 September 2011: [Hazardous Substances and New Organisms (Organisms Prescribed as Not New Organisms) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/143-hazardous-substances-and-new-organisms-organisms-prescribed-as-not-new.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75665b2381f19484f72d947abd244ccbf4a5603b))

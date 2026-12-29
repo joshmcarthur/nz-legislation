@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e95fb5a4fea7a5cd7f827447e9e3f0381fe73dca/secondary-legislation/pco-drafted/1999/275-maori-trust-boards-amendment-regulations-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59f3f98eab2113d0aa077548daebeb7d06c3b874/secondary-legislation/pco-drafted/1999/275-maori-trust-boards-amendment-regulations-1999.md) | first version |  |

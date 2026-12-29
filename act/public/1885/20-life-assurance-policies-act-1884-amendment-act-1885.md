@@ -1,6 +1,6 @@
 # Life Assurance Policies Act 1884 Amendment Act 1885
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8a9a9cb3c525a5d33f8275a661d846697de8c5a/20-life-assurance-policies-act-1884-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/20-life-assurance-policies-act-1884-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/20/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ba904d5294b08657b632e9b64baf0cd83bceacf1/20-life-assurance-policies-act-1884-amendment-act-1885.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1885/20-life-assurance-policies-act-1884-amendment-act-1885.md) · [Official version](https://www.legislation.govt.nz/act/public/1885/20/en/latest/) · [All legislation](../../../README.md)
 
 **1885 No 20** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccb6fc43a8f9bc325a71ab77b8c157d60cef6db7/act/public/1885/20-life-assurance-policies-act-1884-amendment-act-1885.md) | first version |  |
+| 1 September 1885 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab1bfe12550441af77baf6c1e14a2cda43c6c04/act/public/1885/20-life-assurance-policies-act-1884-amendment-act-1885.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f700d3310b7072e563b7bc09b97f310e4bd55d96/secondary-legislation/pco-drafted/2008/317-trade-in-endangered-species-amendment-regulations-2008.md) | first version |  |
+| 15 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/07ffaa972310b3cd90c6c0b4b27275dc5eac74f6/secondary-legislation/pco-drafted/2008/317-trade-in-endangered-species-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 October 2008: [Trade in Endangered Species Regulations 1991](../../../secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07eb1eeeeafd734b5eda28033231cee58eeebe21))
+- 16 October 2008: [Trade in Endangered Species Regulations 1991](../../../secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f3188bd83f474e6e22e7c3039c2797d7fd9a5cc))

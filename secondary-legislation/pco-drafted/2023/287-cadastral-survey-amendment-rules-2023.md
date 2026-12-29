@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbe89c5b0da6ec358c74b3e7b7d25e5d8dc4bab3/secondary-legislation/pco-drafted/2023/287-cadastral-survey-amendment-rules-2023.md) | first version |  |
+| 23 November 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8916cb2e376059d944b62310a596bbbde3d8c9d8/secondary-legislation/pco-drafted/2023/287-cadastral-survey-amendment-rules-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2024: [Cadastral Survey Rules 2021](../../../secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9253c90edd2f0a10ca2b341a8d0a52048b20b88c))
+- 1 July 2024: [Cadastral Survey Rules 2021](../../../secondary-legislation/pco-drafted/2021/95-cadastral-survey-rules-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2ca5d5775b5bdbfe2afb7af5021cf959794e725d))

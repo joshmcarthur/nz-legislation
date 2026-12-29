@@ -1,6 +1,6 @@
 # British Investors' Rights Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d4c8a9584e463bc2c099b1a9b64970c6aa225002/17-british-investors-rights-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/17-british-investors-rights-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/976de5f879aecd6757de09f066b70f7bb5c81f6c/17-british-investors-rights-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/17-british-investors-rights-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/17/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c78c9df9132eeade10ed937f92bc53aa67abfdd/act/public/1908/17-british-investors-rights-act-1908.md) | first version |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e568df6be3937b88dd8261f581344a2b6559ea6/act/public/1908/17-british-investors-rights-act-1908.md) | first version |  |

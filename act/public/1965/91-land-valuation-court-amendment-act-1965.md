@@ -1,6 +1,6 @@
 # Land Valuation Court Amendment Act 1965
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f4df81395ef157854ffb3f75b481afcbac888742/91-land-valuation-court-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/91-land-valuation-court-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/91/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/be65d3f80227aa6395704705d2730c11e091469f/91-land-valuation-court-amendment-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/91-land-valuation-court-amendment-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/91/en/latest/) · [All legislation](../../../README.md)
 
 **1965 No 91** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30faa61e72c868a3eccc9ba3c017c36d0e61c80e/act/public/1965/91-land-valuation-court-amendment-act-1965.md) | first version |  |
+| 27 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69ee12cd4c510b142a3e75bf0ae2164b01ca319c/act/public/1965/91-land-valuation-court-amendment-act-1965.md) | first version |  |

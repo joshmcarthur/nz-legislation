@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23ef873885827f8e48ffa52d0a7f515d8ae405ed/secondary-legislation/pco-drafted/1992/304-mental-health-medical-fees-regulations-1992.md) | first version |  |
+| 30 October 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c18fdb1f5891c1c004fa2e4745e3207db896abc/secondary-legislation/pco-drafted/1992/304-mental-health-medical-fees-regulations-1992.md) | first version |  |

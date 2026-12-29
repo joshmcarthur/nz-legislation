@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f5992e79e7dd2f2ed0a7d5c2e1b06d8b5958563/act/public/2012/33-military-manoeuvres-act-repeal-act-2012.md) | first version |  |
+| 11 April 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fbcf5583c7a56bfcf95a713bf8e5a5a2c2cffade/act/public/2012/33-military-manoeuvres-act-repeal-act-2012.md) | first version |  |
+
+## What this law changed (1)
+
+- 12 April 2012: [Military Manoeuvres Act 1915](../../../act/public/1915/42-military-manoeuvres-act-1915.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d0de6fdd8d9e53ca779d1f429309d8ac1eb2c1d))

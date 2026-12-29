@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8fe35a647f265e8cc948ed92b15b667ed5334f6/act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d8fe35a647f265e8cc948ed92b15b667ed5334f6) |  |
-| 12 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30e0f51a5f7e793662ab3ed2442a0a98bdd54ddf/act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a7a6e5e4b83d1a4da026c3ade9a764485f7f317e..a720f6ff957cece0a25b0e96051be6f37c178463) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/368760041e6f81bda45107663d430011f7e7c03e/act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/368760041e6f81bda45107663d430011f7e7c03e) |  |
+| 12 June 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68289312bc07c54fe427bb179fcabb2eaecf6a50/act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4551cec4d6d13520d020352a3400d0a30e760cba..dfa9a6b0ae89caf1564e1441063c535b1613a0b6) |
 
 ## What this law changed (2)
 
-- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df3301640a3267444efcef8ed9cee7c92c7451b7))
-- 3 September 2007: [Queen Elizabeth the Second National Trust Amendment Act 1988](../../../act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e7e94e4f65301cd5d53fe6983942d8bc441887f))
+- 25 January 2005: [Queen Elizabeth the Second National Trust Act 1977](../../../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48e3deb0b08a284f8270f247563b62aede07f1ea))
+- 3 September 2007: [Queen Elizabeth the Second National Trust Amendment Act 1988](../../../act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e22a486767a2f22efed02ffd88dbfb6724be739b))

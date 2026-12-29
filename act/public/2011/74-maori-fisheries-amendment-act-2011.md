@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4f250660bb05e2f7d82d97d018c5eb724ba55fce/act/public/2011/74-maori-fisheries-amendment-act-2011.md) | first version |  |
+| 15 September 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c64e01e23b734ee2af8e7119473c1179f4de1ebe/act/public/2011/74-maori-fisheries-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 September 2011: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f772151dd748e4bfae6a9818c0b4c1c51ee8b09))
+- 16 September 2011: [Māori Fisheries Act 2004](../../../act/public/2004/78-maori-fisheries-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8ebca13ee912bb3aec70ea4eb1b61b9d5785e8f5))

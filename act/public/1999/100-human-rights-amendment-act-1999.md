@@ -10,9 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Human Rights Amendment Act 2001](../../../act/public/2001/96-human-rights-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b9b095710d1234d0ac8ad2699b8a7c7f94b3c07/act/public/1999/100-human-rights-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1b9b095710d1234d0ac8ad2699b8a7c7f94b3c07) |  |
-| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f3c5cf3651312f21c98d9c4991fd83cd398cbd9/act/public/1999/100-human-rights-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c96e0d51db3c904fc8214cf2f47cf3730291cfba..0bee700c8fb7158efeeab146cdca14e1226f5b01) |
+| 3 September 2007 | [Human Rights Amendment Act 2001](../../../act/public/2001/96-human-rights-amendment-act-2001.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/24754eafbeb52978b49607dde1c0ba0f0c89eff3/act/public/1999/100-human-rights-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/24754eafbeb52978b49607dde1c0ba0f0c89eff3) |  |
+| 8 September 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdce0e9d8c3a737abaf08a750825d04d53538a47/act/public/1999/100-human-rights-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bff8612ecf496b8542d49e86bc5ef708aa78a42c..8d193421b9a3af0cfe6ce1f8aae7d832c7100228) |
 
-## What this law changed (1)
+## What this law changed (3)
 
-- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6207f37ed263091beed4df9bce676b0680d45cd2))
+- 3 September 2007: [Police Act 1958](../../../act/public/1958/109-police-act-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3c208f7f1d1ee06b3757315ef9f6a9e0ac05ab2))
+- 3 September 2007: [Social Security Act 1964](../../../act/public/1964/136-social-security-act-1964.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bc6efe08cdc54ea1e63a8b3a1104f5860c7e3b27))
+- 3 September 2007: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/13394c2980761b65ba625381a05eb9bc28f959b3))

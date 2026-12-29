@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84642c3c1331a915e8742571d12599e17b325ecc/act/public/2015/36-tariff-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8de5d336f69e3befd280f9cf1029d0baba856e80/act/public/2015/36-tariff-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1a1d28e37cc0827985c9c4767a4c68a19d32c66c))
+- 26 March 2015: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2dfdf4b86f13de2a2dccc8b936e4acba11a4b6d))

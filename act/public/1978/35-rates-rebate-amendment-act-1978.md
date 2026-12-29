@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0462be3ca805c35fcae4aac9ede5f7be2dd7130/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d0462be3ca805c35fcae4aac9ede5f7be2dd7130) |  |
-| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d1c4f33abede8b78da102be688c1a17a9cc80b95/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d0d4b6dc7440282c513eb34b7bd916a55fe39d5a..c44cd76d5b787dd73ae687a9e9aa245d6fe8b9e0) |
+| 3 September 2007 | [Local Government Amendment Act 1979](../../../act/public/1979/59-local-government-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2ec233f4980f1183263d9c406f2de6a5b9ffaa1/act/public/1978/35-rates-rebate-amendment-act-1978.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f2ec233f4980f1183263d9c406f2de6a5b9ffaa1) |  |
+| 12 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bbaa9f7be3048e8c92738da54c74ca4feec9d15/act/public/1978/35-rates-rebate-amendment-act-1978.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b444323339a46d69f4acb7fbeff19ce53614e1a9..48bc86b6f85cb494987f89c0ca309a30b453c4a0) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f527ddbb5099a3314fe072335f834d5d409e129))
+- 3 September 2007: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/abe25b943772d28e52a1b7c1e3074578293dd557))

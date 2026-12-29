@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d037d9ee8b5864f2536460534f6f6464b060b32e/secondary-legislation/pco-drafted/2018/220-climate-change-mahanga-1c5-block-exemption-order-2018.md) | first version |  |
+| 5 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6428c80266047105eab65110707a8419c8f25c12/secondary-legislation/pco-drafted/2018/220-climate-change-mahanga-1c5-block-exemption-order-2018.md) | first version |  |

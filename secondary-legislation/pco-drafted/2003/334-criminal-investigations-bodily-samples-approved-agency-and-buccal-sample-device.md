@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e38c41bb60f22d11da96303a451ed547753ca1/secondary-legislation/pco-drafted/2003/334-criminal-investigations-bodily-samples-approved-agency-and-buccal-sample-device.md) | first version |  |
+| 28 November 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/249e54b2e6518b12c2df45aa069f9f3609de2fe8/secondary-legislation/pco-drafted/2003/334-criminal-investigations-bodily-samples-approved-agency-and-buccal-sample-device.md) | first version |  |

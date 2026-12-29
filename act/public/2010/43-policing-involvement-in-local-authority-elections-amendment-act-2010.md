@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6decbcfd5a1a7c56a5d848db9f130a1a2ea27068/act/public/2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md) | first version |  |
+| 30 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/48979b9ee7a63ad4750120ca72fb7fe84157825e/act/public/2010/43-policing-involvement-in-local-authority-elections-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2010: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/483183b15b060335da9900a70af393f5949b9bbd))
+- 1 July 2010: [Policing Act 2008](../../../act/public/2008/72-policing-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a046cade57fc4171953074e5d83e38e996789c7a))

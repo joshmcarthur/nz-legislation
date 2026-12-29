@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/99d7d42e5be94048ade00f3defbae337158d8eea/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/99d7d42e5be94048ade00f3defbae337158d8eea) |  |
-| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68a4c0a3c82f4a133bf4876f4916eea1c50b5df5/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0ec9145e8410de8403032bd3fa63c7ebdf9e90a..5a65eb434ac1d1e26ce00c39a12f616cc95c5399) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e05efa5827c52217cf67904d8f5018b36de8a1f/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0e05efa5827c52217cf67904d8f5018b36de8a1f) |  |
+| 14 December 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3aa62c89ba8d39845e35537f6d5a1a10bed15254/act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/130acfcea3f04eb81fc358025310a536cca0b900..3db1e4a37630946ee160f51a36542d2223c5c8a7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0d3e23a0d3ff9bda6607418a924dd253b68b5ac))
+- 3 September 2007: [Criminal Investigations (Bodily Samples) Act 1995](../../../act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68fb2ca86e8739eb33cc3058acb47e9ed114fb9e))

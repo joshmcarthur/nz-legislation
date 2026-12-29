@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0ab778832b4818dc33688492bb4d950fd854608/secondary-legislation/pco-drafted/2009/214-animal-welfare-records-and-statistics-amendment-regulations-2009.md) | first version |  |
+| 10 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c058c010234fc2cc62dcedd59ff4889cf5be0f0f/secondary-legislation/pco-drafted/2009/214-animal-welfare-records-and-statistics-amendment-regulations-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 September 2009: [Animal Welfare (Records and Statistics) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d8ad475be06cbd4d7002842bb064329a8842cd91))
+- 10 September 2009: [Animal Welfare (Records and Statistics) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/392-animal-welfare-records-and-statistics-regulations-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0bc5463cba234768b499847a55f31b1602a85f68))

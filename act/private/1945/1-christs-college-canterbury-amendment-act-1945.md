@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2d016a6db67bd7e6f28ad251b0badae42afeba2/act/private/1945/1-christs-college-canterbury-amendment-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c2d016a6db67bd7e6f28ad251b0badae42afeba2) |  |
-| 24 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ba0bdb940565948c7df956641abdc74e49eab13/act/private/1945/1-christs-college-canterbury-amendment-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8ad2e604d22ad6e1c6d9a4687dfff1a7b0da1805..e8378f645ed19512b69c730242c2d1e379e37616) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/840264699e06f4727b0867122deba3f1c8e856fb/act/private/1945/1-christs-college-canterbury-amendment-act-1945.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/840264699e06f4727b0867122deba3f1c8e856fb) |  |
+| 24 October 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a98864bad93c91c30b29e304e7cf78106a324433/act/private/1945/1-christs-college-canterbury-amendment-act-1945.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4dbcd517e0534d9404385400a6457883f7949082..33f17e540acb77be4f18582fa31495f1526ed3ea) |

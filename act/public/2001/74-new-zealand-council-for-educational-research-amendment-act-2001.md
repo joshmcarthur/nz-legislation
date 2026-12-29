@@ -10,10 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/400ebc38446798520ca6dd46df95ffacd1827e87/act/public/2001/74-new-zealand-council-for-educational-research-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/400ebc38446798520ca6dd46df95ffacd1827e87) |  |
-| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3eb47e07d1d104dbdf8b2e54954884c5937a3a44/act/public/2001/74-new-zealand-council-for-educational-research-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0cf0d36a368a98128169d190b807b20178beb9cf..7de0950174f365c809e6395ef383c395fecec000) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/431a7ea7e90e2aed71556a67fbd92b6038a8cfcd/act/public/2001/74-new-zealand-council-for-educational-research-amendment-act-2001.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/431a7ea7e90e2aed71556a67fbd92b6038a8cfcd) |  |
+| 26 September 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5db66404758b1ca7a4c93d56e95c427463883896/act/public/2001/74-new-zealand-council-for-educational-research-amendment-act-2001.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/df4d397fd09f0b832af3be5069aa70eb6f3f6fda..d975e4fe07282b1aed05c3eaeb6236e4fcbf88a0) |
 
 ## What this law changed (2)
 
-- 3 September 2007: [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2b9f8c38b32d1d130d67f3ad04111faa838ef67))
-- 3 September 2007: [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c2b9f8c38b32d1d130d67f3ad04111faa838ef67))
+- 3 September 2007: [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee7b53cb0179fdceb50d563d347de1c30b15255a))
+- 3 September 2007: [New Zealand Council for Educational Research Act 1972](../../../act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee7b53cb0179fdceb50d563d347de1c30b15255a))

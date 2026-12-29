@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f251c12763d37cf369c2ae70e0b070afa776b54a/secondary-legislation/pco-drafted/2022/251-social-security-amendment-regulations-no-2-2022.md) | first version |  |
+| 5 September 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a75600a80257f26264c20775a9bd5055d5297a7/secondary-legislation/pco-drafted/2022/251-social-security-amendment-regulations-no-2-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 10 October 2022: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/114c5ff05c62f56acda2211049d9f5e366006ebd))
+- 10 October 2022: [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f2dc641005eaca01ec08cb1aa2fa38e70f7aff41))

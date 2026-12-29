@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f59d581dc05ba59229ff1350d8ae8b96fe26d70f/act/imperial/1939/65-prize-act-1939.md) | first version |  |
+| 1 August 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a61b6ee3460c8a10220381f2f7c4f84bc5c0f874/act/imperial/1939/65-prize-act-1939.md) | first version |  |

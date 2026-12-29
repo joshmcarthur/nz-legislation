@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41aacd864bfd83cfec50bdc465abfcfbe07b6920/act/public/2022/29-coroners-coronial-cap-amendment-act-2022.md) | first version |  |
+| 24 May 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1366489fb418a27f4ce77dd0a42c9eeab802292/act/public/2022/29-coroners-coronial-cap-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 May 2022: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a0223c72252290a561933adb8be55cddcc8f1a4))
+- 25 May 2022: [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18babf1ecfaa285a61e5d707ca7170c3e03ab5e6))

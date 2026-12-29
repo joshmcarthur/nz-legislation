@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d31a05354c94198620e44d8e75c17287085e469a/secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md) | first version |  |
+| 29 March 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5954489f1ab245364801a524cd9c586e186d42be/secondary-legislation/pco-drafted/2021/54-public-service-strategic-planning-reform-board-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 29 April 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df540bf2ed25fce82f895374c9ac12b58a917a59))
+- 29 April 2021: [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f23d3976c1dd1e9bb1d4fac5b6f0d1a4f531f66))

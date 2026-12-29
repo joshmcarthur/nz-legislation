@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b235d3c1cbc90557d917c6789ecefb1cc0990534/secondary-legislation/pco-drafted/1986/319-tokelau-village-incorporation-regulations-1986.md) | first version |  |
+| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/076892245667c9f3c7cc2e4f04b4aa4ed4fbebd8/secondary-legislation/pco-drafted/1986/319-tokelau-village-incorporation-regulations-1986.md) | first version |  |

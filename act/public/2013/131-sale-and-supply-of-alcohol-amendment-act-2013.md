@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/92ec9356e6443709809308351e0ba18fab234cd1/act/public/2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md) | first version |  |
+| 4 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eb65f71f4344a25fb5e219037a491415e4585b0/act/public/2013/131-sale-and-supply-of-alcohol-amendment-act-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 5 December 2013: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41686a7ea00ac23ab7a17eef526b3c873b811886))
+- 5 December 2013: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/58f0f8e1573d0b5bc7632b153769aa41c36f638f))

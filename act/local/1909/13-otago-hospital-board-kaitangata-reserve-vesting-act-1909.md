@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edd869eef27d6277eb59f937e97bdb6c5047e52f/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/edd869eef27d6277eb59f937e97bdb6c5047e52f) |  |
-| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f26be9292b742a1e105da17faf3d6c6bb792c621/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e8ba4424682bb797b37a087aa1bee4174b6a7dca..a87d23bc9d624bef6719299c53f727c27e57b76a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a99137c6b1b9f9ecff01f3e216ea24831e9105d/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8a99137c6b1b9f9ecff01f3e216ea24831e9105d) |  |
+| 24 December 1909 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7422b2151f69e3edf435f20bf0d4f1778ccd1e3/act/local/1909/13-otago-hospital-board-kaitangata-reserve-vesting-act-1909.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b534b8d4a1503190db2af4b032678ef8398ed442..7577b31b6701ab9d6e49ccb11c12e7dd3cc48dcb) |

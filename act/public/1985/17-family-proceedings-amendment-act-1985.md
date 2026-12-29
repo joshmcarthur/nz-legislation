@@ -1,6 +1,6 @@
 # Family Proceedings Amendment Act 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f4b1c458fa80ff3e3d01e644cee2c28decb935ac/17-family-proceedings-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/17-family-proceedings-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/517e01a5ae45f1f86449a501864449fa39a68d02/17-family-proceedings-amendment-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/17-family-proceedings-amendment-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/17/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 17** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87ee79d8b73572a220df4f409096958c40ad7ed1/act/public/1985/17-family-proceedings-amendment-act-1985.md) | first version |  |
+| 8 March 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0f7050a98a7c992827d6d906635ab0629535a67/act/public/1985/17-family-proceedings-amendment-act-1985.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f26e1fb592f26c363d774c1a10202b0fd9af5be/secondary-legislation/pco-drafted/2020/137-gambling-fees-amendment-regulations-2020.md) | first version |  |
+| 29 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf23f6d947c72cb2e1295452422935f3dcbe6cf5/secondary-legislation/pco-drafted/2020/137-gambling-fees-amendment-regulations-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2020: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec551dc5a663daa5bb064be447b7ae3f8a4e0323))
+- 1 July 2020: [Gambling (Fees) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/929364857304e1db4ece0109ed4bcfb53163b062))

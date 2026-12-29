@@ -25,30 +25,30 @@
 | [Dairy Board Amendment Act 1996](../act/public/1996/26-dairy-board-amendment-act-1996.md) | 1996 No 26 | 1 | 1996-06-04 |  |
 | [Dairy Board Amendment Act 1998](../act/public/1998/87-dairy-board-amendment-act-1998.md) | 1998 No 87 | 1 | 1998-07-02 |  |
 | [Dairy Industry (Application Fees and Fonterra Levy) Regulations 2004](../secondary-legislation/pco-drafted/2004/131-dairy-industry-application-fees-and-fonterra-levy-regulations-2004.md) | SR 2004/131 | 1 | 2004-05-28 | yes |
-| [Dairy Industry (Fonterra Levy) Regulations 2005](../secondary-legislation/pco-drafted/2005/184-dairy-industry-fonterra-levy-regulations-2005.md) | SR 2005/184 | 1 | 2011-05-12 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2006](../secondary-legislation/pco-drafted/2006/157-dairy-industry-fonterra-levy-regulations-2006.md) | SR 2006/157 | 1 | 2011-05-12 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/342-dairy-industry-fonterra-levy-regulations-2007.md) | SR 2007/342 | 1 | 2011-05-12 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2011](../secondary-legislation/pco-drafted/2011/210-dairy-industry-fonterra-levy-regulations-2011.md) | SR 2011/210 | 1 | 2013-06-13 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/144-dairy-industry-fonterra-levy-regulations-2013.md) | SR 2013/144 | 1 | 2014-06-19 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/155-dairy-industry-fonterra-levy-regulations-2014.md) | LI 2014/155 | 1 | 2015-06-11 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/92-dairy-industry-fonterra-levy-regulations-2015.md) | LI 2015/92 | 1 | 2016-06-09 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/87-dairy-industry-fonterra-levy-regulations-2016.md) | LI 2016/87 | 1 | 2017-07-06 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2017](../secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) | LI 2017/121 | 1 | 2018-06-21 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2018](../secondary-legislation/pco-drafted/2018/80-dairy-industry-fonterra-levy-regulations-2018.md) | LI 2018/80 | 1 | 2019-06-27 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/120-dairy-industry-fonterra-levy-regulations-2019.md) | LI 2019/120 | 1 | 2020-06-18 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2020](../secondary-legislation/pco-drafted/2020/94-dairy-industry-fonterra-levy-regulations-2020.md) | LI 2020/94 | 1 | 2021-05-21 |  |
-| [Dairy Industry (Fonterra Levy) Regulations 2021](../secondary-legislation/pco-drafted/2021/110-dairy-industry-fonterra-levy-regulations-2021.md) | LI 2021/110 | 1 | 2021-06-01 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2005](../secondary-legislation/pco-drafted/2005/184-dairy-industry-fonterra-levy-regulations-2005.md) | SR 2005/184 | 2 | 2011-05-12 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2006](../secondary-legislation/pco-drafted/2006/157-dairy-industry-fonterra-levy-regulations-2006.md) | SR 2006/157 | 2 | 2011-05-12 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/342-dairy-industry-fonterra-levy-regulations-2007.md) | SR 2007/342 | 2 | 2011-05-12 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2011](../secondary-legislation/pco-drafted/2011/210-dairy-industry-fonterra-levy-regulations-2011.md) | SR 2011/210 | 2 | 2013-06-13 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/144-dairy-industry-fonterra-levy-regulations-2013.md) | SR 2013/144 | 2 | 2014-06-19 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2014](../secondary-legislation/pco-drafted/2014/155-dairy-industry-fonterra-levy-regulations-2014.md) | LI 2014/155 | 2 | 2015-06-11 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2015](../secondary-legislation/pco-drafted/2015/92-dairy-industry-fonterra-levy-regulations-2015.md) | LI 2015/92 | 2 | 2016-06-09 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/87-dairy-industry-fonterra-levy-regulations-2016.md) | LI 2016/87 | 2 | 2017-07-06 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2017](../secondary-legislation/pco-drafted/2017/121-dairy-industry-fonterra-levy-regulations-2017.md) | LI 2017/121 | 2 | 2018-06-21 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2018](../secondary-legislation/pco-drafted/2018/80-dairy-industry-fonterra-levy-regulations-2018.md) | LI 2018/80 | 2 | 2019-06-27 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/120-dairy-industry-fonterra-levy-regulations-2019.md) | LI 2019/120 | 2 | 2020-06-18 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2020](../secondary-legislation/pco-drafted/2020/94-dairy-industry-fonterra-levy-regulations-2020.md) | LI 2020/94 | 2 | 2021-05-21 |  |
+| [Dairy Industry (Fonterra Levy) Regulations 2021](../secondary-legislation/pco-drafted/2021/110-dairy-industry-fonterra-levy-regulations-2021.md) | LI 2021/110 | 2 | 2021-06-01 |  |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/209-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | SR 2002/209 | 1 | 2007-09-03 | yes |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/156-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | SR 2003/156 | 1 | 2007-09-03 | yes |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/118-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | SR 2007/118 | 1 | 2007-09-04 | yes |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/295-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | LI 2014/295 | 1 | 2014-09-01 | yes |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Amendment Regulations 2015](../secondary-legislation/pco-drafted/2015/80-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-amendment.md) | LI 2015/80 | 1 | 2015-05-04 | yes |
 | [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) | SR 2001/373 | 5 | 2021-06-01 | yes |
-| [Dairy Industry (IMA Certification) Regulations 2000](../secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) | SR 2000/116 | 1 | 2008-07-01 |  |
+| [Dairy Industry (IMA Certification) Regulations 2000](../secondary-legislation/pco-drafted/2000/116-dairy-industry-ima-certification-regulations-2000.md) | SR 2000/116 | 2 | 2008-07-01 |  |
 | [Dairy Industry (Levy Process) Regulations 2021](../secondary-legislation/pco-drafted/2021/108-dairy-industry-levy-process-regulations-2021.md) | LI 2021/108 | 1 | 2021-05-17 | yes |
-| [Dairy Industry (Livestock Improvement Corporation Levy) Regulations 2002](../secondary-legislation/pco-drafted/2002/375-dairy-industry-livestock-improvement-corporation-levy-regulations-2002.md) | SR 2002/375 | 1 | 2008-11-06 |  |
-| [Dairy Industry (Livestock Improvement Corporation Levy) Regulations 2003](../secondary-legislation/pco-drafted/2003/343-dairy-industry-livestock-improvement-corporation-levy-regulations-2003.md) | SR 2003/343 | 1 | 2008-11-06 |  |
-| [Dairy Industry (National Residue Monitoring Programme) Regulations 2002](../secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md) | SR 2002/139 | 1 | 2022-07-01 |  |
+| [Dairy Industry (Livestock Improvement Corporation Levy) Regulations 2002](../secondary-legislation/pco-drafted/2002/375-dairy-industry-livestock-improvement-corporation-levy-regulations-2002.md) | SR 2002/375 | 2 | 2008-11-06 |  |
+| [Dairy Industry (Livestock Improvement Corporation Levy) Regulations 2003](../secondary-legislation/pco-drafted/2003/343-dairy-industry-livestock-improvement-corporation-levy-regulations-2003.md) | SR 2003/343 | 2 | 2008-11-06 |  |
+| [Dairy Industry (National Residue Monitoring Programme) Regulations 2002](../secondary-legislation/pco-drafted/2002/139-dairy-industry-national-residue-monitoring-programme-regulations-2002.md) | SR 2002/139 | 3 | 2022-07-01 |  |
 | [Dairy Industry (Reserve Albumin Export Licences) Regulations 2026](../secondary-legislation/pco-drafted/2026/294-dairy-industry-reserve-albumin-export-licences-regulations-2026.md) | SL 2026/294 | 1 | 2026-09-21 | yes |
 | [Dairy Industry Act 1892](../act/public/1892/30-dairy-industry-act-1892.md) | 1892 No 30 | 1 | 1892-10-08 |  |
 | [Dairy Industry Act 1894](../act/public/1894/48-dairy-industry-act-1894.md) | 1894 No 48 | 1 | 1894-10-23 |  |
@@ -75,19 +75,19 @@
 | [Dairy Industry Restructuring (Fonterra Capital Restructuring) Amendment Act 2022](../act/public/2022/67-dairy-industry-restructuring-fonterra-capital-restructuring-amendment-act-2022.md) | 2022 No 67 | 1 | 2022-11-28 | yes |
 | [Dairy Industry Restructuring (New Sunset Provisions) Amendment Act 2011](../act/public/2011/20-dairy-industry-restructuring-new-sunset-provisions-amendment-act-2011.md) | 2011 No 20 | 1 | 2011-05-17 | yes |
 | [Dairy Industry Restructuring (Raw Milk Pricing Methods) Act 2010](../act/public/2010/11-dairy-industry-restructuring-raw-milk-pricing-methods-act-2010.md) | 2010 No 11 | 1 | 2010-04-08 | yes |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) | SR 2010/114 | 1 | 2013-06-01 |  |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/353-dairy-industry-restructuring-raw-milk-amendment-regulations-2001.md) | SR 2001/353 | 1 | 2013-06-01 |  |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/242-dairy-industry-restructuring-raw-milk-amendment-regulations-2007.md) | SR 2007/242 | 1 | 2013-06-01 |  |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) | SR 2008/399 | 1 | 2013-06-01 |  |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) | SR 2009/148 | 1 | 2013-06-01 |  |
-| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) | SR 2010/94 | 1 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations (No 2) 2010](../secondary-legislation/pco-drafted/2010/114-dairy-industry-restructuring-raw-milk-amendment-regulations-no-2-2010.md) | SR 2010/114 | 2 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2001](../secondary-legislation/pco-drafted/2001/353-dairy-industry-restructuring-raw-milk-amendment-regulations-2001.md) | SR 2001/353 | 2 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/242-dairy-industry-restructuring-raw-milk-amendment-regulations-2007.md) | SR 2007/242 | 2 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/399-dairy-industry-restructuring-raw-milk-amendment-regulations-2008.md) | SR 2008/399 | 2 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/148-dairy-industry-restructuring-raw-milk-amendment-regulations-2009.md) | SR 2009/148 | 2 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/94-dairy-industry-restructuring-raw-milk-amendment-regulations-2010.md) | SR 2010/94 | 2 | 2013-06-01 |  |
 | [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/248-dairy-industry-restructuring-raw-milk-amendment-regulations-2016.md) | LI 2016/248 | 1 | 2016-10-25 | yes |
 | [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/73-dairy-industry-restructuring-raw-milk-amendment-regulations-2017.md) | LI 2017/73 | 1 | 2017-04-18 | yes |
 | [Dairy Industry Restructuring (Raw Milk) Amendment Regulations 2021](../secondary-legislation/pco-drafted/2021/109-dairy-industry-restructuring-raw-milk-amendment-regulations-2021.md) | LI 2021/109 | 1 | 2021-05-17 | yes |
-| [Dairy Industry Restructuring (Raw Milk) Regulations 2001](../secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) | SR 2001/326 | 1 | 2013-06-01 |  |
+| [Dairy Industry Restructuring (Raw Milk) Regulations 2001](../secondary-legislation/pco-drafted/2001/326-dairy-industry-restructuring-raw-milk-regulations-2001.md) | SR 2001/326 | 6 | 2013-06-01 |  |
 | [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) | SR 2012/340 | 5 | 2024-06-01 | yes |
-| [Dairy Industry Restructuring (Reallocation of Licences) Order 2007](../secondary-legislation/pco-drafted/2007/162-dairy-industry-restructuring-reallocation-of-licences-order-2007.md) | SR 2007/162 | 1 | 2025-05-01 |  |
-| [Dairy Industry Restructuring (Subparts 5 and 5A of Part 2 of Act Disapplied to South Island) Order 2016](../secondary-legislation/pco-drafted/2016/129-dairy-industry-restructuring-subparts-5-and-5a-of-part-2-of-act-disapplied-to.md) | LI 2016/129 | 1 | 2018-02-20 |  |
+| [Dairy Industry Restructuring (Reallocation of Licences) Order 2007](../secondary-legislation/pco-drafted/2007/162-dairy-industry-restructuring-reallocation-of-licences-order-2007.md) | SR 2007/162 | 3 | 2025-05-01 |  |
+| [Dairy Industry Restructuring (Subparts 5 and 5A of Part 2 of Act Disapplied to South Island) Order 2016](../secondary-legislation/pco-drafted/2016/129-dairy-industry-restructuring-subparts-5-and-5a-of-part-2-of-act-disapplied-to.md) | LI 2016/129 | 2 | 2018-02-20 |  |
 | [Dairy Industry Restructuring (Trading Among Farmers) Order 2012](../secondary-legislation/pco-drafted/2012/345-dairy-industry-restructuring-trading-among-farmers-order-2012.md) | SR 2012/345 | 1 | 2012-11-29 | yes |
 | [Dairy Industry Restructuring (Transfer of Export Licences) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/287-dairy-industry-restructuring-transfer-of-export-licences-amendment-regulations.md) | SR 2009/287 | 1 | 2009-09-28 | yes |
 | [Dairy Industry Restructuring (Transfer of Export Licences) Regulations 2007](../secondary-legislation/pco-drafted/2007/394-dairy-industry-restructuring-transfer-of-export-licences-regulations-2007.md) | SR 2007/394 | 2 | 2009-11-02 | yes |
@@ -134,7 +134,7 @@
 | [Dangerous Goods Amendment Act 1979](../act/public/1979/83-dangerous-goods-amendment-act-1979.md) | 1979 No 83 | 1 | 1979-12-13 |  |
 | [Dangerous Goods Amendment Act 1983](../act/public/1983/67-dangerous-goods-amendment-act-1983.md) | 1983 No 67 | 1 | 1983-12-12 |  |
 | [Dangerous Goods Amendment Act 1989](../act/public/1989/84-dangerous-goods-amendment-act-1989.md) | 1989 No 84 | 1 | 1989-10-16 |  |
-| [Dannevirke and District Soldiers' Institute Dissolution Act 1983](../act/private/1983/1-dannevirke-and-district-soldiers-institute-dissolution-act-1983.md) | 1983 No 1 | 1 | 1983-09-23 | yes |
+| [Dannevirke and District Soldiers' Institute Dissolution Act 1983](../act/private/1983/1-dannevirke-and-district-soldiers-institute-dissolution-act-1983.md) | 1983 No 1 | 2 | 1983-09-23 | yes |
 | [Dannevirke Education Reserve Transfer Act 1905](../act/local/1905/14-dannevirke-education-reserve-transfer-act-1905.md) | 1905 No 14 | 2 | 2007-09-03 | yes |
 | [Dannevirke Hospital District Act 1924](../act/local/1924/24-dannevirke-hospital-district-act-1924.md) | 1924 No 24 | 1 | 1924-11-06 |  |
 | [Dargaville Borough Empowering Act 1954](../act/local/1954/7-dargaville-borough-empowering-act-1954.md) | 1954 No 7 | 1 | 1954-09-02 |  |
@@ -178,14 +178,14 @@
 | [Deceased Persons' Estates Duties Act 1881](../act/public/1881/41-deceased-persons-estates-duties-act-1881.md) | 1881 No 41 | 1 | 1881-09-24 |  |
 | [Deceased Persons' Estates Duties Act 1881 Amendment Act 1885](../act/public/1885/21-deceased-persons-estates-duties-act-1881-amendment-act-1885.md) | 1885 No 21 | 1 | 1885-09-11 |  |
 | [Deceased Persons’ Estates Duties Act 1881 Amendment Act 1886](../act/public/1886/53-deceased-persons-estates-duties-act-1881-amendment-act-1886.md) | 1886 No 53 | 1 | 1886-08-18 |  |
-| [Decimal Currency (Approved Machines) Notice 1967](../secondary-legislation/pco-drafted/1967/18-decimal-currency-approved-machines-notice-1967.md) | SR 1967/18 | 1 | 2008-11-06 |  |
+| [Decimal Currency (Approved Machines) Notice 1967](../secondary-legislation/pco-drafted/1967/18-decimal-currency-approved-machines-notice-1967.md) | SR 1967/18 | 2 | 2008-11-06 |  |
 | [Decimal Currency (End of Transitional Period) Proclamation 1968](../secondary-legislation/pco-drafted/1968/86-decimal-currency-end-of-transitional-period-proclamation-1968.md) | SR 1968/86 | 1 | 1990-02-01 |  |
-| [Decimal Currency Act 1964](../act/public/1964/27-decimal-currency-act-1964.md) | 1964 No 27 | 1 | 1990-02-01 | yes |
+| [Decimal Currency Act 1964](../act/public/1964/27-decimal-currency-act-1964.md) | 1964 No 27 | 2 | 1990-02-01 | yes |
 | [Decimal Currency Act Commencement Order 1967](../secondary-legislation/pco-drafted/1967/67-decimal-currency-act-commencement-order-1967.md) | SR 1967/67 | 1 | 2007-09-03 | yes |
 | [Decimal Currency Amendment Act 1965](../act/public/1965/124-decimal-currency-amendment-act-1965.md) | 1965 No 124 | 1 | 1965-10-28 |  |
 | [Decimal Currency Amendment Act 1967](../act/public/1967/3-decimal-currency-amendment-act-1967.md) | 1967 No 3 | 1 | 1967-06-07 |  |
 | [Decimal Currency Amendment Act 1973](../act/public/1973/56-decimal-currency-amendment-act-1973.md) | 1973 No 56 | 1 | 1973-11-21 |  |
-| [Deckston Hebrew Trust Act 1949](../act/private/1949/4-deckston-hebrew-trust-act-1949.md) | 1949 No 4 | 1 | 1987-01-01 | yes |
+| [Deckston Hebrew Trust Act 1949](../act/private/1949/4-deckston-hebrew-trust-act-1949.md) | 1949 No 4 | 2 | 1987-01-01 | yes |
 | [Declaratory Judgments Act 1908](../act/public/1908/220-declaratory-judgments-act-1908.md) | 1908 No 220 | 4 | 2021-10-28 | yes |
 | [Declaratory Judgments Amendment Act 1966](../act/public/1966/57-declaratory-judgments-amendment-act-1966.md) | 1966 No 57 | 1 | 1966-10-19 |  |
 | [Deeds and Instruments Registration Act 1886](../act/public/1886/28-deeds-and-instruments-registration-act-1886.md) | 1886 No 28 | 1 | 1886-08-17 |  |
@@ -277,64 +277,64 @@
 | [Department of Agriculture Amendment Act 1962](../act/public/1962/63-department-of-agriculture-amendment-act-1962.md) | 1962 No 63 | 1 | 1962-12-06 |  |
 | [Department of Agriculture Amendment Act 1964](../act/public/1964/83-department-of-agriculture-amendment-act-1964.md) | 1964 No 83 | 1 | 1964-11-18 |  |
 | [Department of Child, Youth and Family Services Act 1999](../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md) | 1999 No 82 | 3 | 2017-07-14 | yes |
-| [Department of Justice (Restructuring) Act 1995](../act/public/1995/39-department-of-justice-restructuring-act-1995.md) | 1995 No 39 | 1 | 2026-11-02 |  |
-| [Department of Justice (Restructuring) Act Commencement Order 2004](../secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) | SR 2004/350 | 1 | 2026-11-02 |  |
-| [Department of Social Welfare Act 1971](../act/public/1971/60-department-of-social-welfare-act-1971.md) | 1971 No 60 | 1 | 2018-11-26 |  |
+| [Department of Justice (Restructuring) Act 1995](../act/public/1995/39-department-of-justice-restructuring-act-1995.md) | 1995 No 39 | 4 | 2026-11-02 |  |
+| [Department of Justice (Restructuring) Act Commencement Order 2004](../secondary-legislation/pco-drafted/2004/350-department-of-justice-restructuring-act-commencement-order-2004.md) | SR 2004/350 | 2 | 2026-11-02 |  |
+| [Department of Social Welfare Act 1971](../act/public/1971/60-department-of-social-welfare-act-1971.md) | 1971 No 60 | 3 | 2018-11-26 |  |
 | [Department of Social Welfare Amendment Act 1981](../act/public/1981/63-department-of-social-welfare-amendment-act-1981.md) | 1981 No 63 | 1 | 1981-10-22 |  |
 | [Department of Social Welfare Amendment Act 1988](../act/public/1988/145-department-of-social-welfare-amendment-act-1988.md) | 1988 No 145 | 1 | 1988-10-26 |  |
-| [Deposit Takers (Avanti Finance Limited) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/190-deposit-takers-avanti-finance-limited-exemption-notice-2011.md) | SR 2011/190 | 1 | 2016-01-01 |  |
-| [Deposit Takers (Banks' Regulatory Capital) Exemption Notice 2014](../secondary-legislation/pco-drafted/2014/70-deposit-takers-banks-regulatory-capital-exemption-notice-2014.md) | LI 2014/70 | 1 | 2015-04-01 |  |
+| [Deposit Takers (Avanti Finance Limited) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/190-deposit-takers-avanti-finance-limited-exemption-notice-2011.md) | SR 2011/190 | 2 | 2016-01-01 |  |
+| [Deposit Takers (Banks' Regulatory Capital) Exemption Notice 2014](../secondary-legislation/pco-drafted/2014/70-deposit-takers-banks-regulatory-capital-exemption-notice-2014.md) | LI 2014/70 | 2 | 2015-04-01 |  |
 | [Deposit Takers (Charitable and Religious Organisations) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/439-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | SR 2010/439 | 1 | 2010-11-18 | yes |
 | [Deposit Takers (Charitable and Religious Organisations) Exemption Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/472-deposit-takers-charitable-and-religious-organisations-exemption-amendment.md) | SR 2013/472 | 1 | 2013-11-26 | yes |
-| [Deposit Takers (Charitable and Religious Organisations) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/112-deposit-takers-charitable-and-religious-organisations-exemption-notice-2010.md) | SR 2010/112 | 1 | 2014-03-01 |  |
-| [Deposit Takers (Charities) Exemption Notice 2014](../secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) | LI 2014/64 | 1 | 2016-12-01 |  |
-| [Deposit Takers (Classification of Loans Made Against More Than One Form of Security) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/272-deposit-takers-classification-of-loans-made-against-more-than-one-form-of.md) | SR 2011/272 | 1 | 2013-03-01 |  |
+| [Deposit Takers (Charitable and Religious Organisations) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/112-deposit-takers-charitable-and-religious-organisations-exemption-notice-2010.md) | SR 2010/112 | 5 | 2014-03-01 |  |
+| [Deposit Takers (Charities) Exemption Notice 2014](../secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) | LI 2014/64 | 3 | 2016-12-01 |  |
+| [Deposit Takers (Classification of Loans Made Against More Than One Form of Security) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/272-deposit-takers-classification-of-loans-made-against-more-than-one-form-of.md) | SR 2011/272 | 2 | 2013-03-01 |  |
 | [Deposit Takers (Classification of Loans Made Against More Than One Form of Security) Exemption Revocation Notice 2013](../secondary-legislation/pco-drafted/2013/13-deposit-takers-classification-of-loans-made-against-more-than-one-form-of.md) | SR 2013/13 | 1 | 2013-03-25 | yes |
-| [Deposit Takers (Client Reserve Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/440-deposit-takers-client-reserve-limited-exemption-notice-2010.md) | SR 2010/440 | 1 | 2011-07-01 |  |
+| [Deposit Takers (Client Reserve Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/440-deposit-takers-client-reserve-limited-exemption-notice-2010.md) | SR 2010/440 | 2 | 2011-07-01 |  |
 | [Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/438-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | SR 2010/438 | 1 | 2010-11-18 | yes |
-| [Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | SR 2010/141 | 1 | 2011-01-01 |  |
-| [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014](../secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) | LI 2014/71 | 1 | 2016-03-01 |  |
-| [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) | SR 2009/209 | 1 | 2016-03-01 |  |
-| [Deposit Takers (Credit Ratings) Regulations 2009](../secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) | SR 2009/420 | 1 | 2010-12-01 |  |
+| [Deposit Takers (Craigs Investment Partners Cash Management Trust Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/141-deposit-takers-craigs-investment-partners-cash-management-trust-limited.md) | SR 2010/141 | 3 | 2011-01-01 |  |
+| [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Amendment Notice 2014](../secondary-legislation/pco-drafted/2014/71-deposit-takers-credit-ratings-minimum-threshold-exemption-amendment-notice-2014.md) | LI 2014/71 | 2 | 2016-03-01 |  |
+| [Deposit Takers (Credit Ratings Minimum Threshold) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/209-deposit-takers-credit-ratings-minimum-threshold-exemption-notice-2009.md) | SR 2009/209 | 4 | 2016-03-01 |  |
+| [Deposit Takers (Credit Ratings) Regulations 2009](../secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) | SR 2009/420 | 2 | 2010-12-01 |  |
 | [Deposit Takers (Credit Ratings, Capital Ratios, and Related Party Exposures) Regulations 2010](../secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | SR 2010/167 | 2 | 2014-05-01 | yes |
 | [Deposit Takers (Extension of Terms) Exemption Notice 2012](../secondary-legislation/pco-drafted/2012/344-deposit-takers-extension-of-terms-exemption-notice-2012.md) | SR 2012/344 | 1 | 2012-11-19 | yes |
 | [Deposit Takers (Extension of Terms) Exemption Notice 2014](../secondary-legislation/pco-drafted/2014/353-deposit-takers-extension-of-terms-exemption-notice-2014.md) | LI 2014/353 | 1 | 2014-08-05 | yes |
-| [Deposit Takers (Fisher & Paykel Finance Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | SR 2010/442 | 1 | 2016-03-18 |  |
-| [Deposit Takers (Foodstuffs (Wellington) Co-operative Society Limited) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/134-deposit-takers-foodstuffs-wellington-co-operative-society-limited-exemption.md) | SR 2011/134 | 1 | 2014-12-02 |  |
-| [Deposit Takers (Forsyth Barr Cash Management Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/441-deposit-takers-forsyth-barr-cash-management-limited-exemption-notice-2010.md) | SR 2010/441 | 1 | 2011-07-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) | SR 2010/313 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2011](../secondary-legislation/pco-drafted/2011/220-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2011.md) | SR 2011/220 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010](../secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) | SR 2010/435 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](../secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) | SR 2011/432 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) | SR 2010/200 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/83-deposit-takers-funding-conduits-exemption-amendment-notice-2011.md) | SR 2011/83 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](../secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) | SR 2012/82 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/317-deposit-takers-funding-conduits-exemption-amendment-notice-2013.md) | SR 2013/317 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Funding Conduits) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) | SR 2010/53 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Goldman Sachs JBWere Capital Markets Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/33-deposit-takers-goldman-sachs-jbwere-capital-markets-limited-exemption-notice.md) | SR 2010/33 | 1 | 2010-06-25 |  |
+| [Deposit Takers (Fisher & Paykel Finance Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/442-deposit-takers-fisher-paykel-finance-limited-exemption-notice-2010.md) | SR 2010/442 | 2 | 2016-03-18 |  |
+| [Deposit Takers (Foodstuffs (Wellington) Co-operative Society Limited) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/134-deposit-takers-foodstuffs-wellington-co-operative-society-limited-exemption.md) | SR 2011/134 | 2 | 2014-12-02 |  |
+| [Deposit Takers (Forsyth Barr Cash Management Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/441-deposit-takers-forsyth-barr-cash-management-limited-exemption-notice-2010.md) | SR 2010/441 | 2 | 2011-07-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/313-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2010.md) | SR 2010/313 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 2) 2011](../secondary-legislation/pco-drafted/2011/220-deposit-takers-funding-conduits-exemption-amendment-notice-no-2-2011.md) | SR 2011/220 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2010](../secondary-legislation/pco-drafted/2010/435-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2010.md) | SR 2010/435 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice (No 3) 2011](../secondary-legislation/pco-drafted/2011/432-deposit-takers-funding-conduits-exemption-amendment-notice-no-3-2011.md) | SR 2011/432 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/200-deposit-takers-funding-conduits-exemption-amendment-notice-2010.md) | SR 2010/200 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/83-deposit-takers-funding-conduits-exemption-amendment-notice-2011.md) | SR 2011/83 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2012](../secondary-legislation/pco-drafted/2012/82-deposit-takers-funding-conduits-exemption-amendment-notice-2012.md) | SR 2012/82 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/317-deposit-takers-funding-conduits-exemption-amendment-notice-2013.md) | SR 2013/317 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Funding Conduits) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) | SR 2010/53 | 14 | 2015-04-01 |  |
+| [Deposit Takers (Goldman Sachs JBWere Capital Markets Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/33-deposit-takers-goldman-sachs-jbwere-capital-markets-limited-exemption-notice.md) | SR 2010/33 | 2 | 2010-06-25 |  |
 | [Deposit Takers (Goldman Sachs JBWere Capital Markets Limited) Exemption Revocation Notice 2010](../secondary-legislation/pco-drafted/2010/177-deposit-takers-goldman-sachs-jbwere-capital-markets-limited-exemption.md) | SR 2010/177 | 1 | 2010-06-16 | yes |
-| [Deposit Takers (In Receivership or Liquidation) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/434-deposit-takers-in-receivership-or-liquidation-exemption-amendment-notice-2010.md) | SR 2010/434 | 1 | 2014-05-01 |  |
-| [Deposit Takers (In Receivership or Liquidation) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/299-deposit-takers-in-receivership-or-liquidation-exemption-notice-2009.md) | SR 2009/299 | 1 | 2014-05-01 |  |
-| [Deposit Takers (Insurance Australia Group Limited) Exemption Notice 2012](../secondary-legislation/pco-drafted/2012/94-deposit-takers-insurance-australia-group-limited-exemption-notice-2012.md) | SR 2012/94 | 1 | 2015-04-01 |  |
+| [Deposit Takers (In Receivership or Liquidation) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/434-deposit-takers-in-receivership-or-liquidation-exemption-amendment-notice-2010.md) | SR 2010/434 | 2 | 2014-05-01 |  |
+| [Deposit Takers (In Receivership or Liquidation) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/299-deposit-takers-in-receivership-or-liquidation-exemption-notice-2009.md) | SR 2009/299 | 3 | 2014-05-01 |  |
+| [Deposit Takers (Insurance Australia Group Limited) Exemption Notice 2012](../secondary-legislation/pco-drafted/2012/94-deposit-takers-insurance-australia-group-limited-exemption-notice-2012.md) | SR 2012/94 | 2 | 2015-04-01 |  |
 | [Deposit Takers (Liquidity Requirements) Regulations 2010](../secondary-legislation/pco-drafted/2010/351-deposit-takers-liquidity-requirements-regulations-2010.md) | SR 2010/351 | 2 | 2014-05-01 | yes |
-| [Deposit Takers (Moratorium) Exemption Amendment Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/436-deposit-takers-moratorium-exemption-amendment-notice-no-2-2010.md) | SR 2010/436 | 1 | 2013-03-01 |  |
-| [Deposit Takers (Moratorium) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/14-deposit-takers-moratorium-exemption-amendment-notice-2010.md) | SR 2010/14 | 1 | 2013-03-01 |  |
-| [Deposit Takers (Moratorium) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/384-deposit-takers-moratorium-exemption-notice-2009.md) | SR 2009/384 | 1 | 2013-03-01 |  |
-| [Deposit Takers (Mortgage Backed Bonds Limited) Exemption Notice 2013](../secondary-legislation/pco-drafted/2013/12-deposit-takers-mortgage-backed-bonds-limited-exemption-notice-2013.md) | SR 2013/12 | 1 | 2014-03-02 |  |
-| [Deposit Takers (Nelson Building Society) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) | SR 2011/259 | 1 | 2018-10-25 |  |
-| [Deposit Takers (Non-trustee Entities Risk Management) Exemption Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/473-deposit-takers-non-trustee-entities-risk-management-exemption-amendment-notice.md) | SR 2013/473 | 1 | 2016-12-01 |  |
-| [Deposit Takers (Non-trustee Entities Risk Management) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/222-deposit-takers-non-trustee-entities-risk-management-exemption-notice-2009.md) | SR 2009/222 | 1 | 2016-12-01 |  |
-| [Deposit Takers (Orange Finance Limited) Exemption Notice 2012](../secondary-legislation/pco-drafted/2012/99-deposit-takers-orange-finance-limited-exemption-notice-2012.md) | SR 2012/99 | 1 | 2012-08-01 |  |
-| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/437-deposit-takers-payment-facility-providers-exemption-amendment-notice-2010.md) | SR 2010/437 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/203-deposit-takers-payment-facility-providers-exemption-amendment-notice-2011.md) | SR 2011/203 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012](../secondary-legislation/pco-drafted/2012/39-deposit-takers-payment-facility-providers-exemption-amendment-notice-2012.md) | SR 2012/39 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) | SR 2009/307 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Persons Declared Not to be Deposit Takers) Regulations 2011](../secondary-legislation/pco-drafted/2011/359-deposit-takers-persons-declared-not-to-be-deposit-takers-regulations-2011.md) | SR 2011/359 | 1 | 2014-05-01 |  |
-| [Deposit Takers (Propertyfinance Securities Limited) Exemption Notice 2013](../secondary-legislation/pco-drafted/2013/11-deposit-takers-propertyfinance-securities-limited-exemption-notice-2013.md) | SR 2013/11 | 1 | 2014-07-31 |  |
-| [Deposit Takers (Public Trust) Exemption Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/443-deposit-takers-public-trust-exemption-notice-no-2-2010.md) | SR 2010/443 | 1 | 2015-04-01 |  |
-| [Deposit Takers (Public Trust) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/15-deposit-takers-public-trust-exemption-notice-2010.md) | SR 2010/15 | 1 | 2010-09-02 |  |
-| [Deposit Takers (UDC Finance Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/444-deposit-takers-udc-finance-limited-exemption-notice-2010.md) | SR 2010/444 | 1 | 2015-12-02 |  |
-| [Deposit Takers (Wine Country Credit Union) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/105-deposit-takers-wine-country-credit-union-exemption-notice-2010.md) | SR 2010/105 | 1 | 2012-03-02 |  |
+| [Deposit Takers (Moratorium) Exemption Amendment Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/436-deposit-takers-moratorium-exemption-amendment-notice-no-2-2010.md) | SR 2010/436 | 2 | 2013-03-01 |  |
+| [Deposit Takers (Moratorium) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/14-deposit-takers-moratorium-exemption-amendment-notice-2010.md) | SR 2010/14 | 2 | 2013-03-01 |  |
+| [Deposit Takers (Moratorium) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/384-deposit-takers-moratorium-exemption-notice-2009.md) | SR 2009/384 | 4 | 2013-03-01 |  |
+| [Deposit Takers (Mortgage Backed Bonds Limited) Exemption Notice 2013](../secondary-legislation/pco-drafted/2013/12-deposit-takers-mortgage-backed-bonds-limited-exemption-notice-2013.md) | SR 2013/12 | 2 | 2014-03-02 |  |
+| [Deposit Takers (Nelson Building Society) Exemption Notice 2011](../secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) | SR 2011/259 | 3 | 2018-10-25 |  |
+| [Deposit Takers (Non-trustee Entities Risk Management) Exemption Amendment Notice 2013](../secondary-legislation/pco-drafted/2013/473-deposit-takers-non-trustee-entities-risk-management-exemption-amendment-notice.md) | SR 2013/473 | 2 | 2016-12-01 |  |
+| [Deposit Takers (Non-trustee Entities Risk Management) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/222-deposit-takers-non-trustee-entities-risk-management-exemption-notice-2009.md) | SR 2009/222 | 4 | 2016-12-01 |  |
+| [Deposit Takers (Orange Finance Limited) Exemption Notice 2012](../secondary-legislation/pco-drafted/2012/99-deposit-takers-orange-finance-limited-exemption-notice-2012.md) | SR 2012/99 | 2 | 2012-08-01 |  |
+| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2010](../secondary-legislation/pco-drafted/2010/437-deposit-takers-payment-facility-providers-exemption-amendment-notice-2010.md) | SR 2010/437 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2011](../secondary-legislation/pco-drafted/2011/203-deposit-takers-payment-facility-providers-exemption-amendment-notice-2011.md) | SR 2011/203 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Payment Facility Providers) Exemption Amendment Notice 2012](../secondary-legislation/pco-drafted/2012/39-deposit-takers-payment-facility-providers-exemption-amendment-notice-2012.md) | SR 2012/39 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](../secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) | SR 2009/307 | 6 | 2015-04-01 |  |
+| [Deposit Takers (Persons Declared Not to be Deposit Takers) Regulations 2011](../secondary-legislation/pco-drafted/2011/359-deposit-takers-persons-declared-not-to-be-deposit-takers-regulations-2011.md) | SR 2011/359 | 2 | 2014-05-01 |  |
+| [Deposit Takers (Propertyfinance Securities Limited) Exemption Notice 2013](../secondary-legislation/pco-drafted/2013/11-deposit-takers-propertyfinance-securities-limited-exemption-notice-2013.md) | SR 2013/11 | 2 | 2014-07-31 |  |
+| [Deposit Takers (Public Trust) Exemption Notice (No 2) 2010](../secondary-legislation/pco-drafted/2010/443-deposit-takers-public-trust-exemption-notice-no-2-2010.md) | SR 2010/443 | 2 | 2015-04-01 |  |
+| [Deposit Takers (Public Trust) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/15-deposit-takers-public-trust-exemption-notice-2010.md) | SR 2010/15 | 2 | 2010-09-02 |  |
+| [Deposit Takers (UDC Finance Limited) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/444-deposit-takers-udc-finance-limited-exemption-notice-2010.md) | SR 2010/444 | 2 | 2015-12-02 |  |
+| [Deposit Takers (Wine Country Credit Union) Exemption Notice 2010](../secondary-legislation/pco-drafted/2010/105-deposit-takers-wine-country-credit-union-exemption-notice-2010.md) | SR 2010/105 | 2 | 2012-03-02 |  |
 | [Deposit Takers Act 2023](../act/public/2023/35-deposit-takers-act-2023.md) | 2023 No 35 | 4 | 2026-11-02 | yes |
 | [Deposit Takers Act Commencement Order 2025](../secondary-legislation/pco-drafted/2025/2-deposit-takers-act-commencement-order-2025.md) | SL 2025/2 | 1 | 2025-01-28 | yes |
 | [Deposit Takers Regulations 2025](../secondary-legislation/pco-drafted/2025/1-deposit-takers-regulations-2025.md) | SL 2025/1 | 1 | 2025-01-28 | yes |
@@ -374,7 +374,7 @@
 | [Destitute Persons Amendment Act 1955](../act/public/1955/56-destitute-persons-amendment-act-1955.md) | 1955 No 56 | 1 | 1955-10-21 |  |
 | [Destitute Persons Amendment Act 1963](../act/public/1963/63-destitute-persons-amendment-act-1963.md) | 1963 No 63 | 1 | 1963-10-23 |  |
 | [Detention Centres Order 1961](../secondary-legislation/pco-drafted/1961/53-detention-centres-order-1961.md) | SR 1961/53 | 1 | 2008-11-06 |  |
-| [Detention Centres Order 1962](../secondary-legislation/pco-drafted/1962/103-detention-centres-order-1962.md) | SR 1962/103 | 1 | 2008-11-06 |  |
+| [Detention Centres Order 1962](../secondary-legislation/pco-drafted/1962/103-detention-centres-order-1962.md) | SR 1962/103 | 2 | 2008-11-06 |  |
 | [Deteriorated Lands Act 1925](../act/public/1925/42-deteriorated-lands-act-1925.md) | 1925 No 42 | 1 | 1925-10-01 |  |
 | [Development Finance Corporation Act 1964](../act/public/1964/124-development-finance-corporation-act-1964.md) | 1964 No 124 | 1 | 1964-11-27 |  |
 | [Development Finance Corporation Act 1973](../act/public/1973/32-development-finance-corporation-act-1973.md) | 1973 No 32 | 1 | 1973-11-14 |  |
@@ -382,23 +382,23 @@
 | [Development Finance Corporation Amendment Act 1971](../act/public/1971/95-development-finance-corporation-amendment-act-1971.md) | 1971 No 95 | 1 | 1971-12-08 |  |
 | [Development Finance Corporation Amendment Act 1976](../act/public/1976/133-development-finance-corporation-amendment-act-1976.md) | 1976 No 133 | 1 | 1976-12-14 |  |
 | [Development Finance Corporation Amendment Act 1977](../act/public/1977/46-development-finance-corporation-amendment-act-1977.md) | 1977 No 46 | 1 | 1977-11-16 |  |
-| [Development Finance Corporation of New Zealand Act 1986](../act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md) | 1986 No 129 | 1 | 2012-08-31 |  |
-| [Development Finance Corporation of New Zealand Act Commencement Order 1987](../secondary-legislation/pco-drafted/1987/84-development-finance-corporation-of-new-zealand-act-commencement-order-1987.md) | SR 1987/84 | 1 | 2012-08-31 |  |
+| [Development Finance Corporation of New Zealand Act 1986](../act/public/1986/129-development-finance-corporation-of-new-zealand-act-1986.md) | 1986 No 129 | 3 | 2012-08-31 |  |
+| [Development Finance Corporation of New Zealand Act Commencement Order 1987](../secondary-legislation/pco-drafted/1987/84-development-finance-corporation-of-new-zealand-act-commencement-order-1987.md) | SR 1987/84 | 2 | 2012-08-31 |  |
 | [Development Finance Corporation of New Zealand Amendment Act 1987](../act/public/1987/135-development-finance-corporation-of-new-zealand-amendment-act-1987.md) | 1987 No 135 | 1 | 1987-07-10 |  |
-| [Development Finance Corporation of New Zealand Amendment Act 1988](../act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) | 1988 No 141 | 1 | 2012-08-31 |  |
+| [Development Finance Corporation of New Zealand Amendment Act 1988](../act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) | 1988 No 141 | 3 | 2012-08-31 |  |
 | [Devonport Borough Enabling Act 1900](../act/local/1900/13-devonport-borough-enabling-act-1900.md) | 1900 No 13 | 1 | 1900-10-20 |  |
-| [Devonport Borough Vesting Act 1915](../act/local/1915/11-devonport-borough-vesting-act-1915.md) | 1915 No 11 | 1 | 2010-11-01 |  |
-| [DFC New Zealand Limited (Appointment of Statutory Manager) Order 1990](../secondary-legislation/pco-drafted/1990/69-dfc-new-zealand-limited-appointment-of-statutory-manager-order-1990.md) | SR 1990/69 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Appointment of Statutory Manager) Order 1994](../secondary-legislation/pco-drafted/1994/128-dfc-new-zealand-limited-appointment-of-statutory-manager-order-1994.md) | SR 1994/128 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Appointment of Statutory Managers) Order 1992](../secondary-legislation/pco-drafted/1992/76-dfc-new-zealand-limited-appointment-of-statutory-managers-order-1992.md) | SR 1992/76 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/351-dfc-new-zealand-limited-statutory-management-order-no-2-1989.md) | SR 1989/351 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order (No 2) 1990](../secondary-legislation/pco-drafted/1990/192-dfc-new-zealand-limited-statutory-management-order-no-2-1990.md) | SR 1990/192 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order (No 3) 1990](../secondary-legislation/pco-drafted/1990/284-dfc-new-zealand-limited-statutory-management-order-no-3-1990.md) | SR 1990/284 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order (No 4) 1990](../secondary-legislation/pco-drafted/1990/331-dfc-new-zealand-limited-statutory-management-order-no-4-1990.md) | SR 1990/331 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order 1989](../secondary-legislation/pco-drafted/1989/280-dfc-new-zealand-limited-statutory-management-order-1989.md) | SR 1989/280 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order 1990](../secondary-legislation/pco-drafted/1990/70-dfc-new-zealand-limited-statutory-management-order-1990.md) | SR 1990/70 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order 1991](../secondary-legislation/pco-drafted/1991/8-dfc-new-zealand-limited-statutory-management-order-1991.md) | SR 1991/8 | 1 | 2008-11-06 |  |
-| [DFC New Zealand Limited (Statutory Management) Order 1992](../secondary-legislation/pco-drafted/1992/77-dfc-new-zealand-limited-statutory-management-order-1992.md) | SR 1992/77 | 1 | 2008-11-06 |  |
+| [Devonport Borough Vesting Act 1915](../act/local/1915/11-devonport-borough-vesting-act-1915.md) | 1915 No 11 | 3 | 2010-11-01 |  |
+| [DFC New Zealand Limited (Appointment of Statutory Manager) Order 1990](../secondary-legislation/pco-drafted/1990/69-dfc-new-zealand-limited-appointment-of-statutory-manager-order-1990.md) | SR 1990/69 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Appointment of Statutory Manager) Order 1994](../secondary-legislation/pco-drafted/1994/128-dfc-new-zealand-limited-appointment-of-statutory-manager-order-1994.md) | SR 1994/128 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Appointment of Statutory Managers) Order 1992](../secondary-legislation/pco-drafted/1992/76-dfc-new-zealand-limited-appointment-of-statutory-managers-order-1992.md) | SR 1992/76 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order (No 2) 1989](../secondary-legislation/pco-drafted/1989/351-dfc-new-zealand-limited-statutory-management-order-no-2-1989.md) | SR 1989/351 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order (No 2) 1990](../secondary-legislation/pco-drafted/1990/192-dfc-new-zealand-limited-statutory-management-order-no-2-1990.md) | SR 1990/192 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order (No 3) 1990](../secondary-legislation/pco-drafted/1990/284-dfc-new-zealand-limited-statutory-management-order-no-3-1990.md) | SR 1990/284 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order (No 4) 1990](../secondary-legislation/pco-drafted/1990/331-dfc-new-zealand-limited-statutory-management-order-no-4-1990.md) | SR 1990/331 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order 1989](../secondary-legislation/pco-drafted/1989/280-dfc-new-zealand-limited-statutory-management-order-1989.md) | SR 1989/280 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order 1990](../secondary-legislation/pco-drafted/1990/70-dfc-new-zealand-limited-statutory-management-order-1990.md) | SR 1990/70 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order 1991](../secondary-legislation/pco-drafted/1991/8-dfc-new-zealand-limited-statutory-management-order-1991.md) | SR 1991/8 | 2 | 2008-11-06 |  |
+| [DFC New Zealand Limited (Statutory Management) Order 1992](../secondary-legislation/pco-drafted/1992/77-dfc-new-zealand-limited-statutory-management-order-1992.md) | SR 1992/77 | 2 | 2008-11-06 |  |
 | [Dietary Supplements Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/5-dietary-supplements-amendment-regulations-2010.md) | SR 2010/5 | 1 | 2010-02-01 | yes |
 | [Dietary Supplements Regulations 1985](../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md) | SR 1985/208 | 4 | 2024-12-18 | yes |
 | [Dietitians Act 1950](../act/public/1950/44-dietitians-act-1950.md) | 1950 No 44 | 1 | 1950-11-09 |  |
@@ -416,10 +416,10 @@
 | [Digital Identity Services Trust Framework Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/89-digital-identity-services-trust-framework-amendment-regulations-2026.md) | SL 2026/89 | 1 | 2026-04-28 | yes |
 | [Digital Identity Services Trust Framework Regulations 2024](../secondary-legislation/pco-drafted/2024/197-digital-identity-services-trust-framework-regulations-2024.md) | SL 2024/197 | 2 | 2026-05-28 | yes |
 | [Digital Instant Game Rules 2017](../secondary-legislation/pco-drafted/2017/166-digital-instant-game-rules-2017.md) | LI 2017/166 | 1 | 2017-05-31 | yes |
-| [Dilworth Trust Board Act 1946](../act/private/1946/2-dilworth-trust-board-act-1946.md) | 1946 No 2 | 1 | 1946-10-10 | yes |
+| [Dilworth Trust Board Act 1946](../act/private/1946/2-dilworth-trust-board-act-1946.md) | 1946 No 2 | 2 | 1946-10-10 | yes |
 | [Dilworth Trustees Act 1902](../act/local/1902/14-dilworth-trustees-act-1902.md) | 1902 No 14 | 2 | 2007-09-03 | yes |
 | [Dilworth Trustees Act 1902 Amendment Act 1905](../act/local/1905/19-dilworth-trustees-act-1902-amendment-act-1905.md) | 1905 No 19 | 1 | 1905-09-29 |  |
-| [Dilworth Trustees Act 1967](../act/private/1967/2-dilworth-trustees-act-1967.md) | 1967 No 2 | 1 | 1980-04-01 | yes |
+| [Dilworth Trustees Act 1967](../act/private/1967/2-dilworth-trustees-act-1967.md) | 1967 No 2 | 2 | 1980-04-01 | yes |
 | [Dilworth Trustees Acts Amendment Act 1912](../act/local/1912/9-dilworth-trustees-acts-amendment-act-1912.md) | 1912 No 9 | 1 | 1912-10-26 |  |
 | [Dilworth Trustees Empowering Act 1983](../act/private/1983/3-dilworth-trustees-empowering-act-1983.md) | 1983 No 3 | 3 | 2020-08-01 | yes |
 | [Diplomatic Immunities](../act/public/1952/72-diplomatic-immunities.md) | 1952 No 72 | 1 | 1952-10-23 |  |
@@ -431,7 +431,7 @@
 | [Diplomatic Privileges (Commonwealth Secretariat) Order 1973](../secondary-legislation/pco-drafted/1973/99-diplomatic-privileges-commonwealth-secretariat-order-1973.md) | SR 1973/99 | 1 | 1973-04-09 | yes |
 | [Diplomatic Privileges (CTBTO PrepCom) Amendment Order 2009](../secondary-legislation/pco-drafted/2009/330-diplomatic-privileges-ctbto-prepcom-amendment-order-2009.md) | SR 2009/330 | 1 | 2009-10-27 | yes |
 | [Diplomatic Privileges (CTBTO PrepCom) Order 2000](../secondary-legislation/pco-drafted/2000/247-diplomatic-privileges-ctbto-prepcom-order-2000.md) | SR 2000/247 | 2 | 2009-11-26 | yes |
-| [Diplomatic Privileges (Customs Co-operation Council) Order 1963](../secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) | SR 1963/69 | 1 | 2009-11-26 |  |
+| [Diplomatic Privileges (Customs Co-operation Council) Order 1963](../secondary-legislation/pco-drafted/1963/69-diplomatic-privileges-customs-co-operation-council-order-1963.md) | SR 1963/69 | 2 | 2009-11-26 |  |
 | [Diplomatic Privileges (Customs Co-operation Council) Order 2009](../secondary-legislation/pco-drafted/2009/329-diplomatic-privileges-customs-co-operation-council-order-2009.md) | SR 2009/329 | 1 | 2009-10-27 | yes |
 | [Diplomatic Privileges (EC) Order 2004](../secondary-legislation/pco-drafted/2004/56-diplomatic-privileges-ec-order-2004.md) | SR 2004/56 | 2 | 2010-11-29 | yes |
 | [Diplomatic Privileges (European Bank for Reconstruction and Development) Order 1991](../secondary-legislation/pco-drafted/1991/148-diplomatic-privileges-european-bank-for-reconstruction-and-development-order.md) | SR 1991/148 | 1 | 1991-08-16 | yes |
@@ -456,7 +456,7 @@
 | [Diplomatic Privileges (OIV) Order 2003](../secondary-legislation/pco-drafted/2003/368-diplomatic-privileges-oiv-order-2003.md) | SR 2003/368 | 1 | 2003-12-19 | yes |
 | [Diplomatic Privileges (Pacific Community) Order 1959](../secondary-legislation/pco-drafted/1959/56-diplomatic-privileges-pacific-community-order-1959.md) | SR 1959/56 | 1 | 1976-12-09 | yes |
 | [Diplomatic Privileges (Pacific Islands Forum Secretariat) Order 2007](../secondary-legislation/pco-drafted/2007/317-diplomatic-privileges-pacific-islands-forum-secretariat-order-2007.md) | SR 2007/317 | 1 | 2007-10-18 | yes |
-| [Diplomatic Privileges (South Pacific Forum Secretariat) Order 1996](../secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) | SR 1996/97 | 1 | 2007-11-15 |  |
+| [Diplomatic Privileges (South Pacific Forum Secretariat) Order 1996](../secondary-legislation/pco-drafted/1996/97-diplomatic-privileges-south-pacific-forum-secretariat-order-1996.md) | SR 1996/97 | 2 | 2007-11-15 |  |
 | [Diplomatic Privileges (SPRFMO) Order 2014](../secondary-legislation/pco-drafted/2014/121-diplomatic-privileges-sprfmo-order-2014.md) | LI 2014/121 | 1 | 2014-04-14 | yes |
 | [Diplomatic Privileges (Tuvalu Trust Fund) Order 1987](../secondary-legislation/pco-drafted/1987/168-diplomatic-privileges-tuvalu-trust-fund-order-1987.md) | SR 1987/168 | 1 | 1987-06-24 | yes |
 | [Diplomatic Privileges (UNESCO) Order 1959](../secondary-legislation/pco-drafted/1959/57-diplomatic-privileges-unesco-order-1959.md) | SR 1959/57 | 1 | 1976-12-09 | yes |
@@ -476,8 +476,8 @@
 | [Diplomatic Privileges and Immunities Amendment Act 2004](../act/public/2004/1-diplomatic-privileges-and-immunities-amendment-act-2004.md) | 2004 No 1 | 2 | 2007-09-03 | yes |
 | [Diplomatic Privileges Extension Act 1945](../act/public/1945/30-diplomatic-privileges-extension-act-1945.md) | 1945 No 30 | 1 | 1945-12-07 |  |
 | [Diplomatic Privileges Extension Act 1947](../act/public/1947/39-diplomatic-privileges-extension-act-1947.md) | 1947 No 39 | 1 | 1947-11-25 |  |
-| [Diplomatic Privileges Withdrawal Order 1976](../secondary-legislation/pco-drafted/1976/107-diplomatic-privileges-withdrawal-order-1976.md) | SR 1976/107 | 1 | 2008-11-06 |  |
-| [Direction to Require Screening Notice 2007](../secondary-legislation/pco-drafted/2007/78-direction-to-require-screening-notice-2007.md) | SR 2007/78 | 1 | 2025-04-05 |  |
+| [Diplomatic Privileges Withdrawal Order 1976](../secondary-legislation/pco-drafted/1976/107-diplomatic-privileges-withdrawal-order-1976.md) | SR 1976/107 | 2 | 2008-11-06 |  |
+| [Direction to Require Screening Notice 2007](../secondary-legislation/pco-drafted/2007/78-direction-to-require-screening-notice-2007.md) | SR 2007/78 | 2 | 2025-04-05 |  |
 | [Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008](../act/public/2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md) | 2008 No 64 | 2 | 2017-03-01 | yes |
 | [Disability Support Services Act 2026](../act/public/2026/55-disability-support-services-act-2026.md) | 2026 No 55 | 2 | 2026-09-03 | yes |
 | [Disabled Persons Community Welfare Act 1975](../act/public/1975/122-disabled-persons-community-welfare-act-1975.md) | 1975 No 122 | 8 | 2026-07-10 | yes |
@@ -491,7 +491,7 @@
 | [Disabled Persons Community Welfare Amendment Act 1997](../act/public/1997/69-disabled-persons-community-welfare-amendment-act-1997.md) | 1997 No 69 | 2 | 2007-09-03 | yes |
 | [Disabled Persons Employment Promotion Act 1960](../act/public/1960/42-disabled-persons-employment-promotion-act-1960.md) | 1960 No 42 | 1 | 1960-10-21 |  |
 | [Disabled Persons Employment Promotion Amendment Act 1985](../act/public/1985/13-disabled-persons-employment-promotion-amendment-act-1985.md) | 1985 No 13 | 1 | 1985-03-08 |  |
-| [Disabled Persons Employment Promotion Order 2002](../secondary-legislation/pco-drafted/2002/332-disabled-persons-employment-promotion-order-2002.md) | SR 2002/332 | 1 | 2008-11-06 |  |
+| [Disabled Persons Employment Promotion Order 2002](../secondary-legislation/pco-drafted/2002/332-disabled-persons-employment-promotion-order-2002.md) | SR 2002/332 | 2 | 2008-11-06 |  |
 | [Disabled Persons Employment Promotion Repeal Act 2007](../act/public/2007/11-disabled-persons-employment-promotion-repeal-act-2007.md) | 2007 No 11 | 2 | 2008-04-01 | yes |
 | [Disabled Soldiers' Civil Re-establishment Act 1930](../act/public/1930/38-disabled-soldiers-civil-re-establishment-act-1930.md) | 1930 No 38 | 1 | 1930-10-25 |  |
 | [Discharged Soldiers Settlement Act 1915](../act/public/1915/45-discharged-soldiers-settlement-act-1915.md) | 1915 No 45 | 1 | 1915-10-11 |  |
@@ -521,8 +521,8 @@
 | [Disputes Tribunal Rules 1989](../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md) | SR 1989/34 | 15 | 2026-07-10 | yes |
 | [Disputes Tribunals (Fees) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/212-disputes-tribunals-fees-amendment-rules-2013.md) | SR 2013/212 | 1 | 2013-05-20 | yes |
 | [Disputes Tribunals (Prescribed Rate Of Interest) Order 2002](../secondary-legislation/pco-drafted/2002/174-disputes-tribunals-prescribed-rate-of-interest-order-2002.md) | SR 2002/174 | 1 | 2008-07-01 |  |
-| [Disputes Tribunals (Prescribed Rate of Interest) Order 2008](../secondary-legislation/pco-drafted/2008/143-disputes-tribunals-prescribed-rate-of-interest-order-2008.md) | SR 2008/143 | 1 | 2011-07-01 |  |
-| [Disputes Tribunals (Prescribed Rate of Interest) Order 2011](../secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md) | SR 2011/175 | 1 | 2018-01-01 |  |
+| [Disputes Tribunals (Prescribed Rate of Interest) Order 2008](../secondary-legislation/pco-drafted/2008/143-disputes-tribunals-prescribed-rate-of-interest-order-2008.md) | SR 2008/143 | 2 | 2011-07-01 |  |
+| [Disputes Tribunals (Prescribed Rate of Interest) Order 2011](../secondary-legislation/pco-drafted/2011/175-disputes-tribunals-prescribed-rate-of-interest-order-2011.md) | SR 2011/175 | 2 | 2018-01-01 |  |
 | [Disputes Tribunals Amendment Act 1995](../act/public/1995/8-disputes-tribunals-amendment-act-1995.md) | 1995 No 8 | 1 | 1995-03-30 |  |
 | [Disputes Tribunals Amendment Act 1998](../act/public/1998/84-disputes-tribunals-amendment-act-1998.md) | 1998 No 84 | 1 | 1998-07-02 |  |
 | [Disputes Tribunals Amendment Act 1999](../act/public/1999/3-disputes-tribunals-amendment-act-1999.md) | 1999 No 3 | 2 | 2007-09-03 | yes |
@@ -565,16 +565,16 @@
 | [Distillation Prohibition Ordinance Amendment Act 1865](../act/public/1865/38-distillation-prohibition-ordinance-amendment-act-1865.md) | 1865 No 38 | 1 | 1865-10-30 |  |
 | [Distillation Prohibition Ordinance Amendment Act 1866](../act/public/1866/72-distillation-prohibition-ordinance-amendment-act-1866.md) | 1866 No 72 | 1 | 1866-10-08 |  |
 | [Distillation Repeal Act 1844](../act/public/1844/13-distillation-repeal-act-1844.md) | 1844 No 13 | 1 | 1844-07-11 |  |
-| [Distress Act 1689](../act/imperial/1689/5-distress-act-1689.md) | 1689 No 5 | 1 | 2008-01-01 |  |
+| [Distress Act 1689](../act/imperial/1689/5-distress-act-1689.md) | 1689 No 5 | 2 | 2008-01-01 |  |
 | [Distress Act 1885](../act/public/1885/23-distress-act-1885.md) | 1885 No 23 | 1 | 1885-09-14 |  |
 | [Distress and Replevin Act 1868](../act/public/1868/25-distress-and-replevin-act-1868.md) | 1868 No 25 | 1 | 1868-10-15 |  |
-| [Distress and Replevin Act 1908](../act/public/1908/47-distress-and-replevin-act-1908.md) | 1908 No 47 | 1 | 2008-01-01 |  |
+| [Distress and Replevin Act 1908](../act/public/1908/47-distress-and-replevin-act-1908.md) | 1908 No 47 | 3 | 2008-01-01 |  |
 | [Distress and Replevin Amendment Act 1913](../act/public/1913/46-distress-and-replevin-amendment-act-1913.md) | 1913 No 46 | 1 | 1913-12-11 |  |
 | [Distress and Replevin Amendment Act 1936](../act/public/1936/13-distress-and-replevin-amendment-act-1936.md) | 1936 No 13 | 1 | 1936-06-11 |  |
 | [Distress and Replevin Amendment Act 1950](../act/public/1950/17-distress-and-replevin-amendment-act-1950.md) | 1950 No 17 | 1 | 1950-09-04 |  |
 | [Distress and Replevin Amendment Act 1967](../act/public/1967/69-distress-and-replevin-amendment-act-1967.md) | 1967 No 69 | 1 | 1967-11-23 |  |
-| [Distress and Replevin Amendment Act 2004](../act/public/2004/26-distress-and-replevin-amendment-act-2004.md) | 2004 No 26 | 1 | 2008-01-01 |  |
-| [Distress For Rent Act 1737](../act/imperial/1737/19-distress-for-rent-act-1737.md) | 1737 No 19 | 1 | 2008-01-01 |  |
+| [Distress and Replevin Amendment Act 2004](../act/public/2004/26-distress-and-replevin-amendment-act-2004.md) | 2004 No 26 | 3 | 2008-01-01 |  |
+| [Distress For Rent Act 1737](../act/imperial/1737/19-distress-for-rent-act-1737.md) | 1737 No 19 | 2 | 2008-01-01 |  |
 | [District Court (Access to Court Documents) Amendment Rules 2024](../secondary-legislation/pco-drafted/2024/139-district-court-access-to-court-documents-amendment-rules-2024.md) | SL 2024/139 | 1 | 2024-07-29 | yes |
 | [District Court (Access to Court Documents) Rules 2017](../secondary-legislation/pco-drafted/2017/186-district-court-access-to-court-documents-rules-2017.md) | LI 2017/186 | 3 | 2024-09-01 | yes |
 | [District Court (Contempt of Court) Amendment Rules 2020](../secondary-legislation/pco-drafted/2020/123-district-court-contempt-of-court-amendment-rules-2020.md) | LI 2020/123 | 1 | 2020-06-22 | yes |
@@ -592,95 +592,95 @@
 | [District Court Amendment Rules 2025](../secondary-legislation/pco-drafted/2025/147-district-court-amendment-rules-2025.md) | SL 2025/147 | 1 | 2025-07-21 | yes |
 | [District Court Amendment Rules 2026](../secondary-legislation/pco-drafted/2026/20-district-court-amendment-rules-2026.md) | SL 2026/20 | 1 | 2026-02-23 | yes |
 | [District Court Rules 2014](../secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) | LI 2014/179 | 24 | 2026-09-23 | yes |
-| [District Courts (Case Management) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) | SR 2012/406 | 1 | 2014-07-01 |  |
-| [District Courts (Categorisation of Offences) Regulations 2008](../secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) | SR 2008/211 | 1 | 2013-07-01 |  |
-| [District Courts (Civil Enforcement) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) | SR 2013/411 | 1 | 2014-07-01 |  |
-| [District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) | SR 2009/312 | 1 | 2014-07-01 |  |
-| [District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) | SR 2013/195 | 1 | 2014-07-01 |  |
-| [District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) | SR 2011/347 | 1 | 2014-07-01 |  |
-| [District Courts (District Court Judges) Amendment Act 2010](../act/public/2010/6-district-courts-district-court-judges-amendment-act-2010.md) | 2010 No 6 | 1 | 2018-01-01 |  |
-| [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) | SR 2011/286 | 1 | 2014-07-01 |  |
-| [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) | SR 2012/234 | 1 | 2014-07-01 |  |
-| [District Courts (General) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) | SR 2012/85 | 1 | 2014-07-01 |  |
-| [District Courts (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/197-district-courts-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | SR 2008/197 | 1 | 2009-11-01 |  |
-| [District Courts (Limitation Act 2010) Amendment Rules 2010](../secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) | SR 2010/395 | 1 | 2014-07-01 |  |
-| [District Courts (Prescribed Rate of Interest) Order 2002](../secondary-legislation/pco-drafted/2002/173-district-courts-prescribed-rate-of-interest-order-2002.md) | SR 2002/173 | 1 | 2008-07-01 |  |
-| [District Courts (Prescribed Rate of Interest) Order 2008](../secondary-legislation/pco-drafted/2008/144-district-courts-prescribed-rate-of-interest-order-2008.md) | SR 2008/144 | 1 | 2011-07-01 |  |
-| [District Courts (Prescribed Rate of Interest) Order 2011](../secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md) | SR 2011/176 | 1 | 2018-01-01 |  |
-| [District Courts (Property Law Act 2007) Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/387-district-courts-property-law-act-2007-amendment-rules-2007.md) | SR 2007/387 | 1 | 2009-11-01 |  |
-| [District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | SR 2013/352 | 1 | 2014-07-01 |  |
+| [District Courts (Case Management) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/406-district-courts-case-management-amendment-rules-2012.md) | SR 2012/406 | 2 | 2014-07-01 |  |
+| [District Courts (Categorisation of Offences) Regulations 2008](../secondary-legislation/pco-drafted/2008/211-district-courts-categorisation-of-offences-regulations-2008.md) | SR 2008/211 | 2 | 2013-07-01 |  |
+| [District Courts (Civil Enforcement) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/411-district-courts-civil-enforcement-amendment-rules-2013.md) | SR 2013/411 | 2 | 2014-07-01 |  |
+| [District Courts (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/312-district-courts-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md) | SR 2009/312 | 2 | 2014-07-01 |  |
+| [District Courts (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/195-district-courts-cultural-property-protection-in-armed-conflict-act-2012.md) | SR 2013/195 | 2 | 2014-07-01 |  |
+| [District Courts (Discovery, Inspection, and Interrogatories) Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/347-district-courts-discovery-inspection-and-interrogatories-amendment-rules-2011.md) | SR 2011/347 | 2 | 2014-07-01 |  |
+| [District Courts (District Court Judges) Amendment Act 2010](../act/public/2010/6-district-courts-district-court-judges-amendment-act-2010.md) | 2010 No 6 | 2 | 2018-01-01 |  |
+| [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/286-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) | SR 2011/286 | 2 | 2014-07-01 |  |
+| [District Courts (Financial Markets Authority Form of Search Warrant) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/234-district-courts-financial-markets-authority-form-of-search-warrant-amendment.md) | SR 2012/234 | 2 | 2014-07-01 |  |
+| [District Courts (General) Amendment Rules 2012](../secondary-legislation/pco-drafted/2012/85-district-courts-general-amendment-rules-2012.md) | SR 2012/85 | 2 | 2014-07-01 |  |
+| [District Courts (Lawyers and Conveyancers Act 2006) Amendment Rules 2008](../secondary-legislation/pco-drafted/2008/197-district-courts-lawyers-and-conveyancers-act-2006-amendment-rules-2008.md) | SR 2008/197 | 2 | 2009-11-01 |  |
+| [District Courts (Limitation Act 2010) Amendment Rules 2010](../secondary-legislation/pco-drafted/2010/395-district-courts-limitation-act-2010-amendment-rules-2010.md) | SR 2010/395 | 2 | 2014-07-01 |  |
+| [District Courts (Prescribed Rate of Interest) Order 2002](../secondary-legislation/pco-drafted/2002/173-district-courts-prescribed-rate-of-interest-order-2002.md) | SR 2002/173 | 2 | 2008-07-01 |  |
+| [District Courts (Prescribed Rate of Interest) Order 2008](../secondary-legislation/pco-drafted/2008/144-district-courts-prescribed-rate-of-interest-order-2008.md) | SR 2008/144 | 2 | 2011-07-01 |  |
+| [District Courts (Prescribed Rate of Interest) Order 2011](../secondary-legislation/pco-drafted/2011/176-district-courts-prescribed-rate-of-interest-order-2011.md) | SR 2011/176 | 2 | 2018-01-01 |  |
+| [District Courts (Property Law Act 2007) Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/387-district-courts-property-law-act-2007-amendment-rules-2007.md) | SR 2007/387 | 2 | 2009-11-01 |  |
+| [District Courts (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013](../secondary-legislation/pco-drafted/2013/352-district-courts-trans-tasman-proceedings-act-2010-amendment-rules-2013.md) | SR 2013/352 | 2 | 2014-07-01 |  |
 | [District Courts Abolition Act 1925](../act/public/1925/19-district-courts-abolition-act-1925.md) | 1925 No 19 | 1 | 1925-09-29 |  |
 | [District Courts Act 1858](../act/public/1858/30-district-courts-act-1858.md) | 1858 No 30 | 1 | 1858-07-16 |  |
 | [District Courts Act 1858 Amendment Act 1879](../act/public/1879/14-district-courts-act-1858-amendment-act-1879.md) | 1879 No 14 | 1 | 1879-12-19 |  |
 | [District Courts Act 1880](../act/public/1880/33-district-courts-act-1880.md) | 1880 No 33 | 1 | 1880-08-27 |  |
 | [District Courts Act 1908](../act/public/1908/48-district-courts-act-1908.md) | 1908 No 48 | 1 | 1908-08-04 |  |
-| [District Courts Act 1947](../act/public/1947/16-district-courts-act-1947.md) | 1947 No 16 | 1 | 2018-01-01 |  |
+| [District Courts Act 1947](../act/public/1947/16-magistrates-courts-act-1947.md) | 1947 No 16 | 29 | 2018-01-01 |  |
 | [District Courts Act Amendment Act 1865](../act/public/1865/4-district-courts-act-amendment-act-1865.md) | 1865 No 4 | 1 | 1865-09-26 |  |
 | [District Courts Act Commencement Order 1948](../secondary-legislation/pco-drafted/1948/196-district-courts-act-commencement-order-1948.md) | SR 1948/196 | 1 | 2007-09-03 | yes |
-| [District Courts Amendment Act (No 2) 1982](../act/public/1982/130-district-courts-amendment-act-no-2-1982.md) | 1982 No 130 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 2) 1982](../act/public/1982/130-district-courts-amendment-act-no-2-1982.md) | 1982 No 130 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act (No 2) 1994](../act/public/1994/147-district-courts-amendment-act-no-2-1994.md) | 1994 No 147 | 1 | 1994-12-15 |  |
-| [District Courts Amendment Act (No 2) 1999](../act/public/1999/89-district-courts-amendment-act-no-2-1999.md) | 1999 No 89 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act (No 2) 2008](../act/public/2008/39-district-courts-amendment-act-no-2-2008.md) | 2008 No 39 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act (No 2) 2011](../act/public/2011/88-district-courts-amendment-act-no-2-2011.md) | 2011 No 88 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act (No 2) 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/164-district-courts-amendment-act-no-2-2011-commencement-order-2013.md) | SR 2013/164 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act (No 3) 1985](../act/public/1985/137-district-courts-amendment-act-no-3-1985.md) | 1985 No 137 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 2) 1999](../act/public/1999/89-district-courts-amendment-act-no-2-1999.md) | 1999 No 89 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 2) 2008](../act/public/2008/39-district-courts-amendment-act-no-2-2008.md) | 2008 No 39 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 2) 2011](../act/public/2011/88-district-courts-amendment-act-no-2-2011.md) | 2011 No 88 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 2) 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/164-district-courts-amendment-act-no-2-2011-commencement-order-2013.md) | SR 2013/164 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act (No 3) 1985](../act/public/1985/137-district-courts-amendment-act-no-3-1985.md) | 1985 No 137 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act (No 3) 1992](../act/public/1992/138-district-courts-amendment-act-no-3-1992.md) | 1992 No 138 | 1 | 1992-12-18 |  |
 | [District Courts Amendment Act (No. 2) 1985](../act/public/1985/84-district-courts-amendment-act-no-2-1985.md) | 1985 No 84 | 1 | 1985-06-11 |  |
 | [District Courts Amendment Act (No. 2) 1991](../act/public/1991/107-district-courts-amendment-act-no-2-1991.md) | 1991 No 107 | 1 | 1991-10-21 |  |
 | [District Courts Amendment Act (No. 2) 1992](../act/public/1992/53-district-courts-amendment-act-no-2-1992.md) | 1992 No 53 | 1 | 1992-06-16 |  |
-| [District Courts Amendment Act 1950](../act/public/1950/25-district-courts-amendment-act-1950.md) | 1950 No 25 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 1979](../act/public/1979/125-district-courts-amendment-act-1979.md) | 1979 No 125 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act 1950](../act/public/1950/25-magistrates-courts-amendment-act-1950.md) | 1950 No 25 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 1979](../act/public/1979/125-district-courts-amendment-act-1979.md) | 1979 No 125 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act 1980](../act/public/1980/83-district-courts-amendment-act-1980.md) | 1980 No 83 | 1 | 1981-01-13 |  |
-| [District Courts Amendment Act 1981](../act/public/1981/21-district-courts-amendment-act-1981.md) | 1981 No 21 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 1982](../act/public/1982/5-district-courts-amendment-act-1982.md) | 1982 No 5 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act 1981](../act/public/1981/21-district-courts-amendment-act-1981.md) | 1981 No 21 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 1982](../act/public/1982/5-district-courts-amendment-act-1982.md) | 1982 No 5 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act 1983](../act/public/1983/49-district-courts-amendment-act-1983.md) | 1983 No 49 | 1 | 1983-12-06 |  |
 | [District Courts Amendment Act 1985](../act/public/1985/14-district-courts-amendment-act-1985.md) | 1985 No 14 | 1 | 1985-03-08 |  |
 | [District Courts Amendment Act 1986](../act/public/1986/84-district-courts-amendment-act-1986.md) | 1986 No 84 | 1 | 1986-11-06 |  |
 | [District Courts Amendment Act 1987](../act/public/1987/26-district-courts-amendment-act-1987.md) | 1987 No 26 | 1 | 1987-03-30 |  |
 | [District Courts Amendment Act 1988](../act/public/1988/183-district-courts-amendment-act-1988.md) | 1988 No 183 | 1 | 1988-12-15 |  |
 | [District Courts Amendment Act 1989](../act/public/1989/107-district-courts-amendment-act-1989.md) | 1989 No 107 | 1 | 1989-11-13 |  |
-| [District Courts Amendment Act 1991](../act/public/1991/61-district-courts-amendment-act-1991.md) | 1991 No 61 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 1992](../act/public/1992/17-district-courts-amendment-act-1992.md) | 1992 No 17 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act 1991](../act/public/1991/61-district-courts-amendment-act-1991.md) | 1991 No 61 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 1992](../act/public/1992/17-district-courts-amendment-act-1992.md) | 1992 No 17 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act 1994](../act/public/1994/29-district-courts-amendment-act-1994.md) | 1994 No 29 | 1 | 1994-07-01 |  |
-| [District Courts Amendment Act 1995](../act/public/1995/65-district-courts-amendment-act-1995.md) | 1995 No 65 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act 1995](../act/public/1995/65-district-courts-amendment-act-1995.md) | 1995 No 65 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act 1996](../act/public/1996/119-district-courts-amendment-act-1996.md) | 1996 No 119 | 1 | 1996-09-02 |  |
-| [District Courts Amendment Act 1998](../act/public/1998/76-district-courts-amendment-act-1998.md) | 1998 No 76 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 1999](../act/public/1999/4-district-courts-amendment-act-1999.md) | 1999 No 4 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2001](../act/public/2001/82-district-courts-amendment-act-2001.md) | 2001 No 82 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2002](../act/public/2002/63-district-courts-amendment-act-2002.md) | 2002 No 63 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2003](../act/public/2003/70-district-courts-amendment-act-2003.md) | 2003 No 70 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2004](../act/public/2004/42-district-courts-amendment-act-2004.md) | 2004 No 42 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2005](../act/public/2005/101-district-courts-amendment-act-2005.md) | 2005 No 101 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2006](../act/public/2006/8-district-courts-amendment-act-2006.md) | 2006 No 8 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2007](../act/public/2007/1-district-courts-amendment-act-2007.md) | 2007 No 1 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2008](../act/public/2008/10-district-courts-amendment-act-2008.md) | 2008 No 10 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2011](../act/public/2011/30-district-courts-amendment-act-2011.md) | 2011 No 30 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) | SR 2011/386 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) | SR 2013/410 | 1 | 2018-01-01 |  |
-| [District Courts Amendment Act 2013](../act/public/2013/114-district-courts-amendment-act-2013.md) | 2013 No 114 | 1 | 2018-01-01 |  |
+| [District Courts Amendment Act 1998](../act/public/1998/76-district-courts-amendment-act-1998.md) | 1998 No 76 | 4 | 2018-01-01 |  |
+| [District Courts Amendment Act 1999](../act/public/1999/4-district-courts-amendment-act-1999.md) | 1999 No 4 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2001](../act/public/2001/82-district-courts-amendment-act-2001.md) | 2001 No 82 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2002](../act/public/2002/63-district-courts-amendment-act-2002.md) | 2002 No 63 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2003](../act/public/2003/70-district-courts-amendment-act-2003.md) | 2003 No 70 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2004](../act/public/2004/42-district-courts-amendment-act-2004.md) | 2004 No 42 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2005](../act/public/2005/101-district-courts-amendment-act-2005.md) | 2005 No 101 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2006](../act/public/2006/8-district-courts-amendment-act-2006.md) | 2006 No 8 | 3 | 2018-01-01 |  |
+| [District Courts Amendment Act 2007](../act/public/2007/1-district-courts-amendment-act-2007.md) | 2007 No 1 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act 2008](../act/public/2008/10-district-courts-amendment-act-2008.md) | 2008 No 10 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act 2011](../act/public/2011/30-district-courts-amendment-act-2011.md) | 2011 No 30 | 6 | 2018-01-01 |  |
+| [District Courts Amendment Act 2011 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/386-district-courts-amendment-act-2011-commencement-order-2011.md) | SR 2011/386 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act 2011 Commencement Order 2013](../secondary-legislation/pco-drafted/2013/410-district-courts-amendment-act-2011-commencement-order-2013.md) | SR 2013/410 | 2 | 2018-01-01 |  |
+| [District Courts Amendment Act 2013](../act/public/2013/114-district-courts-amendment-act-2013.md) | 2013 No 114 | 3 | 2018-01-01 |  |
 | [District Courts Amendment Act Commencement Order 1988](../secondary-legislation/pco-drafted/1988/276-district-courts-amendment-act-commencement-order-1988.md) | SR 1988/276 | 1 | 2007-09-03 | yes |
 | [District Courts Amendment Act Commencement Order 1992](../secondary-legislation/pco-drafted/1992/164-district-courts-amendment-act-commencement-order-1992.md) | SR 1992/164 | 1 | 2007-09-03 | yes |
 | [District Courts Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/3-district-courts-amendment-act-commencement-order-1996.md) | SR 1996/3 | 1 | 2007-09-03 | yes |
 | [District Courts Amendment Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/281-district-courts-amendment-act-commencement-order-2003.md) | SR 2003/281 | 1 | 2007-09-03 | yes |
-| [District Courts Amendment Rules (No 2) 1998](../secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) | SR 1998/73 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2000](../secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) | SR 2000/282 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2001](../secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) | SR 2001/381 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2002](../secondary-legislation/pco-drafted/2002/184-district-courts-amendment-rules-no-2-2002.md) | SR 2002/184 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2004](../secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) | SR 2004/467 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2005](../secondary-legislation/pco-drafted/2005/149-district-courts-amendment-rules-no-2-2005.md) | SR 2005/149 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 2) 2007](../secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) | SR 2007/383 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 3) 2002](../secondary-legislation/pco-drafted/2002/394-district-courts-amendment-rules-no-3-2002.md) | SR 2002/394 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules (No 4) 2002](../secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) | SR 2002/411 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 1998](../secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) | SR 1998/63 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2000](../secondary-legislation/pco-drafted/2000/184-district-courts-amendment-rules-2000.md) | SR 2000/184 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2001](../secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) | SR 2001/221 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/133-district-courts-amendment-rules-2002.md) | SR 2002/133 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2004](../secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) | SR 2004/321 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2005](../secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) | SR 2005/119 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2006](../secondary-legislation/pco-drafted/2006/97-district-courts-amendment-rules-2006.md) | SR 2006/97 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) | SR 2007/205 | 1 | 2009-11-01 |  |
-| [District Courts Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) | SR 2009/359 | 1 | 2014-07-01 |  |
-| [District Courts Amendment Rules 2010](../secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) | SR 2010/89 | 1 | 2014-07-01 |  |
+| [District Courts Amendment Rules (No 2) 1998](../secondary-legislation/pco-drafted/1998/73-district-courts-amendment-rules-no-2-1998.md) | SR 1998/73 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2000](../secondary-legislation/pco-drafted/2000/282-district-courts-amendment-rules-no-2-2000.md) | SR 2000/282 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2001](../secondary-legislation/pco-drafted/2001/381-district-courts-amendment-rules-no-2-2001.md) | SR 2001/381 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2002](../secondary-legislation/pco-drafted/2002/184-district-courts-amendment-rules-no-2-2002.md) | SR 2002/184 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2004](../secondary-legislation/pco-drafted/2004/467-district-courts-amendment-rules-no-2-2004.md) | SR 2004/467 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2005](../secondary-legislation/pco-drafted/2005/149-district-courts-amendment-rules-no-2-2005.md) | SR 2005/149 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 2) 2007](../secondary-legislation/pco-drafted/2007/383-district-courts-amendment-rules-no-2-2007.md) | SR 2007/383 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 3) 2002](../secondary-legislation/pco-drafted/2002/394-district-courts-amendment-rules-no-3-2002.md) | SR 2002/394 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules (No 4) 2002](../secondary-legislation/pco-drafted/2002/411-district-courts-amendment-rules-no-4-2002.md) | SR 2002/411 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 1998](../secondary-legislation/pco-drafted/1998/63-district-courts-amendment-rules-1998.md) | SR 1998/63 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2000](../secondary-legislation/pco-drafted/2000/184-district-courts-amendment-rules-2000.md) | SR 2000/184 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2001](../secondary-legislation/pco-drafted/2001/221-district-courts-amendment-rules-2001.md) | SR 2001/221 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/133-district-courts-amendment-rules-2002.md) | SR 2002/133 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2004](../secondary-legislation/pco-drafted/2004/321-district-courts-amendment-rules-2004.md) | SR 2004/321 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2005](../secondary-legislation/pco-drafted/2005/119-district-courts-amendment-rules-2005.md) | SR 2005/119 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2006](../secondary-legislation/pco-drafted/2006/97-district-courts-amendment-rules-2006.md) | SR 2006/97 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2007](../secondary-legislation/pco-drafted/2007/205-district-courts-amendment-rules-2007.md) | SR 2007/205 | 2 | 2009-11-01 |  |
+| [District Courts Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/359-district-courts-amendment-rules-2009.md) | SR 2009/359 | 2 | 2014-07-01 |  |
+| [District Courts Amendment Rules 2010](../secondary-legislation/pco-drafted/2010/89-district-courts-amendment-rules-2010.md) | SR 2010/89 | 2 | 2014-07-01 |  |
 | [District Courts Amendment Rules 2014](../secondary-legislation/pco-drafted/2014/347-district-courts-amendment-rules-2014.md) | LI 2014/347 | 1 | 2014-11-17 | yes |
 | [District Courts Amendment Rules 2015](../secondary-legislation/pco-drafted/2015/103-district-courts-amendment-rules-2015.md) | LI 2015/103 | 1 | 2015-05-25 | yes |
 | [District Courts and High Court (Criminal Fees) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/412-district-courts-and-high-court-criminal-fees-amendment-regulations-2013.md) | SR 2013/412 | 1 | 2013-09-30 | yes |
@@ -689,16 +689,16 @@
 | [District Courts and High Court (Criminal Fees) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/101-district-courts-and-high-court-criminal-fees-amendment-regulations-2026.md) | SL 2026/101 | 1 | 2026-05-18 | yes |
 | [District Courts and High Court (Criminal Fees) Regulations 2013](../secondary-legislation/pco-drafted/2013/180-district-courts-and-high-court-criminal-fees-regulations-2013.md) | SR 2013/180 | 5 | 2026-07-01 | yes |
 | [District Courts Criminal Jurisdiction Extension Act 1870](../act/public/1870/12-district-courts-criminal-jurisdiction-extension-act-1870.md) | 1870 No 12 | 1 | 1870-07-25 |  |
-| [District Courts Fees (Property Law Act 2007) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/388-district-courts-fees-property-law-act-2007-amendment-regulations-2007.md) | SR 2007/388 | 1 | 2009-11-20 |  |
+| [District Courts Fees (Property Law Act 2007) Amendment Regulations 2007](../secondary-legislation/pco-drafted/2007/388-district-courts-fees-property-law-act-2007-amendment-regulations-2007.md) | SR 2007/388 | 2 | 2009-11-20 |  |
 | [District Courts Fees (Trans-Tasman Proceedings Act 2010—Australian Judgments) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/348-district-courts-fees-trans-tasman-proceedings-act-2010australian-judgments.md) | SR 2013/348 | 1 | 2013-09-02 | yes |
-| [District Courts Fees Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/293-district-courts-fees-amendment-regulations-no-2-2001.md) | SR 2001/293 | 1 | 2009-11-20 |  |
-| [District Courts Fees Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/189-district-courts-fees-amendment-regulations-no-2-2004.md) | SR 2004/189 | 1 | 2009-11-20 |  |
+| [District Courts Fees Amendment Regulations (No 2) 2001](../secondary-legislation/pco-drafted/2001/293-district-courts-fees-amendment-regulations-no-2-2001.md) | SR 2001/293 | 2 | 2009-11-20 |  |
+| [District Courts Fees Amendment Regulations (No 2) 2004](../secondary-legislation/pco-drafted/2004/189-district-courts-fees-amendment-regulations-no-2-2004.md) | SR 2004/189 | 2 | 2009-11-20 |  |
 | [District Courts Fees Amendment Regulations (No 2) 2012](../secondary-legislation/pco-drafted/2012/407-district-courts-fees-amendment-regulations-no-2-2012.md) | SR 2012/407 | 1 | 2012-12-10 | yes |
 | [District Courts Fees Amendment Regulations (No 2) 2013](../secondary-legislation/pco-drafted/2013/387-district-courts-fees-amendment-regulations-no-2-2013.md) | SR 2013/387 | 1 | 2013-09-09 | yes |
 | [District Courts Fees Amendment Regulations (No 2) 2014](../secondary-legislation/pco-drafted/2014/221-district-courts-fees-amendment-regulations-no-2-2014.md) | LI 2014/221 | 1 | 2014-07-03 | yes |
-| [District Courts Fees Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) | SR 2001/311 | 1 | 2009-11-20 |  |
+| [District Courts Fees Amendment Regulations (No 3) 2001](../secondary-legislation/pco-drafted/2001/311-district-courts-fees-amendment-regulations-no-3-2001.md) | SR 2001/311 | 2 | 2009-11-20 |  |
 | [District Courts Fees Amendment Regulations (No 3) 2014](../secondary-legislation/pco-drafted/2014/346-district-courts-fees-amendment-regulations-no-3-2014.md) | LI 2014/346 | 1 | 2014-11-17 | yes |
-| [District Courts Fees Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) | SR 2004/164 | 1 | 2009-11-20 |  |
+| [District Courts Fees Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/164-district-courts-fees-amendment-regulations-2004.md) | SR 2004/164 | 2 | 2009-11-20 |  |
 | [District Courts Fees Amendment Regulations 2011](../secondary-legislation/pco-drafted/2011/160-district-courts-fees-amendment-regulations-2011.md) | SR 2011/160 | 1 | 2011-05-23 | yes |
 | [District Courts Fees Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/84-district-courts-fees-amendment-regulations-2012.md) | SR 2012/84 | 1 | 2012-05-14 | yes |
 | [District Courts Fees Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/213-district-courts-fees-amendment-regulations-2013.md) | SR 2013/213 | 2 | 2014-04-14 | yes |
@@ -707,16 +707,16 @@
 | [District Courts Fees Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/93-district-courts-fees-amendment-regulations-2024.md) | SL 2024/93 | 1 | 2024-05-27 | yes |
 | [District Courts Fees Amendment Regulations 2025](../secondary-legislation/pco-drafted/2025/99-district-courts-fees-amendment-regulations-2025.md) | SL 2025/99 | 1 | 2025-05-19 | yes |
 | [District Courts Fees Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/102-district-courts-fees-amendment-regulations-2026.md) | SL 2026/102 | 1 | 2026-05-18 | yes |
-| [District Courts Fees Regulations 2001](../secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) | SR 2001/106 | 1 | 2009-11-20 |  |
+| [District Courts Fees Regulations 2001](../secondary-legislation/pco-drafted/2001/106-district-courts-fees-regulations-2001.md) | SR 2001/106 | 3 | 2009-11-20 |  |
 | [District Courts Fees Regulations 2009](../secondary-legislation/pco-drafted/2009/318-district-courts-fees-regulations-2009.md) | SR 2009/318 | 19 | 2026-07-01 | yes |
 | [District Courts Jurisdiction Extension Act 1866](../act/public/1866/5-district-courts-jurisdiction-extension-act-1866.md) | 1866 No 5 | 1 | 1866-09-01 |  |
 | [District Courts Jurisdiction Extension Act 1893](../act/public/1893/28-district-courts-jurisdiction-extension-act-1893.md) | 1893 No 28 | 1 | 1893-09-27 |  |
 | [District Courts Proceedings Validation Act 1879](../act/public/1879/13-district-courts-proceedings-validation-act-1879.md) | 1879 No 13 | 1 | 1879-12-04 |  |
-| [District Courts Rules 1992](../secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) | SR 1992/109 | 1 | 2009-11-01 |  |
-| [District Courts Rules 2009](../secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) | SR 2009/257 | 1 | 2014-07-01 |  |
+| [District Courts Rules 1992](../secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) | SR 1992/109 | 5 | 2009-11-01 |  |
+| [District Courts Rules 2009](../secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) | SR 2009/257 | 15 | 2014-07-01 |  |
 | [District Grand Lodge of English Freemasons of Auckland Trustees Act 1935](../act/private/1935/4-district-grand-lodge-of-english-freemasons-of-auckland-trustees-act-1935.md) | 1935 No 4 | 1 | 1935-10-25 |  |
 | [District Grand Lodges and District Grand Royal Arch Chapters of English Freemasons of New Zealand Trustees Act 1976](../act/private/1976/1-district-grand-lodges-and-district-grand-royal-arch-chapters-of-english.md) | 1976 No 1 | 3 | 2018-11-12 | yes |
-| [District Law Practitioners Disciplinary Tribunals Rules 1984](../secondary-legislation/pco-drafted/1984/223-district-law-practitioners-disciplinary-tribunals-rules-1984.md) | SR 1984/223 | 1 | 2008-08-01 |  |
+| [District Law Practitioners Disciplinary Tribunals Rules 1984](../secondary-legislation/pco-drafted/1984/223-district-law-practitioners-disciplinary-tribunals-rules-1984.md) | SR 1984/223 | 2 | 2008-08-01 |  |
 | [District Law Societies Act 1878](../act/public/1878/36-district-law-societies-act-1878.md) | 1878 No 36 | 1 | 1878-11-01 |  |
 | [District Law Societies Act Amendment Act 1879](../act/public/1879/33-district-law-societies-act-amendment-act-1879.md) | 1879 No 33 | 1 | 1879-12-19 |  |
 | [District of Palmerston North Hospital and Charitable Aid Board Empowering Act 1893](../act/local/1893/9-district-of-palmerston-north-hospital-and-charitable-aid-board-empowering-act.md) | 1893 No 9 | 1 | 1893-09-27 |  |
@@ -727,7 +727,7 @@
 | [District Railways Acts Amendment Act 1883](../act/public/1883/39-district-railways-acts-amendment-act-1883.md) | 1883 No 39 | 1 | 1883-09-08 |  |
 | [District Railways Amendment Act 1920](../act/public/1920/60-district-railways-amendment-act-1920.md) | 1920 No 60 | 1 | 1920-11-09 |  |
 | [District Railways Amendment Act 1988](../act/public/1988/58-district-railways-amendment-act-1988.md) | 1988 No 58 | 1 | 1988-03-31 |  |
-| [District Railways Purchasing Act 1885](../act/public/1885/52-district-railways-purchasing-act-1885.md) | 1885 No 52 | 1 | 2012-08-31 |  |
+| [District Railways Purchasing Act 1885](../act/public/1885/52-district-railways-purchasing-act-1885.md) | 1885 No 52 | 3 | 2012-08-31 |  |
 | [District Railways Purchasing Act 1885 Extension and Amendment Act 1886](../act/public/1886/32-district-railways-purchasing-act-1885-extension-and-amendment-act-1886.md) | 1886 No 32 | 1 | 1886-08-17 |  |
 | [Disturbed Districts Act 1869](../act/public/1869/20-disturbed-districts-act-1869.md) | 1869 No 20 | 1 | 1869-08-21 |  |
 | [Divorce and Matrimonial Causes Act 1867](../act/public/1867/94-divorce-and-matrimonial-causes-act-1867.md) | 1867 No 94 | 1 | 1867-10-10 |  |
@@ -746,8 +746,8 @@
 | [Dog Control (Certifying Organisations for Disability Assist Dogs) Order 2010](../secondary-legislation/pco-drafted/2010/432-dog-control-certifying-organisations-for-disability-assist-dogs-order-2010.md) | SR 2010/432 | 1 | 2010-11-22 | yes |
 | [Dog Control (Hearing Dogs) Amendment Act 2001](../act/public/2001/102-dog-control-hearing-dogs-amendment-act-2001.md) | 2001 No 102 | 2 | 2007-09-03 | yes |
 | [Dog Control (Microchip Transponder) Regulations 2005](../secondary-legislation/pco-drafted/2005/333-dog-control-microchip-transponder-regulations-2005.md) | SR 2005/333 | 1 | 2005-12-16 | yes |
-| [Dog Control (National Dog Control Information Database Levy) Order 2006](../secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) | SR 2006/209 | 1 | 2006-07-31 | yes |
-| [Dog Control (Perro de Presa Canario) Order 2008](../secondary-legislation/pco-drafted/2008/111-dog-control-perro-de-presa-canario-order-2008.md) | SR 2008/111 | 1 | 2009-04-21 |  |
+| [Dog Control (National Dog Control Information Database Levy) Order 2006](../secondary-legislation/pco-drafted/2006/209-dog-control-national-dog-control-information-database-levy-order-2006.md) | SR 2006/209 | 2 | 2006-07-31 | yes |
+| [Dog Control (Perro de Presa Canario) Order 2008](../secondary-legislation/pco-drafted/2008/111-dog-control-perro-de-presa-canario-order-2008.md) | SR 2008/111 | 2 | 2009-04-21 |  |
 | [Dog Control (Perro de Presa Canario) Order 2010](../secondary-legislation/pco-drafted/2010/369-dog-control-perro-de-presa-canario-order-2010.md) | SR 2010/369 | 2 | 2011-08-18 | yes |
 | [Dog Control (Perro de Presa Canario) Order 2010 Commencement Order 2011](../secondary-legislation/pco-drafted/2011/257-dog-control-perro-de-presa-canario-order-2010-commencement-order-2011.md) | SR 2011/257 | 1 | 2011-07-18 | yes |
 | [Dog Control (Prescribed Forms) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/350-dog-control-prescribed-forms-amendment-regulations-2003.md) | SR 2003/350 | 1 | 2007-09-04 | yes |
@@ -789,7 +789,7 @@
 | [Dogs Registration Amendment Act 1976](../act/public/1976/56-dogs-registration-amendment-act-1976.md) | 1976 No 56 | 1 | 1976-11-25 |  |
 | [Dogs Registration Amendment Act 1977](../act/public/1977/150-dogs-registration-amendment-act-1977.md) | 1977 No 150 | 1 | 1977-12-23 |  |
 | [Domain Boards Act 1904](../act/public/1904/4-domain-boards-act-1904.md) | 1904 No 4 | 1 | 1904-08-26 |  |
-| [Domain Boards Bylaws Notice 1957](../secondary-legislation/pco-drafted/1957/167-domain-boards-bylaws-notice-1957.md) | SR 1957/167 | 1 | 2008-11-06 |  |
+| [Domain Boards Bylaws Notice 1957](../secondary-legislation/pco-drafted/1957/167-domain-boards-bylaws-notice-1957.md) | SR 1957/167 | 2 | 2008-11-06 |  |
 | [Domestic Actions Act 1975](../act/public/1975/53-domestic-actions-act-1975.md) | 1975 No 53 | 4 | 2018-11-12 | yes |
 | [Domestic Air Travel Tax Act 1980](../act/public/1980/4-domestic-air-travel-tax-act-1980.md) | 1980 No 4 | 1 | 1980-07-04 |  |
 | [Domestic Proceedings Act 1939](../act/public/1939/13-domestic-proceedings-act-1939.md) | 1939 No 13 | 1 | 1939-09-22 |  |
@@ -808,43 +808,43 @@
 | [Domestic Protection Amendment Act 1986](../act/public/1986/85-domestic-protection-amendment-act-1986.md) | 1986 No 85 | 1 | 1986-11-06 |  |
 | [Domestic Protection Amendment Act 1987](../act/public/1987/136-domestic-protection-amendment-act-1987.md) | 1987 No 136 | 1 | 1987-07-10 |  |
 | [Domestic Protection Amendment Act 1994](../act/public/1994/30-domestic-protection-amendment-act-1994.md) | 1994 No 30 | 1 | 1994-07-01 |  |
-| [Domestic Violence (General) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/186-domestic-violence-general-amendment-regulations-2009.md) | SR 2009/186 | 1 | 2019-07-01 |  |
-| [Domestic Violence (General) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) | SR 2010/121 | 1 | 2019-07-01 |  |
-| [Domestic Violence (General) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) | LI 2014/216 | 1 | 2019-07-01 |  |
-| [Domestic Violence (Programmes) Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/365-domestic-violence-programmes-amendment-regulations-no-2-2002.md) | SR 2002/365 | 1 | 2014-10-01 |  |
-| [Domestic Violence (Programmes) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) | SR 2002/103 | 1 | 2014-10-01 |  |
-| [Domestic Violence (Programmes) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/288-domestic-violence-programmes-amendment-regulations-2008.md) | SR 2008/288 | 1 | 2014-10-01 |  |
-| [Domestic Violence (Programmes) Regulations 1996](../secondary-legislation/pco-drafted/1996/174-domestic-violence-programmes-regulations-1996.md) | SR 1996/174 | 1 | 2014-10-01 |  |
-| [Domestic Violence (Programmes) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/217-domestic-violence-programmes-regulations-revocation-order-2014.md) | LI 2014/217 | 1 | 2016-10-01 |  |
-| [Domestic Violence (Public Registers) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/191-domestic-violence-public-registers-amendment-regulations-2018.md) | LI 2018/191 | 1 | 2019-07-01 |  |
-| [Domestic Violence Act 1995](../act/public/1995/86-domestic-violence-act-1995.md) | 1995 No 86 | 1 | 2019-07-01 |  |
-| [Domestic Violence Act Commencement Amendment Order 1998](../secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) | SR 1998/426 | 1 | 2019-07-01 |  |
-| [Domestic Violence Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/142-domestic-violence-act-commencement-order-1996.md) | SR 1996/142 | 1 | 2019-07-01 |  |
-| [Domestic Violence Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) | SR 1998/343 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 1998](../act/public/1998/41-domestic-violence-amendment-act-1998.md) | 1998 No 41 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2003](../act/public/2003/71-domestic-violence-amendment-act-2003.md) | 2003 No 71 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2008](../act/public/2008/77-domestic-violence-amendment-act-2008.md) | 2008 No 77 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2008 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/80-domestic-violence-amendment-act-2008-commencement-order-2009.md) | SR 2009/80 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2009](../act/public/2009/43-domestic-violence-amendment-act-2009.md) | 2009 No 43 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2011](../act/public/2011/58-domestic-violence-amendment-act-2011.md) | 2011 No 58 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2012](../act/public/2012/10-domestic-violence-amendment-act-2012.md) | 2012 No 10 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2013](../act/public/2013/77-domestic-violence-amendment-act-2013.md) | 2013 No 77 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Act 2013 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/91-domestic-violence-amendment-act-2013-commencement-order-2014.md) | LI 2014/91 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules (No 2) 2002](../secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) | SR 2002/260 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 1997](../secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) | SR 1997/10 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) | SR 2002/185 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/189-domestic-violence-amendment-rules-2009.md) | SR 2009/189 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md) | SR 2011/348 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2014](../secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) | LI 2014/215 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2015](../secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) | LI 2015/156 | 1 | 2019-07-01 |  |
-| [Domestic Violence Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) | LI 2017/188 | 1 | 2019-07-01 |  |
-| [Domestic Violence Rules 1996](../secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) | SR 1996/148 | 1 | 2019-07-01 |  |
+| [Domestic Violence (General) Amendment Regulations 2009](../secondary-legislation/pco-drafted/2009/186-domestic-violence-general-amendment-regulations-2009.md) | SR 2009/186 | 2 | 2019-07-01 |  |
+| [Domestic Violence (General) Amendment Regulations 2010](../secondary-legislation/pco-drafted/2010/121-domestic-violence-general-amendment-regulations-2010.md) | SR 2010/121 | 2 | 2019-07-01 |  |
+| [Domestic Violence (General) Amendment Regulations 2014](../secondary-legislation/pco-drafted/2014/216-domestic-violence-general-amendment-regulations-2014.md) | LI 2014/216 | 2 | 2019-07-01 |  |
+| [Domestic Violence (Programmes) Amendment Regulations (No 2) 2002](../secondary-legislation/pco-drafted/2002/365-domestic-violence-programmes-amendment-regulations-no-2-2002.md) | SR 2002/365 | 2 | 2014-10-01 |  |
+| [Domestic Violence (Programmes) Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/103-domestic-violence-programmes-amendment-regulations-2002.md) | SR 2002/103 | 2 | 2014-10-01 |  |
+| [Domestic Violence (Programmes) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/288-domestic-violence-programmes-amendment-regulations-2008.md) | SR 2008/288 | 2 | 2014-10-01 |  |
+| [Domestic Violence (Programmes) Regulations 1996](../secondary-legislation/pco-drafted/1996/174-domestic-violence-programmes-regulations-1996.md) | SR 1996/174 | 4 | 2014-10-01 |  |
+| [Domestic Violence (Programmes) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/217-domestic-violence-programmes-regulations-revocation-order-2014.md) | LI 2014/217 | 2 | 2016-10-01 |  |
+| [Domestic Violence (Public Registers) Amendment Regulations 2018](../secondary-legislation/pco-drafted/2018/191-domestic-violence-public-registers-amendment-regulations-2018.md) | LI 2018/191 | 2 | 2019-07-01 |  |
+| [Domestic Violence Act 1995](../act/public/1995/86-domestic-violence-act-1995.md) | 1995 No 86 | 20 | 2019-07-01 |  |
+| [Domestic Violence Act Commencement Amendment Order 1998](../secondary-legislation/pco-drafted/1998/426-domestic-violence-act-commencement-amendment-order-1998.md) | SR 1998/426 | 2 | 2019-07-01 |  |
+| [Domestic Violence Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/142-domestic-violence-act-commencement-order-1996.md) | SR 1996/142 | 2 | 2019-07-01 |  |
+| [Domestic Violence Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/343-domestic-violence-act-commencement-order-1998.md) | SR 1998/343 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 1998](../act/public/1998/41-domestic-violence-amendment-act-1998.md) | 1998 No 41 | 3 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2003](../act/public/2003/71-domestic-violence-amendment-act-2003.md) | 2003 No 71 | 3 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2008](../act/public/2008/77-domestic-violence-amendment-act-2008.md) | 2008 No 77 | 3 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2008 Commencement Order 2009](../secondary-legislation/pco-drafted/2009/80-domestic-violence-amendment-act-2008-commencement-order-2009.md) | SR 2009/80 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2009](../act/public/2009/43-domestic-violence-amendment-act-2009.md) | 2009 No 43 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2011](../act/public/2011/58-domestic-violence-amendment-act-2011.md) | 2011 No 58 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2012](../act/public/2012/10-domestic-violence-amendment-act-2012.md) | 2012 No 10 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2013](../act/public/2013/77-domestic-violence-amendment-act-2013.md) | 2013 No 77 | 3 | 2019-07-01 |  |
+| [Domestic Violence Amendment Act 2013 Commencement Order 2014](../secondary-legislation/pco-drafted/2014/91-domestic-violence-amendment-act-2013-commencement-order-2014.md) | LI 2014/91 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules (No 2) 2002](../secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) | SR 2002/260 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 1997](../secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) | SR 1997/10 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2002](../secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) | SR 2002/185 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2009](../secondary-legislation/pco-drafted/2009/189-domestic-violence-amendment-rules-2009.md) | SR 2009/189 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2011](../secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md) | SR 2011/348 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2014](../secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) | LI 2014/215 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2015](../secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) | LI 2015/156 | 2 | 2019-07-01 |  |
+| [Domestic Violence Amendment Rules 2017](../secondary-legislation/pco-drafted/2017/188-domestic-violence-amendment-rules-2017.md) | LI 2017/188 | 2 | 2019-07-01 |  |
+| [Domestic Violence Rules 1996](../secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) | SR 1996/148 | 9 | 2019-07-01 |  |
 | [Domestic Violence—Victims' Protection Act 2018](../act/public/2018/21-domestic-violencevictims-protection-act-2018.md) | 2018 No 21 | 1 | 2018-07-30 | yes |
 | [Domicile Act 1877](../act/public/1877/53-domicile-act-1877.md) | 1877 No 53 | 1 | 1877-12-13 |  |
 | [Domicile Act 1976](../act/public/1976/17-domicile-act-1976.md) | 1976 No 17 | 3 | 2021-10-28 | yes |
 | [Domicile Act Commencement Order 1980](../secondary-legislation/pco-drafted/1980/242-domicile-act-commencement-order-1980.md) | SR 1980/242 | 1 | 2007-09-03 | yes |
-| [Dominion Life Assurance Office of New Zealand, Limited, Act 1931](../act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | 1931 No 2 | 1 | 1931-10-17 | yes |
-| [Door to Door Sales Act 1967](../act/public/1967/126-door-to-door-sales-act-1967.md) | 1967 No 126 | 1 | 2014-06-17 |  |
+| [Dominion Life Assurance Office of New Zealand, Limited, Act 1931](../act/private/1931/2-dominion-life-assurance-office-of-new-zealand-limited-act-1931.md) | 1931 No 2 | 2 | 1931-10-17 | yes |
+| [Door to Door Sales Act 1967](../act/public/1967/126-door-to-door-sales-act-1967.md) | 1967 No 126 | 4 | 2014-06-17 |  |
 | [Door to Door Sales Amendment Act 1973](../act/public/1973/42-door-to-door-sales-amendment-act-1973.md) | 1973 No 42 | 1 | 1973-11-21 |  |
 | [Double Tax Agreements (Anguilla) Order 2010](../secondary-legislation/pco-drafted/2010/144-double-tax-agreements-anguilla-order-2010.md) | SR 2010/144 | 1 | 2010-06-08 | yes |
 | [Double Tax Agreements (British Virgin Islands) Order 2010](../secondary-legislation/pco-drafted/2010/146-double-tax-agreements-british-virgin-islands-order-2010.md) | SR 2010/146 | 1 | 2010-06-08 | yes |
@@ -882,16 +882,16 @@
 | [Double Tax Agreements (United States of America—FATCA) Order 2014](../secondary-legislation/pco-drafted/2014/209-double-tax-agreements-united-states-of-americafatca-order-2014.md) | LI 2014/209 | 1 | 2014-06-23 | yes |
 | [Double Tax Agreements (Vanuatu) Order 2010](../secondary-legislation/pco-drafted/2010/471-double-tax-agreements-vanuatu-order-2010.md) | SR 2010/471 | 1 | 2010-12-13 | yes |
 | [Double Tax Agreements (Viet Nam) Order 2014](../secondary-legislation/pco-drafted/2014/112-double-tax-agreements-viet-nam-order-2014.md) | LI 2014/112 | 1 | 2014-03-24 | yes |
-| [Double Taxation Relief (Australia) Amendment Order 2006](../secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) | SR 2006/171 | 1 | 2011-06-30 |  |
-| [Double Taxation Relief (Australia) Order 1995](../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) | SR 1995/23 | 1 | 2011-06-30 |  |
+| [Double Taxation Relief (Australia) Amendment Order 2006](../secondary-legislation/pco-drafted/2006/171-double-taxation-relief-australia-amendment-order-2006.md) | SR 2006/171 | 2 | 2011-06-30 |  |
+| [Double Taxation Relief (Australia) Order 1995](../secondary-legislation/pco-drafted/1995/23-double-taxation-relief-australia-order-1995.md) | SR 1995/23 | 3 | 2011-06-30 |  |
 | [Double Taxation Relief (Australia) Order 2010](../secondary-legislation/pco-drafted/2010/13-double-taxation-relief-australia-order-2010.md) | SR 2010/13 | 1 | 2010-02-15 | yes |
 | [Double Taxation Relief (Austria) Amendment Order 2024](../secondary-legislation/pco-drafted/2024/153-double-taxation-relief-austria-amendment-order-2024.md) | SL 2024/153 | 1 | 2024-07-29 | yes |
 | [Double Taxation Relief (Austria) Order 2007](../secondary-legislation/pco-drafted/2007/76-double-taxation-relief-austria-order-2007.md) | SR 2007/76 | 2 | 2024-08-29 | yes |
 | [Double Taxation Relief (Belgium) Amendment Order 2010](../secondary-legislation/pco-drafted/2010/195-double-taxation-relief-belgium-amendment-order-2010.md) | SR 2010/195 | 1 | 2010-07-05 | yes |
 | [Double Taxation Relief (Belgium) Order 1983](../secondary-legislation/pco-drafted/1983/207-double-taxation-relief-belgium-order-1983.md) | SR 1983/207 | 2 | 2010-08-05 | yes |
 | [Double Taxation Relief (Canada) Order 1981](../secondary-legislation/pco-drafted/1981/86-double-taxation-relief-canada-order-1981.md) | SR 1981/86 | 1 | 1981-04-03 | yes |
-| [Double Taxation Relief (China) Amendment Order 1997](../secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) | SR 1997/309 | 1 | 2019-12-27 |  |
-| [Double Taxation Relief (China) Order 1986](../secondary-legislation/pco-drafted/1986/314-double-taxation-relief-china-order-1986.md) | SR 1986/314 | 1 | 2019-12-27 |  |
+| [Double Taxation Relief (China) Amendment Order 1997](../secondary-legislation/pco-drafted/1997/309-double-taxation-relief-china-amendment-order-1997.md) | SR 1997/309 | 2 | 2019-12-27 |  |
+| [Double Taxation Relief (China) Order 1986](../secondary-legislation/pco-drafted/1986/314-double-taxation-relief-china-order-1986.md) | SR 1986/314 | 2 | 2019-12-27 |  |
 | [Double Taxation Relief (Czech Republic) Order 2008](../secondary-legislation/pco-drafted/2008/227-double-taxation-relief-czech-republic-order-2008.md) | SR 2008/227 | 1 | 2008-07-28 | yes |
 | [Double Taxation Relief (Denmark) Order 1981](../secondary-legislation/pco-drafted/1981/108-double-taxation-relief-denmark-order-1981.md) | SR 1981/108 | 1 | 1985-06-10 | yes |
 | [Double Taxation Relief (Federal Republic of Germany) Order 1980](../secondary-legislation/pco-drafted/1980/112-double-taxation-relief-federal-republic-of-germany-order-1980.md) | SR 1980/112 | 1 | 1980-05-30 | yes |
@@ -904,7 +904,7 @@
 | [Double Taxation Relief (Indonesia) Order 1988](../secondary-legislation/pco-drafted/1988/15-double-taxation-relief-indonesia-order-1988.md) | SR 1988/15 | 1 | 1988-03-05 | yes |
 | [Double Taxation Relief (Ireland) Order 1988](../secondary-legislation/pco-drafted/1988/189-double-taxation-relief-ireland-order-1988.md) | SR 1988/189 | 1 | 1988-09-01 | yes |
 | [Double Taxation Relief (Italy) Order 1983](../secondary-legislation/pco-drafted/1983/4-double-taxation-relief-italy-order-1983.md) | SR 1983/4 | 1 | 1983-02-04 | yes |
-| [Double Taxation Relief (Japan) Order 1963](../secondary-legislation/pco-drafted/1963/49-double-taxation-relief-japan-order-1963.md) | SR 1963/49 | 1 | 2015-05-14 |  |
+| [Double Taxation Relief (Japan) Order 1963](../secondary-legislation/pco-drafted/1963/49-double-taxation-relief-japan-order-1963.md) | SR 1963/49 | 2 | 2015-05-14 |  |
 | [Double Taxation Relief (Japan) Revocation Order 2015](../secondary-legislation/pco-drafted/2015/75-double-taxation-relief-japan-revocation-order-2015.md) | LI 2015/75 | 1 | 2015-04-13 | yes |
 | [Double Taxation Relief (Malaysia) Amendment Order 2013](../secondary-legislation/pco-drafted/2013/426-double-taxation-relief-malaysia-amendment-order-2013.md) | SR 2013/426 | 1 | 2013-09-30 | yes |
 | [Double Taxation Relief (Malaysia) Order 1976](../secondary-legislation/pco-drafted/1976/144-double-taxation-relief-malaysia-order-1976.md) | SR 1976/144 | 2 | 2013-11-01 | yes |
@@ -921,10 +921,10 @@
 | [Double Taxation Relief (Republic of the Philippines) Order 1980](../secondary-legislation/pco-drafted/1980/215-double-taxation-relief-republic-of-the-philippines-order-1980.md) | SR 1980/215 | 1 | 2004-07-22 | yes |
 | [Double Taxation Relief (Russian Federation) Order 2001](../secondary-legislation/pco-drafted/2001/350-double-taxation-relief-russian-federation-order-2001.md) | SR 2001/350 | 1 | 2001-11-30 | yes |
 | [Double Taxation Relief (Singapore) Amendment Order 2006](../secondary-legislation/pco-drafted/2006/172-double-taxation-relief-singapore-amendment-order-2006.md) | SR 2006/172 | 1 | 2007-09-04 | yes |
-| [Double Taxation Relief (Singapore) Order 1973](../secondary-legislation/pco-drafted/1973/256-double-taxation-relief-singapore-order-1973.md) | SR 1973/256 | 1 | 2010-08-13 |  |
+| [Double Taxation Relief (Singapore) Order 1973](../secondary-legislation/pco-drafted/1973/256-double-taxation-relief-singapore-order-1973.md) | SR 1973/256 | 2 | 2010-08-13 |  |
 | [Double Taxation Relief (Spain) Order 2006](../secondary-legislation/pco-drafted/2006/170-double-taxation-relief-spain-order-2006.md) | SR 2006/170 | 2 | 2020-12-01 | yes |
 | [Double Taxation Relief (Sweden) Order 1980](../secondary-legislation/pco-drafted/1980/214-double-taxation-relief-sweden-order-1980.md) | SR 1980/214 | 1 | 1980-10-24 | yes |
-| [Double Taxation Relief (Switzerland) Order 1981](../secondary-legislation/pco-drafted/1981/285-double-taxation-relief-switzerland-order-1981.md) | SR 1981/285 | 1 | 2020-03-26 |  |
+| [Double Taxation Relief (Switzerland) Order 1981](../secondary-legislation/pco-drafted/1981/285-double-taxation-relief-switzerland-order-1981.md) | SR 1981/285 | 2 | 2020-03-26 |  |
 | [Double Taxation Relief (Taiwan) Order 1997](../secondary-legislation/pco-drafted/1997/298-double-taxation-relief-taiwan-order-1997.md) | SR 1997/298 | 1 | 1997-11-21 | yes |
 | [Double Taxation Relief (Thailand) Order 1998](../secondary-legislation/pco-drafted/1998/424-double-taxation-relief-thailand-order-1998.md) | SR 1998/424 | 1 | 1998-12-04 | yes |
 | [Double Taxation Relief (United Arab Emirates) Order 2004](../secondary-legislation/pco-drafted/2004/177-double-taxation-relief-united-arab-emirates-order-2004.md) | SR 2004/177 | 1 | 2004-06-25 | yes |
@@ -942,7 +942,7 @@
 | [Drawbacks Act Amendment Act 1873](../act/public/1873/37-drawbacks-act-amendment-act-1873.md) | 1873 No 37 | 1 | 1873-09-29 |  |
 | [Driftnet Prohibition Act 1991](../act/public/1991/18-driftnet-prohibition-act-1991.md) | 1991 No 18 | 4 | 2013-07-01 | yes |
 | [Driftnet Prohibition Amendment Act 2000](../act/public/2000/60-driftnet-prohibition-amendment-act-2000.md) | 2000 No 60 | 2 | 2007-09-03 | yes |
-| [Drug and Substance Checking Legislation Act 2020](../act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) | 2020 No 63 | 1 | 2021-12-08 |  |
+| [Drug and Substance Checking Legislation Act 2020](../act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) | 2020 No 63 | 2 | 2021-12-08 |  |
 | [Drug and Substance Checking Legislation Act 2021](../act/public/2021/50-drug-and-substance-checking-legislation-act-2021.md) | 2021 No 50 | 1 | 2021-11-25 | yes |
 | [Duck's Nest Dam Act 1865](../act/private/1865/1-ducks-nest-dam-act-1865.md) | 1865 No 1 | 2 | 2007-09-03 | yes |
 | [Dumping And Countervailing Duties Amendment Act 1990](../act/public/1990/43-dumping-and-countervailing-duties-amendment-act-1990.md) | 1990 No 43 | 2 | 2007-09-03 | yes |
@@ -953,14 +953,14 @@
 | [Dumping and Countervailing Duties Amendment Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/301-dumping-and-countervailing-duties-amendment-act-commencement-order-1994.md) | SR 1994/301 | 1 | 2007-09-03 | yes |
 | [Dun Mountain Railway Act 1861](../act/local/1861/3-dun-mountain-railway-act-1861.md) | 1861 No 3 | 1 | 1861-08-17 |  |
 | [Dunedin and Port Chalmers Railway Act 1871](../act/public/1871/6-dunedin-and-port-chalmers-railway-act-1871.md) | 1871 No 6 | 1 | 1871-10-20 |  |
-| [Dunedin Anglican Social Services (Child Welfare) Act 1978](../act/private/1978/1-dunedin-anglican-social-services-child-welfare-act-1978.md) | 1978 No 1 | 1 | 1980-04-01 | yes |
+| [Dunedin Anglican Social Services (Child Welfare) Act 1978](../act/private/1978/1-dunedin-anglican-social-services-child-welfare-act-1978.md) | 1978 No 1 | 2 | 1980-04-01 | yes |
 | [Dunedin Athenaeum And Mechanics' Institute Ordinance 1870 (O)](../act/provincial/1870/329-dunedin-athenaeum-and-mechanics-institute-ordinance-1870-o.md) | 1870 No 329 | 1 | 2007-09-03 | yes |
 | [Dunedin Cattle-market Reserve Leasing Act 1885](../act/local/1885/19-dunedin-cattle-market-reserve-leasing-act-1885.md) | 1885 No 19 | 1 | 1885-09-14 |  |
-| [Dunedin City (Forestry) Empowering Act 1949](../act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | 1949 No 7 | 1 | 1970-10-05 | yes |
+| [Dunedin City (Forestry) Empowering Act 1949](../act/local/1949/7-dunedin-city-forestry-empowering-act-1949.md) | 1949 No 7 | 2 | 1970-10-05 | yes |
 | [Dunedin City (Forestry) Empowering Amendment Act 1970](../act/local/1970/10-dunedin-city-forestry-empowering-amendment-act-1970.md) | 1970 No 10 | 1 | 1970-10-05 |  |
 | [Dunedin City (Rates by Instalments) Empowering Act 1968](../act/local/1968/1-dunedin-city-rates-by-instalments-empowering-act-1968.md) | 1968 No 1 | 1 | 1968-08-05 |  |
 | [Dunedin City (Suburban Water Charges) Amendment Act 1961](../act/local/1961/5-dunedin-city-suburban-water-charges-amendment-act-1961.md) | 1961 No 5 | 1 | 1961-09-15 |  |
-| [Dunedin City (Suburban Water Charges) Empowering Act 1937](../act/local/1937/19-dunedin-city-suburban-water-charges-empowering-act-1937.md) | 1937 No 19 | 1 | 1961-09-15 | yes |
+| [Dunedin City (Suburban Water Charges) Empowering Act 1937](../act/local/1937/19-dunedin-city-suburban-water-charges-empowering-act-1937.md) | 1937 No 19 | 2 | 1961-09-15 | yes |
 | [Dunedin City (Waipori Falls) Lands Vesting Act 1911](../act/local/1911/31-dunedin-city-waipori-falls-lands-vesting-act-1911.md) | 1911 No 31 | 2 | 2007-09-03 | yes |
 | [Dunedin City (Waipori Falls) Lands Vesting Act 1914](../act/local/1914/11-dunedin-city-waipori-falls-lands-vesting-act-1914.md) | 1914 No 11 | 2 | 2007-09-03 | yes |
 | [Dunedin City and Suburban Tramways Act 1900](../act/local/1900/3-dunedin-city-and-suburban-tramways-act-1900.md) | 1900 No 3 | 1 | 1900-08-16 |  |
@@ -977,9 +977,9 @@
 | [Dunedin City Council (Rating Relief) Empowering Act 1986](../act/local/1986/5-dunedin-city-council-rating-relief-empowering-act-1986.md) | 1986 No 5 | 1 | 1986-08-23 |  |
 | [Dunedin City Council (Rating Relief) Empowering Amendment Act 1990](../act/local/1990/4-dunedin-city-council-rating-relief-empowering-amendment-act-1990.md) | 1990 No 4 | 1 | 1990-06-28 |  |
 | [Dunedin City Council (Sale of Liquor) Empowering Act 1992](../act/local/1992/5-dunedin-city-council-sale-of-liquor-empowering-act-1992.md) | 1992 No 5 | 1 | 1992-10-01 |  |
-| [Dunedin City Council (St Clair Salt Water Pool) Land Vesting Act 1988](../act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | 1988 No 5 | 1 | 1988-09-20 | yes |
+| [Dunedin City Council (St Clair Salt Water Pool) Land Vesting Act 1988](../act/local/1988/5-dunedin-city-council-st-clair-salt-water-pool-land-vesting-act-1988.md) | 1988 No 5 | 2 | 1988-09-20 | yes |
 | [Dunedin City Council Empowering Act 1914](../act/local/1914/5-dunedin-city-council-empowering-act-1914.md) | 1914 No 5 | 1 | 1914-09-28 |  |
-| [Dunedin City Council Endowment Lands Act 1988](../act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | 1988 No 4 | 1 | 1988-09-20 | yes |
+| [Dunedin City Council Endowment Lands Act 1988](../act/local/1988/4-dunedin-city-council-endowment-lands-act-1988.md) | 1988 No 4 | 2 | 1988-09-20 | yes |
 | [Dunedin City Empowering Act 1935](../act/local/1935/15-dunedin-city-empowering-act-1935.md) | 1935 No 15 | 1 | 1935-10-25 |  |
 | [Dunedin City Empowering Act 1945](../act/local/1945/5-dunedin-city-empowering-act-1945.md) | 1945 No 5 | 1 | 1945-10-24 |  |
 | [Dunedin City Empowering Act 1949](../act/local/1949/6-dunedin-city-empowering-act-1949.md) | 1949 No 6 | 1 | 1949-10-11 |  |
@@ -1036,8 +1036,8 @@
 | [Dunedin Town Hall Site Act 1877](../act/local/1877/11-dunedin-town-hall-site-act-1877.md) | 1877 No 11 | 1 | 1877-11-14 |  |
 | [Dunedin Water Works Act 1864](../act/local/1864/6-dunedin-water-works-act-1864.md) | 1864 No 6 | 1 | 1864-12-13 |  |
 | [Dunedin Water Works Act Amendment Act 1866](../act/local/1866/1-dunedin-water-works-act-amendment-act-1866.md) | 1866 No 1 | 1 | 1866-10-08 |  |
-| [Dunedin Waterworks (Silverstream Supply) Extension Act 1945](../act/local/1945/6-dunedin-waterworks-silverstream-supply-extension-act-1945.md) | 1945 No 6 | 1 | 1945-10-25 | yes |
-| [Dunedin Waterworks (Taieri River Supply) Extension Act 1951](../act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | 1951 No 16 | 1 | 1951-12-02 | yes |
+| [Dunedin Waterworks (Silverstream Supply) Extension Act 1945](../act/local/1945/6-dunedin-waterworks-silverstream-supply-extension-act-1945.md) | 1945 No 6 | 2 | 1945-10-25 | yes |
+| [Dunedin Waterworks (Taieri River Supply) Extension Act 1951](../act/local/1951/16-dunedin-waterworks-taieri-river-supply-extension-act-1951.md) | 1951 No 16 | 2 | 1951-12-02 | yes |
 | [Dunedin Waterworks Account Act 1894](../act/local/1894/1-dunedin-waterworks-account-act-1894.md) | 1894 No 1 | 1 | 1894-07-27 |  |
 | [Dunedin Waterworks Act 1874](../act/public/1874/45-dunedin-waterworks-act-1874.md) | 1874 No 45 | 1 | 1874-08-31 |  |
 | [Dunedin Waterworks Act Amendment Act 1871](../act/local/1871/4-dunedin-waterworks-act-amendment-act-1871.md) | 1871 No 4 | 1 | 1871-11-14 |  |
@@ -1046,7 +1046,7 @@
 | [Dunedin Waterworks Extension Act 1901](../act/local/1901/8-dunedin-waterworks-extension-act-1901.md) | 1901 No 8 | 1 | 1901-11-02 |  |
 | [Dunedin Waterworks Extension Act 1917](../act/local/1917/16-dunedin-waterworks-extension-act-1917.md) | 1917 No 16 | 1 | 1917-10-27 |  |
 | [Dunedin Waterworks Extension Act 1930](../act/local/1930/7-dunedin-waterworks-extension-act-1930.md) | 1930 No 7 | 2 | 2007-09-03 | yes |
-| [Dunedin Waterworks Extension Repeal Act 1978](../act/local/1978/7-dunedin-waterworks-extension-repeal-act-1978.md) | 1978 No 7 | 1 | 1978-08-26 | yes |
+| [Dunedin Waterworks Extension Repeal Act 1978](../act/local/1978/7-dunedin-waterworks-extension-repeal-act-1978.md) | 1978 No 7 | 2 | 1978-08-26 | yes |
 | [Dunedin Wharves and Quays Reserves Act 1876](../act/public/1876/74-dunedin-wharves-and-quays-reserves-act-1876.md) | 1876 No 74 | 2 | 2007-09-03 | yes |
 | [Duties of Customs Act 1851](../act/public/1851/5-duties-of-customs-act-1851.md) | 1851 No 5 | 1 | 1851-07-03 |  |
-| [Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011](../act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) | 2011 No 64 | 1 | 2022-09-01 |  |
+| [Duties of Statutory Officers (Census and Other Remedial Provisions) Act 2011](../act/public/2011/64-duties-of-statutory-officers-census-and-other-remedial-provisions-act-2011.md) | 2011 No 64 | 2 | 2022-09-01 |  |

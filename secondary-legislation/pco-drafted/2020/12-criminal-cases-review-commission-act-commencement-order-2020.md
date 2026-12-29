@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ebd3d07d1849286635555101f822ce406b6ddd3/secondary-legislation/pco-drafted/2020/12-criminal-cases-review-commission-act-commencement-order-2020.md) | first version |  |
+| 24 February 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72bc9197fb1ddf55b09f42866ebbae09f028091d/secondary-legislation/pco-drafted/2020/12-criminal-cases-review-commission-act-commencement-order-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 April 2020: [Criminal Cases Review Commission Act 2019](../../../act/public/2019/66-criminal-cases-review-commission-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2bb6353871339acec2323d4499d162fb8ad285cc))
+- 3 April 2020: [Criminal Cases Review Commission Act 2019](../../../act/public/2019/66-criminal-cases-review-commission-act-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c7a15225938254093b1ed2eb76c89a48d1e6888))

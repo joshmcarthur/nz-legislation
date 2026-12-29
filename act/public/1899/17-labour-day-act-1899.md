@@ -1,6 +1,6 @@
 # Labour Day Act 1899
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d31a90737179ee341c844adb85b7197db1b643c4/17-labour-day-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/17-labour-day-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b6b47774b2a51fea422b5b721a9b79faad37b4e5/17-labour-day-act-1899.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1899/17-labour-day-act-1899.md) · [Official version](https://www.legislation.govt.nz/act/public/1899/17/en/latest/) · [All legislation](../../../README.md)
 
 **1899 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ae7ba76faf39d82c6d4524956752a95667b8621d/act/public/1899/17-labour-day-act-1899.md) | first version |  |
+| 19 October 1899 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44c90d016c1bab2555c9772ce0bc22381de1d8b5/act/public/1899/17-labour-day-act-1899.md) | first version |  |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bbebb9eda37bef26b5806117679431be889d33e7/act/public/2004/96-land-transport-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bbebb9eda37bef26b5806117679431be889d33e7) |  |
-| 30 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2099c45966de474545b2c1d7832fc16973448304/act/public/2004/96-land-transport-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/491efe5c51f79cb700f3503fcbda3c8cdc84d976..1ddcf2937e37901c9d4eb43590f9225107419c49) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbc02d6aced8737794f61300d9ba3f42b9dafcf3/act/public/2004/96-land-transport-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/dbc02d6aced8737794f61300d9ba3f42b9dafcf3) |  |
+| 30 November 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c9593aa86d4c84c09cf4f5633d9679824a395b2/act/public/2004/96-land-transport-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26dd2d0a0f81139c77001a7febcdd4a75cd6bcef..e8c70442ccd796d0c40a43c38b21cde0cab73e62) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7314b163493044df6a08f4684cbdb5dd3966004b))
+- 3 September 2007: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/523cdfbe3e4f3f30b79174a593adb76ead9afbc2))

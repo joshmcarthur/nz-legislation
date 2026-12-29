@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b75658bc34288fb8f50bc20f159e1e709f7f0f03/secondary-legislation/pco-drafted/2003/120-trustee-companies-amendment-act-commencement-order-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2f3fc09cc0bc0340a310a350e86ff6a6f441aafc/secondary-legislation/pco-drafted/2003/120-trustee-companies-amendment-act-commencement-order-2003.md) | first version |  |

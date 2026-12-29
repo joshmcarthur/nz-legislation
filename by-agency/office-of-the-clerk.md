@@ -4,4 +4,4 @@
 
 | Title | Number | Versions | Latest | On main |
 | --- | --- | --- | --- | --- |
-| [Parliamentary (Official Inter-Parliamentary Travel Programme) Travel and Accommodation Determination 2007](../secondary-legislation/pco-drafted/2007/117-parliamentary-official-inter-parliamentary-travel-programme-travel-and.md) | SR 2007/117 | 1 | 2013-12-16 |  |
+| [Parliamentary (Official Inter-Parliamentary Travel Programme) Travel and Accommodation Determination 2007](../secondary-legislation/pco-drafted/2007/117-parliamentary-official-inter-parliamentary-travel-programme-travel-and.md) | SR 2007/117 | 2 | 2013-12-16 |  |

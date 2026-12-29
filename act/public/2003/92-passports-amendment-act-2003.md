@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f7dce97f55df739e6b39d3e50eb9c247401c49c/act/public/2003/92-passports-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1f7dce97f55df739e6b39d3e50eb9c247401c49c) |  |
-| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/81ed985079c2ab09173b1e1815c3dc2c8a784317/act/public/2003/92-passports-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f199c99f1528f3db65cbc10d81b4d1041ca81512..e2a7f4faaed4442438daa361cb61f75f36b5748a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f514dc674823e8b92b6ba94b71098a0f5d50445/act/public/2003/92-passports-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f514dc674823e8b92b6ba94b71098a0f5d50445) |  |
+| 21 October 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c203dc2c8a734aec6b033bf4fe1d5a29d036ba8/act/public/2003/92-passports-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c52e0641a7db2e2be4ef09571d9ac1c9dad468c1..c95e16904891060460da3c5e6db5bc3466c64aba) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2055bf879d8990fee1d654de2974c4334b57154))
+- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74dc22fe1fe619a812caa2bb99bd5ac06a31e30d))

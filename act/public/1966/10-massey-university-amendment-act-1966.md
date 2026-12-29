@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md)<br>[University of Albany Amendment Act 1973](../../../act/public/1973/12-university-of-albany-amendment-act-1973.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff3efe402a2fcd4980341bfaec92be3046bf98ea/act/public/1966/10-massey-university-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff3efe402a2fcd4980341bfaec92be3046bf98ea) |  |
-| 2 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e0922fc48377dea1d30ba30af575d26e98c9d49/act/public/1966/10-massey-university-amendment-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f7b1bcfb06ba61298da18327cbac2b0a822bf4a0..45dbab5908454c55e86452e7731d34631170b9e6) |
+| 3 September 2007 | [Local Authorities (Members' Interests) Act 1968](../../../act/public/1968/147-local-authorities-members-interests-act-1968.md)<br>[University of Albany Amendment Act 1973](../../../act/public/1973/12-university-of-albany-amendment-act-1973.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf3575fdfa1f11a6addede2abeb66ff0b36edfb4/act/public/1966/10-massey-university-amendment-act-1966.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cf3575fdfa1f11a6addede2abeb66ff0b36edfb4) |  |
+| 2 September 1966 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4c8425dcccdd8529a7738c87dba43e7602f99cf/act/public/1966/10-massey-university-amendment-act-1966.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9456ee356815945f0fd56d247991b47fd9c34b02..83211c9aebb79e4148ee87c1253fa74308b1962c) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Lincoln University Act 1961](../../../act/public/1961/52-lincoln-college-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/267814681453e1c4ac3f20fd8b129bccfeaf545e))
-- 3 September 2007: [Massey University Act 1963](../../../act/public/1963/7-massey-university-of-manawatu-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60972805dffee0cfcc0451562dda7edbb2d4057d))
-- 3 September 2007: [Massey University Act 1963](../../../act/public/1963/7-massey-university-of-manawatu-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/60972805dffee0cfcc0451562dda7edbb2d4057d))
+- 3 September 2007: [Lincoln University Act 1961](../../../act/public/1961/52-lincoln-college-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18f4d95004e549e00b311356c143c52ec92729e3))
+- 3 September 2007: [Massey University Act 1963](../../../act/public/1963/7-massey-university-of-manawatu-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81a973bb628f0245cb59cd92b996d07a8dcf33c6))
+- 3 September 2007: [Massey University Act 1963](../../../act/public/1963/7-massey-university-of-manawatu-act-1963.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81a973bb628f0245cb59cd92b996d07a8dcf33c6))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2015 | Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/df4bcee66238387413b31a24e0457ad3ab8dde0f/act/public/2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df4bcee66238387413b31a24e0457ad3ab8dde0f) |  |
-| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7459724137115fcd0ce4ac1c8c5b5aaa21356a42/act/public/2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e15ec879a02948877e2af3a97f9152a61ee684fe..f67c134c9d31c1030da233fc2b3ae6881c71283a) |
+| 20 December 2015 | Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 Commencement Order 2015 | [text](https://github.com/joshmcarthur/nz-legislation/blob/8caa0b9eb5283b978be5c833d23548344e346732/act/public/2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8caa0b9eb5283b978be5c833d23548344e346732) |  |
+| 28 September 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/314d6e2c868dde61d81822fe4df372ff1a735df7/act/public/2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2da0d855f8cb4cbe9ef098a8b744560c0ec6a70a..1faa8acf40ec53d6884acf03ea872de65b3dec52) |
 
 ## What this law changed (1)
 
-- 20 December 2015: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00754fb02555f34b05814ecf64cab831c2d0546f))
+- 20 December 2015: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f00e371d16e1ce0e6d9c0986d04ac6436d96163c))

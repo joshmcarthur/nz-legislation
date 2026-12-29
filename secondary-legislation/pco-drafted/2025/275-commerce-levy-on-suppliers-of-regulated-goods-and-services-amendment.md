@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2880eeefda8d3d9e9e571ad20126d57333f8875/secondary-legislation/pco-drafted/2025/275-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | first version |  |
+| 24 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e2ead35a8f44a6c9acc48df64e6c5560735cb4c/secondary-legislation/pco-drafted/2025/275-commerce-levy-on-suppliers-of-regulated-goods-and-services-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2026: [Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/787fbedfe7bb817ab0015693d0a6829125c8b07f))
+- 1 January 2026: [Commerce (Levy on Suppliers of Regulated Goods and Services) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/141-commerce-levy-on-suppliers-of-regulated-goods-and-services-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5bdaac40deeb5c6342a5913086fd913e863907d3))

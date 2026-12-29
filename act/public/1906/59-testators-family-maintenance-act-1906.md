@@ -1,6 +1,6 @@
 # Testators’ Family Maintenance Act 1906
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c597c9efc8917c20d7a1242a9fe1c4ece0c57e8c/59-testators-family-maintenance-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/59-testators-family-maintenance-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/59/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/53f9581f0ce68d71a73a43381bc24e0beff56a29/59-testators-family-maintenance-act-1906.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1906/59-testators-family-maintenance-act-1906.md) · [Official version](https://www.legislation.govt.nz/act/public/1906/59/en/latest/) · [All legislation](../../../README.md)
 
 **1906 No 59** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb38978a3e8f1721cde2e20d9369000e6a5563be/act/public/1906/59-testators-family-maintenance-act-1906.md) | first version |  |
+| 29 October 1906 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/04efa82a812baae88909771a80022819d80c4008/act/public/1906/59-testators-family-maintenance-act-1906.md) | first version |  |

@@ -4,12 +4,13 @@
 
 **1997 No 84** · In force. On `main` · Department of Conservation
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dfb349a00b225f573e63a0887a193c5b1127ae9/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version |  |
+| 1 July 2003 | [Local Government (Rating) Act 2002](../../../act/public/2002/6-local-government-rating-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b931e1b6dc4abe478ea87848b50c808810798528/act/public/1997/84-waitutu-block-settlement-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b931e1b6dc4abe478ea87848b50c808810798528) |  |
+| 14 November 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/82518e194916707ddccf66e345f9683428c0e3ec/act/public/1997/84-waitutu-block-settlement-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ad266ac7b9b91fc4fe93757a1a3f3d71ceb38612..90ce09b4807168f2e2fcaee75d6d4f709618119e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3731e60bde891b518870334596e4486326ea78d))
+- 3 September 2007: [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f869281b6cc0d4619234b477c6d8f177f127d5c4))

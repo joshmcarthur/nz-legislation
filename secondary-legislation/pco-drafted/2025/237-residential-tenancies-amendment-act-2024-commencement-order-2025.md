@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ba108c46731360953f568e12214f33b3ce9c702/secondary-legislation/pco-drafted/2025/237-residential-tenancies-amendment-act-2024-commencement-order-2025.md) | first version |  |
+| 28 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e80bf1ea4d590f32ac54f6dbb0824629c53c048/secondary-legislation/pco-drafted/2025/237-residential-tenancies-amendment-act-2024-commencement-order-2025.md) | first version |  |

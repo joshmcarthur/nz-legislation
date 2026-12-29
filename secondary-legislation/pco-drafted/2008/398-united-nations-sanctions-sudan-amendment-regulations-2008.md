@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ef87af5117660b74d38c0406d4b31a8abf4d15d/secondary-legislation/pco-drafted/2008/398-united-nations-sanctions-sudan-amendment-regulations-2008.md) | first version |  |
+| 20 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/498f4576a225053d53b91646de731b5d002fec0a/secondary-legislation/pco-drafted/2008/398-united-nations-sanctions-sudan-amendment-regulations-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 November 2008: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1cb7b24b2cd97403bf32061c0826b5975190b8ab))
+- 20 November 2008: [United Nations Sanctions (Sudan) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/466-united-nations-sanctions-sudan-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0f3976e4423634ff98ac9190e97da3eb79f9dec1))

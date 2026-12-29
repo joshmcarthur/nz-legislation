@@ -1,6 +1,6 @@
 # Evidence Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6d2b6942c69c845965477b4a873837f3856259fd/61-evidence-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/61-evidence-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/61/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/15ca32c1658250ac821c5c4d91d9d24d5b50cba0/61-evidence-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/61-evidence-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/61/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 61** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/69d47380adb0b3ac8a92bba3864b3f64557d59f4/act/public/1973/61-evidence-amendment-act-1973.md) | first version |  |
+| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5ae90c913aad827ddd5171c87a87394c40bbec19/act/public/1973/61-evidence-amendment-act-1973.md) | first version |  |

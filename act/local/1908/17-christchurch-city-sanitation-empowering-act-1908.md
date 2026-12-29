@@ -1,6 +1,6 @@
 # Christchurch City Sanitation Empowering Act 1908
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bc2550e477831c53c14ec8ca3c5db2d152b3eeb3/17-christchurch-city-sanitation-empowering-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1908/17-christchurch-city-sanitation-empowering-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/local/1908/17/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/5d7540cceab18de746fe8426edb080594dbf5969/17-christchurch-city-sanitation-empowering-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1908/17-christchurch-city-sanitation-empowering-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/local/1908/17/en/latest/) · [All legislation](../../../README.md)
 
 **1908 No 17** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6eb5bc28531fb82a5f41f54bdc360d2e155a72a8/act/local/1908/17-christchurch-city-sanitation-empowering-act-1908.md) | first version |  |
+| 6 October 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87b259e3c4c8d24640a7891d27f87f86c685f7b2/act/local/1908/17-christchurch-city-sanitation-empowering-act-1908.md) | first version |  |

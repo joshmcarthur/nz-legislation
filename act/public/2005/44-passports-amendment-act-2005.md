@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/de6915c52604895944f3a803e510fe09bb78c6c0/act/public/2005/44-passports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de6915c52604895944f3a803e510fe09bb78c6c0) |  |
-| 20 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f996685723e1b6e145e2cb46443436def1e04dd/act/public/2005/44-passports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/623991c92806fb95afcbd2f5c29799a7ea680486..1b05e5502daab6002179a96a178ae3d8f5632618) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bc514a611568b626660f7aec4df7f135e2a41871/act/public/2005/44-passports-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bc514a611568b626660f7aec4df7f135e2a41871) |  |
+| 20 April 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40eb58d0f5b81d27533934099589721d8c97503e/act/public/2005/44-passports-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a61aa4476a2de8816a6a9017007d4b50e73822f6..f40fc3bf86aac4a4c539c36097b752834de36c70) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2055bf879d8990fee1d654de2974c4334b57154))
+- 3 September 2007: [Passports Act 1992](../../../act/public/1992/92-passports-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/74dc22fe1fe619a812caa2bb99bd5ac06a31e30d))

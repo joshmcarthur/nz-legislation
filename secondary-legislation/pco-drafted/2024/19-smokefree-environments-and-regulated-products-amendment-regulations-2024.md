@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23bae932d1ac1b343876e90ef55af98ad690e98b/secondary-legislation/pco-drafted/2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md) | first version |  |
+| 18 March 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cbf0159eba86b3b169bebaa03dfd54a171656bd7/secondary-legislation/pco-drafted/2024/19-smokefree-environments-and-regulated-products-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 March 2024: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f3177602f90d88aac93c7adcef1049cc4388c69))
+- 20 March 2024: [Smokefree Environments and Regulated Products Regulations 2021](../../../secondary-legislation/pco-drafted/2021/204-smokefree-environments-and-regulated-products-regulations-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b74b69d870ca7076046ce4e7ed15f69055eb35e))

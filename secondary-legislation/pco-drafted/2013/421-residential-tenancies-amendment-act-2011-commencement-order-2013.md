@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60c365a219ac7c5ea3ea9ab9438a37909edad27c/secondary-legislation/pco-drafted/2013/421-residential-tenancies-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/54cf30e00503be37e17fbd1f66917716af29164a/secondary-legislation/pco-drafted/2013/421-residential-tenancies-amendment-act-2011-commencement-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 April 2014: [Residential Tenancies Amendment Act 2011](../../../act/public/2011/46-residential-tenancies-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bce83fc3efb7e06be7b28b4260cf6bfbc9fa7190))
+- 14 April 2014: [Residential Tenancies Amendment Act 2011](../../../act/public/2011/46-residential-tenancies-amendment-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7af793aa64b04aa889a8eeb92f61f434193bd733))

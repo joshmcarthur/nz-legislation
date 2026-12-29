@@ -26,8 +26,8 @@
 | [Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018](../act/public/2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md) | 2018 No 28 | 5 | 2022-04-12 | yes |
 | [Lake Waikaremoana Act 1971](../act/public/1971/152-lake-waikaremoana-act-1971.md) | 1971 No 152 | 3 | 2014-07-28 | yes |
 | [Maniapoto Claims Settlement Act 2022](../act/public/2022/50-maniapoto-claims-settlement-act-2022.md) | 2022 No 50 | 2 | 2026-07-10 | yes |
-| [Maniapoto Maori Trust Board Act 1988](../act/public/1988/229-maniapoto-maori-trust-board-act-1988.md) | 1988 No 229 | 1 | 2022-09-28 |  |
-| [Maniapoto Maori Trust Board Amendment Act 2008](../act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) | 2008 No 32 | 1 | 2022-09-28 |  |
+| [Maniapoto Maori Trust Board Act 1988](../act/public/1988/229-maniapoto-maori-trust-board-act-1988.md) | 1988 No 229 | 5 | 2022-09-28 |  |
+| [Maniapoto Maori Trust Board Amendment Act 2008](../act/public/2008/32-maniapoto-maori-trust-board-amendment-act-2008.md) | 2008 No 32 | 2 | 2022-09-28 |  |
 | [Maori Affairs Restructuring Act 1989](../act/public/1989/68-maori-affairs-restructuring-act-1989.md) | 1989 No 68 | 9 | 2021-10-28 | yes |
 | [Maori Affairs Restructuring Amendment Act 1996](../act/public/1996/32-maori-affairs-restructuring-amendment-act-1996.md) | 1996 No 32 | 2 | 2007-09-03 | yes |
 | [Maori Assembled Owners Regulations 1995](../secondary-legislation/pco-drafted/1995/83-maori-assembled-owners-regulations-1995.md) | SR 1995/83 | 3 | 2022-11-29 | yes |
@@ -43,62 +43,62 @@
 | [Māori Land Court Amendment Rules 2026](../secondary-legislation/pco-drafted/2026/61-maori-land-court-amendment-rules-2026.md) | SL 2026/61 | 1 | 2026-03-30 | yes |
 | [Māori Land Court Fees Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/62-maori-land-court-fees-amendment-regulations-2026.md) | SL 2026/62 | 1 | 2026-03-30 | yes |
 | [Māori Land Court Fees Regulations 2013](../secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) | SR 2013/219 | 12 | 2026-07-01 | yes |
-| [Maori Land Court Rules 1994](../secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) | SR 1994/35 | 1 | 2011-12-01 |  |
+| [Maori Land Court Rules 1994](../secondary-legislation/pco-drafted/1994/35-maori-land-court-rules-1994.md) | SR 1994/35 | 3 | 2011-12-01 |  |
 | [Māori Land Court Rules 2011](../secondary-legislation/pco-drafted/2011/374-maori-land-court-rules-2011.md) | SR 2011/374 | 6 | 2026-04-30 | yes |
 | [Maori Occupation Orders Regulations 1994](../secondary-legislation/pco-drafted/1994/201-maori-occupation-orders-regulations-1994.md) | SR 1994/201 | 2 | 2018-11-12 | yes |
 | [Māori Purposes (Wi Pere Trust) Act 1991](../act/public/1991/38-maori-purposes-act-1991.md) | 1991 No 38 | 6 | 2022-04-12 | yes |
-| [Maori Purposes (Wi Pere Trust) Act 1994](../act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | 1994 No 3 | 1 | 1994-06-09 | yes |
-| [Maori Purposes Act (No 2) 1973](../act/public/1973/106-maori-purposes-act-no-2-1973.md) | 1973 No 106 | 1 | 1993-07-01 | yes |
+| [Maori Purposes (Wi Pere Trust) Act 1994](../act/public/1994/3-maori-purposes-wi-pere-trust-act-1994.md) | 1994 No 3 | 2 | 1994-06-09 | yes |
+| [Maori Purposes Act (No 2) 1973](../act/public/1973/106-maori-purposes-act-no-2-1973.md) | 1973 No 106 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1931](../act/public/1931/32-native-purposes-act-1931.md) | 1931 No 32 | 5 | 2021-10-28 | yes |
-| [Maori Purposes Act 1933](../act/public/1933/50-maori-purposes-act-1933.md) | 1933 No 50 | 1 | 1956-10-25 | yes |
+| [Maori Purposes Act 1933](../act/public/1933/50-native-purposes-act-1933.md) | 1933 No 50 | 2 | 1956-10-25 | yes |
 | [Maori Purposes Act 1934](../act/public/1934/37-native-purposes-act-1934.md) | 1934 No 37 | 3 | 2021-10-28 | yes |
-| [Maori Purposes Act 1936](../act/public/1936/56-maori-purposes-act-1936.md) | 1936 No 56 | 1 | 2003-07-01 | yes |
+| [Maori Purposes Act 1936](../act/public/1936/56-native-purposes-act-1936.md) | 1936 No 56 | 2 | 2003-07-01 | yes |
 | [Maori Purposes Act 1937](../act/public/1937/34-native-purposes-act-1937.md) | 1937 No 34 | 3 | 2021-10-28 | yes |
-| [Maori Purposes Act 1938](../act/public/1938/23-maori-purposes-act-1938.md) | 1938 No 23 | 1 | 1991-06-20 | yes |
-| [Maori Purposes Act 1939](../act/public/1939/28-maori-purposes-act-1939.md) | 1939 No 28 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1941](../act/public/1941/22-maori-purposes-act-1941.md) | 1941 No 22 | 1 | 1956-10-25 | yes |
+| [Maori Purposes Act 1938](../act/public/1938/23-native-purposes-act-1938.md) | 1938 No 23 | 2 | 1991-06-20 | yes |
+| [Maori Purposes Act 1939](../act/public/1939/28-native-purposes-act-1939.md) | 1939 No 28 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1941](../act/public/1941/22-native-purposes-act-1941.md) | 1941 No 22 | 2 | 1956-10-25 | yes |
 | [Maori Purposes Act 1943](../act/public/1943/24-native-purposes-act-1943.md) | 1943 No 24 | 3 | 2011-09-16 | yes |
-| [Maori Purposes Act 1945](../act/public/1945/42-maori-purposes-act-1945.md) | 1945 No 42 | 1 | 1971-01-01 | yes |
-| [Maori Purposes Act 1946](../act/public/1946/37-maori-purposes-act-1946.md) | 1946 No 37 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1947](../act/public/1947/59-maori-purposes-act-1947.md) | 1947 No 59 | 1 | 2003-07-01 | yes |
-| [Maori Purposes Act 1948](../act/public/1948/69-maori-purposes-act-1948.md) | 1948 No 69 | 1 | 1964-11-11 | yes |
-| [Maori Purposes Act 1949](../act/public/1949/46-maori-purposes-act-1949.md) | 1949 No 46 | 1 | 1991-08-01 | yes |
+| [Maori Purposes Act 1945](../act/public/1945/42-native-purposes-act-1945.md) | 1945 No 42 | 2 | 1971-01-01 | yes |
+| [Maori Purposes Act 1946](../act/public/1946/37-native-purposes-act-1946.md) | 1946 No 37 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1947](../act/public/1947/59-maori-purposes-act-1947.md) | 1947 No 59 | 2 | 2003-07-01 | yes |
+| [Maori Purposes Act 1948](../act/public/1948/69-maori-purposes-act-1948.md) | 1948 No 69 | 2 | 1964-11-11 | yes |
+| [Maori Purposes Act 1949](../act/public/1949/46-maori-purposes-act-1949.md) | 1949 No 46 | 2 | 1991-08-01 | yes |
 | [Maori Purposes Act 1951](../act/public/1951/75-maori-purposes-act-1951.md) | 1951 No 75 | 3 | 2011-09-16 | yes |
-| [Maori Purposes Act 1952](../act/public/1952/70-maori-purposes-act-1952.md) | 1952 No 70 | 1 | 1956-10-25 | yes |
-| [Maori Purposes Act 1953](../act/public/1953/112-maori-purposes-act-1953.md) | 1953 No 112 | 1 | 1970-11-27 | yes |
+| [Maori Purposes Act 1952](../act/public/1952/70-maori-purposes-act-1952.md) | 1952 No 70 | 2 | 1956-10-25 | yes |
+| [Maori Purposes Act 1953](../act/public/1953/112-maori-purposes-act-1953.md) | 1953 No 112 | 2 | 1970-11-27 | yes |
 | [Maori Purposes Act 1954](../act/public/1954/59-maori-purposes-act-1954.md) | 1954 No 59 | 3 | 2009-07-01 | yes |
 | [Maori Purposes Act 1955](../act/public/1955/106-maori-purposes-act-1955.md) | 1955 No 106 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1956](../act/public/1956/43-maori-purposes-act-1956.md) | 1956 No 43 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1956](../act/public/1956/43-maori-purposes-act-1956.md) | 1956 No 43 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1957](../act/public/1957/81-maori-purposes-act-1957.md) | 1957 No 81 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1958](../act/public/1958/41-maori-purposes-act-1958.md) | 1958 No 41 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1959](../act/public/1959/90-maori-purposes-act-1959.md) | 1959 No 90 | 6 | 2022-11-29 | yes |
 | [Maori Purposes Act 1960](../act/public/1960/120-maori-purposes-act-1960.md) | 1960 No 120 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1961](../act/public/1961/129-maori-purposes-act-1961.md) | 1961 No 129 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1962](../act/public/1962/119-maori-purposes-act-1962.md) | 1962 No 119 | 1 | 1968-04-01 | yes |
-| [Maori Purposes Act 1963](../act/public/1963/123-maori-purposes-act-1963.md) | 1963 No 123 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1964](../act/public/1964/46-maori-purposes-act-1964.md) | 1964 No 46 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1961](../act/public/1961/129-maori-purposes-act-1961.md) | 1961 No 129 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1962](../act/public/1962/119-maori-purposes-act-1962.md) | 1962 No 119 | 2 | 1968-04-01 | yes |
+| [Maori Purposes Act 1963](../act/public/1963/123-maori-purposes-act-1963.md) | 1963 No 123 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1964](../act/public/1964/46-maori-purposes-act-1964.md) | 1964 No 46 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1965](../act/public/1965/121-maori-purposes-act-1965.md) | 1965 No 121 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1966](../act/public/1966/106-maori-purposes-act-1966.md) | 1966 No 106 | 1 | 1996-04-24 | yes |
-| [Maori Purposes Act 1967](../act/public/1967/145-maori-purposes-act-1967.md) | 1967 No 145 | 1 | 1993-07-01 | yes |
+| [Maori Purposes Act 1966](../act/public/1966/106-maori-purposes-act-1966.md) | 1966 No 106 | 2 | 1996-04-24 | yes |
+| [Maori Purposes Act 1967](../act/public/1967/145-maori-purposes-act-1967.md) | 1967 No 145 | 2 | 1993-07-01 | yes |
 | [Maori Purposes Act 1968](../act/public/1968/127-maori-purposes-act-1968.md) | 1968 No 127 | 2 | 2007-09-03 | yes |
 | [Maori Purposes Act 1969](../act/public/1969/127-maori-purposes-act-1969.md) | 1969 No 127 | 3 | 2009-08-05 | yes |
-| [Maori Purposes Act 1970](../act/public/1970/120-maori-purposes-act-1970.md) | 1970 No 120 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1971](../act/public/1971/151-maori-purposes-act-1971.md) | 1971 No 151 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1972](../act/public/1972/135-maori-purposes-act-1972.md) | 1972 No 135 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1973](../act/public/1973/11-maori-purposes-act-1973.md) | 1973 No 11 | 1 | 1996-04-24 | yes |
+| [Maori Purposes Act 1970](../act/public/1970/120-maori-purposes-act-1970.md) | 1970 No 120 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1971](../act/public/1971/151-maori-purposes-act-1971.md) | 1971 No 151 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1972](../act/public/1972/135-maori-purposes-act-1972.md) | 1972 No 135 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1973](../act/public/1973/11-maori-purposes-act-1973.md) | 1973 No 11 | 2 | 1996-04-24 | yes |
 | [Maori Purposes Act 1974](../act/public/1974/144-maori-purposes-act-1974.md) | 1974 No 144 | 3 | 2009-08-05 | yes |
-| [Maori Purposes Act 1975](../act/public/1975/135-maori-purposes-act-1975.md) | 1975 No 135 | 1 | 1996-04-24 | yes |
-| [Maori Purposes Act 1976](../act/public/1976/148-maori-purposes-act-1976.md) | 1976 No 148 | 1 | 2005-01-25 | yes |
-| [Maori Purposes Act 1977](../act/public/1977/103-maori-purposes-act-1977.md) | 1977 No 103 | 1 | 1977-12-21 | yes |
-| [Maori Purposes Act 1978](../act/public/1978/70-maori-purposes-act-1978.md) | 1978 No 70 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1979](../act/public/1979/136-maori-purposes-act-1979.md) | 1979 No 136 | 1 | 1998-10-22 | yes |
-| [Maori Purposes Act 1980](../act/public/1980/67-maori-purposes-act-1980.md) | 1980 No 67 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1981](../act/public/1981/112-maori-purposes-act-1981.md) | 1981 No 112 | 1 | 1996-06-24 | yes |
-| [Maori Purposes Act 1982](../act/public/1982/124-maori-purposes-act-1982.md) | 1982 No 124 | 1 | 1982-12-04 | yes |
-| [Maori Purposes Act 1983](../act/public/1983/146-maori-purposes-act-1983.md) | 1983 No 146 | 1 | 1993-07-01 | yes |
-| [Maori Purposes Act 1985](../act/public/1985/113-maori-purposes-act-1985.md) | 1985 No 113 | 1 | 1985-07-30 | yes |
+| [Maori Purposes Act 1975](../act/public/1975/135-maori-purposes-act-1975.md) | 1975 No 135 | 2 | 1996-04-24 | yes |
+| [Maori Purposes Act 1976](../act/public/1976/148-maori-purposes-act-1976.md) | 1976 No 148 | 2 | 2005-01-25 | yes |
+| [Maori Purposes Act 1977](../act/public/1977/103-maori-purposes-act-1977.md) | 1977 No 103 | 2 | 1977-12-21 | yes |
+| [Maori Purposes Act 1978](../act/public/1978/70-maori-purposes-act-1978.md) | 1978 No 70 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1979](../act/public/1979/136-maori-purposes-act-1979.md) | 1979 No 136 | 2 | 1998-10-22 | yes |
+| [Maori Purposes Act 1980](../act/public/1980/67-maori-purposes-act-1980.md) | 1980 No 67 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1981](../act/public/1981/112-maori-purposes-act-1981.md) | 1981 No 112 | 2 | 1996-06-24 | yes |
+| [Maori Purposes Act 1982](../act/public/1982/124-maori-purposes-act-1982.md) | 1982 No 124 | 2 | 1982-12-04 | yes |
+| [Maori Purposes Act 1983](../act/public/1983/146-maori-purposes-act-1983.md) | 1983 No 146 | 2 | 1993-07-01 | yes |
+| [Maori Purposes Act 1985](../act/public/1985/113-maori-purposes-act-1985.md) | 1985 No 113 | 2 | 1985-07-30 | yes |
 | [Maori Purposes Act 1991 Amendment Act 2001](../act/public/2001/12-maori-purposes-act-1991-amendment-act-2001.md) | 2001 No 12 | 2 | 2007-09-03 | yes |
-| [Maori Purposes Act 1993](../act/public/1993/103-maori-purposes-act-1993.md) | 1993 No 103 | 1 | 1993-09-29 | yes |
+| [Maori Purposes Act 1993](../act/public/1993/103-maori-purposes-act-1993.md) | 1993 No 103 | 2 | 1993-09-29 | yes |
 | [Maori Purposes Act 1993 Amendment Act 2001](../act/public/2001/15-maori-purposes-act-1993-amendment-act-2001.md) | 2001 No 15 | 2 | 2007-09-03 | yes |
 | [Māori Purposes Act 2011](../act/public/2011/73-maori-purposes-act-2011.md) | 2011 No 73 | 1 | 2011-09-15 | yes |
 | [Māori Purposes Act 2017](../act/public/2017/18-maori-purposes-act-2017.md) | 2017 No 18 | 1 | 2017-05-11 | yes |
@@ -196,7 +196,7 @@
 | [Raukawa Claims Settlement Act 2014](../act/public/2014/7-raukawa-claims-settlement-act-2014.md) | 2014 No 7 | 8 | 2026-07-10 | yes |
 | [Rongowhakaata Claims Settlement Act 2012](../act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) | 2012 No 54 | 7 | 2022-04-12 | yes |
 | [Rotoaira Trout Fishing Regulations 1979](../secondary-legislation/pco-drafted/1979/38-rotoaira-trout-fishing-regulations-1979.md) | SR 1979/38 | 4 | 2022-11-29 | yes |
-| [Runanga Iwi Act Repeal Act 1991](../act/public/1991/34-runanga-iwi-act-repeal-act-1991.md) | 1991 No 34 | 1 | 1991-05-14 | yes |
+| [Runanga Iwi Act Repeal Act 1991](../act/public/1991/34-runanga-iwi-act-repeal-act-1991.md) | 1991 No 34 | 2 | 1991-05-14 | yes |
 | [Taitokerau Māori Trust Board Order 2019](../secondary-legislation/pco-drafted/2019/33-taitokerau-maori-trust-board-order-2019.md) | LI 2019/33 | 1 | 2019-02-25 | yes |
 | [Tapuika Claims Settlement Act 2014](../act/public/2014/15-tapuika-claims-settlement-act-2014.md) | 2014 No 15 | 6 | 2022-04-12 | yes |
 | [Taranaki Iwi Claims Settlement Act 2016](../act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) | 2016 No 95 | 5 | 2022-04-12 | yes |
@@ -204,7 +204,7 @@
 | [Taranaki Maori Trust Board Order 2012](../secondary-legislation/pco-drafted/2012/411-taranaki-maori-trust-board-order-2012.md) | SR 2012/411 | 1 | 2012-12-10 | yes |
 | [Tarawera Forest Act 1967](../act/public/1967/45-tarawera-forest-act-1967.md) | 1967 No 45 | 4 | 2014-12-01 | yes |
 | [Taupo District Order 1983](../secondary-legislation/pco-drafted/1983/287-taupo-district-order-1983.md) | SR 1983/287 | 1 | 1983-12-22 | yes |
-| [Tauranga Moana Maori Trust Board Act 1981](../act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | 1981 No 37 | 1 | 1981-10-04 | yes |
+| [Tauranga Moana Maori Trust Board Act 1981](../act/public/1981/37-tauranga-moana-maori-trust-board-act-1981.md) | 1981 No 37 | 2 | 1981-10-04 | yes |
 | [Tauranga-Moana Maori Trust Board Amendment Act 1988](../act/public/1988/232-tauranga-moana-maori-trust-board-amendment-act-1988.md) | 1988 No 232 | 2 | 2007-09-03 | yes |
 | [Te Arawa Lakes Settlement Act 2006](../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md) | 2006 No 43 | 11 | 2022-04-12 | yes |
 | [Te Atiawa Claims Settlement Act 2016](../act/public/2016/94-te-atiawa-claims-settlement-act-2016.md) | 2016 No 94 | 7 | 2022-04-12 | yes |
@@ -255,5 +255,5 @@
 | [Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009](../act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) | 2009 No 50 | 6 | 2023-12-23 | yes |
 | [Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010](../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md) | SR 2010/372 | 1 | 2010-10-18 | yes |
 | [Whakatōhea Claims Settlement Act 2024](../act/public/2024/15-whakatohea-claims-settlement-act-2024.md) | 2024 No 15 | 2 | 2024-06-04 | yes |
-| [Whakatōhea Māori Trust Board Order 2018](../secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) | LI 2018/258 | 1 | 2024-06-05 |  |
+| [Whakatōhea Māori Trust Board Order 2018](../secondary-legislation/pco-drafted/2018/258-whakatohea-maori-trust-board-order-2018.md) | LI 2018/258 | 2 | 2024-06-05 |  |
 | [Whanganui Iwi (Whanganui (Kaitoke) Prison and Northern Part of Whanganui Forest) On-account Settlement Act 2011](../act/public/2011/51-whanganui-iwi-whanganui-kaitoke-prison-and-northern-part-of-whanganui-forest-on.md) | 2011 No 51 | 3 | 2022-04-12 | yes |

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/07fcba99e6a00a48b6a98e9d0b72d21d6affe898/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/07fcba99e6a00a48b6a98e9d0b72d21d6affe898) |  |
-| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e55c0c3d8d0e0a3860fa1b2854a5734eca560d38/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eff3c91e103fc51b0bc5a476a13a547e297ec334..fb796533945205b961104b5d9ad99c1fe08d8915) |
+| 3 September 2007 | [Coroners Act 2006](../../../act/public/2006/38-coroners-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e1dd23c2abba834a66ce31d37c0e514cafdcbfc/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1e1dd23c2abba834a66ce31d37c0e514cafdcbfc) |  |
+| 28 July 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c446f24d47c4aa101bb2b8b1172afbb4dfc4aa6e/act/public/1997/34-armed-forces-discipline-amendment-act-1997.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/408c22419cfe62ed4629ec008946da2849f7a624..6c0299cbe3ab918d57868600aeae5c24dd7b410a) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f3aa4ffb6dfd48f3efa7c3a28e630bce81147e))
+- 3 September 2007: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3d9a789bff9f60874d20ef28ae28fcae7cc3a627))

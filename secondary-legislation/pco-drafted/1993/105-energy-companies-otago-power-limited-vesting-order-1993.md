@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53f1cabee6d395bb4c2908ed2dea26fb934aa286/secondary-legislation/pco-drafted/1993/105-energy-companies-otago-power-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/645d4479105e9c12eacf7c63be9b06caffaaa63c/secondary-legislation/pco-drafted/1993/105-energy-companies-otago-power-limited-vesting-order-1993.md) | first version |  |

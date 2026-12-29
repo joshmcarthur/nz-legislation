@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71d10fb97ccab4aa4497b3d34271c3cca9c15bc0/secondary-legislation/pco-drafted/2011/343-anthrax-prevention-regulations-revocation-order-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb2f2a846a9973140aea8df0eb8264db36459090/secondary-legislation/pco-drafted/2011/343-anthrax-prevention-regulations-revocation-order-2011.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 November 2011: [Anthrax Prevention Regulations 1987](../../../secondary-legislation/pco-drafted/1987/345-anthrax-prevention-regulations-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ee6eeb9dd1d9dd67746cd5ffcddbb8d034d4ec0a))

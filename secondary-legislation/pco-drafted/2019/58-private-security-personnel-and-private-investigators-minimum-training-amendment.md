@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f974bbedacd214b1822be64368d74772d1978340/secondary-legislation/pco-drafted/2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md) | first version |  |
+| 25 March 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2766b508e9b5c2d2b1b36874631baa612b4a268d/secondary-legislation/pco-drafted/2019/58-private-security-personnel-and-private-investigators-minimum-training-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2019: [Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9447880e64c4db2109c88a124cea796e8a98c8f7))
+- 1 May 2019: [Private Security Personnel and Private Investigators (Minimum Training) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/321-private-security-personnel-and-private-investigators-minimum-training.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a8c25a149fa17a5df9736ab89efbe9d38b0d09d2))

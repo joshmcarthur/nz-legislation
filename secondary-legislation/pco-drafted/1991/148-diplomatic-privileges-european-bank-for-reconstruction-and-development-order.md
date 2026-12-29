@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28579a2454ccbe7a6942161f5847d5c485ab9994/secondary-legislation/pco-drafted/1991/148-diplomatic-privileges-european-bank-for-reconstruction-and-development-order.md) | first version |  |
+| 16 August 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dfc4adb92337e69ee39e6e9e29868cded07d3ecd/secondary-legislation/pco-drafted/1991/148-diplomatic-privileges-european-bank-for-reconstruction-and-development-order.md) | first version |  |

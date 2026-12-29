@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 June 2023 | [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf1278246791c31aa9db8a1dade60bbb99516c5e/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bf1278246791c31aa9db8a1dade60bbb99516c5e) |  |
-| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5dfa23e2c40226768eaaf6222c0f162e7ee66cd5/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ba73111e77ded91c9864148bc571321aeccb14ae..8ea3a4cd706f4afc49d302c0a50df8bc130dd2f0) |
+| 15 June 2023 | [Births, Deaths, Marriages, and Relationships Registration Act 2021](../../../act/public/2021/57-births-deaths-marriages-and-relationships-registration-act-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6816b55a1ba4195fafcf3c74679f13462d97315c/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6816b55a1ba4195fafcf3c74679f13462d97315c) |  |
+| 23 September 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3bce974c9cdab5ce8913e383917b529fe07b52a/secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ecd76bcd51656603bab7621c6d68b0dac60ddcc3..03f3c1becd5b53cb5bca19046281a9c771bde99f) |
+
+## What this law changed (1)
+
+- 24 October 2019: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d051f10dd741db0b65b022eefcb1464af509c04))

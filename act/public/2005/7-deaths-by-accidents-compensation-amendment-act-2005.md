@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1109fc7618052877a9729e8f1cd9b7f409507510/act/public/2005/7-deaths-by-accidents-compensation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1109fc7618052877a9729e8f1cd9b7f409507510) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fcc6055867ce716c306385027fa4f417a952e1b/act/public/2005/7-deaths-by-accidents-compensation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bfcc0d5c709ba1157d4ec400fd15c8d9472e5a5c..9df550b2134511588c9af2c073bedd1dd69452f7) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f503eb2383ede261b43e872f499387d6105694a/act/public/2005/7-deaths-by-accidents-compensation-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f503eb2383ede261b43e872f499387d6105694a) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/846c09d1205b8b418577606ca082d32644e04b20/act/public/2005/7-deaths-by-accidents-compensation-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ea3552a44c3325ee9b9f9c54369afa6ca76e05b2..6cafaf5cf8150c5c190fe3a844d880a785bf39eb) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Deaths by Accidents Compensation Act 1952](../../../act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a0e48920f2ad1c008b8c3654b3e21fa3181e8542))
+- 3 September 2007: [Deaths by Accidents Compensation Act 1952](../../../act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/57a1084ada553c4a82284279a7c7e868875545c8))

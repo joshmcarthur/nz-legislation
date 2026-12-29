@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 February 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/042f8aa79b6f5e9df474b300d8e6da8b5e882108/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/042f8aa79b6f5e9df474b300d8e6da8b5e882108) |  |
-| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d5958d6328276c087b973545b0a1e8a11345d3b/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de5bc7bffab278ab7f566f9683082153d45911cb..1aeb917ff663ae518b10ee47315ea48a9ad9b647) |
+| 27 February 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/083103094c3ce8ba5ea64037e28aa1309c9ec1ac/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/083103094c3ce8ba5ea64037e28aa1309c9ec1ac) |  |
+| 27 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b8afa7a5203dbde0e6444998473f82bbcadf3fa/act/public/2023/3-returning-offenders-management-and-information-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/61b2701bfe82773aa0b8c701afac09bee2d9c71a..66ef932bcfa0717996b0c6805598c0201974cded) |
 
 ## What this law changed (1)
 
-- 28 February 2023: [Returning Offenders (Management and Information) Act 2015](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94253f3a1c331dadd1953707672d64df2568df56))
+- 28 February 2023: [Returning Offenders (Management and Information) Act 2015](../../../act/public/2015/112-returning-offenders-management-and-information-act-2015.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5122aeffa273437dba658f259cbcd08335419833))

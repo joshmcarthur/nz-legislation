@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/600b7e863470d670d2ef838dc4fe4b1ff8674965/secondary-legislation/pco-drafted/2007/283-corrections-wiri-station-road-manukau-police-jail-notice-2007.md) | first version |  |
+| 27 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0432291868742b619abb423535635ebe43fd7dc9/secondary-legislation/pco-drafted/2007/283-corrections-wiri-station-road-manukau-police-jail-notice-2007.md) | first version |  |

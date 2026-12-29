@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a13224e3711a7600ed02c2771991a9bb9beb1ace/act/provincial/1872/367-lawrence-athenaeum-and-mining-institute-ordinance-1872-o.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/675313b1fd828fc910b0e88d48ed63a9115cdc51/act/provincial/1872/367-lawrence-athenaeum-and-mining-institute-ordinance-1872-o.md) | first version |  |

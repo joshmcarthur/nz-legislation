@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/633a51a7bbb7533e01c83c3b4b261becb53e8af4/secondary-legislation/pco-drafted/2010/380-submarine-cables-and-pipelines-protection-order-2006-amendment-order-2010.md) | first version |  |
+| 26 October 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/922c6b7f2b7ef1084cf28160c29f28b955f3267a/secondary-legislation/pco-drafted/2010/380-submarine-cables-and-pipelines-protection-order-2006-amendment-order-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2010: [Submarine Cables and Pipelines Protection Order 2006](../../../secondary-legislation/pco-drafted/2006/207-submarine-cables-and-pipelines-protection-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b6ff39c1688f2d8813a29081708731e3f8fd388))
+- 1 December 2010: [Submarine Cables and Pipelines Protection Order 2006](../../../secondary-legislation/pco-drafted/2006/207-submarine-cables-and-pipelines-protection-order-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9443b5edd2bd73ad19387cb09286ac6415c0146d))

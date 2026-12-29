@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a18d38c0844f0335d99a800b0f6416e2b872284/secondary-legislation/pco-drafted/2006/139-community-work-centre-beatty-avenue-manurewa-notice-2006.md) | first version |  |
+| 3 September 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f82608b429e8081ac9a7971c306439339c971213/secondary-legislation/pco-drafted/2006/139-community-work-centre-beatty-avenue-manurewa-notice-2006.md) | first version |  |

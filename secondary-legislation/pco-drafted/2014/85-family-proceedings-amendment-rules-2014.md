@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96cfab3b32793e5dc2f478299b79f9fbcaf3ee00/secondary-legislation/pco-drafted/2014/85-family-proceedings-amendment-rules-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f0188f16ca85b63e6da18cf31e9cd42dcf9e9fd/secondary-legislation/pco-drafted/2014/85-family-proceedings-amendment-rules-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 May 2014: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367a78d46aa27e5b8272d693e275e0eaa4fbb1fc))
+- 1 May 2014: [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0aa9b106c2133d718e6077eb8cb6d7a08162db))

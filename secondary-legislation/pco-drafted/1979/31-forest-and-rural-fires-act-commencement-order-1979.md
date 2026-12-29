@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fd089126bed42568f21b8c5e54f93b1f6ccc5f71/secondary-legislation/pco-drafted/1979/31-forest-and-rural-fires-act-commencement-order-1979.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3a4573466df32c65255fd546bef7c128b809ffe2/secondary-legislation/pco-drafted/1979/31-forest-and-rural-fires-act-commencement-order-1979.md) | first version |  |

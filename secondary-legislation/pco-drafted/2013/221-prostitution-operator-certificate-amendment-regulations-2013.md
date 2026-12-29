@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2b399e967514d676bf043760e440d299d57cff4/secondary-legislation/pco-drafted/2013/221-prostitution-operator-certificate-amendment-regulations-2013.md) | first version |  |
+| 20 May 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7550ee16678bb1ab7a430c75d4ef7dcc776f8974/secondary-legislation/pco-drafted/2013/221-prostitution-operator-certificate-amendment-regulations-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2013: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/346a04fb888c7f4ef486c6fe2f4e10392739ba10))
+- 1 July 2013: [Prostitution (Operator Certificate) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/340-prostitution-operator-certificate-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95e9089997d4416d4b3869dac56b376e97f867f9))

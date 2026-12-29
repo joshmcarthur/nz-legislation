@@ -1,17 +1,28 @@
 # Minors' Contracts Act 1969
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/4ab75e5c45b2b496c2cb6698afba4447021cb686/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/2ed450054b860b2341df1bbc14a46d140d57a5e9/41-minors-contracts-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/41-minors-contracts-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/41/en/latest/) · [All legislation](../../../README.md)
 
 **1969 No 41** · Ended on 1 September 2017. Not on `main` · Ministry of Justice
 
-## 1 version
+## 7 versions
+
+> There is no text between 29 September 1969 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 September 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ab75e5c45b2b496c2cb6698afba4447021cb686/41-minors-contracts-act-1969.md) | first version |  |
+| 1 September 2017 | [Contract and Commercial Law Act 2017](../../../act/public/2017/5-contract-and-commercial-law-act-2017.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ed450054b860b2341df1bbc14a46d140d57a5e9/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b9a283037ccb45bf7985e7b3153deac5992e9cc5) |  |
+| 1 March 2017 | [District Court Act 2016](../../../act/public/2016/49-district-court-act-2016.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9db0947f9f616c1c83655283cc15f0822d88f41/act/public/1969/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9db0947f9f616c1c83655283cc15f0822d88f41) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ec65b076949f1ca0d97a43f76d7828357eaebfe..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
+| 23 April 2014 | [Industry Training and Apprenticeships Amendment Act 2014](../../../act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5189c3a1ed6d61e70f312825ff4d8d64c1e7c324/act/public/1969/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5189c3a1ed6d61e70f312825ff4d8d64c1e7c324) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/269abed5552fb640043ce63d5f2188f92f6f670f..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
+| 1 April 2011 | [Employment Relations Amendment Act 2010](../../../act/public/2010/125-employment-relations-amendment-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/70b3f46fa19ec198d88c02c3a2bf215000823163/act/public/1969/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70b3f46fa19ec198d88c02c3a2bf215000823163) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b1a32f0739334afe1714293b9fc2523720d0b666..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
+| 1 August 2009 | [Disputes Tribunals Amendment Act 2009](../../../act/public/2009/22-disputes-tribunals-amendment-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/1191fc258c75529c9600dc1dc78ef391986f1682/act/public/1969/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1191fc258c75529c9600dc1dc78ef391986f1682) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b86c41bf74c4955dedc377e84512cc2ede5e8ec5..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
+| 3 September 2007 | [Small Claims Tribunals Act 1976](../../../act/public/1976/35-small-claims-tribunals-act-1976.md)<br>[Disputes Tribunal Act 1988](../../../act/public/1988/110-disputes-tribunals-act-1988.md)<br>[Minors' Contracts Amendment Act 2005](../../../act/public/2005/16-minors-contracts-amendment-act-2005.md)<br>[Insurance Law Reform Act 1985](../../../act/public/1985/117-insurance-law-reform-act-1985.md)<br>[Industry Training and Apprenticeships Act 1992](../../../act/public/1992/55-industry-training-act-1992.md)<br>and 17 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea85bbb0117a7b26a2e813b03c842867cd8db5c1/act/public/1969/41-minors-contracts-act-1969.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ea85bbb0117a7b26a2e813b03c842867cd8db5c1) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6ee9479c0a3b3dc72bdf82d9ca91dcd4c57ffa4b..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
+| 29 September 1969 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e13df82b88f3a014825f828eeb8b62b60c38d0ee/act/public/1969/41-minors-contracts-act-1969.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6b4c9eb27dce403b3fae79faae15d4c5cdadfd02..2ed450054b860b2341df1bbc14a46d140d57a5e9) |
 
-## What this law changed (3)
+## What this law changed (6)
 
-- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/114a04a0474f925cd1bb509a534d8471b1da8ebf))
-- 3 September 2007: [Statutes Amendment Act 1951](../../../act/public/1951/81-statutes-amendment-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdc23a6c591911eb71d18f22b36ae604f1f3f10c))
-- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c7f0fd81d51f5890917000c9baf342df9f687f1))
+- 1 July 2003: [Finance Act (No 2) 1948](../../../act/public/1948/78-finance-act-no-2-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d987a0977d07376b8fc72642b3b6738976e615d1))
+- 8 July 2003: [Sale of Goods Act 1908](../../../act/public/1908/168-sale-of-goods-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/504b637350c57d43bfc9c95d324e9b1a6cf40836))
+- 3 September 2007: [Life Insurance Act 1908](../../../act/public/1908/105-life-insurance-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e02d2c856b80717c87d2962b9e99080a4900946))
+- 3 September 2007: [Statutes Amendment Act 1951](../../../act/public/1951/81-statutes-amendment-act-1951.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4b993ffdd30a9a2c53f633e98075f5d4eaa6c64))
+- 3 September 2007: [Niue Act 1966](../../../act/public/1966/38-niue-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a134daa82c07d90ee2862e2212b17610f555d6fb))
+- 14 September 2007: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ebcc735e4dfb47fd9e987ac343cf20d3242f8d26))

@@ -1,6 +1,6 @@
 # New Zealand Railways Corporation Amendment Act 1989
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/101eddec6929fecbde2ba947002bbf5d156bb154/55-new-zealand-railways-corporation-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/55-new-zealand-railways-corporation-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/55/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/00393a946566195bf2b0f6e1915105982d8ebd3e/55-new-zealand-railways-corporation-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/55-new-zealand-railways-corporation-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/55/en/latest/) · [All legislation](../../../README.md)
 
 **1989 No 55** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9c407dbcc1a3daee3c9bf99b34d30ca828d69ee/act/public/1989/55-new-zealand-railways-corporation-amendment-act-1989.md) | first version |  |
+| 31 July 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9388cb28f159c4e91bc1f9d2f41d8f3d8f2919d8/act/public/1989/55-new-zealand-railways-corporation-amendment-act-1989.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff77de4a7c131622e8e7efd30b0c6622932baa94))
+- 1 October 2007: [New Zealand Railways Corporation Act 1981](../../../act/public/1981/119-new-zealand-railways-corporation-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b2770c6de492baccfaf72a43c8de2097dc0e6564))

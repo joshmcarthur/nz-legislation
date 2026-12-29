@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d19ab0cc5bdf635a5efd8750e7b9f8bd82fd4ca/act/public/2016/63-family-courts-amendment-act-2016.md) | first version |  |
+| 17 October 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/32ec16145d0cc8449946551d1fefb410ccbbd593/act/public/2016/63-family-courts-amendment-act-2016.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 March 2017: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bdb867d5e19b96e868ce3cdc99bfe29ee2e2eaf9))
+- 1 March 2017: [Family Court Act 1980](../../../act/public/1980/161-family-courts-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/273057d2ae6b620a5958b419e16e2644bf0a3d83))

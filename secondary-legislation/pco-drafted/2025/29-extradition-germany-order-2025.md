@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/edf5b51ab30a51eadc8ea66688c5314817d8eae2/secondary-legislation/pco-drafted/2025/29-extradition-germany-order-2025.md) | first version |  |
+| 10 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/707e9518499916c59881ccb99910d05e0ba0f88c/secondary-legislation/pco-drafted/2025/29-extradition-germany-order-2025.md) | first version |  |

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c00b4c12ce425d9b1b5b2510452ef9c9fa0db70f/act/local/1913/10-springs-county-council-reclamation-and-empowering-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c00b4c12ce425d9b1b5b2510452ef9c9fa0db70f) |  |
-| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ba5707962ce27c2b9ff5e95ed088bb9a7d5c84db/act/local/1913/10-springs-county-council-reclamation-and-empowering-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/587895abdfe9760a9892e2816528437dc37be5f7..ca919f4191e369346a5452e39735d3e78ad1372f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a0b670d6a15973000c5e9ce2e0fe83ce8b861016/act/local/1913/10-springs-county-council-reclamation-and-empowering-act-1913.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a0b670d6a15973000c5e9ce2e0fe83ce8b861016) |  |
+| 7 November 1913 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e2ba48fda5c91a4fb58238149e762d1b6cd7c71/act/local/1913/10-springs-county-council-reclamation-and-empowering-act-1913.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d8f79f958033853a7e3411bcca776805a95423f3..9c3d3eb4b24375c3bc67363081e5ed19e7663ee5) |

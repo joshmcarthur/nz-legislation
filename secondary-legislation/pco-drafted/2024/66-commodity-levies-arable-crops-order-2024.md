@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/583ef5343dedd97fff5d12f065bc4de705928d3c/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/583ef5343dedd97fff5d12f065bc4de705928d3c) |  |
-| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/06de7043c7d6cb756c4872b740910485952f47d3/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9d5617d40ef9a36f5abfe6600a4151c5c97e7fb0..5ea0cc597846e19d86b222df5ce6261f7ccd6612) |
+| 24 December 2024 | [Secondary Legislation Confirmation Act 2024](../../../act/public/2024/58-secondary-legislation-confirmation-act-2024.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5f014e224f3f895b0b435bedf8db28a9c663350/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c5f014e224f3f895b0b435bedf8db28a9c663350) |  |
+| 13 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/057c74aa6cb5397f4dc4c2569e42f2f3d65ef0ae/secondary-legislation/pco-drafted/2024/66-commodity-levies-arable-crops-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2447216c0f451ea3409fc353877244a9fd6dfa5c..4e788bc44e870e62f9e7be5b21b5f17e59b95ba3) |
+
+## What this law changed (1)
+
+- 1 July 2024: [Commodity Levies (Arable Crops) Order 2018](../../../secondary-legislation/pco-drafted/2018/81-commodity-levies-arable-crops-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5546ae998c4ba3dd3f9d1290c7dcb7154ddb7684))

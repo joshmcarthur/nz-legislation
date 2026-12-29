@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/040b7a311715118b392439c2362bd808875bd193/secondary-legislation/pco-drafted/2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md) | first version |  |
+| 24 August 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf61844db79afa4cea1434d746f258a07beb1eb6/secondary-legislation/pco-drafted/2009/231-education-early-childhood-services-amendment-regulations-no-2-2009.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 24 September 2009: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a893e24003d660c16ee468343861aadb105e563e))
+- 24 September 2009: [Education (Early Childhood Services) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfdf73c5c5109bd5711910d02e853c07a729d7d0))
+- 24 September 2009: [Education (Early Childhood Centres) Fees Regulations 1990](../../../secondary-legislation/pco-drafted/1990/262-education-early-childhood-centres-fees-regulations-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cdc6c39f46a4b169c5db1b318e71a917dd0596ce))

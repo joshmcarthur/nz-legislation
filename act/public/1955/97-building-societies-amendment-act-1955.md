@@ -1,6 +1,6 @@
 # Building Societies Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a48c7f0a65f7de531ffb9b4ae3e349bd9f3582d6/97-building-societies-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/97-building-societies-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/97/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/47a1e49e35d949f50c1b4607d1e71d9badb0689e/97-building-societies-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/97-building-societies-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/97/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 97** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/935112d8709ce834e0b508c2119e3e5da46b82ab/act/public/1955/97-building-societies-amendment-act-1955.md) | first version |  |
+| 27 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78760a4edef58cd798dae83ad800c6500d839852/act/public/1955/97-building-societies-amendment-act-1955.md) | first version |  |

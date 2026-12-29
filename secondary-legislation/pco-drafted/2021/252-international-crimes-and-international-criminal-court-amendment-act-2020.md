@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b9dcfef9f4cb9c60f4913824f8b8eca0e22b26b/secondary-legislation/pco-drafted/2021/252-international-crimes-and-international-criminal-court-amendment-act-2020.md) | first version |  |
+| 13 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21d56f6c52a9f0a5ec491b63e4519adb3aee3ceb/secondary-legislation/pco-drafted/2021/252-international-crimes-and-international-criminal-court-amendment-act-2020.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 October 2021: [International Crimes and International Criminal Court Amendment Act 2020](../../../act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3f6c9d3a15e7ae1d4ce5f938118829b54a1e7710))
+- 14 October 2021: [International Crimes and International Criminal Court Amendment Act 2020](../../../act/public/2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a72b0bfce12c74a69ecb2fcc4a83a70fbe1203e9))

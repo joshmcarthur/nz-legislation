@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41245f99bace7dbbe91565f4dce680a2f871dedc/secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/563ab186b2f4b913965f44223cc9c18f78c19dfc/secondary-legislation/pco-drafted/2006/372-reserve-bank-of-new-zealand-amendment-act-2006-commencement-order-2006.md) | first version |  |

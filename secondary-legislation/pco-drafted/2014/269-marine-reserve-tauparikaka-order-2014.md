@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/50b2a8a6ad8f6356522eae2dba952daa2fd48ed3/secondary-legislation/pco-drafted/2014/269-marine-reserve-tauparikaka-order-2014.md) | first version |  |
+| 11 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ec50a6517aebde51d5891f7194c83e9d4780fb68/secondary-legislation/pco-drafted/2014/269-marine-reserve-tauparikaka-order-2014.md) | first version |  |

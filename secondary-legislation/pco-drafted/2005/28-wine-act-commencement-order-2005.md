@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ece1e31640109bfd0835f40d275c3de3e71868f/secondary-legislation/pco-drafted/2005/28-wine-act-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e4fe80538cb36b35a9c5744150a2b7d715b9508/secondary-legislation/pco-drafted/2005/28-wine-act-commencement-order-2005.md) | first version |  |

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/39cc78030ab615a3fb6499240d3decc6a3746a10/act/public/1999/81-child-support-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/39cc78030ab615a3fb6499240d3decc6a3746a10) |  |
-| 23 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5424d2e805705f0deae9c110b73073087e5deff0/act/public/1999/81-child-support-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/614eaf09af984e5e830bf7776c2d5ac3291ff092..1385571657def6c34de92a7b2f7c3945c941fb07) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a65e05454722411220b189e1e784c19631904784/act/public/1999/81-child-support-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a65e05454722411220b189e1e784c19631904784) |  |
+| 23 July 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee629f681d5a70b0962a26db189b0c63df7103a1/act/public/1999/81-child-support-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de8b6c9d41823570a69273cee7c32ad8d56e7983..a6f7eead985a00eba04304e054ba1a62982f228d) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/735977185bfda05448f05a954a7bde745e931c9d))
-- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a6add291387b28d20b6bcb2f675f015b089302f))
-- 1 April 2008: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f335b8ff1e27ffefde543a65225f737f923fa5a7))
+- 3 September 2007: [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8bdb32b2396126f8b954701930508c727b67f42d))
+- 3 September 2007: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfeb270d02bf05d65d57aa998008e31360434ef))
+- 1 April 2008: [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2edd3fca9bddccdd4249a4c93d011d526d69ae12))

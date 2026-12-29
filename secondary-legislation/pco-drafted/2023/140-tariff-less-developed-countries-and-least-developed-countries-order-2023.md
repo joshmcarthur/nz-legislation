@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b2acc82a6ff84ba8c1d03c9e6036fe03f4bb801/secondary-legislation/pco-drafted/2023/140-tariff-less-developed-countries-and-least-developed-countries-order-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc408337404b1685141667fb9ca764dbf80fa7b/secondary-legislation/pco-drafted/2023/140-tariff-less-developed-countries-and-least-developed-countries-order-2023.md) | first version |  |
+
+## What this law changed (2)
+
+- 1 October 2023: [Tariff (Less Developed Countries and Least Developed Countries) Order 2005](../../../secondary-legislation/pco-drafted/2005/18-tariff-less-developed-countries-and-least-developed-countries-order-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/891296d8d552a8bdffb736bdd643c9cd50ee91f4))
+- 1 October 2023: [Tariff (Less Developed Countries and Least Developed Countries) Amendment Order 2005](../../../secondary-legislation/pco-drafted/2005/258-tariff-less-developed-countries-and-least-developed-countries-amendment-order.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36b80a617e500cc42cc40c9a7aeaefa8c643888d))

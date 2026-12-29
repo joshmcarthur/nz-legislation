@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/398fbbda79ede28c7136b8539b47282bb0d8a2da/act/local/2013/3-kaipara-district-council-validation-of-rates-and-other-matters-act-2013.md) | first version |  |
+| 10 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bdced5790e9495f3110dae1afe1687a51dd71bdb/act/local/2013/3-kaipara-district-council-validation-of-rates-and-other-matters-act-2013.md) | first version |  |

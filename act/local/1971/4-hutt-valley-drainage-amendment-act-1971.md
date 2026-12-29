@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52e345e24061ba80e7f69649fed38a4dda6d982c/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/52e345e24061ba80e7f69649fed38a4dda6d982c) |  |
-| 20 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68e085d7f89185d8b2395db6b30262005a8db62b/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0c7a73adf57660ba992262f3385454e5f23b2625..ab597857dd9275912e64259839176c63db623010) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5a3dea85633a5f6cdd6cbab9a938a0efcedf5559/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5a3dea85633a5f6cdd6cbab9a938a0efcedf5559) |  |
+| 20 August 1971 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5e33a2f99043ef47bc040a52c66d69d8e9786e3a/act/local/1971/4-hutt-valley-drainage-amendment-act-1971.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/813deb461baa5f02beb8755ab3edb72886fed70f..0fae118e3bc0005ec59ce0e9a2eee71e0afd708d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Hutt Valley Drainage Act 1967](../../../act/local/1967/3-hutt-valley-drainage-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b652f885f584ec8a035aa63af5edf0a8cfae4ee))
+- 3 September 2007: [Hutt Valley Drainage Act 1967](../../../act/local/1967/3-hutt-valley-drainage-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3aed1731dec42c3f143496d52508671dfc46795))

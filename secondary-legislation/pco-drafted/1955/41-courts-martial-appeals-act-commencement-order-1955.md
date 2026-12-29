@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dad017fb78ee1cb57bdd007150bf30cf9dc57cd2/secondary-legislation/pco-drafted/1955/41-courts-martial-appeals-act-commencement-order-1955.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe1d47bcba3a5a38c9ad6b98b57a46eb659888b1/secondary-legislation/pco-drafted/1955/41-courts-martial-appeals-act-commencement-order-1955.md) | first version |  |

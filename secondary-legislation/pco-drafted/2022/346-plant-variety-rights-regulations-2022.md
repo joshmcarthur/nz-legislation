@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe7fc1292bf7d491c58255ca4ebc9f238ad576c8/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe7fc1292bf7d491c58255ca4ebc9f238ad576c8) |  |
-| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2204c8ba384144eafb083cd6a3da45f47380b59/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d757cb0d0bac63e38d77157e2e26567a803552bc..1c87aae263dfc1436e9714afee2415ecd50b4446) |
+| 19 December 2022 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d0de55fd7cbcbdc9fe5c10cd39cb418d67334e7/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d0de55fd7cbcbdc9fe5c10cd39cb418d67334e7) |  |
+| 19 December 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f843d78cf3a2a07e1ec2be3decc9ac08258bd42e/secondary-legislation/pco-drafted/2022/346-plant-variety-rights-regulations-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/23c1b62870d563519e19648bda845e80c5cc70ca..95815062a9683a6c18da1cae80f987d024dacc26) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f236d8f0d6e98c14cac05ad988ef1da36b352da/act/public/2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md) | first version |  |
+| 29 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606063138b25af35cb2b7294587dfdc500be7ee7/act/public/2022/35-commerce-grocery-sector-covenants-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/efe019f60dadbac8291308927b7f712d80223db1))
+- 30 June 2022: [Commerce Act 1986](../../../act/public/1986/5-commerce-act-1986.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c06c07e8471f60e98185f87fedcb2222d7d614b9))

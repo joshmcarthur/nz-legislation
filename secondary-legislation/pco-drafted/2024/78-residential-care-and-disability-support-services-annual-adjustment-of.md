@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96940a417f9af92368757feb4c9f2d88feb45856/secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md) | first version |  |
+| 27 May 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d29394c99bc7de33b4afc618f4f82dd7b212516/secondary-legislation/pco-drafted/2024/78-residential-care-and-disability-support-services-annual-adjustment-of.md) | first version |  |

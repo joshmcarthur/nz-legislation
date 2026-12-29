@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ed90a92ceef2935fd65b6dc14e72bf29789dec1/act/public/1952/47-land-drainage-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3ed90a92ceef2935fd65b6dc14e72bf29789dec1) |  |
-| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2d90672b90431d751e8fec5306665bddd335e38/act/public/1952/47-land-drainage-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/035bd2d933af47b7007af4210edb56735f091fc6..1e30b2c4e5da29eed6930d802a926c6871eda460) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7b2ec26f9bb80860cf073d12d0eaab9870600b85/act/public/1952/47-land-drainage-amendment-act-1952.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7b2ec26f9bb80860cf073d12d0eaab9870600b85) |  |
+| 22 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e0d73291e0e61a78400e4d5f604979346520993c/act/public/1952/47-land-drainage-amendment-act-1952.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b16c719917483a0c6eb07a79def955ac14163da1..c566b43f4f8cc747b35bcde9f9076f6d9ab0c8f2) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Drainage Act 1908](../../../act/public/1908/96-land-drainage-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a1e91b071dad3257fd19042735f46653027a546))
+- 3 September 2007: [Land Drainage Act 1908](../../../act/public/1908/96-land-drainage-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5cf82d9cb99cf743bcfe7e223da53baf2e1d96b0))

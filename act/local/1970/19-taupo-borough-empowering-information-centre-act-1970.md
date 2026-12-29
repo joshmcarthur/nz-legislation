@@ -4,8 +4,9 @@
 
 **1970 No 19** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1997 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1e57a705045c66f22229b48e9d08f3bad1394de/act/local/1970/19-taupo-borough-empowering-information-centre-act-1970.md) | first version |  |
+| 1 October 1997 | [Financial Reporting Amendment Act 1997](../../../act/public/1997/17-financial-reporting-amendment-act-1997.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/61923c3fc592b4988194dc5c00ec4170c27852a8/act/local/1970/19-taupo-borough-empowering-information-centre-act-1970.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/61923c3fc592b4988194dc5c00ec4170c27852a8) |  |
+| 13 November 1970 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d17096f457ec075cd8786b5049bd1b4571d7cef9/act/local/1970/19-taupo-borough-empowering-information-centre-act-1970.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/922ddf6ecbc42f1e6a045633e28cdee058161a88..7e1a54c2bfe9857b3424b1aed45a134ca1da57b9) |

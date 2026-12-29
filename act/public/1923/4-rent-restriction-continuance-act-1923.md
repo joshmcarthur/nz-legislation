@@ -1,6 +1,6 @@
 # Rent Restriction Continuance Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6df1c1247cc740ce81b901b6fa3821ea64ffdb2f/4-rent-restriction-continuance-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/4-rent-restriction-continuance-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a937362c52dd670757190951a7302daf7325940f/4-rent-restriction-continuance-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/4-rent-restriction-continuance-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/4/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 July 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63dcc866efe7e72a7f9b2852920f35f0de123493/act/public/1923/4-rent-restriction-continuance-act-1923.md) | first version |  |
+| 30 July 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e1bcebf5513a3b52033b1cdd1dd082682cf7ba6/act/public/1923/4-rent-restriction-continuance-act-1923.md) | first version |  |

@@ -4,8 +4,9 @@
 
 **1948 No 9** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfc6a903c07c95e00534063a8c7541d8b891afaf/act/local/1948/9-canterbury-public-library-act-1948.md) | first version |  |
+| 1 October 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a2774bca616bedda4c1e1c29cb0ed61656dabe6/act/local/1948/9-canterbury-public-library-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/1a2774bca616bedda4c1e1c29cb0ed61656dabe6) |  |
+| 30 September 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/524c062a325ee6c4b8e06cc078057bfd8c6665a3/act/local/1948/9-canterbury-public-library-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8b2b3ab133b80ed3659e01196d105432c8929008..6538b21c0572b782b2c13e4ae996cf5059e5568b) |

@@ -1,11 +1,14 @@
 # COVID-19 Public Health Response (COVID-19 Testing) Order 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c41dd2154814dfc5299e5c97893f169b70ba45ef/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/194bf290dec952b5c85e96bebdba6e3a53c3b023/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/208** · Ended on 29 August 2020. Not on `main` · Ministry of Health
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c41dd2154814dfc5299e5c97893f169b70ba45ef/208-covid-19-public-health-response-covid-19-testing-order-2020.md) | first version |  |
+| 29 August 2020 | [COVID-19 Public Health Response (Required Testing) Order 2020](../../../secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/194bf290dec952b5c85e96bebdba6e3a53c3b023/208-covid-19-public-health-response-covid-19-testing-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab8c0356562b8b0d15b7e0ea654bc472805e92ec) |  |
+| 17 August 2020 | [COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c2a442c0442db43ca1229a5de03f3e45808ea0f/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c2a442c0442db43ca1229a5de03f3e45808ea0f) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4ec78baf4a88ec5df1d505077e0ef816b6baad1c..194bf290dec952b5c85e96bebdba6e3a53c3b023) |
+| 14 August 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/83f049bd9f11eb5d136b9aebae2e4cb3fcf66d99/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/83f049bd9f11eb5d136b9aebae2e4cb3fcf66d99) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec3a9596deb7797779ba433b4ecbf7172bbfccc7..194bf290dec952b5c85e96bebdba6e3a53c3b023) |
+| 14 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8e2b9065cf4b872b814a104836700c57823f9dcd/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8785ad897146aeaacef1b24cd22c48ea453bd17e..194bf290dec952b5c85e96bebdba6e3a53c3b023) |

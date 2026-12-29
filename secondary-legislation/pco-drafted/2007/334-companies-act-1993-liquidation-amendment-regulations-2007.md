@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/816c80c47fd61d7384fc958aee8ed68d59030aaf/secondary-legislation/pco-drafted/2007/334-companies-act-1993-liquidation-amendment-regulations-2007.md) | first version |  |
+| 9 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1bddd67251435706d602301be08a000921e6ca58/secondary-legislation/pco-drafted/2007/334-companies-act-1993-liquidation-amendment-regulations-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 December 2007: [Companies Act 1993 Liquidation Regulations 1994](../../../secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/de245db12f612f4c8ebb1da313dba49a17ba58ad))
+- 3 December 2007: [Companies Act 1993 Liquidation Regulations 1994](../../../secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da2f0d1f859a46f060a3642c277876c36de0041e))

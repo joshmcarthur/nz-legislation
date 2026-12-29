@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4d32e48d111383c4d54206643d570734021d2ac/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a4d32e48d111383c4d54206643d570734021d2ac) |  |
-| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c941b7e0076c96be36f5c3b372b9ae45b4861539/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/aebc22c3ac7991f81d6b6c7c99507ec707188493..3c6efe0556209efaaa6b577866fef56f2429c47a) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd4d77d70743d95a212d438e0643cd3a222c7d14/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd4d77d70743d95a212d438e0643cd3a222c7d14) |  |
+| 18 December 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fdc9f25dc9bfcbac4fa6aa26398c0d664fafdbd1/act/public/2002/56-antarctic-marine-living-resources-amendment-act-2002.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7425427b4530089e856980186f5be1b15e221137..4ee8f73964ebf1092f2842e8d2b448fdf62dad6c) |
 
 ## What this law changed (1)
 
-- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/18f40b639baf5011a8134fbd7db7ef3d0f4335e0))
+- 25 August 2005: [Antarctic Marine Living Resources Act 1981](../../../act/public/1981/53-antarctic-marine-living-resources-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/44e1fac15030a1cad8bb6ca3c8796ee4e1e71f51))

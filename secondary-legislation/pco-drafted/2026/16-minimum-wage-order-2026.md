@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f9f87b00e83a0ff6a6c542d3cc84e72427ba7567/secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | first version |  |
+| 16 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff2c9e2d67844b5f10bbff87d0dd219458275f69/secondary-legislation/pco-drafted/2026/16-minimum-wage-order-2026.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 April 2026: [Minimum Wage Order 2025](../../../secondary-legislation/pco-drafted/2025/16-minimum-wage-order-2025.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27d75ed59cb5ef486264d2eedda971684200dd34))

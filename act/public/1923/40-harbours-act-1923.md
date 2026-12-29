@@ -1,6 +1,6 @@
 # Harbours Act 1923
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bba6b81b9630c2c5cd157a76aa45b565e8fefabc/40-harbours-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/40-harbours-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/40/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/cb5957eb7c90d066fa4c2fa2218d47f1d7f2dfc0/40-harbours-act-1923.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1923/40-harbours-act-1923.md) · [Official version](https://www.legislation.govt.nz/act/public/1923/40/en/latest/) · [All legislation](../../../README.md)
 
 **1923 No 40** · Repealed. Not on `main`
 
@@ -8,18 +8,18 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a6ecef33c84123a8f13912a682d84bdb929cad2/act/public/1923/40-harbours-act-1923.md) | first version |  |
+| 29 August 1923 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ab2940a2c65b65c97aeb6d9b06ae09d1fea5219/act/public/1923/40-harbours-act-1923.md) | first version |  |
 
 ## What this law changed (11)
 
-- 3 September 2007: [Wellington Harbour Board Empowering Act 1908](../../../act/local/1908/16-wellington-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9c9d6713b04ef1c8085a6e27f4d042027633f8f7))
-- 3 September 2007: [Otago Harbour Board Empowering Act 1911](../../../act/local/1911/25-otago-harbour-board-empowering-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f98ae772cda8cf6b7d2d73fdb1e8860e9b82537c))
-- 3 September 2007: [Riverton Harbour Loan and Empowering Act 1911](../../../act/local/1911/26-riverton-harbour-loan-and-empowering-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46b573f27bb07a3cd1a1106f3402800d2a55c8e4))
-- 3 September 2007: [Portobello Road District Lands Vesting Act 1911](../../../act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/860e302643cced77e18784aa5fd808316dff8001))
-- 3 September 2007: [Napier Harbour Board Amendment and Endowment Improvement Act 1912](../../../act/local/1912/31-napier-harbour-board-amendment-and-endowment-improvement-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00a6ba07aa87530d9d18b425ac1bee96962f1c65))
-- 3 September 2007: [Otago Harbour Board Empowering Act 1913](../../../act/local/1913/8-otago-harbour-board-empowering-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a65956149271966bf47e2f1e5a6a9f92632b8c0f))
-- 3 September 2007: [Tauranga Harbour Amendment and Foreshore Vesting Act 1917](../../../act/local/1917/3-tauranga-harbour-amendment-and-foreshore-vesting-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fb81d9b61c3c173d7bc9886ec2d189aed5961d54))
-- 3 September 2007: [Gisborne Harbour Board Enabling Act 1919](../../../act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b26e2254e1fcc8be0fdf4f9932589922cd0a611c))
-- 3 September 2007: [Whakatane Harbour Act 1921-22](../../../act/local/1921/18-whakatane-harbour-act-192122.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef25530fb9bcceaca642d37c5e10c974c36d8380))
-- 3 September 2007: [Waimakariri River Improvement Act 1922](../../../act/local/1922/22-waimakariri-river-improvement-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0d5abd4c21260d77270c60021ccf31ac6de2733f))
-- 3 September 2007: [Reserves and Other Lands Disposal Act 1927](../../../act/public/1927/64-reserves-and-other-lands-disposal-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4eb2d415ace807f66413cd4d997087fb48dec636))
+- 3 September 2007: [Wellington Harbour Board Empowering Act 1908](../../../act/local/1908/16-wellington-harbour-board-empowering-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e435617866f0ae752a7c33704ec9aaf2dc8ef3a))
+- 3 September 2007: [Otago Harbour Board Empowering Act 1911](../../../act/local/1911/25-otago-harbour-board-empowering-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c260ad9fb7b9de6aabf0cd9a3c499e9806e43944))
+- 3 September 2007: [Riverton Harbour Loan and Empowering Act 1911](../../../act/local/1911/26-riverton-harbour-loan-and-empowering-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/421bbd406ca91a8f95a13cb53f66bd4f9bda03f0))
+- 3 September 2007: [Portobello Road District Lands Vesting Act 1911](../../../act/local/1911/37-portobello-road-district-lands-vesting-act-1911.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dde16e7bce5d2d52f297b47e1c7cd93456ee8a2a))
+- 3 September 2007: [Napier Harbour Board Amendment and Endowment Improvement Act 1912](../../../act/local/1912/31-napier-harbour-board-amendment-and-endowment-improvement-act-1912.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/459def660fb335212d72064df2b486f3272b90e8))
+- 3 September 2007: [Otago Harbour Board Empowering Act 1913](../../../act/local/1913/8-otago-harbour-board-empowering-act-1913.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9f1c47dac5c79718d217b0cab3653ff01501959c))
+- 3 September 2007: [Tauranga Harbour Amendment and Foreshore Vesting Act 1917](../../../act/local/1917/3-tauranga-harbour-amendment-and-foreshore-vesting-act-1917.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b962185de3d4d9be06a93d4af8faacf54929ef54))
+- 3 September 2007: [Gisborne Harbour Board Enabling Act 1919](../../../act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3b21b36ef62b0a4186e8b4c14b6a92156e1b00bf))
+- 3 September 2007: [Whakatane Harbour Act 1921-22](../../../act/local/1921/18-whakatane-harbour-act-192122.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33fdebd80d59ea26f6d0e595597c4375a3c1664b))
+- 3 September 2007: [Waimakariri River Improvement Act 1922](../../../act/local/1922/22-waimakariri-river-improvement-act-1922.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4d5cc78e8dfe5bf03f9c859d119ab3112de804d))
+- 3 September 2007: [Reserves and Other Lands Disposal Act 1927](../../../act/public/1927/64-reserves-and-other-lands-disposal-act-1927.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/50572addd75ed6f91e52cdee19f28b2f1a2b55c7))

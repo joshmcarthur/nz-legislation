@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4e7da453db4562753ab70e0cf22b24dcde2dab6a/secondary-legislation/pco-drafted/2025/286-education-and-training-education-health-and-community-industry-skills-board.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e292bc277809d0c8d9e96b288f710dfc99bb73f8/secondary-legislation/pco-drafted/2025/286-education-and-training-education-health-and-community-industry-skills-board.md) | first version |  |

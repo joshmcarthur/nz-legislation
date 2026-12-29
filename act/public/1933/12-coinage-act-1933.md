@@ -1,6 +1,6 @@
 # Coinage Act 1933
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/13816fbf6591866a5d16a060a25b98b73811309f/12-coinage-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/12-coinage-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/12/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3a88f0236fffd17b915ceae4a96c84954f7a24a6/12-coinage-act-1933.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1933/12-coinage-act-1933.md) · [Official version](https://www.legislation.govt.nz/act/public/1933/12/en/latest/) · [All legislation](../../../README.md)
 
 **1933 No 12** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/886222df0e227349be55639e194c437f2fcf26e0/act/public/1933/12-coinage-act-1933.md) | first version |  |
+| 27 November 1933 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0bd7052b8a1773fdaf1e63230f1b2963f41d6929/act/public/1933/12-coinage-act-1933.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3aca9cce23cda3d6520ff8018411ae4ea9778f56/secondary-legislation/pco-drafted/2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md) | first version |  |
+| 22 February 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1f55fe78690373afeffd1e1e5299eb4f15bd7dc/secondary-legislation/pco-drafted/2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2021: [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e84c0c8624b13ba78e3155a211b2762c05146ff5))
+- 26 March 2021: [KiwiSaver Regulations 2006](../../../secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8e22baf02957095d4a1c552d987b52ecfceacee))

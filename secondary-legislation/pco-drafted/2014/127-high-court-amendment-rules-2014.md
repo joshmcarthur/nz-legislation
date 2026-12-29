@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aec8a892723f864655560147fa1b4c94ce029b4/secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md) | first version |  |
+| 16 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/620366de5a64c03a5cbd54ca6d1ef1ebea933f40/secondary-legislation/pco-drafted/2014/127-high-court-amendment-rules-2014.md) | first version |  |
+
+## What this law changed (2)
+
+- 3 June 2014: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eaedce57e26f6b8ab1df39ed9cedd555e13da5f6))
+- 13 September 2014: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fc947914ed562dc60728e27514830ec6d43adcd))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aeb99c878f32a3a6962c06563576c2236fc4d223/secondary-legislation/pco-drafted/2025/251-building-national-multiple-use-approval-amendment-regulations-2025.md) | first version |  |
+| 10 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93631b38162cfe206c95aa758b26e86860f7edec/secondary-legislation/pco-drafted/2025/251-building-national-multiple-use-approval-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 December 2025: [Building (National Multiple-use Approval) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1481257a1b33ba0ffd4959a2978f5aacfab16c0c))
+- 14 December 2025: [Building (National Multiple-use Approval) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/139-building-national-multiple-use-approval-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d496ea0e2710785c715f323b94a84d13e5e96bfc))

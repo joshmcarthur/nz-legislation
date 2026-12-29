@@ -1,6 +1,6 @@
 # Factories Amendment Act 1910
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dcf265a47e93902cea7692b6d6c0a6c6f216d526/67-factories-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/67-factories-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/67/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/092716a07f7d107dcfedae42c9b6932fb00fa4d4/67-factories-amendment-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/67-factories-amendment-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/67/en/latest/) · [All legislation](../../../README.md)
 
 **1910 No 67** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fcf8aee87068be56d30fd4a76e587e50d3e0c496/act/public/1910/67-factories-amendment-act-1910.md) | first version |  |
+| 3 December 1910 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be1a44792cf1da537400c3a8fc44896370118c01/act/public/1910/67-factories-amendment-act-1910.md) | first version |  |

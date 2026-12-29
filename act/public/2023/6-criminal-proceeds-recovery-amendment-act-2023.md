@@ -8,13 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 July 2023 | [Criminal Proceeds (Recovery) Amendment Act 2023 Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/162-criminal-proceeds-recovery-amendment-act-2023-commencement-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/76114c3df98a22738c744824e1406d8665fe8c95/act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/76114c3df98a22738c744824e1406d8665fe8c95) |  |
-| 31 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5b334425dc1177a5ef1fadfb01230a3aa3cecdce/act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5eb46b11784a200e0c2645e9699d4d3fc1c7b43c..57bcc56183fe3f1e9545ab3518f07236f20c7622) |
+| 27 July 2023 | [Criminal Proceeds (Recovery) Amendment Act 2023 Commencement Order 2023](../../../secondary-legislation/pco-drafted/2023/162-criminal-proceeds-recovery-amendment-act-2023-commencement-order-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd1cda721247ce375e3642b5e07dcd098e39ec95/act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd1cda721247ce375e3642b5e07dcd098e39ec95) |  |
+| 31 March 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7694fb6d830ff00e7d12e91bbca90f82d8e55791/act/public/2023/6-criminal-proceeds-recovery-amendment-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/25dd5b27c876f7bccc3b201819d1e35075626afb..08be9e1abb5b4dd90c7886ce8dfdabdfb672e0d0) |
 
 ## What this law changed (5)
 
-- 1 April 2023: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e20f6410891dea8d919f356e12aff5ed63c2119c))
-- 1 April 2023: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f008e9088ea2b08a4fa815f8644d768121193b14))
-- 27 July 2023: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/30a52dbdfa207a40d937867db833446b681813f6))
-- 27 July 2023: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e786b83240a758b22b1fbf1475b167c07dbdcaf))
-- 27 July 2023: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6b8c4399c37d5cdbd3d620f81c0f4e73f1be82d3))
+- 1 April 2023: [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bcdbaaed803a451536cf1d23fd00654a941de1e4))
+- 1 April 2023: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c3d00a3e29d769b434a88910447859d96e2c0316))
+- 27 July 2023: [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/36dd96da173f76a2472fb8642073d618a72e7133))
+- 27 July 2023: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/240071e005489a7968e48fe397acd0832d2fd732))
+- 27 July 2023: [Criminal Proceeds (Recovery) Act 2009](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/72ba937c302f51c2067970b7e2067bddc2fcb133))

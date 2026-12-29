@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4f53d4d3ea28a10d0c9ce82353dd46e47b6b902/secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/85f8b9c7700e04970869c3d0106ff3b7ee778d2f/secondary-legislation/pco-drafted/1990/195-tower-corporation-act-commencement-order-1990.md) | first version |  |

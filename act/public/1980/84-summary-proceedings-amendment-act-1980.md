@@ -1,6 +1,6 @@
 # Summary Proceedings Amendment Act 1980
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/684dea1725533f012369dd9357387d82fadba68b/84-summary-proceedings-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/84-summary-proceedings-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/84/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a10fa3028b58233f8ece7b578cb03fca40696804/84-summary-proceedings-amendment-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/84-summary-proceedings-amendment-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/84/en/latest/) · [All legislation](../../../README.md)
 
 **1980 No 84** · Repealed. Not on `main`
 
@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 January 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f11455a9fe3ecdd0a5db6bae26b8b8181dcc7ffb/act/public/1980/84-summary-proceedings-amendment-act-1980.md) | first version |  |
+| 13 January 1981 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ede1c0e3cf16d68424d30eb54ac1bb9843c292c6/act/public/1980/84-summary-proceedings-amendment-act-1980.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))

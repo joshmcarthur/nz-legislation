@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/147bc6131cf09c9f67372e027868c807f2d91e1f/secondary-legislation/pco-drafted/1984/142-medicines-act-commencement-order-1984.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/464c5809a19be77effe0e2b78cf14cd45b3ec882/secondary-legislation/pco-drafted/1984/142-medicines-act-commencement-order-1984.md) | first version |  |

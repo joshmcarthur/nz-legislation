@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8920e8ea5bcd5d4f626b38cfc07d2ecde8c32bba/act/local/1911/4-oamaru-municipal-exchange-and-market-reserve-leasing-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8920e8ea5bcd5d4f626b38cfc07d2ecde8c32bba) |  |
-| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf58b9df955ae590483134410764b551340f103d/act/local/1911/4-oamaru-municipal-exchange-and-market-reserve-leasing-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0bf7a2b47f549ca01eb006399d9422bee1b7c693..f171af3925f113d39edabdd1fb6846237779d1a9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1fcc2d46c87d8f1b62e5c31b725edd9df9c20ad/act/local/1911/4-oamaru-municipal-exchange-and-market-reserve-leasing-act-1911.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e1fcc2d46c87d8f1b62e5c31b725edd9df9c20ad) |  |
+| 21 October 1911 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7d696400941e5646baaf6681bf9b822ab4ff6592/act/local/1911/4-oamaru-municipal-exchange-and-market-reserve-leasing-act-1911.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/53270fa2c88bd66a96956c041cb2b5a51e7f2692..61e9c4287049e30c8d5fcfbef137b7af8e8f5b7a) |

@@ -8,12 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60e9df4f2892a9d62c45569d0f35ed293ee546dd/act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md) | first version |  |
+| 6 August 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e154c49a8e1f415bbd80e4da61f8b2e3acf29c23/act/public/2020/46-dairy-industry-restructuring-amendment-act-2020.md) | first version |  |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 1 June 2021: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29907f4108a5e980c43a5b8799457cf04e589166))
-- 1 June 2021: [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0cef956fcaa1d6b7c72d3caba7a40a4996a3b1da))
-- 1 June 2021: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2a855a48cd3fcbf40c337ee22033c1974ae361e))
-- 1 June 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/621bf93e84a9dbd073a49916c9a050a822f90241))
-- 1 June 2024: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/90e37ab26a16aaa51d4ff76d69053f78d9ee4a43))
+- 1 June 2021: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/855c6147330f967448802c32b7641a1dfa0ad766))
+- 1 June 2021: [Dairy Industry (Herd Testing and New Zealand Dairy Core Database) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/373-dairy-industry-herd-testing-and-new-zealand-dairy-core-database-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e5a0d8d4210f7caf130b233207d2be9dc41d6de))
+- 1 June 2021: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d5ea271ba8aee8d86da363d80ba8667fac139311))
+- 1 June 2021: [Herd Testing Regulations 1958](../../../secondary-legislation/pco-drafted/1958/44-herd-testing-regulations-1958.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/385f6cff2124ba0182bc2bf98b4d0b3bf0b7a2ff))
+- 1 June 2023: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4b8dd2df85fca8a9e7ef3529e4a6bf9609bbf008))
+- 1 June 2024: [Dairy Industry Restructuring (Raw Milk) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/340-dairy-industry-restructuring-raw-milk-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e0b12530f722fc025a117cf115c89cb2383c25c))

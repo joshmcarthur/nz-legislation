@@ -1,11 +1,12 @@
 # Fisheries (Reappointment of Te Rūnanga o Ngāti Waewae Tangata Tiaki/Kaitiaki) Notice 2014
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b4243459f97889be4b5f2f2fd84acd2c1fbc4db5/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/302/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ead171a198118aad3da3d84a1f172f463112bd93/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/302/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2014/302** · Ended on 27 November 2019. Not on `main` · Ministry for Primary Industries
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4243459f97889be4b5f2f2fd84acd2c1fbc4db5/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) | first version |  |
+| 27 November 2019 | [Fisheries (Notification of Tāngata Tiaki/Kaitiaki for Areas/Rohe Moana of Te Rūnanga o Ngāti Waewae) Notice 2019](../../../secondary-legislation/pco-drafted/2019/263-fisheries-notification-of-tangata-tiaki-kaitiaki-for-areas-rohe-moana-of-te.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ead171a198118aad3da3d84a1f172f463112bd93/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f0b45fe13ae4960ccc7a2b0ffabba750a5291631) |  |
+| 29 August 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3480b4ef7f054c843d43b4ac84133ef765dd0abe/secondary-legislation/pco-drafted/2014/302-fisheries-reappointment-of-te-runanga-o-ngati-waewae-tangata-tiaki-kaitiaki.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0cb8c51c5f8686502d2c0673c521065fefcb0255..ead171a198118aad3da3d84a1f172f463112bd93) |

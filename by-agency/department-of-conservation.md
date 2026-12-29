@@ -4,18 +4,18 @@
 
 | Title | Number | Versions | Latest | On main |
 | --- | --- | --- | --- | --- |
-| [Abel Tasman National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) | SR 1981/62 | 1 | 2009-04-16 |  |
+| [Abel Tasman National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/62-abel-tasman-national-park-bylaws-1981.md) | SR 1981/62 | 2 | 2009-04-16 |  |
 | [Abel Tasman National Park Bylaws 2009](../secondary-legislation/pco-drafted/2009/46-abel-tasman-national-park-bylaws-2009.md) | SR 2009/46 | 2 | 2013-07-01 | yes |
 | [Anaura Bay Recreation Reserve Bylaws 1999](../secondary-legislation/pco-drafted/1999/424-anaura-bay-recreation-reserve-bylaws-1999.md) | SR 1999/424 | 1 | 1999-12-17 | yes |
 | [Aquaculture Reform (Repeals and Transitional Provisions) (Golden Bay and Tasman Bay Interim Aquaculture Management Areas) Order 2005](../secondary-legislation/pco-drafted/2005/300-aquaculture-reform-repeals-and-transitional-provisions-golden-bay-and-tasman.md) | SR 2005/300 | 1 | 2005-11-25 | yes |
 | [Aquaculture Reform (Repeals and Transitional Provisions) (Wilson Bay Interim Aquaculture Management Areas) Order 2008](../secondary-legislation/pco-drafted/2008/18-aquaculture-reform-repeals-and-transitional-provisions-wilson-bay-interim.md) | SR 2008/18 | 1 | 2008-02-18 | yes |
 | [Arthur's Pass National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/63-arthurs-pass-national-park-bylaws-1981.md) | SR 1981/63 | 2 | 2013-07-01 | yes |
 | [Buller River Mouth Wildlife Refuge Order 1973](../secondary-legislation/pco-drafted/1973/272-buller-river-mouth-wildlife-refuge-order-1973.md) | SR 1973/272 | 1 | 1987-04-01 | yes |
-| [Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011](../secondary-legislation/pco-drafted/2011/308-canterbury-earthquake-reserves-actelectricity-network-recovery-order-2011.md) | SR 2011/308 | 1 | 2016-04-19 |  |
-| [Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011](../secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) | SR 2011/368 | 1 | 2021-07-01 |  |
-| [Canterbury Earthquake (Reserves Legislation) Order 2011](../secondary-legislation/pco-drafted/2011/56-canterbury-earthquake-reserves-legislation-order-2011.md) | SR 2011/56 | 1 | 2011-11-10 |  |
+| [Canterbury Earthquake (Reserves Act—Electricity Network Recovery) Order 2011](../secondary-legislation/pco-drafted/2011/308-canterbury-earthquake-reserves-actelectricity-network-recovery-order-2011.md) | SR 2011/308 | 2 | 2016-04-19 |  |
+| [Canterbury Earthquake (Reserves Legislation) Order (No 2) 2011](../secondary-legislation/pco-drafted/2011/368-canterbury-earthquake-reserves-legislation-order-no-2-2011.md) | SR 2011/368 | 3 | 2021-07-01 |  |
+| [Canterbury Earthquake (Reserves Legislation) Order 2011](../secondary-legislation/pco-drafted/2011/56-canterbury-earthquake-reserves-legislation-order-2011.md) | SR 2011/56 | 2 | 2011-11-10 |  |
 | [Canterbury Provincial Buildings Vesting Act 1928](../act/public/1928/38-canterbury-provincial-buildings-vesting-act-1928.md) | 1928 No 38 | 2 | 2007-09-03 | yes |
-| [Chatham Islands (Wildlife) Notice 1977](../secondary-legislation/pco-drafted/1977/106-chatham-islands-wildlife-notice-1977.md) | SR 1977/106 | 1 | 2015-08-20 |  |
+| [Chatham Islands (Wildlife) Notice 1977](../secondary-legislation/pco-drafted/1977/106-chatham-islands-wildlife-notice-1977.md) | SR 1977/106 | 2 | 2015-08-20 |  |
 | [Christchurch City (Reserves) Empowering Act (Ministerial Responsibility) Order 1989](../secondary-legislation/pco-drafted/1989/242-christchurch-city-reserves-empowering-act-ministerial-responsibility-order-1989.md) | SR 1989/242 | 1 | 1989-08-24 | yes |
 | [Conservation (Indigenous Freshwater Fish) Amendment Act 2019](../act/public/2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md) | 2019 No 55 | 1 | 2019-10-21 | yes |
 | [Conservation (Infringement Offences in Regulations) Amendment Regulations 2019](../secondary-legislation/pco-drafted/2019/326-conservation-infringement-offences-in-regulations-amendment-regulations-2019.md) | LI 2019/326 | 1 | 2019-12-16 | yes |
@@ -53,25 +53,25 @@
 | [Freshwater Fisheries Regulations 1983](../secondary-legislation/pco-drafted/1983/277-freshwater-fisheries-regulations-1983.md) | SR 1983/277 | 9 | 2023-12-23 | yes |
 | [Game Animal Council (Herds of Special Interest) Amendment Act 2026](../act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | 2026 No 36 | 2 | 2026-06-30 | yes |
 | [Game Animal Council Act 2013](../act/public/2013/98-game-animal-council-act-2013.md) | 2013 No 98 | 7 | 2026-07-01 | yes |
-| [Game Licences, Fees, and Forms Notice (No 2) 2006](../secondary-legislation/pco-drafted/2006/389-game-licences-fees-and-forms-notice-no-2-2006.md) | SR 2006/389 | 1 | 2008-05-03 |  |
+| [Game Licences, Fees, and Forms Notice (No 2) 2006](../secondary-legislation/pco-drafted/2006/389-game-licences-fees-and-forms-notice-no-2-2006.md) | SR 2006/389 | 2 | 2008-05-03 |  |
 | [Game Licences, Fees, and Forms Notice 2006](../secondary-legislation/pco-drafted/2006/56-game-licences-fees-and-forms-notice-2006.md) | SR 2006/56 | 1 | 2008-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/75-game-licences-fees-and-forms-notice-2008.md) | SR 2008/75 | 1 | 2009-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/66-game-licences-fees-and-forms-notice-2009.md) | SR 2009/66 | 1 | 2010-05-01 |  |
-| [Game Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/32-game-licences-fees-and-forms-notice-2010.md) | SR 2010/32 | 1 | 2012-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/30-game-licences-fees-and-forms-notice-2012.md) | SR 2012/30 | 1 | 2013-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/97-game-licences-fees-and-forms-notice-2013.md) | SR 2013/97 | 1 | 2014-05-03 |  |
-| [Game Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/114-game-licences-fees-and-forms-notice-2014.md) | LI 2014/114 | 1 | 2015-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/67-game-licences-fees-and-forms-notice-2015.md) | LI 2015/67 | 1 | 2016-05-07 |  |
-| [Game Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/77-game-licences-fees-and-forms-notice-2016.md) | LI 2016/77 | 1 | 2017-05-06 |  |
-| [Game Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/46-game-licences-fees-and-forms-notice-2017.md) | LI 2017/46 | 1 | 2018-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) | LI 2018/49 | 1 | 2019-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/71-game-licences-fees-and-forms-notice-2019.md) | LI 2019/71 | 1 | 2020-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/39-game-licences-fees-and-forms-notice-2020.md) | LI 2020/39 | 1 | 2021-05-01 |  |
-| [Game Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/28-game-licences-fees-and-forms-notice-2021.md) | LI 2021/28 | 1 | 2022-05-07 |  |
-| [Game Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/108-game-licences-fees-and-forms-notice-2022.md) | SL 2022/108 | 1 | 2023-05-06 |  |
-| [Game Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/24-game-licences-fees-and-forms-notice-2023.md) | SL 2023/24 | 1 | 2024-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/8-game-licences-fees-and-forms-notice-2024.md) | SL 2024/8 | 1 | 2025-05-03 |  |
-| [Game Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) | SL 2025/4 | 1 | 2026-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/75-game-licences-fees-and-forms-notice-2008.md) | SR 2008/75 | 2 | 2009-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/66-game-licences-fees-and-forms-notice-2009.md) | SR 2009/66 | 2 | 2010-05-01 |  |
+| [Game Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/32-game-licences-fees-and-forms-notice-2010.md) | SR 2010/32 | 2 | 2012-05-05 |  |
+| [Game Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/30-game-licences-fees-and-forms-notice-2012.md) | SR 2012/30 | 2 | 2013-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/97-game-licences-fees-and-forms-notice-2013.md) | SR 2013/97 | 2 | 2014-05-03 |  |
+| [Game Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/114-game-licences-fees-and-forms-notice-2014.md) | LI 2014/114 | 2 | 2015-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/67-game-licences-fees-and-forms-notice-2015.md) | LI 2015/67 | 2 | 2016-05-07 |  |
+| [Game Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/77-game-licences-fees-and-forms-notice-2016.md) | LI 2016/77 | 2 | 2017-05-06 |  |
+| [Game Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/46-game-licences-fees-and-forms-notice-2017.md) | LI 2017/46 | 2 | 2018-05-05 |  |
+| [Game Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) | LI 2018/49 | 2 | 2019-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/71-game-licences-fees-and-forms-notice-2019.md) | LI 2019/71 | 2 | 2020-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/39-game-licences-fees-and-forms-notice-2020.md) | LI 2020/39 | 2 | 2021-05-01 |  |
+| [Game Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/28-game-licences-fees-and-forms-notice-2021.md) | LI 2021/28 | 2 | 2022-05-07 |  |
+| [Game Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/108-game-licences-fees-and-forms-notice-2022.md) | SL 2022/108 | 2 | 2023-05-06 |  |
+| [Game Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/24-game-licences-fees-and-forms-notice-2023.md) | SL 2023/24 | 2 | 2024-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/8-game-licences-fees-and-forms-notice-2024.md) | SL 2024/8 | 2 | 2025-05-03 |  |
+| [Game Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) | SL 2025/4 | 2 | 2026-05-02 |  |
 | [Game Licences, Fees, and Forms Notice 2026](../secondary-legislation/pco-drafted/2026/17-game-licences-fees-and-forms-notice-2026.md) | SL 2026/17 | 1 | 2026-02-10 | yes |
 | [Glory Cove Scenic Reserve Bylaws 2005](../secondary-legislation/pco-drafted/2005/95-glory-cove-scenic-reserve-bylaws-2005.md) | SR 2005/95 | 1 | 2005-04-15 | yes |
 | [Grey-Faced Petrel (Northern Muttonbird) Amendment Notice 2009](../secondary-legislation/pco-drafted/2009/305-grey-faced-petrel-northern-muttonbird-amendment-notice-2009.md) | SR 2009/305 | 1 | 2009-10-10 | yes |
@@ -153,7 +153,7 @@
 | [Marine Reserves Regulations 1993](../secondary-legislation/pco-drafted/1993/230-marine-reserves-regulations-1993.md) | SR 1993/230 | 3 | 2020-02-03 | yes |
 | [Mount Aspiring National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/66-mount-aspiring-national-park-bylaws-1981.md) | SR 1981/66 | 2 | 2013-07-01 | yes |
 | [Mount Cook National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/67-mount-cook-national-park-bylaws-1981.md) | SR 1981/67 | 2 | 2013-07-01 | yes |
-| [Mount Egmont Vesting Act 1978](../act/public/1978/38-mount-egmont-vesting-act-1978.md) | 1978 No 38 | 1 | 2025-02-02 |  |
+| [Mount Egmont Vesting Act 1978](../act/public/1978/38-mount-egmont-vesting-act-1978.md) | 1978 No 38 | 3 | 2025-02-02 |  |
 | [National Parks (Infringement Offences) Regulations 2019](../secondary-legislation/pco-drafted/2019/327-national-parks-infringement-offences-regulations-2019.md) | LI 2019/327 | 2 | 2025-02-02 | yes |
 | [National Parks Act 1980](../act/public/1980/66-national-parks-act-1980.md) | 1980 No 66 | 25 | 2026-07-10 | yes |
 | [National Parks Amendment Act 1996](../act/public/1996/4-national-parks-amendment-act-1996.md) | 1996 No 4 | 2 | 2007-09-03 | yes |
@@ -167,14 +167,14 @@
 | [Nelson Lakes National Park Bylaws 2006](../secondary-legislation/pco-drafted/2006/175-nelson-lakes-national-park-bylaws-2006.md) | SR 2006/175 | 2 | 2013-07-01 | yes |
 | [New Zealand Game Bird Habitat Stamp Amendment Regulations 1997](../secondary-legislation/pco-drafted/1997/177-new-zealand-game-bird-habitat-stamp-amendment-regulations-1997.md) | SR 1997/177 | 1 | 2007-09-03 | yes |
 | [New Zealand Game Bird Habitat Stamp Regulations 1993](../secondary-legislation/pco-drafted/1993/329-new-zealand-game-bird-habitat-stamp-regulations-1993.md) | SR 1993/329 | 3 | 2023-12-23 | yes |
-| [New Zealand Walkways Act 1990](../act/public/1990/32-new-zealand-walkways-act-1990.md) | 1990 No 32 | 1 | 2008-09-30 |  |
-| [New Zealand Walkways Amendment Act 1994](../act/public/1994/115-new-zealand-walkways-amendment-act-1994.md) | 1994 No 115 | 1 | 2008-09-30 |  |
+| [New Zealand Walkways Act 1990](../act/public/1990/32-new-zealand-walkways-act-1990.md) | 1990 No 32 | 3 | 2008-09-30 |  |
+| [New Zealand Walkways Amendment Act 1994](../act/public/1994/115-new-zealand-walkways-amendment-act-1994.md) | 1994 No 115 | 3 | 2008-09-30 |  |
 | [Northland Reserves Amendment Bylaws 2015](../secondary-legislation/pco-drafted/2015/284-northland-reserves-amendment-bylaws-2015.md) | LI 2015/284 | 1 | 2015-11-19 | yes |
 | [Northland Reserves Bylaws 2007](../secondary-legislation/pco-drafted/2007/408-northland-reserves-bylaws-2007.md) | SR 2007/408 | 3 | 2015-12-17 | yes |
 | [Onekaka Inlet Recreation Reserve Bylaws 1995](../secondary-legislation/pco-drafted/1995/224-onekaka-inlet-recreation-reserve-bylaws-1995.md) | SR 1995/224 | 1 | 1995-10-20 | yes |
 | [Palmerston North Showgrounds Order 1991](../secondary-legislation/pco-drafted/1991/243-palmerston-north-showgrounds-order-1991.md) | SR 1991/243 | 1 | 2007-09-03 | yes |
 | [Paynes Ford Scenic Reserve Bylaws 1995](../secondary-legislation/pco-drafted/1995/225-paynes-ford-scenic-reserve-bylaws-1995.md) | SR 1995/225 | 1 | 1995-10-20 | yes |
-| [Pupu Springs Scenic Reserve Bylaws 2007](../secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) | SR 2007/10 | 1 | 2011-09-22 |  |
+| [Pupu Springs Scenic Reserve Bylaws 2007](../secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) | SR 2007/10 | 3 | 2011-09-22 |  |
 | [Queen Elizabeth the Second National Trust Act 1977](../act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) | 1977 No 102 | 7 | 2021-10-28 | yes |
 | [Queen Elizabeth the Second National Trust Amendment Act 1988](../act/public/1988/208-queen-elizabeth-the-second-national-trust-amendment-act-1988.md) | 1988 No 208 | 2 | 2007-09-03 | yes |
 | [Queen Elizabeth the Second National Trust Amendment Act 1991](../act/public/1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md) | 1991 No 37 | 2 | 2007-09-03 | yes |
@@ -189,39 +189,39 @@
 | [Reserves Amendment Act 2010](../act/public/2010/20-reserves-amendment-act-2010.md) | 2010 No 20 | 1 | 2010-04-19 | yes |
 | [Reserves Amendment Act 2013](../act/public/2013/17-reserves-amendment-act-2013.md) | 2013 No 17 | 2 | 2013-05-24 | yes |
 | [Reserves Amendment Act 2015](../act/public/2015/32-reserves-amendment-act-2015.md) | 2015 No 32 | 1 | 2015-03-25 | yes |
-| [Resource Management (Earlier Expiry of Moratorium—Central Pegasus Bay) Order 2004](../secondary-legislation/pco-drafted/2004/319-resource-management-earlier-expiry-of-moratoriumcentral-pegasus-bay-order-2004.md) | SR 2004/319 | 1 | 2008-11-06 |  |
-| [Resource Management (Earlier Expiry of Moratorium—Kaipara Harbour) Order 2004](../secondary-legislation/pco-drafted/2004/378-resource-management-earlier-expiry-of-moratoriumkaipara-harbour-order-2004.md) | SR 2004/378 | 1 | 2008-11-06 |  |
-| [Revocation of Resource Management (Marlborough Sounds Coastal Tendering-Marine Farming) Order](../secondary-legislation/pco-drafted/1999/212-revocation-of-resource-management-marlborough-sounds-coastal-tendering-marine.md) | SR 1999/212 | 1 | 2008-11-06 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2006](../secondary-legislation/pco-drafted/2006/228-sports-fish-licences-fees-and-forms-notice-2006.md) | SR 2006/228 | 1 | 2007-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2007](../secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) | SR 2007/227 | 1 | 2008-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/295-sports-fish-licences-fees-and-forms-notice-2008.md) | SR 2008/295 | 1 | 2009-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/260-sports-fish-licences-fees-and-forms-notice-2009.md) | SR 2009/260 | 1 | 2010-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/273-sports-fish-licences-fees-and-forms-notice-2010.md) | SR 2010/273 | 1 | 2011-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2011](../secondary-legislation/pco-drafted/2011/304-sports-fish-licences-fees-and-forms-notice-2011.md) | SR 2011/304 | 1 | 2012-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/225-sports-fish-licences-fees-and-forms-notice-2012.md) | SR 2012/225 | 1 | 2013-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/339-sports-fish-licences-fees-and-forms-notice-2013.md) | SR 2013/339 | 1 | 2014-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/288-sports-fish-licences-fees-and-forms-notice-2014.md) | LI 2014/288 | 1 | 2015-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/199-sports-fish-licences-fees-and-forms-notice-2015.md) | LI 2015/199 | 1 | 2016-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) | LI 2016/202 | 1 | 2017-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/168-sports-fish-licences-fees-and-forms-notice-2017.md) | LI 2017/168 | 1 | 2018-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/155-sports-fish-licences-fees-and-forms-notice-2018.md) | LI 2018/155 | 1 | 2019-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/212-sports-fish-licences-fees-and-forms-notice-2019.md) | LI 2019/212 | 1 | 2020-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/211-sports-fish-licences-fees-and-forms-notice-2020.md) | LI 2020/211 | 1 | 2021-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/241-sports-fish-licences-fees-and-forms-notice-2021.md) | LI 2021/241 | 1 | 2022-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/237-sports-fish-licences-fees-and-forms-notice-2022.md) | SL 2022/237 | 1 | 2023-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/197-sports-fish-licences-fees-and-forms-notice-2023.md) | SL 2023/197 | 1 | 2024-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/167-sports-fish-licences-fees-and-forms-notice-2024.md) | SL 2024/167 | 1 | 2025-10-01 |  |
-| [Sports Fish Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/177-sports-fish-licences-fees-and-forms-notice-2025.md) | SL 2025/177 | 1 | 2026-10-01 |  |
+| [Resource Management (Earlier Expiry of Moratorium—Central Pegasus Bay) Order 2004](../secondary-legislation/pco-drafted/2004/319-resource-management-earlier-expiry-of-moratoriumcentral-pegasus-bay-order-2004.md) | SR 2004/319 | 2 | 2008-11-06 |  |
+| [Resource Management (Earlier Expiry of Moratorium—Kaipara Harbour) Order 2004](../secondary-legislation/pco-drafted/2004/378-resource-management-earlier-expiry-of-moratoriumkaipara-harbour-order-2004.md) | SR 2004/378 | 2 | 2008-11-06 |  |
+| [Revocation of Resource Management (Marlborough Sounds Coastal Tendering-Marine Farming) Order](../secondary-legislation/pco-drafted/1999/212-revocation-of-resource-management-marlborough-sounds-coastal-tendering-marine.md) | SR 1999/212 | 2 | 2008-11-06 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2006](../secondary-legislation/pco-drafted/2006/228-sports-fish-licences-fees-and-forms-notice-2006.md) | SR 2006/228 | 2 | 2007-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2007](../secondary-legislation/pco-drafted/2007/227-sports-fish-licences-fees-and-forms-notice-2007.md) | SR 2007/227 | 2 | 2008-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/295-sports-fish-licences-fees-and-forms-notice-2008.md) | SR 2008/295 | 2 | 2009-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/260-sports-fish-licences-fees-and-forms-notice-2009.md) | SR 2009/260 | 2 | 2010-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/273-sports-fish-licences-fees-and-forms-notice-2010.md) | SR 2010/273 | 2 | 2011-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2011](../secondary-legislation/pco-drafted/2011/304-sports-fish-licences-fees-and-forms-notice-2011.md) | SR 2011/304 | 2 | 2012-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/225-sports-fish-licences-fees-and-forms-notice-2012.md) | SR 2012/225 | 2 | 2013-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/339-sports-fish-licences-fees-and-forms-notice-2013.md) | SR 2013/339 | 2 | 2014-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/288-sports-fish-licences-fees-and-forms-notice-2014.md) | LI 2014/288 | 2 | 2015-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/199-sports-fish-licences-fees-and-forms-notice-2015.md) | LI 2015/199 | 2 | 2016-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/202-sports-fish-licences-fees-and-forms-notice-2016.md) | LI 2016/202 | 3 | 2017-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/168-sports-fish-licences-fees-and-forms-notice-2017.md) | LI 2017/168 | 2 | 2018-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/155-sports-fish-licences-fees-and-forms-notice-2018.md) | LI 2018/155 | 2 | 2019-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/212-sports-fish-licences-fees-and-forms-notice-2019.md) | LI 2019/212 | 2 | 2020-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/211-sports-fish-licences-fees-and-forms-notice-2020.md) | LI 2020/211 | 2 | 2021-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/241-sports-fish-licences-fees-and-forms-notice-2021.md) | LI 2021/241 | 2 | 2022-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/237-sports-fish-licences-fees-and-forms-notice-2022.md) | SL 2022/237 | 2 | 2023-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/197-sports-fish-licences-fees-and-forms-notice-2023.md) | SL 2023/197 | 2 | 2024-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/167-sports-fish-licences-fees-and-forms-notice-2024.md) | SL 2024/167 | 2 | 2025-10-01 |  |
+| [Sports Fish Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/177-sports-fish-licences-fees-and-forms-notice-2025.md) | SL 2025/177 | 2 | 2026-10-01 |  |
 | [Sports Fish Licences, Fees, and Forms Notice 2026](../secondary-legislation/pco-drafted/2026/244-sports-fish-licences-fees-and-forms-notice-2026.md) | SL 2026/244 | 1 | 2026-08-26 | yes |
 | [State Forest Parks and Forest Recreation Regulations 1979](../secondary-legislation/pco-drafted/1979/214-state-forest-parks-and-forest-recreation-regulations-1979.md) | SR 1979/214 | 2 | 2013-07-01 | yes |
-| [Stewart Island Reserves Empowering Act 1976](../act/public/1976/66-stewart-island-reserves-empowering-act-1976.md) | 1976 No 66 | 1 | 1976-12-02 | yes |
+| [Stewart Island Reserves Empowering Act 1976](../act/public/1976/66-stewart-island-reserves-empowering-act-1976.md) | 1976 No 66 | 2 | 1976-12-02 | yes |
 | [Subantarctic Islands Marine Reserves Act 2014](../act/public/2014/2-subantarctic-islands-marine-reserves-act-2014.md) | 2014 No 2 | 2 | 2021-10-28 | yes |
 | [Sugar Loaf Islands Marine Protected Area Act 1991](../act/public/1991/8-sugar-loaf-islands-marine-protected-area-act-1991.md) | 1991 No 8 | 5 | 2021-10-28 | yes |
 | [Sugar Loaf Islands Marine Protected Area Amendment Act 2012](../act/public/2012/19-sugar-loaf-islands-marine-protected-area-amendment-act-2012.md) | 2012 No 19 | 1 | 2012-02-24 | yes |
-| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007](../secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) | SR 2007/170 | 1 | 2008-07-01 |  |
-| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/177-taupo-district-trout-fishery-licences-fees-and-forms-notice-2008.md) | SR 2008/177 | 1 | 2010-07-01 |  |
-| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/178-taupo-district-trout-fishery-licences-fees-and-forms-notice-2010.md) | SR 2010/178 | 1 | 2011-07-01 |  |
-| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2011](../secondary-legislation/pco-drafted/2011/202-taupo-district-trout-fishery-licences-fees-and-forms-notice-2011.md) | SR 2011/202 | 1 | 2017-07-01 |  |
+| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2007](../secondary-legislation/pco-drafted/2007/170-taupo-district-trout-fishery-licences-fees-and-forms-notice-2007.md) | SR 2007/170 | 2 | 2008-07-01 |  |
+| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/177-taupo-district-trout-fishery-licences-fees-and-forms-notice-2008.md) | SR 2008/177 | 2 | 2010-07-01 |  |
+| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/178-taupo-district-trout-fishery-licences-fees-and-forms-notice-2010.md) | SR 2010/178 | 2 | 2011-07-01 |  |
+| [Taupo District Trout Fishery Licences, Fees, and Forms Notice 2011](../secondary-legislation/pco-drafted/2011/202-taupo-district-trout-fishery-licences-fees-and-forms-notice-2011.md) | SR 2011/202 | 2 | 2017-07-01 |  |
 | [Taupo Fishery Amendment Regulations 2016](../secondary-legislation/pco-drafted/2016/82-taupo-fishery-amendment-regulations-2016.md) | LI 2016/82 | 1 | 2016-04-18 | yes |
 | [Taupo Fishery Regulations 2004](../secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) | SR 2004/135 | 5 | 2020-02-03 | yes |
 | [Te Papa-Kura-o-Taranaki Bylaws 1981](../secondary-legislation/pco-drafted/1981/64-egmont-national-park-bylaws-1981.md) | SR 1981/64 | 3 | 2025-02-02 | yes |
@@ -239,13 +239,13 @@
 | [Trade in Endangered Species Amendment Act 2007](../act/public/2007/85-trade-in-endangered-species-amendment-act-2007.md) | 2007 No 85 | 1 | 2007-11-05 | yes |
 | [Trade in Endangered Species Amendment Act 2015](../act/public/2015/38-trade-in-endangered-species-amendment-act-2015.md) | 2015 No 38 | 1 | 2015-03-25 | yes |
 | [Trade in Endangered Species Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/317-trade-in-endangered-species-amendment-regulations-2008.md) | SR 2008/317 | 1 | 2008-09-15 | yes |
-| [Trade in Endangered Species Order 2005](../secondary-legislation/pco-drafted/2005/93-trade-in-endangered-species-order-2005.md) | SR 2005/93 | 1 | 2008-03-27 |  |
-| [Trade in Endangered Species Order 2008](../secondary-legislation/pco-drafted/2008/39-trade-in-endangered-species-order-2008.md) | SR 2008/39 | 1 | 2011-11-10 |  |
-| [Trade in Endangered Species Order 2011](../secondary-legislation/pco-drafted/2011/369-trade-in-endangered-species-order-2011.md) | SR 2011/369 | 1 | 2014-09-14 |  |
-| [Trade in Endangered Species Order 2014](../secondary-legislation/pco-drafted/2014/259-trade-in-endangered-species-order-2014.md) | LI 2014/259 | 1 | 2017-02-24 |  |
-| [Trade in Endangered Species Order 2017](../secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) | LI 2017/22 | 1 | 2020-01-09 |  |
-| [Trade in Endangered Species Order 2019](../secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) | LI 2019/313 | 1 | 2023-07-13 |  |
-| [Trade in Endangered Species Order 2023](../secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) | SL 2023/139 | 1 | 2026-03-05 |  |
+| [Trade in Endangered Species Order 2005](../secondary-legislation/pco-drafted/2005/93-trade-in-endangered-species-order-2005.md) | SR 2005/93 | 2 | 2008-03-27 |  |
+| [Trade in Endangered Species Order 2008](../secondary-legislation/pco-drafted/2008/39-trade-in-endangered-species-order-2008.md) | SR 2008/39 | 2 | 2011-11-10 |  |
+| [Trade in Endangered Species Order 2011](../secondary-legislation/pco-drafted/2011/369-trade-in-endangered-species-order-2011.md) | SR 2011/369 | 2 | 2014-09-14 |  |
+| [Trade in Endangered Species Order 2014](../secondary-legislation/pco-drafted/2014/259-trade-in-endangered-species-order-2014.md) | LI 2014/259 | 2 | 2017-02-24 |  |
+| [Trade in Endangered Species Order 2017](../secondary-legislation/pco-drafted/2017/22-trade-in-endangered-species-order-2017.md) | LI 2017/22 | 2 | 2020-01-09 |  |
+| [Trade in Endangered Species Order 2019](../secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) | LI 2019/313 | 2 | 2023-07-13 |  |
+| [Trade in Endangered Species Order 2023](../secondary-legislation/pco-drafted/2023/139-trade-in-endangered-species-order-2023.md) | SL 2023/139 | 2 | 2026-03-05 |  |
 | [Trade in Endangered Species Order 2026](../secondary-legislation/pco-drafted/2026/23-trade-in-endangered-species-order-2026.md) | SL 2026/23 | 1 | 2026-02-23 | yes |
 | [Trade in Endangered Species Regulations 1991](../secondary-legislation/pco-drafted/1991/274-trade-in-endangered-species-regulations-1991.md) | SR 1991/274 | 4 | 2020-02-03 | yes |
 | [Tuhua (Mayor Island) Marine Reserve Notice 1993](../secondary-legislation/pco-drafted/1993/42-tuhua-mayor-island-marine-reserve-notice-1993.md) | SR 1993/42 | 1 | 1993-03-19 | yes |
@@ -254,15 +254,15 @@
 | [Waitangi Endowment Act 1932–33](../act/public/1932/44-waitangi-endowment-act-193233.md) | 1932 No 44 | 3 | 2021-10-28 | yes |
 | [Waitangi National Trust Board Act 1932](../act/public/1932/28-waitangi-national-trust-board-act-1932.md) | 1932 No 28 | 6 | 2021-10-28 | yes |
 | [Waitangi National Trust Board Amendment Act 2015](../act/public/2015/115-waitangi-national-trust-board-amendment-act-2015.md) | 2015 No 115 | 1 | 2015-11-23 | yes |
-| [Waitutu Block Settlement Act 1997](../act/public/1997/84-waitutu-block-settlement-act-1997.md) | 1997 No 84 | 1 | 2003-07-01 | yes |
+| [Waitutu Block Settlement Act 1997](../act/public/1997/84-waitutu-block-settlement-act-1997.md) | 1997 No 84 | 2 | 2003-07-01 | yes |
 | [Wanganui River Trust Act 1891](../act/local/1891/19-wanganui-river-trust-act-1891.md) | 1891 No 19 | 3 | 2021-10-28 | yes |
-| [Wellington City Exhibition Grounds Act (Consent to Borrow) Order 1989](../secondary-legislation/pco-drafted/1989/243-wellington-city-exhibition-grounds-act-consent-to-borrow-order-1989.md) | SR 1989/243 | 1 | 2016-05-10 |  |
-| [West Coast Wind-blown Timber (Conservation Lands) Act 2014](../act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md) | 2014 No 48 | 1 | 2019-07-01 |  |
+| [Wellington City Exhibition Grounds Act (Consent to Borrow) Order 1989](../secondary-legislation/pco-drafted/1989/243-wellington-city-exhibition-grounds-act-consent-to-borrow-order-1989.md) | SR 1989/243 | 2 | 2016-05-10 |  |
+| [West Coast Wind-blown Timber (Conservation Lands) Act 2014](../act/public/2014/48-west-coast-wind-blown-timber-conservation-lands-act-2014.md) | 2014 No 48 | 2 | 2019-07-01 |  |
 | [Westland National Park Bylaws 1981](../secondary-legislation/pco-drafted/1981/71-westland-national-park-bylaws-1981.md) | SR 1981/71 | 2 | 2013-07-01 | yes |
 | [Whanganui National Park Bylaws 1993](../secondary-legislation/pco-drafted/1993/342-whanganui-national-park-bylaws-1993.md) | SR 1993/342 | 2 | 2013-07-01 | yes |
-| [Whitebait Fishing (West Coast) Amendment Regulations 2000](../secondary-legislation/pco-drafted/2000/132-whitebait-fishing-west-coast-amendment-regulations-2000.md) | SR 2000/132 | 1 | 2021-08-15 |  |
-| [Whitebait Fishing (West Coast) Regulations 1994](../secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) | SR 1994/66 | 1 | 2021-08-15 |  |
-| [Whitebait Fishing Regulations 1994](../secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) | SR 1994/65 | 1 | 2021-08-15 |  |
+| [Whitebait Fishing (West Coast) Amendment Regulations 2000](../secondary-legislation/pco-drafted/2000/132-whitebait-fishing-west-coast-amendment-regulations-2000.md) | SR 2000/132 | 2 | 2021-08-15 |  |
+| [Whitebait Fishing (West Coast) Regulations 1994](../secondary-legislation/pco-drafted/1994/66-whitebait-fishing-west-coast-regulations-1994.md) | SR 1994/66 | 4 | 2021-08-15 |  |
+| [Whitebait Fishing Regulations 1994](../secondary-legislation/pco-drafted/1994/65-whitebait-fishing-regulations-1994.md) | SR 1994/65 | 4 | 2021-08-15 |  |
 | [Whitebait Fishing Regulations 2021](../secondary-legislation/pco-drafted/2021/180-whitebait-fishing-regulations-2021.md) | LI 2021/180 | 5 | 2023-12-23 | yes |
 | [Wild Animal Control (Infringement Offences) Regulations 2019](../secondary-legislation/pco-drafted/2019/329-wild-animal-control-infringement-offences-regulations-2019.md) | LI 2019/329 | 1 | 2019-12-16 | yes |
 | [Wild Animal Control Act 1977](../act/public/1977/111-wild-animal-control-act-1977.md) | 1977 No 111 | 16 | 2026-09-23 | yes |
@@ -275,17 +275,17 @@
 | [Wildlife (Authorisations) Amendment Act 2025](../act/public/2025/22-wildlife-authorisations-amendment-act-2025.md) | 2025 No 22 | 2 | 2025-05-13 | yes |
 | [Wildlife (Basking Shark) Order 2010](../secondary-legislation/pco-drafted/2010/411-wildlife-basking-shark-order-2010.md) | SR 2010/411 | 1 | 2010-11-15 | yes |
 | [Wildlife (Black Shag and Little Shag) Notice 2012](../secondary-legislation/pco-drafted/2012/185-wildlife-black-shag-and-little-shag-notice-2012.md) | SR 2012/185 | 1 | 2012-07-10 | yes |
-| [Wildlife (Canada Goose) Order 1973](../secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) | SR 1973/2 | 1 | 2010-07-08 |  |
+| [Wildlife (Canada Goose) Order 1973](../secondary-legislation/pco-drafted/1973/2-wildlife-canada-goose-order-1973.md) | SR 1973/2 | 2 | 2010-07-08 |  |
 | [Wildlife (Canada Goose) Order 2011](../secondary-legislation/pco-drafted/2011/128-wildlife-canada-goose-order-2011.md) | SR 2011/128 | 1 | 2011-05-09 | yes |
 | [Wildlife (Chatham Islands) Notice 2015](../secondary-legislation/pco-drafted/2015/179-wildlife-chatham-islands-notice-2015.md) | LI 2015/179 | 1 | 2015-06-30 | yes |
 | [Wildlife (Farming of Unprotected Wildlife) Regulations 1985](../secondary-legislation/pco-drafted/1985/201-wildlife-farming-of-unprotected-wildlife-regulations-1985.md) | SR 1985/201 | 3 | 2020-02-03 | yes |
 | [Wildlife (Mute Swan) Notice 2012](../secondary-legislation/pco-drafted/2012/193-wildlife-mute-swan-notice-2012.md) | SR 2012/193 | 1 | 2012-07-17 | yes |
 | [Wildlife (Oceanic Whitetip Shark) Order 2012](../secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md) | SR 2012/356 | 1 | 2012-12-03 | yes |
-| [Wildlife (Partridge) Order 1960](../secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) | SR 1960/191 | 1 | 2010-07-08 |  |
-| [Wildlife (Peafowl) Order 1960](../secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) | SR 1960/199 | 1 | 2010-07-08 |  |
+| [Wildlife (Partridge) Order 1960](../secondary-legislation/pco-drafted/1960/191-wildlife-partridge-order-1960.md) | SR 1960/191 | 2 | 2010-07-08 |  |
+| [Wildlife (Peafowl) Order 1960](../secondary-legislation/pco-drafted/1960/199-wildlife-peafowl-order-1960.md) | SR 1960/199 | 2 | 2010-07-08 |  |
 | [Wildlife (Penalties and Related Matters) Amendment Act 2000](../act/public/2000/43-wildlife-penalties-and-related-matters-amendment-act-2000.md) | 2000 No 43 | 2 | 2007-09-03 | yes |
 | [Wildlife (Powers) Amendment Act 2017](../act/public/2017/2-wildlife-powers-amendment-act-2017.md) | 2017 No 2 | 1 | 2017-02-13 | yes |
-| [Wildlife (Rainbow Lorikeet) Order 2001](../secondary-legislation/pco-drafted/2001/213-wildlife-rainbow-lorikeet-order-2001.md) | SR 2001/213 | 1 | 2010-07-08 |  |
+| [Wildlife (Rainbow Lorikeet) Order 2001](../secondary-legislation/pco-drafted/2001/213-wildlife-rainbow-lorikeet-order-2001.md) | SR 2001/213 | 2 | 2010-07-08 |  |
 | [Wildlife (White Pointer Shark) Order 2007](../secondary-legislation/pco-drafted/2007/42-wildlife-white-pointer-shark-order-2007.md) | SR 2007/42 | 1 | 2007-09-04 | yes |
 | [Wildlife Act 1953](../act/public/1953/31-wildlife-act-1953.md) | 1953 No 31 | 27 | 2026-06-25 | yes |
 | [Wildlife Amendment Act (No 2) 1996](../act/public/1996/151-wildlife-amendment-act-no-2-1996.md) | 1996 No 151 | 2 | 2007-09-03 | yes |

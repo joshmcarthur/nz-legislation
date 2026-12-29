@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52ac032bfde0e3b1df74cc87087dd025641f191a/secondary-legislation/pco-drafted/2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md) | first version |  |
+| 12 August 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8911317beca9dab8a1041175758c77f09d05995d/secondary-legislation/pco-drafted/2024/165-student-allowances-income-exemptionsfamilyboost-amendment-regulations-2024.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2024: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/14e8eac6a082486dd09480ff682cedff7e5ca3b5))
+- 1 October 2024: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c4fba77d09e91e827a497a53f28b6e6b1262720))

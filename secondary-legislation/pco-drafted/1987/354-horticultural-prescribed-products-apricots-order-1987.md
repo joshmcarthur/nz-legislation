@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c938a1fe45252835740a436c8bd61e3b4c579b3c/secondary-legislation/pco-drafted/1987/354-horticultural-prescribed-products-apricots-order-1987.md) | first version |  |
+| 10 November 2000 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67f28900cda9c0b36bc0f92eb0704e25fece17b0/secondary-legislation/pco-drafted/1987/354-horticultural-prescribed-products-apricots-order-1987.md) | first version |  |

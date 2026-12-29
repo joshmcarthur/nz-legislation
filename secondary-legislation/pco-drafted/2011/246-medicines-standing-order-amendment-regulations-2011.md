@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/245172ebc739bfb7ffb00d27751036d88410178b/secondary-legislation/pco-drafted/2011/246-medicines-standing-order-amendment-regulations-2011.md) | first version |  |
+| 11 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc17aeaf01f23db99e273c8f9d13b893c1a4ac22/secondary-legislation/pco-drafted/2011/246-medicines-standing-order-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 August 2011: [Medicines (Standing Order) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5814cdd5b86b98d21fe675cc00b48b2eb9c8a11c))
+- 1 August 2011: [Medicines (Standing Order) Regulations 2002](../../../secondary-legislation/pco-drafted/2002/373-medicines-standing-order-regulations-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6121682b16556538796f9cefd35b89af474443ff))

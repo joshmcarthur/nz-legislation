@@ -1,6 +1,6 @@
 # Liquid Fuels Trust Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/adab868b67e8ff0234c36e2ca684d480755cd08b/53-liquid-fuels-trust-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/53-liquid-fuels-trust-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/53/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/18457bcc1888874bc1235a81ea964a968a2a0c81/53-liquid-fuels-trust-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/53-liquid-fuels-trust-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/53/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 53** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/63196b5f035515f27b94ecc130017842a52277e6/act/public/1978/53-liquid-fuels-trust-act-1978.md) | first version |  |
+| 13 October 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/399d6a90a0d7dd38a918378ecb9dd75238ba2919/act/public/1978/53-liquid-fuels-trust-act-1978.md) | first version |  |

@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 December 2023 | [Secondary Legislation Confirmation Act 2023](../../../act/public/2023/67-secondary-legislation-confirmation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d5561e3f2961cad7297cc512a50d79dc010a199d/secondary-legislation/pco-drafted/2022/228-commodity-levies-eggs-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d5561e3f2961cad7297cc512a50d79dc010a199d) |  |
-| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bd23526f990fe1f35973fdb15f2d855a9937003/secondary-legislation/pco-drafted/2022/228-commodity-levies-eggs-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bedf3f998367b28e17e9cd913197513fdc836c8d..71ae2485d74f556dfd4680057f5ba1f6e917dab9) |
+| 23 December 2023 | [Secondary Legislation Confirmation Act 2023](../../../act/public/2023/67-secondary-legislation-confirmation-act-2023.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/484fb39d09d77107fc7f1c7cd82249a2c6653d1c/secondary-legislation/pco-drafted/2022/228-commodity-levies-eggs-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/484fb39d09d77107fc7f1c7cd82249a2c6653d1c) |  |
+| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4251ea134c46650d54ead3617d53f1c524fbccb6/secondary-legislation/pco-drafted/2022/228-commodity-levies-eggs-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/50308d7a7f92a126d9917812af2aea0e525b465d..97d9bbf54d76ef0e59c69971df2fdd7d139101ad) |
+
+## What this law changed (1)
+
+- 19 September 2022: [Commodity Levies (Eggs) Order 2016](../../../secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4f43719bb03d8c9faf445b6d1edf6831878d64c))

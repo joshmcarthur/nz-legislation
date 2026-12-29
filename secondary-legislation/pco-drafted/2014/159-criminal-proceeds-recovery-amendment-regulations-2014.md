@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e710ce95e17db20b68594cca46408ee2169fd0ad/secondary-legislation/pco-drafted/2014/159-criminal-proceeds-recovery-amendment-regulations-2014.md) | first version |  |
+| 26 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6286d00910314d7b35a6090b7c4925485ead92d0/secondary-legislation/pco-drafted/2014/159-criminal-proceeds-recovery-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2014: [Criminal Proceeds (Recovery) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e1f9d59bd9b3a2ecedeb554b41d6ea4805d09aaf))
+- 1 July 2014: [Criminal Proceeds (Recovery) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fea6837f300dbf244cb8d9762a2a97977b793fae))

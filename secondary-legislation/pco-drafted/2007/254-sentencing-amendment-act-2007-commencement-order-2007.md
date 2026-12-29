@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1efec70eb07db3a9a4087b49937dbdd8103f939/secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md) | first version |  |
+| 5 November 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7ac002bbfec29b1880d5b2a385404a24447eecfc/secondary-legislation/pco-drafted/2007/254-sentencing-amendment-act-2007-commencement-order-2007.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9409d4ac254e5f0e183d0edec14b14d24ee0900))
+- 1 October 2007: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9dfe9d95ef467ba0a0df4090616a2b32e923f927))

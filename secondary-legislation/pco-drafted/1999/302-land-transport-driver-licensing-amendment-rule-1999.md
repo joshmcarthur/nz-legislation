@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c1fbfa072763846003670161d62ecd1ccda322e9/secondary-legislation/pco-drafted/1999/302-land-transport-driver-licensing-amendment-rule-1999.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/218e2774f1a41379595495ed1a051e5d53905ed2/secondary-legislation/pco-drafted/1999/302-land-transport-driver-licensing-amendment-rule-1999.md) | first version |  |

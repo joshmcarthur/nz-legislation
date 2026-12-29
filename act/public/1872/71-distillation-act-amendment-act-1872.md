@@ -1,6 +1,6 @@
 # Distillation Act Amendment Act 1872
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/240704abf43240bb4b6461339d5e6080ccc7523b/71-distillation-act-amendment-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/71-distillation-act-amendment-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af8ad6a993080a64e5c687436dcbd737faceacf5/71-distillation-act-amendment-act-1872.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1872/71-distillation-act-amendment-act-1872.md) · [Official version](https://www.legislation.govt.nz/act/public/1872/71/en/latest/) · [All legislation](../../../README.md)
 
 **1872 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/615f825aa925f7030ed57c2e87ff4ca68fda5c4e/act/public/1872/71-distillation-act-amendment-act-1872.md) | first version |  |
+| 25 October 1872 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94920a0a8407edccff75a435b77e052d4909610f/act/public/1872/71-distillation-act-amendment-act-1872.md) | first version |  |

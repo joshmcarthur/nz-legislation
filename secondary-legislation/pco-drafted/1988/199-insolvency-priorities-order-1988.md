@@ -1,11 +1,12 @@
 # Insolvency (Priorities) Order 1988
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a2f3007ca0f5d4d4aeddca09dd5b418869556726/199-insolvency-priorities-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/199-insolvency-priorities-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/199/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d8c06eff8553a519862c8ff83e7da053e2ab0b8e/199-insolvency-priorities-order-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1988/199-insolvency-priorities-order-1988.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1988/199/en/latest/) · [All legislation](../../../README.md)
 
 **SR 1988/199** · Ended on 3 December 2007. Not on `main` · Department of Justice
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a2f3007ca0f5d4d4aeddca09dd5b418869556726/199-insolvency-priorities-order-1988.md) | first version |  |
+| 3 December 2007 | [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/d8c06eff8553a519862c8ff83e7da053e2ab0b8e/199-insolvency-priorities-order-1988.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c4e1109e67a1c3f3543e001d289fce10ef418684) |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea0e6e06df222525adf2c860d2daf568ba22c2d1/secondary-legislation/pco-drafted/1988/199-insolvency-priorities-order-1988.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bbae98372d8dc348a1e069c0f9a6c5f5caad33cd..d8c06eff8553a519862c8ff83e7da053e2ab0b8e) |

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea2b7dbb41290b5c155a3fb46674adea78e8e13f/secondary-legislation/pco-drafted/2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md) | first version |  |
+| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/560c7cd71d965c48fa791de28f69fa382c727d60/secondary-legislation/pco-drafted/2015/134-electricity-industry-levy-of-industry-participants-amendment-regulations-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 June 2015: [Electricity Industry (Levy of Industry Participants) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2df506bb2d0b8d04282ad83c4a0c23bf11cba2d))
-- 1 July 2015: [Electricity Industry (Levy of Industry Participants) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aa27141e2bebb400443baa163bef02d18eb232ae))
+- 30 June 2015: [Electricity Industry (Levy of Industry Participants) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/028a8e7b71ff0c0348253003e8ff673cb3956b90))
+- 1 July 2015: [Electricity Industry (Levy of Industry Participants) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/457-electricity-industry-levy-of-industry-participants-regulations-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c94d179f4fbc97d15dfe1e9988cb1ddda279a765))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b18ca92f0163567a809517f568fa622bbd85ba9a/secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md) | first version |  |
+| 31 July 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90f4e677ed010e8e4d9e390756b821a69ca9e780/secondary-legislation/pco-drafted/2017/173-biosecurity-law-reform-act-2012-commencement-order-2017.md) | first version |  |

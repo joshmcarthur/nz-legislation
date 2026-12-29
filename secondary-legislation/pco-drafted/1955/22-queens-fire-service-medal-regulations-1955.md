@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 March 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/12a96ada87ae6adef13bd03cd5a90077296e2716/secondary-legislation/pco-drafted/1955/22-queens-fire-service-medal-regulations-1955.md) | first version |  |
+| 4 March 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c98f68c6025567ed7aaac8f330a182b03690702e/secondary-legislation/pco-drafted/1955/22-queens-fire-service-medal-regulations-1955.md) | first version |  |

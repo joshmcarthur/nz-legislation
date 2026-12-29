@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d923ed348332734fc5c160462fc52ec60933cab/secondary-legislation/pco-drafted/2005/336-land-transport-amendment-act-commencement-order-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea0fd20f149da83e9682d581d6dde5b7a88b6f43/secondary-legislation/pco-drafted/2005/336-land-transport-amendment-act-commencement-order-2005.md) | first version |  |

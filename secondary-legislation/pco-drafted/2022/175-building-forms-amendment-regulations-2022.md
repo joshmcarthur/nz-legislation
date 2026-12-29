@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bf8e841f2af23a98d485fce61ed3d070450abb8d/secondary-legislation/pco-drafted/2022/175-building-forms-amendment-regulations-2022.md) | first version |  |
+| 9 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa9bb267722e670e1d27854a077688026e6f165b/secondary-legislation/pco-drafted/2022/175-building-forms-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 September 2022: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4183fd90e1e15f35451e24d09fa9c0c8eca03c8))
+- 7 September 2022: [Building (Forms) Regulations 2004](../../../secondary-legislation/pco-drafted/2004/385-building-forms-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4f8d56d79c5e390fb8a14f3c765ed73739b43179))

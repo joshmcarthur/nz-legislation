@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6b5681744db35aaff8e174d23aff74d5d73be5e/act/public/1994/105-resource-management-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b6b5681744db35aaff8e174d23aff74d5d73be5e) |  |
-| 17 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7367b79b31ef01460149a717841c9b6391e37918/act/public/1994/105-resource-management-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e3194d06018c6f27db09e56674c9dadbe0b1c600..15176f656542615adb78a0e2b7fc79089dace4a2) |
+| 3 September 2007 | [Resource Management Amendment Act 2003](../../../act/public/2003/23-resource-management-amendment-act-2003.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a172dce74c455d778d2330497f06691f0e425b4/act/public/1994/105-resource-management-amendment-act-1994.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2a172dce74c455d778d2330497f06691f0e425b4) |  |
+| 17 November 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e6811ccd762af1c64792fa24bfccfbe9a46c5117/act/public/1994/105-resource-management-amendment-act-1994.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7bd13dbbf8615696e70c1f7205e285388326451f..c204c40bf39856bcbe96ccfa69eb758d3f37c5c3) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ace00ad6b01359a5809ab077cd4c65d59e6d9509))
+- 3 September 2007: [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6534e8f3a5b878ac16ba851ce5bce5a311d04121))

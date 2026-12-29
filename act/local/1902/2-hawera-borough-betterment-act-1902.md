@@ -1,6 +1,6 @@
 # Hawera Borough Betterment Act 1902
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e84d3dc6a7822939e871c3f90d8f33261815502e/2-hawera-borough-betterment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/2-hawera-borough-betterment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/750ab70d6a550939a0e8ef5545a9cb1e6f34253f/2-hawera-borough-betterment-act-1902.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1902/2-hawera-borough-betterment-act-1902.md) · [Official version](https://www.legislation.govt.nz/act/local/1902/2/en/latest/) · [All legislation](../../../README.md)
 
 **1902 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0a2a35d89f6f95ccf2f8eae14b530f17e302f4a/act/local/1902/2-hawera-borough-betterment-act-1902.md) | first version |  |
+| 13 September 1902 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cc0d7fe645b94f7b250a2238ffac34bed2f5278b/act/local/1902/2-hawera-borough-betterment-act-1902.md) | first version |  |

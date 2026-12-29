@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/657ca5579680b08401cb11f2a42e00d8950a4c40/secondary-legislation/pco-drafted/2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 10 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94686cc5ba73a7d9f4a8f73c3130faf9e80363b4/secondary-legislation/pco-drafted/2011/364-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 February 2012: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/91a1e8528afd51f2eac383add6d521bb84e8319a))
+- 1 February 2012: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/177856efc3a4ab32ae35a2a237b0a77c89190861))

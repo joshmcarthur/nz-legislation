@@ -10,9 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/df1832f49d55ca16bfbced62ef052af02519a628/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/df1832f49d55ca16bfbced62ef052af02519a628) |  |
-| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f18b73190dcdc8fbf4f53f04728876246c2a1cc1/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b7e9808fc616250be280387bb7b9877bdad1d22c..90812325fae56e9be8f0cdafe8431079c5b88da1) |
+| 3 September 2007 | [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/09349bc373d8cb1509d38a22b519fbad1e6bd07f/act/public/1948/77-statutes-amendment-act-1948.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09349bc373d8cb1509d38a22b519fbad1e6bd07f) |  |
+| 3 December 1948 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/963c355a0053a56de335950b5a8defcd59aaf34a/act/public/1948/77-statutes-amendment-act-1948.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8abb8d0f4c0cca8558ac6c07e58a36e4bbfd58dc..70485cff018db5560ad5f6934eb4d5ea587f0b91) |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b7d6d0c83bb67b67e7ad6feef76cb0a908b05c8))
+- 1 February 1995: [Contributory Negligence Act 1947](../../../act/public/1947/3-contributory-negligence-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/307c8e51442a69a880a929181775b534033c4025))
+- 3 September 2007: [Industrial and Provident Societies Act 1908](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/679306920486471ac6cb8c2e153742e9f9a9ab70))

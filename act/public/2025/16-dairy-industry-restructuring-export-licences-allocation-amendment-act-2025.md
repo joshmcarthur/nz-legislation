@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/669b1e6c62e3ac83196f7fda19f174cee82ee158/act/public/2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md) | first version |  |
+| 29 March 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/348bac57fa34f0ea5a42ddbed872617847765e5c/act/public/2025/16-dairy-industry-restructuring-export-licences-allocation-amendment-act-2025.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 1 May 2025: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a331636f1a16eaf9b4ee6f6f99c224c5f1a771a0))
+- 1 May 2025: [Dairy Industry Restructuring Act 2001](../../../act/public/2001/51-dairy-industry-restructuring-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7e3bbe1a74a6e3249bd8bbfa728513d5377b3ca0))
+- 1 May 2025: [Dairy Industry Restructuring (Reallocation of Licences) Order 2007](../../../secondary-legislation/pco-drafted/2007/162-dairy-industry-restructuring-reallocation-of-licences-order-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f3e97dedfc5a4a8227b285bd10d2a5b9be22c870))

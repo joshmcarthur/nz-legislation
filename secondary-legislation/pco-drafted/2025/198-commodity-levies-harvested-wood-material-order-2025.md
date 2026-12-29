@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fd74d667d703ce2e99d4cf0c403879c1a605ea6/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7fd74d667d703ce2e99d4cf0c403879c1a605ea6) |  |
-| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18cce7967e2805f170d98c9c1ca0ae2bd77703a2/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/70ff1e250b48c393cbeb58912ee252fda13b7e16..8642822ae1ac0fe824e9de5e30e9897a4ea928f0) |
+| 1 October 2026 | [Secondary Legislation Confirmation Act 2026](../../../act/public/2026/72-secondary-legislation-confirmation-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a8730f2bed6fb74a0690747ff2eefdd116e863c7/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a8730f2bed6fb74a0690747ff2eefdd116e863c7) |  |
+| 15 September 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/425bc42a3d890804dc300e0971b3fc8da053ce25/secondary-legislation/pco-drafted/2025/198-commodity-levies-harvested-wood-material-order-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5f3c083e36bcf450e937ee114aa4004160bcade1..869f6d1e8ae37440e89f52d13af9ef417a7d2e64) |
+
+## What this law changed (1)
+
+- 18 November 2025: [Commodity Levies (Harvested Wood Material) Order 2019](../../../secondary-legislation/pco-drafted/2019/232-commodity-levies-harvested-wood-material-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/994dce450de1ee9798b1b1cc4bd12259e7b019d9))

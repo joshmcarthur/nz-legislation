@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/091d0e4a4fbacd45702e72ae4bab459944343f40/secondary-legislation/pco-drafted/2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md) | first version |  |
+| 17 June 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f532d1cee7da3065e3f7bb303e4bb2f3b363f6f/secondary-legislation/pco-drafted/2019/129-residential-care-and-disability-support-services-exempt-assetsex-gratia-and.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 June 2019: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/05edb650ea81053ef11703e6ce83e8258646f22e))
+- 21 June 2019: [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/895e12865aba9ff02ac8ad794fa864ff190b71e3))

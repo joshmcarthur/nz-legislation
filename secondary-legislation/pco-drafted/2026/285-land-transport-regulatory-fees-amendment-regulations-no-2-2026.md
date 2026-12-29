@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/551d76b14158e6771d042fb7124d3ef5bcf67d96/secondary-legislation/pco-drafted/2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e0509dc7579b448bfe6bd5ce4a9f1da51f1c07e/secondary-legislation/pco-drafted/2026/285-land-transport-regulatory-fees-amendment-regulations-no-2-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 October 2026: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a230af15c278245584bdabb80187b53339c8a51))
+- 22 October 2026: [Land Transport (Regulatory Fees) Regulations 2023](../../../secondary-legislation/pco-drafted/2023/212-land-transport-regulatory-fees-regulations-2023.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6835fe25ca17150e4377b203b01dc76a30ba7942))

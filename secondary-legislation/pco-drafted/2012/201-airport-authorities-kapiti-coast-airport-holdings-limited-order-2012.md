@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ebeb7f7f5b11757f5b145e7df5ae2f404b75a9b/secondary-legislation/pco-drafted/2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md) | first version |  |
+| 6 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fed3e953ebd1631ecf2fa90e4fdd58fd7ea5d315/secondary-legislation/pco-drafted/2012/201-airport-authorities-kapiti-coast-airport-holdings-limited-order-2012.md) | first version |  |
+
+## What this law changed (1)
+
+- 19 October 2012: [Airport Authorities (Paraparaumu Airport Limited) Order 1995](../../../secondary-legislation/pco-drafted/1995/97-airport-authorities-paraparaumu-airport-limited-order-1995.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1432a5678dd238385612e8536cb8200b11e70de))

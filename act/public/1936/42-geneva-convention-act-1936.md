@@ -1,6 +1,6 @@
 # Geneva Convention Act 1936
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/af71b3f19cd89f5445cb2132c72c196adcdf4013/42-geneva-convention-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/42-geneva-convention-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/42/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6a39bf212a1030d90bbf071989319b70c8d7751/42-geneva-convention-act-1936.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1936/42-geneva-convention-act-1936.md) · [Official version](https://www.legislation.govt.nz/act/public/1936/42/en/latest/) · [All legislation](../../../README.md)
 
 **1936 No 42** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/add2d97f16eead86fef53221090a940ad3807d86/act/public/1936/42-geneva-convention-act-1936.md) | first version |  |
+| 29 October 1936 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eeec68669b0ac09346eac8adf87d479586b868a/act/public/1936/42-geneva-convention-act-1936.md) | first version |  |

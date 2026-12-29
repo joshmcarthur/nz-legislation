@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e6f44ecb3cce91a3a15b5916083616f33f6bfbf/secondary-legislation/pco-drafted/2013/256-state-sector-new-zealand-food-safety-authority-amendment-order-2013.md) | first version |  |
+| 10 June 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4744d292c3a6346d877f4403af2d0e6302497a95/secondary-legislation/pco-drafted/2013/256-state-sector-new-zealand-food-safety-authority-amendment-order-2013.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 June 2013: [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a36d962add5b2b37c34a825a4bf5978130b3e3b4))
+- 30 June 2013: [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/07307fea7a32f9b5404be35d19ce417df3857b8c))

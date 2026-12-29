@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df888ea2a2e57f01f9ac64445fa1eb71c32e4f93/secondary-legislation/pco-drafted/2026/44-resource-management-auckland-unitary-plan-modification-eden-park-regulations.md) | first version |  |
+| 9 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/589b6906c9254860c901b7c69799cec1388da9cd/secondary-legislation/pco-drafted/2026/44-resource-management-auckland-unitary-plan-modification-eden-park-regulations.md) | first version |  |

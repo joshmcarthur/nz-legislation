@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b256865fdfa38af6c62bcc7908793a68821aa90b/act/public/1998/31-companies-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b256865fdfa38af6c62bcc7908793a68821aa90b) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/356118d8f24bbea1e6ee89fd2fa2464dc21661b6/act/public/1998/31-companies-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2b5852d2fcf2b9655b7538af77e209c0b10aad7a..9aba6f05ce49e899606a4a955f42dea3176cc65c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c9344f1f2fa1b352b54109e88140726ddf2a7319/act/public/1998/31-companies-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c9344f1f2fa1b352b54109e88140726ddf2a7319) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0a63b9039d987ce17eaea61eac74755d5ae6e2d4/act/public/1998/31-companies-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0ddd61e5e328779d5f8e83fb4615f9bc57b3980..0a2978fc84f27f0ef0bd23ed4eb1c3cbca9ddcd6) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df025050c1bc899f9ae2ecfd7704eb36e8d9fd97))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))

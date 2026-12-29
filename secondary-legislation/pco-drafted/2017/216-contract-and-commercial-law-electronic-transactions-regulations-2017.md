@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43f6d6e89210c87f38b649da93b9bf93fb58f22/secondary-legislation/pco-drafted/2017/216-contract-and-commercial-law-electronic-transactions-regulations-2017.md) | first version |  |
+| 14 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c90b80d4af2ed4b0a67265278e48b9ec07d6b10/secondary-legislation/pco-drafted/2017/216-contract-and-commercial-law-electronic-transactions-regulations-2017.md) | first version |  |

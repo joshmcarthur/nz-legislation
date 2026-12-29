@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e79924323cd73ba0670cf871ef66e62aa1e6093c/secondary-legislation/pco-drafted/2014/140-community-work-centre-geddes-road-rotorua-notice-2014.md) | first version |  |
+| 28 April 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cd6fb02c60553a7143807185200720ebb9210da2/secondary-legislation/pco-drafted/2014/140-community-work-centre-geddes-road-rotorua-notice-2014.md) | first version |  |

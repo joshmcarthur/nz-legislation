@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 11 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9368ef02b9cb52c6c04be51cf0278d2abc3dd329/secondary-legislation/pco-drafted/2026/347-financial-markets-conduct-forestry-schemes-exemption-notice-2026.md) | first version |  |
+| 11 November 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb481b7abff3017d0eedbda8571c3e7b943c38c0/secondary-legislation/pco-drafted/2026/347-financial-markets-conduct-forestry-schemes-exemption-notice-2026.md) | first version |  |

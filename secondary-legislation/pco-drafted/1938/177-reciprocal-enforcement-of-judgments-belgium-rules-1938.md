@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2889b9a6093caf3cf9423579c39c3cd1434ed0aa/secondary-legislation/pco-drafted/1938/177-reciprocal-enforcement-of-judgments-belgium-rules-1938.md) | first version |  |
+| 22 December 1938 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1c32c1d072f77abac6722f5aee9a8b1b8218eb2d/secondary-legislation/pco-drafted/1938/177-reciprocal-enforcement-of-judgments-belgium-rules-1938.md) | first version |  |

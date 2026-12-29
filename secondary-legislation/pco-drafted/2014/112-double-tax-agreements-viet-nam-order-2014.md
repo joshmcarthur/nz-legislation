@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28a220d75de24a6a66836ef11a7734694956c02f/secondary-legislation/pco-drafted/2014/112-double-tax-agreements-viet-nam-order-2014.md) | first version |  |
+| 24 March 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4d7a611ccf4b55977670546861d64a57e2c1c1e/secondary-legislation/pco-drafted/2014/112-double-tax-agreements-viet-nam-order-2014.md) | first version |  |

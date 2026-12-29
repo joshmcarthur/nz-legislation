@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7dbc7236d20f713fa008648b830a6f21c4728913/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7dbc7236d20f713fa008648b830a6f21c4728913) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9612f68d6f7189d47303a63e2bd2ba5db21ff2b6/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1ccc0c261b8c3ad0cd7d7956d61db81dd4eaee0c..13090bd59838e210363b40e09d807966ca6dbd6f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4377526704e6efe71e4a8b10ce4a39789e71977/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/d4377526704e6efe71e4a8b10ce4a39789e71977) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/190511bd2d76527ad2d30404590e6eaec1d899ee/act/public/1998/63-transport-accident-investigation-commission-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07a77a09d08129640c4e173cc60beb6cae6a5e75..5e63060e0c7d3bdd5e699d9eea6d339a1a30958d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fbd0c4802c2ad817ce7dd5f3f70043a1dc11eed2))
+- 3 September 2007: [Transport Accident Investigation Commission Act 1990](../../../act/public/1990/99-transport-accident-investigation-commission-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7ab552e6dad1d104c2926eb8db34f0c67fa2da02))

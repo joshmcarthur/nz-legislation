@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/10e991a33088e9ec25bc38bac4d216932b802e4a/secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md) | first version |  |
+| 2 June 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a729bf29a4be43baef85c68a4e21df2a1f7162a/secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5c4ddca77a2153b2ae6e2424634f8f3fc6b5d309))
+- 1 July 2015: [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/644adec620ee292114aae2323f922df9eb20501c))

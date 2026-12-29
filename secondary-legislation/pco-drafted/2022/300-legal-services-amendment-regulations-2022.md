@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c0394aff90691c950fb4027a4cb494a13cdf327d/secondary-legislation/pco-drafted/2022/300-legal-services-amendment-regulations-2022.md) | first version |  |
+| 14 November 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4766af360df4c0a8c55c3c0e151955b23cdb69ac/secondary-legislation/pco-drafted/2022/300-legal-services-amendment-regulations-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2023: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99957178369d1c582e4877ed66742daf791aa65d))
+- 1 January 2023: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1f8124c5e5d19324ca004f86aa514cd53c827980))

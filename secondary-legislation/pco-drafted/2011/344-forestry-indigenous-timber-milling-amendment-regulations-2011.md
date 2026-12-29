@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b09a866fb0b5ce057da9c6bf9e4f6842a896f06d/secondary-legislation/pco-drafted/2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md) | first version |  |
+| 3 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/606dba9565c26dd5cc46060ce055fb38eb671dfa/secondary-legislation/pco-drafted/2011/344-forestry-indigenous-timber-milling-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2012: [Forestry (Indigenous Timber Milling) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4aafd7440ec37e1efc607050f5bcab9507f2a5fc))
+- 1 January 2012: [Forestry (Indigenous Timber Milling) Regulations 1993](../../../secondary-legislation/pco-drafted/1993/227-forestry-indigenous-timber-milling-regulations-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/909c8d54cc6a572a189b74bfd1f9ec5aadac52f4))

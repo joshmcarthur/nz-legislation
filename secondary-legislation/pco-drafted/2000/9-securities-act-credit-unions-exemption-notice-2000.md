@@ -1,6 +1,6 @@
 # Securities Act (Credit Unions) Exemption Notice 2000
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e5b60747ad8ec1ada9e1db2ac4940b9c69ecce24/9-securities-act-credit-unions-exemption-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/9-securities-act-credit-unions-exemption-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1cdeedd612d5e807b5d884c7015c1700cc6d6895/9-securities-act-credit-unions-exemption-notice-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/9-securities-act-credit-unions-exemption-notice-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/9/en/latest/) · [All legislation](../../../README.md)
 
 **SR 2000/9** · Ended on 1 January 2005. Not on `main` · Securities Commission
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e5b60747ad8ec1ada9e1db2ac4940b9c69ecce24/9-securities-act-credit-unions-exemption-notice-2000.md) | first version |  |
+| 1 January 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cdeedd612d5e807b5d884c7015c1700cc6d6895/9-securities-act-credit-unions-exemption-notice-2000.md) | first version |  |

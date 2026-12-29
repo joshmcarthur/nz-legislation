@@ -12,12 +12,12 @@
 | [Gambling (Class 4 Net Proceeds) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/136-gambling-class-4-net-proceeds-amendment-regulations-2020.md) | LI 2020/136 | 1 | 2020-06-29 | yes |
 | [Gambling (Class 4 Net Proceeds) Regulations 2004](../secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) | SR 2004/365 | 6 | 2020-07-01 | yes |
 | [Gambling (Definition of Remote Interactive Gambling) Amendment Act 2024](../act/public/2024/44-gambling-definition-of-remote-interactive-gambling-amendment-act-2024.md) | 2024 No 44 | 1 | 2024-10-24 | yes |
-| [Gambling (Electronic Monitoring Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) | SR 2006/41 | 1 | 2008-02-01 |  |
-| [Gambling (Fees and Revocations) Regulations 2004](../secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) | SR 2004/154 | 1 | 2008-02-01 |  |
+| [Gambling (Electronic Monitoring Fees) Regulations 2006](../secondary-legislation/pco-drafted/2006/41-gambling-electronic-monitoring-fees-regulations-2006.md) | SR 2006/41 | 2 | 2008-02-01 |  |
+| [Gambling (Fees and Revocations) Regulations 2004](../secondary-legislation/pco-drafted/2004/154-gambling-fees-and-revocations-regulations-2004.md) | SR 2004/154 | 2 | 2008-02-01 |  |
 | [Gambling (Fees) Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/264-gambling-fees-amendment-regulations-2017.md) | LI 2017/264 | 1 | 2017-09-04 | yes |
 | [Gambling (Fees) Amendment Regulations 2020](../secondary-legislation/pco-drafted/2020/137-gambling-fees-amendment-regulations-2020.md) | LI 2020/137 | 1 | 2020-06-29 | yes |
 | [Gambling (Fees) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/86-gambling-fees-amendment-regulations-2023.md) | SL 2023/86 | 1 | 2023-05-15 | yes |
-| [Gambling (Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) | SR 2007/401 | 1 | 2016-02-01 |  |
+| [Gambling (Fees) Regulations 2007](../secondary-legislation/pco-drafted/2007/401-gambling-fees-regulations-2007.md) | SR 2007/401 | 2 | 2016-02-01 |  |
 | [Gambling (Fees) Regulations 2015](../secondary-legislation/pco-drafted/2015/313-gambling-fees-regulations-2015.md) | LI 2015/313 | 6 | 2023-07-01 | yes |
 | [Gambling (Forms) Amendment Regulations 2012](../secondary-legislation/pco-drafted/2012/237-gambling-forms-amendment-regulations-2012.md) | SR 2012/237 | 1 | 2012-08-27 | yes |
 | [Gambling (Forms) Regulations 2004](../secondary-legislation/pco-drafted/2004/185-gambling-forms-regulations-2004.md) | SR 2004/185 | 3 | 2012-10-01 | yes |
@@ -29,14 +29,14 @@
 | [Gambling (Infringement Notices) Regulations 2004](../secondary-legislation/pco-drafted/2004/366-gambling-infringement-notices-regulations-2004.md) | SR 2004/366 | 2 | 2023-06-15 | yes |
 | [Gambling (Infringement Offences) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/85-gambling-infringement-offences-amendment-regulations-2023.md) | SL 2023/85 | 1 | 2023-05-15 | yes |
 | [Gambling (Infringement Offences) Regulations 2023](../secondary-legislation/pco-drafted/2023/84-gambling-infringement-offences-regulations-2023.md) | SL 2023/84 | 2 | 2023-12-01 | yes |
-| [Gambling (Licensed Promoters) Regulations 2005](../secondary-legislation/pco-drafted/2005/185-gambling-licensed-promoters-regulations-2005.md) | SR 2005/185 | 1 | 2026-06-06 |  |
+| [Gambling (Licensed Promoters) Regulations 2005](../secondary-legislation/pco-drafted/2005/185-gambling-licensed-promoters-regulations-2005.md) | SR 2005/185 | 3 | 2026-06-06 |  |
 | [Gambling (Non-gambling Activities) Regulations 2013](../secondary-legislation/pco-drafted/2013/392-gambling-non-gambling-activities-regulations-2013.md) | SR 2013/392 | 1 | 2013-09-23 | yes |
-| [Gambling (Problem Gambling Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) | SR 2007/106 | 1 | 2010-07-01 |  |
-| [Gambling (Problem Gambling Levy) Regulations 2010](../secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) | SR 2010/113 | 1 | 2013-07-01 |  |
-| [Gambling (Problem Gambling Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/190-gambling-problem-gambling-levy-regulations-2013.md) | SR 2013/190 | 1 | 2016-07-01 |  |
-| [Gambling (Problem Gambling Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/120-gambling-problem-gambling-levy-regulations-2016.md) | LI 2016/120 | 1 | 2019-07-01 |  |
-| [Gambling (Problem Gambling Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) | LI 2019/134 | 1 | 2022-07-01 |  |
-| [Gambling (Problem Gambling Levy) Regulations 2022](../secondary-legislation/pco-drafted/2022/155-gambling-problem-gambling-levy-regulations-2022.md) | SL 2022/155 | 1 | 2025-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2007](../secondary-legislation/pco-drafted/2007/106-gambling-problem-gambling-levy-regulations-2007.md) | SR 2007/106 | 2 | 2010-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2010](../secondary-legislation/pco-drafted/2010/113-gambling-problem-gambling-levy-regulations-2010.md) | SR 2010/113 | 3 | 2013-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2013](../secondary-legislation/pco-drafted/2013/190-gambling-problem-gambling-levy-regulations-2013.md) | SR 2013/190 | 3 | 2016-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2016](../secondary-legislation/pco-drafted/2016/120-gambling-problem-gambling-levy-regulations-2016.md) | LI 2016/120 | 3 | 2019-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2019](../secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) | LI 2019/134 | 5 | 2022-07-01 |  |
+| [Gambling (Problem Gambling Levy) Regulations 2022](../secondary-legislation/pco-drafted/2022/155-gambling-problem-gambling-levy-regulations-2022.md) | SL 2022/155 | 3 | 2025-07-01 |  |
 | [Gambling (Problem Gambling Levy) Regulations 2025](../secondary-legislation/pco-drafted/2025/123-gambling-problem-gambling-levy-regulations-2025.md) | SL 2025/123 | 3 | 2026-05-01 | yes |
 | [Gambling (Prohibited Property) Regulations 2005](../secondary-legislation/pco-drafted/2005/299-gambling-prohibited-property-regulations-2005.md) | SR 2005/299 | 5 | 2026-09-23 | yes |
 | [Gambling (Reinstating COVID-19 Modification) Amendment Act 2021](../act/public/2021/61-gambling-reinstating-covid-19-modification-amendment-act-2021.md) | 2021 No 61 | 1 | 2021-12-20 | yes |
@@ -51,25 +51,25 @@
 | [Gambling Amendment Act 2015](../act/public/2015/3-gambling-amendment-act-2015.md) | 2015 No 3 | 1 | 2015-03-02 | yes |
 | [Game Animal Council (Herds of Special Interest) Amendment Act 2026](../act/public/2026/36-game-animal-council-herds-of-special-interest-amendment-act-2026.md) | 2026 No 36 | 2 | 2026-06-30 | yes |
 | [Game Animal Council Act 2013](../act/public/2013/98-game-animal-council-act-2013.md) | 2013 No 98 | 7 | 2026-07-01 | yes |
-| [Game Licences, Fees, and Forms Notice (No 2) 2006](../secondary-legislation/pco-drafted/2006/389-game-licences-fees-and-forms-notice-no-2-2006.md) | SR 2006/389 | 1 | 2008-05-03 |  |
+| [Game Licences, Fees, and Forms Notice (No 2) 2006](../secondary-legislation/pco-drafted/2006/389-game-licences-fees-and-forms-notice-no-2-2006.md) | SR 2006/389 | 2 | 2008-05-03 |  |
 | [Game Licences, Fees, and Forms Notice 2006](../secondary-legislation/pco-drafted/2006/56-game-licences-fees-and-forms-notice-2006.md) | SR 2006/56 | 1 | 2008-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/75-game-licences-fees-and-forms-notice-2008.md) | SR 2008/75 | 1 | 2009-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/66-game-licences-fees-and-forms-notice-2009.md) | SR 2009/66 | 1 | 2010-05-01 |  |
-| [Game Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/32-game-licences-fees-and-forms-notice-2010.md) | SR 2010/32 | 1 | 2012-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/30-game-licences-fees-and-forms-notice-2012.md) | SR 2012/30 | 1 | 2013-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/97-game-licences-fees-and-forms-notice-2013.md) | SR 2013/97 | 1 | 2014-05-03 |  |
-| [Game Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/114-game-licences-fees-and-forms-notice-2014.md) | LI 2014/114 | 1 | 2015-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/67-game-licences-fees-and-forms-notice-2015.md) | LI 2015/67 | 1 | 2016-05-07 |  |
-| [Game Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/77-game-licences-fees-and-forms-notice-2016.md) | LI 2016/77 | 1 | 2017-05-06 |  |
-| [Game Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/46-game-licences-fees-and-forms-notice-2017.md) | LI 2017/46 | 1 | 2018-05-05 |  |
-| [Game Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) | LI 2018/49 | 1 | 2019-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/71-game-licences-fees-and-forms-notice-2019.md) | LI 2019/71 | 1 | 2020-05-02 |  |
-| [Game Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/39-game-licences-fees-and-forms-notice-2020.md) | LI 2020/39 | 1 | 2021-05-01 |  |
-| [Game Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/28-game-licences-fees-and-forms-notice-2021.md) | LI 2021/28 | 1 | 2022-05-07 |  |
-| [Game Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/108-game-licences-fees-and-forms-notice-2022.md) | SL 2022/108 | 1 | 2023-05-06 |  |
-| [Game Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/24-game-licences-fees-and-forms-notice-2023.md) | SL 2023/24 | 1 | 2024-05-04 |  |
-| [Game Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/8-game-licences-fees-and-forms-notice-2024.md) | SL 2024/8 | 1 | 2025-05-03 |  |
-| [Game Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) | SL 2025/4 | 1 | 2026-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2008](../secondary-legislation/pco-drafted/2008/75-game-licences-fees-and-forms-notice-2008.md) | SR 2008/75 | 2 | 2009-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2009](../secondary-legislation/pco-drafted/2009/66-game-licences-fees-and-forms-notice-2009.md) | SR 2009/66 | 2 | 2010-05-01 |  |
+| [Game Licences, Fees, and Forms Notice 2010](../secondary-legislation/pco-drafted/2010/32-game-licences-fees-and-forms-notice-2010.md) | SR 2010/32 | 2 | 2012-05-05 |  |
+| [Game Licences, Fees, and Forms Notice 2012](../secondary-legislation/pco-drafted/2012/30-game-licences-fees-and-forms-notice-2012.md) | SR 2012/30 | 2 | 2013-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2013](../secondary-legislation/pco-drafted/2013/97-game-licences-fees-and-forms-notice-2013.md) | SR 2013/97 | 2 | 2014-05-03 |  |
+| [Game Licences, Fees, and Forms Notice 2014](../secondary-legislation/pco-drafted/2014/114-game-licences-fees-and-forms-notice-2014.md) | LI 2014/114 | 2 | 2015-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2015](../secondary-legislation/pco-drafted/2015/67-game-licences-fees-and-forms-notice-2015.md) | LI 2015/67 | 2 | 2016-05-07 |  |
+| [Game Licences, Fees, and Forms Notice 2016](../secondary-legislation/pco-drafted/2016/77-game-licences-fees-and-forms-notice-2016.md) | LI 2016/77 | 2 | 2017-05-06 |  |
+| [Game Licences, Fees, and Forms Notice 2017](../secondary-legislation/pco-drafted/2017/46-game-licences-fees-and-forms-notice-2017.md) | LI 2017/46 | 2 | 2018-05-05 |  |
+| [Game Licences, Fees, and Forms Notice 2018](../secondary-legislation/pco-drafted/2018/49-game-licences-fees-and-forms-notice-2018.md) | LI 2018/49 | 2 | 2019-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2019](../secondary-legislation/pco-drafted/2019/71-game-licences-fees-and-forms-notice-2019.md) | LI 2019/71 | 2 | 2020-05-02 |  |
+| [Game Licences, Fees, and Forms Notice 2020](../secondary-legislation/pco-drafted/2020/39-game-licences-fees-and-forms-notice-2020.md) | LI 2020/39 | 2 | 2021-05-01 |  |
+| [Game Licences, Fees, and Forms Notice 2021](../secondary-legislation/pco-drafted/2021/28-game-licences-fees-and-forms-notice-2021.md) | LI 2021/28 | 2 | 2022-05-07 |  |
+| [Game Licences, Fees, and Forms Notice 2022](../secondary-legislation/pco-drafted/2022/108-game-licences-fees-and-forms-notice-2022.md) | SL 2022/108 | 2 | 2023-05-06 |  |
+| [Game Licences, Fees, and Forms Notice 2023](../secondary-legislation/pco-drafted/2023/24-game-licences-fees-and-forms-notice-2023.md) | SL 2023/24 | 2 | 2024-05-04 |  |
+| [Game Licences, Fees, and Forms Notice 2024](../secondary-legislation/pco-drafted/2024/8-game-licences-fees-and-forms-notice-2024.md) | SL 2024/8 | 2 | 2025-05-03 |  |
+| [Game Licences, Fees, and Forms Notice 2025](../secondary-legislation/pco-drafted/2025/4-game-licences-fees-and-forms-notice-2025.md) | SL 2025/4 | 2 | 2026-05-02 |  |
 | [Game Licences, Fees, and Forms Notice 2026](../secondary-legislation/pco-drafted/2026/17-game-licences-fees-and-forms-notice-2026.md) | SL 2026/17 | 1 | 2026-02-10 | yes |
 | [Gaming Act 1894](../act/public/1894/20-gaming-act-1894.md) | 1894 No 20 | 1 | 1894-09-17 |  |
 | [Gaming Act 1908](../act/public/1908/68-gaming-act-1908.md) | 1908 No 68 | 1 | 1908-08-04 |  |
@@ -96,7 +96,7 @@
 | [Gaming Amendment Act 1970](../act/public/1970/64-gaming-amendment-act-1970.md) | 1970 No 64 | 1 | 1970-11-27 |  |
 | [Gaming Amendment Act 1971](../act/public/1971/70-gaming-amendment-act-1971.md) | 1971 No 70 | 1 | 1971-11-27 |  |
 | [Gaming Amendment Act 1972](../act/public/1972/62-gaming-amendment-act-1972.md) | 1972 No 62 | 1 | 1972-10-20 |  |
-| [Gaming Amendment Act Commencement Order 1964](../secondary-legislation/pco-drafted/1964/45-gaming-amendment-act-commencement-order-1964.md) | SR 1964/45 | 1 | 2008-11-06 |  |
+| [Gaming Amendment Act Commencement Order 1964](../secondary-legislation/pco-drafted/1964/45-gaming-amendment-act-commencement-order-1964.md) | SR 1964/45 | 2 | 2008-11-06 |  |
 | [Gaming and Lotteries Act 1881](../act/public/1881/10-gaming-and-lotteries-act-1881.md) | 1881 No 10 | 1 | 1881-09-19 |  |
 | [Gaming and Lotteries Act 1881 Amendment Act 1885](../act/public/1885/12-gaming-and-lotteries-act-1881-amendment-act-1885.md) | 1885 No 12 | 1 | 1885-08-10 |  |
 | [Gaming and Lotteries Act 1977](../act/public/1977/84-gaming-and-lotteries-act-1977.md) | 1977 No 84 | 1 | 1977-12-16 |  |
@@ -136,26 +136,26 @@
 | [Gas (Dispute Resolution Scheme Membership) Class Exemption Amendment Regulations 2017](../secondary-legislation/pco-drafted/2017/243-gas-dispute-resolution-scheme-membership-class-exemption-amendment-regulations.md) | LI 2017/243 | 1 | 2017-08-14 | yes |
 | [Gas (Dispute Resolution Scheme Membership) Class Exemption Regulations 2014](../secondary-legislation/pco-drafted/2014/230-gas-dispute-resolution-scheme-membership-class-exemption-regulations-2014.md) | LI 2014/230 | 2 | 2017-12-01 | yes |
 | [Gas (Information Disclosure and Penalties) Amendment Act 2021](../act/public/2021/30-gas-information-disclosure-and-penalties-amendment-act-2021.md) | 2021 No 30 | 1 | 2021-07-12 | yes |
-| [Gas (Information Disclosure) Regulations 1997](../secondary-legislation/pco-drafted/1997/127-gas-information-disclosure-regulations-1997.md) | SR 1997/127 | 1 | 2014-07-24 |  |
-| [Gas (Information Disclosure) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/203-gas-information-disclosure-regulations-revocation-order-2014.md) | LI 2014/203 | 1 | 2015-03-30 |  |
-| [Gas (Levy of Industry Participants) Regulations 2007](../secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) | SR 2007/139 | 1 | 2008-06-26 |  |
-| [Gas (Levy of Industry Participants) Regulations 2008](../secondary-legislation/pco-drafted/2008/139-gas-levy-of-industry-participants-regulations-2008.md) | SR 2008/139 | 1 | 2009-07-02 |  |
-| [Gas (Levy of Industry Participants) Regulations 2009](../secondary-legislation/pco-drafted/2009/158-gas-levy-of-industry-participants-regulations-2009.md) | SR 2009/158 | 1 | 2010-07-22 |  |
-| [Gas (Levy of Industry Participants) Regulations 2010](../secondary-legislation/pco-drafted/2010/170-gas-levy-of-industry-participants-regulations-2010.md) | SR 2010/170 | 1 | 2011-06-23 |  |
-| [Gas (Levy of Industry Participants) Regulations 2011](../secondary-legislation/pco-drafted/2011/182-gas-levy-of-industry-participants-regulations-2011.md) | SR 2011/182 | 1 | 2012-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2012](../secondary-legislation/pco-drafted/2012/152-gas-levy-of-industry-participants-regulations-2012.md) | SR 2012/152 | 1 | 2013-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2013](../secondary-legislation/pco-drafted/2013/207-gas-levy-of-industry-participants-regulations-2013.md) | SR 2013/207 | 1 | 2015-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2014](../secondary-legislation/pco-drafted/2014/204-gas-levy-of-industry-participants-regulations-2014.md) | LI 2014/204 | 1 | 2016-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2015](../secondary-legislation/pco-drafted/2015/85-gas-levy-of-industry-participants-regulations-2015.md) | LI 2015/85 | 1 | 2017-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2016](../secondary-legislation/pco-drafted/2016/91-gas-levy-of-industry-participants-regulations-2016.md) | LI 2016/91 | 1 | 2018-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2017](../secondary-legislation/pco-drafted/2017/98-gas-levy-of-industry-participants-regulations-2017.md) | LI 2017/98 | 1 | 2019-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2018](../secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md) | LI 2018/75 | 1 | 2020-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2019](../secondary-legislation/pco-drafted/2019/113-gas-levy-of-industry-participants-regulations-2019.md) | LI 2019/113 | 1 | 2021-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2020](../secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) | LI 2020/90 | 1 | 2022-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2021](../secondary-legislation/pco-drafted/2021/119-gas-levy-of-industry-participants-regulations-2021.md) | LI 2021/119 | 1 | 2023-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2022](../secondary-legislation/pco-drafted/2022/138-gas-levy-of-industry-participants-regulations-2022.md) | SL 2022/138 | 1 | 2024-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2023](../secondary-legislation/pco-drafted/2023/92-gas-levy-of-industry-participants-regulations-2023.md) | SL 2023/92 | 1 | 2025-07-01 |  |
-| [Gas (Levy of Industry Participants) Regulations 2024](../secondary-legislation/pco-drafted/2024/64-gas-levy-of-industry-participants-regulations-2024.md) | SL 2024/64 | 1 | 2026-07-01 |  |
+| [Gas (Information Disclosure) Regulations 1997](../secondary-legislation/pco-drafted/1997/127-gas-information-disclosure-regulations-1997.md) | SR 1997/127 | 2 | 2014-07-24 |  |
+| [Gas (Information Disclosure) Regulations Revocation Order 2014](../secondary-legislation/pco-drafted/2014/203-gas-information-disclosure-regulations-revocation-order-2014.md) | LI 2014/203 | 2 | 2015-03-30 |  |
+| [Gas (Levy of Industry Participants) Regulations 2007](../secondary-legislation/pco-drafted/2007/139-gas-levy-of-industry-participants-regulations-2007.md) | SR 2007/139 | 2 | 2008-06-26 |  |
+| [Gas (Levy of Industry Participants) Regulations 2008](../secondary-legislation/pco-drafted/2008/139-gas-levy-of-industry-participants-regulations-2008.md) | SR 2008/139 | 2 | 2009-07-02 |  |
+| [Gas (Levy of Industry Participants) Regulations 2009](../secondary-legislation/pco-drafted/2009/158-gas-levy-of-industry-participants-regulations-2009.md) | SR 2009/158 | 2 | 2010-07-22 |  |
+| [Gas (Levy of Industry Participants) Regulations 2010](../secondary-legislation/pco-drafted/2010/170-gas-levy-of-industry-participants-regulations-2010.md) | SR 2010/170 | 2 | 2011-06-23 |  |
+| [Gas (Levy of Industry Participants) Regulations 2011](../secondary-legislation/pco-drafted/2011/182-gas-levy-of-industry-participants-regulations-2011.md) | SR 2011/182 | 2 | 2012-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2012](../secondary-legislation/pco-drafted/2012/152-gas-levy-of-industry-participants-regulations-2012.md) | SR 2012/152 | 2 | 2013-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2013](../secondary-legislation/pco-drafted/2013/207-gas-levy-of-industry-participants-regulations-2013.md) | SR 2013/207 | 2 | 2015-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2014](../secondary-legislation/pco-drafted/2014/204-gas-levy-of-industry-participants-regulations-2014.md) | LI 2014/204 | 2 | 2016-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2015](../secondary-legislation/pco-drafted/2015/85-gas-levy-of-industry-participants-regulations-2015.md) | LI 2015/85 | 2 | 2017-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2016](../secondary-legislation/pco-drafted/2016/91-gas-levy-of-industry-participants-regulations-2016.md) | LI 2016/91 | 2 | 2018-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2017](../secondary-legislation/pco-drafted/2017/98-gas-levy-of-industry-participants-regulations-2017.md) | LI 2017/98 | 2 | 2019-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2018](../secondary-legislation/pco-drafted/2018/75-gas-levy-of-industry-participants-regulations-2018.md) | LI 2018/75 | 2 | 2020-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2019](../secondary-legislation/pco-drafted/2019/113-gas-levy-of-industry-participants-regulations-2019.md) | LI 2019/113 | 2 | 2021-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2020](../secondary-legislation/pco-drafted/2020/90-gas-levy-of-industry-participants-regulations-2020.md) | LI 2020/90 | 2 | 2022-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2021](../secondary-legislation/pco-drafted/2021/119-gas-levy-of-industry-participants-regulations-2021.md) | LI 2021/119 | 2 | 2023-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2022](../secondary-legislation/pco-drafted/2022/138-gas-levy-of-industry-participants-regulations-2022.md) | SL 2022/138 | 2 | 2024-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2023](../secondary-legislation/pco-drafted/2023/92-gas-levy-of-industry-participants-regulations-2023.md) | SL 2023/92 | 2 | 2025-07-01 |  |
+| [Gas (Levy of Industry Participants) Regulations 2024](../secondary-legislation/pco-drafted/2024/64-gas-levy-of-industry-participants-regulations-2024.md) | SL 2024/64 | 2 | 2026-07-01 |  |
 | [Gas (Levy of Industry Participants) Regulations 2025](../secondary-legislation/pco-drafted/2025/88-gas-levy-of-industry-participants-regulations-2025.md) | SL 2025/88 | 1 | 2025-05-19 | yes |
 | [Gas (Levy of Industry Participants) Regulations 2026](../secondary-legislation/pco-drafted/2026/97-gas-levy-of-industry-participants-regulations-2026.md) | SL 2026/97 | 1 | 2026-05-18 | yes |
 | [Gas (Market Transparency) Amendment Act 2026](../act/public/2026/28-gas-market-transparency-amendment-act-2026.md) | 2026 No 28 | 2 | 2026-06-05 | yes |
@@ -179,10 +179,10 @@
 | [Gas Amendment Act 2007](../act/public/2007/60-gas-amendment-act-2007.md) | 2007 No 60 | 1 | 2008-01-18 | yes |
 | [Gas Amendment Act 2010](../act/public/2010/17-gas-amendment-act-2010.md) | 2010 No 17 | 1 | 2010-04-19 | yes |
 | [Gas Amendment Act 2012](../act/public/2012/103-gas-amendment-act-2012.md) | 2012 No 103 | 1 | 2012-12-11 | yes |
-| [Gas Amendment Regulations 1998](../secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) | SR 1998/78 | 1 | 2010-05-04 |  |
-| [Gas Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/57-gas-amendment-regulations-1999.md) | SR 1999/57 | 1 | 2010-05-04 |  |
-| [Gas Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) | SR 2002/271 | 1 | 2010-05-04 |  |
-| [Gas Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) | SR 2004/229 | 1 | 2010-05-04 |  |
+| [Gas Amendment Regulations 1998](../secondary-legislation/pco-drafted/1998/78-gas-amendment-regulations-1998.md) | SR 1998/78 | 2 | 2010-05-04 |  |
+| [Gas Amendment Regulations 1999](../secondary-legislation/pco-drafted/1999/57-gas-amendment-regulations-1999.md) | SR 1999/57 | 2 | 2010-05-04 |  |
+| [Gas Amendment Regulations 2002](../secondary-legislation/pco-drafted/2002/271-gas-amendment-regulations-2002.md) | SR 2002/271 | 2 | 2010-05-04 |  |
+| [Gas Amendment Regulations 2004](../secondary-legislation/pco-drafted/2004/229-gas-amendment-regulations-2004.md) | SR 2004/229 | 2 | 2010-05-04 |  |
 | [Gas Companies' and Consumers' Liability Act 1882](../act/public/1882/21-gas-companies-and-consumers-liability-act-1882.md) | 1882 No 21 | 1 | 1882-09-13 |  |
 | [Gas Governance (Compliance) Amendment Regulations 2008](../secondary-legislation/pco-drafted/2008/427-gas-governance-compliance-amendment-regulations-2008.md) | SR 2008/427 | 1 | 2008-11-04 | yes |
 | [Gas Governance (Compliance) Amendment Regulations 2013](../secondary-legislation/pco-drafted/2013/495-gas-governance-compliance-amendment-regulations-2013.md) | SR 2013/495 | 1 | 2013-12-11 | yes |
@@ -194,7 +194,7 @@
 | [Gas Governance (Critical Contingency Management) Amendment Regulations 2024](../secondary-legislation/pco-drafted/2024/7-gas-governance-critical-contingency-management-amendment-regulations-2024.md) | SL 2024/7 | 1 | 2024-02-19 | yes |
 | [Gas Governance (Critical Contingency Management) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/235-gas-governance-critical-contingency-management-amendment-regulations-2026.md) | SL 2026/235 | 1 | 2026-08-24 | yes |
 | [Gas Governance (Critical Contingency Management) Regulations 2008](../secondary-legislation/pco-drafted/2008/426-gas-governance-critical-contingency-management-regulations-2008.md) | SR 2008/426 | 6 | 2026-09-24 | yes |
-| [Gas Governance (Insolvent Retailers) Regulations 2010](../secondary-legislation/pco-drafted/2010/400-gas-governance-insolvent-retailers-regulations-2010.md) | SR 2010/400 | 1 | 2011-05-16 |  |
+| [Gas Governance (Insolvent Retailers) Regulations 2010](../secondary-legislation/pco-drafted/2010/400-gas-governance-insolvent-retailers-regulations-2010.md) | SR 2010/400 | 2 | 2011-05-16 |  |
 | [Gas Industry Act 1958](../act/public/1958/43-gas-industry-act-1958.md) | 1958 No 43 | 1 | 1958-09-26 |  |
 | [Gas Industry Amendment Act 1960](../act/public/1960/64-gas-industry-amendment-act-1960.md) | 1960 No 64 | 1 | 1960-10-25 |  |
 | [Gas Industry Amendment Act 1961](../act/public/1961/24-gas-industry-amendment-act-1961.md) | 1961 No 24 | 1 | 1961-10-18 |  |
@@ -207,15 +207,15 @@
 | [Gas Operator (Rockgas Limited) Order 1996](../secondary-legislation/pco-drafted/1996/60-gas-operator-rockgas-limited-order-1996.md) | SR 1996/60 | 1 | 1996-04-05 | yes |
 | [Gas Operator (Southpark Utilities Limited) Order 2002](../secondary-legislation/pco-drafted/2002/10-gas-operator-southpark-utilities-limited-order-2002.md) | SR 2002/10 | 1 | 2002-02-08 | yes |
 | [Gas Operator (UnitedNetworks Limited) Order 2000](../secondary-legislation/pco-drafted/2000/253-gas-operator-unitednetworks-limited-order-2000.md) | SR 2000/253 | 1 | 2000-12-01 | yes |
-| [Gas Regulations 1993](../secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) | SR 1993/76 | 1 | 2010-05-04 |  |
+| [Gas Regulations 1993](../secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md) | SR 1993/76 | 2 | 2010-05-04 |  |
 | [Gas Supply Amendment Act 1970](../act/public/1970/131-gas-supply-amendment-act-1970.md) | 1970 No 131 | 1 | 1970-12-01 |  |
 | [Gas-supply Act 1908](../act/public/1908/69-gas-supply-act-1908.md) | 1908 No 69 | 1 | 1908-08-04 |  |
 | [Gates and Cattlestops Order 1955](../secondary-legislation/pco-drafted/1955/67-gates-and-cattlestops-order-1955.md) | SR 1955/67 | 1 | 1955-05-20 | yes |
 | [General Agreement on Tariffs and Trade Act 1948](../act/public/1948/1-general-agreement-on-tariffs-and-trade-act-1948.md) | 1948 No 1 | 1 | 1948-06-30 |  |
-| [General Agreement on Tariffs and Trade Act Repeal Act 1994](../act/public/1994/132-general-agreement-on-tariffs-and-trade-act-repeal-act-1994.md) | 1994 No 132 | 1 | 1995-01-01 | yes |
+| [General Agreement on Tariffs and Trade Act Repeal Act 1994](../act/public/1994/132-general-agreement-on-tariffs-and-trade-act-repeal-act-1994.md) | 1994 No 132 | 2 | 1995-01-01 | yes |
 | [General Agreement on Tariffs and Trade Act Repeal Act Commencement Order 1994](../secondary-legislation/pco-drafted/1994/315-general-agreement-on-tariffs-and-trade-act-repeal-act-commencement-order-1994.md) | SR 1994/315 | 1 | 2007-09-03 | yes |
 | [General Assembly Library Act 1903](../act/public/1903/23-general-assembly-library-act-1903.md) | 1903 No 23 | 1 | 1903-10-30 |  |
-| [General Finance Limited Act 1988](../act/private/1988/2-general-finance-limited-act-1988.md) | 1988 No 2 | 1 | 1995-04-01 | yes |
+| [General Finance Limited Act 1988](../act/private/1988/2-general-finance-limited-act-1988.md) | 1988 No 2 | 2 | 1995-04-01 | yes |
 | [General Harbour (Nautical and Miscellaneous) Amendment Regulations 2003](../secondary-legislation/pco-drafted/2003/15-general-harbour-nautical-and-miscellaneous-amendment-regulations-2003.md) | SR 2003/15 | 1 | 2007-09-03 | yes |
 | [General Purposes Loan Act 1873](../act/public/1873/54-general-purposes-loan-act-1873.md) | 1873 No 54 | 1 | 1873-10-02 |  |
 | [General Wage Orders Act 1969](../act/public/1969/37-general-wage-orders-act-1969.md) | 1969 No 37 | 1 | 1969-09-18 |  |
@@ -228,13 +228,13 @@
 | [Geneva Conventions Amendment Act 2005](../act/public/2005/54-geneva-conventions-amendment-act-2005.md) | 2005 No 54 | 2 | 2007-09-03 | yes |
 | [Geographical Indications (Wine and Spirits) Registration Act Commencement Order 2017](../secondary-legislation/pco-drafted/2017/145-geographical-indications-wine-and-spirits-registration-act-commencement-order.md) | LI 2017/145 | 1 | 2017-06-26 | yes |
 | [Geographical Indications (Wine and Spirits) Registration Amendment Act 2016](../act/public/2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md) | 2016 No 91 | 1 | 2016-11-25 | yes |
-| [Geographical Indications (Wine and Spirits) Registration Regulations 2017](../secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) | LI 2017/146 | 1 | 2024-05-01 |  |
-| [Geographical Indications Act 1994](../act/public/1994/125-geographical-indications-act-1994.md) | 1994 No 125 | 1 | 2008-04-14 |  |
+| [Geographical Indications (Wine and Spirits) Registration Regulations 2017](../secondary-legislation/pco-drafted/2017/146-geographical-indications-wine-and-spirits-registration-regulations-2017.md) | LI 2017/146 | 4 | 2024-05-01 |  |
+| [Geographical Indications Act 1994](../act/public/1994/125-geographical-indications-act-1994.md) | 1994 No 125 | 3 | 2008-04-14 |  |
 | [Geographical Indications Act 1994 Repeal Order 2008](../secondary-legislation/pco-drafted/2008/64-geographical-indications-act-1994-repeal-order-2008.md) | SR 2008/64 | 1 | 2008-03-10 | yes |
 | [Geographical Indications Amendment Act 1996](../act/public/1996/126-geographical-indications-amendment-act-1996.md) | 1996 No 126 | 1 | 1996-09-02 |  |
 | [Geographical Indications Registration Act 2006](../act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) | 2006 No 60 | 12 | 2024-05-01 | yes |
 | [Geographical Indications Registration Regulations 2024](../secondary-legislation/pco-drafted/2024/46-geographical-indications-registration-regulations-2024.md) | SL 2024/46 | 1 | 2024-04-15 | yes |
-| [George and Annie Troup Trust Act 1949](../act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | 1949 No 3 | 1 | 1949-10-21 | yes |
+| [George and Annie Troup Trust Act 1949](../act/private/1949/3-george-and-annie-troup-trust-act-1949.md) | 1949 No 3 | 2 | 1949-10-21 | yes |
 | [Georgetti Trust Estate Act 1915](../act/private/1915/2-georgetti-trust-estate-act-1915.md) | 1915 No 2 | 2 | 2007-09-03 | yes |
 | [Geothermal Energy Act 1953](../act/public/1953/102-geothermal-energy-act-1953.md) | 1953 No 102 | 1 | 1953-11-26 |  |
 | [Geothermal Energy Amendment Act 1957](../act/public/1957/51-geothermal-energy-amendment-act-1957.md) | 1957 No 51 | 1 | 1957-10-24 |  |
@@ -277,20 +277,20 @@
 | [Gisborne Harbour Board Amendment Act 1929](../act/local/1929/18-gisborne-harbour-board-amendment-act-1929.md) | 1929 No 18 | 2 | 2007-09-03 | yes |
 | [Gisborne Harbour Board Empowering](../act/local/1952/11-gisborne-harbour-board-empowering.md) | 1952 No 11 | 1 | 1952-09-26 |  |
 | [Gisborne Harbour Board Empowering Act 1896](../act/local/1896/8-gisborne-harbour-board-empowering-act-1896.md) | 1896 No 8 | 1 | 1896-09-11 |  |
-| [Gisborne Harbour Board Empowering Act 1953](../act/local/1953/14-gisborne-harbour-board-empowering-act-1953.md) | 1953 No 14 | 1 | 1953-11-13 | yes |
+| [Gisborne Harbour Board Empowering Act 1953](../act/local/1953/14-gisborne-harbour-board-empowering-act-1953.md) | 1953 No 14 | 2 | 1953-11-13 | yes |
 | [Gisborne Harbour Board Empowering Act 1956](../act/local/1956/6-gisborne-harbour-board-empowering-act-1956.md) | 1956 No 6 | 1 | 1956-10-19 |  |
 | [Gisborne Harbour Board Empowering Act 1958](../act/local/1958/4-gisborne-harbour-board-empowering-act-1958.md) | 1958 No 4 | 1 | 1958-08-25 |  |
 | [Gisborne Harbour Board Empowering Act 1961](../act/local/1961/13-gisborne-harbour-board-empowering-act-1961.md) | 1961 No 13 | 1 | 1961-12-01 |  |
 | [Gisborne Harbour Board Empowering Act 1964](../act/local/1964/1-gisborne-harbour-board-empowering-act-1964.md) | 1964 No 1 | 1 | 1964-07-20 |  |
 | [Gisborne Harbour Board Empowering Act 1966](../act/local/1966/5-gisborne-harbour-board-empowering-act-1966.md) | 1966 No 5 | 1 | 1966-08-12 |  |
-| [Gisborne Harbour Board Empowering Act 1970](../act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | 1970 No 13 | 1 | 1970-10-18 | yes |
+| [Gisborne Harbour Board Empowering Act 1970](../act/local/1970/13-gisborne-harbour-board-empowering-act-1970.md) | 1970 No 13 | 2 | 1970-10-18 | yes |
 | [Gisborne Harbour Board Empowering Amendment Act 1953](../act/local/1953/3-gisborne-harbour-board-empowering-amendment-act-1953.md) | 1953 No 3 | 1 | 1953-09-22 |  |
 | [Gisborne Harbour Board Enabling Act 1907](../act/local/1907/27-gisborne-harbour-board-enabling-act-1907.md) | 1907 No 27 | 1 | 1907-11-23 |  |
 | [Gisborne Harbour Board Enabling Act 1913](../act/local/1913/17-gisborne-harbour-board-enabling-act-1913.md) | 1913 No 17 | 1 | 1913-11-07 |  |
 | [Gisborne Harbour Board Enabling Act 1919](../act/local/1919/19-gisborne-harbour-board-enabling-act-1919.md) | 1919 No 19 | 2 | 2007-09-03 | yes |
 | [Gisborne Harbour Board Enabling Amendment Act 1922](../act/local/1922/2-gisborne-harbour-board-enabling-amendment-act-1922.md) | 1922 No 2 | 1 | 1922-09-28 |  |
 | [Gisborne Harbour Board Further Empowering Act 1900](../act/local/1900/5-gisborne-harbour-board-further-empowering-act-1900.md) | 1900 No 5 | 1 | 1900-08-16 |  |
-| [Gisborne Harbour Board Loan and Empowering Act 1970](../act/local/1970/12-gisborne-harbour-board-loan-and-empowering-act-1970.md) | 1970 No 12 | 1 | 1970-10-18 | yes |
+| [Gisborne Harbour Board Loan and Empowering Act 1970](../act/local/1970/12-gisborne-harbour-board-loan-and-empowering-act-1970.md) | 1970 No 12 | 2 | 1970-10-18 | yes |
 | [Gisborne Harbour Board Loan and Empowering Act 1974](../act/local/1974/1-gisborne-harbour-board-loan-and-empowering-act-1974.md) | 1974 No 1 | 1 | 1974-03-22 |  |
 | [Gisborne Harbour Board Loan and Empowering Amendment Act 1972](../act/local/1972/6-gisborne-harbour-board-loan-and-empowering-amendment-act-1972.md) | 1972 No 6 | 1 | 1972-09-22 |  |
 | [Gisborne High School Act 1885](../act/local/1885/8-gisborne-high-school-act-1885.md) | 1885 No 8 | 2 | 2007-09-03 | yes |
@@ -349,14 +349,14 @@
 | [Golden Bay County Foreshore Licence Order 1960](../secondary-legislation/pco-drafted/1960/69-golden-bay-county-foreshore-licence-order-1960.md) | SR 1960/69 | 1 | 1999-04-29 |  |
 | [Goldfields Act Amendment Act 1863](../act/public/1863/30-goldfields-act-amendment-act-1863.md) | 1863 No 30 | 1 | 1863-12-14 |  |
 | [Gonville and Castlecliff Tramway District Act 1908](../act/local/1908/29-gonville-and-castlecliff-tramway-district-act-1908.md) | 1908 No 29 | 1 | 1908-10-10 |  |
-| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2003](../secondary-legislation/pco-drafted/2003/113-goods-and-services-tax-grants-and-subsidies-amendment-order-2003.md) | SR 2003/113 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2011](../secondary-legislation/pco-drafted/2011/28-goods-and-services-tax-grants-and-subsidies-amendment-order-2011.md) | SR 2011/28 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2016](../secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) | LI 2016/269 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2017](../secondary-legislation/pco-drafted/2017/26-goods-and-services-tax-grants-and-subsidies-amendment-order-2017.md) | LI 2017/26 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](../secondary-legislation/pco-drafted/2020/44-goods-and-services-tax-grants-and-subsidies-amendment-order-2020.md) | LI 2020/44 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Grants and Subsidies) Order 1992](../secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) | SR 1992/323 | 1 | 2025-03-30 |  |
-| [Goods and Services Tax (Local Authorities Accounting on Payments Basis) Order 2005](../secondary-legislation/pco-drafted/2005/155-goods-and-services-tax-local-authorities-accounting-on-payments-basis-order-2005.md) | SR 2005/155 | 1 | 2009-07-01 |  |
-| [Goods and Services Tax (Local Authorities Accounting on Payments Basis) Order 2009](../secondary-legislation/pco-drafted/2009/181-goods-and-services-tax-local-authorities-accounting-on-payments-basis-order-2009.md) | SR 2009/181 | 1 | 2013-07-01 |  |
+| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2003](../secondary-legislation/pco-drafted/2003/113-goods-and-services-tax-grants-and-subsidies-amendment-order-2003.md) | SR 2003/113 | 2 | 2025-03-30 |  |
+| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2011](../secondary-legislation/pco-drafted/2011/28-goods-and-services-tax-grants-and-subsidies-amendment-order-2011.md) | SR 2011/28 | 2 | 2025-03-30 |  |
+| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2016](../secondary-legislation/pco-drafted/2016/269-goods-and-services-tax-grants-and-subsidies-amendment-order-2016.md) | LI 2016/269 | 2 | 2025-03-30 |  |
+| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2017](../secondary-legislation/pco-drafted/2017/26-goods-and-services-tax-grants-and-subsidies-amendment-order-2017.md) | LI 2017/26 | 2 | 2025-03-30 |  |
+| [Goods and Services Tax (Grants and Subsidies) Amendment Order 2020](../secondary-legislation/pco-drafted/2020/44-goods-and-services-tax-grants-and-subsidies-amendment-order-2020.md) | LI 2020/44 | 2 | 2025-03-30 |  |
+| [Goods and Services Tax (Grants and Subsidies) Order 1992](../secondary-legislation/pco-drafted/1992/323-goods-and-services-tax-grants-and-subsidies-order-1992.md) | SR 1992/323 | 10 | 2025-03-30 |  |
+| [Goods and Services Tax (Local Authorities Accounting on Payments Basis) Order 2005](../secondary-legislation/pco-drafted/2005/155-goods-and-services-tax-local-authorities-accounting-on-payments-basis-order-2005.md) | SR 2005/155 | 2 | 2009-07-01 |  |
+| [Goods and Services Tax (Local Authorities Accounting on Payments Basis) Order 2009](../secondary-legislation/pco-drafted/2009/181-goods-and-services-tax-local-authorities-accounting-on-payments-basis-order-2009.md) | SR 2009/181 | 2 | 2013-07-01 |  |
 | [Goods and Services Tax Act 1985](../act/public/1985/141-goods-and-services-tax-act-1985.md) | 1985 No 141 | 94 | 2026-06-30 | yes |
 | [Goods and Services Tax Amendment Act (No 2) 1987](../act/public/1987/191-goods-and-services-tax-amendment-act-no-2-1987.md) | 1987 No 191 | 1 | 1987-12-11 |  |
 | [Goods and Services Tax Amendment Act (No 2) 1988](../act/public/1988/15-goods-and-services-tax-amendment-act-no-2-1988.md) | 1988 No 15 | 2 | 2007-09-03 | yes |
@@ -390,7 +390,7 @@
 | [Gore Agricultural and Pastoral Association Empowering Act 1899](../act/local/1899/8-gore-agricultural-and-pastoral-association-empowering-act-1899.md) | 1899 No 8 | 1 | 1899-10-06 |  |
 | [Gore Agricultural and Pastoral Association Vesting and Enabling Act 1907](../act/local/1907/7-gore-agricultural-and-pastoral-association-vesting-and-enabling-act-1907.md) | 1907 No 7 | 1 | 1907-10-26 |  |
 | [Gore Athenæum Reserve Vesting and Empowering Act 1903](../act/local/1903/26-gore-athenum-reserve-vesting-and-empowering-act-1903.md) | 1903 No 26 | 1 | 1903-11-20 |  |
-| [Gore Borough Empowering Act 1962](../act/local/1962/7-gore-borough-empowering-act-1962.md) | 1962 No 7 | 1 | 1962-09-08 | yes |
+| [Gore Borough Empowering Act 1962](../act/local/1962/7-gore-borough-empowering-act-1962.md) | 1962 No 7 | 2 | 1962-09-08 | yes |
 | [Gore Cemetery Reserve Vesting and Enabling Act 1901](../act/local/1901/11-gore-cemetery-reserve-vesting-and-enabling-act-1901.md) | 1901 No 11 | 1 | 1901-11-02 |  |
 | [Gore District Council (Otama Rural Water Supply) Act 2019](../act/local/2019/1-gore-district-council-otama-rural-water-supply-act-2019.md) | 2019 No 1 | 5 | 2025-08-27 | yes |
 | [Gore Electric Lighting Act 1893](../act/private/1893/3-gore-electric-lighting-act-1893.md) | 1893 No 3 | 1 | 1893-09-02 |  |
@@ -414,8 +414,8 @@
 | [Government Advances to Workers Act 1906](../act/public/1906/39-government-advances-to-workers-act-1906.md) | 1906 No 39 | 1 | 1906-10-29 |  |
 | [Government Annuities Act 1869](../act/public/1869/60-government-annuities-act-1869.md) | 1869 No 60 | 1 | 1869-09-03 |  |
 | [Government Apprentices Act 1875](../act/public/1875/38-government-apprentices-act-1875.md) | 1875 No 38 | 1 | 1875-10-12 |  |
-| [Government Communications Security Bureau Act 2003](../act/public/2003/9-government-communications-security-bureau-act-2003.md) | 2003 No 9 | 1 | 2017-09-28 |  |
-| [Government Communications Security Bureau Amendment Act 2013](../act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) | 2013 No 57 | 1 | 2017-09-28 |  |
+| [Government Communications Security Bureau Act 2003](../act/public/2003/9-government-communications-security-bureau-act-2003.md) | 2003 No 9 | 7 | 2017-09-28 |  |
+| [Government Communications Security Bureau Amendment Act 2013](../act/public/2013/57-government-communications-security-bureau-amendment-act-2013.md) | 2013 No 57 | 2 | 2017-09-28 |  |
 | [Government Contractors Arbitration Act 1872](../act/public/1872/17-government-contractors-arbitration-act-1872.md) | 1872 No 17 | 1 | 1872-10-10 |  |
 | [Government Emergency Loans to Local Bodies Act 1897](../act/public/1897/17-government-emergency-loans-to-local-bodies-act-1897.md) | 1897 No 17 | 1 | 1897-12-22 |  |
 | [Government House Site Act 1868](../act/public/1868/66-government-house-site-act-1868.md) | 1868 No 66 | 1 | 1868-10-20 |  |
@@ -511,15 +511,15 @@
 | [Government Railways Superannuation Fund Act 1902](../act/public/1902/45-government-railways-superannuation-fund-act-1902.md) | 1902 No 45 | 1 | 1902-10-03 |  |
 | [Government Railways Superannuation Fund Contributions Act 1903](../act/public/1903/69-government-railways-superannuation-fund-contributions-act-1903.md) | 1903 No 69 | 1 | 1903-11-23 |  |
 | [Government Roading Powers Act 1989](../act/public/1989/75-transit-new-zealand-act-1989.md) | 1989 No 75 | 27 | 2026-10-01 | yes |
-| [Government Service Equal Pay Act 1960](../act/public/1960/117-government-service-equal-pay-act-1960.md) | 1960 No 117 | 1 | 2020-11-06 |  |
+| [Government Service Equal Pay Act 1960](../act/public/1960/117-government-service-equal-pay-act-1960.md) | 1960 No 117 | 4 | 2020-11-06 |  |
 | [Government Service Tribunal Act 1948](../act/public/1948/80-government-service-tribunal-act-1948.md) | 1948 No 80 | 1 | 1948-12-03 |  |
 | [Government Service Tribunal Act 1965](../act/public/1965/69-government-service-tribunal-act-1965.md) | 1965 No 69 | 1 | 1965-10-22 |  |
 | [Government Service Tribunal Amendment Act 1949](../act/public/1949/45-government-service-tribunal-amendment-act-1949.md) | 1949 No 45 | 1 | 1949-10-21 |  |
 | [Government Service Tribunal Amendment Act 1950](../act/public/1950/78-government-service-tribunal-amendment-act-1950.md) | 1950 No 78 | 1 | 1950-12-01 |  |
 | [Government Service Tribunal Amendment Act 1952](../act/public/1952/23-government-service-tribunal-amendment-act-1952.md) | 1952 No 23 | 1 | 1952-10-16 |  |
 | [Government Service Tribunal Amendment Act 1955](../act/public/1955/109-government-service-tribunal-amendment-act-1955.md) | 1955 No 109 | 1 | 1955-10-28 |  |
-| [Government Service Tribunal Regulations 1955](../secondary-legislation/pco-drafted/1955/222-government-service-tribunal-regulations-1955.md) | SR 1955/222 | 1 | 2008-11-06 |  |
-| [Government Stock Transfer of Registration Notice 1978](../secondary-legislation/pco-drafted/1978/37-government-stock-transfer-of-registration-notice-1978.md) | SR 1978/37 | 1 | 2008-11-06 |  |
+| [Government Service Tribunal Regulations 1955](../secondary-legislation/pco-drafted/1955/222-government-service-tribunal-regulations-1955.md) | SR 1955/222 | 2 | 2008-11-06 |  |
+| [Government Stock Transfer of Registration Notice 1978](../secondary-legislation/pco-drafted/1978/37-government-stock-transfer-of-registration-notice-1978.md) | SR 1978/37 | 2 | 2008-11-06 |  |
 | [Government Summary Prosecutions Act 1870](../act/public/1870/38-government-summary-prosecutions-act-1870.md) | 1870 No 38 | 1 | 1870-09-12 |  |
 | [Government Superannuation Fund (Ceasing Contributions) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/146-government-superannuation-fund-ceasing-contributions-amendment-regulations-2005.md) | SR 2005/146 | 1 | 2007-09-04 | yes |
 | [Government Superannuation Fund (Ceasing Contributions) Regulations 1995](../secondary-legislation/pco-drafted/1995/172-government-superannuation-fund-ceasing-contributions-regulations-1995.md) | SR 1995/172 | 5 | 2022-09-01 | yes |
@@ -574,51 +574,51 @@
 | [Government Valuation of Land Act Amendment Act 1906](../act/public/1906/9-government-valuation-of-land-act-amendment-act-1906.md) | 1906 No 9 | 1 | 1906-10-20 |  |
 | [Governor's Delegations](../act/public/1867/74-governors-delegations.md) | 1867 No 74 | 1 | 1867-10-10 |  |
 | [Governor's Salary Act 1867](../act/public/1867/93-governors-salary-act-1867.md) | 1867 No 93 | 1 | 1867-10-10 |  |
-| [Governor-General (Allowance) Order (No 2) 2011](../secondary-legislation/pco-drafted/2011/251-governor-general-allowance-order-no-2-2011.md) | SR 2011/251 | 1 | 2014-04-25 |  |
-| [Governor-General (Allowance) Order (No 2) 2018](../secondary-legislation/pco-drafted/2018/251-governor-general-allowance-order-no-2-2018.md) | LI 2018/251 | 1 | 2019-12-12 |  |
-| [Governor-General (Allowance) Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/413-governor-general-allowance-order-no-2-2021.md) | SL 2021/413 | 1 | 2022-12-15 |  |
-| [Governor-General (Allowance) Order (No 2) 2024](../secondary-legislation/pco-drafted/2024/241-governor-general-allowance-order-no-2-2024.md) | SL 2024/241 | 1 | 2026-02-05 |  |
-| [Governor-General (Allowance) Order 2011](../secondary-legislation/pco-drafted/2011/33-governor-general-allowance-order-2011.md) | SR 2011/33 | 1 | 2011-08-24 |  |
-| [Governor-General (Allowance) Order 2014](../secondary-legislation/pco-drafted/2014/132-governor-general-allowance-order-2014.md) | LI 2014/132 | 1 | 2016-02-25 |  |
-| [Governor-General (Allowance) Order 2016](../secondary-legislation/pco-drafted/2016/23-governor-general-allowance-order-2016.md) | LI 2016/23 | 1 | 2017-02-16 |  |
-| [Governor-General (Allowance) Order 2017](../secondary-legislation/pco-drafted/2017/10-governor-general-allowance-order-2017.md) | LI 2017/10 | 1 | 2018-02-22 |  |
-| [Governor-General (Allowance) Order 2018](../secondary-legislation/pco-drafted/2018/12-governor-general-allowance-order-2018.md) | LI 2018/12 | 1 | 2018-12-13 |  |
-| [Governor-General (Allowance) Order 2019](../secondary-legislation/pco-drafted/2019/301-governor-general-allowance-order-2019.md) | LI 2019/301 | 1 | 2021-02-18 |  |
-| [Governor-General (Allowance) Order 2021](../secondary-legislation/pco-drafted/2021/10-governor-general-allowance-order-2021.md) | LI 2021/10 | 1 | 2021-12-09 |  |
-| [Governor-General (Allowance) Order 2022](../secondary-legislation/pco-drafted/2022/335-governor-general-allowance-order-2022.md) | SL 2022/335 | 1 | 2024-02-15 |  |
-| [Governor-General (Allowance) Order 2024](../secondary-legislation/pco-drafted/2024/3-governor-general-allowance-order-2024.md) | SL 2024/3 | 1 | 2024-11-28 |  |
+| [Governor-General (Allowance) Order (No 2) 2011](../secondary-legislation/pco-drafted/2011/251-governor-general-allowance-order-no-2-2011.md) | SR 2011/251 | 2 | 2014-04-25 |  |
+| [Governor-General (Allowance) Order (No 2) 2018](../secondary-legislation/pco-drafted/2018/251-governor-general-allowance-order-no-2-2018.md) | LI 2018/251 | 2 | 2019-12-12 |  |
+| [Governor-General (Allowance) Order (No 2) 2021](../secondary-legislation/pco-drafted/2021/413-governor-general-allowance-order-no-2-2021.md) | SL 2021/413 | 2 | 2022-12-15 |  |
+| [Governor-General (Allowance) Order (No 2) 2024](../secondary-legislation/pco-drafted/2024/241-governor-general-allowance-order-no-2-2024.md) | SL 2024/241 | 2 | 2026-02-05 |  |
+| [Governor-General (Allowance) Order 2011](../secondary-legislation/pco-drafted/2011/33-governor-general-allowance-order-2011.md) | SR 2011/33 | 2 | 2011-08-24 |  |
+| [Governor-General (Allowance) Order 2014](../secondary-legislation/pco-drafted/2014/132-governor-general-allowance-order-2014.md) | LI 2014/132 | 2 | 2016-02-25 |  |
+| [Governor-General (Allowance) Order 2016](../secondary-legislation/pco-drafted/2016/23-governor-general-allowance-order-2016.md) | LI 2016/23 | 2 | 2017-02-16 |  |
+| [Governor-General (Allowance) Order 2017](../secondary-legislation/pco-drafted/2017/10-governor-general-allowance-order-2017.md) | LI 2017/10 | 2 | 2018-02-22 |  |
+| [Governor-General (Allowance) Order 2018](../secondary-legislation/pco-drafted/2018/12-governor-general-allowance-order-2018.md) | LI 2018/12 | 2 | 2018-12-13 |  |
+| [Governor-General (Allowance) Order 2019](../secondary-legislation/pco-drafted/2019/301-governor-general-allowance-order-2019.md) | LI 2019/301 | 2 | 2021-02-18 |  |
+| [Governor-General (Allowance) Order 2021](../secondary-legislation/pco-drafted/2021/10-governor-general-allowance-order-2021.md) | LI 2021/10 | 2 | 2021-12-09 |  |
+| [Governor-General (Allowance) Order 2022](../secondary-legislation/pco-drafted/2022/335-governor-general-allowance-order-2022.md) | SL 2022/335 | 2 | 2024-02-15 |  |
+| [Governor-General (Allowance) Order 2024](../secondary-legislation/pco-drafted/2024/3-governor-general-allowance-order-2024.md) | SL 2024/3 | 2 | 2024-11-28 |  |
 | [Governor-General (Allowance) Order 2026](../secondary-legislation/pco-drafted/2026/1-governor-general-allowance-order-2026.md) | SL 2026/1 | 1 | 2026-02-02 | yes |
-| [Governor-General (Annuities) Determination 2011](../secondary-legislation/pco-drafted/2011/273-governor-general-annuities-determination-2011.md) | SR 2011/273 | 1 | 2012-06-29 |  |
-| [Governor-General (Annuities) Determination 2012](../secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) | SR 2012/157 | 1 | 2013-05-24 |  |
-| [Governor-General (Annuities) Determination 2013](../secondary-legislation/pco-drafted/2013/228-governor-general-annuities-determination-2013.md) | SR 2013/228 | 1 | 2014-07-03 |  |
-| [Governor-General (Annuities) Determination 2014](../secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) | LI 2014/226 | 1 | 2015-06-04 |  |
-| [Governor-General (Annuities) Determination 2015](../secondary-legislation/pco-drafted/2015/144-governor-general-annuities-determination-2015.md) | LI 2015/144 | 1 | 2016-05-12 |  |
-| [Governor-General (Annuities) Determination 2016](../secondary-legislation/pco-drafted/2016/88-governor-general-annuities-determination-2016.md) | LI 2016/88 | 1 | 2017-04-20 |  |
-| [Governor-General (Annuities) Determination 2017](../secondary-legislation/pco-drafted/2017/79-governor-general-annuities-determination-2017.md) | LI 2017/79 | 1 | 2018-04-01 |  |
-| [Governor-General (Annuities) Determination 2018](../secondary-legislation/pco-drafted/2018/42-governor-general-annuities-determination-2018.md) | LI 2018/42 | 1 | 2019-04-04 |  |
-| [Governor-General (Annuities) Determination 2019](../secondary-legislation/pco-drafted/2019/70-governor-general-annuities-determination-2019.md) | LI 2019/70 | 1 | 2020-04-09 |  |
-| [Governor-General (Annuities) Determination 2020](../secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) | LI 2020/57 | 1 | 2021-04-01 |  |
-| [Governor-General (Annuities) Determination 2021](../secondary-legislation/pco-drafted/2021/51-governor-general-annuities-determination-2021.md) | LI 2021/51 | 1 | 2022-04-01 |  |
-| [Governor-General (Annuities) Determination 2022](../secondary-legislation/pco-drafted/2022/82-governor-general-annuities-determination-2022.md) | SL 2022/82 | 1 | 2023-04-01 |  |
-| [Governor-General (Annuities) Determination 2023](../secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) | SL 2023/30 | 1 | 2024-04-01 |  |
-| [Governor-General (Annuities) Determination 2024](../secondary-legislation/pco-drafted/2024/21-governor-general-annuities-determination-2024.md) | SL 2024/21 | 1 | 2025-04-01 |  |
-| [Governor-General (Annuities) Determination 2025](../secondary-legislation/pco-drafted/2025/53-governor-general-annuities-determination-2025.md) | SL 2025/53 | 1 | 2026-04-01 |  |
+| [Governor-General (Annuities) Determination 2011](../secondary-legislation/pco-drafted/2011/273-governor-general-annuities-determination-2011.md) | SR 2011/273 | 3 | 2012-06-29 |  |
+| [Governor-General (Annuities) Determination 2012](../secondary-legislation/pco-drafted/2012/157-governor-general-annuities-determination-2012.md) | SR 2012/157 | 3 | 2013-05-24 |  |
+| [Governor-General (Annuities) Determination 2013](../secondary-legislation/pco-drafted/2013/228-governor-general-annuities-determination-2013.md) | SR 2013/228 | 3 | 2014-07-03 |  |
+| [Governor-General (Annuities) Determination 2014](../secondary-legislation/pco-drafted/2014/226-governor-general-annuities-determination-2014.md) | LI 2014/226 | 3 | 2015-06-04 |  |
+| [Governor-General (Annuities) Determination 2015](../secondary-legislation/pco-drafted/2015/144-governor-general-annuities-determination-2015.md) | LI 2015/144 | 3 | 2016-05-12 |  |
+| [Governor-General (Annuities) Determination 2016](../secondary-legislation/pco-drafted/2016/88-governor-general-annuities-determination-2016.md) | LI 2016/88 | 3 | 2017-04-20 |  |
+| [Governor-General (Annuities) Determination 2017](../secondary-legislation/pco-drafted/2017/79-governor-general-annuities-determination-2017.md) | LI 2017/79 | 3 | 2018-04-01 |  |
+| [Governor-General (Annuities) Determination 2018](../secondary-legislation/pco-drafted/2018/42-governor-general-annuities-determination-2018.md) | LI 2018/42 | 3 | 2019-04-04 |  |
+| [Governor-General (Annuities) Determination 2019](../secondary-legislation/pco-drafted/2019/70-governor-general-annuities-determination-2019.md) | LI 2019/70 | 3 | 2020-04-09 |  |
+| [Governor-General (Annuities) Determination 2020](../secondary-legislation/pco-drafted/2020/57-governor-general-annuities-determination-2020.md) | LI 2020/57 | 3 | 2021-04-01 |  |
+| [Governor-General (Annuities) Determination 2021](../secondary-legislation/pco-drafted/2021/51-governor-general-annuities-determination-2021.md) | LI 2021/51 | 3 | 2022-04-01 |  |
+| [Governor-General (Annuities) Determination 2022](../secondary-legislation/pco-drafted/2022/82-governor-general-annuities-determination-2022.md) | SL 2022/82 | 3 | 2023-04-01 |  |
+| [Governor-General (Annuities) Determination 2023](../secondary-legislation/pco-drafted/2023/30-governor-general-annuities-determination-2023.md) | SL 2023/30 | 3 | 2024-04-01 |  |
+| [Governor-General (Annuities) Determination 2024](../secondary-legislation/pco-drafted/2024/21-governor-general-annuities-determination-2024.md) | SL 2024/21 | 3 | 2025-04-01 |  |
+| [Governor-General (Annuities) Determination 2025](../secondary-legislation/pco-drafted/2025/53-governor-general-annuities-determination-2025.md) | SL 2025/53 | 3 | 2026-04-01 |  |
 | [Governor-General (Annuities) Determination 2026](../secondary-legislation/pco-drafted/2026/53-governor-general-annuities-determination-2026.md) | SL 2026/53 | 1 | 2026-03-24 | yes |
-| [Governor-General (Salary) Determination (No 2) 2014](../secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) | LI 2014/399 | 1 | 2015-12-11 |  |
-| [Governor-General (Salary) Determination 2011](../secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) | SR 2011/261 | 1 | 2013-06-07 |  |
-| [Governor-General (Salary) Determination 2013](../secondary-legislation/pco-drafted/2013/236-governor-general-salary-determination-2013.md) | SR 2013/236 | 1 | 2014-05-02 |  |
-| [Governor-General (Salary) Determination 2014](../secondary-legislation/pco-drafted/2014/138-governor-general-salary-determination-2014.md) | LI 2014/138 | 1 | 2014-11-01 |  |
-| [Governor-General (Salary) Determination 2015](../secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) | LI 2015/315 | 1 | 2016-12-22 |  |
-| [Governor-General (Salary) Determination 2016](../secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) | LI 2016/308 | 1 | 2017-12-14 |  |
-| [Governor-General (Salary) Determination 2017](../secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) | LI 2017/298 | 1 | 2018-11-29 |  |
-| [Governor-General (Salary) Determination 2018](../secondary-legislation/pco-drafted/2018/240-governor-general-salary-determination-2018.md) | LI 2018/240 | 1 | 2019-11-21 |  |
-| [Governor-General (Salary) Determination 2019](../secondary-legislation/pco-drafted/2019/273-governor-general-salary-determination-2019.md) | LI 2019/273 | 1 | 2020-11-01 |  |
-| [Governor-General (Salary) Determination 2020](../secondary-legislation/pco-drafted/2020/265-governor-general-salary-determination-2020.md) | LI 2020/265 | 1 | 2021-11-01 |  |
-| [Governor-General (Salary) Determination 2021](../secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) | LI 2021/308 | 1 | 2022-11-01 |  |
-| [Governor-General (Salary) Determination 2022](../secondary-legislation/pco-drafted/2022/274-governor-general-salary-determination-2022.md) | SL 2022/274 | 1 | 2023-11-01 |  |
-| [Governor-General (Salary) Determination 2023](../secondary-legislation/pco-drafted/2023/286-governor-general-salary-determination-2023.md) | SL 2023/286 | 1 | 2024-11-01 |  |
-| [Governor-General (Salary) Determination 2024](../secondary-legislation/pco-drafted/2024/208-governor-general-salary-determination-2024.md) | SL 2024/208 | 1 | 2025-11-01 |  |
-| [Governor-General (Salary) Determination 2025](../secondary-legislation/pco-drafted/2025/218-governor-general-salary-determination-2025.md) | SL 2025/218 | 1 | 2026-11-01 |  |
+| [Governor-General (Salary) Determination (No 2) 2014](../secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) | LI 2014/399 | 3 | 2015-12-11 |  |
+| [Governor-General (Salary) Determination 2011](../secondary-legislation/pco-drafted/2011/261-governor-general-salary-determination-2011.md) | SR 2011/261 | 3 | 2013-06-07 |  |
+| [Governor-General (Salary) Determination 2013](../secondary-legislation/pco-drafted/2013/236-governor-general-salary-determination-2013.md) | SR 2013/236 | 3 | 2014-05-02 |  |
+| [Governor-General (Salary) Determination 2014](../secondary-legislation/pco-drafted/2014/138-governor-general-salary-determination-2014.md) | LI 2014/138 | 2 | 2014-11-01 |  |
+| [Governor-General (Salary) Determination 2015](../secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) | LI 2015/315 | 3 | 2016-12-22 |  |
+| [Governor-General (Salary) Determination 2016](../secondary-legislation/pco-drafted/2016/308-governor-general-salary-determination-2016.md) | LI 2016/308 | 3 | 2017-12-14 |  |
+| [Governor-General (Salary) Determination 2017](../secondary-legislation/pco-drafted/2017/298-governor-general-salary-determination-2017.md) | LI 2017/298 | 3 | 2018-11-29 |  |
+| [Governor-General (Salary) Determination 2018](../secondary-legislation/pco-drafted/2018/240-governor-general-salary-determination-2018.md) | LI 2018/240 | 3 | 2019-11-21 |  |
+| [Governor-General (Salary) Determination 2019](../secondary-legislation/pco-drafted/2019/273-governor-general-salary-determination-2019.md) | LI 2019/273 | 2 | 2020-11-01 |  |
+| [Governor-General (Salary) Determination 2020](../secondary-legislation/pco-drafted/2020/265-governor-general-salary-determination-2020.md) | LI 2020/265 | 2 | 2021-11-01 |  |
+| [Governor-General (Salary) Determination 2021](../secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) | LI 2021/308 | 3 | 2022-11-01 |  |
+| [Governor-General (Salary) Determination 2022](../secondary-legislation/pco-drafted/2022/274-governor-general-salary-determination-2022.md) | SL 2022/274 | 2 | 2023-11-01 |  |
+| [Governor-General (Salary) Determination 2023](../secondary-legislation/pco-drafted/2023/286-governor-general-salary-determination-2023.md) | SL 2023/286 | 2 | 2024-11-01 |  |
+| [Governor-General (Salary) Determination 2024](../secondary-legislation/pco-drafted/2024/208-governor-general-salary-determination-2024.md) | SL 2024/208 | 2 | 2025-11-01 |  |
+| [Governor-General (Salary) Determination 2025](../secondary-legislation/pco-drafted/2025/218-governor-general-salary-determination-2025.md) | SL 2025/218 | 2 | 2026-11-01 |  |
 | [Governor-General (Salary) Determination 2026](../secondary-legislation/pco-drafted/2026/325-governor-general-salary-determination-2026.md) | SL 2026/325 | 1 | 2026-10-05 | yes |
 | [Governor-General Act 2010](../act/public/2010/122-governor-general-act-2010.md) | 2010 No 122 | 8 | 2021-10-28 | yes |
 | [Governor-General Amendment Act 2015](../act/public/2015/14-governor-general-amendment-act-2015.md) | 2015 No 14 | 1 | 2015-03-25 | yes |
@@ -626,7 +626,7 @@
 | [Grand Lodge of Freemasons of New Zealand Trustees Act 1903](../act/private/1903/1-grand-lodge-of-freemasons-of-new-zealand-trustees-act-1903.md) | 1903 No 1 | 3 | 2018-11-12 | yes |
 | [Grand Lodge of Freemasons of New Zealand Trustees Amendment Act 1957](../act/private/1957/2-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1957.md) | 1957 No 2 | 1 | 1957-08-07 |  |
 | [Grand Lodge of Freemasons of New Zealand Trustees Amendment Act 1964](../act/private/1964/1-grand-lodge-of-freemasons-of-new-zealand-trustees-amendment-act-1964.md) | 1964 No 1 | 1 | 1964-09-10 |  |
-| [Grantees of Reversions Act 1540](../act/imperial/1540/34-grantees-of-reversions-act-1540.md) | 1540 No 34 | 1 | 2008-01-01 |  |
+| [Grantees of Reversions Act 1540](../act/imperial/1540/34-grantees-of-reversions-act-1540.md) | 1540 No 34 | 2 | 2008-01-01 |  |
 | [Greater Christchurch Regeneration Act 2016](../act/public/2016/14-greater-christchurch-regeneration-act-2016.md) | 2016 No 14 | 11 | 2023-07-01 | yes |
 | [Greater Christchurch Regeneration Amendment Act 2020](../act/public/2020/27-greater-christchurch-regeneration-amendment-act-2020.md) | 2020 No 27 | 1 | 2020-06-29 | yes |
 | [Green and Spencer Amendment Act 1870](../act/public/1870/73-green-and-spencer-amendment-act-1870.md) | 1870 No 73 | 1 | 1870-09-12 |  |
@@ -650,7 +650,7 @@
 | [Greymouth Harbour Board Amendment Act 1948](../act/local/1948/8-greymouth-harbour-board-amendment-act-1948.md) | 1948 No 8 | 1 | 1948-09-30 |  |
 | [Greymouth Harbour Board Amendment Act 1962](../act/public/1962/73-greymouth-harbour-board-amendment-act-1962.md) | 1962 No 73 | 1 | 1962-12-06 |  |
 | [Greymouth Harbour Board Empowering Act 1894](../act/local/1894/9-greymouth-harbour-board-empowering-act-1894.md) | 1894 No 9 | 1 | 1894-09-08 |  |
-| [Greymouth Harbour Board Empowering Act 1982](../act/local/1982/7-greymouth-harbour-board-empowering-act-1982.md) | 1982 No 7 | 1 | 1998-07-01 | yes |
+| [Greymouth Harbour Board Empowering Act 1982](../act/local/1982/7-greymouth-harbour-board-empowering-act-1982.md) | 1982 No 7 | 2 | 1998-07-01 | yes |
 | [Greymouth Harbour Board Empowering Amendment Act 1986](../act/local/1986/2-greymouth-harbour-board-empowering-amendment-act-1986.md) | 1986 No 2 | 1 | 1986-06-25 |  |
 | [Greymouth Harbour Board Loan Act 1891](../act/local/1891/15-greymouth-harbour-board-loan-act-1891.md) | 1891 No 15 | 1 | 1891-09-21 |  |
 | [Greymouth Harbour Board Loan Act 1900](../act/local/1900/2-greymouth-harbour-board-loan-act-1900.md) | 1900 No 2 | 1 | 1900-08-16 |  |
@@ -677,7 +677,7 @@
 | [Greytown Trust Lands Trustees Empowering Act 1927](../act/local/1927/17-greytown-trust-lands-trustees-empowering-act-1927.md) | 1927 No 17 | 1 | 1927-11-30 |  |
 | [Greytown Trustees Empowering Act 1896](../act/local/1896/10-greytown-trustees-empowering-act-1896.md) | 1896 No 10 | 1 | 1896-09-30 |  |
 | [Greytown Trustees Empowering Act 1906](../act/local/1906/34-greytown-trustees-empowering-act-1906.md) | 1906 No 34 | 2 | 2007-09-03 | yes |
-| [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/220-grocery-industry-competition-grocery-supply-code-amendment-regulations-2023.md) | SL 2023/220 | 1 | 2026-05-01 |  |
+| [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2023](../secondary-legislation/pco-drafted/2023/220-grocery-industry-competition-grocery-supply-code-amendment-regulations-2023.md) | SL 2023/220 | 2 | 2026-05-01 |  |
 | [Grocery Industry Competition (Grocery Supply Code) Amendment Regulations 2026](../secondary-legislation/pco-drafted/2026/58-grocery-industry-competition-grocery-supply-code-amendment-regulations-2026.md) | SL 2026/58 | 1 | 2026-03-30 | yes |
 | [Grocery Industry Competition Act 2023](../act/public/2023/31-grocery-industry-competition-act-2023.md) | 2023 No 31 | 2 | 2023-09-28 | yes |
 | [Grocery Industry Competition Act Commencement Order 2023](../secondary-legislation/pco-drafted/2023/219-grocery-industry-competition-act-commencement-order-2023.md) | SL 2023/219 | 1 | 2023-08-28 | yes |
@@ -703,8 +703,8 @@
 | [Guardianship Amendment Act 1995](../act/public/1995/89-guardianship-amendment-act-1995.md) | 1995 No 89 | 1 | 1995-12-15 |  |
 | [Guardianship Amendment Act 1996](../act/public/1996/127-guardianship-amendment-act-1996.md) | 1996 No 127 | 1 | 1996-09-02 |  |
 | [Guardianship Amendment Act 1998](../act/public/1998/48-guardianship-amendment-act-1998.md) | 1998 No 48 | 1 | 1998-06-03 |  |
-| [Guardianship Amendment Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/120-guardianship-amendment-act-commencement-order-1991.md) | SR 1991/120 | 1 | 2011-05-12 |  |
-| [Guardianship Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/143-guardianship-amendment-act-commencement-order-1996.md) | SR 1996/143 | 1 | 2011-05-12 |  |
+| [Guardianship Amendment Act Commencement Order 1991](../secondary-legislation/pco-drafted/1991/120-guardianship-amendment-act-commencement-order-1991.md) | SR 1991/120 | 2 | 2011-05-12 |  |
+| [Guardianship Amendment Act Commencement Order 1996](../secondary-legislation/pco-drafted/1996/143-guardianship-amendment-act-commencement-order-1996.md) | SR 1996/143 | 2 | 2011-05-12 |  |
 | [Guardianship of Infants Act 1926](../act/public/1926/32-guardianship-of-infants-act-1926.md) | 1926 No 32 | 1 | 1926-08-31 |  |
 | [Guardianship of Infants Amendment Act 1927](../act/public/1927/30-guardianship-of-infants-amendment-act-1927.md) | 1927 No 30 | 1 | 1927-11-02 |  |
 | [Guardianship of Infants Amendment Act 1961](../act/public/1961/83-guardianship-of-infants-amendment-act-1961.md) | 1961 No 83 | 1 | 1961-12-01 |  |

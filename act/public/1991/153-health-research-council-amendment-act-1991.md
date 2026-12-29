@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/688480a25e05f2d3359141988371c65efaabbe8b/act/public/1991/153-health-research-council-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/688480a25e05f2d3359141988371c65efaabbe8b) |  |
-| 20 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/507b34be5da057433f688cc6e8367757665f1c2f/act/public/1991/153-health-research-council-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7597e7fe64d0a47253c66c5fa310e86f953e909f..d2b7594c78bf61416ea0c34267394e7def5fb86c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6c9bf067f3ca1a8c35cc0f0f92c3a695cab11086/act/public/1991/153-health-research-council-amendment-act-1991.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6c9bf067f3ca1a8c35cc0f0f92c3a695cab11086) |  |
+| 20 December 1991 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5716086fb516844a1e4e4b34be0491644c8af9c/act/public/1991/153-health-research-council-amendment-act-1991.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/22d480cb5c7b73cb2ad2de29add000ff043d323f..c640105ad7f5659cbb79c7a4aa171037a0fee0d0) |
 
 ## What this law changed (1)
 
-- 25 January 2005: [Health Research Council Act 1990](../../../act/public/1990/68-health-research-council-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7503766c9ef12ec39a760c0942ff84856388948c))
+- 25 January 2005: [Health Research Council Act 1990](../../../act/public/1990/68-health-research-council-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7659644f209011058a28f9b466a471e57d023219))

@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/049c6cec3ebdc799b633be081b9c531e20b1351a/act/local/1895/9-waimate-municipal-reserves-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/049c6cec3ebdc799b633be081b9c531e20b1351a) |  |
-| 30 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/21a2c7d5e41fd82b967abb47f07a515a0b48764f/act/local/1895/9-waimate-municipal-reserves-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/86b3e6a94cf9e01f5a98a9df21d82fe5f67564f2..e45bc988a8a84b4e83009213e42ecab6805d677f) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4938cf59f7bd2aef39eaf7aee4d32c8248305361/act/local/1895/9-waimate-municipal-reserves-act-1895.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4938cf59f7bd2aef39eaf7aee4d32c8248305361) |  |
+| 30 August 1895 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ed5ae023102b249d04329bf27ee30c765a2ea8ef/act/local/1895/9-waimate-municipal-reserves-act-1895.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a4b602fa2b368b23341377f584b7a1d74516ba15..8ce9af778ed72ef5bac5f01bf6786769965fb371) |

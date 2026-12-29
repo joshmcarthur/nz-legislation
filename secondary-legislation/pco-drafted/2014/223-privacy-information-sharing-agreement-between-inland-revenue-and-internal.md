@@ -8,4 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/345dbb95a900fc8668397abb4407131c417e3521/secondary-legislation/pco-drafted/2014/223-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f3a97b19516fa13375be79771992dba625a5050/secondary-legislation/pco-drafted/2014/223-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) | first version |  |
+
+## What this law changed (2)
+
+- 11 August 2014: [Privacy Act 1993](../../../act/public/1993/28-privacy-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f4bc7bce95e2197fc6d8382a9f19312f62f87d1a))
+- 11 August 2014: [Privacy (Information Sharing Agreement Between Inland Revenue and Internal Affairs) Order 2013](../../../secondary-legislation/pco-drafted/2013/374-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85a09d02a9eda23ab2fa4566006454082f11d47a))

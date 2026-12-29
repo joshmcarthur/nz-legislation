@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 February 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9b616172981fa20c829a33c3a5a52c1facf08d44/secondary-legislation/pco-drafted/1999/20-transport-measurement-of-weight-amendment-notice-1999.md) | first version |  |
+| 4 February 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4cb94427a66fb26974c474f185886557a0cb18d4/secondary-legislation/pco-drafted/1999/20-transport-measurement-of-weight-amendment-notice-1999.md) | first version |  |

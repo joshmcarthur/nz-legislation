@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/45ed4dec0ae1bdf98a951c128f12057f4d58d9d0/secondary-legislation/pco-drafted/1977/16-waipori-cemetery-order-1977.md) | first version |  |
+| 18 February 1977 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62c6db8f55ba72d7bcced8afe87596514fcf8d6e/secondary-legislation/pco-drafted/1977/16-waipori-cemetery-order-1977.md) | first version |  |

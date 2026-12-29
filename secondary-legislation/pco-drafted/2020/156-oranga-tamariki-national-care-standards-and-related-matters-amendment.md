@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7c229f35578fefca5ec140e6ca94f518eaca7e1/secondary-legislation/pco-drafted/2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md) | first version |  |
+| 6 July 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3b8977e0aa74b2bf0a3cb142e26f1c00da67253e/secondary-legislation/pco-drafted/2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 August 2020: [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/565942b11aac3603e799d335ace13588d497e3a5))
+- 13 August 2020: [Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d1771c4a382217c1668a4e435065cc95b4da4f07))

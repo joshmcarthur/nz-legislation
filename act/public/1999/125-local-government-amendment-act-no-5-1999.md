@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e38d4e965c8c3863ca1b22f0089beb88e11a4e7e/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e38d4e965c8c3863ca1b22f0089beb88e11a4e7e) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/673b6f337aab8c7b366ebd3201a530c9708946bf/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3befe85dc65cf11289c1ff406d29cdfaf16496fe..827de083de4047180b401a502901cb1a434169d2) |
+| 3 September 2007 | [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a70a6d64b8a3f5784f709f9bf494702eae1582b/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4a70a6d64b8a3f5784f709f9bf494702eae1582b) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/401ce299be49630f94bbd0cd0311abb8985bbc5b/act/public/1999/125-local-government-amendment-act-no-5-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3a11d211c0c1a0cda2910188397bcc77428ca688..56269cc1c422a4e249af0a8884f5804cbd04e38b) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/367e64994966399484b4f0f651eb874d6574238f))
+- 3 September 2007: [Local Government Act 1974](../../../act/public/1974/66-local-government-act-1974.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fdededc453de686b72b190b0d08eaeac85bec0d))

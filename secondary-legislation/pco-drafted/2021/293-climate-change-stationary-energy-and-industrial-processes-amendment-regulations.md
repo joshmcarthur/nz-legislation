@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6ee22d6eb6df58a726925b2475cfd8a9cb52d9c9/secondary-legislation/pco-drafted/2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4ef2d1b32c455f584022833fb7fd942fcf322502/secondary-legislation/pco-drafted/2021/293-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b892b7f9460f8427faabd7c11eb4e31e04f7d3d))
+- 1 January 2022: [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0708fbb6f8e7730fa597406274a5b9a78548f1eb))

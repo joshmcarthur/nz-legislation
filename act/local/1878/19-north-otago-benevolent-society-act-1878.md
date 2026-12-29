@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2640bca62f09cb0ad264ba423c1f7eaf6fdbe465/act/local/1878/19-north-otago-benevolent-society-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2640bca62f09cb0ad264ba423c1f7eaf6fdbe465) |  |
-| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4341827a81ad013da535b973474c76e0e0ef5a5b/act/local/1878/19-north-otago-benevolent-society-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51303acd38910e66701836eb741783e412031502..1237715b5f5c615a9b5c39d47f1dc98874c0fc7b) |
+| 3 September 2007 | [Statutes Repeal Act 1907](../../../act/public/1907/40-statutes-repeal-act-1907.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ad4d4693278c68268fc99f0efc3726fe610a235/act/local/1878/19-north-otago-benevolent-society-act-1878.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ad4d4693278c68268fc99f0efc3726fe610a235) |  |
+| 29 October 1878 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/26075b354aef8a235e67d2196fabb1789051e2dd/act/local/1878/19-north-otago-benevolent-society-act-1878.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/5b9f0535978bb4602413ae1e813c35dcab52e009..9b36ecc0f1d819ae323b91535adefb1b547d1a23) |

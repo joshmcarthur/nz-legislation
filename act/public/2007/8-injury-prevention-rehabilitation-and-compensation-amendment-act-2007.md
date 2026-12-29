@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cecfd9f535f9e2046ade67a18b94ee1553951f44/act/public/2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1015f221df6205cc2eadf0b18820e90b41cdeb6e/act/public/2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69082dbe41858f95e197b81f651405fcb22d6d4d))
+- 3 September 2007: [Accident Compensation Act 2001](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8702f5c8efc2cda895e22cfde9475fb9adac3177))
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))

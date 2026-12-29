@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67e1246ce99599870a0c77cbc13f16fb97352b38/secondary-legislation/pco-drafted/2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md) | first version |  |
+| 12 November 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3990eb1c7ee4d3ef9d3688941b0f01840108cc94/secondary-legislation/pco-drafted/2018/233-customs-and-excise-rules-of-origin-for-cptpp-goods-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 30 December 2018: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c97294c60e1100456fe83a8624f2d273df2b38e7))
+- 30 December 2018: [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70d66b71448184676bd048ed03c79ce9a4812cdc))

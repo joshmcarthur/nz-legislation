@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8eb4c576db0703f5f2bd741eefd0fe69db7cf40c/act/public/2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8eb4c576db0703f5f2bd741eefd0fe69db7cf40c) |  |
-| 16 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/be2dca931de85445bd03c5cbdd286e28ec1d88db/act/public/2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cc4ecb0f74988403660e0aa6cd15a8a9c435c79e..a1a443e924cc40ce3cc975448cc850a8c2490d30) |
+| 16 October 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0877be23b5c5bfeb3c56d6c32a552337acb090d/act/public/2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0877be23b5c5bfeb3c56d6c32a552337acb090d) |  |
+| 16 October 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6885d469d038d97c7facd388e0b6f056bb949529/act/public/2025/55-broadcasting-repeal-of-advertising-restrictions-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ffd5e3608295b7cdf21ae5e71dbb34832efdec25..02479e4a17ff1cfe3f0604099ebeae72fb77ac2c) |
 
 ## What this law changed (1)
 
-- 17 October 2025: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8932b98eb5805862c1cd6de5ec3f31beab3fb53a))
+- 17 October 2025: [Broadcasting Act 1989](../../../act/public/1989/25-broadcasting-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0621326c2c17f8f457a2a41a5b1db6effa1f0ed))

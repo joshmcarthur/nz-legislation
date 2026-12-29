@@ -1,6 +1,6 @@
 # Onewhero Grant Empowering Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c0752a89450cd9eeb44abac43b80e1e39acdd091/7-onewhero-grant-empowering-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/7-onewhero-grant-empowering-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/7/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f6d3b782d37a3de18a21b9bdd6a098a5384b6daf/7-onewhero-grant-empowering-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/7-onewhero-grant-empowering-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/7/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 7** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5de503456aa1240f544bbd315fff7df4919b6312/act/local/1879/7-onewhero-grant-empowering-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2c1b547d96f34bd6b26030407e68174965d8015/act/local/1879/7-onewhero-grant-empowering-act-1879.md) | first version |  |

@@ -10,12 +10,14 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60797bf9d99cc6d66f2c7c7cec4732e0944b68fa/act/public/2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/60797bf9d99cc6d66f2c7c7cec4732e0944b68fa) |  |
-| 20 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb3b0cea4a74251f251a10495e47c982fa014a4b/act/public/2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8fede9a33f5eaeafe0a2fcf6ba7a5816c90d3f04..290809a9b0446605408c8c93aca264c4476a694b) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2bd378f49ab74203b0e6958b89be2ddcd760f1a8/act/public/2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2bd378f49ab74203b0e6958b89be2ddcd760f1a8) |  |
+| 20 August 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d0eecfcfe23236540ad880943602b40a14380e03/act/public/2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/26df2e5f3f8758f01edd44c0687ff4a278041839..26d8d0c5be9d930e47245d7fd25587620c22e23a) |
 
-## What this law changed (4)
+## What this law changed (6)
 
-- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0163216629227e2f24a800b57413920ea1756999))
-- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0472406b1329027905108dd9f1bd0c2d7b141503))
-- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac2eb458fd373f3350163889fade6c11234d3380))
-- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df025050c1bc899f9ae2ecfd7704eb36e8d9fd97))
+- 3 September 2007: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67f7e76973c6beb3455db8b61fe7b93f747cc4a3))
+- 3 September 2007: [Insolvency Act 1967](../../../act/public/1967/54-insolvency-act-1967.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad80791b578849dcf6c888c6d0213270655d95f4))
+- 3 September 2007: [Corporations (Investigation and Management) Act 1989](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d83484c12f56f40553f07572a7c971456b127c92))
+- 3 September 2007: [Banking (Prudential Supervision) Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/240612c3a715bb5db62749d686c70b452cc3d05d))
+- 3 September 2007: [Private Savings Banks (Transfer of Undertakings) Act 1992](../../../act/public/1992/21-private-savings-banks-transfer-of-undertakings-act-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ec19eea11861b182672a1211c423b0d89390a4b0))
+- 3 September 2007: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ca18e14ce5d8778336d0bad0dba51c7eb54e1b1e))

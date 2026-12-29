@@ -10,5 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/531053d2cfc7e2983be948195a44c0e573bf188a/act/public/2005/11-income-tax-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/531053d2cfc7e2983be948195a44c0e573bf188a) |  |
-| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9aea8c598947cb55b56c89519bee43d6b6a74616/act/public/2005/11-income-tax-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/042e20e9d5d0f299af4d4c13fa3c4cb4f0131b64..0e2fc3dd3426d163681ef309e06add831fa7cf47) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb5834e343ad8aa6de19ee79decd2c7ec0069aa4/act/public/2005/11-income-tax-amendment-act-2005.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fb5834e343ad8aa6de19ee79decd2c7ec0069aa4) |  |
+| 24 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1e5216c22fb1a1e097d1924eaa94f647ead1fa21/act/public/2005/11-income-tax-amendment-act-2005.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/476128c2fa7b897e00403d27cfe42811cc592373..3ddc3cbc9dba2a77b8730b8a1ef39794c8d253e0) |
+
+## What this law changed (1)
+
+- 10 September 2007: [Income Tax Act 2004](../../../act/public/2004/35-income-tax-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ec9fbcf73a3628d11cc457345b3ddb5f7e0beb9))

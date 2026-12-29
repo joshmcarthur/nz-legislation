@@ -1,6 +1,6 @@
 # Electrical Supply Authorities Association Amendment Act 1975
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/adfe9d49c2f80ca4005d3a70a70a8b22ed92aa41/71-electrical-supply-authorities-association-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/71-electrical-supply-authorities-association-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/65ce08c517e875615039ace170edf75dac61b8e1/71-electrical-supply-authorities-association-amendment-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/71-electrical-supply-authorities-association-amendment-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/71/en/latest/) · [All legislation](../../../README.md)
 
 **1975 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d05ecc72e4e9228e84b8574d8724684461a17bce/act/public/1975/71-electrical-supply-authorities-association-amendment-act-1975.md) | first version |  |
+| 9 October 1975 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fec9e5be49d49829e6bd9430978d6f6b2be31561/act/public/1975/71-electrical-supply-authorities-association-amendment-act-1975.md) | first version |  |

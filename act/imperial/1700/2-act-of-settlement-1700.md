@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2015 | [Royal Succession Act 2013](../../../act/public/2013/149-royal-succession-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/29e54a0109f7727517afae801a07d48d92028408/act/imperial/1700/2-act-of-settlement-1700.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/29e54a0109f7727517afae801a07d48d92028408) |  |
-| 1 January 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f73a6de5dcb48d9c364b354342fb7ecd2b423e4d/act/imperial/1700/2-act-of-settlement-1700.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/76b87563c23aad277b2af92b4f8276faa29c0f8a..525f4f78a81d19000dd13ca61ad60e1aeb804f0d) |
+| 26 March 2015 | [Royal Succession Act 2013](../../../act/public/2013/149-royal-succession-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0a61821cabba3222a7089585bed7b0a65f0fb9d/act/imperial/1700/2-act-of-settlement-1700.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b0a61821cabba3222a7089585bed7b0a65f0fb9d) |  |
+| 1 January 1989 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cf581b631b164c5cd7ea04700d5a919d2690d5ee/act/imperial/1700/2-act-of-settlement-1700.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/dc3d58653c97e6498144dc18d34531e4a03c21bb..3eb40af774b31481602e640af783d7fff58d102f) |

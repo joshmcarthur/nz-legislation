@@ -1,6 +1,6 @@
 # Intestate Estates Act Amendment Act 1866
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/dd277e17d00162fb019aee03291d2f9a2de4c8dd/66-intestate-estates-act-amendment-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/66-intestate-estates-act-amendment-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/66/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/7eb39cff8e753a218198d568be521b02c7c74191/66-intestate-estates-act-amendment-act-1866.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1866/66-intestate-estates-act-amendment-act-1866.md) · [Official version](https://www.legislation.govt.nz/act/public/1866/66/en/latest/) · [All legislation](../../../README.md)
 
 **1866 No 66** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8c907116b79f0fad619d4e69c21aad9a75a5d9b9/act/public/1866/66-intestate-estates-act-amendment-act-1866.md) | first version |  |
+| 8 October 1866 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e4bc41dcaccc7cc22f7b40c458daac1ea1aea6f/act/public/1866/66-intestate-estates-act-amendment-act-1866.md) | first version |  |

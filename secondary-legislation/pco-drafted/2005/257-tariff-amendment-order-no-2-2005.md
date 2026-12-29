@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/37e123ce204b09a5ec5b340b01288fcbce8c32ec/secondary-legislation/pco-drafted/2005/257-tariff-amendment-order-no-2-2005.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7aa07a5a39a007cc9fbebeefe8cd0b94e56930a2/secondary-legislation/pco-drafted/2005/257-tariff-amendment-order-no-2-2005.md) | first version |  |

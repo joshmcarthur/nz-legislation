@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3ffe0d86836d9b982ffc73cf400c64b04c5d4e53/secondary-legislation/pco-drafted/2003/162-copyright-general-matters-amendment-regulations-2003.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d19879fcf9f027453ec85f4a42c30e54b8228585/secondary-legislation/pco-drafted/2003/162-copyright-general-matters-amendment-regulations-2003.md) | first version |  |

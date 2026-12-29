@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb540b75627e6054726975516a05742fcf162456/secondary-legislation/pco-drafted/2012/176-community-work-centre-bell-road-taumarunui-revocation-notice-2012.md) | first version |  |
+| 5 July 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/387dd4150c7a2785fdea79f554d28fab1a99dbe0/secondary-legislation/pco-drafted/2012/176-community-work-centre-bell-road-taumarunui-revocation-notice-2012.md) | first version |  |
+
+## What this law changed (1)
+
+- 13 July 2012: [Community Work Centre (Bell Road (Taumarunui)) Notice 1998](../../../secondary-legislation/pco-drafted/1998/405-community-work-centre-bell-road-taumarunui-notice-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e27fbeeb419cddeeb89576fb18c57c16b5328dfa))

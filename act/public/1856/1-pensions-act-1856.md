@@ -1,6 +1,6 @@
 # Pensions Act 1856
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/386dc3a7df32cd73122e76d9a9a7ffb07e447c6e/1-pensions-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/1-pensions-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/1/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/40c87fad36546440e92d7e8f690f972ab23bbe22/1-pensions-act-1856.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1856/1-pensions-act-1856.md) · [Official version](https://www.legislation.govt.nz/act/public/1856/1/en/latest/) · [All legislation](../../../README.md)
 
 **1856 No 1** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 May 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2e18e8fbb8cee48b804ceb73dd4a97b4595941c/act/public/1856/1-pensions-act-1856.md) | first version |  |
+| 7 May 1856 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c31f61501e89b423e1989165eb3ef0eda48f9d9e/act/public/1856/1-pensions-act-1856.md) | first version |  |

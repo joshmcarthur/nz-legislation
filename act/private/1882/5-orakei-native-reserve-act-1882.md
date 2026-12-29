@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ccee90a8345b3707b3678fc46b96e49b3a037fed/act/private/1882/5-orakei-native-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ccee90a8345b3707b3678fc46b96e49b3a037fed) |  |
-| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1be9ad39ec923ebf6d40f46d23602918db62f5e/act/private/1882/5-orakei-native-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3ab6404cd65672028bdd3ecd01487f2df508dfa7..8095cdb4922169bb16144fe5a4f8f321dfbd3776) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/791112a3946fd82d1ad7516f22c0e31a2b796148/act/private/1882/5-orakei-native-reserve-act-1882.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/791112a3946fd82d1ad7516f22c0e31a2b796148) |  |
+| 15 September 1882 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b8aa8fd467b2f8b04545b27bc1b10d9714c5b386/act/private/1882/5-orakei-native-reserve-act-1882.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/600c25c51dd415641215017b49fc6b30b1a44a65..bd15cc3ed5e79e3edb4a04837ec4e7ef7be3acb4) |

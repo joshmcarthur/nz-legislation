@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1605a582b68a946d3e857a81678783187e5cf499/secondary-legislation/pco-drafted/2014/220-building-practitioners-complaints-and-disciplinary-procedures-amendment.md) | first version |  |
+| 30 June 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1115a82f885e0c78b4c00af0702cbf35ee8ffda3/secondary-legislation/pco-drafted/2014/220-building-practitioners-complaints-and-disciplinary-procedures-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 July 2014: [Building Practitioners (Complaints and Disciplinary Procedures) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/304-building-practitioners-complaints-and-disciplinary-procedures-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e52f1308fac36f762a53acdea481fdf56e5557))
+- 3 July 2014: [Building Practitioners (Complaints and Disciplinary Procedures) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/304-building-practitioners-complaints-and-disciplinary-procedures-regulations-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b393dd12d5df65d544e16a668ebcaac1753d1f07))

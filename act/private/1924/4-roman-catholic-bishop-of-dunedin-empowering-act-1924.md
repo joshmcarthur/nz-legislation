@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ff8c8ccb67dd31103d15624aeef65bdb8fe318a4/act/private/1924/4-roman-catholic-bishop-of-dunedin-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ff8c8ccb67dd31103d15624aeef65bdb8fe318a4) |  |
-| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc6661b8d12efb4987120275b3c21fc02e4a53ff/act/private/1924/4-roman-catholic-bishop-of-dunedin-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/73dd78048dc05dd9e0ffa2e214b87778af181b06..cede91587dcdd1a944286997ea84e9713ff2c54c) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/456fe784e048fd2f13d1421c5a36113ae99ed3ab/act/private/1924/4-roman-catholic-bishop-of-dunedin-empowering-act-1924.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/456fe784e048fd2f13d1421c5a36113ae99ed3ab) |  |
+| 22 September 1924 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/257746aa8e989f939533b2707ebfbc44a2eec75f/act/private/1924/4-roman-catholic-bishop-of-dunedin-empowering-act-1924.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/49fb018c4950756518bba8f28d99ef119dcf5743..d0b1ccf0b98df3d9533b4447114e972cdd28585e) |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c5e61b4a423e53f9503f308880519a6c3731a099/act/public/2011/59-care-of-children-amendment-act-2011.md) | first version |  |
+| 16 August 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8d588698857c1bc47905e8976b0422bec0db812/act/public/2011/59-care-of-children-amendment-act-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 16 November 2011: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9709bad4b9dc4ce110d9703cb817ecfd4ae8cb6c))
+- 16 November 2011: [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2383ee047db1789c9971f1eab7198087afd7833c))

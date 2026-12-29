@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f72e9369832132f150b6ce3e7ae5f0f5be78697f/secondary-legislation/pco-drafted/2008/374-hazardous-substances-and-new-organisms-genetically-modified.md) | first version |  |
+| 6 October 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f833384b5bc93ccd90e5efbe7be0f59a6b829937/secondary-legislation/pco-drafted/2008/374-hazardous-substances-and-new-organisms-genetically-modified.md) | first version |  |

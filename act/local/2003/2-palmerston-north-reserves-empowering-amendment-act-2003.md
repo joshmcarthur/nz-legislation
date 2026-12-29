@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c059568a3aa0478824c2965b9b8753753e2d3195/act/local/2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c059568a3aa0478824c2965b9b8753753e2d3195) |  |
-| 19 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e70ab9a31568a1481bf246f9403c11f4000c00e6/act/local/2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b85d7a40be44421d43399372e427b3aef0c3596..5728bfd4cbd7e73078d385e65b8e537e03331cff) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6f983243b30a2e4e1204957b8c5636d851e98837/act/local/2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6f983243b30a2e4e1204957b8c5636d851e98837) |  |
+| 19 May 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b6043606a156f32a7a9911a2d27c29774dc48fd9/act/local/2003/2-palmerston-north-reserves-empowering-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d70789730558adfbd8cf4b055416a1f2480d49d5..5a4f80053ca0ab82de72145870964241feca9fd4) |
 
 ## What this law changed (1)
 
-- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/444bc21ee8545cac1bc1a4390ae7b2130f986241))
+- 20 May 2003: [Palmerston North Reserves Empowering Act 1966](../../../act/local/1966/28-palmerston-north-reserves-empowering-act-1966.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/32124d7df1101c86d6fc24235c09197b80fe3511))

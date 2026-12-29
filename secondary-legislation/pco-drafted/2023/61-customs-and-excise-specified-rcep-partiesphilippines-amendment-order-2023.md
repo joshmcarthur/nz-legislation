@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a231845c926aa9fff06e864aac472c4e89121d3/secondary-legislation/pco-drafted/2023/61-customs-and-excise-specified-rcep-partiesphilippines-amendment-order-2023.md) | first version |  |
+| 1 May 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9dea4282be15a36cd15e8089a5f39136ec9c031c/secondary-legislation/pco-drafted/2023/61-customs-and-excise-specified-rcep-partiesphilippines-amendment-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 2 June 2023: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2e4ed24f59e27ce2449476fd966164957db821e2))
+- 2 June 2023: [Customs and Excise (Specified RCEP Parties) Order 2021](../../../secondary-legislation/pco-drafted/2021/405-customs-and-excise-specified-rcep-parties-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1ccf85fa4bed955b0f356cd629aa3ea5bc05b6ea))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9148f41ed866abf90ed8f831dde08c9e17a93468/secondary-legislation/pco-drafted/2000/232-horticultural-prescribed-products-persimmons-amendment-order-2000.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2ac090b5f426dc6ebf9a2b53ec50d1beb2a5fe5e/secondary-legislation/pco-drafted/2000/232-horticultural-prescribed-products-persimmons-amendment-order-2000.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7633fc2ca4612d19fa7db4961f7cd0c5a4f1ee67/secondary-legislation/pco-drafted/2025/189-crown-minerals-petroleum-fees-amendment-regulations-2025.md) | first version |  |
+| 25 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfbd10ed767448c7cc81f68c6db74e3c2d55c099/secondary-legislation/pco-drafted/2025/189-crown-minerals-petroleum-fees-amendment-regulations-2025.md) | first version |  |

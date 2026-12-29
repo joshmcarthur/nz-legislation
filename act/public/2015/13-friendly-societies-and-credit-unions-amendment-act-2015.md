@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/61c886535d16bcb077843f071496a9659a6cc1f6/act/public/2015/13-friendly-societies-and-credit-unions-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bff2f05ccb3c8a3b92fded40bef10f64bafc779c/act/public/2015/13-friendly-societies-and-credit-unions-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 26 March 2015: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21bdcb8ae1543920731d60da81d4e92d18bd2c8f))
+- 26 March 2015: [Friendly Societies and Credit Unions Act 1982](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4369a4225794fd801010efcc02ea0136485828fc))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d09e0b4ce43e0d061d9885c49ebc28021322ba67/secondary-legislation/pco-drafted/2019/23-trade-marks-international-registration-amendment-regulations-2019.md) | first version |  |
+| 18 February 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d92bc416ac6184c69506511195ab46d8cf22db4/secondary-legislation/pco-drafted/2019/23-trade-marks-international-registration-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (2)
 
-- 21 March 2019: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/507b08e1ccb8ccf4080bfb702fa2269fe8f959d4))
-- 1 February 2020: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5cbcca81608d7c701a57e77833a99cc6cccd6a0))
+- 21 March 2019: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/29bb1c05939619752eec9862fdcd44e1c17d5cc4))
+- 1 February 2020: [Trade Marks (International Registration) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/337-trade-marks-international-registration-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba1a1d5146d149828e052d1da81b74bcb0237f53))

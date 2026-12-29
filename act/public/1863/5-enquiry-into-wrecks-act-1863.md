@@ -1,6 +1,6 @@
 # Enquiry into Wrecks Act 1863
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/45bde930a1b1dfa4c9ca0b015cbe5dda75b98e53/5-enquiry-into-wrecks-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/5-enquiry-into-wrecks-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/5/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/1a95f0c3f6cd84b4021ff75cea0ac9df542dc134/5-enquiry-into-wrecks-act-1863.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1863/5-enquiry-into-wrecks-act-1863.md) · [Official version](https://www.legislation.govt.nz/act/public/1863/5/en/latest/) · [All legislation](../../../README.md)
 
 **1863 No 5** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9c018babfce889b7bf6030bb28d69ee44f51b268/act/public/1863/5-enquiry-into-wrecks-act-1863.md) | first version |  |
+| 3 December 1863 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5447554fa2f9c753053b090881bc99953bfadd50/act/public/1863/5-enquiry-into-wrecks-act-1863.md) | first version |  |

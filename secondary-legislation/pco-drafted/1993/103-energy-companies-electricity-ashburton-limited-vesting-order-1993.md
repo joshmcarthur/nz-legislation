@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/996ba829e53ca9767f099598341bdb0ef1b9e531/secondary-legislation/pco-drafted/1993/103-energy-companies-electricity-ashburton-limited-vesting-order-1993.md) | first version |  |
+| 30 April 1993 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f0381647ffa99bd00ac88217e3459fd6dc05a23d/secondary-legislation/pco-drafted/1993/103-energy-companies-electricity-ashburton-limited-vesting-order-1993.md) | first version |  |

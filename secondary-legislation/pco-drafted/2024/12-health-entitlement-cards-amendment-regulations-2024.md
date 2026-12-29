@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/91d5183558f9f4e72a74748bbde3463ebfd5f336/secondary-legislation/pco-drafted/2024/12-health-entitlement-cards-amendment-regulations-2024.md) | first version |  |
+| 26 February 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdb5ef509924b43825c9290b36c61e35cfd06083/secondary-legislation/pco-drafted/2024/12-health-entitlement-cards-amendment-regulations-2024.md) | first version |  |

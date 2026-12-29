@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb77c056d22b75d27d565a30a64b2de6a7a77b7c/act/public/2009/55-personal-property-securities-amendment-act-2009.md) | first version |  |
+| 23 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e3ec6499b8fca97956ba229ffb7f948b4e752c/act/public/2009/55-personal-property-securities-amendment-act-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 November 2009: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82ad17370afadba8689009758a3ca2476b8e8bee))
+- 24 November 2009: [Personal Property Securities Act 1999](../../../act/public/1999/126-personal-property-securities-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/73e5304960609fbf9b84a1178caaaebd363230a8))

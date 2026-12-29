@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/97bb76d06eb492706c17d611ffa52e6f99659ecf/act/local/2022/1-canterbury-regional-council-ngai-tahu-representation-act-2022.md) | first version |  |
+| 8 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2603ea36e7daaf12c6b8fe23a458ff982a988f9b/act/local/2022/1-canterbury-regional-council-ngai-tahu-representation-act-2022.md) | first version |  |

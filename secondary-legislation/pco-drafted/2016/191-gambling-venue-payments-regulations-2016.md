@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e056fd3406849e335f52af74d4a7bcdf13fbf8b4/secondary-legislation/pco-drafted/2016/191-gambling-venue-payments-regulations-2016.md) | first version |  |
+| 22 August 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7a3ddd543fc12b7072b63769b3728628e47d8fe9/secondary-legislation/pco-drafted/2016/191-gambling-venue-payments-regulations-2016.md) | first version |  |

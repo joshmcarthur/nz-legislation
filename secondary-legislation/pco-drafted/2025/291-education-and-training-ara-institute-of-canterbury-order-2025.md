@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb4ae902bc1bd267c4455038a25e7d91d6651aac/secondary-legislation/pco-drafted/2025/291-education-and-training-ara-institute-of-canterbury-order-2025.md) | first version |  |
+| 1 December 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/76ae3bc1a9eef123b0a41e7145f62ff882d616c4/secondary-legislation/pco-drafted/2025/291-education-and-training-ara-institute-of-canterbury-order-2025.md) | first version |  |

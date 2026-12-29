@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d61408d9a232a4c82c927dfd8e950dfa72f9cbed/act/public/2012/8-crimes-amendment-act-2012.md) | first version |  |
+| 24 February 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7c70c25d331fa35cf4432fa7f8e1b9456bb9309/act/public/2012/8-crimes-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 25 February 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f5d5a92b075022ce2dcc33495383a922a82b8b2f))
+- 25 February 2012: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/94b7557ad8b8941040a2724d7cc76169ded672ce))

@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/559962004b8b053f5fb7215616af772ffa85733d/act/public/2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md) | first version |  |
+| 29 August 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8dfcd2f5d54bed08478d081fbf21c57b5f1bcda9/act/public/2022/45-new-zealand-bill-of-rights-declarations-of-inconsistency-amendment-act-2022.md) | first version |  |
 
 ## What this law changed (2)
 
-- 30 August 2022: [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85c369ed2f70552b754631554146c3f5c193603f))
-- 30 August 2022: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/15bd4252f2b6aecbbde878151879c928fb0c45ec))
+- 30 August 2022: [New Zealand Bill of Rights Act 1990](../../../act/public/1990/109-new-zealand-bill-of-rights-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/95b2d9e7fc14c2c1e57728d7485f9e331752468b))
+- 30 August 2022: [Human Rights Act 1993](../../../act/public/1993/82-human-rights-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3c89f02004240cf0797176125e776ba23084d176))

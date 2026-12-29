@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2be2a3793dbb4e38790645a36f57bd4cef01f844/secondary-legislation/pco-drafted/2012/93-high-court-amendment-rules-2012.md) | first version |  |
+| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/761a146846c7dc87a7a2e3c837c2996fce474263/secondary-legislation/pco-drafted/2012/93-high-court-amendment-rules-2012.md) | first version |  |

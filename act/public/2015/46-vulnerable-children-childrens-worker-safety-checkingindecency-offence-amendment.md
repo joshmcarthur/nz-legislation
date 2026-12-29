@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/41eae27fb3757c37e8468d335268fa5297cfbd8a/act/public/2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md) | first version |  |
+| 9 April 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e572ae8824d16b379a6ceeeeccd395cf14a808e1/act/public/2015/46-vulnerable-children-childrens-worker-safety-checkingindecency-offence-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 7 May 2015: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e5a0f275448af5998b5589e164f1dc946ce491ad))
+- 7 May 2015: [Children’s Act 2014](../../../act/public/2014/40-vulnerable-children-act-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87ccde67a0dac0d490f36326603618d65ba23bfe))

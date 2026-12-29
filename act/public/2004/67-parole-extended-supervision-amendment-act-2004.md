@@ -10,11 +10,12 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/456d947511b0add81b35a3546ebb6eb73eb1205c/act/public/2004/67-parole-extended-supervision-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/456d947511b0add81b35a3546ebb6eb73eb1205c) |  |
-| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d12aeaba8bba4c867ee1edbf067ecb85b61b217d/act/public/2004/67-parole-extended-supervision-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ec951b030a31330f1ae8ed466e60ece2f6875aff..fcef12615acddc8bff91bc004b275120699c8017) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/09536abb8b7aeb13d67ccd35a273807ab86b7bb0/act/public/2004/67-parole-extended-supervision-amendment-act-2004.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/09536abb8b7aeb13d67ccd35a273807ab86b7bb0) |  |
+| 6 July 2004 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2d6df0c48f32cb9bab0faafb049e4f6d06f5339/act/public/2004/67-parole-extended-supervision-amendment-act-2004.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bfaa6cf138f9e2e2cb47f4eb6b4f1f561e567627..7d87b8a90d3dd8af0eb3af2d4574c63e9ec5c2c3) |
 
-## What this law changed (3)
+## What this law changed (4)
 
-- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fde0742b692af9d23ac9f5e43c2936524cecf796))
-- 3 September 2007: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cd1c1ae39132f7c76ad4e1caf21fe4faf630625b))
-- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ae2ccf88d716c405f1c912b29364824eb4883687))
+- 3 September 2007: [Criminal Justice Act 1985](../../../act/public/1985/120-criminal-justice-act-1985.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43a6e89f9e60dd2a9388a829e00dcc075be2b5cb))
+- 3 September 2007: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c210b619cbc5b685295f56b221ccd6606a3802b1))
+- 3 September 2007: [Criminal Procedure (Mentally Impaired Persons) Act 2003](../../../act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b74fcf9a10328379797709ae52c1018ab0ae465e))
+- 3 September 2007: [Corrections Act 2004](../../../act/public/2004/50-corrections-act-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1990231dcd9c6e577e1616458409213694928497))

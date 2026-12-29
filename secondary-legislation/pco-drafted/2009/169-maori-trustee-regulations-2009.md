@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 July 2013 | [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/22928fb577a625ee43d4b8534e9bdacf575c221e/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/22928fb577a625ee43d4b8534e9bdacf575c221e) |  |
-| 15 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bffbe31236b85fc69f955ea7c722032dd600e685/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6947a7fb4493e9b49f4bbe3a2b26485045af4670..c6ee71fbd0b863eaffcda136d6a1a59a88848973) |
+| 1 July 2013 | [High Court Fees Regulations 2013](../../../secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/943f0d95fa8418aa1e7cb853e9226181b4b83e3f/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/943f0d95fa8418aa1e7cb853e9226181b4b83e3f) |  |
+| 15 June 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b1da0e3a76f7eeefc7cac6e598c2aaf258ca4b61/secondary-legislation/pco-drafted/2009/169-maori-trustee-regulations-2009.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3afad1a6670ea6147b4cb8a0b17f46069907e8d6..021960eab77f5bb97562f0a4f8012c87dddc9f3e) |
+
+## What this law changed (1)
+
+- 1 July 2009: [Maori Trust Office Regulations 1954](../../../secondary-legislation/pco-drafted/1954/46-maori-trust-office-regulations-1954.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0aa19b85b0e664baa70c0634baadf7e9b3d8277d))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3e526e291beb9912b6873e345185fdabd472e868/act/public/2012/122-summary-offences-alcohol-reform-amendment-act-2012.md) | first version |  |
+| 18 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/95e65890bea5516d79c092829ce6a5a820ea8513/act/public/2012/122-summary-offences-alcohol-reform-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2013: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/33fe6e44815ee838e3a160029bf1ccfa16443e50))
+- 18 December 2013: [Summary Offences Act 1981](../../../act/public/1981/113-summary-offences-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e322211f08874466fe4865cda5bcb297c63eedc5))

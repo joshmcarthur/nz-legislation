@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/7c5adde13ea7599cbb10e0123f8a9eafff1d7481/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7c5adde13ea7599cbb10e0123f8a9eafff1d7481) |  |
-| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c3adbfecd1eb70c28f48d2e0fce616eb16353c02/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/798f86fd57fcc8401649ab765d1015fbaf0b6c20..f407534690c9ce0554e520781496e0949a941977) |
+| 17 December 2022 | [Secondary Legislation Confirmation Act 2022](../../../act/public/2022/82-secondary-legislation-confirmation-act-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c6e775ab64b710321f2327e24959e985d20379dc/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c6e775ab64b710321f2327e24959e985d20379dc) |  |
+| 11 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cdd91866b0f1f2a87d51451c5678a30aeeb77876/secondary-legislation/pco-drafted/2022/111-wine-grape-wine-levy-order-2022.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d040239292ceecbec7fcb09b3fa2bf298be1c9b6..8c7f2eed2e64d35d043bd78ef7b5e0e722e22bf0) |
+
+## What this law changed (1)
+
+- 30 May 2022: [Wine (Grape Wine Levy) Order 2016](../../../secondary-legislation/pco-drafted/2016/113-wine-grape-wine-levy-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/70a022c70707954077b8495cab114dbe1ac2817f))

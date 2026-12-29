@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a6a54f9fdf4d2f3923fe544c69c2fec690ac30e8/secondary-legislation/pco-drafted/1961/72-antarctica-act-commencement-order-1961.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b9f8c74e4c6f8afde62a3bae543d76babb7f2213/secondary-legislation/pco-drafted/1961/72-antarctica-act-commencement-order-1961.md) | first version |  |

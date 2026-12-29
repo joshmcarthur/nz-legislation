@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/949cc33fb694b1a52f73414311a78a18e57e1219/secondary-legislation/pco-drafted/2026/118-resource-management-forms-fees-and-procedure-amendment-regulations-2026.md) | first version |  |
+| 25 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4a2bdf94ce6b8c4985a5775fa83e9cc919620535/secondary-legislation/pco-drafted/2026/118-resource-management-forms-fees-and-procedure-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2026: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/701de09c38fb99cdb6f45d86194af840405d1edc))
+- 1 July 2026: [Resource Management (Forms, Fees, and Procedure) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/76399cbabed817d1ccb7122096463724572f3eda))

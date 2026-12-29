@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f9d64baded773ab163ac8ddaf0ae8805f8d917a/secondary-legislation/pco-drafted/2006/158-medicines-amendment-regulations-2006.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f404d8997a51647f540169d51b1a080280274c0f/secondary-legislation/pco-drafted/2006/158-medicines-amendment-regulations-2006.md) | first version |  |

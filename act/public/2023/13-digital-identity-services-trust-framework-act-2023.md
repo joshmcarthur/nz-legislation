@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/584d0ea994b581720282124e9c1f3e9da378d089/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/584d0ea994b581720282124e9c1f3e9da378d089) |  |
-| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9a965a6155476c25a5cef43fec1c85e9ebf611ba/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9090bbfb947e71c52f5a6d33874099b6ace7958b..ffcabcab7ba07a5fcb3871c2f5468f750b7add6b) |
+| 5 April 2023 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/616380f32366bb838e721483a7ca0e0b4df1e46c/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/616380f32366bb838e721483a7ca0e0b4df1e46c) |  |
+| 5 April 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/310f9744c6065c8678af30f2302f2c98ebd723ba/act/public/2023/13-digital-identity-services-trust-framework-act-2023.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/527865af175bece304333c069e0660a123ba37b0..7b1de6ac4e3b0f42d2c0cbce0a3f9f89d0bb136a) |

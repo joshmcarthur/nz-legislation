@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a88a0efd1e5469041259ee9e0888378550f02265/secondary-legislation/pco-drafted/2015/173-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |
+| 6 July 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/62367f4af2e10edebbdfafbaf44afc4bdc21d4a2/secondary-legislation/pco-drafted/2015/173-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 July 2015: [Land Transport (Certificates of Compliance for Evidential Breath-Testing Device (Dräger 7510NZ)) Notice 2015](../../../secondary-legislation/pco-drafted/2015/20-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e58b3a1a4780e6f458e74827f19959765d410e3))
+- 13 July 2015: [Land Transport (Certificates of Compliance for Evidential Breath-Testing Device (Dräger 7510NZ)) Notice 2015](../../../secondary-legislation/pco-drafted/2015/20-land-transport-certificates-of-compliance-for-evidential-breath-testing-device.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/005986d950eff787ff30c17f4fc46b3a92a0855b))

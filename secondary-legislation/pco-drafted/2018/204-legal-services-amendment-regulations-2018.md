@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6dd670642ebfc8ca926b62851ab5aec749623b39/secondary-legislation/pco-drafted/2018/204-legal-services-amendment-regulations-2018.md) | first version |  |
+| 23 October 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98b23b0deaf003a57fb6ead0811d5e9b66358513/secondary-legislation/pco-drafted/2018/204-legal-services-amendment-regulations-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 22 November 2018: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/110593072d6bee3954df02f17845f22950555af9))
+- 22 November 2018: [Legal Services Regulations 2011](../../../secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b4281e9cd4f4ec49e98004fbe7a145e7f05968fc))

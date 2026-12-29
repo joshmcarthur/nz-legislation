@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6364f51d7a22c33220f7a36967e5da217de2c33d/act/public/2015/18-land-transport-management-amendment-act-2008-amendment-act-2015.md) | first version |  |
+| 25 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/beb83979579d4a6b21f56b61adf58ca4e565ce36/act/public/2015/18-land-transport-management-amendment-act-2008-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (2)
 
-- 4 October 2013: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1bb13d6eb04351f7f8ef788f0c646e2ee739c74))
-- 26 March 2015: [Land Transport Management Amendment Act 2008](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/444b74818871dfd2fe0bc30fcb84b5a28421fe53))
+- 4 October 2013: [Land Transport Management Act 2003](../../../act/public/2003/118-land-transport-management-act-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f97647657bbbb6da1549b51c2f398a7fac5d039b))
+- 26 March 2015: [Land Transport Management Amendment Act 2008](../../../act/public/2008/47-land-transport-management-amendment-act-2008.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3ed128b6106cf8d4271047189e5693b464b8357b))

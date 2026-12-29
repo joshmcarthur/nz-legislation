@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8aa5f9b3c9d8fdaca6e9d880af40fceb38a0704d/act/public/2003/13-treaty-of-waitangi-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8aa5f9b3c9d8fdaca6e9d880af40fceb38a0704d) |  |
-| 9 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89ea9aae2fcf6f57edef1eb843ec5faaac89b9b2/act/public/2003/13-treaty-of-waitangi-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/d68b6a26764835f0cb1de11e3c4586f91ee5138a..d47084df6a913b4db03c8bf7d4635ed54477e7fc) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d8d3e3c36d9d425e627120a18fe7b87300b7fbb/act/public/2003/13-treaty-of-waitangi-amendment-act-2003.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8d8d3e3c36d9d425e627120a18fe7b87300b7fbb) |  |
+| 9 April 2003 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ea546b6bf5cbcb97e92fd2ffceac9ef70fbef1c7/act/public/2003/13-treaty-of-waitangi-amendment-act-2003.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4d3359754731a5e8f34b3b4e5bcefe26c1441ba2..1784553783b88dee5d3c406e814df1010f978e65) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/861f2e916189326f4306c5d13845cdf208f2defd))
+- 3 September 2007: [Treaty of Waitangi Act 1975](../../../act/public/1975/114-treaty-of-waitangi-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6643f2fea067263b5fd9e9418ff0572a3e5868f7))

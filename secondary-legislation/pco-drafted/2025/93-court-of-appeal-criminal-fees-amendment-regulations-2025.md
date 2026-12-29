@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/11fd5aa359e511c4a32b2697ad959913c524c235/secondary-legislation/pco-drafted/2025/93-court-of-appeal-criminal-fees-amendment-regulations-2025.md) | first version |  |
+| 19 May 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8f307ce8e6f4d478c551965073e4d6a61e74aa39/secondary-legislation/pco-drafted/2025/93-court-of-appeal-criminal-fees-amendment-regulations-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 July 2025: [Court of Appeal (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2f6991eca942fdcbbb9d662ff77f9a90231654d))
+- 1 July 2025: [Court of Appeal (Criminal Fees) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/176-court-of-appeal-criminal-fees-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/da9a6a08b6eeb08a8538df01e9ec6a10fdca43fb))

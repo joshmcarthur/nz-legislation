@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/acd1da9840e7687e625a476c0075e3c57b5ef86f/secondary-legislation/pco-drafted/2011/184-cadastral-survey-fees-amendment-regulations-2011.md) | first version |  |
+| 23 June 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9d211694eca9de563a62176047049f0e71d443c8/secondary-legislation/pco-drafted/2011/184-cadastral-survey-fees-amendment-regulations-2011.md) | first version |  |

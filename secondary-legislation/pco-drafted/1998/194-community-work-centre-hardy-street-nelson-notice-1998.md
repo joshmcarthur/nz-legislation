@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ad6b0f21a17d0cd54ebf2146db31fc80f69a2fc/secondary-legislation/pco-drafted/1998/194-community-work-centre-hardy-street-nelson-notice-1998.md) | first version |  |
+| 30 June 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ac7c40f4ca3acd5619317600228253a962822d46/secondary-legislation/pco-drafted/1998/194-community-work-centre-hardy-street-nelson-notice-1998.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5f984184d0174b3908f8f949cc9bf744a546304b/secondary-legislation/pco-drafted/2026/293-india-export-quotas-manuka-honey-quota-management-system-regulations-2026.md) | first version |  |
+| 21 September 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/90a9453c71fe7fa20ce43d2098c95588b364cd16/secondary-legislation/pco-drafted/2026/293-india-export-quotas-manuka-honey-quota-management-system-regulations-2026.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e7569d4bdc9a202de1facdd12c566f33385bae0/secondary-legislation/pco-drafted/2017/54-fisheries-southern-bluefin-tuna-catch-documentation-scheme-regulations-2017.md) | first version |  |
+| 27 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/96e96da3ff8cace6f8fa012f7dc2b849886c3108/secondary-legislation/pco-drafted/2017/54-fisheries-southern-bluefin-tuna-catch-documentation-scheme-regulations-2017.md) | first version |  |

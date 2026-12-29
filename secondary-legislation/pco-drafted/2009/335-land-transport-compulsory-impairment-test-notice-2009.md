@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1fc409651dd088d8b8ff500956008a68df5be5d6/secondary-legislation/pco-drafted/2009/335-land-transport-compulsory-impairment-test-notice-2009.md) | first version |  |
+| 28 October 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6601d361dd4cfcf93c665c5c3897af6642a6acfc/secondary-legislation/pco-drafted/2009/335-land-transport-compulsory-impairment-test-notice-2009.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/93844eed14413deca9e5e6f77c60e934273ef973/secondary-legislation/pco-drafted/2014/61-retirement-villages-general-amendment-regulations-2014.md) | first version |  |
+| 24 February 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4750988dc2655182f099c064d268e9fbb8bee8ad/secondary-legislation/pco-drafted/2014/61-retirement-villages-general-amendment-regulations-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2014: [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0030a73ad202c08f7bca38bee134b45b07d00477))
+- 1 April 2014: [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4cac9ead8000dc96b17f19bb0205cab1aa1d18b2))

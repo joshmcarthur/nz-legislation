@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/160453245bd800fcfe7815429e8502cf315d0cbd/act/public/2024/33-courts-remote-participation-amendment-act-2024.md) | first version |  |
+| 2 September 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6b8181cf6fd164e267528d53e80e04baa012ff74/act/public/2024/33-courts-remote-participation-amendment-act-2024.md) | first version |  |
 
 ## What this law changed (3)
 
-- 3 September 2024: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b1f4c564f42c3608b80d9c03c174d6b4227ee069))
-- 3 September 2024: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/264a6934cd9ca6024c714360089ff1614dbf718f))
-- 2 March 2025: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3e145441d052192c5ec45b5540d5fb4dfdaba731))
+- 3 September 2024: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a681a97f085c85352bfe25682878aa00ccbb9112))
+- 3 September 2024: [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e43ac486aee11c1b8106865bad1092f46dea86ea))
+- 2 March 2025: [Courts (Remote Participation) Act 2010](../../../act/public/2010/94-courts-remote-participation-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1a984977daa3b6adbe9a5eb91c049d78160a950))

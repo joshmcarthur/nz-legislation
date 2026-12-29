@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c10458391c50f7f66c16e0ff183e7dbb5ee696e4/act/local/1891/8-wellington-boys-institute-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c10458391c50f7f66c16e0ff183e7dbb5ee696e4) |  |
-| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ecb55d054a33cdd7297f310da33437fbbf98c55/act/local/1891/8-wellington-boys-institute-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/7c244dff76a5596e855f7dafb692d942aac3699d..389a2a757e79cf2a9705b8893d2e982261977f80) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f4fe4fbec0579c4898a8e93e0b6a4ac2c875c274/act/local/1891/8-wellington-boys-institute-act-1891.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f4fe4fbec0579c4898a8e93e0b6a4ac2c875c274) |  |
+| 17 September 1891 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3792d0c0e164fe1dc934b267e8d17f49bfa996ea/act/local/1891/8-wellington-boys-institute-act-1891.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2f574592358f47af4a72a3c8c890354026f8e9a3..de64506ca042d4395804ff3132354c0f5933e40c) |

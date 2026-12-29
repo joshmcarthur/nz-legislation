@@ -1,6 +1,6 @@
 # Wellington Education Board Transfer of Reserve Act 1897
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d766c60e235b233f04ba11d8334218d1598b59bc/9-wellington-education-board-transfer-of-reserve-act-1897.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1897/9-wellington-education-board-transfer-of-reserve-act-1897.md) · [Official version](https://www.legislation.govt.nz/act/local/1897/9/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f1ccfec71da9fff3eeb0a7ff4850ae8a7735f897/9-wellington-education-board-transfer-of-reserve-act-1897.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1897/9-wellington-education-board-transfer-of-reserve-act-1897.md) · [Official version](https://www.legislation.govt.nz/act/local/1897/9/en/latest/) · [All legislation](../../../README.md)
 
 **1897 No 9** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 December 1897 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03652cfd2597b4bb5b9df4916864066c52d8d4ca/act/local/1897/9-wellington-education-board-transfer-of-reserve-act-1897.md) | first version |  |
+| 22 December 1897 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05f943cb16f3ad6dcc1b1f9084f4179afac92efe/act/local/1897/9-wellington-education-board-transfer-of-reserve-act-1897.md) | first version |  |

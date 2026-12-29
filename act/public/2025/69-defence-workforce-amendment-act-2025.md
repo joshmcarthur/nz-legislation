@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5743dd50975ce8803ae93ff14f7d381143cfe2bb/act/public/2025/69-defence-workforce-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5743dd50975ce8803ae93ff14f7d381143cfe2bb) |  |
-| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2b3f63a50ccccc1fd3e11a60b01273c8c9dc7a98/act/public/2025/69-defence-workforce-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/03cdad7bb92ae36a324563aee7124545a8307217..b550ec52a98e36e324fadcd41e0ff7b8aa69cce9) |
+| 26 November 2025 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eb53b12c0f62c67a257f576e2ce251d0da72887e/act/public/2025/69-defence-workforce-amendment-act-2025.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/eb53b12c0f62c67a257f576e2ce251d0da72887e) |  |
+| 26 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6897c5a3e8a52c4491b84b96876302833c79158d/act/public/2025/69-defence-workforce-amendment-act-2025.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4cc5f81361cf7793f98f60d6bfe35e99db41e531..28462524e5fb6520f93845d0d237c2a228993cee) |
 
 ## What this law changed (1)
 
-- 27 November 2025: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8c0c70bee2cac73295c916a5c52a8360de8d349e))
+- 27 November 2025: [Defence Act 1990](../../../act/public/1990/28-defence-act-1990.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6cf1f41af2c05a7d270802418dce6fb934fb54ce))

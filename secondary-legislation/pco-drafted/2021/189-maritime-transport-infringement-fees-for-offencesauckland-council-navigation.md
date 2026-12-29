@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/ad9c1c929e33a195273a374aec64ff0f4770c24b/secondary-legislation/pco-drafted/2021/189-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ad9c1c929e33a195273a374aec64ff0f4770c24b) |  |
-| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71239696a7d9d97e6006d59472f6fc2188b04f41/secondary-legislation/pco-drafted/2021/189-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1aa8959c49b71eb604da9938d4ee0b3a6b5bedfb..6b664627da9634e9eea0f756bfe90abfbd5b81d8) |
+| 19 May 2026 | [Regulatory Systems (Transport) Amendment Act 2026](../../../act/public/2026/21-regulatory-systems-transport-amendment-act-2026.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c54c08dfcb7a5bd2c06ba3419400f75b036c60b/secondary-legislation/pco-drafted/2021/189-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3c54c08dfcb7a5bd2c06ba3419400f75b036c60b) |  |
+| 12 July 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/121db358b277726ee3b7d0424e66c1325b575d16/secondary-legislation/pco-drafted/2021/189-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/eb4accb07ca0ba26144912606ce372ea855ec2f3..d0012461db2f49fed8b823d0ab09f8d1f6d9fb1a) |
+
+## What this law changed (1)
+
+- 14 August 2021: [Maritime Transport (Infringement Fees for Offences—Auckland Council Navigation Safety Bylaw 2014) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/287-maritime-transport-infringement-fees-for-offencesauckland-council-navigation.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e4e58ea931424d9a74cb30ac86b89e2922549d94))

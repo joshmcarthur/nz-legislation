@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3053c374c207d07b89ad670e3edced50a41bd831/secondary-legislation/pco-drafted/2025/178-financial-markets-conduct-fmc-reporting-entities-in-liquidation-or-external.md) | first version |  |
+| 22 August 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0567ca888f3252a94d2955d2b54929a4e37f2b61/secondary-legislation/pco-drafted/2025/178-financial-markets-conduct-fmc-reporting-entities-in-liquidation-or-external.md) | first version |  |

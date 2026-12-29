@@ -8,5 +8,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/57e573e5d5aecafd500a243ada4dd424e5598b8e/act/public/2019/76-venture-capital-fund-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57e573e5d5aecafd500a243ada4dd424e5598b8e) |  |
-| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/329e994eb427534e51a96a64e9294dd61ec30713/act/public/2019/76-venture-capital-fund-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c649210a0226de6bb3e9786a49379ff91a5eb0c4..a0c15a949ec2a7e4a1c196141d42c784241bf617) |
+| 27 November 2025 | [Statutes Amendment Act 2025](../../../act/public/2025/74-statutes-amendment-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/3f27349d95d29d22590e15ec08cbb66f0c5ce058/act/public/2019/76-venture-capital-fund-act-2019.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/3f27349d95d29d22590e15ec08cbb66f0c5ce058) |  |
+| 13 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/40b01e6436782452673c213b6a6291311b4fe00d/act/public/2019/76-venture-capital-fund-act-2019.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9fe44a087b3c345cd15b2f0e963a7c0081c643cf..b1d017c45d71d7ab469f0e53c7af7d8f7974d0d2) |

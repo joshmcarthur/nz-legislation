@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/52ce3977377820a6c1458386293fcf67833ef024/secondary-legislation/pco-drafted/2003/232-fisheries-over-fishing-thresholds-for-quota-management-stocks-amendment-order.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7b531e0f74881b0d80289562ee44c5abd3bf688/secondary-legislation/pco-drafted/2003/232-fisheries-over-fishing-thresholds-for-quota-management-stocks-amendment-order.md) | first version |  |

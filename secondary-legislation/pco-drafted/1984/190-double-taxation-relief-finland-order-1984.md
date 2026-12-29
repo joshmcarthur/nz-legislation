@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/648f3e247308622b420da317becca08733110066/secondary-legislation/pco-drafted/1984/190-double-taxation-relief-finland-order-1984.md) | first version |  |
+| 25 November 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8a31cb9c109e7099a9eb7d83264691a9aa47aa24/secondary-legislation/pco-drafted/1984/190-double-taxation-relief-finland-order-1984.md) | first version |  |

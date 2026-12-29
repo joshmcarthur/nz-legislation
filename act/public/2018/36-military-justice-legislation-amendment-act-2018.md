@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 September 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f68018a1690c40c85d02843d0d70363068b6347/act/public/2018/36-military-justice-legislation-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f68018a1690c40c85d02843d0d70363068b6347) |  |
-| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a81f39969019b314dfed5558111968ba961ed97/act/public/2018/36-military-justice-legislation-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2351a5a5222447d195e0873feac8e1170006cc3b..fbfc999a6136398ba2e3968a792c46bbf1559e02) |
+| 28 September 2018 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c449bd1dc63c0e985e2b0dab27b9618f70137fba/act/public/2018/36-military-justice-legislation-amendment-act-2018.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c449bd1dc63c0e985e2b0dab27b9618f70137fba) |  |
+| 28 September 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c8903d883859640cfa1acc7d8add42227636b544/act/public/2018/36-military-justice-legislation-amendment-act-2018.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6dc416309803db273ae9d9402fb3a1989209500a..0235feb41eb86a7fb5b1a9fb6a59e2158f00d5bc) |
 
 ## What this law changed (3)
 
-- 30 November 2018: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a4ef30caff4507daf5490dfc5018cfc39c52331c))
-- 30 November 2018: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7f9357a5ab4d307a54fad57dd3854f394862e271))
-- 30 November 2018: [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/46b6ebb4b1b887bb4358357b74c0151cb5817994))
+- 30 November 2018: [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2b7f1726d51cb39e691e567f800bce6eb964ae4b))
+- 30 November 2018: [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/963cc0eb6785ad1e9e3f70c732275752e58a3ee7))
+- 30 November 2018: [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0cafbf13410c939725375a330956c15766c839d))

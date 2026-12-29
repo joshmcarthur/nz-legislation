@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b1e902fa38f49df9a15eb23d078786c853eee5f/secondary-legislation/pco-drafted/2026/1-governor-general-allowance-order-2026.md) | first version |  |
+| 2 February 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3d4ecebb358dc8a1fa0d65d8b6c2284bc54d1f7e/secondary-legislation/pco-drafted/2026/1-governor-general-allowance-order-2026.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 28 October 2021: [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5f68e0b4ee35cd5d18740f73898e7384029aab97))
+- 28 October 2021: [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5929836673919f04b19cab0f5f3cb78b3e7f333))
+- 5 February 2026: [Governor-General (Allowance) Order (No 2) 2024](../../../secondary-legislation/pco-drafted/2024/241-governor-general-allowance-order-no-2-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ef60c67747f16d7e691b5d3fde2f624e3abb494f))

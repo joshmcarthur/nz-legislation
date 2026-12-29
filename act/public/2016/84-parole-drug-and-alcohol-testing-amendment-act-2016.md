@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18425aed70da02101d28766e3dacd4ae99e15137/act/public/2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md) | first version |  |
+| 15 November 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e7bebaba9ba51f2dfb2bcc4644258f7e9a04db6f/act/public/2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md) | first version |  |

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23111aacfe83fb1c129f05a3a1616a2773f03901/secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md) | first version |  |
+| 3 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df7c47d4782453a6eac61348aac0ad902047a099/secondary-legislation/pco-drafted/2012/356-wildlife-oceanic-whitetip-shark-order-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 January 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6d7b6d79ccf376e488c7a82571539338cde45f71))
+- 3 January 2013: [Wildlife Act 1953](../../../act/public/1953/31-wildlife-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6a5129b2a8aba71feef5946e52b82037c4f79c53))

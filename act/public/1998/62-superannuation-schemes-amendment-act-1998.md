@@ -10,5 +10,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/200fa76fbae928a5fcc11037dcdbd2b3b42fa0f9/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/200fa76fbae928a5fcc11037dcdbd2b3b42fa0f9) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/703a4aa45bc307c752a1bd23b328db4af864878f/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c8413a6eaf96f209aae4918b4ce1c3f441abf958..4fb8cc5336fb1bd9618babaa00c2e0f0028f44b9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/14d11915133219e854313051380eb5ce978cbba3/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/14d11915133219e854313051380eb5ce978cbba3) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ecf0dd2419ec419d9cc97c1c1ee9c0aeb2be74b2/act/public/1998/62-superannuation-schemes-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/86a4cfdb71acd8bcd8b253dae02efbeb30a33b1c..8972141373ca8f2757e39101d100a8a51cc508fe) |
+
+## What this law changed (2)
+
+- 3 September 2007: [Finance Act 1987](../../../act/public/1987/200-finance-act-1987.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99474173e83e08bb275651e9799f511515f095f4))
+- 3 September 2007: [Superannuation Schemes Act 1989](../../../act/public/1989/10-superannuation-schemes-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28f23ca5e03e46bca0b370d6039ca99eb9fca73c))

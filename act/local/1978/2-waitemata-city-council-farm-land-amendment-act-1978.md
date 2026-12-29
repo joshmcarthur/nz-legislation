@@ -1,6 +1,6 @@
 # Waitemata City Council (Farm Land) Amendment Act 1978
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/126b4f4d9ddcab1ab76786a6d8eb69a00ebb0160/2-waitemata-city-council-farm-land-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1978/2-waitemata-city-council-farm-land-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/local/1978/2/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/26bb35f7e3415ae9421b4242132de92dcc93f871/2-waitemata-city-council-farm-land-amendment-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1978/2-waitemata-city-council-farm-land-amendment-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/local/1978/2/en/latest/) · [All legislation](../../../README.md)
 
 **1978 No 2** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78eaa4b098489dce74d1349f34d1c94ce70dd700/act/local/1978/2-waitemata-city-council-farm-land-amendment-act-1978.md) | first version |  |
+| 21 June 1978 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/25d162ba901a42ff7ebc3047ed38e9e6a5f36424/act/local/1978/2-waitemata-city-council-farm-land-amendment-act-1978.md) | first version |  |

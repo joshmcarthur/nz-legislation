@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab4c94a1a45766da602a77db3629edb23a60cd93/act/public/1998/47-forestry-rights-registration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/ab4c94a1a45766da602a77db3629edb23a60cd93) |  |
-| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f92ad8c8dd3e882a1683d1750642653a41ecd798/act/public/1998/47-forestry-rights-registration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/970d00443f4f5ab96197ee635a9c6dc0e9610d7d..b0b9fb6af8860ab7b7f42ab18e72891c9fad9d27) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f1ae9ee8c69b6f61bb855f7c49290d350f29427e/act/public/1998/47-forestry-rights-registration-amendment-act-1998.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f1ae9ee8c69b6f61bb855f7c49290d350f29427e) |  |
+| 3 June 1998 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7fe1c70bb9b6281ecd38b9835e67ce4242765c78/act/public/1998/47-forestry-rights-registration-amendment-act-1998.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/ca50d12c670a4b92d84157e02b76a810c4754973..f3d78d3754db733584bc8ef088da4240dde2a292) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/af5e77e373fc1c9d4372c338a8f98ec85f275206))
+- 3 September 2007: [Forestry Rights Registration Act 1983](../../../act/public/1983/42-forestry-rights-registration-act-1983.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f57e3a105fd7aa213f77f9922ba3c2cd09bad0a5))

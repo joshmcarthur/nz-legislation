@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 May 2014 | [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/035aea028ac3cb632112e906688ac53ec8375630/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/035aea028ac3cb632112e906688ac53ec8375630) |  |
-| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3609ef6a69ef662d90633a82e5fb5b48f2851fbe/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/95cbc62dd00b7870e7755c7a05d32c69babb2639..9f0ccd5dd70fcff475f8fb3bfb2f829289b4c01f) |
+| 1 May 2014 | [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4b6cb8403915d8905b7a58eb5c4a846bce88ea10/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4b6cb8403915d8905b7a58eb5c4a846bce88ea10) |  |
+| 21 June 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/df1fd3036668e6ca02ec8ecce358bbea6dd7267d/secondary-legislation/pco-drafted/2010/167-deposit-takers-credit-ratings-capital-ratios-and-related-party-exposures.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/869326651902bad3c3c1c42e695446760ecb96e4..06183db6b797fd5e775a9a72a69c5b89c0e3c68e) |
+
+## What this law changed (1)
+
+- 1 December 2010: [Deposit Takers (Credit Ratings) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/420-deposit-takers-credit-ratings-regulations-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/48fbad327ef4de02029195ab4980d954970b21f8))

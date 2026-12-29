@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2013 | [Criminal Procedure (Consequential Amendments) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a870dbc46985e08b163f1518fb7a36a5bd531776/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a870dbc46985e08b163f1518fb7a36a5bd531776) |  |
-| 14 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0070ffafb48bb80137f8198f9078009ab2009d1/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/29987fe988b0ded3abdf685abc44341b5195f6c2..12c314aaa668a9c447acbd5dfaf8b28bfa0c0ca9) |
+| 4 October 2013 | [Criminal Procedure (Consequential Amendments) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/c18d77458349321b474a31ba43518be1379cdd64/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c18d77458349321b474a31ba43518be1379cdd64) |  |
+| 14 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/87d5a6b0f8743db76367637fde68bf71db78b940/secondary-legislation/pco-drafted/2011/296-te-waikoropupu-springs-scenic-reserve-bylaws-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6a714c3e71da9b2a34563979c46b2431daa91015..923eacca597682f1a8aaba932c54924a54a1f6e5) |
+
+## What this law changed (1)
+
+- 22 September 2011: [Pupu Springs Scenic Reserve Bylaws 2007](../../../secondary-legislation/pco-drafted/2007/10-pupu-springs-scenic-reserve-bylaws-2007.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d332cb5f0c01cf26409dfa458c9769ebc14534e6))

@@ -1,6 +1,6 @@
 # Treasury Bills Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/07daf5c93fa0c353223668bfe4748940022206a8/46-treasury-bills-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1879/46-treasury-bills-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/public/1879/46/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9e9f6c7d8fedceff5a452fcb7f90060f4fe6a929/46-treasury-bills-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1879/46-treasury-bills-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/public/1879/46/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 46** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e7649a7ad67bfb2e51f659127dec3b0e3bdf62a/act/public/1879/46-treasury-bills-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c64310c422d15a93b0bce1417eb661f122508bd7/act/public/1879/46-treasury-bills-act-1879.md) | first version |  |

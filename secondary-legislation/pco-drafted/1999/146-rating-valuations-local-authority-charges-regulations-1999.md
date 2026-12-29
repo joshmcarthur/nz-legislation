@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0f34d7723745ebe5fd5bdec183a8fc5dfc2f92e0/secondary-legislation/pco-drafted/1999/146-rating-valuations-local-authority-charges-regulations-1999.md) | first version |  |
+| 31 March 2005 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/915b6ab7394a19839ec3d3d6c1a71564e3f63dbc/secondary-legislation/pco-drafted/1999/146-rating-valuations-local-authority-charges-regulations-1999.md) | first version |  |

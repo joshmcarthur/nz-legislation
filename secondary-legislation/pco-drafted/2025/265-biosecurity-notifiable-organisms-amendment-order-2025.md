@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e2719f1c866d151727380cfb09d981857fa9c943/secondary-legislation/pco-drafted/2025/265-biosecurity-notifiable-organisms-amendment-order-2025.md) | first version |  |
+| 17 November 2025 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e82b6d8c2427553a6b545c8d56c76b1eca2507e/secondary-legislation/pco-drafted/2025/265-biosecurity-notifiable-organisms-amendment-order-2025.md) | first version |  |
 
 ## What this law changed (1)
 
-- 18 December 2025: [Biosecurity (Notifiable Organisms) Order 2016](../../../secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2c456e25e2a02a7d4720a2e7f99c608d4ad94c62))
+- 18 December 2025: [Biosecurity (Notifiable Organisms) Order 2016](../../../secondary-legislation/pco-drafted/2016/73-biosecurity-notifiable-organisms-order-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d61342a19ffd9245efa7fc1bb2704e58586bb093))

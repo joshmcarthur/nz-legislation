@@ -4,8 +4,9 @@
 
 **2012 No 95** · Not yet in force. On `main` · Ministry of Foreign Affairs and Trade
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 October 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ceffba248dbc32a2759055fe14fe4105e34cddd2/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) | first version |  |
+| 4 October 2013 | [Criminal Procedure (Consequential Amendments) Regulations 2013](../../../secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3619f780749c460439357e1230a58b149bc8e36/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f3619f780749c460439357e1230a58b149bc8e36) |  |
+| 11 December 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b70f0a13d7ffc5d661885987ed03b59041cae1d5/act/public/2012/95-antarctica-environmental-protection-liability-annex-amendment-act-2012.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8cb196cc925873d603aaf4268d5802a417691ddb..fd48527e8162acadb3cdbc348cdb3114b8e32aba) |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/512af78eff9710e000257c1ba9c976781261cd1c/secondary-legislation/pco-drafted/1979/122-local-authorities-employment-protection-order-1979.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/49c45b49582cc3972960c88d84b31c86f76919cb/secondary-legislation/pco-drafted/1979/122-local-authorities-employment-protection-order-1979.md) | first version |  |

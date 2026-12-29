@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ab42744315fb4cf187e280075a14323831d47e37/secondary-legislation/pco-drafted/2012/41-misuse-of-drugs-classification-of-tapentadol-order-commencement-order-2012.md) | first version |  |
+| 26 March 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/05b85fe014787e4376296f1915f1f975edc119d7/secondary-legislation/pco-drafted/2012/41-misuse-of-drugs-classification-of-tapentadol-order-commencement-order-2012.md) | first version |  |

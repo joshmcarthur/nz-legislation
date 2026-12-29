@@ -1,6 +1,6 @@
 # Alexandra Corporation Reserve Act 1879
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f0e34044033bb298cf7eb7497d7b0173c4efb2df/32-alexandra-corporation-reserve-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/32-alexandra-corporation-reserve-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/32/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/e40524f7477be21f56c8d3d286a68478b5e95550/32-alexandra-corporation-reserve-act-1879.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1879/32-alexandra-corporation-reserve-act-1879.md) · [Official version](https://www.legislation.govt.nz/act/local/1879/32/en/latest/) · [All legislation](../../../README.md)
 
 **1879 No 32** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fb731a89ad18e6baacd01310e256be6c363276ca/act/local/1879/32-alexandra-corporation-reserve-act-1879.md) | first version |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d66ed6c371a47db850ff2bab6450639352568352/act/local/1879/32-alexandra-corporation-reserve-act-1879.md) | first version |  |

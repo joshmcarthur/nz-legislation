@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6277f26980fbadb6b1741814600d71e927b9b8e9/secondary-legislation/pco-drafted/2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md) | first version |  |
+| 27 June 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/367b0657bf60ed5f7e5184d62406f43f3e465f17/secondary-legislation/pco-drafted/2022/206-financial-markets-conduct-disclosure-requirements-for-bank-perpetual-preference.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 28 July 2022: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aab13812e8bb6b1fb904ce95ce837a5437e4d852))
+- 28 July 2022: [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/aec6ef0c5d0a6781aa89353e5ed35a987bd8d465))
+- 28 July 2022: [Financial Markets Conduct (NZX–NXT Market) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/328-financial-markets-conduct-nzxnxt-market-regulations-2014.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1af3aef5e45802402d3127570e0f227caedb0917))

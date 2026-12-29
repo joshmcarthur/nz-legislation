@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3aa36c4c9c436b8aa7ddcf8a5917e3cf1d997370/secondary-legislation/pco-drafted/2017/16-aorangi-maori-trust-board-order-2017.md) | first version |  |
+| 13 February 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f08a0f6d7a1f701de00f450946afd5cb3fc8e3db/secondary-legislation/pco-drafted/2017/16-aorangi-maori-trust-board-order-2017.md) | first version |  |

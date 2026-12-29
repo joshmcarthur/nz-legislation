@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3701ee05d25e1e6855f57cb0fe5e3162d0842c41/act/public/2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md) | first version |  |
+| 14 May 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e536e505cf384bbd71667db3d469067697bb26cc/act/public/2012/37-employment-relations-secret-ballot-for-strikes-amendment-act-2012.md) | first version |  |
 
 ## What this law changed (2)
 
-- 15 May 2012: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/135f27423d0b7e3aaaf6c3c8aef4a7b17ae6800f))
-- 14 May 2013: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d0a4e609d249518679ad31204d39791dcb7a91a3))
+- 15 May 2012: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/08f66fac444c45780a630e514f01adc6bf95242e))
+- 14 May 2013: [Employment Relations Act 2000](../../../act/public/2000/24-employment-relations-act-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0ce2943551711d8c21f86d43ab7bc9be210ddba))

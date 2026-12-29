@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6bf14155efd7baaeb7fa9ff8fdfdb945d20262b8/act/public/1999/124-copyright-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6bf14155efd7baaeb7fa9ff8fdfdb945d20262b8) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4bc19238055e819b2e0bfb0fe6dab8682e680541/act/public/1999/124-copyright-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1a8ef77b9a1dfd401f3ef734e5a8f2a814460858..47592c679d085612e7e20984fe4c95c33d6179b9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02a5ac3f1bdc727a829204b087d26ddcd9aa2f23/act/public/1999/124-copyright-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/02a5ac3f1bdc727a829204b087d26ddcd9aa2f23) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/859db07a88a0365a7579ce622b4641666eff037e/act/public/1999/124-copyright-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b85f234a20e711dfa12d0ba0525ae7251c1ee1c2..f9b47fcffaa65d593ac2e6ce11d5c8a041934012) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96e52e85a1a2b9a08089cb589cf5ddf4a6d358c3))
+- 3 September 2007: [Copyright Act 1994](../../../act/public/1994/143-copyright-act-1994.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69b9b55482ffdd017d018e82ff5268889899030e))

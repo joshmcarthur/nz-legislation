@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a7905aa179244e21040eef0eea2e73a020e156a/act/public/2015/2-energy-fuels-levies-and-references-amendment-act-2015.md) | first version |  |
+| 23 February 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/542cf1ada3a251ebc1d791c0586f458a02547de1/act/public/2015/2-energy-fuels-levies-and-references-amendment-act-2015.md) | first version |  |
 
 ## What this law changed (1)
 
-- 24 February 2015: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/82c6d035e8745ad651386dc41b08354f46a77106))
+- 24 February 2015: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c6db084f2cf3002b16f026fdfa4754188edd49ec))

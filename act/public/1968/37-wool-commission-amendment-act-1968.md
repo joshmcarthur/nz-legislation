@@ -1,6 +1,6 @@
 # Wool Commission Amendment Act 1968
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f230ac4961eaa9841746df594d42cdacc3440e79/37-wool-commission-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/37-wool-commission-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/37/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/b010376c3414c26c9ec17c290032ab4026fa71b6/37-wool-commission-amendment-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/37-wool-commission-amendment-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/37/en/latest/) · [All legislation](../../../README.md)
 
 **1968 No 37** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/58144fd4c826710fc5d4c6c306eab100d35522ec/act/public/1968/37-wool-commission-amendment-act-1968.md) | first version |  |
+| 25 November 1968 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4fc1c88ed3224ab54d1d8967449e859e11f8cdb2/act/public/1968/37-wool-commission-amendment-act-1968.md) | first version |  |

@@ -1,6 +1,6 @@
 # Stock Amendment
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/bf07769c4eb74dc623f8e752be62256b70104989/71-stock-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/71-stock-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/71/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/d530916c3388c61c42d598d94ef796d4cc869545/71-stock-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/71-stock-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/71/en/latest/) · [All legislation](../../../README.md)
 
 **1952 No 71** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/64617f75f021c2d9de98bbf642164f9ba6ade431/act/public/1952/71-stock-amendment.md) | first version |  |
+| 23 October 1952 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53dc835815c480f381781caa2933de8076cf730d/act/public/1952/71-stock-amendment.md) | first version |  |

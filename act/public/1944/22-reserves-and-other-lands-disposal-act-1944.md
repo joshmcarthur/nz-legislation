@@ -4,8 +4,9 @@
 
 **1944 No 22** · In force. On `main` · Land Information New Zealand
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 November 1947 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28e8bdff1ec7b9e6d54ceeb54f5e66a429f2db4/act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | first version |  |
+| 27 November 1947 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc686b7215d2135a669bcb8cbf8d107a0b04891e/act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc686b7215d2135a669bcb8cbf8d107a0b04891e) |  |
+| 5 December 1944 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d88563f618f6961dc541dde43e62e1f2c771eaa9/act/public/1944/22-reserves-and-other-lands-disposal-act-1944.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8e85ad6e05b98d523a1451984ee31200e46dda97..30aef66f656e770a869fa5a5c3c48062b26b374c) |

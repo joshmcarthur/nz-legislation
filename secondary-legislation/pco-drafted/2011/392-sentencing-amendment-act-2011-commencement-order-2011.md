@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/041b1715ef9beb93c9cdc90cca0bf3b92d5998e4/secondary-legislation/pco-drafted/2011/392-sentencing-amendment-act-2011-commencement-order-2011.md) | first version |  |
+| 31 October 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d25010e9ce807c8c3337848778b76f46055f7fc1/secondary-legislation/pco-drafted/2011/392-sentencing-amendment-act-2011-commencement-order-2011.md) | first version |  |

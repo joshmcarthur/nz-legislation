@@ -1,6 +1,6 @@
 # Maori Affairs Amendment Act (No. 2) 1985
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/30dbdbf938ee030f498647c1abbfba7450b21a17/139-maori-affairs-amendment-act-no-2-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/139-maori-affairs-amendment-act-no-2-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/139/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9ad85b1d91f22f0b672a71b3cb6ccc831022517f/139-maori-affairs-amendment-act-no-2-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/139-maori-affairs-amendment-act-no-2-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/139/en/latest/) · [All legislation](../../../README.md)
 
 **1985 No 139** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/42472b0cad8ef239018c1fb436406d3d073b7b4a/act/public/1985/139-maori-affairs-amendment-act-no-2-1985.md) | first version |  |
+| 29 October 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/68bbd20aa97de69c70f38e40e58d5a8aa9b08d97/act/public/1985/139-maori-affairs-amendment-act-no-2-1985.md) | first version |  |
+
+## What this law changed (1)
+
+- 24 June 1996: [Maori Purposes Act 1978](../../../act/public/1978/70-maori-purposes-act-1978.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/80d43c30125d01571b592727443999afee919ca5))

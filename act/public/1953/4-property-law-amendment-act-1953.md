@@ -1,6 +1,6 @@
 # Property Law Amendment Act 1953
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/13cd3a98785705f401e549e9fdb6b0af8083464c/4-property-law-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/4-property-law-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/ca4b65996c8e3038aa2fef2ec74b4ce018977b20/4-property-law-amendment-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/4-property-law-amendment-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/4/en/latest/) · [All legislation](../../../README.md)
 
 **1953 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bf82d9d0e6ff87bf2dd227771c0f762a57ffa4a/act/public/1953/4-property-law-amendment-act-1953.md) | first version |  |
+| 30 April 1953 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/eea88c8b75d71d1336a5d2563bdc64e9b8f44742/act/public/1953/4-property-law-amendment-act-1953.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Property Law Act 1952](../../../act/public/1952/51-property-law-act-1952.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/43cb9d7b2a5f98c94513e38afdb1b55035becbf1))

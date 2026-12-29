@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/44b52f7b9087534bd83551507a0263b94144aab6/act/public/1999/120-designs-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/44b52f7b9087534bd83551507a0263b94144aab6) |  |
-| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/159e9520b0e6a963b6bd66d910d30dca2aa4cffc/act/public/1999/120-designs-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a0de2cae70211864c8e50a636446e3bf95be861b..aac76fd70bd0dc58e130d868af84c7048bd4a609) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b4e176bfede33f4cb5f57adef7b55ecf96563ba2/act/public/1999/120-designs-amendment-act-1999.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b4e176bfede33f4cb5f57adef7b55ecf96563ba2) |  |
+| 14 October 1999 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f65c02c324b9e7d49d415c33aa9b26cd4950913d/act/public/1999/120-designs-amendment-act-1999.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/c0310826e878dcfcca1918c51338c4be9f59997f..fa043c40188a2312d9e2392646ed926fa117444d) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/26b8e628296302b7dbf88d4bc9dfaa1fc2ebd2b1))
+- 3 September 2007: [Designs Act 1953](../../../act/public/1953/65-designs-act-1953.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b0c9deae6fccc3a9b4580b2cf204b5dce5762f0d))

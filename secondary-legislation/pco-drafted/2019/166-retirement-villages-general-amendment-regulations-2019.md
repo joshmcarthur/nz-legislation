@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/676035365dc0225e1115d77399136656c2a4ef51/secondary-legislation/pco-drafted/2019/166-retirement-villages-general-amendment-regulations-2019.md) | first version |  |
+| 29 July 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/84135f976b6c738dfa6bb48b588cb6bbc591f6a3/secondary-legislation/pco-drafted/2019/166-retirement-villages-general-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2019: [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/599304c2d95f03e2e30c5c44eb89b08c5aa5d861))
+- 1 October 2019: [Retirement Villages (General) Regulations 2006](../../../secondary-legislation/pco-drafted/2006/298-retirement-villages-general-regulations-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/96f873f600009a6d752ac0ec69182de0c9636566))

@@ -8,5 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/bd359fdaa0f4b18a8f843e97df94dbc4e6ee17e5/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/bd359fdaa0f4b18a8f843e97df94dbc4e6ee17e5) |  |
-| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6a81f158f0bc829f8d37c6bc521f8befa1214a13/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/9885c6615f8a796550e77f0bb2d3f707a16fd265..4e8576eece8e98682e178c471429af0f83ffd905) |
+| 20 December 2025 | [Secondary Legislation Confirmation Act 2025](../../../act/public/2025/84-secondary-legislation-confirmation-act-2025.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/82851e09c110ef5e2b3057846aba934c1f4631fb/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/82851e09c110ef5e2b3057846aba934c1f4631fb) |  |
+| 9 December 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2aa008b2c0dda82071abaa3e7b75ba74ff1d5d39/secondary-legislation/pco-drafted/2024/256-commodity-levies-fresh-tomatoes-order-2024.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/f56eea39d0ec558f940ad085fafc112eb444e4b5..adf5c00c69351018c88d09fc55388b84cfae0482) |
+
+## What this law changed (1)
+
+- 1 April 2025: [Commodity Levies (Fresh Tomatoes) Order 2019](../../../secondary-legislation/pco-drafted/2019/42-commodity-levies-fresh-tomatoes-order-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0e14b6293d298ca8ea21466504a5b2d331ec4af5))

@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe55a93e280ee0402b27ee2f707530ded11059e0/secondary-legislation/pco-drafted/2026/97-gas-levy-of-industry-participants-regulations-2026.md) | first version |  |
+| 18 May 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/647621c6b203d5dc06ab43c6577a8ee8957d1bad/secondary-legislation/pco-drafted/2026/97-gas-levy-of-industry-participants-regulations-2026.md) | first version |  |
+
+## What this law changed (1)
+
+- 1 July 2026: [Gas (Levy of Industry Participants) Regulations 2024](../../../secondary-legislation/pco-drafted/2024/64-gas-levy-of-industry-participants-regulations-2024.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/21701edaca7523897f6bc6c160e0ede609470459))

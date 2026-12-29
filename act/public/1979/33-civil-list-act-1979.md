@@ -1,11 +1,17 @@
 # Civil List Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0e21c992f60f23eae821e36c9a64f9a49b4ce9c8/33-civil-list-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/33-civil-list-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/33/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/751dcb1d71b26cad0850b3ee513a5b3f7c74212f/33-civil-list-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/33-civil-list-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/33/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 33** · Ended on 16 December 2013. Not on `main` · Department of the Prime Minister and Cabinet
 
-## 1 version
+## 5 versions
+
+> There is no text between 26 October 1979 and 3 September 2007, so the changes made in that time show up as one.
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 December 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0e21c992f60f23eae821e36c9a64f9a49b4ce9c8/33-civil-list-act-1979.md) | first version |  |
+| 16 December 2013 | [Members of Parliament (Remuneration and Services) Act 2013](../../../act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/751dcb1d71b26cad0850b3ee513a5b3f7c74212f/33-civil-list-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/b2349452c4b3d190bb97ef1b08abfdd8d5b95502) |  |
+| 5 August 2013 | [Legislation Act 2012](../../../act/public/2012/119-legislation-act-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/89e371f566a7dc74a377bc768bea924552ba4e78/act/public/1979/33-civil-list-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/89e371f566a7dc74a377bc768bea924552ba4e78) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e950310fae39db751e7d4b8a746a171a20c597fb..751dcb1d71b26cad0850b3ee513a5b3f7c74212f) |
+| 23 November 2010 | [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/85d06228f63f0f26b03c18032758f2d4d4fe1858/act/public/1979/33-civil-list-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/85d06228f63f0f26b03c18032758f2d4d4fe1858) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/433fa0df27d8d8726991ff593668321d5c7c8069..751dcb1d71b26cad0850b3ee513a5b3f7c74212f) |
+| 3 September 2007 | [Civil List Amendment Act 1985](../../../act/public/1985/48-civil-list-amendment-act-1985.md)<br>[Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md)<br>[Relationships (Statutory References) Act 2005](../../../act/public/2005/3-relationships-statutory-references-act-2005.md)<br>[Remuneration Authority (Members of Parliament) Amendment Act 2002](../../../act/public/2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md)<br>[Stamp Duty Abolition Act 1999](../../../act/public/1999/61-stamp-duty-abolition-act-1999.md)<br>and 7 more | [text](https://github.com/joshmcarthur/nz-legislation/blob/53c55244937cf248e61efb4ceb4b99ef3c825188/act/public/1979/33-civil-list-act-1979.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/53c55244937cf248e61efb4ceb4b99ef3c825188) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a11362379711e083f38994d393cd0a2c3d6a7548..751dcb1d71b26cad0850b3ee513a5b3f7c74212f) |
+| 26 October 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6d309a8c3e2d3e8c3862c339ef898b948694e807/act/public/1979/33-civil-list-act-1979.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/51f1c5fede85e825ae01be19c34e23ac45debdee..751dcb1d71b26cad0850b3ee513a5b3f7c74212f) |

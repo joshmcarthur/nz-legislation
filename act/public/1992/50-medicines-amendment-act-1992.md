@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e4a0132603e3a9127c68bdce74f51ba19a19e6e1/act/public/1992/50-medicines-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e4a0132603e3a9127c68bdce74f51ba19a19e6e1) |  |
-| 15 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fccf45743460edf5105bd9fc1e537ad7d362ff23/act/public/1992/50-medicines-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/47e4ea2a882157d872fd947153bb7cb80d6e29f8..b15bb778c96c330ffb14d95bdd8bc466b87a05c9) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6817f7499b292378a5ed4ad5c802e82087688849/act/public/1992/50-medicines-amendment-act-1992.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6817f7499b292378a5ed4ad5c802e82087688849) |  |
+| 15 June 1992 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d042a72f87c13e000b5887df7e824b530f6c3d84/act/public/1992/50-medicines-amendment-act-1992.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/a707d70f791094c440c1ecbe3895e4d99674255a..5e7d566866f425bad1d867dc9107f50ab0b0d91e) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dc2191d369d089af72db77957d7ee51e9635f3e1))
+- 3 September 2007: [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dfb427074a0f401ba0bb323366f877de1eea4d16))

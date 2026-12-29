@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8d7e0cfaf8e12e137167b637fa08a4fed7d053a1/secondary-legislation/pco-drafted/2017/113-corrections-amendment-regulations-2017.md) | first version |  |
+| 29 May 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cfb0254967cd0fb210451dbad063d25344bba36b/secondary-legislation/pco-drafted/2017/113-corrections-amendment-regulations-2017.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 1 July 2017: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad0139c70f9c53db7d4ab75a02b2fe125c0e081e))
+- 1 July 2017: [Arms Regulations 1992](../../../secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fe8e212026709826e4bae66ea129d46a0a94ee83))
+- 1 July 2017: [Corrections Regulations 2005](../../../secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/add9c6d9db1c43b120b12321a2e5eb7698b96894))

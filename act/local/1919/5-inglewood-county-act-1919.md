@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Appropriation Act 1919](../../../act/public/1919/55-appropriation-act-1919.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0fb74282119c0830ac6731c3f0d6bd8ebadf5f77/act/local/1919/5-inglewood-county-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/0fb74282119c0830ac6731c3f0d6bd8ebadf5f77) |  |
-| 29 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/53c6efef424b711ef84f8f328056290163c3021a/act/local/1919/5-inglewood-county-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/80e6c55eb1974d88c327b30a5f444b492b826ffe..74c4fd70da6f57fe659753abc1388a94ceb2e4d0) |
+| 3 September 2007 | [Appropriation Act 1919](../../../act/public/1919/55-appropriation-act-1919.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/a48e1bf9079720e06b89571e3faa5a4fd6967de2/act/local/1919/5-inglewood-county-act-1919.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/a48e1bf9079720e06b89571e3faa5a4fd6967de2) |  |
+| 29 October 1919 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1f958d3331c6a5c5d646867e77370dc4381e0973/act/local/1919/5-inglewood-county-act-1919.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b0ef7f77bf7c0cb2c328179360b867ecbbdbfa4a..69fb187416c48ac42fdfae3bf62a105849910d1d) |

@@ -10,11 +10,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md)<br>[Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc53fd6e03ff3ae7ae897c805408b2ab3a87a733/act/public/1985/160-crimes-amendment-act-no-3-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fc53fd6e03ff3ae7ae897c805408b2ab3a87a733) |  |
-| 12 December 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa1578a45072d17275a3b4573ec2e7e513291563/act/public/1985/160-crimes-amendment-act-no-3-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fdf9e23485855de640a86ec30f2429d7bfbb3a44..d22975a0de1c416a9c82491f737ace2a967e09eb) |
+| 3 September 2007 | [Crimes Amendment Act 2005](../../../act/public/2005/41-crimes-amendment-act-2005.md)<br>[Extradition Act 1999](../../../act/public/1999/55-extradition-act-1999.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/6539939c9e70e5ea87f7e4aeb8e48cf3d4eb0aa5/act/public/1985/160-crimes-amendment-act-no-3-1985.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/6539939c9e70e5ea87f7e4aeb8e48cf3d4eb0aa5) |  |
+| 12 December 1985 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03917bde374661e199f84e2e7563f10ab4cc53af/act/public/1985/160-crimes-amendment-act-no-3-1985.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b565b0467204114ead2dce5672a39cfe4f442cb1..bd928f27996edcdcc05605720fd35486209ebd44) |
 
 ## What this law changed (3)
 
-- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9be454842dd252270842b838d4c2549ae4be693a))
-- 3 September 2007: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d7a2dbd3cb9641b9770cadce37bf5827a620ed8))
-- 3 September 2007: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a326e04cd543866f7b016fe19d1f9052f71051b))
+- 3 September 2007: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5d8cfcdf0f0c9f1c32bbad3efc7a4b0889d23d33))
+- 3 September 2007: [Contraception, Sterilisation, and Abortion Act 1977](../../../act/public/1977/112-contraception-sterilisation-and-abortion-act-1977.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dcd2d3c4def314d990ca068a7dc77671c4bcd29f))
+- 3 September 2007: [Crimes (Internationally Protected Persons, United Nations and Associated Personnel, and Hostages) Act 1980](../../../act/public/1980/44-crimes-internationally-protected-persons-and-hostages-act-1980.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e8765e314918b9b840ca5fa99d344c6229fa8a3d))

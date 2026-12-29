@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7bf09f448ce605b2fa4fc11be82ae0d9fd8b9deb/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/7bf09f448ce605b2fa4fc11be82ae0d9fd8b9deb) |  |
-| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/94c222be7b14ed69b20e678bf319b3a7b6b0feae/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/6d96ea08a16754b8e4859705969bc6ce0d3d839b..495eff149b0f340821b04af4d349a5eaed4ca8aa) |
+| 22 June 2020 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2c79ff72a3c34fdc954acb4e7aef86840e3e7f87/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2c79ff72a3c34fdc954acb4e7aef86840e3e7f87) |  |
+| 22 June 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a9a8896be74eeca37e402c1d4b55d27d6d6a8520/secondary-legislation/pco-drafted/2020/124-high-court-contempt-of-court-amendment-rules-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3c1170e149ca1d87bb688f8a57ae19da2a634d5d..6ac91390eb715d01b07deb8caa8e1eb5bfe1bef7) |
 
 ## What this law changed (1)
 
-- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bbd45ebdc0f065f9eae1597f39a685df7e5ecb8e))
+- 26 August 2020: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7a9e880054727be45222fb8c7d1aeb01bc5222cc))

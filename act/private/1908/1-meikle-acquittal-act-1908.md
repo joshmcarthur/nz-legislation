@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/70444e01a4461b698d122890c99a9a9a771b46ae/act/private/1908/1-meikle-acquittal-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/70444e01a4461b698d122890c99a9a9a771b46ae) |  |
-| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8bf254430d54aad16e10e16d6d3bd69efab9cf9c/act/private/1908/1-meikle-acquittal-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/8afef75b02ca0df64aa499a162bf94aa97363552..fc81758437fe63bea1ceb9e868e13083a0a3bfff) |
+| 3 September 2007 | [Judicature Amendment Act 1979](../../../act/public/1979/124-judicature-amendment-act-1979.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/926dda40e32ff6cd0324b57da5ffc5a8caf9b228/act/private/1908/1-meikle-acquittal-act-1908.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/926dda40e32ff6cd0324b57da5ffc5a8caf9b228) |  |
+| 4 August 1908 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/01b9d585501381f79f5f32456be5e05a34544288/act/private/1908/1-meikle-acquittal-act-1908.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4fefa1565cf55e46acd9cf3df3a1e36c6da52e20..568da92cc5c6edd392267e1801b534644883343b) |

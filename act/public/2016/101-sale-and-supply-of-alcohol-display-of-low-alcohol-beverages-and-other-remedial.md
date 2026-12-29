@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c70638085ad9ad27420344725c5c7d7c4f12dfac/act/public/2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md) | first version |  |
+| 12 December 2016 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa95b47218c50bd73c04c1bb4cdbec8985f69f98/act/public/2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2de982350f5f0f4f9da08724e5de0838b6a66c5c))
+- 13 December 2016: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/97e319d3e3c16bcc959ac264ad7474173b3cd8e1))

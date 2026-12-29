@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/de19789e129daaa2bcf69845c3fc1a0b506c1956/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/de19789e129daaa2bcf69845c3fc1a0b506c1956) |  |
-| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfd3a7fc88cc398f3ef3f9eab196533300d1d26b/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3b560d9f5e173cdfd13097e5f21b7dbec513778d..b998a6360d1360abba4c641f3a9385292ac6764b) |
+| 3 September 2007 | [Maori Purposes Act 1947](../../../act/public/1947/59-maori-purposes-act-1947.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/73a94320a2557995c03b9c2612c6070adb7956a3/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/73a94320a2557995c03b9c2612c6070adb7956a3) |  |
+| 8 October 1892 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/98677be547d6f81c657419d9059c6d3e045fd201/act/local/1892/19-hukarere-native-girls-school-act-1892.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0511c9c35a61f3eab664a31371d29d4049355d54..1429e3581c0676eb7faf81459af4c6482256a1bc) |

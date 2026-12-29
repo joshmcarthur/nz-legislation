@@ -1,6 +1,6 @@
 # Indecent Publications Amendment Act 1986
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a58c11b3aa4763d614cd1613bdb7049d5652ab6a/90-indecent-publications-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/90-indecent-publications-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/90/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9d2bf23c58ff8ffc9279d5f3e2edbce59bc32ea7/90-indecent-publications-amendment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/90-indecent-publications-amendment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/90/en/latest/) · [All legislation](../../../README.md)
 
 **1986 No 90** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/359096c7887588332ea31ffffbd98f6b49aab305/act/public/1986/90-indecent-publications-amendment-act-1986.md) | first version |  |
+| 6 November 1986 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/998ed5d9714ded87e531cb2ca1d6965c4e65bbed/act/public/1986/90-indecent-publications-amendment-act-1986.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e211e7b1caba395b3626ef13ad9709b214cd0d7b/secondary-legislation/pco-drafted/1994/123-energy-companies-power-new-zealand-limited-vesting-order-1994.md) | first version |  |
+| 17 June 1994 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1d473243c02e3ab7ed90f3c7b51a6861ceb1c388/secondary-legislation/pco-drafted/1994/123-energy-companies-power-new-zealand-limited-vesting-order-1994.md) | first version |  |

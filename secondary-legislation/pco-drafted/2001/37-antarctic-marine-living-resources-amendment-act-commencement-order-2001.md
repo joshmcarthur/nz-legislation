@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9e1ea63294d3b27271c21c4f9e0c35ddbefa5b77/secondary-legislation/pco-drafted/2001/37-antarctic-marine-living-resources-amendment-act-commencement-order-2001.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dbc8b2cc9749a5897585f14a1739ef9de2f9b368/secondary-legislation/pco-drafted/2001/37-antarctic-marine-living-resources-amendment-act-commencement-order-2001.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Antarctic Marine Living Resources Amendment Act 1999](../../../act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b150c60965fbf8bf14ff32fe17313d2bfe83d8cf))
+- 3 September 2007: [Antarctic Marine Living Resources Amendment Act 1999](../../../act/public/1999/104-antarctic-marine-living-resources-amendment-act-1999.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/333561db897b165bbbb61c97bfa5b4a65e74dc76))

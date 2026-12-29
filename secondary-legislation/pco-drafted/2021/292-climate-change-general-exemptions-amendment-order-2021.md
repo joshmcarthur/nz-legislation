@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b302f58f04094e25ad4bde09974401e17b4ab4a1/secondary-legislation/pco-drafted/2021/292-climate-change-general-exemptions-amendment-order-2021.md) | first version |  |
+| 27 September 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/770b0a0c58365d5bd42734e282928ff414add78e/secondary-legislation/pco-drafted/2021/292-climate-change-general-exemptions-amendment-order-2021.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 January 2022: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/974865e2b714b0a247517751797d7710a7981b3b))
+- 1 January 2022: [Climate Change (General Exemptions) Order 2009](../../../secondary-legislation/pco-drafted/2009/370-climate-change-general-exemptions-order-2009.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1e6b47f23e9784922a1fb21cc10be5226c5b4691))

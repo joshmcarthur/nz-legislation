@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1a2c4df8b34e1d3de821329a7ce397fded32aea/secondary-legislation/pco-drafted/2024/235-financial-markets-conduct-nzcdc-settlement-system-exemption-notice-2024.md) | first version |  |
+| 15 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1791de7a06333db4d11f0621830b04855e16779e/secondary-legislation/pco-drafted/2024/235-financial-markets-conduct-nzcdc-settlement-system-exemption-notice-2024.md) | first version |  |

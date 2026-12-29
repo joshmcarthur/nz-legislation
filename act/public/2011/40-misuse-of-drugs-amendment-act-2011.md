@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 August 2012 | [Misuse of Drugs Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/129-misuse-of-drugs-amendment-act-2011-commencement-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/18200b0e6f4349f18b49ced6c8ee634c23f8828d/act/public/2011/40-misuse-of-drugs-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/18200b0e6f4349f18b49ced6c8ee634c23f8828d) |  |
-| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bfb4f522bdd69b92e1967cd4feb4b0585bf95f93/act/public/2011/40-misuse-of-drugs-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b66937ade26c412f8e95c11c23f2a1c8b8bce036..6a04aafc2e0d2c705ce8cd18bfafdebc15291bb7) |
+| 1 August 2012 | [Misuse of Drugs Amendment Act 2011 Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/129-misuse-of-drugs-amendment-act-2011-commencement-order-2012.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/4d7c88f86e47295e4cb0e088c3d96a2c936c480d/act/public/2011/40-misuse-of-drugs-amendment-act-2011.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4d7c88f86e47295e4cb0e088c3d96a2c936c480d) |  |
+| 22 July 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d329bf668aef5ee286d39af7fc20cbb5914e9f27/act/public/2011/40-misuse-of-drugs-amendment-act-2011.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/07e833885050f1c6c457f9ff260a53750b23d920..8a8b05780b40d502fee0c6321e9282a23259ea9b) |
 
 ## What this law changed (1)
 
-- 1 August 2012: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ac1a05ef7ddc457b7b7f7eafe11bf769ed07d025))
+- 1 August 2012: [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cf434832fdadafd516c41fcb3bbdaf01b6621fe6))

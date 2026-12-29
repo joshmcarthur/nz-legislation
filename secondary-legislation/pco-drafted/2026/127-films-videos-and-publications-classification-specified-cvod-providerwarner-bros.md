@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60edc70fc65dcc6899eb9ee27dcbd12925197c7c/secondary-legislation/pco-drafted/2026/127-films-videos-and-publications-classification-specified-cvod-providerwarner-bros.md) | first version |  |
+| 18 May 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f2b350edace8e3e5bf8d1f59ffded04173ce036b/secondary-legislation/pco-drafted/2026/127-films-videos-and-publications-classification-specified-cvod-providerwarner-bros.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 September 2026: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7931bf5a9a4b06027967a10f51c97155b68d5e82))
+- 1 September 2026: [Films, Videos, and Publications Classification Act 1993](../../../act/public/1993/94-films-videos-and-publications-classification-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b8c1613876c3509ea2d5b54127dc6b5f83a9f5e0))

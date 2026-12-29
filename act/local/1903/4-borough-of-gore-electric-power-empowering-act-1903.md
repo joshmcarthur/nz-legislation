@@ -1,6 +1,6 @@
 # Borough of Gore Electric Power Empowering Act 1903
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/241fb7c0f65b54ec3ae9be18f4ec4cd7af339534/4-borough-of-gore-electric-power-empowering-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/4-borough-of-gore-electric-power-empowering-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/4/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/a191ddde1a0c43f99522af1a324d50b19abad049/4-borough-of-gore-electric-power-empowering-act-1903.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1903/4-borough-of-gore-electric-power-empowering-act-1903.md) · [Official version](https://www.legislation.govt.nz/act/local/1903/4/en/latest/) · [All legislation](../../../README.md)
 
 **1903 No 4** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 September 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/822152e93ca804292e79e858b95608d72c391eca/act/local/1903/4-borough-of-gore-electric-power-empowering-act-1903.md) | first version |  |
+| 26 September 1903 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9ea36ae195fa98f33b3339a3b38ffedbc6630c47/act/local/1903/4-borough-of-gore-electric-power-empowering-act-1903.md) | first version |  |

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13f1b2aee6a217d00cbf9b657754bceed734a284/secondary-legislation/pco-drafted/2021/112-financial-markets-conduct-catalist-public-market-regulations-2021.md) | first version |  |
+| 17 May 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a63bcfa1d355d68443f1dc0b8250e6444b53229d/secondary-legislation/pco-drafted/2021/112-financial-markets-conduct-catalist-public-market-regulations-2021.md) | first version |  |

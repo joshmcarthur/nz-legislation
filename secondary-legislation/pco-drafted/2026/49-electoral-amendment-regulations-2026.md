@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 16 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a4eb6cc0f710d874da517beb14bcfa61f5b13e6/secondary-legislation/pco-drafted/2026/49-electoral-amendment-regulations-2026.md) | first version |  |
+| 16 March 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/029ac5824403c99c9c1bc8b6c618fcad02d45f24/secondary-legislation/pco-drafted/2026/49-electoral-amendment-regulations-2026.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 April 2026: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5fd68a146bbca85dc47bf087caeeac695eda8304))
+- 20 April 2026: [Electoral Regulations 1996](../../../secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6e06684e75e16a5965e60b63ad01ee51102db3e2))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/266b8d327e2f2ecabdddd3d946812bb99c4ff5a2/secondary-legislation/pco-drafted/1969/205-niue-amendment-act-commencement-order-1969.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/faf6e48c499a01dae0843de090783713678b49a4/secondary-legislation/pco-drafted/1969/205-niue-amendment-act-commencement-order-1969.md) | first version |  |

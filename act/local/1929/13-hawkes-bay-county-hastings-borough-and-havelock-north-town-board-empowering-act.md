@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9f48544762c509b05fc634b6d5999f70ad998c79/act/local/1929/13-hawkes-bay-county-hastings-borough-and-havelock-north-town-board-empowering-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/9f48544762c509b05fc634b6d5999f70ad998c79) |  |
-| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a442b699f191600d50e6b7569acd732ca4f8044f/act/local/1929/13-hawkes-bay-county-hastings-borough-and-havelock-north-town-board-empowering-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/bd21eccde08897fa5fd64a5d71969128f7b33b4d..727219b283f430e071cb756eca9207ae1fcd242e) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/138d364e1194dd6f12ebe8d5581d9dd3794a720e/act/local/1929/13-hawkes-bay-county-hastings-borough-and-havelock-north-town-board-empowering-act.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/138d364e1194dd6f12ebe8d5581d9dd3794a720e) |  |
+| 1 November 1929 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/28ba9a43eb6e131e2a0d2079c56fecae2035daf9/act/local/1929/13-hawkes-bay-county-hastings-borough-and-havelock-north-town-board-empowering-act.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/cf891b2c6551c043e8893e131dc9d16fbb5a1b95..4e6d94037210a403536146768f6024755c502fc4) |

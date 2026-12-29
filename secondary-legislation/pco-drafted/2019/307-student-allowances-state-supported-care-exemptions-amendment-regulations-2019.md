@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18583ce1f5d34a81515fec373cef5e902945ef56/secondary-legislation/pco-drafted/2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md) | first version |  |
+| 9 December 2019 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/23b96fece836a2a66e8bb1ae5939dcac379ef93d/secondary-legislation/pco-drafted/2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 December 2019: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/471b5eb7ffa26e6e120735349f21ce003ac08c75))
+- 13 December 2019: [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d4a9a7ae316527768d8d6ff6a2ca042771306790))

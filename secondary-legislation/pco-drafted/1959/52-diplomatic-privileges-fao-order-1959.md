@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e26927266048cfcf1d80a3e7d39cdbfb37f4e917/secondary-legislation/pco-drafted/1959/52-diplomatic-privileges-fao-order-1959.md) | first version |  |
+| 9 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/483075b62976b5fc8cce4eba6d124f39a75ae47e/secondary-legislation/pco-drafted/1959/52-diplomatic-privileges-fao-order-1959.md) | first version |  |

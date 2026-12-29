@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1ab82fdf3ca1b5985c7d829c4d30d663ac93076b/secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md) | first version |  |
+| 3 June 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa26cc30ad9eb0dc528e649a988b6bcf8d96f583/secondary-legislation/pco-drafted/2008/154-tariff-concession-reference-number-80-amendment-order-2008.md) | first version |  |
 
 ## What this law changed (1)
 
-- 6 June 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c394980c18fcfdaa429184f01bb82862de77de9d))
+- 6 June 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b405846cd3ce012f3c30d46ccc85ad5cc71cb4a3))

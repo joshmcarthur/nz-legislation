@@ -1,6 +1,6 @@
 # Census and Statistics Act 1926
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/783dc289151d0d5f07c205b4650456fb243808f9/3-census-and-statistics-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/3-census-and-statistics-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/3/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/58909a7cc7a1f1b670aaa8358a96aee9cc94416a/3-census-and-statistics-act-1926.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1926/3-census-and-statistics-act-1926.md) · [Official version](https://www.legislation.govt.nz/act/public/1926/3/en/latest/) · [All legislation](../../../README.md)
 
 **1926 No 3** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 July 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1060c5249c88fec284e2c239a700899b94a0052/act/public/1926/3-census-and-statistics-act-1926.md) | first version |  |
+| 28 July 1926 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b0f44c5aa1abad559d781c205d9873069d4d22e4/act/public/1926/3-census-and-statistics-act-1926.md) | first version |  |

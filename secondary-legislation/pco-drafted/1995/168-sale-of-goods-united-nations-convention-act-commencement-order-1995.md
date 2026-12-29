@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a867cb157af5b4b6c3ce94ffb14e435d67cbb49d/secondary-legislation/pco-drafted/1995/168-sale-of-goods-united-nations-convention-act-commencement-order-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb1d1c1fb08c49ac849c7cd992cb502dd0b64076/secondary-legislation/pco-drafted/1995/168-sale-of-goods-united-nations-convention-act-commencement-order-1995.md) | first version |  |

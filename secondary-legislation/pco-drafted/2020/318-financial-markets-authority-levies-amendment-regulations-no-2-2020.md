@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/dd1161668fa0f991e8220204b8f14104b93cc3c6/secondary-legislation/pco-drafted/2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md) | first version |  |
+| 14 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d4c6f81182aafe58551797a5335242f788baaf8b/secondary-legislation/pco-drafted/2020/318-financial-markets-authority-levies-amendment-regulations-no-2-2020.md) | first version |  |
 
 ## What this law changed (3)
 
-- 15 March 2021: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ba240f79db2dd408e9854d63679d524e11bd1aee))
-- 1 July 2021: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/61bc3564b392e114cbeeddb2c1f52b1af495b7ce))
-- 1 July 2022: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/df5d43582a930104e7bb40d5f80d1628bd417591))
+- 15 March 2021: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9fad470d7603e00d8066a94f7d8500ee943f62c3))
+- 1 July 2021: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/41939ba907700387c2f628c846cd7f17bf8aeffb))
+- 1 July 2022: [Financial Markets Authority (Levies) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/121-financial-markets-authority-levies-regulations-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d544dc195ae8c6da616c290edd1fd67d9a82666c))

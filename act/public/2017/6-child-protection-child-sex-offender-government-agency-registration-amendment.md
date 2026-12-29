@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b7d58061410a47c0208c3702a7cc29dff4b8ed86/act/public/2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md) | first version |  |
+| 8 March 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4653d12c45f00e25e5cc42d6118eff9e4f72a500/act/public/2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 8 March 2017: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b994e70062c8cffc74350225fc45d6da9b5d1f6d))
+- 8 March 2017: [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../../../act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4d1975bcf04f6a0e86099ba720f3b64345fb1c31))

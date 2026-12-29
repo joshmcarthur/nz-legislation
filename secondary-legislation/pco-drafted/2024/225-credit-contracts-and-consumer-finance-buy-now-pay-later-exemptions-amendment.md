@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4051410a85b773ebf4836e7d1f82a66e0a52e78/secondary-legislation/pco-drafted/2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md) | first version |  |
+| 29 October 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9231094e94f1bead81a88ec8f47eb5887e4d431e/secondary-legislation/pco-drafted/2024/225-credit-contracts-and-consumer-finance-buy-now-pay-later-exemptions-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 November 2024: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f22c3fb6541ad143fae1472aab1cb23810ac92b7))
+- 1 November 2024: [Credit Contracts and Consumer Finance Regulations 2004](../../../secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/739ceba1c076746671026d4d535de073c00cd8cf))

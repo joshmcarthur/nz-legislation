@@ -1,6 +1,6 @@
 # Tramways Amendment Act 1973
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c370438027efa702eb376b3480b33ab38d442756/96-tramways-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/96-tramways-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/96/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/287a0e4dcea8dd4888bea8a487805a77f9db6c60/96-tramways-amendment-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/96-tramways-amendment-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/96/en/latest/) · [All legislation](../../../README.md)
 
 **1973 No 96** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fc0de853d0db91b927c0a7b8b11fc03704a00ab5/act/public/1973/96-tramways-amendment-act-1973.md) | first version |  |
+| 21 November 1973 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/040217aab95fc00d299195e6429f53b0cd3c3d44/act/public/1973/96-tramways-amendment-act-1973.md) | first version |  |

@@ -1,6 +1,6 @@
 # Bush Workers Act 1945
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/6c447567fc572fcc4dc36275a38a083877bd68fb/27-bush-workers-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/27-bush-workers-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/27/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/9a564b8c2a5175fb50c033cecc127eeaff9d591c/27-bush-workers-act-1945.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1945/27-bush-workers-act-1945.md) · [Official version](https://www.legislation.govt.nz/act/public/1945/27/en/latest/) · [All legislation](../../../README.md)
 
 **1945 No 27** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/89236d8691fa976823fee4141a6a3229cfa5da14/act/public/1945/27-bush-workers-act-1945.md) | first version |  |
+| 7 December 1945 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e3e8934baf362dbd2054a35f04a6692279a0041c/act/public/1945/27-bush-workers-act-1945.md) | first version |  |

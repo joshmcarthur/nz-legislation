@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fa5a28874c8549d206c583a746d76123c3b4615b/act/public/2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md) | first version |  |
+| 2 February 2018 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7e76e42da8ce931b3cd0eb880a08ae9b89df218c/act/public/2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md) | first version |  |
 
 ## What this law changed (1)
 
-- 3 February 2018: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/096d3be9a08b50f44da70fffd42d1fde7250abf2))
+- 3 February 2018: [Rates Rebate Act 1973](../../../act/public/1973/5-rates-rebate-act-1973.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20b6d819a0dd8d1119e6cb4c8fc34fe1d292927d))

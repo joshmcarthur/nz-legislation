@@ -1,11 +1,16 @@
 # Governor-General (Salary) Determination 2020
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0733842f5015e164ed44b2133962cfca952f0293/265-governor-general-salary-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/265-governor-general-salary-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/265/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0568e3cac38280713d9d677e2dc717a2d52a1617/265-governor-general-salary-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/265-governor-general-salary-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/265/en/latest/) · [All legislation](../../../README.md)
 
 **LI 2020/265** · Ended on 1 November 2021. Not on `main` · Remuneration Authority
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0733842f5015e164ed44b2133962cfca952f0293/265-governor-general-salary-determination-2020.md) | first version |  |
+| 1 November 2021 | [Governor-General (Salary) Determination 2021](../../../secondary-legislation/pco-drafted/2021/308-governor-general-salary-determination-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/0568e3cac38280713d9d677e2dc717a2d52a1617/265-governor-general-salary-determination-2020.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/cd46b3e3bf1001b5065fedd81d8effa3f7f30afa) |  |
+| 22 September 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/43792f606c0870d6156be17daee8cc009b17c46e/secondary-legislation/pco-drafted/2020/265-governor-general-salary-determination-2020.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6cfad17353c22af1e4e7b3f7fa57b11c86008db..0568e3cac38280713d9d677e2dc717a2d52a1617) |
+
+## What this law changed (1)
+
+- 1 November 2020: [Governor-General (Salary) Determination 2019](../../../secondary-legislation/pco-drafted/2019/273-governor-general-salary-determination-2019.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0194834309cc34118335cc4a6c00d7d80587a362))

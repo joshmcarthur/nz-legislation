@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c036f784aced618b26cbe954ddeb1062a352dc28/secondary-legislation/pco-drafted/2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md) | first version |  |
+| 2 March 2015 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3c927764f9bd0cf42c83061025b559652f2638ba/secondary-legislation/pco-drafted/2015/42-housing-restructuring-and-tenancy-matters-community-housing-provider-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 14 April 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d64c85c5bba9fdb8d3aa9b00dd6434d725981041))
+- 14 April 2015: [Public and Community Housing Management (Community Housing Provider) Regulations 2014](../../../secondary-legislation/pco-drafted/2014/116-housing-restructuring-and-tenancy-matters-community-housing-provider.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/890aeeb5844b3c03daa505869f35db528bca9899))

@@ -8,12 +8,13 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/282449be90a4fe31b77a1e72421e8d75ca8aa5ac/act/public/2010/33-sentencing-and-parole-reform-act-2010.md) | first version |  |
+| 31 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d44bcf0deac5127221ce5d95e6f6a125f49f91ce/act/public/2010/33-sentencing-and-parole-reform-act-2010.md) | first version |  |
 
-## What this law changed (5)
+## What this law changed (6)
 
-- 1 June 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/27ee83cc65183cb6fc54eec3b76eec120bfb279c))
-- 1 June 2010: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cfbfd069498261802ef07bc148f7ebd55dc00e2b))
-- 1 June 2010: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eeeffce69e91cf4b2da769ebdc3f3f28df0004a1))
-- 1 June 2010: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/141f91220776b808fc06b2378ebe5c86292d5cac))
-- 1 June 2010: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb82b09e27678bc924acd4ad457d0e0787e51089))
+- 1 June 2010: [District Courts Act 1947](../../../act/public/1947/16-magistrates-courts-act-1947.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/3fe50a9b1b3d4cebe1e7298583f9fd96f4b115bf))
+- 1 June 2010: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/20929b54603658cdbb119b13a23d547f44af3cf2))
+- 1 June 2010: [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/06c9f479d45b701d8e6211c46c3d31a795335817))
+- 1 June 2010: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e38290e526048c6ebbfba4493e8099a7daa28943))
+- 1 June 2010: [Parole Act 2002](../../../act/public/2002/10-parole-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfdccd1b33257efea37ccd56d2550976b5b18573))
+- 1 June 2010: [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/79e6d51f36c5d022665ad7c068ea408804825fa9))

@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f8070622862d3064475c28819e46fcd080358d44/act/public/2009/49-sentencing-amendment-act-no-3-2009.md) | first version |  |
+| 2 November 2009 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/993c2ca4fda25bd88ccccd0dc67409ad3a99be8d/act/public/2009/49-sentencing-amendment-act-no-3-2009.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 December 2009: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5a8f0de708b2b5f465de6d9fb1313f9c1c783571))
+- 1 December 2009: [Sentencing Act 2002](../../../act/public/2002/9-sentencing-act-2002.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a6e873de022c0ae128642b9187f1487226f7c524))

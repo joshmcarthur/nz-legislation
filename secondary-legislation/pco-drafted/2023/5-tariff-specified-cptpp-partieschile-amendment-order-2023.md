@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 8 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/18201e708cbe8d3bc023ba35e5b553b57e2c3825/secondary-legislation/pco-drafted/2023/5-tariff-specified-cptpp-partieschile-amendment-order-2023.md) | first version |  |
+| 8 February 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b058ac7dd5439cda084938ce82e8881404f3d696/secondary-legislation/pco-drafted/2023/5-tariff-specified-cptpp-partieschile-amendment-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 21 February 2023: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/2923c001d4ce58655bd93d23f6a6bcbc069b8153))
+- 21 February 2023: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8f3c87d7e3106c1d5682fa0933a5389c830c2fe2))

@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e39d894d029e42ed9a038c4df9ebec192a2de6f2/act/public/1984/11-land-amendment-act-1984.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e39d894d029e42ed9a038c4df9ebec192a2de6f2) |  |
-| 16 November 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f18ac54e5d82f88b5678e496aef2258ae50a547b/act/public/1984/11-land-amendment-act-1984.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2c934caa08cc179cdd9db6308186b1037a5dacfe..f914b4c6e778d2fddea99d3f888e9a6bd52c30d8) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/462dd1f5de420e2bcb9c75264cec9b041c42e96d/act/public/1984/11-land-amendment-act-1984.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/462dd1f5de420e2bcb9c75264cec9b041c42e96d) |  |
+| 16 November 1984 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5fe10f2cb5b8f6b496711cdf99011afc2c76b633/act/public/1984/11-land-amendment-act-1984.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/27716c8df31cca4071e6c4ff69d4a093b9db2a7d..496d77501b7ffa5f100fe8a7f15e7e2426c9b5b1) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a55a157fbcc1879ddf6d8ce681a10e9f25c5e344))
+- 3 September 2007: [Land Act 1948](../../../act/public/1948/64-land-act-1948.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/52e9ccdf793754ee564f69dc8f53863823ff7f64))

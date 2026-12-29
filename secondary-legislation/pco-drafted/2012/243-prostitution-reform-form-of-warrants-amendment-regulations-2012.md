@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b2611e235137e6ff0be83e4a1a9fdcbec3d20910/secondary-legislation/pco-drafted/2012/243-prostitution-reform-form-of-warrants-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/637aef583cf4b897b0f9c6b5b51f1806a056e0e4/secondary-legislation/pco-drafted/2012/243-prostitution-reform-form-of-warrants-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Prostitution Reform (Form of Warrants) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0d2d9a42916364d4c865d3cd9d147f6fd09e4aa))
+- 1 October 2012: [Prostitution Reform (Form of Warrants) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/249-prostitution-reform-form-of-warrants-regulations-2003.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d2951d6885ff0c5189ebea836845518a6d1591e7))

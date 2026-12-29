@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5efc68e1612e564e0f553f05a6d794a9a5323c57/secondary-legislation/pco-drafted/2013/403-land-transport-amendment-act-2011-commencement-order-2013.md) | first version |  |
+| 30 September 2013 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b39e0d6ea654a775e47f661454d0baeb81ffdfc3/secondary-legislation/pco-drafted/2013/403-land-transport-amendment-act-2011-commencement-order-2013.md) | first version |  |

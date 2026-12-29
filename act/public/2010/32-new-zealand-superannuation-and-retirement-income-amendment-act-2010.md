@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/366ca678685de30a70548968dc45ee28dbd9ab06/act/public/2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md) | first version |  |
+| 27 May 2010 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/03a4afb4a129cc91c5de3a416dc39cea99a6343e/act/public/2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md) | first version |  |
 
 ## What this law changed (1)
 
-- 28 May 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f75006b24a817b8f90e8f52b25b010acc137cf26))
+- 28 May 2010: [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1191bd4e4737d3ec4aa7fd2005f051a2aa83ac89))

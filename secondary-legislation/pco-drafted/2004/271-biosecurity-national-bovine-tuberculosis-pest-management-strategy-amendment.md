@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e1cc8343d30669cda671c14b1db4b2c550dae781/secondary-legislation/pco-drafted/2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md) | first version |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2812a2e0ac35f7e68e2e30e224c3c0118e99052b/secondary-legislation/pco-drafted/2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md) | first version |  |

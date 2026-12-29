@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 25 June 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb2733a1830805e2bcbba5567fadecaffa7bc9c9/secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md) | first version |  |
+| 25 June 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/cb66c2b3d260341b77d4c61c0cc1a435c0d79219/secondary-legislation/pco-drafted/2007/175-fisheries-amalgamation-of-quota-management-areas-order-2007.md) | first version |  |
 
 ## What this law changed (2)
 
-- 1 October 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/00b334ad05d4708604d9b9599854f32ee785bd5d))
-- 1 October 2007: [Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 1997](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/e7704b824fc3b4dbbff1157d217b84369ae36a37))
+- 1 October 2007: [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a41e66089239754e2361b1bb587a4afec6fd4370))
+- 1 October 2007: [Fisheries (Declaration of New Stock Subject to Quota Management System) Notice 1997](../../../secondary-legislation/pco-drafted/1997/279-fisheries-declaration-of-new-stock-subject-to-quota-management-system-notice.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/dd30c4e684af87e0f93a37dd97333e192b15ee34))

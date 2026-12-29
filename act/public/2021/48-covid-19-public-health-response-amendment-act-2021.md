@@ -1,15 +1,25 @@
 # COVID-19 Public Health Response Amendment Act 2021
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/c03093e595449f4befcfb1da1a769e43eb8c6724/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/445c82d8c7cf459b30697ec8c99c6eb287128b18/48-covid-19-public-health-response-amendment-act-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/48/en/latest/) · [All legislation](../../../README.md)
 
 **2021 No 48** · Ended on 26 November 2024. Not on `main` · Ministry of Health
 
-## 1 version
+## 4 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 November 2024 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c03093e595449f4befcfb1da1a769e43eb8c6724/48-covid-19-public-health-response-amendment-act-2021.md) | first version |  |
+| 26 November 2024 | [COVID-19 Public Health Response Act 2020](../../../act/public/2020/12-covid-19-public-health-response-act-2020.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/445c82d8c7cf459b30697ec8c99c6eb287128b18/48-covid-19-public-health-response-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8645fb9fa666d02e5edb18201ea99b894e9c893f) |  |
+| 17 February 2022 | [COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2022](../../../secondary-legislation/pco-drafted/2022/18-covid-19-public-health-response-amendment-act-2021-commencement-order-2022.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/5693a2fa50cef99d33ce19e7a2284f5b5e037792/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/5693a2fa50cef99d33ce19e7a2284f5b5e037792) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/0523f04edc96f6972348dda975ce09f50ca3cc8d..445c82d8c7cf459b30697ec8c99c6eb287128b18) |
+| 4 December 2021 | [COVID-19 Public Health Response Amendment Act 2021 Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/392-covid-19-public-health-response-amendment-act-2021-commencement-order-2021.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/f17afb1395a41b242342152307197a7b4c0d4a6e/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/f17afb1395a41b242342152307197a7b4c0d4a6e) | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3d22aefc1aacdd81383b71aae9e8f519317f7a93..445c82d8c7cf459b30697ec8c99c6eb287128b18) |
+| 19 November 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/e44183ee7aa628fa29547e534a31748a3bc4a871/act/public/2021/48-covid-19-public-health-response-amendment-act-2021.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/2573a286f7bea0e4af8a53fd0e5e15bbe8e88c0e..445c82d8c7cf459b30697ec8c99c6eb287128b18) |
 
-## What this law changed (1)
+## What this law changed (8)
 
-- 20 November 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a2c59758e79fb03a3d9f107386ccf6be2192214c))
+- 20 November 2021: [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/16fbef6a3879933a727a038b18d8a95395dcaa58))
+- 20 November 2021: [COVID-19 Public Health Response Act 2020](../../../act/public/2020/12-covid-19-public-health-response-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/6c9968320aed26395308892303b186417adf5165))
+- 20 November 2021: [COVID-19 Public Health Response (Managed Isolation and Quarantine Charges) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/186-covid-19-public-health-response-managed-isolation-and-quarantine-charges.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f9ddd64eb5f8fbf6f19ba2213f1c8f7df16cad20))
+- 20 November 2021: [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8a1fc8bd3cc6edb2a0ab57914ee9e8811ab189ad))
+- 20 November 2021: [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](../../../secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bd6b25b99e6fb1321840a06d70afa665440d8f72))
+- 20 November 2021: [COVID-19 Public Health Response (Vaccinations) Order 2021](../../../secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/517530f5f1588666a3e5b72773c93a4f442ece21))
+- 4 December 2021: [COVID-19 Public Health Response Act 2020](../../../act/public/2020/12-covid-19-public-health-response-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/5e1479bbd2df52ef47670f6b545710ba1edcd158))
+- 17 February 2022: [COVID-19 Public Health Response Act 2020](../../../act/public/2020/12-covid-19-public-health-response-act-2020.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c0e3875b3c00e4e122572aac0278a2bc7c09b0eb))

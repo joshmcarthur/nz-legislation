@@ -10,5 +10,5 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/fe3bf2057ad9706822405e2695ac683edaedb53a/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/fe3bf2057ad9706822405e2695ac683edaedb53a) |  |
-| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9200ff3144dfdb1c03354ae749c073ade28c41d3/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/b6205514a621e8e2df3cfe0c09f823f6d9cd556c..ddc269b613e840cd0f908e19537682bd21339189) |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/545e179ddfefba357d75840091913e8f08420ee2/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/545e179ddfefba357d75840091913e8f08420ee2) |  |
+| 19 December 1879 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8799f6cc800f36d64d39c1ffb4da09824a8129cc/act/local/1879/35-bluff-harbour-foreshore-endowment-act-1879.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/19439f516a84d99cec9c6a5d37bf86fc45c776b6..82613964316c23a4732ff9f147f6df8efe051bea) |

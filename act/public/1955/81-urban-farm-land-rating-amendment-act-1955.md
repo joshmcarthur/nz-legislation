@@ -1,6 +1,6 @@
 # Urban Farm Land Rating Amendment Act 1955
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/afc5de35b2c25bf396af44d2ea378430816a72ed/81-urban-farm-land-rating-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/81-urban-farm-land-rating-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/81/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/eb67e03b7f2cb0b106dcf85df190617b3118e3da/81-urban-farm-land-rating-amendment-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/81-urban-farm-land-rating-amendment-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/81/en/latest/) · [All legislation](../../../README.md)
 
 **1955 No 81** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/368a0bee28af12652ae6332f2994174f9f4b2541/act/public/1955/81-urban-farm-land-rating-amendment-act-1955.md) | first version |  |
+| 26 October 1955 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/059de12c39be42820c3d65bd966e47004565767e/act/public/1955/81-urban-farm-land-rating-amendment-act-1955.md) | first version |  |

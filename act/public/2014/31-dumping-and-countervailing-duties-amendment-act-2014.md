@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a4607d09b4af45b99868766436874b4b947107cd/act/public/2014/31-dumping-and-countervailing-duties-amendment-act-2014.md) | first version |  |
+| 19 May 2014 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a47f562753aaa7b929ff934d93541038b97e24de/act/public/2014/31-dumping-and-countervailing-duties-amendment-act-2014.md) | first version |  |
 
 ## What this law changed (1)
 
-- 20 May 2014: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/85cf0b5a47e98c7ca1ca86385c63d06a0c4b9fc4))
+- 20 May 2014: [Trade (Anti-dumping and Countervailing Duties) Act 1988](../../../act/public/1988/158-dumping-and-countervailing-duties-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9a9c661eb68a4a5ca545cd1a61f53c36d8ccff13))

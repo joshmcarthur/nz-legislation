@@ -4,8 +4,9 @@
 
 **1965 No 17** · In force. On `main`
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 October 1988 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bb72d7343a30a2689206115b7e0373dc4bd469ca/act/local/1965/17-taranaki-harbours-board-empowering-act-1965.md) | first version |  |
+| 1 October 1988 | [Trustee Amendment Act 1988](../../../act/public/1988/119-trustee-amendment-act-1988.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/427cc131b0bdbdfcc3d36769e17be96ad8576df8/act/local/1965/17-taranaki-harbours-board-empowering-act-1965.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/427cc131b0bdbdfcc3d36769e17be96ad8576df8) |  |
+| 8 October 1965 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/778bc508be9c106b3166385f57f3782cd459d732/act/local/1965/17-taranaki-harbours-board-empowering-act-1965.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/e88e209021fc778ae2053fed15c5b798ab7bdbbc..c8f3956145e3594af6248a0bb2129bcebd9eddcd) |

@@ -1,6 +1,6 @@
 # Hunter Gift for the Settlement of Discharged Soldiers Amendment Act 1979
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/3d68ea157b382962de4c4615a29df1d4c37fdbb5/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/92/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/0d864badcfb6f5dfa7c02ac48fb47b87ff164cee/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1979/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/public/1979/92/en/latest/) · [All legislation](../../../README.md)
 
 **1979 No 92** · Repealed. Not on `main`
 
@@ -8,8 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4be966816c205226622194d8c374b651b7ffc80b/act/public/1979/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) | first version |  |
+| 13 December 1979 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/67e45a740c2609d43e1e917982fb0777c57b38f5/act/public/1979/92-hunter-gift-for-the-settlement-of-discharged-soldiers-amendment-act-1979.md) | first version |  |
 
-## What this law changed (1)
+## What this law changed (2)
 
-- 3 September 2007: [Hunter Gift for the Settlement of Discharged Soldiers Act 1921](../../../act/public/1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0837397e639910f48dd5eab251eefb30895d355b))
+- 12 December 1989: [Finance Act 1932](../../../act/public/1932/11-finance-act-1932.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/9becf4332b2d34ab5150c116f33434bfbf2fbae6))
+- 3 September 2007: [Hunter Gift for the Settlement of Discharged Soldiers Act 1921](../../../act/public/1921/12-hunter-gift-for-the-settlement-of-discharged-soldiers-act-1921.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eae9cf3569de204959594f855005b8eabf4be760))

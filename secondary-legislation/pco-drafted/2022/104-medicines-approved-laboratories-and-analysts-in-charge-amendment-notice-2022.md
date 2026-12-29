@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 5 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/547d49a8a872307adfae97b89d9ed79aedd70a39/secondary-legislation/pco-drafted/2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md) | first version |  |
+| 5 April 2022 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2038e3cca3b510b4ebe4491612b19a0258d2f803/secondary-legislation/pco-drafted/2022/104-medicines-approved-laboratories-and-analysts-in-charge-amendment-notice-2022.md) | first version |  |
 
 ## What this law changed (1)
 
-- 13 April 2022: [Medicines (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ff2f02123ea9aa7e6a4da1d69831fb7e63d95349))
+- 13 April 2022: [Medicines (Approved Laboratories and Analysts in Charge) Notice 2000](../../../secondary-legislation/pco-drafted/2000/173-medicines-approved-laboratories-and-analysts-in-charge-notice-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/938a95c216f9ac079b6a5558713261f44c9ccffb))

@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2d5a97ebdb49a4fc59237af08996ad611e82ea41/secondary-legislation/pco-drafted/1996/236-state-owned-enterprises-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/033dff5ff4b09fafbcf1b7d9c21e5160585a9307/secondary-legislation/pco-drafted/1996/236-state-owned-enterprises-amendment-act-commencement-order-1996.md) | first version |  |

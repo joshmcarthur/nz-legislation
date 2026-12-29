@@ -10,9 +10,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 | [Health Amendment Act 1987](../../../act/public/1987/10-health-amendment-act-1987.md)<br>[Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md)<br>[Building Act 1991](../../../act/public/1991/150-building-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/79a158d9fb31da20e004556d84175506a26811c4/act/public/1964/34-health-amendment-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/79a158d9fb31da20e004556d84175506a26811c4) |  |
-| 3 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/71b21b3d918a603f4331b1b67a59f5ff88cfbbc4/act/public/1964/34-health-amendment-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/1c0462a671283754bebe3454a72464352ed41eed..87c6e9a51af472cd1fc2d2fe5585bf8fa49489a0) |
+| 3 September 2007 | [Health Amendment Act 1987](../../../act/public/1987/10-health-amendment-act-1987.md)<br>[Health Amendment Act 1993](../../../act/public/1993/24-health-amendment-act-1993.md)<br>[Building Act 1991](../../../act/public/1991/150-building-act-1991.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/57c0b35656e190376014d5672b970290ccfcf060/act/public/1964/34-health-amendment-act-1964.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/57c0b35656e190376014d5672b970290ccfcf060) |  |
+| 3 November 1964 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/72589381f9aa4c275fdcb157121b2dfb84df3a2f/act/public/1964/34-health-amendment-act-1964.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/fa45130b2cff472da0321c831a0fc29f67d58764..694fe18a92c7658213edee98a92b3343684c2ed7) |
 
 ## What this law changed (1)
 
-- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0ea61200222e41d1d62c45aab1263c9f75353754))
+- 3 September 2007: [Health Act 1956](../../../act/public/1956/65-health-act-1956.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/ad06074fe2e7d53700b7e68beab9597f5f356a65))

@@ -8,4 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c2a62488ea465a66d2bedfdedeece7b6e0b4064a/secondary-legislation/pco-drafted/1995/288-high-court-amendment-rules-no-3-1995.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/15a1cb8f7bbd0db39d35b40cda8021b86740dc71/secondary-legislation/pco-drafted/1995/288-high-court-amendment-rules-no-3-1995.md) | first version |  |
+
+## What this law changed (1)
+
+- 3 September 2007: [Judicature Act 1908](../../../act/public/1908/89-judicature-act-1908.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/fd3d95c9e12bb34c071d54eccf6bcce61754b3dd))

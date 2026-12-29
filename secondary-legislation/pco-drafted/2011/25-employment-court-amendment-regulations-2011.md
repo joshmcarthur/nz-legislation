@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/7f7af9102ef5d6caed8eae38e116e736732a7760/secondary-legislation/pco-drafted/2011/25-employment-court-amendment-regulations-2011.md) | first version |  |
+| 4 March 2011 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/60b55c863ae18c28011bc6a78eba3e9c02a258ee/secondary-legislation/pco-drafted/2011/25-employment-court-amendment-regulations-2011.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 April 2011: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/cac61ea079f543459722491e166dc68eec862d57))
+- 1 April 2011: [Employment Court Regulations 2000](../../../secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f323b6c61b9228d84c4df3fe4d0a4ad4e18578d0))

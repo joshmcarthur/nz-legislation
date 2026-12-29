@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa826ac52a20bcb8c662f7cc56e5cacb0e3fac87/secondary-legislation/pco-drafted/1992/205-telecommunications-network-operator-transpower-new-zealand-limited-order-1992.md) | first version |  |
+| 20 December 2001 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/881ca94c468626f6598dbd57a8539c3f7d6fd7f8/secondary-legislation/pco-drafted/1992/205-telecommunications-network-operator-transpower-new-zealand-limited-order-1992.md) | first version |  |

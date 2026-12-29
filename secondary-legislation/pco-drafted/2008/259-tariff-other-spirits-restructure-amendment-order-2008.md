@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 18 December 2009 | [Subordinate Legislation (Confirmation and Validation) Act 2009](../../../act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/e98c116405443422080caf9a33bd0368de2b9d86/secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/e98c116405443422080caf9a33bd0368de2b9d86) |  |
-| 18 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/5084da6e11a58a84ca3ccabb029d4ab03da54f18/secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/31bcdc06f923d13ee29bd72f6fb02b0ffb77da8b..f76d156cf042cf62d83ea0c3c91b26477ea35aa6) |
+| 18 December 2009 | [Subordinate Legislation (Confirmation and Validation) Act 2009](../../../act/public/2009/67-subordinate-legislation-confirmation-and-validation-act-2009.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/2e6a1e9a48bb463cbe9e4a8bd7ee40620a198b89/secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/2e6a1e9a48bb463cbe9e4a8bd7ee40620a198b89) |  |
+| 18 August 2008 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/a485469033784753213db3ad6dfb99a9cd7ce2b8/secondary-legislation/pco-drafted/2008/259-tariff-other-spirits-restructure-amendment-order-2008.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/3381d6f286df1c8ce2d7fa84eddccbc147f83530..66da49d3082e4fdcc566bf489bfffc59cf45f347) |
 
 ## What this law changed (1)
 
-- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/b3ae84f47823344f70d194c31748e88565829ea9))
+- 1 October 2008: [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/eb28b06c947c594490e59ec30bb6c1f948f6002e))

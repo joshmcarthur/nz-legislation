@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/02816a4eea1e44f5660ef66123590c0b3111ab82/secondary-legislation/pco-drafted/2012/254-hazardous-substances-forms-and-information-amendment-regulations-2012.md) | first version |  |
+| 27 August 2012 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/9bdec138346cfe17cf318fbb2c2676ac562362c6/secondary-legislation/pco-drafted/2012/254-hazardous-substances-forms-and-information-amendment-regulations-2012.md) | first version |  |
 
 ## What this law changed (1)
 
-- 1 October 2012: [Hazardous Substances (Forms and Information) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/0741d56f1d78982705ce45dc7f51d36743e166bd))
+- 1 October 2012: [Hazardous Substances (Forms and Information) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/114-hazardous-substances-forms-and-information-regulations-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/7b4dc2a692c26d8e5de7678d1a44a72d153c5db6))

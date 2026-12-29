@@ -4,8 +4,9 @@
 
 **SR 2006/254** · Revoked. On `main` · Department of Internal Affairs
 
-## 1 version
+## 2 versions
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 4 September 2007 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/016c3e68efb9998658c1f2f6b991ffb9b6a9c6ea/secondary-legislation/pco-drafted/2006/254-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | first version |  |
+| 4 September 2007 B | [Local Government (Infringement Fees for Offences—Environment Canterbury Navigation Safety Bylaws 2010) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/328-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | [text](https://github.com/joshmcarthur/nz-legislation/blob/620560f0ac477225bffbd677948ccb9713e0af0a/secondary-legislation/pco-drafted/2006/254-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/620560f0ac477225bffbd677948ccb9713e0af0a) |  |
+| 4 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f28a592d680151eb47c7bc5d48538d9b6f19937c/secondary-legislation/pco-drafted/2006/254-local-government-infringement-fees-for-offencesenvironment-canterbury.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/150dba04f6adc8671d5173d244c384fea92a0998..2afc6c120ca27e89cd2044bd839e564cd43742f8) |

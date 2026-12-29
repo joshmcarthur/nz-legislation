@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/59c3aa7270f31a86d1d176d63d86b2af42ddc25f/secondary-legislation/pco-drafted/2023/128-tariff-specified-cptpp-partiesbrunei-darussalam-amendment-order-2023.md) | first version |  |
+| 12 June 2023 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/b43f6243ffce370408885a741fb861ac219e7129/secondary-legislation/pco-drafted/2023/128-tariff-specified-cptpp-partiesbrunei-darussalam-amendment-order-2023.md) | first version |  |
 
 ## What this law changed (1)
 
-- 12 July 2023: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/87681f2455648fa8ea6456ae50ed1a36f4b585cc))
+- 12 July 2023: [Tariff (Specified CPTPP Parties) Order 2018](../../../secondary-legislation/pco-drafted/2018/232-tariff-specified-cptpp-parties-order-2018.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/1132516be2e5ccf864e35d1d4f321582a27f33da))

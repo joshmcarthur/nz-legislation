@@ -8,15 +8,15 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 27 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/13b46079802599a17ca827bc648a57c8c9f44133/act/public/2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md) | first version |  |
+| 27 October 2021 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/78d5689b585ae8f2e8ac3f45b888dccc333a8c17/act/public/2021/39-financial-sector-climate-related-disclosures-and-other-matters-amendment-act.md) | first version |  |
 
 ## What this law changed (8)
 
-- 28 October 2021: [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/09cb5a1f720739c0fa1c4a05e9874fc945e01575))
-- 27 October 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/a5ce0a263b1468efb64b0237009c617165f77e7c))
-- 27 October 2022: [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65f9ba058735fd0f5872a15652a943f371f1a15f))
-- 27 October 2022: [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f930449458bc0b008b189036ea971cccadb82ced))
-- 27 October 2022: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/930f12299bb802ab9d24b2524aec3913169f7fc8))
-- 27 October 2022: [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/28b99be6f31b1117fe5020d32ef3d2c147fcb110))
-- 27 October 2024: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d816e8aec5af2518b798d9e9450fc7c097091415))
-- 27 October 2024: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49529c6a0bc690acac22de47c5ca51b2b0be8811))
+- 28 October 2021: [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/67cf8831ae73e687e9c520fa2b6d7ef63f0a3411))
+- 27 October 2022: [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c39c73d613b8f1c32e6f2c8b849d9334f037d9bf))
+- 27 October 2022: [Insurance (Prudential Supervision) Act 2010](../../../act/public/2010/111-insurance-prudential-supervision-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/49a68d21de062e287ddc789c22d88a85d1058a42))
+- 27 October 2022: [Financial Markets Authority Act 2011](../../../act/public/2011/5-financial-markets-authority-act-2011.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/99aeb699845c8dba9af8d35865503dd2c6a6f6d7))
+- 27 October 2022: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/01ed99dc523889435260624a2fbac47deeb69da9))
+- 27 October 2022: [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/69cd9f8d4eb7fab90e23ab733297f14c3db36199))
+- 27 October 2024: [Public Audit Act 2001](../../../act/public/2001/10-public-audit-act-2001.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/8e632d31a2a5c575d5bd4d0c82ab3af7654eb842))
+- 27 October 2024: [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/beff84f6a3456036f1db2f0e76008230f4c17c41))

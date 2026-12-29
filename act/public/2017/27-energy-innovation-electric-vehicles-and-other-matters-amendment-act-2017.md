@@ -8,11 +8,11 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 28 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c4e91393aa63238cc10e046e8afbf8b42f700f0a/act/public/2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md) | first version |  |
+| 28 June 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d17f287a3adffe3bbeaf022a4a8e2ffa81430ea0/act/public/2017/27-energy-innovation-electric-vehicles-and-other-matters-amendment-act-2017.md) | first version |  |
 
 ## What this law changed (4)
 
-- 1 July 2017: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/81a5ddbc99e1910cf5ca9815ad14dbd635f1b8ec))
-- 1 July 2017: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f1a43fe74017c8b3595130cb4305ce8f7339e5bf))
-- 1 July 2017: [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/75ef815c88823e472d958e934c413f721fee1a36))
-- 1 July 2017: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/040dbaa903c91d23c8ee919e9657eecddf6572fd))
+- 1 July 2017: [Energy (Fuels, Levies, and References) Act 1989](../../../act/public/1989/140-ministry-of-energy-abolition-act-1989.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/68ea92217309264e3475b64dfe147f6bdd6c43a1))
+- 1 July 2017: [Land Transport Act 1998](../../../act/public/1998/110-land-transport-act-1998.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/622ae7e80a1f4015975948b0ecc4a63864036479))
+- 1 July 2017: [Electricity Industry Act 2010](../../../act/public/2010/116-electricity-industry-act-2010.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/c90c07e2bb081a8dc6616a4101e1e811582bdaeb))
+- 1 July 2017: [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/d14408351bfa649f2357c1fdbafe764c43796c2a))

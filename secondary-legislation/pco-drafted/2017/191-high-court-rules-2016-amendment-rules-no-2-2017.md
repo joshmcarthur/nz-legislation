@@ -8,9 +8,9 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/8ee20a8f27bd55ca48d013395f66d0922faa1c5b/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/8ee20a8f27bd55ca48d013395f66d0922faa1c5b) |  |
-| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/0b81732c6396ffa2e3666eabbcfef4068f6aef57/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/08c4b64d656dde9395c7ffb4d0c169616034c067..3ccbacfb177c82cf97555381cbe5cbf0d6bc1790) |
+| 7 August 2017 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c90e360242a4268ac826db4aa92d3c256c4c3e16/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/c90e360242a4268ac826db4aa92d3c256c4c3e16) |  |
+| 7 August 2017 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/d7813e54ff6fbf38c68b297399afdfcd0ddcb3b7/secondary-legislation/pco-drafted/2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/de37e80c474dd8cca1fc121089236256e31e0717..95b6f80fb5afcc14e109a00bca5ee1e93e3b7085) |
 
 ## What this law changed (1)
 
-- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/4e41bf69dde2109c65ff64159909c702f1b83a13))
+- 1 September 2017: [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/77c16418bc618b83107735078a8b4622508e13ae))

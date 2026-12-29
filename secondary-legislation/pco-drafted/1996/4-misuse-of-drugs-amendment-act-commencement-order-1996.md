@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/c018389aecb4490a6b5f6473f8a07117d0ba1c56/secondary-legislation/pco-drafted/1996/4-misuse-of-drugs-amendment-act-commencement-order-1996.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f3e855f897a11f8fe098abd2198b73ee5fc30dde/secondary-legislation/pco-drafted/1996/4-misuse-of-drugs-amendment-act-commencement-order-1996.md) | first version |  |

@@ -26,8 +26,8 @@
 | [Airport Authorities Amendment Act 1997](../act/public/1997/90-airport-authorities-amendment-act-1997.md) | 1997 No 90 | 2 | 2007-09-03 | yes |
 | [Airport Authorities Amendment Act 2000](../act/public/2000/37-airport-authorities-amendment-act-2000.md) | 2000 No 37 | 2 | 2007-09-03 | yes |
 | [Airport Authorities Amendment Act Commencement Order 1997](../secondary-legislation/pco-drafted/1997/362-airport-authorities-amendment-act-commencement-order-1997.md) | SR 1997/362 | 1 | 2007-09-03 | yes |
-| [America’s Cup (Planning) Act Repeal Act 1990](../act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | 1990 No 76 | 1 | 1990-08-01 | yes |
-| [Antisocial Road Use Legislation Amendment Act 2026](../act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) | 2026 No 37 | 1 | 2026-09-26 | yes |
+| [America’s Cup (Planning) Act Repeal Act 1990](../act/public/1990/76-americas-cup-planning-act-repeal-act-1990.md) | 1990 No 76 | 2 | 1990-08-01 | yes |
+| [Antisocial Road Use Legislation Amendment Act 2026](../act/public/2026/37-antisocial-road-use-legislation-amendment-act-2026.md) | 2026 No 37 | 3 | 2026-09-26 | yes |
 | [Ashley River Improvement Act 1925](../act/public/1925/41-ashley-river-improvement-act-1925.md) | 1925 No 41 | 3 | 2021-10-28 | yes |
 | [Auckland Airport (Vesting) Order 1988](../secondary-legislation/pco-drafted/1988/71-auckland-airport-vesting-order-1988.md) | SR 1988/71 | 1 | 1988-04-01 | yes |
 | [Auckland Airport (Vesting) Order 1998](../secondary-legislation/pco-drafted/1998/318-auckland-airport-vesting-order-1998.md) | SR 1998/318 | 1 | 1998-10-16 | yes |
@@ -184,7 +184,7 @@
 | [Climate Change Response Act Commencement Order 2007](../secondary-legislation/pco-drafted/2007/336-climate-change-response-act-commencement-order-2007.md) | SR 2007/336 | 1 | 2007-11-09 | yes |
 | [Climate Change Response Amendment Act 2006](../act/public/2006/59-climate-change-response-amendment-act-2006.md) | 2006 No 59 | 2 | 2007-09-03 | yes |
 | [Climate Change Response Amendment Act 2011](../act/public/2011/15-climate-change-response-amendment-act-2011.md) | 2011 No 15 | 2 | 2011-12-05 | yes |
-| [Colliery Railways Vesting Act 1893](../act/public/1893/48-colliery-railways-vesting-act-1893.md) | 1893 No 48 | 1 | 2026-11-02 |  |
+| [Colliery Railways Vesting Act 1893](../act/public/1893/48-colliery-railways-vesting-act-1893.md) | 1893 No 48 | 3 | 2026-11-02 |  |
 | [COVID-19 Response (Management Measures) Legislation Act 2021](../act/public/2021/42-covid-19-response-management-measures-legislation-act-2021.md) | 2021 No 42 | 1 | 2021-11-02 | yes |
 | [Customs (Levies and Other Matters) Amendment Act 2025](../act/public/2025/51-customs-levies-and-other-matters-amendment-act-2025.md) | 2025 No 51 | 2 | 2025-09-23 | yes |
 | [Dog Control (Prescribed Forms) Regulations 1996](../secondary-legislation/pco-drafted/1996/223-dog-control-prescribed-forms-regulations-1996.md) | SR 1996/223 | 3 | 2015-07-01 | yes |
@@ -264,7 +264,7 @@
 | [Impounding Act 1955](../act/public/1955/108-impounding-act-1955.md) | 1955 No 108 | 7 | 2026-06-06 | yes |
 | [Impounding Regulations 1981](../secondary-legislation/pco-drafted/1981/49-impounding-regulations-1981.md) | SR 1981/49 | 1 | 1981-03-13 | yes |
 | [Infrastructure (Amendments Relating to Utilities Access) Act 2010](../act/public/2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md) | 2010 No 99 | 1 | 2010-08-05 | yes |
-| [Infrastructure Funding and Financing (Monitor and Recommender) Order 2020](../secondary-legislation/pco-drafted/2020/191-infrastructure-funding-and-financing-monitor-and-recommender-order-2020.md) | LI 2020/191 | 1 | 2026-07-01 |  |
+| [Infrastructure Funding and Financing (Monitor and Recommender) Order 2020](../secondary-legislation/pco-drafted/2020/191-infrastructure-funding-and-financing-monitor-and-recommender-order-2020.md) | LI 2020/191 | 2 | 2026-07-01 |  |
 | [Infrastructure Funding and Financing (Monitor and Recommender) Order 2026](../secondary-legislation/pco-drafted/2026/9-infrastructure-funding-and-financing-monitor-and-recommender-order-2026.md) | SL 2026/9 | 1 | 2026-02-16 | yes |
 | [Infrastructure Funding and Financing (Te Awa Lakes Project Levy) Order 2026](../secondary-legislation/pco-drafted/2026/52-infrastructure-funding-and-financing-te-awa-lakes-project-levy-order-2026.md) | SL 2026/52 | 1 | 2026-03-23 | yes |
 | [Infrastructure Funding and Financing (Wellington Sludge Minimisation Facility Levy) Order 2023](../secondary-legislation/pco-drafted/2023/190-infrastructure-funding-and-financing-wellington-sludge-minimisation-facility.md) | SL 2023/190 | 1 | 2023-08-07 | yes |
@@ -308,7 +308,7 @@
 | [Land Transport (Driver Licensing) Amendment Rule 2017](../secondary-legislation/pco-drafted/2017/265-land-transport-driver-licensing-amendment-rule-2017.md) | LI 2017/265 | 1 | 2017-08-21 | yes |
 | [Land Transport (Driver Licensing) Amendment Rule 2019](../secondary-legislation/pco-drafted/2019/82-land-transport-driver-licensing-amendment-rule-2019.md) | LI 2019/82 | 1 | 2019-04-10 | yes |
 | [Land Transport (Driver Licensing) Amendment Rule 2021](../secondary-legislation/pco-drafted/2021/92-land-transport-driver-licensing-amendment-rule-2021.md) | LI 2021/92 | 1 | 2021-03-15 | yes |
-| [Land Transport (Driver Licensing) Amendment Rule 2026](../secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) | SL 2026/79 | 1 | 2026-11-03 | yes |
+| [Land Transport (Driver Licensing) Amendment Rule 2026](../secondary-legislation/pco-drafted/2026/79-land-transport-driver-licensing-amendment-rule-2026.md) | SL 2026/79 | 3 | 2026-11-03 | yes |
 | [Land Transport (Driver Licensing) Rule 1999](../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) | SR 1999/100 | 45 | 2026-11-03 | yes |
 | [Land Transport (Drug Driving) Amendment Act 2022](../act/public/2022/5-land-transport-drug-driving-amendment-act-2022.md) | 2022 No 5 | 2 | 2022-03-11 | yes |
 | [Land Transport (Drug Driving) Amendment Act 2025](../act/public/2025/12-land-transport-drug-driving-amendment-act-2025.md) | 2025 No 12 | 2 | 2025-03-29 | yes |
@@ -439,62 +439,62 @@
 | [Local Legislation Act 1929](../act/public/1929/21-local-legislation-act-1929.md) | 1929 No 21 | 2 | 2007-09-03 | yes |
 | [Local Legislation Act 1930](../act/public/1930/39-local-legislation-act-1930.md) | 1930 No 39 | 3 | 2026-06-06 | yes |
 | [Local Legislation Act 1931](../act/public/1931/43-local-legislation-act-1931.md) | 1931 No 43 | 3 | 2026-06-06 | yes |
-| [Local Legislation Act 1932–33](../act/public/1932/47-local-legislation-act-193233.md) | 1932 No 47 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1933](../act/public/1933/46-local-legislation-act-1933.md) | 1933 No 46 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1934](../act/public/1934/33-local-legislation-act-1934.md) | 1934 No 33 | 1 | 1950-09-04 | yes |
-| [Local Legislation Act 1935](../act/public/1935/33-local-legislation-act-1935.md) | 1935 No 33 | 1 | 2003-07-01 | yes |
+| [Local Legislation Act 1932–33](../act/public/1932/47-local-legislation-act-193233.md) | 1932 No 47 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1933](../act/public/1933/46-local-legislation-act-1933.md) | 1933 No 46 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1934](../act/public/1934/33-local-legislation-act-1934.md) | 1934 No 33 | 2 | 1950-09-04 | yes |
+| [Local Legislation Act 1935](../act/public/1935/33-local-legislation-act-1935.md) | 1935 No 33 | 2 | 2003-07-01 | yes |
 | [Local Legislation Act 1936](../act/public/1936/54-local-legislation-act-1936.md) | 1936 No 54 | 3 | 2026-06-06 | yes |
-| [Local Legislation Act 1937](../act/public/1937/25-local-legislation-act-1937.md) | 1937 No 25 | 1 | 2006-11-14 | yes |
-| [Local Legislation Act 1938](../act/public/1938/18-local-legislation-act-1938.md) | 1938 No 18 | 1 | 1947-11-27 | yes |
-| [Local Legislation Act 1939](../act/public/1939/25-local-legislation-act-1939.md) | 1939 No 25 | 1 | 1995-06-30 | yes |
-| [Local Legislation Act 1940](../act/public/1940/16-local-legislation-act-1940.md) | 1940 No 16 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1941](../act/public/1941/23-local-legislation-act-1941.md) | 1941 No 23 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1942](../act/public/1942/17-local-legislation-act-1942.md) | 1942 No 17 | 1 | 1999-09-08 | yes |
-| [Local Legislation Act 1943](../act/public/1943/17-local-legislation-act-1943.md) | 1943 No 17 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1944](../act/public/1944/23-local-legislation-act-1944.md) | 1944 No 23 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1945](../act/public/1945/29-local-legislation-act-1945.md) | 1945 No 29 | 1 | 1948-11-26 | yes |
-| [Local Legislation Act 1946](../act/public/1946/39-local-legislation-act-1946.md) | 1946 No 39 | 1 | 1972-01-29 | yes |
-| [Local Legislation Act 1947](../act/public/1947/56-local-legislation-act-1947.md) | 1947 No 56 | 1 | 1960-10-25 | yes |
-| [Local Legislation Act 1948](../act/public/1948/67-local-legislation-act-1948.md) | 1948 No 67 | 1 | 1960-04-01 | yes |
-| [Local Legislation Act 1949](../act/public/1949/35-local-legislation-act-1949.md) | 1949 No 35 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1950](../act/public/1950/79-local-legislation-act-1950.md) | 1950 No 79 | 1 | 1953-11-27 | yes |
-| [Local Legislation Act 1951](../act/public/1951/69-local-legislation-act-1951.md) | 1951 No 69 | 1 | 1960-10-25 | yes |
+| [Local Legislation Act 1937](../act/public/1937/25-local-legislation-act-1937.md) | 1937 No 25 | 2 | 2006-11-14 | yes |
+| [Local Legislation Act 1938](../act/public/1938/18-local-legislation-act-1938.md) | 1938 No 18 | 2 | 1947-11-27 | yes |
+| [Local Legislation Act 1939](../act/public/1939/25-local-legislation-act-1939.md) | 1939 No 25 | 2 | 1995-06-30 | yes |
+| [Local Legislation Act 1940](../act/public/1940/16-local-legislation-act-1940.md) | 1940 No 16 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1941](../act/public/1941/23-local-legislation-act-1941.md) | 1941 No 23 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1942](../act/public/1942/17-local-legislation-act-1942.md) | 1942 No 17 | 2 | 1999-09-08 | yes |
+| [Local Legislation Act 1943](../act/public/1943/17-local-legislation-act-1943.md) | 1943 No 17 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1944](../act/public/1944/23-local-legislation-act-1944.md) | 1944 No 23 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1945](../act/public/1945/29-local-legislation-act-1945.md) | 1945 No 29 | 2 | 1948-11-26 | yes |
+| [Local Legislation Act 1946](../act/public/1946/39-local-legislation-act-1946.md) | 1946 No 39 | 2 | 1972-01-29 | yes |
+| [Local Legislation Act 1947](../act/public/1947/56-local-legislation-act-1947.md) | 1947 No 56 | 2 | 1960-10-25 | yes |
+| [Local Legislation Act 1948](../act/public/1948/67-local-legislation-act-1948.md) | 1948 No 67 | 2 | 1960-04-01 | yes |
+| [Local Legislation Act 1949](../act/public/1949/35-local-legislation-act-1949.md) | 1949 No 35 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1950](../act/public/1950/79-local-legislation-act-1950.md) | 1950 No 79 | 2 | 1953-11-27 | yes |
+| [Local Legislation Act 1951](../act/public/1951/69-local-legislation-act-1951.md) | 1951 No 69 | 2 | 1960-10-25 | yes |
 | [Local Legislation Act 1952](../act/public/1952/68-local-legislation-act-1952.md) | 1952 No 68 | 3 | 2019-03-17 | yes |
-| [Local Legislation Act 1953](../act/public/1953/106-local-legislation-act-1953.md) | 1953 No 106 | 1 | 1958-03-31 | yes |
-| [Local Legislation Act 1954](../act/public/1954/57-local-legislation-act-1954.md) | 1954 No 57 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1955](../act/public/1955/86-local-legislation-act-1955.md) | 1955 No 86 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1956](../act/public/1956/48-local-legislation-act-1956.md) | 1956 No 48 | 1 | 1959-10-22 | yes |
-| [Local Legislation Act 1957](../act/public/1957/107-local-legislation-act-1957.md) | 1957 No 107 | 1 | 1968-04-01 | yes |
-| [Local Legislation Act 1958](../act/public/1958/107-local-legislation-act-1958.md) | 1958 No 107 | 1 | 1958-10-03 | yes |
-| [Local Legislation Act 1959](../act/public/1959/92-local-legislation-act-1959.md) | 1959 No 92 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1960](../act/public/1960/107-local-legislation-act-1960.md) | 1960 No 107 | 1 | 2003-07-01 | yes |
+| [Local Legislation Act 1953](../act/public/1953/106-local-legislation-act-1953.md) | 1953 No 106 | 2 | 1958-03-31 | yes |
+| [Local Legislation Act 1954](../act/public/1954/57-local-legislation-act-1954.md) | 1954 No 57 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1955](../act/public/1955/86-local-legislation-act-1955.md) | 1955 No 86 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1956](../act/public/1956/48-local-legislation-act-1956.md) | 1956 No 48 | 2 | 1959-10-22 | yes |
+| [Local Legislation Act 1957](../act/public/1957/107-local-legislation-act-1957.md) | 1957 No 107 | 2 | 1968-04-01 | yes |
+| [Local Legislation Act 1958](../act/public/1958/107-local-legislation-act-1958.md) | 1958 No 107 | 2 | 1958-10-03 | yes |
+| [Local Legislation Act 1959](../act/public/1959/92-local-legislation-act-1959.md) | 1959 No 92 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1960](../act/public/1960/107-local-legislation-act-1960.md) | 1960 No 107 | 2 | 2003-07-01 | yes |
 | [Local Legislation Act 1961](../act/public/1961/127-local-legislation-act-1961.md) | 1961 No 127 | 3 | 2010-11-01 | yes |
-| [Local Legislation Act 1962](../act/public/1962/117-local-legislation-act-1962.md) | 1962 No 117 | 1 | 1992-11-18 | yes |
+| [Local Legislation Act 1962](../act/public/1962/117-local-legislation-act-1962.md) | 1962 No 117 | 2 | 1992-11-18 | yes |
 | [Local Legislation Act 1963](../act/public/1963/138-local-legislation-act-1963.md) | 1963 No 138 | 3 | 2021-10-28 | yes |
-| [Local Legislation Act 1964](../act/public/1964/117-local-legislation-act-1964.md) | 1964 No 117 | 1 | 1991-06-28 | yes |
-| [Local Legislation Act 1965](../act/public/1965/122-local-legislation-act-1965.md) | 1965 No 122 | 1 | 1988-03-01 | yes |
+| [Local Legislation Act 1964](../act/public/1964/117-local-legislation-act-1964.md) | 1964 No 117 | 2 | 1991-06-28 | yes |
+| [Local Legislation Act 1965](../act/public/1965/122-local-legislation-act-1965.md) | 1965 No 122 | 2 | 1988-03-01 | yes |
 | [Local Legislation Act 1966](../act/public/1966/108-local-legislation-act-1966.md) | 1966 No 108 | 3 | 2010-11-01 | yes |
-| [Local Legislation Act 1967](../act/public/1967/148-local-legislation-act-1967.md) | 1967 No 148 | 1 | 1971-12-31 | yes |
-| [Local Legislation Act 1968](../act/public/1968/131-local-legislation-act-1968.md) | 1968 No 131 | 1 | 2003-07-01 | yes |
-| [Local Legislation Act 1969](../act/public/1969/140-local-legislation-act-1969.md) | 1969 No 140 | 1 | 1998-10-08 | yes |
-| [Local Legislation Act 1970](../act/public/1970/124-local-legislation-act-1970.md) | 1970 No 124 | 1 | 1979-12-13 | yes |
+| [Local Legislation Act 1967](../act/public/1967/148-local-legislation-act-1967.md) | 1967 No 148 | 2 | 1971-12-31 | yes |
+| [Local Legislation Act 1968](../act/public/1968/131-local-legislation-act-1968.md) | 1968 No 131 | 2 | 2003-07-01 | yes |
+| [Local Legislation Act 1969](../act/public/1969/140-local-legislation-act-1969.md) | 1969 No 140 | 2 | 1998-10-08 | yes |
+| [Local Legislation Act 1970](../act/public/1970/124-local-legislation-act-1970.md) | 1970 No 124 | 2 | 1979-12-13 | yes |
 | [Local Legislation Act 1971](../act/public/1971/50-local-legislation-act-1971.md) | 1971 No 50 | 3 | 2021-01-30 | yes |
-| [Local Legislation Act 1972](../act/public/1972/38-local-legislation-act-1972.md) | 1972 No 38 | 1 | 1972-10-21 | yes |
-| [Local Legislation Act 1973](../act/public/1973/109-local-legislation-act-1973.md) | 1973 No 109 | 1 | 2002-06-01 | yes |
-| [Local Legislation Act 1974](../act/public/1974/147-local-legislation-act-1974.md) | 1974 No 147 | 1 | 1974-11-09 | yes |
-| [Local Legislation Act 1975](../act/public/1975/126-local-legislation-act-1975.md) | 1975 No 126 | 1 | 1975-10-10 | yes |
-| [Local Legislation Act 1976](../act/public/1976/160-local-legislation-act-1976.md) | 1976 No 160 | 1 | 1983-09-23 | yes |
-| [Local Legislation Act 1977](../act/public/1977/123-local-legislation-act-1977.md) | 1977 No 123 | 1 | 1978-01-19 | yes |
-| [Local Legislation Act 1978](../act/public/1978/44-local-legislation-act-1978.md) | 1978 No 44 | 1 | 1978-10-13 | yes |
-| [Local Legislation Act 1979](../act/public/1979/142-local-legislation-act-1979.md) | 1979 No 142 | 1 | 1979-12-14 | yes |
-| [Local Legislation Act 1980](../act/public/1980/160-local-legislation-act-1980.md) | 1980 No 160 | 1 | 2002-06-01 | yes |
-| [Local Legislation Act 1981](../act/public/1981/52-local-legislation-act-1981.md) | 1981 No 52 | 1 | 1981-10-21 | yes |
-| [Local Legislation Act 1982](../act/public/1982/119-local-legislation-act-1982.md) | 1982 No 119 | 1 | 2002-06-01 | yes |
+| [Local Legislation Act 1972](../act/public/1972/38-local-legislation-act-1972.md) | 1972 No 38 | 2 | 1972-10-21 | yes |
+| [Local Legislation Act 1973](../act/public/1973/109-local-legislation-act-1973.md) | 1973 No 109 | 2 | 2002-06-01 | yes |
+| [Local Legislation Act 1974](../act/public/1974/147-local-legislation-act-1974.md) | 1974 No 147 | 2 | 1974-11-09 | yes |
+| [Local Legislation Act 1975](../act/public/1975/126-local-legislation-act-1975.md) | 1975 No 126 | 2 | 1975-10-10 | yes |
+| [Local Legislation Act 1976](../act/public/1976/160-local-legislation-act-1976.md) | 1976 No 160 | 2 | 1983-09-23 | yes |
+| [Local Legislation Act 1977](../act/public/1977/123-local-legislation-act-1977.md) | 1977 No 123 | 2 | 1978-01-19 | yes |
+| [Local Legislation Act 1978](../act/public/1978/44-local-legislation-act-1978.md) | 1978 No 44 | 2 | 1978-10-13 | yes |
+| [Local Legislation Act 1979](../act/public/1979/142-local-legislation-act-1979.md) | 1979 No 142 | 2 | 1979-12-14 | yes |
+| [Local Legislation Act 1980](../act/public/1980/160-local-legislation-act-1980.md) | 1980 No 160 | 2 | 2002-06-01 | yes |
+| [Local Legislation Act 1981](../act/public/1981/52-local-legislation-act-1981.md) | 1981 No 52 | 2 | 1981-10-21 | yes |
+| [Local Legislation Act 1982](../act/public/1982/119-local-legislation-act-1982.md) | 1982 No 119 | 2 | 2002-06-01 | yes |
 | [Local Legislation Act 1983](../act/public/1983/8-local-legislation-act-1983.md) | 1983 No 8 | 3 | 2021-10-28 | yes |
-| [Local Legislation Act 1985](../act/public/1985/77-local-legislation-act-1985.md) | 1985 No 77 | 1 | 2002-03-01 | yes |
-| [Local Legislation Act 1986](../act/public/1986/26-local-legislation-act-1986.md) | 1986 No 26 | 1 | 1994-11-29 | yes |
-| [Local Legislation Act 1989](../act/public/1989/110-local-legislation-act-1989.md) | 1989 No 110 | 1 | 1989-11-21 | yes |
-| [Local Legislation Act 1992](../act/public/1992/103-local-legislation-act-1992.md) | 1992 No 103 | 1 | 1992-11-19 | yes |
+| [Local Legislation Act 1985](../act/public/1985/77-local-legislation-act-1985.md) | 1985 No 77 | 2 | 2002-03-01 | yes |
+| [Local Legislation Act 1986](../act/public/1986/26-local-legislation-act-1986.md) | 1986 No 26 | 2 | 1994-11-29 | yes |
+| [Local Legislation Act 1989](../act/public/1989/110-local-legislation-act-1989.md) | 1989 No 110 | 2 | 1989-11-21 | yes |
+| [Local Legislation Act 1992](../act/public/1992/103-local-legislation-act-1992.md) | 1992 No 103 | 2 | 1992-11-19 | yes |
 | [Marine Protection (Offences) Amendment Regulations (No 2) 2006](../secondary-legislation/pco-drafted/2006/342-marine-protection-offences-amendment-regulations-no-2-2006.md) | SR 2006/342 | 1 | 2007-09-04 | yes |
 | [Marine Protection (Offences) Amendment Regulations 2005](../secondary-legislation/pco-drafted/2005/237-marine-protection-offences-amendment-regulations-2005.md) | SR 2005/237 | 1 | 2007-09-04 | yes |
 | [Marine Protection (Offences) Amendment Regulations 2006](../secondary-legislation/pco-drafted/2006/245-marine-protection-offences-amendment-regulations-2006.md) | SR 2006/245 | 1 | 2007-09-04 | yes |
@@ -524,7 +524,7 @@
 | [Maritime Transport (Infringement Fees for Offences—Nelson City Council Navigation Safety Bylaw 2012) Regulations 2015](../secondary-legislation/pco-drafted/2015/289-maritime-transport-infringement-fees-for-offencesnelson-city-council-navigation.md) | LI 2015/289 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Northland Regional Navigation Safety Bylaw 2017) Regulations 2018](../secondary-legislation/pco-drafted/2018/214-maritime-transport-infringement-fees-for-offencesnorthland-regional-navigation.md) | LI 2018/214 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Otago Regional Council Navigation Safety Bylaw 2020) Regulations 2023](../secondary-legislation/pco-drafted/2023/214-maritime-transport-infringement-fees-for-offencesotago-regional-council.md) | SL 2023/214 | 2 | 2026-05-19 | yes |
-| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2018) Regulations 2019](../secondary-legislation/pco-drafted/2019/19-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2019/19 | 1 | 2026-09-03 |  |
+| [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2018) Regulations 2019](../secondary-legislation/pco-drafted/2019/19-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2019/19 | 3 | 2026-09-03 |  |
 | [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Navigation Safety Bylaw 2025/Te Ture ā-Rohe mō te Haumaru Whakatere 2025) Regulations 2026](../secondary-legislation/pco-drafted/2026/220-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | SL 2026/220 | 1 | 2026-08-03 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Queenstown Lakes District Council Shotover River Bylaw 2021) Regulations 2021](../secondary-legislation/pco-drafted/2021/255-maritime-transport-infringement-fees-for-offencesqueenstown-lakes-district.md) | LI 2021/255 | 2 | 2026-05-19 | yes |
 | [Maritime Transport (Infringement Fees for Offences—Tairāwhiti Navigation Safety Bylaw 2024) Regulations 2025](../secondary-legislation/pco-drafted/2025/274-maritime-transport-infringement-fees-for-offencestairawhiti-navigation-safety.md) | SL 2025/274 | 1 | 2025-11-24 | yes |
@@ -550,7 +550,7 @@
 | [Maritime Transport Act Commencement Order 1997](../secondary-legislation/pco-drafted/1997/300-maritime-transport-act-commencement-order-1997.md) | SR 1997/300 | 1 | 2007-09-03 | yes |
 | [Maritime Transport Act Commencement Order 1998](../secondary-legislation/pco-drafted/1998/206-maritime-transport-act-commencement-order-1998.md) | SR 1998/206 | 1 | 2007-09-03 | yes |
 | [Maritime Transport Act Commencement Order 2003](../secondary-legislation/pco-drafted/2003/259-maritime-transport-act-commencement-order-2003.md) | SR 2003/259 | 1 | 2007-09-03 | yes |
-| [Maritime Transport Amendment Act (No 2) 1998](../act/public/1998/116-maritime-transport-amendment-act-no-2-1998.md) | 1998 No 116 | 1 | 1998-12-18 | yes |
+| [Maritime Transport Amendment Act (No 2) 1998](../act/public/1998/116-maritime-transport-amendment-act-no-2-1998.md) | 1998 No 116 | 2 | 1998-12-18 | yes |
 | [Maritime Transport Amendment Act (No 2) 2005](../act/public/2005/108-maritime-transport-amendment-act-no-2-2005.md) | 2005 No 108 | 2 | 2007-09-03 | yes |
 | [Maritime Transport Amendment Act 1998](../act/public/1998/53-maritime-transport-amendment-act-1998.md) | 1998 No 53 | 2 | 2007-09-03 | yes |
 | [Maritime Transport Amendment Act 1999](../act/public/1999/68-maritime-transport-amendment-act-1999.md) | 1999 No 68 | 2 | 2007-09-03 | yes |
@@ -559,7 +559,7 @@
 | [Maritime Transport Amendment Act 2005](../act/public/2005/59-maritime-transport-amendment-act-2005.md) | 2005 No 59 | 2 | 2007-09-03 | yes |
 | [Maritime Transport Amendment Act 2013](../act/public/2013/84-maritime-transport-amendment-act-2013.md) | 2013 No 84 | 2 | 2014-10-01 | yes |
 | [Maritime Transport Amendment Act 2017](../act/public/2017/48-maritime-transport-amendment-act-2017.md) | 2017 No 48 | 1 | 2017-12-15 | yes |
-| [Meteorological Services Act 1990](../act/public/1990/100-meteorological-services-act-1990.md) | 1990 No 100 | 1 | 1992-07-01 | yes |
+| [Meteorological Services Act 1990](../act/public/1990/100-meteorological-services-act-1990.md) | 1990 No 100 | 2 | 1992-07-01 | yes |
 | [National Water Conservation (Ahuriri River) Order 1990](../secondary-legislation/pco-drafted/1990/156-national-water-conservation-ahuriri-river-order-1990.md) | SR 1990/156 | 1 | 1990-07-06 | yes |
 | [National Water Conservation (Grey River) Order 1991](../secondary-legislation/pco-drafted/1991/133-national-water-conservation-grey-river-order-1991.md) | SR 1991/133 | 1 | 1991-07-26 | yes |
 | [National Water Conservation (Lake Wairarapa) Order 1989](../secondary-legislation/pco-drafted/1989/51-national-water-conservation-lake-wairarapa-order-1989.md) | SR 1989/51 | 1 | 1989-03-10 | yes |
@@ -585,7 +585,7 @@
 | [Palmerston North International Airport Bylaws Approval Order 2003](../secondary-legislation/pco-drafted/2003/144-palmerston-north-international-airport-bylaws-approval-order-2003.md) | SR 2003/144 | 3 | 2017-12-01 | yes |
 | [Planning Act 2026](../act/public/2026/70-planning-act-2026.md) | 2026 No 70 | 2 | 2026-09-30 | yes |
 | [Port Companies Act 1988](../act/public/1988/91-port-companies-act-1988.md) | 1988 No 91 | 11 | 2022-11-30 | yes |
-| [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../secondary-legislation/pco-drafted/2018/172-public-and-community-housing-management-appointment-of-agency-and-regulatory.md) | LI 2018/172 | 1 | 2026-07-01 |  |
+| [Public and Community Housing Management (Appointment of Agency and Regulatory Authority) Order 2018](../secondary-legislation/pco-drafted/2018/172-housing-restructuring-and-tenancy-matters-appointment-of-agency-and-regulatory.md) | LI 2018/172 | 3 | 2026-07-01 |  |
 | [Public and Community Housing Management Act 1992](../act/public/1992/76-housing-restructuring-act-1992.md) | 1992 No 76 | 30 | 2026-03-02 | yes |
 | [Public Authorities (Party Wall) Empowering Act 1919](../act/public/1919/17-public-authorities-party-wall-empowering-act-1919.md) | 1919 No 17 | 3 | 2018-11-12 | yes |
 | [Public Bodies Contracts Act 1959](../act/public/1959/98-public-bodies-contracts-act-1959.md) | 1959 No 98 | 15 | 2021-10-28 | yes |

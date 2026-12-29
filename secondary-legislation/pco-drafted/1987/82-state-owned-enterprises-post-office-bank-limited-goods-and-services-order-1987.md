@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/586b8793c65e9d4d894317f1bfe414897cb24afb/secondary-legislation/pco-drafted/1987/82-state-owned-enterprises-post-office-bank-limited-goods-and-services-order-1987.md) | first version |  |
+| 1 April 1987 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/ee50f35c5571fc8a0e6685d378b7fe1b3de38eb1/secondary-legislation/pco-drafted/1987/82-state-owned-enterprises-post-office-bank-limited-goods-and-services-order-1987.md) | first version |  |

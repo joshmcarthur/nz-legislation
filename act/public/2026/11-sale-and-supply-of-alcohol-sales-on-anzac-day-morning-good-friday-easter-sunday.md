@@ -8,10 +8,10 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 2 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/4277a2ddb9bb5f322d5627417c8a7c3f3a3b1d83/act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/4277a2ddb9bb5f322d5627417c8a7c3f3a3b1d83) |  |
-| 2 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6088cc5319879a8f9a6e87dc94e615ed0b58ccf4/act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/46cf3fc17d015fa4207345cad29583f81bedb120..40e247e20e0600d24f5d6efec8320b430964e27f) |
+| 2 April 2026 B |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/af777e66c84b182382963e25f155be2510e40e66/act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md) | [changes](https://github.com/joshmcarthur/nz-legislation/commit/af777e66c84b182382963e25f155be2510e40e66) |  |
+| 2 April 2026 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1b1a1c4f8c9d59d98f7e61fbc78c6c17676633f0/act/public/2026/11-sale-and-supply-of-alcohol-sales-on-anzac-day-morning-good-friday-easter-sunday.md) | first version | [compare](https://github.com/joshmcarthur/nz-legislation/compare/4130fb13dccbe56e49f2d361017500305a25e6a3..25ca7f8c5537a4d09a7c6ddef6cdd2ddff306888) |
 
 ## What this law changed (2)
 
-- 3 April 2026: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/508429a075d72aa63a68cff4b14e142dcff1470c))
-- 3 April 2026: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/35727ef2838c2981a72e05ce334bd7a454c753c4))
+- 3 April 2026: [Sale and Supply of Alcohol Act 2012](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bfc299c7b3d1e1f1ed1c9d0aa836ca2918355a38))
+- 3 April 2026: [Sale and Supply of Alcohol Regulations 2013](../../../secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/f0fda45f3508d3a1e897d0b506e23dba94a7faa6))

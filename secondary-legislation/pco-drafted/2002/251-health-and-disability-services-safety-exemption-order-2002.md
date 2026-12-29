@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 13 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1a6306452d77e4e8ff3b022a23141e6c4c4d2761/secondary-legislation/pco-drafted/2002/251-health-and-disability-services-safety-exemption-order-2002.md) | first version |  |
+| 13 September 2002 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/bafc8208b9f799c3445bd7abb7b2424493a284b3/secondary-legislation/pco-drafted/2002/251-health-and-disability-services-safety-exemption-order-2002.md) | first version |  |

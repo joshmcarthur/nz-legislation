@@ -1,6 +1,6 @@
 # Annual Holidays Amendment Act 1976
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/973001c54e0917a3e8f236eb4f3fee08babca347/74-annual-holidays-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/74-annual-holidays-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/74/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/8ad90584c57abae742366db50ee5b7fa476f48e9/74-annual-holidays-amendment-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/74-annual-holidays-amendment-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/74/en/latest/) · [All legislation](../../../README.md)
 
 **1976 No 74** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/3bfc16d2f2f8c135e850b8b0f489fab1b57c5409/act/public/1976/74-annual-holidays-amendment-act-1976.md) | first version |  |
+| 10 December 1976 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/2a836934f8201c8eb290b44137dcd80597fdb723/act/public/1976/74-annual-holidays-amendment-act-1976.md) | first version |  |

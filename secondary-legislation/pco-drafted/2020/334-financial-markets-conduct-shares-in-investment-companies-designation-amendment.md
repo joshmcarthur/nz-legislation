@@ -8,8 +8,8 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 17 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/aa684ffc852eea7deea08d90aa1894dabc7ded84/secondary-legislation/pco-drafted/2020/334-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md) | first version |  |
+| 17 December 2020 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/1cc68269fd139a4f051edd41b974a327f1001460/secondary-legislation/pco-drafted/2020/334-financial-markets-conduct-shares-in-investment-companies-designation-amendment.md) | first version |  |
 
 ## What this law changed (1)
 
-- 15 March 2021: [Financial Markets Conduct (Shares in Investment Companies) Designation Notice 2017](../../../secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/bb679190682920d104d60ee5c30651b2b2fa9c88))
+- 15 March 2021: [Financial Markets Conduct (Shares in Investment Companies) Designation Notice 2017](../../../secondary-legislation/pco-drafted/2017/104-financial-markets-conduct-shares-in-investment-companies-designation-notice-2017.md) ([changes](https://github.com/joshmcarthur/nz-legislation/commit/65dad1abaf8dd445561273dc9d163d0ef9564756))

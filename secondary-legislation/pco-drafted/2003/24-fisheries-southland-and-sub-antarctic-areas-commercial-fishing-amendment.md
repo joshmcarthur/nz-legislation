@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/6e26126296678a586892e1bb57363604ea654db1/secondary-legislation/pco-drafted/2003/24-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |
+| 3 September 2007 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/30aa4389a4efc9a67fb743ed6387539b44b2a78a/secondary-legislation/pco-drafted/2003/24-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md) | first version |  |

@@ -1,6 +1,6 @@
 # Turner's Land Grant Act 1870
 
-[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/37b3e5de1e2877da30921bd8b1735a4f5bd4fe3c/70-turners-land-grant-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/70-turners-land-grant-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/70/en/latest/) · [All legislation](../../../README.md)
+[Read the last text](https://github.com/joshmcarthur/nz-legislation/blob/f915589fedce0eebf105967758496350261788ae/70-turners-land-grant-act-1870.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1870/70-turners-land-grant-act-1870.md) · [Official version](https://www.legislation.govt.nz/act/public/1870/70/en/latest/) · [All legislation](../../../README.md)
 
 **1870 No 70** · Repealed. Not on `main`
 
@@ -8,4 +8,4 @@
 
 | Version | Changed by | Read | What changed | Compare with latest |
 | --- | --- | --- | --- | --- |
-| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/f21e2a1f07faebcf57fd654219238b5cc8ccd57e/act/public/1870/70-turners-land-grant-act-1870.md) | first version |  |
+| 12 September 1870 |  | [text](https://github.com/joshmcarthur/nz-legislation/blob/199db2595c27552bb7dde926dfa2c05e57f5c43d/act/public/1870/70-turners-land-grant-act-1870.md) | first version |  |
